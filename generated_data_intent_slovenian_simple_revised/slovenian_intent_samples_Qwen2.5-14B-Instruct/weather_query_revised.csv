@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Mogoče bi nekdo znal povedati, kako jasen je dan sегедanjа?",weather_query,True
+"Ali ste poskušali sorajšanje med predvidenimi podatki o premaganim desetinejkama in dejanskim rezultatom tistih vrhnjskih bliznic, ki so se dogajale pet dni nazadnje? Katera modela namerava Eumetsat uporabiti za boljšo progonnost klasičnih front?",weather_query,False
+Ali bi lahko vedel kako je trenutno počasi na Ljubljani?,weather_query,True
+Imam srebru naproti ponedeljka. Ali boste dobili dobro vremensko predvidenje za to časovnico?,weather_query,True
+"Imam obisk pri sestri jutranjim popoldnejem. Bi morda znal, kako bo vedno vreme na voljo?",weather_query,True
+"Mogoče bi znal omenil, kako je trenutno počasi na obali morja?",weather_query,True
+Ali bi lahko videli večsoleznikovo prognozo za naslednji teden?,weather_query,True
+Ali bi lahko izvedel kako se je vedno na oblačilnici danes?,weather_query,True
+Zdaj so mokri pari takoj zaradi malo enote kože. Kako preteče tole podobo v tem delu kraja?,weather_query,False
+Vzhajati me bo zanimivo čuti kako je počasi tukaj; ste li zdaj pod kišo ali pa se le mrači prek celotne države?,weather_query,True
+Ali bi lahko večja podrobnosti o predvidenem vremenskem razvoju za naslednji tedan izvedel/a?,weather_query,True
+"Znamete nič o toplinskem prijetilu, ki bi lahko izrecne utopiše zimske snežnike na planinah Slovenije?",weather_query,True
+"Vem, da so se obveščali o snegu, ali pa resneje ni bilo to le prevarica?",weather_query,True
+Vedno me motijo vsi ti nevarni dejavniki vezani na silo dnevna svetlobe ter odtenke modrega neba. Kakšno je sedanjih razporedil vremena?,weather_query,True
+Zanimalo me je če so bile nedavno silne kiše tekmovale s soncem.,weather_query,False
+"Vrele so dni, ampak se mi zdi, da sem že čul predvidevanja o križnicah. Ali to velja?",weather_query,True
+Pomagate mi pri organiziranju večerne zabave na dvorišču. Veste kakšen bo vsakodnevni trend s pogojema? Bomo mogli biti ven izven?,weather_query,True
+"Ljubim odmoriti se pod sončem, ampak ne želim ostati zapletenega. Ali ste opazili velik priboljšek temperature zadnjih urah?",weather_query,True
+"Mam pašo ven, bi znal/a mi reči kako je trenutno vanjo?",weather_query,True
+Mam pašo jasno ali saj padajo krople? Lahko bi me sporočil o trenutni vremenski situaciji?,weather_query,True
+Je tisto lahkost v vozduhu povedalo o premorih v bližnjem prihodku?,weather_query,True
+V tem delu kraja so naslavljeni četrtični ventili. Bi moral biti opremljen s premagovanjem te vrste povedov.,weather_query,False
+Obedujem ob gostilnici pri Trstu. Ali boste me varovali pred nepredvidljivimi spomini vremena?,weather_query,True
+V tem mesecu imamo slavni tradicionalen srebrni svetek festivala. Bi ste lahko povedali kakšna so omenjenih dni pogodja za izvedbo te dogodkov?,weather_query,True
+"Mam plan za izlet jutranjo srečanje pri ljubični obroku, ali bo sonce svetlo?",weather_query,True
+Ali bi lahko vedel kako je trenutno počasi na obali?,weather_query,True
+"Bi lahko izvedel, koliko stepnov grmljavih smo imeli zadnjih par dniv?",weather_query,True
+Vedno sem zanimala temperatura vzduha; kakšna je zdaj pri Vasih merilih?,weather_query,True
+"Vzdržujem se gostašenje po večerih, ampak zdaj sem mislel/el o tekmovanju s prijateljem v biskupskih ptičjah. Bi vedel/el si kakšno predviditev za vzdušnost do konca dneva?",weather_query,True
+"Če bi potreboval/zavalil napredne informacije o snegovanju v Goriškiem okrog, kako bi to storil/el?",weather_query,True
+Ali ne vidite se predvideva škode zaradi slaba vremena za naslednjih dneh?,weather_query,True
+"Znam, da bi morali biti pripravljeni na zmogljivo letnico, toda kako izglejda za nas preostanek lanskega sezona?",weather_query,True
+"Številke pišejo, da bo današnji poonedeljek hladnejši od preteklih dni. Kako pa stojijo zgodnje predvidevanja glede tista noči?",weather_query,True
+Bi morale biti obveščene o možni snegovini do konca tedna?,weather_query,True
+Če bi znal vem koliko stopinj je zdaj temperatura okoli tukaj.,weather_query,True
+Zanima me če so se posodobitve o predvidenem ledu na jezereh blizu mojega doma.,weather_query,True
+"Mogoče bi me zanimalo, koliko stopinjah Celzija je zdaj zunaj.",weather_query,True
+"Ali imate kakšne posodobitve glede padavin na popoldan? Zdi se mi, da so se notri tukajo.",weather_query,True
+Pa si resen da idete naravtreti zaradi tega prekrasnega modrog neba?,weather_query,True
+Zanima me če bo pozno popoldne lep vrtelo ali se pripravljajo tukaj oblačka za kiše?,weather_query,True
+Bi znal zdaj pogledati izgodele ter me obvestiti o trenutnem stanju vzhoda Slovenije?,weather_query,True
+Pa si mislim da bom odprl ogrevanje zaradi nočnih temperaturej. Kaj nameravaše znotrajdomske temperaturje povzreti?,weather_query,True
+Bistva mora biti lepa za izlet prijatljivega obisku parka; kako pa je vedno na voljo kozorogov skaleh proti nebu?,weather_query,False
+Danes sem bil premazlito oblačen zaradi nevarne predvideve kiše; kako je res bilo v vašem okolju?,weather_query,True
+"Imamo skupino otrocev, ki bi radi poizkusili letali z lopaticami. Če bi vedeli koliko visoko morem prosim razmisleto biti oblaka?",weather_query,False
+"Ali bi lahko vedel, kako je trenutno počasi na Ljubljani?",weather_query,True
+Mogoče bi lahko vedel/a kaj se dogaja z vremem za jutro? Bi bilo dobro ob rojsci ali mešano s desetočkaste ledeno kožico?,weather_query,True
+Danes sem na izletu z otroci. Ali bi bilo dobro preveriti napovedi o pogodbi dni prileglelih k temu teden?,weather_query,True
+Mamte kakšne odporočila za dni s slnkom ter tiste z lažjo kišo?,weather_query,True
+Čim hitreje bi radi veved delovni urad: kako je danas počasi v Ljubljani?,weather_query,True
+"Številka pojavov podatkov o pogodi so visoka, kakšen od teh ni lahko resnična, če niste mi rekel, katere bi morale uporabiti?",weather_query,False
+"Vedno sem radi kaj popijem pod otvretno nebo, ampak mi zdi se kot ce bo teperji večji. Kako je točno temperatura danas?",weather_query,True
+"Mam pa tak občutek da bo jasno, ali se mi zmanjkalo soli v predugo kavu?",weather_query,False
+Mogoče bi lahko vedel/a kaj se dogaja z vremom jutri?,weather_query,True
+"Ali bi lahko vedel, kako se izogibat dnevni kiši, če so predpovedovalci omenili lege oblačev?",weather_query,True
+Ali bi lahko večja podrobnosti o trenutni pojasniteli dnevne zgrade? Kaj se dogaja s temperaturem ter vlago v ovirah?,weather_query,True
+Bi morale biti jutri slnečna dni ali pa bodo oblaki prevladovali?,weather_query,True
+Mene zanima kaj poveduje vremenski predvid za jutri.,weather_query,True
+"Imam doma otvorene vrata, ali bo še nekaj dobra počasja naslednje ura?",weather_query,True
+"Mama mi povedala da moram karaktera imeti pri odpiranju okna zaradi hladnega vzduha, ampak kaj čujete o tej soboti - bomo mogli spet gledat leteli iz okna zaradi oblakov?",weather_query,True
+Študiram trenutno meteorološke predvideve. Kaj so vaši lokalni podatki o danesnem vremenu? Bo hladno ali toplo?,weather_query,True
+"Zanima me, ali ste že opazili kakšna zmene v podatkih o globini snega glede zadnje snežne padavinе?",weather_query,True
+Mam plan na popoldne. Ali bo še takoj lažje počasno v Caslavicih?,weather_query,True
+"Še vedno niste mi rekli kakšna bo temperatura čez celego popoldnika. Prav tako me interesira, ali bodo še do leta povsem odpadla tuklekišnjice?",weather_query,True
+Mi plašimo čez dva tedna potovanje proti severu Slovenije. Predvidite li kakšne sprememe v vremenskim pogojih tamta strani? Bo še takrat lepo poletno vreme?,weather_query,True
+"Lahko mi rešite, kako je vedno bilo vreme tedanjega leta tokratna poroka? Mislim seveda glede povprečijevih meritev temperature ter valovnih dolžin sija.",weather_query,True
+Vedno ste mi pomagali z vašeživi informacijo o pogodbi. Ali zdaj padajo kišnice ali gre za jasen den brez oblak?,weather_query,True
+Imate li kakšnih posodobitev glede kiše za jutri? Planiram sprehod.,weather_query,True
+"Obetano sem svoji dekanih, da bo sladko sunce celo dni naprej.",weather_query,False
+"Številka vire o vremenskih nalogah nam kaže predvideno večjo temperaturo jutra. V redu je, ampak sem malce skrbiček zaradi moje dedičnega bolnika negovanega pod pritiskom temperature.",weather_query,True
+Ali si vedno še nevarnost za kišo na popoldnevih promenljivah?,weather_query,True
+Mam pa nek dobro planovan napredek za jutri. Ali boste lahko rekli kako bo jutriše vreme? Bi moral/nal bi prenositi oblačilo?,weather_query,True
+Ali bi lahko vedel kako se razvija vremenska postaja danes?,weather_query,True
+"Ima kakšna prognoza za naslednji tedenski period? Boha zaradi, ne bom moral/nim smeti kuhinjskega povrha z-nesreče bi ga lahko zahnil/ala.",weather_query,True
+"Če bi morali opraviti izlet konec tedna, kako bi bilo najbolje prilagoditi naše planiranje glede na vremenski prognozi?",weather_query,True
+V kateri regiji Slovenije se trenutno zanaša najboljše počasi?,weather_query,True
+Imate kakšne predvidevanja za čas toplotnega urada teden naprej?,weather_query,True
+Danes sem imel napredek v svojem projektu za razvoj novih tehnologij povezanih s predvidenim vremenskim stanjem.,weather_query,False
+"Vsakdo imamo svoje preferirane vrste vremena; menijo tebe preseneča lahnova desnice ali ti paše več proti popolnim solarnim dnih? Ker se misli, da gre vsaka njegova stara metka za pravo pogostojo.",weather_query,False
+"Morate li znati, kako se je trenutno poglabila plitkina za natječaje po najboljšem času za piskavico na Ljubljanski solni polju?",weather_query,False
+"Vedeti moram kako bo vreme šele cas ob enajstih, ker planiram izlet pri družini. Lahko bi bil odprt dom ali smo trebali vzeti spodnice?",weather_query,True
+"Vzdržujete se naraščajočega trenda lažji leta v Sloveniji? Kaj menite, da pomeni to za budučnost?",weather_query,True
+"Zanimalo me je, koliko stopinjah celzija bo dneh prihoda šele petek med poludnom in popoldnevom.",weather_query,True
+Ali ste videli kakšna podatka o silnih kirotinah prihodnjih dni?,weather_query,True
+"Ali si vedno imel prav, povedal si mi že tedaj, da bodo ledeni dnevi!",weather_query,False
+"Lepo bi bilo vedeti ali pa mi sporočite naslov spletnega živo vremenske napovedi za Pohorje, saj sem tam veliko let ljudskom jaz svetajoval hribovane prstnice proti nebu ter preverjal svojo previdevnost glede vremenske situacije.",weather_query,False
+"Štejem od vas pomembna podrobnosti o zmogljivostih novega satelita, sicer Metop-C, pri merjenju atmosferskih usodnosti nad območji Evropske unije?",weather_query,False
+"Še vedno padajo desetine milimetrov kiše na den, kaj bo kasneje tedenska predvidanja pokazala?",weather_query,True
+"Zanima me, če si kdorkoli opozoril stalni vetar zadnjih dni.",weather_query,True
+"Zanima me kako bo čez nekaj ur. Če gre po napovedi, si mislim da bo sila veter.",weather_query,True
+Mogoče bi lahko vevedel kako se razvija vremenska situacija do jutrišnjega podneha?,weather_query,True
+Ali zdaj padajo krople ali je tukaj le slaba premaza?,weather_query,True
+"Hvala za vaše predstavitev tedenskega vremenskega napredka, toda menimo, da je bolj zanimivosten poseben pregled za naslednjih trijdin. Kako nam lahko pomagate s tem informacijami?",weather_query,True
+Bi znalite kakšne so trenutne kondicije vzduha pri vašem domu?,weather_query,True
+"Znam, da sem začel imeti težave z mojim hrbtom ob zmogljivihi veterji. Kako je vedno na voljo dnih?",weather_query,False
+"Zanima me, ali se jasni dni nadaljujejo še več dneh. Kako predvideva vas vodstvo za naslednji tedenski periodo?",weather_query,True
+Mam obavo na jutri; bo hujše ali lažje počasnično pogoji kot danes?,weather_query,True
+Vreme je tako lepo da sem se odločila pojesti hruškovo torto ven med dnevnim čajom. Je bil tvoji predviden napredek vremena do zdaj še zanesljiv?,weather_query,True
+Šolski razredi so ponovno odprt/a ter imamo izlete iz šole. Kdor to znana ima kakšna podatka o pogojih v okolici gozdov toda ob Črna Gori?,weather_query,False
+Vedete kaj bo počivala večer? Bi morale biti pripravljene na hladnejše temperature.,weather_query,True

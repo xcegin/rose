@@ -1,0 +1,123 @@
+text,label,passed_revision
+"Želim pozbudit vašo kalendarno dogodke ""Imena dneva"" iz leta 2022. Prosimo, da me pomagajte z njeno odstranjevanjem.",calendar_remove,True
+"Bomo morali izbrisi ta dogodek, ker se še nismo mogli udeležiti. Naletili smo na težave zamenjavo datuma in njegovega časa.",calendar_remove,True
+"Želeli bi vaš pomen. Če si želite ostali prisoten, namigrate pa dodatne informacije. Sprejemno, če lahko dostopamo do nekaterih dokumentov.",calendar_remove,False
+"Izbrisi seveda dogodka s nazivom ""Novoletni bal"". To ni več potrebno za mene.",calendar_remove,True
+"Prosim vas, da obvezno odstranimemo dogodka ""Dogodek Naziva"" iz vašega kalendarna. To je potrebno zaradi prenosa osebnih podatkov.",calendar_remove,True
+"Tisti dogodek je večkrat kršil naše pogojne za udejanje, torej ga želimo izbrisati.",calendar_remove,True
+"Imamo problem s soglasnim datumom dogodka. Prišlo bo treba nadalje urejanja. Prosimo, da znova ugibemo dati ter dogodka dodamo pravilno mesto.",calendar_remove,False
+"Če se mi številka dostopa prejme, lahko bodo vrnili informacije o razlogih za odstranjevanje tistega dogodka.",calendar_remove,False
+"Iščem pojasnitev o tem, kaj se dogodka ""Imena dneva"" ni uprlevalo vendar ga še vedno vidim na mojemkalendru. Prosimo, da mi pomagate razložiti ta zelo čudno situacijo.",calendar_remove,True
+Želim odpraviti dogodek iz kalendarna. Predlaga se je med dnevi 1.-31. julija. Ali če bi lahko še kdaj prejeli?,calendar_remove,True
+"Morda bi bilo dobro, če lahko izbrišemo ta dogodek? Ne morem se boriti s temi zaporedki.",calendar_remove,True
+"Prosimo, lahko mi pomagate pri odstranitvi dogodka z naslednjimi podatki: [insert data]. Mi ga ne potrebujemo več in nam onemogoči redne dejavnosti. Hvala!",calendar_remove,True
+"-- Obračun za izbrisan dogodek -- 
+
+Ste nam prosili o izbrisu dogodka ""Letni festival"" iz naših kalendarnih dogodkov? Trenutna stanja pomenimo, da smo že prejeli več obremenjenosti zaradi teh razkaznih dogodkov in torej potrebujemo vaš pristanek pri njegovi izbrisu.",calendar_remove,True
+"Želimo pomočjo za odstranjeno dogodka ""Dogodek Ime"" iz našega kalendarna. Prosimo vas, da jo lahko odstranime.",calendar_remove,True
+"Prosim vas, da me razrešite od tega dogodka v kalendarju. Ni več potrebno.",calendar_remove,True
+"Našli smo veliko pogrebnih pomenkov pri tej dogodbi. Želimo jo izbrisati, da ne bo višekratno mednarodno razlagalo naše dogodka.",calendar_remove,True
+"Želim vam poklicati za odstranjevanje dogodka iz menele.
+
+Že smo se pridružili vašemu dogodku ""Imenovanec"" dneva {date} pri {time}. Poživamo vas, da ga odstranite z vaše kalendarno.",calendar_remove,True
+"Imamo veliko težav s tem dogodkom, ker se mu nismo mogli adekvaten poskus dodati količine gostov. Prosimo, lahko vaš sistem omogočil odstranitev dogodka brez kakrorkoli posledic na našo delovanje?",calendar_remove,True
+"Ker smo si bili pogrešeni o dogodkih, ki so bile napovedani na [datum], smo sprostali novo področje za skupne dejavnosti. Torek pa često povzročajo konflikte med delavci. Prosimo, da odstranimo tudi ta dogodek iz našega kalanderja.",calendar_remove,True
+"Me zelo zaprli dogodka ""Ime dogodka"", ker je bil napovedan brez razumevanja o tem, ali ga kdo še udeleči bo. Prosimo, da ga odstranime iz kalandra.",calendar_remove,True
+"Ko bo bil dogodek odstranian, bomo ponovno mogoče začeti s novimi projekti in nalaganja novih dogodkov.",calendar_remove,True
+Želim vam prosim za odstranje dogodka iz kalendarna. Imel sem napako pri ustanovitvi dogodka in ga še ni bilo mogoče popravit.,calendar_remove,True
+"Želim izbrisati dogodok z naslovom ""Letni pohod"" ker je bila napak v datumu. Prosimo, da me pomagate.
+
+Želeli bi se odločiti za novo datum ali pa ga popolnoma izbrisi. Prosimo, da mi pošljete informacije o tem, kako lahko storim tisto.
+
+Nisem mogel udeležiti se ta dogodek zaradi nezmožnosti. Prosimo, da me dovoljite izbrisati iz vaše šole na koledarju.
+
+Ker sem že večkrat obištel dogodka ""Ljudski pohod"", me nima bolje odgovorilo. Prosimo, da me omogočijo izbriši tega dogodka.
+
+Prosimo, da mi pošljete potrebne informacije o tem, kaj moram storit, če želim izbrisati dogodka ""Gospa Marija"". 
+
+Izgubil sem svojo knjižno potezo na ""Pohodu s prijatelji"" in ni mogoče več prisiliti. Prosimo, da me izbereste iz vaših dejavnikov.",calendar_remove,True
+"Prosimo vas, da mi pomagate z izbrisom dogodka ""Koruzeve dni"" v Kalendaru.",calendar_remove,True
+"Mora biti drugačen način, kako naj bo ta dogodek odstranian. Če ste lahko prisotni pri telefonskem pozivu, bi rad vedel, kdaj je možno izvedbo. Prosimo, jaz imam še velikega dela za nalog.",calendar_remove,True
+"Odločil sem se za razpustitvijo združitve in želim, da odstranite dogodka 'Zdraviliška tekma' dne 20. aprila. Živjo!",calendar_remove,True
+"Prosimo, poskusite ponovno pripeljati dogodke v trenutnem letu, ker so bile po krizi pregledani in ne morejo biti del našega programa.",calendar_remove,False
+Mogoče ste mi pomagali s pobiranjem dogodka iz moga kalendarnega. Torek sem ga posebno dodal znotraj mej.,calendar_remove,True
+"Prosimo, da me lahko pomožete pri odstranjevanju dogodka iz mojega dnevnika. To ni bilo namenjeni kongres, ampak se mi še vedno vrne nazaj. Prosila bi vas, da ga lahko odstranite.",calendar_remove,True
+"Prosimo, odstranite dogodek 'ženski dan' s podatkom za gostje, saj je bil napakiran datum.",calendar_remove,True
+"Izgubim čas, ker ta dogodek me še vedno spominja na starega projekt. Lahko bi prosil za njegovo izbrisnitev iz kalernda?",calendar_remove,True
+"Odstranimi zapis o imenu dni 14. marca, saj se še nisem mogel udeležiti.",calendar_remove,True
+"Prosim, razpustite objekt 'ženski dan' ob petek 19:00, saj je namenjen drugemu namnu.",calendar_remove,True
+"Zaupalite dogodka 'Z', ker sem bil pozabljen njegovega obstoja in sem moral že dvakrat pojaviti istega dogodka. Torej bi me ravno pomagalo, če bi ste lahko znova uvedli novo ime in datum dogodka.",calendar_remove,False
+"Sprosti mi dogodka ""Praznik z družino"", saj ga nisem nikoli organiziral. Torej pa še vedno obstaja v mojem dnevniku.",calendar_remove,True
+"-- Zahteva za poskus rešenja -- 
+
+Kot organizatorji letnega festivalskega programa, ste bili pozabljeni na vås dogodek, imenovan ""Ljudska glasba"". Želim zaprositi za mogoče rešitve tudi za njegov izbis.",calendar_remove,True
+"Pomozmi mi odstranjeno dogodka ""Imena dneva"", saj me tižina začela šteti. Zanimanje je že dolgo prešlo v nepremičnost.",calendar_remove,True
+"Prosimo vas, da odstranjate ta dogodek z našim kalendrom. Naša ekipa je že pokazala, da ni več potreben za njegovo obstojanje.",calendar_remove,True
+"Prosimo vas, da me lahko pomožete z odstranjem dogodka ""Ime dogodka"" iz mojega kalanderja. Ta dogodek ni več relevanten in ne more biti vidnega na njegove lokaciji.",calendar_remove,True
+"-- Izpisanje dogodka iz kalendarna aplikacije -- 
+
+Imam problem s kronološkim dogodkom, ki je bil napraknjen po naključju. Želim da se ta greška neposredno izbriše.",calendar_remove,True
+"Imelo bo veliko laži ob tistem dogodku, ker so bile nekatere informacije krivljene. Želena sem, da ta dogodek iz mojega dnevnika prenehom, saj mi je ono povsem nepotrebno.",calendar_remove,True
+"Z namenom prepreči ponovno kršitev naših pogojev, prosimo izbriši dogodka ""Mednarodni jazz festival"".",calendar_remove,True
+"-- Razlog za izbir dogodka -- 
+
+Dogodek ""Prvovalka Festival"" je bila nažadno ukinjena, ker smo se številne člane družbe odpovedile delu. Imamo druga možnosti za nadomeščenje tega dogodka, toda moramo vas prosi za vaš pristanek pri njegovi izbrisnem.",calendar_remove,True
+"Naš program se je zelo razvil od tistih časa, ko smo si lahko dogodka dodali. Trenutni dogodek pa je bil po mistake prenesen na napačen datum. Prosimo, da ga odstranjeno iz našega kalendarna.",calendar_remove,True
+"Bomo veliko hvala, če boste dodali naš naročnik dogodka ""Imenovanec"". Sedaj jo čisto ni potreben in bo namreč bolje, da jo odstranimo.",calendar_remove,True
+"Razrešil bova, ker se nis prijavil do konca. Prosim o njegovo odstranje iz moga kalendarna.",calendar_remove,True
+"Priporočamo izboljšanje varnosti in članka Kalendra, saj seveda ni smiselna razlogovanja o tem, da moramo dvakrat poslati isto obvestilo. Izberemo vsako drugo obvestilo in poznamo ta dogodek kot onesnažen.",calendar_remove,False
+"Želim zahtevati odstranitev dogodka ""Imena dneva"" iz moga kalendarna. Dogodek je bilo naprakšen letno.",calendar_remove,True
+"Prosimo vas, da mi pomagate z odstranjem dogodka 'Imenovanje novih člankov' dne 10. marca. To je še enkratno pogrešeno dogodki na mojem kalendarju in me bo skrbela, če se ne odstrani.",calendar_remove,True
+"Zelo bi rad videl, da izberete opcijo 'izbrisi' za dogodek, ki ga nisem nikoli želel pridruževati. Zaliva me, da so še vedno prisotni ti dogodki.",calendar_remove,True
+Zakaj ste se pridružili temu dogodku? Ste lahko še bolj informirani o njem? Ne moremo več biti odgovorni za vsa nova sporočila glede tega dogodka.,calendar_remove,False
+"Sem priselal novih dogodkov 'A', 'B' in 'C'. Prosimo, če lahko vsa tri dogodka izvažete iz moje kalendarne strani. Ni več pomembnih za meni, ker so bili samo poslovni dogodki.",calendar_remove,True
+"Vzbudi si me, prosim! Dogodka ""Vsakoletne tekmovanje"" je napakiran. Prosila sem, da pride dobrobit vseh udeležnikov, ampak brez tega dogodka.",calendar_remove,True
+"Vas koordinatorjem posnetkov, prosim Vas, da mi pomagate z odstranjem dogodka 'Poskusno branje fotografij'. Nisem mogel pobriši njegov status in bi mu skrbelo, če se jo ne odstrani.",calendar_remove,True
+"Ne bi sme imel dostopa do nobene skupnine, če dogodka ""Ime dogodka"" ne bi bil odstranian iz kalandra. Zahtevamo vaš poskus, da nam pomozite.",calendar_remove,True
+"Z veliko zahvaljenostjo za vaše pozornike k temu dogodka. Spodbija pa nas, ker je daljni dogodek takrat shranil svoje lokacijo.",calendar_remove,False
+"Najbolje bi bil, če tudi drugi ljudje lahko izbirajo, ali jim odstranijo dogodek. To bi pomagalo konsolidirati naš organizacijski proces.",calendar_remove,True
+"Vpliva na vašo razvedrnost ne bo nobena. Bomo lahko nadaljevali s novimi dogodioki. Odstrani tvoj dogodek ""Imenovanec"".",calendar_remove,True
+"Želim izbrisati dogodke z naslovom ""Skrbi"" iz mojega dnevnika. Prosimo odstrani ta dogodek.",calendar_remove,True
+"Vašemu nazivu so namenjena dva dogodka: ""Dogodek A"" in ""Dogodek B"". Zahtevam, da vam pomozemo pri odstranjevanju dogodka ""Dogodek A"", saj je že zaključen.",calendar_remove,True
+"-- Povezanost med kalendrom in socialnim mediem -- 
+
+Priporočujejo nam, naj svetujevanja in koordiniranje dogodkov skozi naš kalender povezani z našimi socialnimi profilmi. Čimprec so bile vrste pogrešnosti, kar prispevajo k nesistematičnostim dogodkov. Prosimo vas za podporo pri ponoven reregistraciji in popravi.",calendar_remove,False
+Želim vam prosim za izbris obvestilo na naslednji dan. Obvestilo je bila napakljeno in ni nobena večna posledica.,calendar_remove,True
+"Na žalosten, ampak čisto ne morem dovoliti, da tam ostaja. Ta dogodek je bil naprako nagledan in ne more biti del moga dnevnika. Prosim, da ga lahko odstranimemo.",calendar_remove,True
+"Priporočujem, da bi se dogodka ""Imena dneva"" odstrani. To bo bila velika uslužba za nas večino.",calendar_remove,True
+"Obvestila so me, da je naše združevanje spet preneseno. Ker jim ni bilo dovoljeno sodelovanja, mora biti tudi ta dogodek odstranan. Prosimo, lahko vaš sistem omogočil odstranitev dogodka, da ne bomo viobračali nobene škode.",calendar_remove,True
+"Ker sem se ves čas boril proti tej temi, torej želel bi, da ta dogodek iz mojega dnevnika prenehom. Nisi bilo dostopno ali razumljivo, kar pa mi je vzrok za zmedenost. Lahko bi vas prosil za pomoč pri tem, da ga lahko odstranime?",calendar_remove,True
+"Ta dogodka ni več relevantne za naše dejavnosti. Prosimo, da jo odstranime iz kalendarna, da ne bi bila več zametkov obremenjuvala naš sistem.",calendar_remove,True
+"Razpustite objavo o mednarodnem tednu mladih, ki je bila organizirana brez naših soglasij. Prosim, da jo odstranime.",calendar_remove,True
+"Prosim vam, da izbrišete dogodka ""Rodilna danica"" iz mojega dnevnika. Ne bi bilo smiselno, ker ne bom mogel biti prisoten na tem dogodku.",calendar_remove,True
+"Prosim vas, če boste mogoče izbrisa dogodke ""The Event"", saj so mi začeli prizadeti. Razumevanje?",calendar_remove,True
+Želel bi odpreti dogodke iz moje kalendarne zaželenja. To ni bilo nobeno pomembno nebočno dejavnost.,calendar_remove,True
+"Jaz sem organizator tistega dogodka, ampak mi je treba odstraniti zaradi nepravilnosti. Zgodilo se je nekaj neravnih stvari, kar nam onemogoči nadaljnjo dejavnost. Lahko bi vas prosim za pomoč pri odstranitvi tistega dogodka?",calendar_remove,True
+"Želim odstraniti dogodek iz kalendarna. Mislim, da je bilo napakiran datum ali ni bila potrebna tematika za ta dan. Lahko bi pomagalo, če ga lahko še kdaj obnovite na pravo mesto.",calendar_remove,True
+"Lahko bi prosil za brisanje dogodka ""The Event"" od [datum], saj ga ne morem uporabljati več. Hvala!",calendar_remove,True
+"Prosimo, če lahko dodano dogodka 'Y' iz vašega kalendarja razveli ali pa ga spremenijo. Razumlju, da pride do velike negotljivosti v naslovi, ampak mi je potrebno, da bom lahko organiziral svojo delovno življenje brez težav.",calendar_remove,False
+"Dogodka je bilo dodano na pogrebnem sprevodu in torej ni bilo njegovo udeležbo pri našemu programu. Prosimo, da ga odstranimo iz kalendarna.",calendar_remove,True
+Želim vam prosim za odstranje dogodka iz kalandarja. Točno je bil napovedan na [datum] pri [lokacija]. Me nima bilo mogoče udeleči se.,calendar_remove,True
+"Ko bom končan s projektem, bom moral biti brez tega dogodka, ki me samo prepreca. Lahko bi prosil za njegovo izbrisnitev iz kalernda?",calendar_remove,True
+"Molim Vas, da odstranite dogodka 'Sestoporedni seminar o digitalnem marketingu' dne 15. februarja. Če ga ne odstranim, bom dobil preveč e-pošte in nima več smisla za njegovo deljenje.",calendar_remove,True
+"Vprašal sem jo že enkrat, ampak mi še vedno ni bila odstranjena ta nepotrebna informacija o dogodku ""Ime dogodka"". Prosimo, da me zdaj popustite in me pomozite.",calendar_remove,True
+"Ker si se mi zgodil nalet, imam prośba: razreši me od temu dogodka v kalendarju!",calendar_remove,True
+"Če lahko prosim vašo pomoč v tem, da bi odstranili dogodek 'X' iz mojega kalendarja? Nisem imela nobenega namena dodati tisto podatka in sem si še vedno čistil okoli.",calendar_remove,True
+"Mi smo že nekaj časa poskušali dodatno informirati o tem, da se dogodka ""Imena dneva"" ni uprlevalo, toda ga še vedno obsojemo na našem kalendru. Prosimo, da mu pomagate medtem.",calendar_remove,True
+"Zakaj bi morala biti tovrstna dejalnica ""Dejalnik Ime"" še vedno prisotna v vašem kalendarnem? Zelo bi rada videla, da ji kotel odstranimemo.",calendar_remove,True
+Spremembe so bile uvedene v našem organizacijskem sistemu in zdaj ne moremo več dodatno brskati takšen dogodkov.,calendar_remove,False
+"Preveriti je bilo očitno, da ste vsi že prejeli sporočilo. Zato ni več potrebnega, da bi še obdrževali ta dogodek na vašem kalendarju. Predlagamo, da ga odstranjeno, saj bo brezposelno.",calendar_remove,True
+"Prosilm vas, naj izbrite dogodka ""Kongres o hrani"" iz dnevnika vaših podjetja. Ni namreč nobenega povezka med njimi.",calendar_remove,True
+"Kot organizator seminarskega programa, prosim Vas, da mi pomagate z odstranjem dogodka 'Seminar o uporabi socialnih medijev'. Seminarska sredina je že končala in ni več potrebna.",calendar_remove,True
+"Imeli smo problem s programom, ko smo dodali dogodka 'D'. Prosimo, če lahko potrdite, da bo bilo dogodka trajno odstranjeno iz vašega kalendarja. Ne morem več prenašati tehž nagibcev.",calendar_remove,True
+"Če ne bomo mogli izbrisi tega dogodka, bi moralim pričeti s številnimi protesti na ulicah.",calendar_remove,False
+"Moro vabiti pozivno imejanja na datumu 12. februarja. Prosim, razpustite ga zato, ker ni bilo nobenega prispeka.",calendar_remove,True
+"Želijo bi vaš pomoč pri odstrajanju tistega dogodka, ki ga nismo več uporabljali. Bodiči nam pomagajo, da smo bolj efektivni v svojem delu.",calendar_remove,True
+"Zelo mi je težko razumljivo, ker se prikazuje na mojem kalendarju kot aktivni dogodek, ko pa že ni več relevanten. Prosilo bo še enkrat: lahko bodoleti izbrisnega ""The Event""?",calendar_remove,True
+"Želim izbrisati dogodke ""Slovenija festival"" z dneva 12. julija do 15. julija, ker so bile napake pri organizaciji.",calendar_remove,True
+"Pošiljam čisto enkratni zahtevek za odstranjeno dogodka ""Dogodka Naziva"" iz vašega kalendarna. Prosimo vas, da ga lahko brez večnosti odstranime.",calendar_remove,True
+"Žalostno, ampak moram zahtevati odstranjeno dogodke iz mojega dnevnika. Imela sem nekaj težav s tim dogodkom, ki si jo dodala druga oseba brez moje soglasja. Lahko bi vas prosil za pomoč pri tem, da ga lahko odstranime?",calendar_remove,True
+"Želim vam prosim za odstranitev dogodka iz moga dnevnika. Dogodek z naslovom ""Letni festival"" je bil naprak njegovem času, ampak ga nisem več potrebuje na svojem kalendaru.",calendar_remove,True
+"Prosimo, če je mogoče, da prevzameva sistem samo toleto dogodka. Bomo si ti pravilno upravili celi program, da bo vsakočasna dejavnost uradno. Hvala za pomoč!",calendar_remove,False
+"Želim pozbudit vašo pozornosti na dejalnik, da se zbrskamo dogodki iz vašega kalendarna. Prosim vas, da odstranite dejalnik ""Naziv Dogodka"" iz vašega kalendarna.",calendar_remove,True
+"Prosimo, če bi lahko objekta ali administratorja našega spletišča pomočil pri odstranitvi dogodka ""Imena dneva"". Pomeni nam pa tudi brez razloga.",calendar_remove,True

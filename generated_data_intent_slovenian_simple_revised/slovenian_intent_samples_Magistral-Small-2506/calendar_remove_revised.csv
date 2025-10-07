@@ -1,0 +1,132 @@
+text,label,passed_revision
+"Prosim, če bi ste lahko posodobili moj kolendar in odstranili dogodek z naslovom ""Obisk pri zubnem zdravcu"". Hvala za razumevanje.",calendar_remove,True
+"Ne moremo udeležiti se dogodka ""Vodič po mestu"", zato prosimo za histerično odpravitev iz kolendarja.",calendar_remove,True
+"Prosim, preverite in izbriste dogodek ""Konferenca o marketingu"", saj ga več ne želim imeti v mojem kolendarju.",calendar_remove,True
+"Uporaba kolendarja ni potrebna za dogodek ""Praznik"". Prosimo, ga umaknite.",calendar_remove,True
+"Obvestil sem se, da bo dogodek ""Kulinarna delavnica"" v petek ob 14:00. Prosimo, da ga odstranite iz skupinskega kolendarja.",calendar_remove,True
+"Prosim vas, da izbrišete dogodek z naslovom ""Nadobna sestanka"" iz mojega kolendarja. Hvalju.",calendar_remove,True
+"Imamo spremembo v razporedu in moramo odstaviti dogodek ""Poskusna implementacija"". Prosimo, potrdite brisanje.",calendar_remove,True
+"Ali je mogoče izbrati dogodek ""Kolegična rojstni dan"" iz mojega kolendarija? Prosimo, potrdite obdelavo.",calendar_remove,True
+"Prošnjava za brisanje dogodka iz kolendrija
+Prosim vas, da odstranite dogodek ""Naziv dogodka"" iz mojega digitalnega kolendrija. Hvala vam.",calendar_remove,True
+"Prosim vas, da izbrišete dogodek ""Srečanjem s klienti"" iz mojega kolendarja za torek, 15. maj ob 14:00 uri.",calendar_remove,True
+"Prosim vas, preverite in izbrisejo dogodek ""Naziv dogodka"" iz mojega kalendarija. Zaželen datum: [datum].",calendar_remove,True
+"Prosim vas, da izbrišete dogodek ""Srečanji z obečanim partnerjem"" iz mojega kolendarja. Hvala.",calendar_remove,True
+"Poželevam brisbe dogodka ""Rezervacija restavracije"" iz vaše organizacije kolendarja do konca tedna.",calendar_remove,True
+"Prosim vas, da izbrišete dogodek ""Nadobna srečanja"" iz mojega kolendarja za 25. oktober.",calendar_remove,True
+"Imamo problem s terminom, zato prosimo, da izbrišemo dogodek ""Osebni sestanek"" za danes popoldan.",calendar_remove,True
+"Obveščam vas, da moram odjaviti dogodek ""Tečaj angleščina"", ki je zaključen. Prosimo, posodobite mojo agenda.",calendar_remove,True
+"Dogodek ""Naziv dogodka"" v mojem kolendarju je neveljavna informacija. Prosimo, poskrbite za njegov brisanje.",calendar_remove,True
+"Zahtevam brisanje dogodka ""Rožičeva rojstnina"" iz mojega kolendarja. Hvala!",calendar_remove,True
+"Dogodek ""Obisk muzeja"" je bil prestavljen na drug datum. Prosimo, posodobite informacijo in ga izbriste iz našega kalendarja.",calendar_remove,True
+"Zahteva za odpravljanje dogodka
+
+Obvestimo vas, da želimo odstraniti dogodek ""Naziv dogodka"" iz naše organizacije. Prosimo potrditev.",calendar_remove,True
+"Obveščamo, da želimum izbrati dogodek ""Popravilo avta"" iz svojega kolendarija. Poskusimo organizirati časa bolje.",calendar_remove,True
+"Želim vam predlagati, da odstranite dogodek ""Obisk pri zanimcih"" iz mojego planilnika. Hvala za razumevanje.",calendar_remove,True
+"Obvestil sem se napotne in ne bodo prisotni na dogodku ""Timski zaseda"". Prosimo, odstranite ga iz kolendarja.",calendar_remove,True
+"Ali je mogoče izbrisati dogodek ""Konferenca""? Ne bo treba, hvala le.",calendar_remove,True
+"Obvestil sem se napotno, zato prosim, da odstranite dogodek ""Naloga X"". Hvala lepa!",calendar_remove,True
+"Zahteva: Odstranite dogodek ""Rok za oddajo"" iz sistema. Ne želim več, da se prikaže v mojem kolendarju.",calendar_remove,True
+"Želim odstraniti dogodek ""Poslovno srečanje z oddelkom"" iz mojega digitalnega kolendarja.",calendar_remove,True
+"Prošnjava za brisanje dogodka iz kolendarja
+
+Prosim vas, da biste odstrali dogodek ""Naziv dogodka"" iz mojega kolendarja. Hvalim se vnaprejšje.",calendar_remove,True
+"Pošiljanje zahteve za brisanje
+
+Posredujemo vaši prošnjo za brisanje dogodka ""Naziv dogodka"". Očekujemo odgovor do [datum].",calendar_remove,True
+"Če ni preveč problematično, prosim, da obrišete dogodek ""Planinska turistična pot"". Zadržimo ga za naslednjico.",calendar_remove,True
+(All texts are in Slovenian as requested.),calendar_remove,False
+"Prosim vas, da izbrišete dogodek ""Nadobna srečanje"" iz mojega kolendarja za 15. maj 2024.",calendar_remove,True
+"Prosim vas, da eliminirate dogodek ""Stari dogodek"", saj ni več aktiven.",calendar_remove,True
+"Ali je kakršna koli možnost, da odstranite dogodek iz mojego kalendaja? Imamo pravo na spreminjanje informacij, ki nas prikritijo.",calendar_remove,True
+"Obveščam vas, da želim umakniti dogodek z naslovom ""Dogodek X"" iz mojego kolendarja za [ure in datum].",calendar_remove,True
+"Izbrišite prosimo dogodek ""Obisk muzea"". Oops, sem ga zapiral napačno. Hvala lepa.",calendar_remove,True
+"Po preverjanju se dogodek ""Računski poročilo"" ni več potrebni. Prosimo za hitro odstranitev iz vašega kolendarja.",calendar_remove,True
+"Ali bi bilo mogoče izbrisati dogodek ""Vikend v Gorenjski""? Ne bo več potekal.",calendar_remove,True
+"Pridobivanje pristola za brisanje
+
+Da bi lahko izbrisali dogodek, prosimo pošiljanje avtentikacije. Hvaljujemo se za sodelovanje!",calendar_remove,True
+"Prosim za brzo odpravo dogodka ""Nadvornica v parku"", ki je zakasnil. Ne želim več, da se prikaže v mojem kolendarju.",calendar_remove,True
+"Upokojitev dogodka - Prošnja za ukinitvijo
+Po preudarnem razmisleku sem odločil(a), da umaknem udeležbo na dogodku ""Event Name"". Poskusim, da organizatorje prepričam o hisanji dogodka iz sistema.",calendar_remove,True
+"Brisanje dogodkov iz kolendrije - Formalna prošnjava
+V sklopu nadgrajevanja mojih nalog prosimo za bistveno popravek: izbris dogodka ""Događaj Y"", datuma 30. oktober 2024 (ure 19-22).",calendar_remove,True
+"Izbriši dogodek ""Kolegij angleščine"" iz mojega kolendarja, ker se ne bo oddajal.",calendar_remove,True
+"Imam dogodek ""Naziv dogodka"" v kolendarju, ki ni več aktualen. Ali mi lahko pomagate, da ga izbrisem?",calendar_remove,True
+"Prošnjava za odpravljanje dogodka iz kolendarja
+
+Če je mogoče, bi rad/la odstranil/a dogodek ""Ime dogodka"", ki poteka [datum]. Hvala za razumevanje.",calendar_remove,True
+"Prošnjava za brisanje dogodka iz kolendarja
+
+Prosim vam, da bi lahko izbrisali dogodek ""Naziv dogodka"" iz mojega kolendarja. Hvala le.",calendar_remove,True
+"Želim preveriti ali lahko brisate dogodek, ki sem ga naredil nazadnje v kolendarju. Hvala.",calendar_remove,True
+"Prosimo, da razumete, da moram odstraniti dogodek iz mojega kolendarja. Ali mi lahko pomagate z tem?",calendar_remove,True
+"Vprašanje o možnosti odstranitve dogodka
+
+Ali je še vedno aktivna prireditev ""Event Y""? Če ne, prosim, jo odstranite iz sistema. Hvala!",calendar_remove,True
+"Zahtevam brisanje dogodka ""Vaje v fitness centru"", ki se nahaja 15. marca. Zgledno hvaljujemo za hitro reakcijo.",calendar_remove,True
+"Prosim vas, da izbrisete dogodek ""Naziv dogodka"" iz mojega kolendarja za datume [dd. mm. leto] in [dd. mm. leto]. Hvalim se.",calendar_remove,True
+"Želim preveriti, ali je možno izbrisati dogodek ""Nastop na konferenci"", ki je zaključen. Prosimo, potrdite, če je to dovoljeno.",calendar_remove,True
+"Molim vas, da pošljeto potrditveno sporočilo po izbrisani dogodku ""Zasebna obisk"". Hvalju za pomoč.",calendar_remove,True
+"Obvestimo vas, da je dogodek ""Team building"" postal neveljavni in prosimo za njegovo odstranitev iz kalendarja.",calendar_remove,True
+"Odpoved na dogodek - Uklonite ga iz spiska
+Ne bom se lahko udeležil dogodka ""X Event"", ki ste ga planirali za 5. november. Obveščam vas, da želim, da ga odstranite iz online dokumentacije ali seznama.",calendar_remove,True
+"Prosim vas, da izbrisete dogodek ""Nadobni sestanek"" iz mojega kolendarja za 15. oktober.",calendar_remove,True
+"Ali bi bilo mogoče izbrati dogodek z naslovom ""Naziv dogodka"", ki je v mojem kolendarju, in ga odstraniti? Zahvaljujem se naprej za pomoč.",calendar_remove,True
+"Prosim, da odstranite dogodek ""Obisk pri roditeljih"", ki je zakasnilo za tri ure. Zahvaljujem se.",calendar_remove,True
+"Prosim vas, da izbrisete dogodek ""Naziv dogodka"" iz mojega kolendarja. Hvalju.",calendar_remove,True
+"Imamo problem s dogodkom ""Turenje po mestu"". Ali bi bilo mogoče ga prestaviti ali izbrisati?",calendar_remove,True
+"Obveščam vas, da želim odstraniti dogodek ""Zasedba sobane"" iz svojega digitalnega kolendarja. Prosimo za potrditev uspešne eliminacije.",calendar_remove,True
+"Zahteva za odpravljanje prireditve iz spominskega knižnice
+Obvestil sem se na dogodek ""Ime Dogodka"", ki bo potekal 12. decembra. Vendar pa ga sedaj ne morem obiskati in prošnjo za suočitev z brisanjem te prireditve iz vaše digitalne spominske knjige.",calendar_remove,True
+"Ali bi bilo mogoče izbrisati dogodek ""Srečanje s klientom"" iz mojega kolendarja? Napisan je na [datum] ob [ura]:[minute].",calendar_remove,True
+"Prosim vas, ali bi bilo mogoče izbrisati dogodek ""Srečanju s klienti"" iz mojega elektronskega kolendarja? Hvalim se vnaprej za vašo pomoč.",calendar_remove,True
+"Zanimivo me je ali lahko samostojo izbrisem dogodek ""Obisk muzea"" iz svojega mobilnega kolendarja?",calendar_remove,True
+"Prosimo za brisanje prireditve ""Rojstni dan"" iz sistema. Dogodek ni več aktiven.",calendar_remove,True
+"Prepišite zahtevo po odstranitvenju dogodka s kalendarja
+Potrdimo, da je dogodek ""Dogodek X"" sprva bil dodan v vaš sistem, vendar ga zadajamo za trajno ukloniti. Prosimo za potrditev izpolnitve.",calendar_remove,True
+"Zbranost ""Poslovna srečanost"" v kolendarju ni več veljava. Molim vas, da jo odstranite.",calendar_remove,True
+"Želim preveriti ali je mogoče izbrisati dogodek ""Nadomestno sestanko"" iz mojega digitalnega kalendarja. Ali lahko storite spremembo?",calendar_remove,True
+"Prosim vas, da izbrisete dogodek ""Nadobna sestanka"" iz mojega kolendarija. Hvalju.",calendar_remove,True
+"Prosim vas, da izbrišete dogodek z naslovom ""Srečanje s klienti"" iz mojega kolendarja za 15. oktober.",calendar_remove,True
+"Oficijalna prošnja za odpravljanje
+
+Spoštovani,
+zahtevamo uradno odpravljanje dogodka ""Naziv dogodka"" iz sistema. Hvala za razumevanje.",calendar_remove,True
+"Zahteva za brisanje dogodka: Dogodek ""Konferenca Y"" ni več potreben v mojem razporedu za [teden/mesec/leto].",calendar_remove,True
+"Prosim vas, da preverite in odstranite dogodek ""Sejanje s klientom"" iz mojega digitalnega kolendarija. Hvalju za pomoč.",calendar_remove,True
+Ali bi lahko izbrisali dogodek na dan 28. novembra? Vse podrobnosti sem že posodal.,calendar_remove,True
+"Zahteva po odstranitvi dogodka z datomom
+
+Potrebno je odstraniti dogodek ""Naziv"" s kalendarja za [ datum ]. Prosimo, potrdite izpeljavu.",calendar_remove,True
+"Ali bi bilo mogoče izbrisa ti dogodek ""Sporazum s partnerji""? Ne bo potekal, zato ga molim posodobi.",calendar_remove,True
+"Obvestite me, če je mogoče izbrisati dogodek, ki se imenuje ""Rožniček"". Zasluli ste se za pomoč!",calendar_remove,True
+"Obveščam, da dogodek ""Naziv dogodka"" ni več relevanten. Ali bo mogoče ga odstraniti iz sistema?",calendar_remove,True
+"Zahtevaam brisanje dogodka ""Sporni nastop"". Prosim, preverite in ga odstranite.",calendar_remove,True
+"Obvestilo o prekinitem dogodku
+
+Ker dogodek ""Ime"" ni več aktiven, prosi vaša storitev za njegovo avtomatsko eliminacijo iz kolendarja.",calendar_remove,True
+"Želim zbrati dogodek ""Obisk priateljev"" iz kolendarja, saj se ne bo več lahko udeležiti.",calendar_remove,True
+"Obveščam vas, da želim umakniti dogodek ""Poslovna sestanek s timom"". Prosimo, potrdite odstranitev.",calendar_remove,True
+"Prošnjava: Ali bi bilo možno izbrisati dogodek z naslovom ""Srečanje s klientom""? V Kolendarju ga ne bom več potreboval.",calendar_remove,True
+"Prošnjo posredujem: odstranite dogodek ""Nobena obveza"", saj ni več aktualen.",calendar_remove,True
+"Preverili smo plan in ugotovili, da dogodek ""Telefonsko pogajanje"" ni več potreben. Prosim vas, da ga odstranite iz sistema.",calendar_remove,True
+"Ali lahko izbrisete dogodek ""Rok za oddajo naloge""? Ne bo večinoma potrebno, hvalja.",calendar_remove,True
+"Prosim za brisanje prireditve iz kalendarja
+
+Obvestite me, če lahko odstrate dogodek ""Dogodek X"". Zahteva velja za [danes/datuma].",calendar_remove,True
+"Moj dogodek ""Ime"" bo brez posredovanja izbrisan iz kalendarja do konca meseca. Vseeno hvala za odgovor.",calendar_remove,True
+"Kratka obvestila o odjavitvi
+
+Dogodek ""Naziv dogodka"" je bil uspešno dodan. Ali želite ga še ena časa preveriti ali odjaviti?",calendar_remove,False
+"Dogodek ""Rojstnina sinovca"" je bil premaknjen na 20. oktobra. Prosimo, posodobite datum v mojem kolendarju ali ga izbrisite.",calendar_remove,True
+"Dogodek ""Rok za oddajo naloge"" ni več aktiven. Molimo vas, da ga posodobite ali izbristeje iz sistema.",calendar_remove,True
+"Prosimo, preverite in brišite dogodek ""Sporazum s klientom"", ki je zakasnelo vložen v kalendar.",calendar_remove,True
+"Zahtevam umaknitje dogodka ""Koncert v avli"". Prosimo, poskrtajte za hitro ukrepanje.",calendar_remove,True
+"Prosim vas, da izbrišete dogodek ""Naziv dogodka"" iz mojega kolendarja. Hvalju.",calendar_remove,True
+"Obveščam vas, da želimбриšati dogodek ""Rojstni dan Marka"" iz skupinskega kolendarja.",calendar_remove,True
+"Prošnjava: Želim izbrati dogodek ""Ime dogodka"", ki je naplaniran za [dan in datum], iz moje digitalne agende. Ali mi lahko pomagate?",calendar_remove,True
+"Prosim, ali bi lahko izbrisali dogodek ""Nadomestno srečanjanje"" iz mojega kolendarja? Hvalju.",calendar_remove,True
+"Potrebno je umakniti dogodek ""Sporočna obisk"" iz kolendarja. Prosimo za hitro akcijo.",calendar_remove,True
+"Prosim vas, da izbrišete dogodek ""Srečanjem z oddelkom"" iz mojega kolendarja za 23. oktober.",calendar_remove,True

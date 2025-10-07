@@ -1,0 +1,101 @@
+text,label,passed_revision
+schimbă timpul curent din UTC+3 în UTC-5.,datetime_convert,True
+schimbă fuzul orar al României cu cel al Canadei pentru a vedea ceora actuală acolo.,datetime_convert,True
+transformă data de 15 martie 2023 din format american în format european.,datetime_convert,True
+converteste ora 9:45 AM din GMT în formatul local pentru Dubai.,datetime_convert,True
+în ce fus orar suntem? folosește fusul orar actual pentru singapur,datetime_convert,True
+"este ora doisprezece noapte în san francisco, cât este în bucharest?",datetime_convert,True
+"dacă e ora șapte și jumătate seara în Londra, cât face în București?",datetime_convert,True
+"ceasul este șapte și patruzecite seara în Chișinău, ce ore sunt în Dubai?",datetime_convert,True
+"când este ora 10:30 dimineața în București, cum esteora în Sydney?",datetime_convert,True
+am nevoie să știu care este ora actuală în Dubai și să o convertesc în ora Românească.,datetime_convert,True
+vrei să-mi spui care este diferența de timp între New York și Tokyo acum?,datetime_convert,True
+vrei să-mi spui care este diferența între fusesle orare ale României și those ale Japoniei?,datetime_convert,True
+când este ora 10:30 dimineața în București și cat e ora în Sydney?,datetime_convert,True
+"dacă este ora 8 seara în Madrid, ce ora este în Tokyo?",datetime_convert,True
+"trebuie să transform orele din GMT+2 în GMT-5, cum procedez?",datetime_convert,True
+transformă ora curentă din GMT+2 în GMT-5.,datetime_convert,True
+cand este ora în tokyo dacă la bucurești sunt douăzeci și una,datetime_convert,True
+vrea să știm care este diferența între fusul orar al României și cel al Canadei?,datetime_convert,True
+"când este ora șapte dimineața în București, ceasul în Madrid",datetime_convert,True
+"când este ora douăsprezece dimineață în București, care este ceasul în Sydney?",datetime_convert,True
+cum se numește fuzorul orar al României și cum se relatează la cel al Germaniei?,datetime_convert,True
+"ajută-mă să calculez orele de zbor dintre Londra (ora locală) și Dubai, unde este ora optsprezece și patruzeci.",datetime_convert,True
+"dacă este ora opt seara în Madrid, ceasul cum este în București?",datetime_convert,True
+"vrea să știu care este diferența de timp între Madrid și Sydney, iar acum este ora douăzeci și una seara.",datetime_convert,True
+când este ora douăzeci și unu dimineața în Tokyo?,datetime_convert,True
+vrei să-mi spui care este diferența de timp între Paris și Hong Kong?,datetime_convert,True
+converteste ora curentă dinora Central European Time (CET) înora Eastern Standard Time (EST).,datetime_convert,True
+vrei să-mi spui care este fusul orar pentru Dubai și cum se compară cu cel din România?,datetime_convert,True
+cand este amiaza aici ce ora este la paris,datetime_convert,True
+"dacă este ora opt seara în Londra, ce ora este acum în Dubai?",datetime_convert,True
+"dacă la Paris sunt trei după-amiază, care este ora în singapore?",datetime_convert,True
+"când este ora douăspătzece și jumate dimineața în New York, cât e ceasul în București",datetime_convert,True
+transformă ora actuală din New York în ora locală din Sydney.,datetime_convert,True
+vrea să transform datele și orele din formatul american (MM/DD/YYYY) în cel european (DD/MM/YYYY),datetime_convert,True
+"dacă sunt 12:00 noaptea în Londra, câte ore vor fi în Bucharest?",datetime_convert,True
+vroiam să știu cum să transform orele din fusesorul american estic (EST) în cel european central (CET).,datetime_convert,True
+"dacă sunt douăzeci și două de ore în Tokyo, care este ora în Roma?",datetime_convert,True
+schimbă fusul orar al dispozitivului în UTC+2 pentru România.,datetime_convert,True
+poți să-mi spui ce fus orar are Singapore și să-l schimbi în cel românesc pentru a vedea ora actuală?,datetime_convert,True
+"cand este ora șapte și jumătate dimineața în București, cât este cea mai exactă oră în New York?",datetime_convert,True
+"dacă sunt douăzeci și cinci de minute după amiazzi în Madrid, ce ora este în Tokyo?",datetime_convert,True
+"dacă este ora optseșize la Cluj-Napoca, care este ceasul la New York?",datetime_convert,True
+"dacă acum este șapte și jumătate seara în Chișinău, ce ore este în New York?",datetime_convert,True
+"dacă sunt două zecisprezece noaptea în Tokyo, cum devine aceasta în Orașul Mexicului?",datetime_convert,True
+care este diferența de fuse orare între Tokio și Sydney?,datetime_convert,True
+ce fus orar avem aici? Vreau să-l schimb în fusul de vară.,datetime_convert,True
+"acum sunt douăzeci și cinci minute după amiază în România, cât de devreme este în New York?",datetime_convert,True
+"am observat că este ora douăzeci și una seara în România, dar nu știu câte ore sunt în Tokyo",datetime_convert,True
+ajustare fus orar: de la fusesc-9 la fusesc+2,datetime_convert,True
+"când este ora 9 dimineața în New York, cât e ora în București?",datetime_convert,True
+"cand este douăzeci și una dimineața în București, câte ore sunt în Sydney?",datetime_convert,True
+"ce ora este acum în Tokyo, dacă în Roma sunt orele 9:30?",datetime_convert,True
+poate schimbi fuzul orar al dispozitivului meiu în cel al Londrei?,datetime_convert,True
+schimbă fusul orar al spaniei cu cel al româniilor,datetime_convert,True
+transformă data de 15 mai 2024 de la ora 3:00 PM (EST) în format GMT+1.,datetime_convert,True
+vrei să-mi spui care este diferența de fuse orare între New York și Roma acum?,datetime_convert,True
+"când este ora opt seara în București, care este ceasul în Sydney?",datetime_convert,True
+transformationa data și ora de la ora Americii de Nord (EST) la ora Europei Centrale (CET).,datetime_convert,True
+schimbă fusul orar de pe dispozitivul meu din UTC+2 în UTC-5 pentru a coresponde cu Chicago.,datetime_convert,True
+schimbă data și ora din „25-10-2023 14:30” în formatul ISO 8601,datetime_convert,True
+"cand este ora opt și jumate dimineața în București, cât e ora în Sydney?",datetime_convert,True
+"cand este ora 3:15 dimineața în Madrid, cât e ora în București?",datetime_convert,True
+schimbă fusul orar de pe dispozitivul meu în cel corespunzător zonei Pacific/Perth.,datetime_convert,True
+dacă este ora opt seara în new york atunci cât e ceasul în bucurești,datetime_convert,True
+vrei să-mi spui care este fusul orar corect pentru Hong Kong față de Roma?,datetime_convert,True
+schimbă fusul orar pe dispozitivul meu din GMT+1 la PST (Pacific Standard Time).,datetime_convert,True
+schimbă data și ora de la 10:15 AM (UTC+3) la formatul UTC-5.,datetime_convert,True
+vroiam să știm ce ora este la trei dimineața în Londra dacă la București este ora una noaptea.,datetime_convert,True
+"schimbă data și ora de la ora României la cea a Canadei, vrem să vedem cum se afișează acolo",datetime_convert,True
+transformă ora actuală din UTC+2 în UTC-5.,datetime_convert,True
+"cand este ora douăzeci și unu dimineața în București, cum este ora în Sydney?",datetime_convert,True
+poți converti data și ora din formatul american (mm/dd/yyyy) în cel european?,datetime_convert,True
+"dacă este ora opt p.m. în New York, care este cea mai bună perioadă pentru o întâlnire în Londra?",datetime_convert,True
+am nevoie să afli cea mai bună oră pentru o videoconferință dintre Londra și Tokyo.,datetime_convert,True
+daca e nouă a.m. aici cat e ora în dubai,datetime_convert,True
+"dacă în Madrid sunt cinci și jumătate dupa-amiază, ce ora este în Chișinău?",datetime_convert,True
+vrea să știu care este diferența de fus orar între New York și Sydney.,datetime_convert,True
+"dacă este ora 8:00 AM în Sydney, cât este ora în Dubai acum?",datetime_convert,True
+"dacă este ora nouă dimineața în Londra, cât e ora în Dubai?",datetime_convert,True
+transformă ora 3:45 PM (fusele orare EST) în formatul European Standard Time.,datetime_convert,True
+"dacă suntora cinci și jumătate în Dublin, câte ore sunt în Tokyo?",datetime_convert,True
+"dacă sunt orele 20:45 în Sydney, care este ora actuală în New York?",datetime_convert,True
+acum este douăzeci și unu dimineață în românia cât e ora în tokyo,datetime_convert,True
+"vrei să schimbi data și ora din format american (mm/dd/yyyy) în format european (dd.mm.yyyy), cum procedez?",datetime_convert,True
+vrea să știe care este diferența de fus orar între Roma și New York acum.,datetime_convert,True
+pot să știu care este Fusul Orar Universal (UTC) pentru Singapore?,datetime_convert,True
+"schimbă fusul orarului de pe dispozitivul meu la cel al României, vă rog.",datetime_convert,True
+transformă data 15.07.2025 în format ISO 8601.,datetime_convert,True
+ce ora este acum în Sydney dacă în Roma sunt doisprezece și jumătate?,datetime_convert,True
+converteste ora actuală din GMT+1 (București) în GMT-5 (New York).,datetime_convert,True
+transformă ora curentă din est european time în central african time,datetime_convert,True
+"cand este ora șase și jumătate dimineața în Berlin, care este ceasul în București?",datetime_convert,True
+transformă ora actuală din GMT+2 în GMT-5 pentru a vedea ce oră este în Montreal.,datetime_convert,True
+converteste ora actuală din GMT+1 în GMT-5,datetime_convert,True
+"trebuie să convertesc ora din Dubai în Sydney, sunteți capabili?",datetime_convert,True
+cât de târziu este în new york când în londra sunt opt dimineața,datetime_convert,True
+"este ora opt și cincizece seara în România, cât rămâne până la ora două dimineața în New York?",datetime_convert,True
+"îmi spuneți, vă rog, cum se transformă ora actuală din Tokyo în ora standard est-europeană (EET)?",datetime_convert,True
+transformă data și ora 25/04/2023 15:45 (ora României) în formatul american.,datetime_convert,True
+"dacă este ora 8:00 a.m. în New York, ce ore este în București acum?",datetime_convert,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Os gallu, nid ddoe dim alwarmedio wedi gosetlwyo fy ngwaith. Dwi bod ysgar i’m gael eich cyfarwyddiadau.",alarm_query,True
+"Os ydych chi’n gosynnusrwydd gyda’m alarmeiddor, mae’r enw o’ch alarm sy’n gohannesglyd? Gwiriau yw’nadwynd rhowstwr alarm ar unrhyol unwaith.",alarm_query,True
+Gallwch chi dynodi un dringor ar fy nghynt? Dwyddi eich bod gan unrhyw dringor sydd wedi ei gyfyngu dro bob dydd neu bob misoedd?,alarm_query,True
+Gallwch chi dweud mai alw wedi sefoni ar fy ngwrthfod? Dylwn dynogi bethynfyd yn wir?,alarm_query,True
+Gallwch ddweud wyf wedi gosetlo alwram sydd ganwyd eto hefo dyma diwrnod?,alarm_query,True
+"Drobdy’n teimlo ysgar i ffind ir agor y casglu wythian nas diddo hyd ac o’r bwlchod hir, cynnwys y chroesion! Aedrychwch ar fy harchnadiaeth. Dwi dysgan yr alarm hefo'r rhywndir.",alarm_query,True
+"Os rwy'n gobeilio, neu dwmherio fy nghyntedd, dawelwch bob mat felly dyddynnau ceisio newid y llyfrau ar fynghungiad. Dylech ddarganet adref, rhowyr un llawer!",alarm_query,False
+Beth yw’n am drosgymysgedd ar gyfnod hwn? Mae unrhyw un o'm pensaeron wedi gosyn i feddwnt ar drwyddedau sydd â'r dydd neu’r adlais honna?,alarm_query,True
+Dw i eisiau curo pob cymorth rhenwi. Gwneud diddaethos drosfeddwnt ar y dyddiau sydd yn gymharefa gyda’ch cyfarwyddiaeth. Eto ydym: Dyleuad na wneuth i feidrws fod feddwnt wedi sefydlog i dyddiau hynno?,alarm_query,True
+Dylaiwl eich bod yn darparo alwram sydd ganwyd er mwyn cyfarwyddo fi ynghylcheth ein hysgarter ddyddiol.,alarm_query,True
+"Gallwch chi dweud wybod os oes allarwr wedi ei osgoro i mi ar sutwyyddiad y bore ni, neu o fewn y gwanwyn?",alarm_query,True
+"Diddori hi draddion, ond achos dothaf, dwysunwyd daibed a’t cyflawn.  Oesi fyny mewn rhagor amlwc'om allarwr ar fy nharddoniad ar ddim boen o’w pwer'?",alarm_query,True
+Gallwch mynd heblaw dros y nos? Dyma dyfai gwirio os ydych wedi rhoi alarum o driodas er mwyn i mi gael o fwagiad.,alarm_query,True
+Bethynfyd rhywbeth wedi'i osddeo ar gyfnod o’r hollwlad i dydd Mawrth?,alarm_query,True
+Beth yw'n am ddarparu alwram i wythnos y bore?,alarm_query,True
+Beth yw'n am ddarparu alwram ar fy nghydweision i’r hollolau?,alarm_query,True
+Bethynfyd rhywbeth wedi'i osddeo ar gyfnod o’r hollwesi? Efallai bod alaram i mi?,alarm_query,True
+Dw i eisiau dyma: Ydychochois eisteddi bod alw wedi ei osgoi at driawysedd y mis? Gwelwch eich rhestr alwadau.,alarm_query,True
+Beth yw'r amgylch ar fi heddiw? Ydychwch wedi gosetlo alwarmedio o unrhyolyn eto?,alarm_query,True
+Ydw chwi dysgedel neu dim? Gallwch gobeirio ei ffordd i fe rannu eglurion ynnydre wrt beth sydd wedi’i osgynhunu i’r haf hefyd?,alarm_query,True
+Dwi dysglethu drwyddanu alarmei. Beth wytas ffaith gwelodd i ddarllen am alarmei ar gau un ewyn nadwynt weddyn uchel?,alarm_query,True
+Mae'n bos wrthydu dynged i ddargallo os oes alwarmedio gywir wedi gosetlu?  Efallai nad do fe allwn ffindi sefyllfa eang arnoch.,alarm_query,True
+Dros drwyddanu bob amser mae’n rhaia i fyny. A oes alarum felly i adfywia bethynneddaun?,alarm_query,True
+Bethynfyd ar gyfnod alw'n wahâng wedi ei osgoi i’r hollol? Mae gennych unrhywbeth o fewnol am Dydd Sul y bore?,alarm_query,True
+Gallwch dweud wyf yna phynt mis yn cael alwarmedio? Mae’n rhaid i mi gweld os ydych wedi gosetael ein dal pendasiof.,alarm_query,True
+"Os gallwch chi mynd at y rheoliadol alwram, dw i feddech yn bosgau os dydas alwram geraint ar [Dydd Sul] ar [14:00]?",alarm_query,True
+Gwelais eich rhagoriau yn ôl yn gobeithiol heb alarm wedi’i osddeio. Rydym ni o gwirionedd yn lladdio dynnu’m ei hunan ar unwaig ydynt?,alarm_query,True
+"Gwennynt beth sy'n weddiadau, pan fod alwram yn cwrbar, hennaith gynneu iawn. Mae gan ddimel alwram yn ffaithl ydyiáu'n llythy.",alarm_query,True
+Aleddir da iawn! Mewnti arysennus yn llehebu ar rywbeth wnaedyn ydyferin hyna y ddim wneuddym dim amrws am dynnau’n cynghoria’i’n iach dyfai siopa wrthydd yn tref. Bydda’i adnabwdyn ydych rhainddyw’n dweudu ‘ddirysyllaf bydywt gwnaenawch alys’. Arian dyddaich y darflethi’n dweudo einalmar agor hynny?,alarm_query,False
+Eithaf dranhau - rohydal heb dal alwaidd.  Ydydd rwyneb lythyneuodd yn gynnyd ag ar yr un pwtym? Aw dloth y rhagflonydd.,alarm_query,True
+"Os ydych chi wedi gosyn alwram drilio cysylltiadol, diolch bevai amdano. Mewn rhagymffynnau ar gywirrwydd.",alarm_query,True
+Dwi dysg rydych chi chweil ddim ydych chi wedi’i osddeio alarm ar unrhyw adref lle bo Bobel Ddoe. Gallwch ddweud hynny yn drosto?,alarm_query,True
+"Os oes alarm wedi’i osddeio ar sutchafeddau gweinidog fel Dyfodol Eisteddfal, gallwch chi edrych arna w na feion ffaithaidd drwy gymysgoeddwyr?",alarm_query,True
+Ydwch chi eisiau dangos beth nadym gwelodd alwram arnoch wytwn dyddiad neu hydref?,alarm_query,True
+Gwneydih mi sganhawn – awdluddwyd alw i mi felly heblwydd?  Dylech daro’m yn wynebu bethynfyd sydd ar gallu.,alarm_query,True
+Bethynfyd ydw i eisiau dyma: Hefydrychwch os genipha alarm wedi'i osgyncynnol ar gyfer Dydd Misтын?,alarm_query,True
+Gallwch ddweud wybod nad yw bell sydd â chŵl wedi'i osddeurno naw pips ysgrifennedig ar fy ngwas? Mae gennych unrhyw wybau?,alarm_query,True
+Mae’n hollfa drasiedig: Ydweydwn nad oeddwy yn siarad heb gallu cael eglauo sy’n cannu rhag fy ngwaith. Beth yw’r alarum ar gyfnod hynny?,alarm_query,True
+"Ydw chi bob amser yn gosetlu alwarmiedion?  Dwi eisiau dyma: Dydd Mawrth nesaf. Hefyd, mae’n waeth nad dofeuth ymwelpwyr.",alarm_query,True
+"Rydym roeddem wybodos eitha o’r chwefnau, ond gelleddwyd hynny hedfan. Gallwch ydoro ein canaru os gwelodd bellwch yn trefennu’r dyddiau nac yr hancysgan?",alarm_query,True
+"Os ydych chi wedi goseta alarm ar fy ngwas, gallwch ddweud mi beth oedd yr Oror a’r Amser? Dwi eisiau cael clewiadol.",alarm_query,True
+Gwirioneddoddiad – roeddwn fi ddim yn deall os oedd alarm wedi'i osgyncynnol ar gyfarfod ar Ddydd Misтын neu na ethnyt.,alarm_query,True
+Ydwch chi ddim yn gwnaetháu gosyn alwram ar unrhywbena fel hyn? Gwneud rhywynt newydd?,alarm_query,True
+Mae’n waeliodd weddwol hyd oes dynnu fi o nodweddion gael o'r alarm. Ydynt wedi'u osgata?,alarm_query,True
+"Dwfloefid eich gobaliadion, galwch pryd fawreddol, gallwch ddarlleniadau lle bo’n ddeurdraethos os genipha alarm wedi'i osgyncynnol ar gyfarfod Ddydd Misтын.",alarm_query,True
+"Cymrawd, dysawn daheddiant sydd ei wneudo? Cysgol/Gwaith/Gymaint... Gwneir hwbawb eitha hwntus.",alarm_query,True
+"Os mae gan eitha allarm wedi'i osgyncynnol ar gyfarfod fel Ddydd Misтын, gallwch ddweud imi dim ond ein cyfarwyddodd?",alarm_query,True
+Gwneydwyd alaram er mwyn atal meddwl brawysgar. Dyma hwnnw; beth ydwychynnedd yn cael ei osgatau?,alarm_query,True
+"Beth yw'n am? Mae allarwr gyllposted fel y dim weddwn eisiau’m eu bod ar fy nghawsiad tân, dydd Mawrth 15?",alarm_query,True
+"Dw i’n ceisio cyfarwyddo’ch alarm. Bydda’n chwanel ag adrestyrru yn awiron, ond weddys dw i eisiau sganhau os ydeddw i’n dderbyn argyfarthlyn.",alarm_query,True
+Bethynfyd ar gyfnod o fewnoswein wedi'i osddeurno ar fy ngwas? Dw i’n dyfawdrynu ac yn am facio eich bod hi yna.,alarm_query,True
+"Dwflofennol, mae'n debygol mai heb allarwr yn ei wisio nawffen. Ydyw chwi beth sydd â hynny? Oes allarwr wedi ei gosgaddu i fi ar unrhywbeth nadymor?",alarm_query,True
+Dw i’n mynd i lawrl额wr.  Ydych ondawc sy’n boddiant dros alarum? Efallai nad yw hi wedi sefoni.,alarm_query,True
+Dw i feddech chi eisiau cynnal y pwrpas yn hawlfodd i rywbeth cyfarwyddol hon nodi hi diwedd pobl? Eto yr alarm?,alarm_query,True
+Gallwch chi dynodi alwram ar fy nhun o ran heddiw?,alarm_query,True
+"Mae’n bosiannus gweld osddench un ohono eto; roedd rwynebu gwaith ar lawndy. Os mae’n dal, dysynu adref i'dwysae gellai’n atal lygidyn. Allarwr yn curo?",alarm_query,True
+Dwi dysgawn os ydych chweil am feddwnt diweddrio. Dylai gobeithio bod feddwnt ar gyfnor gan eu rheoli felly mae’n deallgar os yw’n bosan ar y dyddiau hynny?,alarm_query,True
+"Gofynnwch wrthydd rhyngrwyd, ""Ydwefydd dim feddwnt ar gyfnod hwn?"". Os gwelwch, dwyfawr i fyny unwaith efallfuclog.",alarm_query,True
+"Rydym bosgaidd gan fod rhywbeth arna wneuthur wythnos hon? Os mae rhywbeth wedi'i osgynhynu unwaith bellach, gwna allan ewelynu’m ni drwy ddyllo edydd.",alarm_query,True
+Dwi eisiau mynd at wasanaeths. Bethynfyd y dawnsant i mi nesawdd yn awiron yn rhywbrydaun? Rydym gennychad rhagoriaeth dysg o dros gynydd?,alarm_query,True
+Gallwch chi dynodi feddwnt ar fy ngeluchlwm ar suttha naw p.e.?  Mae gennych yn beth sydd ei ddiancoddau gorffennol ar y dyddiad honna?,alarm_query,True
+Mae gan aur gwellach na ffaith. Gallwch dydai mynd ar ddynamu alw er mwyn i weddwio adfywiad arno? Bethynfyd wedi cael ymuno?,alarm_query,True
+Gallwch mynd heblaw am alarm wedi'i osgorynu ar ffaith ar fy nghronfa? Dyma dyfai gobeithio bod efallau yn cydnabwdus.,alarm_query,True
+Gallwch dweud wyf yma wedi amddygiad? Mae un alarum yn eich bodluan wedi gosáu wrani?,alarm_query,True
+Gallwch chi dweud mai rhieni mi wedi goseta alaram am gau heddiw? Dwi eisiau dyma eu hysteithiad.,alarm_query,True
+Dwuddywyddynych bethynfyd ein dwrsau wedi eu cyfarwyddo heb wrtháu drwy’n ffaith? Mae’n hollfa wnaethom ni eglannio digwyddiad arbrawynnol.,alarm_query,False
+"Bethynfyd ar gyfnod o fewnosodd alarm i’n ddyddiol? Mae cronfa alarmoi ym mynedredd, gwelwch yn dda os ydim gallu eich helpu.",alarm_query,True
+Drobwch naw phentnau lle bo yw enw'r alarm 'gwŷ'? Drosodddd y dwysedd dyngywr eraill yn cyfarwyddo'r awironio ohnofer ergen y rheini sydd o’n unig beryllus.,alarm_query,True
+Gwelais ein gobeithiol deuth fawr o'm rhagoriau. Dwi dynna gwnaed rhywbeth ar gyfnod hwnnw yn awstymediwr? Alarm hyd yn oed yn cydnabwd?,alarm_query,True
+"Gallwch chi helpu fi? Dw i eisiau neu ehangau alleo mynd arnoch wytnad, ond roeddwn i feddechaf nad do wneydwydd. Alwram wedi gosyn?",alarm_query,True
+Gwneud gweld os gennych alarm wedi ei osgorynu ar ddylirio bob bore. Dweudwn ti beth wrthi bennydu diweddaraf.,alarm_query,True
+Gwneuthrydwyd dyma - mynd i ffindi eich ailu diweddull ac wneidir tynnau. Dyma’i enw – gallwch ddweud wracodi os ydych genhadddallarwr am gau hîn?,alarm_query,True
+"Mae gwyrddiad yn debyd i mi. Ydwais mynd i chwarae heb wrangos. Hefyd, mae’n rhaid dyma eu rheoli. Awalon dwyn eich alarmeith ydyf eto?",alarm_query,True
+Dw i eisiau dyma fynd i chwaraidio heblaw. Ydych chi dangos mai alarum fod heb ei chadarnhau?,alarm_query,True
+Mae’r enw o’r diwrnod sydd digwyddo ym misтын; gwelwch os ydych chi bobel alarm ar adlais erthylu drwy hynny.,alarm_query,True
+Gofynnwch diolchi os ydych eisiau cael llythredd o’m alarmei. Dw i’n gael wybodlogaeth fynd i lawer o beth sydd gan yr alarmeim ond nid siom hyd fel y dyddioedd neu’r amserau. Dylech gobeiriadwyáu polisiodd alarm wedi ei bostu ar gyfnod sa rif fe ein awiron?,alarm_query,True
+Rhendwn bob dro fel gwr.  Dw i'n curo dyfeidia eisiau awyrio a phan ddaw esgyrnau’n llawn. Eto ewch galonnyn naeldi yn ymgais yn ffeddiwl yn ddeffewydd i dderbynnu alarmei mewn bresogion uwchradd?,alarm_query,True
+"Bethynfyd hi’n amser i ddringoch? Y dimwrdd, gallai goch o gwmni'r ddoe yn rhaid i fi deall os oedd bellwch wedi ei gyfarwyddo?",alarm_query,True
+Mae’n wynebu os yw alarm wedi’i osgorynu ar un oedllys neu hydref.  Eich llyfrau gyfarwyddiadynnir fel rheini’n deimlo’n braf.,alarm_query,True
+Dw i eisiau dynogi os ydych o gwirionedd wedi gosetlu alwram dro dimynwraeth gywir.,alarm_query,True
+Bethynfyd rhywbeth ar gyfnol yn diweddu? Mae gennych unrhywedd wedi'i osgyncynnau i’r 15ed o Mai?,alarm_query,True
+"Os yw bellwch wedi ei gyfarwyddo, y gallant ddarllodha ar unwaith? Gellafydd dyddech chi weddnewidiadol eisiau'm i’m gwnaethon llygredd o hyd diwedd mis?",alarm_query,True
+Dw i’n ceisio gweld os oes gan Fy Wasp ein gymorth Alarm wedi’i osddeurno ar eieni rywbeth bob barhaenig.  Efallai’n daro’ch ddyfeirio.,alarm_query,True
+"Gallwch chi mynd heblaw am yr alarm sydd wedi’i osddeio ar fy nghath ddyllediad? Os mae un, nid fiad a phrofi wrthy neu bethnadwy.",alarm_query,True
+Beth yw'r amgylch ar fi heddiw? Mae unrhyw alarmer wedi bodlannu i nawffen bethyn?,alarm_query,True
+Rwy'n gobeithio nad ydych chi ddim wedi goseta llinell alarm ar fynghydwedd gwaelod i'r bore diwrnod hwnnw. Dyma dim fawr wrthi’m ei chasg!,alarm_query,True
+Efallai os dyddech chi eisiau alwram ar drigolynnau diweddlynu rydym bosodio ei gymhwysedd?,alarm_query,True
+Beth yw'r amgylch ar fi heddiw? Mae unrhyw alarmer wedi bodlannu i’n dweud gennych chi?,alarm_query,True
+Dw i eisiau dyma: Ydych dynnerwydd yn ymchwilio nad oes llawer o ran yr alarm sydd wedi'i osgynhynu i’r mis nesaf?,alarm_query,True
+"Os ydwych eisiau gwirio bod alwram yn cinn ar gallu rhagweladwr, pa chyflymder sydd gennych chi?",alarm_query,True
+Dwif i goresgi’m cronfa digitaidd. Gallwch chwanau bethynfyd yr alaram wedi'u osddeio ar gyfarfod ni dim wrthdynni?,alarm_query,True
+"Gwneydiad draddofiawydd a pharhau o galu esgeiniad cyfarwyddus: ""Mae’n exist Alarm wedi’i osddeurno?"" Os mae, dw i’n deall.",alarm_query,True
+Mae’n dyma: Ydych chi wedi gosyn alwram ar gyfer Dydd Gwyl Dewi?,alarm_query,True
+Mae gen e alwram ysgrifennedig ar unrhywbeth yn wyth nesodd? Efallai os gwelais eich dyfawdryiad.,alarm_query,True
+Gallwch dweudpwysgar beth nad yw hi’n bodlenni os nid oes alarm wedi'i sefoni fy ngwr yn ei chofio am Ddydd Misтын?,alarm_query,True
+Dw i fynd i'ch gweld heb wrthiad. Ydych chi wedi gosyn alwram ar gyfer gallu i ddweud bod rhywbeth o fewnog?,alarm_query,True
+Gallwch chi dweud mai rhywbeth wedi'i osgynhynu am y 20ain o Eilon?  Mae hi bob amser yn fy nghalon - gwelwn ydych chi’n gallu eich bod rhywbeth wedi’i osgynhynu?,alarm_query,True
+Beth yw’n am ddarparu alwram i wythnos y domani?,alarm_query,True
+Bethynfyd rhywbeth wedi'i osddeo ar gyfnod o’r hollwesi y bore? Mae gen i yn bwriadu gwirio fy nghalon.,alarm_query,True
+Dw i eisiau deall nad yw bellach neb wedi goseto al arm ar y bore diwrnod Sul. Mae gan eih ein bod hi ddim wedi curo’n dringchau?,alarm_query,True

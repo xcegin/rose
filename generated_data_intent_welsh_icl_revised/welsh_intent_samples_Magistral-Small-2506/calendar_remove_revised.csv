@@ -1,0 +1,101 @@
+text,label,passed_revision
+gwaredu’r apwyntiad meddygol am wythnos nesa,calendar_remove,True
+dileu'r cymysgedd daearyddol,calendar_remove,True
+"os gwelwch yn dda, ceisiwch dileu’r digwyddiad calendr arall",calendar_remove,True
+dileu y sioplio o'r mis nesa,calendar_remove,True
+dileu popeth ar fy Nghalendr ar benwyn,calendar_remove,True
+dileu'r digwyddiad caledr yfory,calendar_remove,True
+dileu'r cyfweliad llywio ar ddydd Iau'r wythnos nesa,calendar_remove,True
+dileu'r gŵyl ffrindiau o fy nghalendr,calendar_remove,True
+dileu'r gwasanaeth llythrennol,calendar_remove,False
+"os gwelwch yn dda, clirio pawb o’r calender ar ôl hyn",calendar_remove,True
+dileu'r trafodaeth ar gyfer dydd Mawrth,calendar_remove,True
+dileu bob digwyddiad ar ddydd Sadwrn,calendar_remove,True
+dileu'r gynhadledd ar fyd-eang o fy nghalendr,calendar_remove,True
+dileu popeth sydd wedi cael ei amsgrydio,calendar_remove,True
+dileu'r digwyddiad noson y cymysgedd ar fy nghalendr,calendar_remove,True
+dileu'r cwrs gymnastig am hiraeth ar ol y penwythnos,calendar_remove,True
+clirio popeth o fy nghalendr er mwyn newid,calendar_remove,True
+dileu'r party anneddiad ar dachwedd y 20fed,calendar_remove,True
+dileu cynig olrhain ar mynediad i gymdeithas,calendar_remove,True
+clirio'r holl ddigwyddiadau ar fy nhymor calendr presennol,calendar_remove,True
+caniatau dileu apwyntiad llawfeddyg am ddiwrnod Sul,calendar_remove,True
+dileu’r apwyntiad meddygol ar y mis nesa,calendar_remove,True
+canslo'r gwers Gymraeg ar Dydd Mercher,calendar_remove,False
+dileu'r cymuned gymysgu ar Fawrth y 15fed,calendar_remove,True
+dileu'r hynt rhaglenni technegol,calendar_remove,True
+dileu'r gymdeithas ar ddydd sadwrn,calendar_remove,True
+dileu penblwydd Mair ar ei chalendar personol,calendar_remove,True
+dileu'r dathliad pennyndod yn y calendr,calendar_remove,True
+dileu’r digwyddiad o fy nghalendr,calendar_remove,True
+dileu'r cymryd paned ar ddydd Iau,calendar_remove,True
+dileu'r gwasanaeth llythrennau caled,calendar_remove,True
+dileu bob digwyddiad yn y mis hyn,calendar_remove,True
+clirio pob event ganlynol o'r calender,calendar_remove,True
+dileu'r cyfarfod agos at ac am 4pm ar hyn o bryd,calendar_remove,True
+dileu party penblwydd ar Fedi 12fed,calendar_remove,True
+dileu'r apwyntiad meddygol dros y penwythnos,calendar_remove,True
+dileu dyddiad priodas ym mis Mawrth,calendar_remove,True
+dileu'r digwyddiad o'th calendr,calendar_remove,True
+dileu'r cymuned-gyngherbyn ar y diwrnod hwnnw,calendar_remove,True
+dileu'r apwyntiad meddygol am 3 PM yfory,calendar_remove,True
+dileu'r llythyr i'w hanfon ar dydd Sul,calendar_remove,False
+dileu partied dros ben ar mis Mehefin,calendar_remove,True
+dylech dileu'r cyfarfod hiraethus ar fyd agor,calendar_remove,True
+caniatawch i mi ddileu y rhaglen teledu ar nos Wener,calendar_remove,True
+dileu'r apwyntiad meddygol ar gyfer dydd Iau diweddar,calendar_remove,True
+dileu’r digwyddiad diweddar o’r calender,calendar_remove,True
+dileu apwyntiad meddygol ar gyfer y diwrnod hwnnw,calendar_remove,True
+dileu'r digwyddiad diweddar o fy nhyngoddyn,calendar_remove,True
+dileu popeth sydd wedi cael ei osod ar gyfer y penwyn,calendar_remove,True
+dileu pob digwyddiad ar ddydd Iau hwn,calendar_remove,True
+dileu popeth wedi ei amserlennu ar ddydd Sul,calendar_remove,True
+dileu'r digwyddiad diweddar o fy nghalendr,calendar_remove,True
+dileu cwrs gweithredu ar ôl pryd ar y dydd Llawer,calendar_remove,True
+dileu'r twymyn i'r ddrys,calendar_remove,True
+dileu'r apwyntiad meddygol ar gyfer mis Tachwedd,calendar_remove,True
+dileu'r cyfarfod ar ôl prynhawn ar gyfer Dydd Mawrth,calendar_remove,True
+dileu y cyfarfod teulu ar ddydd Sadwrn nesaf,calendar_remove,True
+dileu'r party genedlaethol ar Fedi 1af,calendar_remove,True
+dileu pob digwyddiad am y penwythnos oherwydd maen nhw'n rhy niferus,calendar_remove,True
+gwahardd eich gwasanaeth diogelwch yn union 2 p.m.,calendar_remove,False
+dileu'r cyfnod paratoad llawn,calendar_remove,True
+tynnu'r cyfarfod llywodraethol ar Ddydd Iau,calendar_remove,True
+tynnu'n ôl rhaglen ddiddorol am 10:30 pm,calendar_remove,True
+dileu'r hytrach y cyngerdd ar ddydd Iau,calendar_remove,True
+dileu apwyntiad meddygol am ddydd Iau,calendar_remove,True
+dileu'r cyfnod difrifol o fewnfud ar fy nheulu,calendar_remove,True
+dileu hiraethlon penblwydd ar y 15fed Mehefin,calendar_remove,True
+gwaredu popeth allan o’r calender,calendar_remove,True
+dileu'r teithiau a'm harbennaf yn flynyddol,calendar_remove,True
+dileu'r digwyddiad diweddar allan o fy Nghalendr,calendar_remove,True
+clirio’r holl ddigwyddiadau i’r ddiwedd o’r flaen,calendar_remove,True
+clirio'r haplen rhagorol yn y calendar presennol,calendar_remove,True
+dileu apwyntiad meddygol ar gyfer y mis nesaf,calendar_remove,True
+dileu'r digwyddiad calendr nesaf,calendar_remove,True
+dileu'r cyfarfod pnawn a fynnych chi ei gadw heddiw,calendar_remove,True
+dileu'r digwyddiad am y mis diwethaf,calendar_remove,True
+dileu'r apwyntiad meddygol a osodwyd ar y mis nesa,calendar_remove,True
+dileu'r digwyddiad yfed coffee gyda chi ar fawrth y pumed,calendar_remove,True
+clirio pob digwyddiad wedi'i amsgrifio ar fy nghalendr,calendar_remove,True
+dileu'r amrywiadau trefn,calendar_remove,True
+dileu'r daith i gymru ar mis medi,calendar_remove,True
+dileu'r cyfarfod llywodraethol a'i newid i ddydd Mercher,calendar_remove,True
+dileu'r daith i Gaerdydd ar Ddiwrnod Gŵyl Dewi,calendar_remove,True
+dileu'r system ffroen frith,calendar_remove,True
+dileu cynlluniau i fynychu concert y mis nesa,calendar_remove,True
+dileu'r gweryl ar ddydd Iau' ngesaff,calendar_remove,True
+dileu’r cyfarfod a’s hannerllywyd yn anghyffredin,calendar_remove,True
+dileu apwyntiad meddygol yn y flwyddyn newydd,calendar_remove,True
+dileu’r cynadledda ac amnewid ei hamserlenni i Ddydd Iau,calendar_remove,True
+clirio'r holl weithgareddau am y penwyn y mis hwnnw,calendar_remove,True
+dileu’r cyfweliad llawn am 3pm ar Dydd Mawrth,calendar_remove,True
+tynnu diwydiant o’r calender,calendar_remove,True
+clirio'r holl ddigwyddiadau ar gyfer Mis Tachwedd,calendar_remove,True
+dileu cyfnod preswyl y cymuned,calendar_remove,True
+dileu popeth sydd ar fy Nghalendr i'w diweddaru,calendar_remove,True
+"os gwelwch yn dda, cliriwch y calendr ac mae hynny'n cynnwys dileu'r holl ddigwyddiadau presennol",calendar_remove,True
+dileu'r cyllid a rhoddwyd i'r gweithgaredd,calendar_remove,True
+dileu pen-blwydd i'w teulu ar y mis nesa,calendar_remove,True
+clirio'r holl digwyddiadau yn y mis nesa,calendar_remove,True
+gwared ag apwyntiad meddygol ar gyfer y mis nesa,calendar_remove,True

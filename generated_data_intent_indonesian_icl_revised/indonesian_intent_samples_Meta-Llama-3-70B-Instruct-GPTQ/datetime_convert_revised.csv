@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ubah zona waktu dari waktu asia/jakarta ke waktu america/new york,datetime_convert,True
+Jam berapa sekarang di Surabaya jika sekarang jam delapan pagi di Jakarta?,datetime_convert,True
+Ubah zona waktu ke GMT+7 untuk mengetahui jam berapa sekarang di Bangkok!,datetime_convert,True
+ubah zona waktu ke kuala lumpur untuk mengetahui jam berapa sekarang,datetime_convert,True
+tolong ubah zona waktu dari indonesia bagian barat ke indonesia bagian timur,datetime_convert,True
+Di zona waktu apa kita berada? Tolong ubah ke zona waktu Bali.,datetime_convert,True
+"Sekarang jam delapan malam di malaysia, jam berapa di solo?",datetime_convert,True
+Jika saat ini jam dua belas siang di Bali jam berapa di london,datetime_convert,True
+berapa jam sekarang di singapura jika jam dua belas siang disini,datetime_convert,True
+Ubah zona waktu dari indonesia barat ke indonesia timur.,datetime_convert,True
+"Jika saat ini jam tujuh pagi di Bali, jam berapa di Pontianak?",datetime_convert,True
+jam berapa sekarang di thailand jika jam satu siang di singapore,datetime_convert,True
+"Jika sekarang jam satu siang di yogyakarta, jam berapa di amsterdam?",datetime_convert,True
+tolong konversikan waktu dari utc minus delapan ke wib,datetime_convert,True
+Jam berapa sekarang di Amerika Serikat kalau saat ini jam satu siang di Jakarta?,datetime_convert,True
+Ubah waktu saat ini dari GMT+7 ke GMT-5.,datetime_convert,True
+Ubah zona waktu dari WIB ke WIT,datetime_convert,True
+apakah jam setengah satu siang di new york sama dengan jam berapa di indonesia,datetime_convert,True
+Ubah zona waktu dari WIB ke WIT untuk mengetahui jam berapa di Bali?,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke waktu singapore!,datetime_convert,True
+konversikan waktu dari utc+7 ke utc-5,datetime_convert,True
+Jam berapa sekarang di Semarang jika sekarang jam dua siang di Jakarta?,datetime_convert,True
+Jam berapa sekarang di palembang jika saat ini jam delapan malam di yogyakarta?,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke waktu lokal,datetime_convert,True
+Jam berapa sekarang di bekasi jika jam sembilan malam di singapore,datetime_convert,True
+Ubah zona waktu dari WIB ke WITA untuk mengetahui jam berapa di Makassar.,datetime_convert,True
+"Jika saat ini jam delapan malam di Makassar, jam berapa di Papua?",datetime_convert,True
+Jam berapa sekarang di Bali jika saat ini jam delapan malam di Medan?,datetime_convert,True
+kita berada di zona waktu mana sehingga dapat mengkonversikannya ke zona waktu lokal,datetime_convert,True
+Ubah waktu saat ini dari GMT+1 ke WIB!,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke lokasi Yogyakarta,datetime_convert,True
+berapa jam sekarang di bandung jika sekarang jam tujuh pagi di malaysia,datetime_convert,True
+Jika saat ini jam sembilan malam di kuala lumpur jam berapa di bali,datetime_convert,True
+Konversikan waktu dari zona CST ke zona WITA!,datetime_convert,True
+Ubah waktu dari GMT+7 ke CST untuk mengetahui jam berapa sekarang di texas,datetime_convert,True
+Ubah waktu saat ini dari GMT+7 ke GMT-5 untuk mengetahui jam berapa di New York.,datetime_convert,True
+Ubah tanggal dan waktu dari utc+7 ke utc-5.,datetime_convert,True
+jam berapa sekarang di amsterdam jika jam tujuh malam disini,datetime_convert,True
+Ubah zona waktu dari WIB ke EST!,datetime_convert,True
+"Jika saat ini jam tiga siang di Bandung, jam berapa di Yogyakarta?",datetime_convert,True
+berapa jam sekarang di jawa tengah jika sekarang jam dua siang di sini,datetime_convert,True
+"Jika saat ini jam dua belas siang di Medan, jam berapa di Singapura?",datetime_convert,True
+Saat ini jam satu siang di amsterdam jam berapa di indonesia?,datetime_convert,True
+berapa jam sekarang di malaysia jika jam delapan malam di singapore,datetime_convert,True
+berapa jam sekarang di bekasi jika jam satu siang di paris,datetime_convert,True
+"Di zona waktu mana kita berada, tolong ubah ke waktu Surabaya?",datetime_convert,True
+Jam berapa sekarang di Bali kalau sekarang jam delapan malam di Singapura?,datetime_convert,True
+Ubah zona waktu dari WIB ke WITA.,datetime_convert,True
+kapan waktu sholat dzuhur di kairo jika saat ini jam dua belas siang di paris,datetime_convert,True
+"Kalo saat ini jam setengah satu siang di Medan, jam berapa di Yogyakarta?",datetime_convert,True
+Tolong konversikan waktu dari zona GMT+1 ke zona WIB!,datetime_convert,True
+"Jika saat ini jam satu siang di Medan, jam berapa di Makassar?",datetime_convert,True
+"Jika sekarang jam delapan malam di Singapura, jam berapa di Indonesia?",datetime_convert,True
+Bisakah Anda katakan kepada saya jam berapa pukul sembilan malam di Singapura?,datetime_convert,True
+Ubah zona waktu dari Amerika Serikat ke Indonesia bagian barat!,datetime_convert,True
+kita berada di zona waktu mana untuk mengkonversinya ke zona waktu lokal,datetime_convert,True
+konversikan jam dua belas siang dari utc minus lima ke waktu lokal di semarang,datetime_convert,True
+Jika saat ini jam sembilan pagi di malaysia jam berapa di thailand?,datetime_convert,True
+Jam berapa sekarang di Singapura jika sekarang jam delapan malam di Jakarta?,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke zona waktu Yogyakarta.,datetime_convert,True
+Di zona waktu apa kita berada? Tolong ubah ke lokasi Yogyakarta!,datetime_convert,True
+ubah waktu dari utc+1 ke utc-5,datetime_convert,True
+Berapa jam sekarang di kuala lumpur jika sekarang jam delapan malam di singapore,datetime_convert,True
+Ubah zona waktu dari WIB ke WIT!,datetime_convert,True
+konversikan waktu greenwich mean time ke waktu indonesia timur,datetime_convert,True
+tolong ubah zona waktu dari wib ke utc,datetime_convert,True
+Jam berapa sekarang di Bali jika saat ini jam delapan pagi di Medan?,datetime_convert,True
+Tolong ubah waktu dari timezone asia/jakarta ke timezone america/new_york,datetime_convert,True
+ubah zona waktu dari cst ke pst,datetime_convert,True
+Saat ini jam dua belas siang di malaysia jam berapa di indonesia,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke lokasi Solo.,datetime_convert,True
+Jam berapa sekarang di palembang jika jam delapan pagi di Jakarta,datetime_convert,True
+berapa jam sekarang di jepun jika jam delapan malam di korea selatan,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke waktu singapore.,datetime_convert,True
+"Jika sekarang jam satu siang di Medan, berapa jam sekarang di Makassar?",datetime_convert,True
+Ubah waktu saat ini dari cst ke pst,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke lokasi Palembang!,datetime_convert,True
+apakah bisa dikonversi jam satu siang di thailand menjadi waktu lokal saya?,datetime_convert,True
+Jam berapa sekarang di Bali jika sekarang jam delapan pagi di Surabaya?,datetime_convert,True
+Ubah zona waktu dari Tokyo ke Jakarta!,datetime_convert,True
+konversikan waktu dari bst ke cet,datetime_convert,True
+tolong konversikan waktu indonesia barat ke waktu malaysia,datetime_convert,True
+berapa jam sekarang di yogyakarta jika jam sembilan pagi di london,datetime_convert,True
+ubah zona waktu dari cst ke pst untuk mengetahui jam berapa sekarang di los angeles,datetime_convert,True
+Ubah zona waktu dari wib ke utc!,datetime_convert,True
+ubah zona waktu dari new york ke jakarta,datetime_convert,True
+tolong konversikan waktu dari timezone new york ke timezone los angeles,datetime_convert,True
+mengubah waktu dari cst ke pst untuk mengetahui jam berapa sekarang di amerika serikat,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke lokasi solo,datetime_convert,True
+Tolong ubah waktu saat ini dari UTC+1 ke UTC+7,datetime_convert,True
+ubah zona waktu dari malaysia ke indonesia,datetime_convert,True
+Ubah waktu saat ini dari GMT+8 ke WITA.,datetime_convert,True
+apakah bisa dikonversi jam satu siang di new york menjadi waktu lokal di bandung,datetime_convert,True
+Di zona waktu mana kita berada Tolong ubah ke waktu singapore,datetime_convert,True
+Ubah zona waktu dari utc minus delapan ke wib,datetime_convert,True
+berapa jam perbedaan antara timezone jakarta dan london saat ini,datetime_convert,True
+Ubah zona waktu dari UTC+1 ke WIB.,datetime_convert,True
+"Jika saat ini jam satu siang di Medan, jam berapa di London?",datetime_convert,True
+kalau sekarang jam sembilan malam di thailand maka jam berapa sekarang di indonesia,datetime_convert,True
+Jam berapa sekarang di Makassar jika saat ini jam delapan malam di Surabaya?,datetime_convert,True

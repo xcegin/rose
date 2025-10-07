@@ -1,0 +1,101 @@
+text,label,passed_revision
+Zeige mir bitte alle meinen Wecker-Einträge.,alarm_query,True
+"Überprüfe bitte, ob der Wecker um 7 Uhr morgens für mich steht.",alarm_query,True
+Welchen Alarm soll ich auf morgen früh stellen?,alarm_query,True
+Sind alle meine Wecker heute Morgen aktiviert?,alarm_query,True
+Welcher Alarm ist um 7:30 Uhr eingestellt?,alarm_query,True
+"Stelle einen neuen Wecker um 7 Uhr ein, bitte.",alarm_query,False
+"Erinner mich daran, um welche Uhrzeit mein Wecker gestellt wurde.",alarm_query,True
+Zeige mir bitte alle meine aktuell aktivierten Alarme.,alarm_query,True
+Ist heute Abend noch etwas im Alarmplan eingeplant?,alarm_query,True
+Ich möchte einen neuen Alarm einstellen – wann ist der letzte Alarm denn aufgestellt?,alarm_query,False
+Welche Alarme sind heute Morgen aktiv?,alarm_query,True
+Zeige mir bitte alle meinen aktiven Alarme.,alarm_query,True
+Zeige mir bitte alle meinen aktuellen Weckalarme.,alarm_query,True
+Kannst du bitte alle meinen aktuellen Alarme anzeigen?,alarm_query,True
+Hast du einen Wecker auf sechs Uhr morgig programmiert?,alarm_query,True
+Ist der Wecker für das Wochenende eingerichtet?,alarm_query,True
+Welche Weckeinstellungen habe ich für diesen Freitag?,alarm_query,True
+Zeige mir bitte alle meinen Weckalarme.,alarm_query,True
+"Kannst du mir sagen, welche Wecke ich heute Abend stehen lasse?",alarm_query,True
+Ist heute Abend noch ein altester Alarm aktiv?,alarm_query,True
+Stelle einen neuen Wecker für 7 Uhr ein.,alarm_query,False
+Ist der Wecker um 8:00 Uhr morgens aktiviert?,alarm_query,True
+Ist der Alarm um 7 Uhr morgens aktiv?,alarm_query,True
+Setze einen neuen Wecker für das Wochenende auf 8 Uhr.,alarm_query,False
+"Kannst du mir sagen, ob der Wecker um 8 Uhr morgens bereits eingerichtet ist?",alarm_query,True
+Ist mein Wecker auf heute Abend programmiert?,alarm_query,True
+Habe ich überhaupt einen Wecker auf meinem Handy?,alarm_query,True
+Sind alle meine Alarme für heute aktiviert?,alarm_query,True
+Ist der Wecker um 8:00 Uhr aktiviert?,alarm_query,True
+Ich möchte einen neuen Alarm einstellen – wie viel Zeit soll er sein?,alarm_query,False
+Ich möchte einen neuen Alarm einstellen – wann ist der letzte?,alarm_query,False
+Habe ich überhaupt einen Wecker auf das Wochenende programmiert?,alarm_query,True
+"Stelle einen neuen Wecker für 7 Uhr ein, wenn möglich.",alarm_query,False
+"Kannst du mir sagen, ob mein Morgen-Alarm schon geladen ist?",alarm_query,True
+Ich möchte einen neuen Wecker einstellen - wie viele habe ich schon?,alarm_query,True
+Ich brauche eine Erinnerung auf sechs Uhr morgens. Wie funktioniert das?,alarm_query,False
+Ich möchte einen neuen Wecker einstellen – wie viel Zeit soll er anzeigen?,alarm_query,False
+Ich möchte einen neuen Wecker einstellen – wie viele habe ich aktuell?,alarm_query,True
+Ich möchte meinen Morgenwecker abrufen. Wie lautet er?,alarm_query,True
+Ich möchte einen neuen Alarm einstellen – wie viele habe ich schon?,alarm_query,True
+"Kannst du mir sagen, wann der nächste Alarm laut macht?",alarm_query,True
+Ich möchte meinen Wecker um 7 Uhr einstellen – wie viele habe ich schon?,alarm_query,True
+"Kannst du mir sagen, wann mein nächster Wekker klingelt?",alarm_query,True
+Ist der Wecker um 7 Uhr morgens bereits aktiviert?,alarm_query,True
+"Zeige mir bitte alle Wecker, die gerade aktiv sind.",alarm_query,True
+Ist der Wecker um 7:30 Uhr für Donnerstag eingeschaltet?,alarm_query,True
+"Kannst du mir sagen, ob ich heute Abend noch einen Alarm programmiert habe?",alarm_query,True
+Sind alle meine Wecker heute Morgen aktiv?,alarm_query,True
+"Kannst du mir sagen, ob ein Wecker für heute Abend eingestellt ist?",alarm_query,True
+Ich möchte einen neuen Wecker einstellen – wie viele habe ich denn schon?,alarm_query,True
+"Kannst du mir sagen, wann mein Arbeitswecker für übermorgen laut wird?",alarm_query,True
+Hast du heute Abend noch irgendwelche Alarme eingerichtet?,alarm_query,True
+Ist der Wecker für das Wochenende aktiviert? Bitte bestätigen.,alarm_query,True
+Ist mein Morgenwecker bereits aktiviert?,alarm_query,True
+Ich brauche eine Erinnerung auf sechs Uhr morgens. Stell sie ein.,alarm_query,False
+Zeige mir bitte alle meinen aktuell eingestellten Alarme.,alarm_query,True
+Ist der Alarm für heute Abend aktiv?,alarm_query,True
+Zeige mir bitte alle meinen aktuellen Alarmeinstellungen.,alarm_query,True
+Ich brauche einen neuen Wecker – wann kann ich ihn einstellen?,alarm_query,False
+"Ich brauche eine Erinnerung, wann mein nächster Alarm losgeht.",alarm_query,True
+Ich möchte meinen Wecker um 7 Uhr morgens einstellen – wie viel habe ich schon?,alarm_query,False
+Ist der Wecker um 7 Uhr morgens aktiviert?,alarm_query,True
+Stelle einen neuen Wecker für heute Abend ein – vielleicht gegen 21 Uhr.,alarm_query,False
+"Kannst du mir sagen, ob mein Morgen-Alarm aktiviert ist oder nicht?",alarm_query,True
+"Hast du heute Abend einen Alarmschlaf geplant? Wenn ja, welche Zeit?",alarm_query,True
+Ich brauche eine Erinnerung auf sechs Uhr morgens. Wie lange dauert es bis zum nächsten Alarm?,alarm_query,True
+Hast du einen Wecker auf 7 Uhr morgens programmiert?,alarm_query,True
+Habe ich überhaupt einen Wecker auf meinem Handy stehen?,alarm_query,True
+Ich brauche eine Erinnerung auf sechs Uhr morgens. Wie stelle ich das ein?,alarm_query,False
+"Kannst du mir sagen, wann der letzte Wecker gestartet wurde?",alarm_query,True
+Ist der Wecker um 7 Uhr morgens aktiv?,alarm_query,True
+Ist der Wecker um 7 Uhr morgens schon aktiviert?,alarm_query,True
+Ist der Wecker für heute Abend aktiv?,alarm_query,True
+Welchen Alarm soll ich ausschalten oder löschen?,alarm_query,True
+Welche Alarmschritte sind noch geplant bis zum Wochenende?,alarm_query,True
+"Kannst du mir sagen, ob ein Wecker für heute Abend geplant ist?",alarm_query,True
+Zeige mir bitte alle Weckzeiten heute.,alarm_query,True
+Stelle mir einen Wecker auf 7 Uhr ein.,alarm_query,False
+Welche Alarmschritte stehen für diesen Morgen auf meinem Handy?,alarm_query,True
+Ich brauche Hilfe bei meinem Wecker – welche Zeiten sind denn noch gespeichert?,alarm_query,True
+"Kannst du mir sagen, wann mein nächster Wecker klingelt?",alarm_query,True
+"Zeige mir alle Wecker, die gerade aktiv sind.",alarm_query,True
+Ich möchte meinen Morgenwecker überprüfen – was ist da eingestellt?,alarm_query,True
+Ist der Wecker um 7:30 Uhr noch aktiviert?,alarm_query,True
+Zeige mir bitte alle aktiven Alarme.,alarm_query,True
+Ich möchte meinen Morgenweker überprüfen – ist er noch aktiv?,alarm_query,True
+Ich brauche eine Erinnerung um 7 Uhr morgens. Wie kann ich das einstellen?,alarm_query,False
+Ist der Wecker auf 7 Uhr morgens bereits aktiviert?,alarm_query,True
+Zeige mir bitte alle meine aktuellen Alarme.,alarm_query,True
+"Kannst du mir sagen, wann der nächste Wecker klingeln soll?",alarm_query,True
+Welche Alarme sind heute Abend geplant?,alarm_query,True
+Einstellung eines Weckers: Wie spät soll er klingeln?,alarm_query,True
+Ich möchte meinen Morgenwecker überprüfen – was steht dort drin?,alarm_query,True
+Zeige mir bitte alle meinen Wecker-Einstellungen.,alarm_query,True
+Habe ich überhaupt einen Wecker für heute programmiert?,alarm_query,True
+Welchen Alarm soll ich für kommenden Freitag setzen?,alarm_query,True
+"Zeig mir, ob der Alarm jetzt aktiviert ist oder nicht.",alarm_query,True
+"Kannst du mir sagen, ob ich heute Abend einen Alarm gestellt habe?",alarm_query,True
+"Kannst du mir sagen, wann mein nächster Alarm losgeht?",alarm_query,True
+Zeige mir alle meine aktuellen Alarme.,alarm_query,True

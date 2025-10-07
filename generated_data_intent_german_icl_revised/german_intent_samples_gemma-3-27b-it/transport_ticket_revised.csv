@@ -1,0 +1,101 @@
+text,label,passed_revision
+Kannst du bitte Zugtickets von München nach Wien suchen? Ich bin flexibel beim Datum.,transport_ticket,True
+"Kannst du mir helfen, ein Ticket für die S-Bahn nach Potsdam zu finden? Ich fahre um 14 Uhr los.",transport_ticket,True
+Ich möchte ein Ticket für die S-Bahn innerhalb Hamburgs lösen – einfache Fahrt zum Hauptbahnhof.,transport_ticket,True
+Finde günstige Tickets für die Deutsche Bahn vom Sonntag nach Stuttgart. Vorzugsweise Sparpreis.,transport_ticket,True
+Ich möchte ein Ticket für die S-Bahn nach Potsdam lösen.,transport_ticket,True
+Finde mir ein Ticket für die S-Bahn Linie S3 Richtung Hauptbahnhof.,transport_ticket,True
+"Kannst du bitte prüfen, ob es günstige Bahntickets von Köln nach Frankfurt gibt?",transport_ticket,True
+Ich möchte gerne zwei Bahntickets für die Strecke Hamburg - Bremen für übermorgen bestellen.,transport_ticket,True
+Zeig mir die Preise für Bahntickets von Berlin Hauptbahnhof nach Dresden Hauptbahnhof morgen früh.,transport_ticket,True
+Kannst du mir Zugtickets von München nach Wien suchen? Am besten für übernächsten Freitag.,transport_ticket,True
+Kannst du mir Zugtickets von München nach Wien für übernächste Woche suchen? Am besten ohne Umsteigen.,transport_ticket,True
+Ich hätte gerne ein einfaches Ticket für die Straßenbahn Linie 3 bis zur Haltestelle Rathausmarkt.,transport_ticket,True
+Suche einen Sparpreis zum Wochenende für eine Fahrt mit dem ICE nach Berlin.,transport_ticket,True
+"Suche Flugtickets nach Mallorca im Juli, möglichst günstig.",transport_ticket,False
+Kannst du bitte Zugtickets von München nach Frankfurt am Hauptbahnhof suchen? Ich bin flexibel beim Datum.,transport_ticket,True
+Ich möchte gerne ein Ticket für die S-Bahn Zone 1 lösen. Gültigkeit heute.,transport_ticket,True
+Buche zwei Eintrittskarten für den Regionalexpress Richtung Dresden.,transport_ticket,True
+Zeig mir die Preise für Bahntickets ab Berlin nach Wien für nächsten Monat.,transport_ticket,True
+Finde mir bitte eine günstige Bahnverbindung von Stuttgart nach Dresden und buche sie gleich.,transport_ticket,True
+Zeig mir alle verfügbaren Tickets für ICE Züge von Berlin nach Hamburg heute Abend. Vorzugsweise erste Klasse.,transport_ticket,True
+Zeig mir verfügbare Bahntickets von Berlin Hauptbahnhof nach Dresden Hauptbahnhof für morgen früh.,transport_ticket,True
+"Buche mir spontan ein ICE-Ticket nach Hamburg, Hauptbahnhof – egal welche Verbindung, nur schnellstens!",transport_ticket,True
+"Buche mir spontan ein Zugticket nach Stuttgart, egal welche Verbindung.",transport_ticket,True
+Ich suche ein Ticket für die S-Bahn Linie S3 Richtung Hauptbahnhof.,transport_ticket,True
+Suche einen Spartarif zum Wochenende für Bahnfahrkarten nach Dresden. Für eine Person.,transport_ticket,True
+"Buche zwei Tickets für den ICE Sprinter nach Hamburg, Abfahrt frühestmöglich.",transport_ticket,True
+Zeig mir die Preise für eine Fahrt mit dem Regionalexpress nach Frankfurt morgen früh.,transport_ticket,True
+Zeig mir die Preise für Bahntickets nach Frankfurt (Main) für nächsten Dienstag.,transport_ticket,True
+"Buche mir spontan ein Zugbillett für morgen früh nach Dresden, egal welche Verbindung.",transport_ticket,True
+Zeig mir die verfügbaren Optionen für Flugtickets ab Berlin nach Rom im Juli.,transport_ticket,False
+"Zeig mir die Preise für Bahntickets nach Dresden, Hin- und Rückfahrt.",transport_ticket,True
+Gibt es noch verfügbare Tickets für die Bahnverbindung Köln-Frankfurt heute Abend?,transport_ticket,True
+"Buche zwei Tickets für den Nachtzug von Düsseldorf nach Rom, Abfahrtsdatum der 15. Juli.",transport_ticket,True
+Kannst du mir günstige Bahntickets ab Köln finden? Ich bin flexibel beim Datum.,transport_ticket,True
+Suche Flugtickets von Berlin nach Rom für nächsten Monat.,transport_ticket,False
+Buchung eines Tickets im Fernbus von Stuttgart nach Prag für übermorgen Abend.,transport_ticket,True
+"Ich möchte ein Ticket für die S-Bahn nach Potsdam lösen, einfache Fahrt Erwachsene.",transport_ticket,True
+Gibt es verfügbare Busfahrkarten von Stuttgart nach Prag für übermorgen Abend?,transport_ticket,True
+Ich möchte zwei Fahrtkarten für die Regionalbahn von Stuttgart nach Tübingen reservieren.,transport_ticket,True
+Gibt es Restkarten für den ICE Sprinter nach Hamburg heute Abend? Ich bräuchte ein EinzelTicket zweite Klasse.,transport_ticket,True
+Gib mir Informationen über Sparpreise für Züge zwischen Hamburg und Stuttgart in den nächsten zwei Wochen.,transport_ticket,True
+"Ich möchte gerne ein Bahnticket für meine Familie (2 Erwachsene, 1 Kind) von Dresden nach Nürnberg nächsten Monat reservieren.",transport_ticket,True
+Kannst du bitte Zugtickets von Köln nach Frankfurt suchen? Ich bin flexibel beim Datum.,transport_ticket,True
+"Buche ein ICE-Ticket Hamburg - Wien für den 15. August, zweite Klasse.",transport_ticket,True
+"Suche Flugtickets nach Mallorca für Juli, idealerweise direktflüge.",transport_ticket,False
+"Ich suche ein günstiges Angebot für eine Zugfahrt nach Stuttgart, egal wann.",transport_ticket,True
+Gib mir Informationen über Tickets für die S-Bahn innerhalb Hamburgs. Brauche eine Tageskarte.,transport_ticket,True
+Kannst du mir günstige Bahntickets nach Köln finden?,transport_ticket,True
+Zeig mir die Preise für Bahntickets nach Dresden am kommenden Wochenende. Ich bin flexibel beim Datum.,transport_ticket,True
+Finde mir ein Ticket für die S-Bahn Linie S3 Richtung Hauptbahnhof. Abfahrt jetzt.,transport_ticket,True
+Kannst du mir günstige Bahntickets nach München finden? Ich bin flexibel beim Datum.,transport_ticket,True
+Gibt es Sparpreise für Zugtickets zwischen Dresden und Stuttgart im September?,transport_ticket,True
+Zeig mir die Zugverbindungen und Preise für eine Fahrt von Berlin nach Frankfurt am nächsten Wochenende.,transport_ticket,True
+Ich möchte gerne ein Ticket für die S-Bahn nach Potsdam lösen. Gültigkeit ab sofort.,transport_ticket,True
+"Kannst du mir helfen, Zugtickets ab Köln nach Frankfurt zu finden? Ich bin flexibel beim Datum.",transport_ticket,True
+Finde günstige Tickets für eine Gruppenreise mit der Deutschen Bahn von Berlin nach Dresden für sechs Personen.,transport_ticket,True
+Suche Flüge plus Bahnverbindung von Wien nach Zürich – idealerweise inklusive Gepäckaufgabe.,transport_ticket,True
+Zeig mir Zugtickets ab Berlin Hauptbahnhof Richtung Dresden bis zum nächsten Freitag.,transport_ticket,True
+Gibt es Sparpreise für Zugtickets zwischen Hamburg und Bremen diese Woche?,transport_ticket,True
+Kannst du mir günstige Bahntickets ab Köln finden?,transport_ticket,True
+Kannst du mir Zugtickets von München nach Wien suchen? Ich bin flexibel beim Datum.,transport_ticket,True
+Finde mir ein günstiges Angebot für ein ICE-Ticket Hamburg – Düsseldorf Hin und Rück.,transport_ticket,True
+"Finde mir ein günstiges Bahnticket nach Dresden, idealerweise mit Sparpreis.",transport_ticket,True
+Kannst du mir Zugtickets von Köln nach Frankfurt finden? Ich bin flexibel beim Datum.,transport_ticket,True
+"Ich möchte ein Ticket für die S-Bahn nach Potsdam lösen, einfache Fahrt.",transport_ticket,True
+Zeig mir die Preise für Bahntickets Hamburg - Berlin am kommenden Wochenende.,transport_ticket,True
+Kannst du mir Zugtickets von München nach Frankfurt am Hauptbahnhof suchen? Ich bin flexibel beim Datum.,transport_ticket,True
+Gibt es Zugtickets ab Frankfurt Hauptbahnhof nach München am Wochenende? Zeig mir die günstigsten Optionen.,transport_ticket,True
+"Ich möchte gerne ein Intercity-Ticket nach Stuttgart buchen, Hin- und Rückreise, ab dem kommenden Dienstag.",transport_ticket,True
+"Suche Flugtickets nach Mallorca im Juli, idealerweise Direktflüge.",transport_ticket,False
+Ich möchte gerne ein Ticket für die S-Bahn Zone 1 und 2 lösen. Gültig ab sofort.,transport_ticket,True
+Kannst du mir Zugtickets von München nach Frankfurt am Main anzeigen? Am besten die günstigsten Optionen.,transport_ticket,True
+"Buche mir spontan ein ICE-Ticket nach Hamburg für heute Abend, zweite Klasse reicht.",transport_ticket,True
+"Buch bitte zwei Fahrkarten für den Nachtzug nach Zürich, Abfahrt Sonntagabend.",transport_ticket,True
+Finde mir günstige Tickets für die Deutsche Bahn von Dresden nach Stuttgart. Flexible Reisedaten sind möglich.,transport_ticket,True
+Zeig mir die Preise für ICE-Tickets nach Berlin für nächsten Dienstag.,transport_ticket,True
+"Kannst du mir helfen, ein Ticket für den ICE nach Stuttgart zu finden, idealerweise mit Sitzplatzreservierung?",transport_ticket,True
+Gibt es Sparpreise für Zugfahrkarten von Berlin nach Wien im November?,transport_ticket,True
+Ich suche ein Ticket für die Deutsche Bahn von Berlin Hauptbahnhof nach Dresden Hauptbahnhof.,transport_ticket,True
+Zeig mir verfügbare Bahntickets von Berlin Hauptbahnhof nach Dresden Hbf morgen früh.,transport_ticket,True
+Zeig mir die Zugverbindungen und Preise von Berlin Hauptbahnhof nach Frankfurt (Main) Hbf morgen früh.,transport_ticket,True
+Finde mir bitte ein günstiges Angebot für ein ICE-Ticket Berlin - Hamburg ab nächstem Wochenende.,transport_ticket,True
+Finde günstige Tickets für den ICE nach Hamburg für übermorgen Abend. Flexible Zeiten sind möglich.,transport_ticket,True
+"Ich möchte gerne ein Ticket für den ICE nach Frankfurt bestellen, einfache Fahrt, zweiter Klasse.",transport_ticket,True
+Ich möchte gerne ein Ticket für die S-Bahn nach Potsdam erwerben.,transport_ticket,True
+Zeig mir die Preise für Tickets im ICE nach Frankfurt.,transport_ticket,True
+Ich möchte gerne zwei Tickets für den Nachtzug von Hamburg nach Rom reservieren.,transport_ticket,True
+"Kannst du mir helfen, ein Ticket für die Bahn zu finden? Ich möchte von Köln nach Frankfurt fahren.",transport_ticket,True
+Zeig mir die Preise für ICE-Tickets Berlin - Wien für nächsten Monat.,transport_ticket,True
+Finde Zugtickets für meine Familie – zwei Erwachsene und ein Kind – von Nürnberg nach Wien im August.,transport_ticket,True
+Buche zwei Tickets für den ICE nach Hamburg zum nächsten verfügbaren Zeitpunkt. Erstklassig wäre schön.,transport_ticket,True
+Suche Flugtickets nach Barcelona für nächsten Dienstag. Ich bin flexibel beim Abflugort.,transport_ticket,False
+Zeig mir die Preise für Bahntickets nach Frankfurt am Hauptbahnhof diese Woche.,transport_ticket,True
+"Finde mir ein günstiges Angebot für eine Bahnverbindung von Frankfurt nach Berlin, idealerweise Sparpreis oder Super Sparpreis.",transport_ticket,True
+Ich möchte gerne ein Ticket für die S-Bahn Zone 1 und 2 in Hamburg lösen. Gültigkeit heute.,transport_ticket,True
+Ich möchte gerne ein Ticket für die S-Bahn nach Potsdam bestellen. Einfache Fahrt.,transport_ticket,True
+"Ich möchte gerne ein Ticket für den Nachtzug nach Wien reservieren, Abfahrtsdatum der 15. Juli.",transport_ticket,True
+Gibt es Sparpreise für Zugfahrkarten zwischen Bremen und Hannover? Ich reise alleine.,transport_ticket,True
+"Kannst du mir helfen, ein Ticket für die Deutsche Bahn zu finden? Ich möchte von Köln nach Frankfurt fahren.",transport_ticket,True
+"Suche Flugtickets von Berlin nach Rom im August, möglichst direktflüge.",transport_ticket,False

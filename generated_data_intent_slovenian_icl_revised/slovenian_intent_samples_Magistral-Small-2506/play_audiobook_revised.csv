@@ -1,0 +1,101 @@
+text,label,passed_revision
+zaustavi predvajanje in shrani polžino,play_audiobook,False
+"predvajaj del ""potop"" iz audioknjige",play_audiobook,True
+ponovno preigraj del zvočne kniže,play_audiobook,True
+ponovno zaženi predvajanje Knjižnice,play_audiobook,True
+zaključi pavlzo in nadaljujej z zvočno knjigo,play_audiobook,True
+ponovno predvari zadnji del avdioknjige,play_audiobook,True
+ponovno predvajaj zadnji del avdioknjige,play_audiobook,True
+"predvajaš zvočno verzijo knjige ""potemnina""",play_audiobook,True
+nadaljuj s Poslušajmo!,play_audiobook,True
+zaženi predvajanje književnega dela sanje v house,play_audiobook,True
+odpri audioknjigo in začni predvati,play_audiobook,True
+"predvajaj ""potepuh po sončni svetlobi"" kot audioknjigo",play_audiobook,True
+"predvajaj avdiovarianto romana ""pod oblakom""",play_audiobook,True
+odpri knjižno zvočno verzijo romanov o hruškovem vrhu,play_audiobook,True
+vključi avdioknjigo in jo preigraj od začetka,play_audiobook,True
+"zaključi Pavzo in nadaljuješ z avdioknjigo ""Potemnina""",play_audiobook,True
+odpri avdioknjigo in zaženi predvajanje,play_audiobook,True
+"zaženi avdioknjigo ""Mavrični svet"" od Slomška",play_audiobook,True
+predvajaj Pesem mrtvih,play_audiobook,False
+nadaljuj s poslušanjem zadnje avdioknjige,play_audiobook,True
+dalj čakaš? Nadaljujmo z zvočno kniigo ovdornost in sprememba,play_audiobook,True
+nadaljuj z avdiopredavanjem,play_audiobook,True
+prekini pavzo in nadaljujej z zvočno knižgo,play_audiobook,True
+"predvajaj zvočno knivesko z naslovom ""sreča""",play_audiobook,True
+preigraj zadnjo poslušano glavo iz zvočne verzije kniige pot v rdeči barvi,play_audiobook,True
+prekini Pavzo na avdioknjiži Harlekin,play_audiobook,True
+ponovno predvajaj razdelek iz moje zadnje audioknjihe,play_audiobook,True
+prekini Pavzo in nadeljuj z predvajanjem zvočne kniige razumevanje konja,play_audiobook,True
+odpri avdioknjigo in začni predvajati,play_audiobook,True
+ponovno predvajaj zadnji del zvočne kniige sanje v piskoviti sobi,play_audiobook,True
+ponovno zaženi zadnjo avdioknjigo od prvega dela,play_audiobook,True
+odpri audioknjigo,play_audiobook,True
+"zaženi predvajanje avdioknjige ""ljubovni roman""",play_audiobook,True
+prekini predvajanje in shrani polžijo točko,play_audiobook,False
+nadaljuj s posleganjem moje zadnje zvočne knjige,play_audiobook,True
+predvajaj zadnjo shranjeno zvočno knijgo,play_audiobook,True
+prekini pavzo in nadaljujej s predvajanjem moje zvočne knijge,play_audiobook,True
+ponovni zadnji segment v avdioknjigi,play_audiobook,True
+nadaljuj z zadnjo predvajano zvočno kniigo,play_audiobook,True
+"predvajaj zvočno kniigo ""Srečanica""",play_audiobook,True
+"predvaja zvočno knjigo ""Na robbu"" in nastavi hitrost na 1.5x",play_audiobook,True
+nadaljuje zadnjo predvajano avdiovarijato,play_audiobook,True
+nadaljujej zadnjo poslušano zvočno knižgo,play_audiobook,True
+odpri zvočno knjigo in zaženi predvajanje,play_audiobook,True
+"zaženi predvajanje pesmi ""Zeleni svet""",play_audiobook,False
+preigraj zadnjo predvajano oddajo,play_audiobook,True
+nadomestil bi rad zadnjo avdiosledovanco,play_audiobook,True
+"ponovno predvaja delo ""Potepuh"" Janeza Jansa",play_audiobook,True
+"odpri in predvari avdiioknjigo ""sreča je tu""",play_audiobook,True
+predvajaj zvočno knjigo pod oblakom,play_audiobook,True
+nadaljuj zadnjo predvajano zvočno kniigo,play_audiobook,True
+"predvajaj ""Sreča je blizu"" kot zvočno knjigo",play_audiobook,True
+preigraj zadnjo zvočno knjigo,play_audiobook,True
+"nalagaj in začni s poslekom zvočne knijge, kjer se nahajas",play_audiobook,True
+prekini predvajanje in vrni se k prejšnjem mestu,play_audiobook,True
+odpri audioknjigo in zaženi predvajanje,play_audiobook,True
+ponovno preigraj zadnji del zvočne knijge,play_audiobook,True
+"predvajaj delo ""pot do slave"" kot zvočno kniigo",play_audiobook,True
+upoštevaj mojo zadnjo avdiopozicijo in nadaljujej,play_audiobook,True
+zaustavi in vrni se k zadnjem mestu v avdioknjiži,play_audiobook,True
+začni z vočenimi besedami iz romaneva,play_audiobook,True
+pokži mi seznamo audioknijg,play_audiobook,False
+"predvaja ""Dežela med dvema sveti""",play_audiobook,True
+predvajaj Zgodba o moji mami,play_audiobook,True
+preigraj zadnjo avdioknjigo ki smo jo poslušali,play_audiobook,True
+"predvajaj zvočno knižgo ""srečanja""",play_audiobook,True
+"predvaja zvočno Knjiga ""Sonce in senčnice""",play_audiobook,True
+odpri audioknjigo in začni z branjem,play_audiobook,True
+opetri pesem iz avdiovariante romana potepuh,play_audiobook,False
+nadaljuj z zadnjo zvočno knihico ki sem jo slušal,play_audiobook,True
+"predvajaj del ""Pod oblakom"" iz zvočne kniže",play_audiobook,True
+zaženi avdioknjigo Dan ljubezni,play_audiobook,True
+prekini pavzo in nadaljuj z avdiopostavkom,play_audiobook,True
+nadaljuj zadnjo poslušano zvočno knižo,play_audiobook,True
+preigraj zadnjo poslušano zvočno kniigo,play_audiobook,True
+"predvajaj delo ""podobno soncu"" kot audioknjigo",play_audiobook,True
+odpri audioknjigo in začni s predvajanjem,play_audiobook,True
+prekini pavzo in nadaljuj z brskanjem moje najljubše avdio knige,play_audiobook,True
+predvaja Avdibook odavzgo,play_audiobook,False
+prekini pavzo in nadaljuj z avdiom,play_audiobook,True
+"nadaljuj z zvočno kniigo tam, kjer smo se ustavili",play_audiobook,True
+ponovno predvajaj zadnji segment,play_audiobook,True
+zaustavi predvajanje in shrani polozno točko,play_audiobook,False
+ponovno predvajaj zadnji fragment audioknjige,play_audiobook,True
+vključi razumevanje pesmi kot avdiovarianto,play_audiobook,False
+"odpri naslov ""sanje v barvah""",play_audiobook,True
+odpri avdioknjigo in začni z brskanjem,play_audiobook,True
+zaženi avtopredvajanje zvočne kniige podobe boljšega sveta,play_audiobook,True
+nadaljuj zadnjo poslušanego avdioknjigo,play_audiobook,True
+predvajaj Avdioslavo Žižek,play_audiobook,True
+"začni predvajať audioknijgo ""srečanji"" od Milana Kundere",play_audiobook,True
+ponovni del zvočne knjige Upanje v težkih časih,play_audiobook,True
+odpri avdioknjigo in začni s predvajanjem,play_audiobook,True
+predvaja zvočno knjigo Bobri,play_audiobook,True
+prekini pavzo in nadaljuj z predvajanjem moje zadnje zvočne knige,play_audiobook,True
+prekini pavzo in nadaljuj s predvajanjem moje zadnje zvočne kniže,play_audiobook,True
+predvajaj zadnjo poslušano zvočno kniigo,play_audiobook,True
+odpri zvočno kniigo in začni z predvajanjem,play_audiobook,True
+nadaljuj z lastno audioknjigo kjer si ostal,play_audiobook,True
+predvajaj lastno predvajanjo zvočno knižgo,play_audiobook,True

@@ -1,0 +1,601 @@
+text,label,passed_revision
+"get me into the latest Brandon Sanderson novel as an audiobook
+initiate audiobook mode for 'Foundation’
+is there any way to speed up the audiobook voice?
+what is currently being narrated?
+decrease the playback rate slightly
+play the next section of the audiobook",play_audiobook,True
+"launch audiobook app and start playing
+can you resume “Project Hail Mary”?
+skip ahead one minute in the story
+decrease volume while audiobook is running
+tell me how much time is remaining
+is there an available sleep timer option?",play_audiobook,True
+"activate audiobook functionality and select “the silent patient”
+stop all other media; just run the audiobook
+rewind fifteen seconds inside the audiobook application
+remember my position in this audiobook when pausing
+list recently listened-to audiobooks
+add a bookmark at minute 23 of the audiobook",play_audiobook,True
+"initiate audiobook mode
+get back into the audiobook I paused earlier
+let’s hear ‘crime and punishment’
+decrease speaking rate during audiobook playback
+mute the audiobook temporarily
+fast-forward through dialogue in the audiobook",play_audiobook,True
+"begin playback of the Witcher saga audiobook
+go back thirty seconds in the audiobook
+increase speed two times for this audiobook
+what’s currently being read? (referring to audiobook)
+skip forward one minute in my audiobook
+stop audiobook immediately",play_audiobook,True
+"just read to me
+play next chapter
+stop the narrator
+repeat that line again
+fast forward five minutes
+where am I in the story?",play_audiobook,True
+"just keep going with the story
+rewind ten minutes in the audiobook
+could you start over with the first chapter of the audiobook?
+let me hear more of the narration
+put on 'the silent patient', its an audiobook
+is there anything new added to my audiobook library?",play_audiobook,True
+"is the audiobook still paused? if so, unpause it
+check if there is any ongoing audiobook and play it
+if an audiobook is running, keep it running
+ensure the audiobook isn’t muted & continue playing
+make sure the sound is on and restart audiobook
+confirm audiobook status and replay if necessary",play_audiobook,True
+"I want to listen to an audiobook now
+please begin playing ‘Thinking Fast and Slow'
+is the audiobook paused or still running?
+rewind five minutes within the audiobook
+play the next part of the story
+where did I stop in the audiobook?",play_audiobook,True
+"just put on any good fantasy audiobook
+replay the last sixty seconds of the audiobook
+where did I stop in the current audiobook?
+volume down on the audiobook now
+cancel everything and just play my audiobook again
+switch to the first track of the audiobook",play_audiobook,True
+"begin audiobook experience
+continue playing from last position
+put on the Sherlock Holmes audiobook
+mute the audiobook temporarily
+list all downloaded audiobooks
+shuffle chapters within this audiobook",play_audiobook,True
+"please begin reading ‘the hobbit’.
+i want to listen to an audiobook.
+launch audiobook player and select 'Foundation'.
+rewind fifteen seconds in the narration.
+is there another part to this audiobook?
+turn up the volume during dialogue sections.",play_audiobook,True
+"play the latest Harry Potter audiobook
+fast forward through introduction
+lower voice pitch slightly
+how much time remains in this chapter?
+bookmark current position in audiobook
+initiate audiobook playback",play_audiobook,True
+"begin audiobook playback - author neil gaiman
+jump ahead to the beginning of part two in the audiobook
+bookmark this spot in the audiobook right away
+slow down the speaking rate of the audiobook
+tell me how much time remains in the audiobook
+search for audiobooks narrated by stephen fry",play_audiobook,True
+"initiate audiobook – title is “1984”
+could you replay the last paragraph of the audiobook?
+add a bookmark after this section of the audiobook
+speed up the narrator's pace slightly
+is there another version available of this audiobook?
+repeat what he just said in the audiobook",play_audiobook,True
+"i'd like to listen to 'the hobbit' now
+stop the narration
+increase speed two times while playing the audiobook
+decrease speed half times during audiobook mode
+rewind five minutes within the audiobook
+is there another chapter available?",play_audiobook,True
+"activate audiobook mode and select “Foundation”
+tell me how much time remains in the audiobook
+play next track within the audiobook
+search for audiobooks narrated by Stephen Fry
+mute all other sounds whilst running audiobook
+remember my place in this particular audiobook",play_audiobook,True
+"turn on the storytelling function using my library
+activate voice reader for ‘project hail mary’
+initiate audiobook experience now
+connect to my books app and stream an audiobook
+access my subscribed audiobook service and queue one up
+load up an audiobook from google play books",play_audiobook,True
+"carry on with the narration
+keep going with the audiobook
+unmute the audiobook player
+restart audiobook at beginning
+could you replay that section of the audiobook?
+let's hear more of the book",play_audiobook,True
+"i want to listen to an audiobook now
+rewind fifteen seconds
+set timer for one hour then stop audiobook
+is there another part to this story?
+turn up the sound during dialogue
+play ""Thinking Fast and Slow""",play_audiobook,True
+"is the audiobook still running? check status.
+how much time is remaining in this audiobook?
+volume control for audiobook at seventy percent
+stop the audiobook but remember its position
+tell me what audiobook is currently being played
+silence the audiobook temporarily",play_audiobook,True
+"is the audiobook still running? if so, keep it playing.
+don't stop the audiobook.
+ensure continuous audiobook stream.
+maintain audiobook output.
+just let the audiobook flow.
+do not interrupt the audiobook.",play_audiobook,True
+"narrate the upcoming segment of the book
+backtrack twenty seconds while playing the audiobook
+activate audiobook and set sleep timer to 30 mins
+am i able to bookmark sections inside the audiobook?
+switch to audiobook format instead of music
+replay the beginning of this particular audiobook",play_audiobook,True
+"launch audiobook player
+carry on with the story
+next track in the audiobook
+previous part of the audiobook
+mute the audiobook temporarily
+unmute the audiobook immediately",play_audiobook,True
+"launch audiobook player and begin ""project hail mary""
+please resume audiobook at bookmark
+next chapter in the current audiobook
+rewind ten minutes within audiobook
+decrease volume fifty percent during audiobook
+turn on sleep timer while playing audiobook",play_audiobook,True
+"please resume where I left off in the audiobook
+launch audiobook player and select 'Becoming'
+is there any new audiobook available from Neil Gaiman?
+stop the narration
+rewind fifteen seconds during the audiobook
+next track on the audiobook",play_audiobook,True
+"get ready to narrate “1984”
+where did i stop in the audiobook?
+locate and play the harry potter series audiobook
+bookmark this point in the audiobook
+volume down slightly when playing audiobook
+switch to the next audiobook automatically after finishing one",play_audiobook,True
+"can you resume the story? it’s an audiobook
+please turn on the latest audiobook i had open
+i want to listen to the next part of this audiobook now
+go back into the audiobook
+launch audiobook and proceed to playback
+play the remaining chapters of the novel",play_audiobook,True
+"can you start reading aloud? it's an audiobook
+go back ten minutes in the audiobook
+please resume the story – it’s an audiobook
+play the next section of this audiobook
+what is currently being read in the audiobook? then keep going
+turn up volume for the audiobook while its running",play_audiobook,True
+"i want to hear more of 'foundation'.
+could you pick up where i stopped with the harry potter audiobook?
+let’s go back to the audiobook.
+keep going with the audiobook please.
+unmute the audiobook.
+proceed with the novel.",play_audiobook,True
+"turn up volume during audiobook
+increase sound while it reads
+make the audiobook louder
+boost the level when narrating
+raise the audiobook volume slightly
+louder please – audiobook is too quiet",play_audiobook,True
+"can you start reading aloud? it's an audiobook
+please begin the narration
+i want to listen to an audiobook now
+go ahead and launch the latest audiobook
+could you read me something – anything will do, just an audiobook
+launch audiobook mode",play_audiobook,True
+"narrate ‘the hobbit’
+listen to '1984', audiobook version
+audible book 'foundation' please
+put on the ‘crime and punishment’ audiobook
+play audiobook titled 'never let me go'
+initiate audiobook reproduction of brave new world",play_audiobook,True
+"can you read an audiobook?
+please begin reading aloud
+i want to listen to a story
+launch audiobook player
+turn on the latest audiobook
+start any audiobook for me",play_audiobook,True
+"can you start reading aloud? it's an audiobook
+go back ten minutes in the audiobook
+increase speed two times for this audiobook
+stop the narration now
+what part is being read in the audiobook?
+rewind fifteen seconds in the audiobook",play_audiobook,True
+"activate audiobook feature
+load up the biography of Steve Jobs audiobook
+fast forward through dialogue in the audiobook
+mute all sounds but the audiobook voice
+tell me how much time is remaining in the audiobook
+play the prologue again from the audiobook",play_audiobook,True
+"can you start the audiobook?
+please resume where i left off in the audiobook
+i want to listen to an audiobook - something by neil gaiman
+go back ten minutes in the audiobook
+increase the speed of the audiobook narration
+skip forward thirty seconds in this audiobook",play_audiobook,True
+"can you start reading ‘the hobbit’?
+resume where i left off in the audiobook
+begin playback of the latest harry potter book
+skip forward one minute in the audiobook
+increase speed two times for the audiobook
+stop the narration",play_audiobook,True
+"I need background noise – audiobook mode
+start over with the same audiobook
+is there any way to speed up the audiobook slightly?
+pick up where i stopped listening to the audiobook
+load the audiobook titled ‘Thinking Fast and Slow’
+continue the recording",play_audiobook,True
+"listen to the previous chapter
+rewind ten minutes in the audiobook
+return to the audiobook application
+proceed with the story being read
+playing the biography of steve jobs
+narrate further",play_audiobook,True
+"can you start reading where i left off? it’s an audiobook.
+go back ten minutes in the audiobook
+turn up volume on audiobook
+skip ahead thirty seconds in this audiobook
+what audiobook is currently playing?
+stop audiobook narration",play_audiobook,True
+"stop the narration now
+silence the audiobook immediately
+mute the narrator voice
+halt playback
+finish up audiobook
+cut off the sound",play_audiobook,True
+"skip forward thirty seconds in audiobook
+fast-forward fifty minutes through narration
+jump ahead two chapters
+move onto next part of the audiobook
+advance fifteen minutes within book
+speed up the reading just a bit",play_audiobook,True
+"listen to the previous section of the audiobook
+skip ahead one hour within the audiobook
+initiate audiobook mode immediately
+can you repeat that portion of the audiobook please?
+load up whatever audiobook I had paused earlier today
+increase speed during audiobook playback if possible",play_audiobook,True
+"launch audiobook player and begin ‘crime and punishment’.
+initiate audiobook mode for “1984”.
+commence audiobook - brave new world
+activate audiobook – the lord of the rings
+load and play an audiobook version of hamlet
+start audiobook function using pride & prejudice",play_audiobook,True
+"skip ahead one hour in the audiobook
+fast forward thirty minutes
+jump to next chapter
+advance the recording
+move onward quickly
+next part please",play_audiobook,True
+"get ready to read aloud – begin audiobook mode
+switch to audiobook instead of music
+show me the cover art for the current audiobook
+fast forward five chapters in the audiobook
+put on headphones and then play audiobook
+silence everything except the audiobook voice",play_audiobook,True
+"pause the audiobook for five minutes
+stop narration immediately
+silence the audiobook now
+put audiobook on hold
+interrupt audiobook playback
+mute the audiobook",play_audiobook,True
+"turn on the latest Harry Potter audiobook
+go back ten minutes in this audiobook
+find and play 'Becoming' by Michelle Obama as an audiobook
+increase speed two times for my audiobook
+what part of the audiobook is currently playing?
+skip ahead thirty seconds in the audiobook",play_audiobook,True
+"rewind thirty seconds in the audiobook
+fast forward five minutes during audiobook playback
+skip to next chapter in audiobook
+jump backwards fifteen minutes in this audiobook
+move ahead one hour while hearing the audiobook
+replay the last minute of the audiobook",play_audiobook,True
+"just keep reading, its an audiobook
+set sleep timer to 30 mins whilst playing audiobook
+tell me who wrote this audiobook
+play audiobook but quieter than usual
+jump to the beginning of the next section of the audiobook
+cancel all other tasks & focus solely on the audiobook",play_audiobook,True
+"pause the audiobook for five minutes
+stop reading aloud now
+silence audiobook immediately
+mute the narration
+hold audiobook at this point
+interrupt audiobook",play_audiobook,True
+"stop the audiobook now
+silence the narrator immediately
+mute the audiobook output
+deactivate all sound relating to the audiobook
+halt the audiobook at once
+close down the audiobook application completely",play_audiobook,True
+"increase audiobook speed to two times
+speed up the narrator’s voice
+make it faster
+set pace to 1.5x
+accelerate the audiobook slightly
+raise speaking rate",play_audiobook,True
+"i want to listen to 'the silent patient' now
+could you read aloud from ‘1984’?
+just keep playing the audiobook
+stop narration at end of chapter
+rewind ten minutes in the story
+where were we in the audiobook?",play_audiobook,True
+"begin audiobook experience
+restart audiobook from beginning
+now play ‘1984’
+raise voice level when reading the audiobook
+silence the audiobook output
+move to next track/chapter in audiobook",play_audiobook,True
+"decrease audiobook volume slightly
+turn down the sound
+lower the audiobook level
+quieter please
+reduce the speaker output
+soften the audiobook",play_audiobook,False
+"can you resume where i left off in the audiobook?
+go back ten minutes in the audiobook
+increase speed two times for this audiobook
+decrease volume on the audiobook
+skip forward thirty seconds
+what’s currently playing in the audiobook?",play_audiobook,True
+"play the next chapter
+rewind audiobook fifteen seconds
+increase speed two times for this audiobook
+what's currently playing? (audiobook)
+stop narration immediately
+go back to beginning of audiobook",play_audiobook,True
+"can you start the audiobook again?
+go back ten minutes in the audiobook
+increase speed two times for this audiobook
+stop narration
+what's currently being read?
+play next chapter",play_audiobook,True
+"what audiobook am I currently hearing?
+tell me what's being read right now
+which title is playing presently?
+identify this audiobook
+name of current audiobook please
+display information regarding the active audiobook",play_audiobook,True
+"launch audiobook player and resume where I left off
+please begin the story again from the beginning
+skip forward thirty seconds in the book
+turn up volume while playing audiobook
+is there another chapter available in the audiobook?
+bookmark this location in the audiobook",play_audiobook,True
+"carry on with where i left off in the audiobook
+get back into the story - audiobook
+unmute and proceed with the audiobook
+keep going with the previous audiobook session
+where were we? resume audiobook
+pick up where i stopped in the audio book",play_audiobook,True
+"go back thirty seconds in the audiobook
+rewind fifteen minutes on this recording
+skip ahead one minute in the book
+fast forward five chapters
+jump to the beginning of the audiobook
+replay the last section",play_audiobook,True
+"audible, play something for me
+launch audiobook player and select recent plays
+put on any interesting audiobook
+what new audiobooks do you have available to play?
+recommend a good sci-fi audiobook and start it
+just read aloud anything suitable; choose an audiobook",play_audiobook,True
+"launch audiobook player and resume playback
+skip forward thirty seconds
+decrease volume on audiobook
+tell me the author of this audiobook
+where did i stop in the previous session?
+please begin “Project Hail Mary”",play_audiobook,True
+"put on the Sherlock Holmes audiobook collection
+add a bookmark at minute 45 of the audiobook
+decrease volume during narration of the audiobook
+where did I stop listening to the audiobook yesterday?
+search for an audiobook version of Pride and Prejudice
+narrate next section of the audiobook",play_audiobook,True
+"audible, play something new
+get ready to narrate
+put on the latest Brandon Sanderson audiobook
+could you repeat the previous section?
+add a bookmark at this point in the audiobook
+tell me how much time is remaining?",play_audiobook,True
+"initiate audiobook playback – title '1984’
+fast forward five minutes into the audiobook recording
+create playlist containing similar audiobooks
+show transcript alongside currently active audiobook
+set sleep timer for one hour when playing audiobook
+cancel existing audiobook request immediately",play_audiobook,True
+"i want to listen to an audiobook now
+carry on with the previous audiobook session
+activate audiobook mode and select “foundation”
+fast-forward five chapters in the story
+mute all sounds except the audiobook voice
+what’s currently being read? (in reference to audiobook)",play_audiobook,True
+"carry on with the audiobook recording
+fast forward fifteen minutes into the audiobook
+get ready to narrate again; resuming audiobook now
+where did we stop in the audiobook yesterday?
+turn on the audiobook but lower volume slightly
+tell me how much time remains in the current audiobook",play_audiobook,True
+"decrease audiobook playback speed
+slow down the reader
+reduce speech tempo
+set speed to half normal
+lower the narration speed
+narrate slower please",play_audiobook,True
+"resume audiobook at double speed
+jump ahead five minutes
+mute all sounds except the audiobook
+who is narrating this?
+repeat that passage
+listen to 'Foundation’",play_audiobook,True
+"initiate audiobook mode
+get me into 'Foundation' by Asimov
+repeat that section of the audiobook
+volume boost during audiobook playback
+jump ahead ten chapters in the audiobook
+silence everything except the audiobook",play_audiobook,True
+"resynchronize audiobook position
+restart the audiobook from the beginning
+volume boost during quieter parts of audiobook
+access chapters list within the audiobook app
+bookmark current location in audiobook
+switch to another speaker when playing audiobook",play_audiobook,True
+"initiate audiobook playback using bluetooth speaker
+set sleep timer for one hour while listening to audiobook
+where did i stop in my audiobook previously? restart here
+forward through dialogue sections in the audiobook
+show cover art of current audiobook
+access audiobook settings menu",play_audiobook,True
+"can you start reading again? it’s an audiobook
+go back ten minutes in the audiobook
+increase speed two times for this audiobook
+what's currently playing – is it an audiobook?
+turn off the audiobook after one hour
+skip ahead thirty seconds in the story",play_audiobook,True
+"skip forward thirty seconds in the audiobook
+fast forward ten minutes
+go ahead one chapter
+advance to next section
+jump to minute twenty-five
+next part of the story",play_audiobook,True
+"rewind fifteen seconds
+back up at the beginning of this chapter
+repeat that passage again
+undo last action in audiobook
+replay previous paragraph
+go back ten seconds",play_audiobook,True
+"increase audiobook speed two times faster
+speed up the narrator's voice
+make it read quicker
+faster audiobook pace
+double the playback rate
+accelerate the story",play_audiobook,True
+"launch audiobook player and resume previous session
+can you restart the latest audiobook?
+put on the Harry Potter audiobook series
+decrease volume while reading audiobook
+next track in the audiobook
+turn up the narration speed",play_audiobook,True
+"launch audiobook player and begin playback
+carry on with the previous audiobook session
+could you read aloud ‘never let me go’?
+increase speed two times while reading the audiobook
+stop narration immediately
+rewind fifteen seconds within the audiobook",play_audiobook,True
+"please begin reading ‘The Martian’ aloud
+could you finish the previous chapter of the audiobook?
+replay the last five minutes of the story
+launch audiobook player & select “Foundation”
+is there another volume available within this audiobook series?
+stop the audiobook immediately",play_audiobook,True
+"can you start the latest audiobook I listened to?
+go back into my audiobook
+please resume where i left off in the podcast
+replay the previous part of this story
+carry on with the narration
+get back to the book",play_audiobook,True
+"please read aloud
+where did i stop in the audiobook?
+play ‘Becoming’ by Michelle Obama
+turn up the volume on the audiobook
+fast forward thirty seconds
+add a bookmark at this point in audiobook",play_audiobook,True
+"just begin the latest audiobook
+could you restart the audiobook from beginning?
+fast-forward through dialogue in audiobook
+slow down the narrator’s voice when it comes to complex names
+search for any audiobooks related to science fiction
+volume boost on the audiobook",play_audiobook,True
+"activate audiobook function
+replay the final section of the audiobook
+listen to ‘foundation’ by isaac asimov
+slow down the reader in the audiobook
+unpause the currently running audiobook
+jump ahead one hour in the present audiobook",play_audiobook,True
+"initiate audiobook mode
+un-pause audiobook now
+search for the complete works of shakespeare audiobook
+jump ahead two chapters in the audiobook
+mute the audiobook temporarily
+tell me how much time remains in the audiobook",play_audiobook,True
+"can you start playing an audiobook for me?
+please resume playback of my audiobook
+go back ten minutes in the audiobook
+skip forward thirty seconds
+turn up the volume on the audiobook
+what is this audiobook called?",play_audiobook,True
+"what is currently being narrated?
+tell me the title of this audiobook
+where did we leave off?
+which book are you reading right now?
+show me the progress bar of the audiobook
+who is narrating this audiobook?",play_audiobook,True
+"find and play 'Sapiens'
+locate the audiobook ‘Project Hail Mary’
+get the audiobook version of Foundation
+search for an audiobook called '1984'
+download and play The Martian audiobook
+I want to listen to 'Never Let Me Go'",play_audiobook,True
+"can you start an audiobook for me?
+please resume where i left off in my audiobook
+i want to listen to 'the hobbit' now
+go back ten minutes in this audiobook
+turn up the volume on the audiobook
+skip forward thirty seconds in the story",play_audiobook,True
+"can you start the story again?
+go back to beginning of audiobook
+restart this audiobook now
+rewind to the start of the recording
+please begin at chapter one
+replay the audiobook from the introduction",play_audiobook,True
+"audible - play
+get back to my audiobook
+turn audiobook on
+what comes after this in the audiobook?
+where were we in the audiobook?
+just keep reading aloud",play_audiobook,True
+"rewind audiobook fifteen seconds
+go back ten pages
+repeat the previous paragraph
+undo that section
+backtrack briefly
+replay last minute",play_audiobook,True
+"next chapter in the audiobook
+skip forward thirty seconds in the audiobook
+fast forward five minutes during audiobook
+advance to next track within audiobook
+jump ahead ten minutes while hearing the book
+move onto following section of audiobook",play_audiobook,True
+"narrator, keep going
+initiate playback of ""Cosmos""
+return to main menu after finishing the audiobook
+volume boost
+next track please
+bookmark now",play_audiobook,True
+"can you start reading where I left off?
+please begin playback of the Witcher series audiobook
+launch audiobook player and resume previous session
+skip forward one minute in the audiobook
+turn up the volume on the audiobook
+begin audiobook - Project Hail Mary",play_audiobook,True
+"increase volume on audiobook
+make it louder while I am listening
+boost the audiobook level
+raise the volume slightly
+amplify the narrative
+max out the audiobook volume",play_audiobook,False
+"find and play the next part of this audiobook
+go back ten minutes in the audiobook
+increase speed two times while reading the audiobook
+jump forward thirty seconds in the story
+rewind fifteen minutes within the audiobook
+speed up the narration of the audiobook slightly",play_audiobook,True

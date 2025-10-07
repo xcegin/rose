@@ -1,0 +1,101 @@
+text,label,passed_revision
+תחזית מזג אוויר לשבת בבקשה.,weather_query,True
+אני רוצה לדעת אם כדאי לי לקחת אינסטנטון למחרתיים. תספקי לי את התחזית.,weather_query,True
+האם כדאי להצטייד בגן חורף בגלל הטמפרטורות הנמוכות?,weather_query,True
+עשית בדיקת מזג אוויר לשדה ורבורג - תודי מידי כמה זמן יימשך השמיכה?,weather_query,False
+איזו טמפרטורה צפויה בחיפה בסוף השבוע?,weather_query,True
+עשיתי תוכנית לפיקניק - איך מזג האוויר קורה אצלה?,weather_query,True
+יש סיכוי לשמיכה קלה הערב?,weather_query,True
+יש סיכוי לשמש חזקה באילת במהלך הטיול שלי?,weather_query,True
+יש סיכוי לרעמים וברקים הלילה?,weather_query,True
+יש סיכוי לרעום? תודי מי זה.,weather_query,True
+האם כדאי לי לקחת איתי מעיל רוח לנסיעה למצולה?,weather_query,True
+תספרי לי על תחזית מזג האוויר בגבול ישראל-לבנון.,weather_query,True
+מה הטמפרטורה הצפויה בתל אביב הערב?,weather_query,True
+האם יש סיכוי לרעמים בסופה צפונית?,weather_query,True
+יש סיכוי לרעום בגן השלושה?,weather_query,True
+"האם כדאי לקחת איתי מעיל רוח לנסיעה לת""צ?",weather_query,True
+תנאים חמים במיוחד היום - מה ההמלצה שלך?,weather_query,True
+איזו שכבה של בגדים מתאים להיום בהתחשב במזג האוויר?,weather_query,True
+תספרי לי על תחזית מזג האוויר לאיילות בשבת.,weather_query,True
+תסכימי תקבלי תחזית של מזג אוויר לשלושת הימים הקרובים בעומר?,weather_query,True
+מה תנאי מזג האוויר בהר הבית במהלך השבוע הקרוב?,weather_query,True
+אני רוצה לדעת אם כדאי לי לקחת מעיל נוסף לנסיעה לאילת.,weather_query,True
+תחשוב על תחזית השמש למחר בבוקר.,weather_query,True
+"היום חונה מאוד, איזה בגדים כדאי לקחת?",weather_query,True
+יש סיכוי לרעמים בסדינים במהלך הלילה?,weather_query,True
+מה טמפרטורת החום הצפויות הערב?,weather_query,True
+האם כדאי לי להצטייד מעיל גשם היום?,weather_query,True
+מה הלחץ האטמוסקרה בעומן היום?,weather_query,True
+יש סיכוי לשמש חזקה היום?,weather_query,True
+"האם כדאי לקחת איתי מעיל רוח לנסיעה לת""א?",weather_query,True
+"אני רוצה לצאת להליכה, תספרי לי מה מזג האוויר כמו שהוא.",weather_query,True
+אני רוצה לדעת אם כדאי לי לקחת חליפה לרדוף אחרי הגשם בגבול ישראל וללבנון.,weather_query,True
+מה טמפרטורת החום הצפוייה בתל אביב הערב?,weather_query,True
+מה הדיון הנוכחי על מזג האוויר בהתיישבות החדשה?,weather_query,True
+יש סיכוי לרעום מחרתיים?,weather_query,True
+האם יש סיכוי לשמש בראשון לציון בסוף השבוע?,weather_query,True
+תן/י לי מידע עדכני על תנאי השמיכה בקעת בית שאן.,weather_query,True
+האם יש התראות על סופות ברקים באזור חיפה?,weather_query,True
+תבדקי תחזית של מזג האוויר לאילת למחרתיים.,weather_query,True
+מה הטמפרטורה הצפויה מחר?,weather_query,True
+תסכימי תקבלי תחזית עדכנית למזג האוויר בגבול הצפון-דרום?,weather_query,True
+אני רוצה לדעת אם כדאי לי לקחת אינשהו עם עצמי למקלדת כי יש מידה גבוהה של משקעים צפויות לאילת.,weather_query,True
+האם יורד גשם בחיפה הערב?,weather_query,True
+יש לך עדכון לגבי משבר חום הערב?,weather_query,True
+תראה תחזית מעודכנת למחר.,weather_query,True
+תספרי לי על תחזיית השמנים לקראת סוף השבוע.,weather_query,True
+האם כדאי להצטייד בגן חורף לאישה?,weather_query,False
+מה הטמפרטורה הצפוייה מחר בהר הבית?,weather_query,True
+"האם כדאי לי לקחת עם עצמי מעיל רוח לנסיעה לת""א?",weather_query,True
+תן/י לי מידע עדכני על תנאי מזג האוויר במענית.,weather_query,True
+האם יש תחושת קור קיצונית במצווה היום?,weather_query,True
+יש סיכוי לשמיכה היום?,weather_query,True
+"מה הטעם הכי טוב של קרפלקס היום? (משחק במילים - ""קרפל"" = גשם)",weather_query,False
+יש סיכוי לרעמים וברקים הערב?,weather_query,True
+אני רוצה לדעת אם כדאי לי לקחת מעיל למטוס הלילה.,weather_query,True
+יש סיכוי להפסקות של שמש או סופות ברשות הפטרון?,weather_query,True
+האם יש התראות על סופות חול בקצרין?,weather_query,True
+תספרי על תחזית השמש למחר,weather_query,True
+מה הטמפרטורה הצפוייה בהילטון הערב?,weather_query,True
+תספרי לי תחזית מעודכנת למזג האוויר בהר הבית.,weather_query,True
+מה הטמפרטורה הצפויה בחיפה הערב?,weather_query,True
+מה רמת הלחות במדבר סוף העולם היום?,weather_query,True
+מתי צפויה לרדת גשם באזור חיפה?,weather_query,True
+"תבדקי תחזית של מחר, אני קצת לא בטוח אם לקחת עם עצמי מעיל.",weather_query,True
+מה הטמפרטורה הנוכחית בחיפה?,weather_query,True
+"מה משמעות "" partly cloudy"" במזג האוויר?",weather_query,True
+תחזית השמש לשבת הקרובה.,weather_query,True
+יש סיכוי לרעמים וברקים בהרים היום?,weather_query,True
+יש סיכוי לרעום בגן העצמאות היום?,weather_query,True
+בדקי את תחזיקת הגשם באילת - תודה!,weather_query,True
+תבדקי תחזית של מזג האוויר לאשקלון לשלושת הימים הקרובים.,weather_query,True
+יש סיכוי לשפל הציפות באילת בהמשך החודש?,weather_query,True
+"יש סיכוי לרעמים מקומיים אחה""צ?",weather_query,True
+האם מומלץ לקחת מעיל למחר?,weather_query,True
+האם יורד גשם בגוש דן מחרתיים?,weather_query,True
+תחשוב על תחזית מזג אוויר למחרתיים באילת.,weather_query,True
+מה הטמפרטורה הצפוייה בחיפה הערב?,weather_query,True
+תוכי שי מיזוג אוויר יוצא להליכה – איזה בגדים כדאי לו לקחת?,weather_query,False
+תספרי לי על תחזיון של מזג אוויר בעומר,weather_query,True
+איזו שכבות בגדים כדאי לקחת למטוס לפראג?,weather_query,False
+האם כדאי להצטייד בגן חיות אם יש סיכוי לרעמים וברקים?,weather_query,True
+תן/י לי מידע על תנאי מזג אוויר קיצוניים באזור חיפה בשלושת הימים האחרונים.,weather_query,True
+תן/י לי תיאור של מזג אוויר קר ומושלג.,weather_query,True
+תבדקי תעWeather forecast for Tel Aviv tomorrow morning.,weather_query,True
+מה הטמפרטורה הצפויה בחיפה בסוף השבוע?,weather_query,True
+תבדקי תעכשיו איזה טמפרטורות יש בחיפה.,weather_query,True
+אני מתכנן טיול לאילת - איך מזג האוויר ישפיע על הטיסה?,weather_query,True
+תן/י לי קישור לתחזית מזג אוויר עדכנית לעומר בעמק הלילך.,weather_query,True
+אני רוצה לדעת אם כדאי לי לקחת מעיל למשרד הבוקר,weather_query,True
+תספרי לי על התחזית של מזג האוויר באילת למחרתיים.,weather_query,True
+תן/י לי תחזית מדויקת לאשקלון עד סוף השבוע.,weather_query,True
+מה הטמפרטורה הצפוייה בתל אביב הערב?,weather_query,True
+מה הדירוג הנוכחי של איכות האוויר במרכז?,weather_query,True
+תחשוב על תחזית מזג אוויר למדבר הנגב לשלושת הימים הקרובים.,weather_query,True
+יש סיכוי לשמש היום באילת?,weather_query,True
+מה הטמפרטורה הצפוייה בחיפה מחר בערב?,weather_query,True
+מה הטמפרטורה הצפויה בחיפה מחר בבוקר?,weather_query,True
+"אני רוצה לדעת אם כדאי לי לקחת מעיל למטוס טיסה מת""ם.",weather_query,True
+מה תחזירו של הגשמים באזור דרום ישראל השבוע?,weather_query,True
+מה הטמפרטורה הצפויה בחיפה מחרתיים?,weather_query,True

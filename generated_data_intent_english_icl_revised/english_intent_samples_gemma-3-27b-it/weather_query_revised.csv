@@ -1,0 +1,101 @@
+text,label,passed_revision
+Report current wind speed and direction in Chicago.,weather_query,True
+what's the current humidity level where i am located?,weather_query,True
+Can you give me the hourly weather report for San Francisco?,weather_query,True
+Give me the hourly weather updates for Paris.,weather_query,True
+"Can you show me a five-day forecast for Rome, Italy?",weather_query,True
+Do I need an umbrella this afternoon in Seattle?,weather_query,True
+report the humidity level and predicted high/low temperatures for san francisco today,weather_query,True
+can you give me a detailed report regarding precipitation probability over the weekend in seattle?,weather_query,True
+"Show me the five-day forecast for Rome, Italy.",weather_query,True
+"show me a seven-day weather outlook for seattle, wa",weather_query,True
+I'm planning a picnic – how windy will it be in Central Park later?,weather_query,True
+can you give me an hourly breakdown of the temperature in london?,weather_query,True
+can you confirm whether or not it's going to hail later tonight?,weather_query,True
+Give me the hourly weather report for Seattle.,weather_query,True
+what's the wind speed currently in chicago?,weather_query,True
+forecast for san francisco next wednesday evening.,weather_query,True
+i'm planning a picnic – how windy will it be near central park later?,weather_query,True
+Report current wind speed and humidity in Seattle.,weather_query,True
+Will it be sunny or cloudy in Rome on Friday afternoon?,weather_query,True
+Will it be sunny or cloudy in Miami later this afternoon?,weather_query,True
+"show me the seven-day weather outlook for paris, france",weather_query,True
+can you confirm the high and low temperatures expected in miami florida next tuesday?,weather_query,True
+Do I need an umbrella this weekend in Seattle?,weather_query,True
+can you describe the overall atmospheric condition right now?,weather_query,True
+Will it snow in Denver next Tuesday?,weather_query,True
+show me the seven-day outlook for seattle's weather,weather_query,True
+Can you give me the hourly weather report for Seattle?,weather_query,True
+can you confirm whether or not it's sunny outside currently?,weather_query,True
+Can you predict whether or not we'll have sunshine later today?,weather_query,True
+forecast for san francisco next friday evening,weather_query,True
+Will it be sunny or cloudy during my picnic on Saturday afternoon?,weather_query,True
+what’s the wind speed expected to be later tonight?,weather_query,True
+what’s the wind speed currently like in chicago?,weather_query,True
+Can you give me an hourly breakdown of the weather in London?,weather_query,True
+"Can you show me a seven-day weather outlook for Paris, France?",weather_query,True
+Can you give me the hourly weather report for Paris?,weather_query,True
+"Show me the five-day forecast for Seattle, Washington.",weather_query,True
+Can you give me the hourly weather update for London?,weather_query,True
+describe the current atmospheric pressure in denver.,weather_query,True
+show me the seven-day forecast for san francisco california,weather_query,True
+can you describe the wind speed expected over the next five days in chicago?,weather_query,True
+"provide a seven-day weather outlook for paris, france",weather_query,True
+"Give me the hourly weather updates for London, England.",weather_query,True
+"Show me a five-day forecast for Rome, Italy.",weather_query,True
+what’s the wind speed looking like in san francisco right now?,weather_query,True
+show me the current humidity level and overall condition outside,weather_query,True
+Will it be sunny or cloudy in Rome on Saturday morning?,weather_query,True
+Will it be sunny or cloudy in Seattle later today?,weather_query,True
+Can you give me the hourly weather update for New York City?,weather_query,True
+Can you show me a seven-day forecast for Seattle?,weather_query,True
+is the sun shining right now where i am?,weather_query,True
+show me the hourly temperature predictions for london,weather_query,True
+Report the wind speed currently in Chicago.,weather_query,True
+"Show me a seven-day forecast for Rome, Italy.",weather_query,True
+Report current wind speed and humidity levels in Miami Beach.,weather_query,True
+Can you show me a seven-day weather outlook for Paris?,weather_query,True
+can you confirm whether or not it's going to hail later?,weather_query,True
+"Report the current humidity level in Miami, Florida.",weather_query,True
+Will it be sunny or cloudy in Rome later this afternoon?,weather_query,True
+Is there any snow predicted for Denver next weekend?,weather_query,True
+"Show me a seven-day forecast for Paris, France.",weather_query,True
+can you give me a detailed five-day outlook for san francisco’s weather?,weather_query,True
+"Show me the seven-day forecast for Rome, Italy.",weather_query,True
+Will it be sunny or cloudy during the afternoon in Paris?,weather_query,True
+"Give me the hourly weather report for London, England.",weather_query,True
+get me the hourly temperature predictions for london,weather_query,True
+Is the wind speed high enough for kite flying right now?,weather_query,True
+Will it be sunny or cloudy in Rome on Saturday afternoon?,weather_query,True
+"Can you show me a seven-day forecast for Rome, Italy?",weather_query,True
+what's the wind speed currently in chicago illinois?,weather_query,True
+get me the hourly temperature updates for london.,weather_query,True
+Can you give me the hourly weather updates for Paris?,weather_query,True
+Give me the hourly weather update for New York City.,weather_query,True
+Report current wind speed and humidity levels in Miami.,weather_query,True
+give me the seven-day outlook for san francisco california,weather_query,True
+what’s the wind speed expected to be like in san francisco next tuesday?,weather_query,True
+Report the current wind speed and direction in Chicago.,weather_query,True
+report current humidity levels in miami florida,weather_query,True
+Give me the hourly weather report for San Francisco.,weather_query,True
+what’s the wind speed expected to be like during rush hour tonight?,weather_query,True
+forecast for san francisco including precipitation probability,weather_query,True
+do i require an umbrella this afternoon in new york city?,weather_query,True
+"Show me the seven-day forecast for Paris, France.",weather_query,True
+forecast for paris next weekend – specifically regarding sunshine hours,weather_query,True
+forecast for san francisco next tuesday,weather_query,True
+Is there any snow predicted for Denver next Tuesday?,weather_query,True
+Do I need an umbrella this weekend in London?,weather_query,True
+what’s the wind speed currently like in chicago illinois?,weather_query,True
+Can you give me the hourly weather report for London?,weather_query,True
+get me the hourly temperature for london,weather_query,True
+what’s the current humidity level where i am located?,weather_query,True
+what's the wind speed expected to be throughout friday in chicago?,weather_query,True
+"can you provide a detailed seven-day weather report for paris, france?",weather_query,True
+get me the hourly temperature updates for london,weather_query,True
+can you describe the humidity level expected in miami over the weekend?,weather_query,True
+Will it be sunny or cloudy in Paris on Friday afternoon?,weather_query,True
+Can you give me the hourly weather update for Paris?,weather_query,True
+Will it be sunny or cloudy in Seattle later tonight?,weather_query,True
+Will it be sunny or cloudy in Barcelona on Friday afternoon?,weather_query,True
+Can you show me a seven-day weather outlook for Rome?,weather_query,True

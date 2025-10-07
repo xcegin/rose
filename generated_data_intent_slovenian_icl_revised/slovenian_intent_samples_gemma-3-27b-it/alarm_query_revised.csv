@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Želim preveriti vse ure, na katere sem nastavil budilke.",alarm_query,True
+Kakšen je status mojih trenutnih alarmov? So vsi omogočeni?,alarm_query,True
+Kakšna ura je bila nazadnje nastavljena v alarmu? Potrebujem to informacijo.,alarm_query,True
+"Želim vedeti, ali obstaja kakšen alarm, ki se bo sprožil kmalu.",alarm_query,True
+"Želim vedeti, ali imajo kakšne budilke nastavljeno uro na danes popoldne.",alarm_query,True
+"Kakšen je naslednji alarm, ki se bo sprožil?",alarm_query,True
+Razveljavi vse trenutne alarme. Potrdi razveljavitev.,alarm_query,True
+Kakšen je status vseh budilnikov? So delujoči?,alarm_query,True
+Preveri prosim ali imamo alarm nastavljen za obisk zdravnika.,alarm_query,True
+"Prosim, potrdi, če imam na telefonu nastavljen alarm za ob desetih zvečer.",alarm_query,True
+"Prosim, sporoči stanje vseh moji nastavljenih opozoril.",alarm_query,True
+"Preveri prosim vse budilke, ki jih imam nastavljene.",alarm_query,True
+"Povej mi, kdaj se bo sprožil naslednji alarm.",alarm_query,True
+Želim vedeti vse podrobnosti o mojem naslednjem alarmu.,alarm_query,True
+"Povej mi, ali imajo kakšne že postavljene alarme.",alarm_query,True
+"Želim vedeti, ali imajo kakšne odprte težave s trenutno nastavljenimi budilniki.",alarm_query,True
+"Povej mi, ali se bo sprožil kakšen alarm danes zvečer.",alarm_query,True
+"Potrebujem informacije o tem, kateri alarmi so trenutno omogočeni.",alarm_query,True
+Kakšen alarm sem nazadnje nastavil/a?,alarm_query,True
+"Prosim, izpiši vse podrobnosti glede nastavitve alarmov – uro, ponovitve itd.",alarm_query,True
+Kakšen je prvi prihajajoč alarm in ob kateri uri se bo oglasil?,alarm_query,True
+Imam nastavljen kakšen alarm danes popoldan?,alarm_query,True
+Razložite kako lahko preverim če delujejo vsi nameščeni alarmi.,alarm_query,True
+Kakšen je naslednji sprožen alarm?,alarm_query,True
+Preveri prosim mojo listo alarmov.,alarm_query,True
+"Želim izvedeti seznam vseh budilnikov, ki jih uporabljam.",alarm_query,True
+Potrebujem informacije glede trenutno nastavljenih opozoril.,alarm_query,True
+Preveri ali imam danes nastavljen budilnik ob sedmih.,alarm_query,True
+Kakšna ura je nastavljena na mojem naslednjem alarmu?,alarm_query,True
+Kakšna ura je na naslednjem alarmu?,alarm_query,True
+Prikažite seznam vseh prihodnjih alarmov.,alarm_query,True
+Kakšen je status mojih aktivnih opozoril?,alarm_query,True
+Preveri mojo listo alarmov – potrebujem pregled vseh nastavitve.,alarm_query,True
+Kakšna ura je bila postavljena za naslednji alarm? Potrebujem to informacijo čim prej.,alarm_query,True
+Kakšno število alarmov sem že programiral za ta teden?,alarm_query,True
+"Imam nastavljeno več alarmov, bi jih lahko pregledal/a?",alarm_query,True
+Kakšen alarm sem nazadnje nastavila/nastavil? Ali ga še vedno velja?,alarm_query,True
+Kakšen alarm me čaka najprej?,alarm_query,True
+Povej mi seznam vseh nastavljenih opozoril.,alarm_query,True
+Kakšen je status mojih aktivnih alarmov?,alarm_query,True
+"Potrebujem seznam vseh prihodnjih alarmov s točno določenim imenom ""Srečanje"".",alarm_query,True
+Imam vklopljen kakšen alarm zdajle?,alarm_query,True
+"Potrebujem informacije glede že postavljenih alarmov, prosim.",alarm_query,True
+"Preveri prosim, če sem pozabil/a nastaviti alarm za [čas].",alarm_query,True
+Spomni me na obstoj vseh prihodnjih opozoril.,alarm_query,True
+"Želim izvedeti, ali imamo budilko postavljeno na ponedeljek ob sedmih.",alarm_query,True
+"Imam nastavljen alarm za danes popoldan? Če da, kdaj točno?",alarm_query,True
+Ali me opomniš kdaj ima naslednji alarm nastavljen?,alarm_query,True
+Kako lahko ugasnem vse že postavljene budilke/alarme?,alarm_query,True
+"Želim vedeti, ali imamo kakšne budilke nastavljene za danes popoldan.",alarm_query,True
+Želim preveriti vse trenutno aktivne alarme.,alarm_query,True
+Povej mi kdaj se bo sprožil naslednji alarm.,alarm_query,True
+Imam nastavljen budilnik za jutri? Pojasni prosim.,alarm_query,True
+Imam vpračanje glede svojih budilk – kako jih upravljati?,alarm_query,True
+Imam kakšne aktivne alarme?,alarm_query,True
+Imam nastavljen alarm za danes opoldne?,alarm_query,True
+Kakšna ura je na mojem trenutno nastavljenem alarmu?,alarm_query,True
+"Želim vedeti, kateri alarmi so nastavljeni danes.",alarm_query,True
+"Povej mi, če obstaja kakšen prihodnji alarm na mojem telefonu.",alarm_query,True
+Imam nastavljen alarm za danes opoldne? Potrebujem potrditev.,alarm_query,True
+"Želim vedeti, ali imajo kakšni moji pomembni dogodki nastavljen opomnik (alarm).",alarm_query,True
+"Imam kakšne neaktivne alarme, ki bi jih moral ponovno omogočiti?",alarm_query,True
+Kakšen alarm sem nazadnje vnesel/a? Ali ga lahko ponovno potrdite?,alarm_query,True
+"Preveri, če sem pozabil/a izklopiti alarm za delavnik ob sedmih.",alarm_query,True
+Kakšen je status vseh aktivnih opozoril?,alarm_query,True
+"Želim vedeti, ali imam kakšen alarm nastavljen na danes popoldne.",alarm_query,True
+Imam nastavljeno več alarmov – kako jih vidim vse skupaj?,alarm_query,True
+"Želim vedeti število alarmov, ki jih imam trenutno programiranih.",alarm_query,True
+"Želim vedeti, ali imamo kakšen budilec postavljen za danes popoldne.",alarm_query,True
+Preveri prosim mojo listo alarmov in me obvesti če kaj manjka.,alarm_query,True
+"Povej mi, ali imam zastavljen alarm za naslednjo uro.",alarm_query,True
+So kakšni novi alarmi dodani od sinoči?,alarm_query,True
+Povej mi seznam vseh budilk.,alarm_query,True
+Imam nastavljen kakšen alarm danes zvečer?,alarm_query,True
+Potrebujem informacije o že postavljenih budilkah.,alarm_query,True
+Želim preveriti vse trenutne alarme na telefonu.,alarm_query,True
+Povej mi seznam vseh aktivnih alarmov.,alarm_query,True
+Imam zastavljen alarm - povej mi kdaj zvoni.,alarm_query,True
+Želim preveriti mojo listo alarmov.,alarm_query,True
+Želim vedeti seznam vseh trenutno nastavljenih opozoril.,alarm_query,True
+Kaj če želim spremeniti ponavljanje enega od obstoječih alarmov?,alarm_query,True
+Povej mi seznam aktivnih opozoril.,alarm_query,True
+Preveri ali imajo otroci nastavljene že alarme.,alarm_query,True
+Potrebujem pregled nad svojimi nastavitvami alarmov; prikažite jih prosim.,alarm_query,True
+Povej mi kdaj se bo sprožil najbližji alarm.,alarm_query,True
+Povej mi vse podrobnosti o trenutno aktivnih alarmih.,alarm_query,True
+Želim preveriti vse že obstoječe alarme na telefonu.,alarm_query,True
+"Imam kakšne neaktivne alarme, ki jih moram pregledati?",alarm_query,True
+Povej mi vse podrobnosti glede nastavljenih opozorilnih signalov.,alarm_query,True
+Imam zastavljen alarm za srečanje ob desetih - ali še vedno velja?,alarm_query,True
+Želim preveriti ali sem pozabil/a vklopiti alarm.,alarm_query,True
+Preveri prosim mojo listo alarmov in me opozori če kaj manjka.,alarm_query,True
+"Preveri, ali se bo ob določeni uri sprožil alarm. Želim slišati potrditev.",alarm_query,True
+Povej mi vse podrobnosti glede trenutno nastavljenih opozoril.,alarm_query,True
+"Povej mi, kdaj se bodo sprožili moji naslednji trije budilniki.",alarm_query,True
+"Imam težave s prikazom seznamov alarmov na telefonu, prosim pomagaj. Ali jih sploh ima sistem shranjene?",alarm_query,True
+Imam nastavljen budilnik za [čas]? Potrebujem potrditev.,alarm_query,True
+Povej mi vse aktivne alarme.,alarm_query,True
+"Kakšna je naslednja ura, ko se bo sprožil eden od mojih alarmov?",alarm_query,True
+"Želim vedeti, kdaj se bo sprožil naslednji alarm.",alarm_query,True

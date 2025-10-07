@@ -1,0 +1,103 @@
+text,label,passed_revision
+"Bizim sistemimizə müvafiq olaraq sizdə ""DD MMM YYYY HH:mm"" formasındakı yeni tarix-qəbul etdik. Sizin Yeni Tarixiniz nedir?",datetime_convert,False
+"Tarixinizi 24 dekabr 2023-cü il tarixindən sonraya bir ay öncələşdiririk. LÜTFƏN, SİZİN TARIXİNİZİ BUNA İFTİKAR ETMİSİZ?",datetime_convert,True
+"Sizin verdiyiniz saat ""HH:mm:ss"" formasındadır. Biz isə ""hh:mm tt"" formasına çevirəcək.",datetime_convert,True
+Sizin tapşırığı var: 2023-cü ilin sentyabr ayının 15-inci günü saat 14:00-nə daxil olan vaxtını günün ilk saatına konvert etmenizi xahiş edirik.,datetime_convert,True
+Sizin istiqamətiniz varmi? Tarixinizin formasını dəyişdirmək üçün lütfən məlumatlar verməklə başa gəlin.,datetime_convert,False
+"Sizin verdiyiniz tarix - ""2023-03-15"" - ni yeni forma dəyişməli idi. Məsələn, günün başlanğıcı ""Monday"" olacaq.",datetime_convert,True
+"""Tarixinizi qeyd etmirsiniz? Biz sizin verdiyiniz tarixinizi digər forma converterina ehtiyacınız var. Sizin köməginizə ricaya bilirik!""",datetime_convert,True
+Bu günün sonuna yaxın olan tarixinizi 31 dekabr 2023-cü il tarixinə çevrilmisin?,datetime_convert,True
+Aşağıdaki saatı “24 saatlik sistemdə” (“Military Time”) formada verin: 08:45. Lütfən.,datetime_convert,True
+"Tarixiniz ""YYYY-MM-DD"" forma çevirilməlidir. Məsələn: 2022-07-25",datetime_convert,True
+"Tapşırıqla bağlı halda, biz yeni tarix sistemini sizə təslim edirik. Siz onu işə saldıqdan sonra, bizimlə birlikdə çalışaq. Biz yeni sistemdə işləməkdə idiomatik olmayanla yanaşırsınız.",datetime_convert,False
+"Xüsusi gününiz ""YYYY-MM-DD"" formasına konversiya edəcəyəm. Yeni formada tarix “2019-09-15″-dir.",datetime_convert,True
+Bu saatimi saatli bir forma dönüştürüləcək?,datetime_convert,True
+Hazır olunan muddətin 14:30 vaxtı ISO 8601 standardına uyğun bir forma dəyişdirin.,datetime_convert,True
+Tarixinizi islah etmirsiniz? Belə yanaşmağa imkan veririk: DD-MM-YYYY formaındakıya.,datetime_convert,False
+Vaxtınızı UTC-ə qaytarılmalı və ya belə bir forma dönməlidir?,datetime_convert,True
+"Сәғиден сорау: ""28.02.2023"" -ün müvəkkil formasına daxili şəkildə çevirin.",datetime_convert,True
+"Yeni bir tarix sistemində istifadə olunmasındıqdan sonra, müvafiq olaraqların tarixinini yenidən qurğunuzu tələb edirik. Sizin tapşırığınız bu məsələni həll etməklə bağlıdır.",datetime_convert,False
+"Zaman ""23:59"" şəkilli olaraq verilən saati 12 saatli forma dəyişdirilsin, mümkünsə.",datetime_convert,True
+"Tarihimiçün, biz 31 dekabr 1999-cu ilin axşamıdır. Lakin İngilis dilində ""December 31st, 1999"" olmalıdır.",datetime_convert,True
+Yaşınızın tarihini İngilizceye çevirirsiniz?,datetime_convert,False
+"Tarih və saatiniz, müəlliməyinlikdən ""YYYY-MM-DD HH:MM:SS"" şəklində dəyişmirsiniz?",datetime_convert,True
+Vaxtı 14:30-nu АСВ-а uyğunlaşdırmağa çalışırıam?,datetime_convert,True
+"Vaxtınızı təqribəni saat 14:30-da bəriyəmiz. LÜTFƏN, SİZİN VAXTINIZI BUNA DÖNİLMİŞ OLARKI?",datetime_convert,True
+Layihənin bitdiyi anda yeni tarix sistemi üçün çevirimi aparmanızı xahiş edirik. Yenidən keçirmək lazımdır. Layihə bitdikcə sizin tələbiniz olur.,datetime_convert,True
+"Tarix ""31.03.2023"" şəkildə verilən mütəxəssisiniz ""DD/MM/YYYY"" forma dəyişdirilməsi üçündürsünüz?",datetime_convert,True
+Tarixinizi “mm/dd/yyyy” formatınından “iso-8601” formatına konvert edirsiniz?,datetime_convert,True
+"Sizin istifadə etdiyiniz tarix ""2022-09-12"" vaxtını 24 saatli sisteme çevirirsiniz?",datetime_convert,True
+"İstifadəçi adı: John
+Tarix: 15/11/1990 - 23:45:00
+Lütfən siz ona şöbəsini daxil edəcəksiniz? (Mənzili ilkin və ya başqa)",datetime_convert,True
+"""TARIXİNİZİ QAYDIRMAK İSTƏYIRSİZMİŞ? Biz sizin verdiyinizi tarixinizi digər forma converterina çevirəcəkdir.""",datetime_convert,True
+"Sizin istifadə etdiyiniz tarix ""2022-12-31"" formatında olarki. Lütfən bizə bu tarixin saat və gün axarı üçün yeni formatda verin.",datetime_convert,True
+Böyük Britaniya vaxtını (12:00 PM) Azerbaycan saatindən müqayisə edirsiniz?,datetime_convert,True
+"Tarixiniz ""dd/mm/yyyy"" formasına konversiya edəcəyəm. Yeni formada tarix ""26/02/1990""-cü olur.",datetime_convert,True
+Müqayidə tarixinizni “dd.mm.yyyy” formasında verin.,datetime_convert,False
+"Tarixinizi, müəlliməyinlikdən ""yyyy-mm-dd"" şəklində dəyişdirin.",datetime_convert,True
+"Müvafiq olarsa, biz sizin istifadə etdiyinizi tarixini “DD/MM/YYYY” forma çevrəcərik.",datetime_convert,False
+Sizin istifadə etdiyiniz tarix 24.08.2022-ni ISO 8601 formatında qaytarmaq üçün: YYYY-MM-DD olaraq dəyişdirilir.,datetime_convert,True
+Bir qrup dostlarim Bizim yoldaşlarımızla birlikdə konsertə girməli idirlər. Onların çıxış vaxtı 21:30-cu idi. Siz də belə bir saata naili oldunuz mu?,datetime_convert,False
+"Bir saatlik vaxtını dakika formaındakıya çevirin, lütfen!",datetime_convert,True
+Soraqları zamanı (22:45 PM) Azerbaycan saatindən müqayisə edirsiniz?,datetime_convert,True
+"İstifadəçi adı: Ali, Tarixin formasını dəyișdirin: dd/mm/yyyy - > yyyy-mm-dd",datetime_convert,False
+"Məzmununuza görə biz ""HH:mm:ss"" formasında olan saatinizi şəkiləndirməliyik. Bu saatınız ne zaman idi?",datetime_convert,False
+Sizin istifadə etdiyiniz tarixi yeni formatda kiməsini verin?,datetime_convert,True
+"""Lütfən möhürə salayın size verdii tarixinizi müvafiq forma converterinə verin. Bu bizə daha rahat iş aparmağa imkan verir""",datetime_convert,True
+Tarixinizi dd/mm/yyyy forma.convert edin.,datetime_convert,True
+"Sizə aid tarix və saat tələb olunur. Lütfən, bu formatda olan ""2022-12-31"" tarixinizi başqa forma istəyirsiniz?",datetime_convert,True
+"Sizin verdiyi saati ""24 saatlik sistemində"" formasına düşərək verirlim: HH:ss:ss",datetime_convert,True
+"Lütfən, bizə bildirin ki, “25/03/2024” tarixinin yeni formatında nədir? Məsələn, “March 25th, 2024” kimidir.",datetime_convert,True
+Tarixinizi İnternet tarixinə daxil etdirməyi istirsizsiniz?,datetime_convert,False
+Sizin istifadə etdiyiniz tarixin və ya saatın müqayidəli formata çevirmək istəyirsiniz?,datetime_convert,True
+"Lütfən, biz sizin verdikini ""DD/MM/YYYY HH:mm"" formasına çevirməli idi. Bu formasını istədiyiniz formasından fərqlidir.",datetime_convert,True
+"Sizin istifadenizdən alınmayan bir tarix var. Lütfen ingliz dilində yazın: ""dd/mm/yyyy"" formatında.",datetime_convert,False
+"Bizim sistemimiz ""YYYY-MM-DD"" formasındakı tarixləri qəbul edir. Sizə verdiyiniz ""MM/DD/YYYY"" formasında olan tarixinizi yeniləməli idi.",datetime_convert,True
+Vaxtımizi 08:00 - 17:00 arasındakini Qrupumuz üçün müvafiq formada təqdim edin.,datetime_convert,False
+Bir gün sonra olan saatınızı saatlıq formasını verin.,datetime_convert,True
+"Saati, müəlliməyinlikdən ""hh:mm tt"" şəklində konvertir edin.",datetime_convert,True
+"Mövzusunda mövcud olan vaxtı ""HH:mm:ss"" formatından ""DD/MM/YYYY HH:MM:SS"" formatına çevrilməlidir.",datetime_convert,True
+"""Sizin verilən tarix vaxtını digər forma Converter istifadə edir. Tarixinun müvafiq olub? Lütfən təsdiqləmək üçün 'Bəli' düyməsiniz.""",datetime_convert,True
+"İstifadəçinin verilən tarixini ""d/m/y"" formatından ""yyyy-mm-dd"" formatına converter yazın.",datetime_convert,True
+Tarix sistemi arasında çevrimi aparmanız lazım. Lakin yeni sisteminizdə işləməli olduma dair xahişetimizdir. Tarixinizi aşağıda verilmiş şkala üzrə çevrilməsi üçündür: DD/MM/YYYY -> YYYYMMDD.,datetime_convert,True
+"""BİZ TARIXINIZI DİĞER FORMA CONVERTƏ EDİRİK. Siz onsuz tərcümə olunmayan bir məlumat sizə verirlər""",datetime_convert,True
+"Bu günün 10:00-dan 12:30-a qədər olan vaxtini daha kiçilməli formasında verin, lütfən.",datetime_convert,True
+"Mövzununuzu ""yyyy-mm-dd"" formasinda verib və bizim sistemimizin anlayacağına emin olunmuş olur?",datetime_convert,False
+"Tələb edirik, 2022-ci ilin 15-16 iyun tarixindəki saatları yeni formatda təqdim edin.",datetime_convert,True
+"Bu saatı, müəlliməyinlikdən ""HH:mm:ss"" şəklində konvertiya ediniz.",datetime_convert,True
+"Tarixinizin formasını dəyişdirmək istiyorsunuz? Lütfən, müvəccim olaraq yazın: 1995/02/27 -> ???",datetime_convert,True
+"Yenidə çoxlu request alırıq. Bizim systemimizə siz verdiyiniz tarixin saat və gün axarını çevirir. LÜTFƏN, SİZİN TARIHINI “MM/DD/YYYY HH:mm:ss” FORMATA ÇEVİRİNİZ?",datetime_convert,True
+"Vaxtınızı ""hh:mm TT"" formatundan ""YYYY-MM-DD hh:mm:ss"" formatına dəyişdirin.",datetime_convert,True
+İstifadəçi hesabatı üçün tarixinizi günün ilk saatına daxil etməlisiniz. Yeni sistemdə isə saatların başlanğıcı 0-dan başlayacaqdır. Məhsulunuzdan sora özünüzə davalanıb.,datetime_convert,False
+"Tarixinizi ""dd.MM.yyyy"" formatından ""YYYY-MM-DD"" formatına çevirək?",datetime_convert,True
+Vaxtınızı UTC-3 formada təqdim edin. Biz bu vaxtı ISO 8601 standardına uyğun şkalarda saxlamağa çalışırıq.,datetime_convert,True
+"Bizi göstərin ki, ""14.02.2023"" tarixinin ""February 14th, 2023"" kimi ingliz dilindəni versin.",datetime_convert,True
+"Xahiş edirik ki, saat ""14:30"" şəkili olaraq verilən zamanı 24 saatli forma dəyişdirilsin.",datetime_convert,True
+Mənim xanasında keçirilməli olan partiya 14:00-dan sonra başlayacaqdır. Bu saatın tam ölçüsü nedir?,datetime_convert,True
+"Bizim sistemimiz sizin verdiyiniz tarix ""dd/mm/yyyy"" formatına uyğunlaşdırır. LÜTF�ƏN, BU TARIXİ “yyyy-mm-dd” FORMATA ÇEVİRİNİZ?",datetime_convert,True
+"Vaxtinizin formasını dəyişdirmək istiyorsunuz? Lütfən, saatlıq forma ilə birlikdə yazın: HH:mm:ss - > ???.",datetime_convert,False
+Bu saatı 24 saatlik sistemə çevirmək olarsa nə olurdu?,datetime_convert,True
+"Sizin tapşırığı olan tarixini, müəlliməyinlikdən ""dd.mm.yyyy"" şəklində ehtiyacınız var.",datetime_convert,False
+Biz sizin tələb ediyiniz tarixini “MM/DD/YY” forma çevrəcərik.,datetime_convert,True
+"Sizin birgünün ""2022-12-25"" şəkildə veriləcəyini istədiyi təqdimatı yeni formata dəyişdirin lütfen.",datetime_convert,True
+"Tərcümə etmirik zamanı türk dilində olan ""22:00"" formada möhürənməni bəri? Bərilməz bir forma verilsin.",datetime_convert,True
+Saatinizi 24 saatlik forma çevrilməli və ya amerikan formasına?,datetime_convert,True
+Tarixinizni 15.10.2022-dən 20.10.2022-gəcə qədərə qəbul edirlim.,datetime_convert,False
+Sizin istifadə etdiyiniz tarix vaxtınu daha sonra qeyd etmenizi xahiş edirik. Lütfen Aşağıdaki forma daxil edin:,datetime_convert,False
+"Sizin əməliyyat sisteminizdəki ""23:59"" saatını İnternet Saati (UTC) olaraq sübut etmeniniz mümkündür?",datetime_convert,True
+"Xarici saytlarda göründükləri tarixlərin ""dd.MM.yyyy"" formaında konvertirləməliyiz.",datetime_convert,True
+Tarixiniz “mm/dd/yyyy” formasına konversiya edəcəyəm. Yeni formada tarix “07/03/1985″-ci olur.,datetime_convert,True
+Kimi bir vaxtınlarıni İLK saatlıq formasına çevirirsiniz?,datetime_convert,True
+"""Məlumatı daxili tarix formata konvert etməkləriniz lazım. Beləlik sondaq məlumatın yeni formasini göstərməlidirsiz?""",datetime_convert,True
+"Tarihimi DD/MM/YYYY formatına çevirin, lütfen!",datetime_convert,True
+ci ilin sentyabrın 15-dəki gününü АСВ-a uyğunlasdirmalıyınız?,datetime_convert,True
+"Sizin istifadə etdiyiniz tarix ""2022-12-25"" nə vaxt olaraq? Lütfən bu şkalanı digər forma təhlil edin.",datetime_convert,True
+Bu günün 25-ci ilki olacaqsa?,datetime_convert,False
+"Bu tarixinizi, müəlliməyinlikdən ""DD.MM.YYYY hh:mm aa"" şəklində konvertiya edin.",datetime_convert,True
+Tarixinizi saatlıqda qeyd edin. Saatliqdan sonra yeni bir saatlıq almağa çalışmayınız.,datetime_convert,False
+"Saatınızın dörtdilli formasını istəyirsiniz? Sizin saatınızı ""HH:mm:ss"" forma çevirəcəm.",datetime_convert,False
+"Tarixinizi lütfən saatınuzu da verin. Biz ""2024-06-20T14:30:00+05:00"" formasına çevirəcək.",datetime_convert,True
+"Lütfen Aşağıdaki tarixini ""yyyy-mm-dd"" formasına konvert etseyin: 21 fevral 1990-cı il",datetime_convert,True
+"Tarixinizi ""DD-MM-YYYY"" formaında şifreləməkdiriniz.",datetime_convert,False
+Gələcəyin müvəqqəli vaxtı: 2022-12-25 14:30. Bu tarixə növbəsi saatlıq forma dəyişməsini istirək edirsiz?,datetime_convert,True

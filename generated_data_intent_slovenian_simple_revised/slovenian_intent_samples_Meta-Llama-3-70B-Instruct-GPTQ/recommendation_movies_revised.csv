@@ -1,0 +1,101 @@
+text,label,passed_revision
+Imejte kdaj čas in želja gledati film. Ali imate kakšen dober nasvet?,recommendation_movies,True
+"Želim si ogledati nekega dobriga filma, ali vem, da obstaja prevec možnosti. Kdo lahko pomaga?",recommendation_movies,True
+"Glejte, če imate času, da mi pomagate z izbiro filma. Rada bi videla nekaj novega in zabavnega.",recommendation_movies,True
+"Rada bi gledala nekaj dobrega filma, ampak nisem sigurna, kateri izbrati. Kdo ima kakšne predloge?",recommendation_movies,True
+"Včeraj sem gledal enega od najslabších filmov v svojem življenju. Pomagate mi, prosim, s priporočilom nekoga boljšega!",recommendation_movies,True
+Iščem navdih za izbrano noč z enim od najboljših filmov. Kdo bi mi lahko dal kakšen nasvet?,recommendation_movies,True
+Izkušenega filmskega navduška sem in iščem nekaj novega in vzhičnega. Kaj bi ti svetovala iz svoje kolekcije?,recommendation_movies,True
+Želim gledati nekaj romantičnega in zabavnega. Kakšen film bi ti priporočal?,recommendation_movies,True
+"Imaš kakšen romantični film, ki bi bil primeren za mojo deklico?",recommendation_movies,True
+Kateri film bi bil primeren za družinsko noč? Nekaj za otroke in odrasle!,recommendation_movies,True
+"Imate kakšen dober film za večer, ki mi še ni bil predstavljen?",recommendation_movies,True
+"Imam raje akcijske filme, ali bi tudi rad pogledal neki romantični. Kaj bi ti svetoval?",recommendation_movies,True
+"Imejte kdaj čas za gledanje filmov? Jaz ne morem razumno izbrati, kaj naj gledam.",recommendation_movies,True
+Včasih bom imel prosto popoldne in bi ga rado izkoristil z gledanjem fila. Kakšen bi mi svetovali?,recommendation_movies,True
+"Razpoložen sem za gledanje filma, ampak nimam ideje koga izbrati. Pomagate!",recommendation_movies,True
+"Želim si pogledati nekaj zabavnega, ali imate kakšen dober nasvet?",recommendation_movies,True
+Izbrali boste med filmskimi klasiki ali novoizdanimi filmi? Kateri film bi mi priporočili?,recommendation_movies,True
+Kdo ima dobro idejo za večer? Kateri film bi bili vredni ogleda?,recommendation_movies,True
+Kdo je videl kakega dobrega filma zadnjic? Potrebujem nov nasvet!,recommendation_movies,True
+Včeraj sem gledal [ime filma] in mi je bilo všeč. Kateri drug film bi šesworthil ogledat?,recommendation_movies,True
+"Razmišljam o tem, kako preživeti sobotove popoldne. Kdaj bi bilo super, če bi kdo predlagal kakšen film.",recommendation_movies,True
+"Zanima me, ali ste gledali kateri odlični filmi v zadnjem času. Bi bilo super, če bi mi jih kdo priporočil!",recommendation_movies,True
+"Poznam nekoga, ki je velik ljubitelj filmov. Kateri bi bili njegovi nasveti za najboljše filme?",recommendation_movies,True
+"Želim gledati nekaj novega in zanimivega. Imate kake filme, ki jih bi še niso videli?",recommendation_movies,True
+"Iščem nasvet, katerega filma naj bi ogledal v teh dneh? Imam raje komedije ali romantične filme.",recommendation_movies,True
+Imate kake dobre filme za preporočilo? Želim še vedno več različnih zvrsti.,recommendation_movies,True
+Kateri je trenutno najboljši film? Bi bil hvaležen za vsako priporočilo!,recommendation_movies,True
+Včeraj sem videl oglas za novi film in me je zelo zanimajoč. Ali ga kdo že gledal? Je vreden ogleda?,recommendation_movies,True
+"Kateri film bi vam priporočili, če ste že gledali vse novosti?",recommendation_movies,True
+Poznamo se z novimi filmi. Kateri je po vašem mnenju najboljši iz leta?,recommendation_movies,True
+Kateri film bi ti priporočal za večer? Želim gledati kaj novega in zanimivega!,recommendation_movies,True
+"Povejte mi, kdaj ste zadnjič gledali kaj lepega? Recomendirate mi kaj?!",recommendation_movies,True
+"Razmišljam o tem, kako preživeti dan brez dela. Imam koga, ki mi lahko predlaga katerega film?",recommendation_movies,False
+Kateri je bil vaš najljubši film zadnjih let? Bi rad pomagali z izbiro novega!,recommendation_movies,True
+Kdo ima kakšen dober film za preprosto večerjo? Neki romantični ali komedija bi bila super.,recommendation_movies,True
+"Želim pogledati film, ki mi bo vzljubil srcu. Imam raje romantične ali komedije.",recommendation_movies,True
+"Kateri film bi mi priporučili, če želim gledati nekaj akcijskega?",recommendation_movies,True
+"Nikoli nisem videl nobenega izmed filmov, ki so bili nominirani za oskarja letos. Kdo jih lahko priporoča?",recommendation_movies,True
+"Razmišljam o tem, kako najdem novega filma. Imate kakšen nasvet?",recommendation_movies,True
+"Izbrati pravega filma je tako težko. Prosimo, pomagajte mi!",recommendation_movies,True
+"Pomagate mi, prosim! Želim gledati nekaj dobrega, ampak ne morem izbrati med vsemi možnostmi!",recommendation_movies,True
+"Imaš kakšen romantičen film, ki mi bo všeč? Raječem romanco pred nočnim gledanjem.",recommendation_movies,True
+Kateri film bi mi svetovali za večerjo doma? Želim nekaj zabavnega.,recommendation_movies,True
+Kateri film bi mi priporočali za večer? Želim nekaj romantičnega in smehljivega.,recommendation_movies,True
+Razpoložen sem se za večer z dobrim filmom. Kdo ima kakšno dobro predlogo?,recommendation_movies,True
+"Kdo bi bilo treba pogledati, če sem že videl vse Marvel filme?",recommendation_movies,True
+"Pomagaj, potrebujem nov film za preživljanje sobotne večeri! Kakšen bi ti svetoval?",recommendation_movies,True
+Kdo ima dobro idejo za film? Rad bi videl nekaj novega!,recommendation_movies,True
+"Razmišljam, ali obstaja kakšen film, ki združuje romanco in akcijski element. Prosím, če poznaš takšen!",recommendation_movies,True
+Včeraj sem videl enega filma in zdaj hočem več. Lahko me kdo napoti na kakšen drugačen film?,recommendation_movies,True
+"Kakšen je najboljši film, ki ga boste kdaj gledali? Bi bilo lepo, če mi daste nekega nasveta.",recommendation_movies,True
+"Razmišljam o tem, kako najdem novega filma za večer. Imate kakega dobrega nasveta?",recommendation_movies,True
+"Včeraj sem videl oglas za nov film in zdaj me zanima, ali je vreden ogleda. Kdo ga je že videl?",recommendation_movies,True
+Ali lahko dobim nekaj filmskih nasvetov za vikend?,recommendation_movies,True
+Raje gledam filme s fantazijsko tematiko. Imate kakšen dober nasvet?,recommendation_movies,True
+Iščem nekaj novega in zabavnega. Kateri film mi lahko priporočite?,recommendation_movies,True
+"Kateri film bi mi svetoval, če želim šaljivo komedijo z dobrim humorjem?",recommendation_movies,True
+"Kakšen film bi bilo treba pogledati, da bom razumel aktualne reference v popularni kulturi?",recommendation_movies,True
+"Vem, da ste veliki ljubitelji filmov. Prosím, ali imate kakšen dober nasvet?",recommendation_movies,True
+"Izgubljen sem med tako številnimi možnostmi na Netflix-u. Prosimo, kdo ima kakšen dober nasvet?",recommendation_movies,True
+Vem kdo kakšen dobri film? Nič ne morem najti česa zabavega!,recommendation_movies,True
+"Včeraj sem gledal enega slabega filma in zdaj iščem nekoga, ki mi bo priporočil nekaj boljše! Pomagate!",recommendation_movies,True
+Imam prost dan in bi rad pogledal nekaj zabavnega na televiziji. Imam kakšen film v priporočilih?,recommendation_movies,True
+"Včeraj sem opazil, da imamo zdaj dostop do toliko filmskih platform. Katera vam je všeč in zakaj?",recommendation_movies,True
+"Razmišljam o tem, da grem v kino, ampak ne morem izbrati, kaj bi rad videl. Imate kakšen dober nasvet?",recommendation_movies,True
+"Razmišljam o tem, kako preživeti dolgo zimsko noč. Bi mogel kaj priporočiti za ogled filma?",recommendation_movies,True
+Razpoloženi smo za akcijski film z dobrim scenarijem. Kdo ima dobro idejo?,recommendation_movies,True
+Imam prosto soboto in iščem nekaj zabavnega za ogled. Kdo ima kakšen dober nasvet?,recommendation_movies,True
+Imate kaj dobrega za gledanje na večer? Želim nekaj zabavnega!,recommendation_movies,True
+Raječ imam čas in želim pogledati novo filmsko uspešnico. Kateri bi bil tvoj izbor?,recommendation_movies,True
+Imam družabnikovo večerjo in bi rad predvajal neki dober film. Kateri bi vam priporočali?,recommendation_movies,True
+Imam prost dan in bi rad šel v kino. Kateri film bi mi priporočili?,recommendation_movies,True
+"Razmišljam o tem, kako preživeti svobodni čas, in sem se spraševal, ali kdo pozna kakšen dobrega filma.",recommendation_movies,True
+"Izbrati bi rad/-a enega izmed vaših najljubših filmov, kateri je?",recommendation_movies,True
+Iščem navdih za noč pred televizijo. Kateri film mi lahko priporočite?,recommendation_movies,True
+Kateri film bi mi priporočal za večerjo doma?,recommendation_movies,True
+"Včeraj sem videl enega izmed tistih filmov, o katerem si slišal vse lepše stvari. Ali ga lahko še kdaj priporočaš?",recommendation_movies,True
+Raječ imam prost čas in bi rad pogledal kakšen dober film. Kdo ima kakšno priporočilo?,recommendation_movies,True
+Imam prost čas v prihodnjih dveh tednih in bi rad pogledal nekaj dobrih filmov. Lahko me kaj priporočaš?,recommendation_movies,True
+"Iščem nasvet, kateri film bi bil primeren za družinsko večerjo? Nekaj lahko tudi za otroke.",recommendation_movies,True
+Imam prosti večer in iščem neke dobre filme. Kdo ima kakšen predlog?,recommendation_movies,True
+"Izgubljen sem v svetu filmov, potrebujem vaše pomoč pri iskanju naslednjega!",recommendation_movies,True
+"Iščem nekaj novega za ogled. Ali kdo pozna kakšen nov film, ki vredi ogleda?",recommendation_movies,True
+Imam prosti večer in iščem nekaj zabavnega. Kateri film bi mi svetovali?,recommendation_movies,True
+Izkušenega filmskega navduška potrebujem: kaj mi svetuješ za večer?,recommendation_movies,True
+"Razpoložen sem za kakšen dober film, ima kdo kake rekomendacije?",recommendation_movies,True
+"Prijatelji so že vsi videli novo blockbusterjevo, jaz pa še ne. Kateri film bi mi svetovali, da začnem z?",recommendation_movies,True
+Želite mi pomagati izbrati kakšen film? Rad imam zgodovinske filme.,recommendation_movies,True
+Poletni večeri so idealni za filmove pod zvezdami. Kateri bi bili tvoji predlogi?,recommendation_movies,True
+"Imam različne okuse, od komedije do grozljivke. Lahko me prosim za filmske predloge?",recommendation_movies,True
+Iščem navdih za novo serijo ali film. Kdo ima kakšen dober nasvet?,recommendation_movies,True
+Želim gledati nekaj dobrega filme. Kdo ima kakšen dober nasvet?,recommendation_movies,True
+"Razmišljam o tem, kako najdem nov film za izposojo. Kdo ima dobro predlogo?",recommendation_movies,True
+"Povej mi, kaj je trenutno najbolje na Netflixu!",recommendation_movies,True
+Imam prost dan in želim si ogledati neki film. Kakšen bi ste mi svetovali?,recommendation_movies,True
+Izgubljeno sem v izbiri filmov na Netflixu. Pomagajte!,recommendation_movies,True
+Izgubljeno sem se v množici filmov na netfliksu. Kateri je trenutno najboljši?,recommendation_movies,True
+"Razpoložen/a sem se ogledat nekaj novega, imaš kakšen dober nasvet?",recommendation_movies,True
+Želim gledati nekaj zabavnega. Kakšen komični film bi ste priporočali?,recommendation_movies,True
+Raziskujem nove filme in bi rado imel nekaj novih predlogov. Katera žanra ste radi?,recommendation_movies,True

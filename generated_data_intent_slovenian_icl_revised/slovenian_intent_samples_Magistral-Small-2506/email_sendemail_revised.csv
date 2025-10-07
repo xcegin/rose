@@ -1,0 +1,101 @@
+text,label,passed_revision
+napiši e-sporočilo na podporo in zahtej vrnitev denarja,email_sendemail,True
+prosimposli electronmailmojemu koleguzahvaljuporazumevanjeza poznooddano,email_sendemail,True
+rada bi posla splošno pošto na nastavnikovo electronsko naslov,email_sendemail,True
+"send email to anka@company.com with subject ""meeting rescheduled""",email_sendemail,True
+naredi osnutek e-piska za oddajo dokumentacije do sredine tedna,email_sendemail,True
+napiši in pošlji e-pošto klientu glede nepopolne plnjenja pogodbe,email_sendemail,True
+posli elektronsko pošto na natečajskinaslov@zahteva.si z zahtevo za podrobnosti o tekmovanju,email_sendemail,True
+posli elektronsko sporočilo ženi z obvestilom o kasnejšem prihodu domov,email_sendemail,True
+posli elektronsko sporočilo marku z zahtevo za sastanek,email_sendemail,True
+prosim pošlji e-pošto našemu partnerju o potrditvi naloga do petka,email_sendemail,True
+pošlji e-pošto torej da mu povedo koliko bo trajal transport tovare,email_sendemail,True
+pošlji e-pošto robertu z molitvijo za vrnitev dokumenta do petka,email_sendemail,True
+"posli spletno pošto janetu in mu povi, da si prizadevam za splošni dogovor",email_sendemail,True
+pošliemoili matiji vključi dodatne dokumentevopravnilistih,email_sendemail,False
+napiši e-pošto za marino@slovenija.net in jo prepihni o dogodku v soboto,email_sendemail,True
+rada bi poslala spletno pošto na našemu podjetjuški email,email_sendemail,True
+Posredkuj spletno poročilo na Tomoževo elektronsko pošto.,email_sendemail,True
+odzovi se na e-pošto od klienta in mu pošlji račun,email_sendemail,True
+send email to marina asking her if she can join us for dinner tomorrow evening at eight pm,email_sendemail,True
+prosim napiši e-sporočilo robertu in mu povi koliko bo trajal dogodek,email_sendemail,True
+Rada bi poslala e-pošto na Nashov elektroniski naslov.,email_sendemail,True
+ali lahko pošlješ spletno pošto na ta naslov?,email_sendemail,True
+"posli elektronsko sporočilo marku z vpršanjem, ali bo prišel na zasedanje?",email_sendemail,True
+pošlji e-pošto našemu partnerju o potrditvi naročila,email_sendemail,True
+odgovori na elektronsko sporočilo od petre in jo sprosti za sredo popoldne,email_sendemail,True
+pošlji elektronsko sporočilo marku za potrditev naloge do petka,email_sendemail,True
+pošlji sporočilo mačju prijatelju z vprasjanjem ali bo prisoten na rojstnem dnevu,email_sendemail,True
+"pošlji spletno pošto na jaan.van.der.sar@gmail.com ter dodaj besedilo: ""čakamo na vaše mnenje""",email_sendemail,True
+pošlji e-pošto anam z objavo o končanem projektu in jo prepišite,email_sendemail,True
+prosim pošlji elektronsko sporočilo našemu partnerju in potrdite dogovorjeno ceno,email_sendemail,True
+send an email to ana with details about tomorrow's meeting,email_sendemail,True
+prosim pošlji pozivnico na rojstni dan na majo,email_sendemail,True
+"pošlji elektronsko pošto na mail@podjetje.si z nadpisom ""Potrditev rezervacije""",email_sendemail,True
+"prosim pošlji sporočilo na anton@primorska.com ter mu sporoči, da bo zasedba v četrtek ob 15. uri",email_sendemail,True
+pošlji spletno pošto marku s proso za pomoč pri reševanju tehničnega problema,email_sendemail,True
+odgovori na spletno pošto od sarah in jo hvalil za delo,email_sendemail,True
+odgovori na Elektronsko sporočilo od klienta z potrdilom dobave,email_sendemail,True
+pošlji sporočilo marku o dogodku v soboto,email_sendemail,True
+odgovori na spletno pošto od petre in ji pošlji dokumente v priponki,email_sendemail,True
+pošlji e-pošto timu z opomnikom za oddajo poročila do petka,email_sendemail,True
+posli elektroniko sporočilo marku z vpetim datoteko za prezentacijo,email_sendemail,True
+odgovori na elektronsko sporočilo od ane s hvaljenjem njenih dosežkov,email_sendemail,True
+Pošlji elektronsko sporočilo Ani z vključenim datoteko.,email_sendemail,True
+pošlji e-pošto na ta Elektronski naslov z zahtevo po potrditvijo,email_sendemail,True
+posli e-pošto na podjetniški naslov z navodilom za nalogo,email_sendemail,True
+poslajo elektroniko sporočilo marku z zahtevo za srečanje v četrtek popoldan,email_sendemail,True
+odgovori na e-sporočilo od mare in jo prepihani na sledečo srečanjo,email_sendemail,True
+prosim pošlji elektronsko sporočilo anam ki bo navedlo čase srečanja v soboto ob 15 uri,email_sendemail,True
+zelimpredlagamda pošlješsporočilomojegasestristreljenespremembo,email_sendemail,True
+napiši in pošlji sporočilo anici za zahtevo dokumentov,email_sendemail,True
+pošlji elektronsko sporočilo timu za prodajo z zahtevo po ponudbi,email_sendemail,True
+hočeš li poslat e-pošto aniti z vprasanjem o nalogi?,email_sendemail,True
+pošlji elektronsko sporočilo ekipi z opomnikom za nadgled obhoda procesa,email_sendemail,True
+napiši in pošlji elektronsko sporočilo kollegam z molivo za skupno kavo,email_sendemail,True
+"E-pošta za Marjeto: ""Pozdravljeni, ali bi bili prosti sredo?""",email_sendemail,True
+napišiinavpiše electronic mail zaobčinoo koledanemizaprosbami,email_sendemail,True
+odgovori na sporočilo od klienta z potrdilom prejeta naloge,email_sendemail,True
+poslaelektronsko poročilonewcooperu,email_sendemail,False
+napiši sporociu za prijavno obdobjie Univerze v Ljubljani,email_sendemail,True
+pošlji spletno pošto kolegom s proso za pomoč pri datoteki,email_sendemail,True
+send an email to ana about tomorrow's meeting at noon,email_sendemail,True
+pošlji e-sporočilo na učenkovi roditelji in ji objavi ocene iz letnega izpitja,email_sendemail,True
+Napiši odgovor na Janino e-pošto in dodaj mu podrobnosti o srečanju.,email_sendemail,True
+pošlji e-pošto anitini mami in jo pozovi na rojstni dan,email_sendemail,True
+prosim pošli e-pošto svemu ekipi z obvestilom o spremembah v razporedu,email_sendemail,True
+posli elektronsko sporočilo marku o dogovoru za soboto,email_sendemail,True
+"posli e-pošto na mail @primorskanova.gov.si z naslovom ""Pregled naloge""",email_sendemail,True
+napiši elektronsko sporočilo klari in jo prepričaj k upokojitvi,email_sendemail,True
+posreduj elektronsko sporočilo na info@turizem.si s proso za informacijo o cenah,email_sendemail,True
+prosim pošlji e-pošto kolegom z molitvijo za součinjenost pri dogodku,email_sendemail,True
+posreduj e-pošto aniti s proso za potrditev meetinga,email_sendemail,True
+prosim pošlji elektronsko sporočilo marku o dogovoru za soboto,email_sendemail,True
+Prosimo pošlji mojemu kolegu e-sporočilo o nalogi do konca tedna.,email_sendemail,True
+prosim pošli spletno pošto antonu s sporočilom da bo prišel kasneje,email_sendemail,True
+prosim pošlji mojimi imenom sporočilo na podjetje za preverjanje ponudbe,email_sendemail,True
+pošlji e-pošto na podrocno enoto za potrditev prijave na dogodek,email_sendemail,True
+pošlji elektronsko sporočilo marku z vesti o nalogi,email_sendemail,True
+prosi te da pošlje e-pošto na podjetje in vloči prilogo iz datoteko.pdf,email_sendemail,True
+prosim pošlji e-sporočilo anitini družini o rojstnem dnevu,email_sendemail,True
+odgovorinaonlineporočilostarega strankega partnerja,email_sendemail,False
+"pošlji elektronsko sporočilo marku: ""Ali boš prišel na sestanek v petek ob 14. uri?""",email_sendemail,True
+"prosim, pošli spletno pošto toni z objavom iz zadanjega srečanja",email_sendemail,True
+pošlji Elektronsko poročilo o končanem projektu,email_sendemail,True
+"pošlji e-sporočilo timu s proso: ""Ali ima kdo časa pomagati z analizo podatkov?""",email_sendemail,True
+pošlji elektronsko sporočilo na support@webshop.si z opisom napake,email_sendemail,True
+posli elektroniko poročilo na markov naslov z zahtevo za sodelovanje,email_sendemail,True
+odgovori anitam na njeno e-pošto s potrditvijo srečanja,email_sendemail,True
+"prosim pošli e-pošto aniti o tem, da sem dobil njeno sporočilo",email_sendemail,True
+napiši in pošlji sporočilo na podjetje z molitvijo za ponudbo storitev,email_sendemail,True
+sendaj e-pošto na david@studenti.unil.si z molivo za sklenitev zaključnega dela,email_sendemail,True
+naredi osnutek e-sporočila za klienta o prejetem nakupu,email_sendemail,True
+napiši in pošlji e-sporočilo našim partnerjem z molitvijo za hitro odgovor,email_sendemail,True
+poslanjejo elektronsko pošto na naslov podjetja z zahtevo za informacijo o izdelkih,email_sendemail,True
+posli elektronsko sporočilo marku z vprasanjem ali bo prisoten na nalogi jutro,email_sendemail,True
+"odgovori na elekronsko sporočilo od katere: ""Hvala za informacijo, bomo to upoštevali.""",email_sendemail,True
+pošlji e-sporočilo žani z pozivom na kavo čez dva dni,email_sendemail,True
+posli e-pošto na naslov podjetja z zahtevo za ponudbo,email_sendemail,True
+napiši in pošlji e-sporočilo kolegom z molivo za skrbnostne ugotovitve,email_sendemail,True
+pošlji e-mail na office@agentura.com z zahtjevom za ponudbo potovalnih paketov,email_sendemail,True
+pošlji e-mail kollegam s pozivom na obisk muzeja,email_sendemail,True

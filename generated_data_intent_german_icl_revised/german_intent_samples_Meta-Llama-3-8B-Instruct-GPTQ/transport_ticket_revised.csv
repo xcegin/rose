@@ -1,0 +1,107 @@
+text,label,passed_revision
+Ich brauche ein Zug-Ticket von Freiburg nach Basel. Könntest du es für mich buchen?,transport_ticket,True
+"Ist es möglich, dass ich ein Übernachtungs- und Fahrt-Ticket nach Nürnberg kasse?",transport_ticket,True
+"Sagen Sie mir, ob es noch Tickets gibt auf den Nachtzug von Hamburg nach Stuttgart.",transport_ticket,True
+"Ihre Webseite sagt, dass sie keine Zugtickets anbienden. Könntest du mir bitte eine Alternative empfehlen?",transport_ticket,True
+Ich brauche bitte eine Kombi-Ticket von Hamburg nach Hannover.,transport_ticket,True
+"Kannst du mir helfen, ein Zug-Ticket nach Heidelberg zu buchen?",transport_ticket,True
+Buche ein Zug-Ticket mit Schlafwagen nach Berlin für den nächsten Tag.,transport_ticket,True
+"Sagen Sie mir bitte, wie ich zum Bahnhof komme und ob es Tickets noch verfügbar sind.",transport_ticket,True
+Zwei Erwachsene und drei Kinder möchten am Sonntagmorgen nach Hamburg fahren. Bitte teilen Sie uns die Preise und Verfügbarkeit des Zuges mit.,transport_ticket,True
+"Zeig mir, wie ich an Tickets für die S-Bahn komme.",transport_ticket,True
+Geben Sie mir Informationen über den Zug-Verkehr zwischen Köln und Düsseldorf. Kann man online Tickets buchen?,transport_ticket,True
+"Sag mir bitte, wohin ich am besten auf diese Uhrzeit gelangt werden kann.",transport_ticket,False
+Zeigen Sie mir die Eingangstickets für den Zug nach Köln.,transport_ticket,True
+Buch ein Ticket für den nächsten Samstag nach München.,transport_ticket,True
+Buchst du bitte ein Zug-Ticket nach Stuttgart?,transport_ticket,True
+Wie kann ich ein Zug-Ticket von Hamburg nach Leipzig bekommen?,transport_ticket,True
+Buchen Sie bitte ein Ticket auf den Schnellzug von Köln nach Amsterdam.,transport_ticket,True
+Buche bitte ein Ticket zum Bahnhof Berlin-Spandauer.,transport_ticket,True
+Ich möchte ein Zug-Ticket für eine Person von Hamburg nach Leipzig.,transport_ticket,True
+"Zeig mir, wie ich ein Zug-Ticket nach Stuttgart reservieren kann.",transport_ticket,True
+"Bitte, Hilfe: Ich möchte ein Zug-Ticket von Berlin nach Hamburg direkt vor dem Ausgangsbahnhof erwerben.",transport_ticket,True
+Gebt mir eine Übersicht über alle möglichen Zug-Verbindungen zwischen Hamburg und Hannover.,transport_ticket,True
+Buchen Sie bitte ein Ticket für die Fahrt von Frankfurt nach Stuttgart am kommenden Wochenende.,transport_ticket,True
+Bitte buche ein Ticket zum Bahnhof Frankfurt am Main.,transport_ticket,True
+"Sag mir, wie viel kostet ein Einzelticket auf der Bahnstrecke Hamburg-Leipzig?",transport_ticket,True
+Bitte buche ein Ticket zum Zug nach Frankfurt am Montagnachmittag.,transport_ticket,True
+Kannst du mir bitte ein Zug-Ticket nach Dresden besorgen?,transport_ticket,True
+Bitte buche ein Zug-Ticket mit Schlafwagen von Dresden nach Prag.,transport_ticket,True
+Zeigt mir bitte die Zug-Verbindungen von Stuttgart nach Heidelberg.,transport_ticket,True
+"Buche bitte ein Zug-Ticket nach Stuttgart für morgen früh um 8:00 Uhr.
+Es sollte auch noch Schlafplätze auf dem Zug sein, falls das möglich ist.",transport_ticket,True
+Kannst du mir ein Zug-Ticket nach Heidelberg besorgen?,transport_ticket,True
+Bitte buch' ein Zug-Ticket nach München für die kommende Woche.,transport_ticket,True
+"Zeige mir die möglichen Zug-Optionen von Hamburg nach Kassel an diesem Wochenende.
+Welches ist der günstigste Weg?",transport_ticket,True
+Ich benötige bitte ein Zugfahrtschein für die Reise nach München.,transport_ticket,True
+Bitte buche ein Zug-Ticket nach Dresden mit Schlafwagen für nächsten Tag.,transport_ticket,True
+Buchstelle Ticket nach Stuttgart an diesem Wochenende.,transport_ticket,True
+"Sag mir, wann der nächste Zug nach Frankfurt ist und wie viel kostet er?",transport_ticket,True
+Ich benötige ein Zug-Ticket nach München.,transport_ticket,True
+"Kannst du mir bitte helfen, ein Zug-Ticket von Berlin nach Leipzig zu finden?
+Ich habe leider kein Smartphone mehr und kann nicht online suchen.",transport_ticket,True
+Buche bitte ein Ticket auf den Zug nach Heidelberg für nächsten Samstag.,transport_ticket,True
+Ich habe noch kein Ticket und bin morgen früh nach Leipzig unterwegs – können Sie es dort vor Ort für mich reservieren?,transport_ticket,True
+Ich benötige bitte eine Karte für den Zug von Hamburg nach Leipzig.,transport_ticket,True
+"Kannst du mir helfen, zwei Personen auf dem Zug nach Hannover zu buchen?",transport_ticket,True
+Ich benötige bitte ein Transport-Ticket von München nach Frankfurt.,transport_ticket,True
+"Sagen Sie mir, wann ich am besten zum Bahnhof kommen sollte, um mein Ticket nach Hamburg abzuholen.",transport_ticket,True
+Buche bitte ein Ticket für den nächsten Zug nach Hamburg.,transport_ticket,True
+Ich suche ein Zug-Ticket von Berlin nach Dresden. Kannst du das für mich buchen?,transport_ticket,True
+"Ich möchte bitte ein Zug-Ticket nach München reservieren.
+Bitte kontaktiere mich zurück, wenn dies möglich ist und fragt danach den Preis.
+Ich benötige ein Ticket für eine Person vom Bahnhof Frankfurt am Main zum Hauptbahnhof Berlin.",transport_ticket,True
+Buchen Sie bitte ein Ticket für den Zug nach Dresden morgen früh.,transport_ticket,True
+Ich möchte gerne ein Zug-Ticket mit Schlafplatz von Berlin nach Hamburg für den nächsten Tag kaufen.,transport_ticket,True
+"Sagt mir, wann der nächste Zug nach Frankfurt ist und kann ich online Tickets buchen?",transport_ticket,True
+"Sagen Sie mir, wie viele Tickets ich benötigen würde, um von München nach Frankfurt zu reisen.",transport_ticket,True
+Buche bitte ein Ticket zum Bahnhof Frankfurt am Main Hbf.,transport_ticket,True
+Bitte buche ein Ticket für den nächsten Zug nach Augsburg und reserviere auch einen Schlafplatz.,transport_ticket,True
+Ich brauche ein Zug-Ticket von München nach Frankfurt.,transport_ticket,True
+Buche bitte ein Zug-Ticket von Stuttgart nach Heidelberg.,transport_ticket,True
+Kannst du bitte ein Ticket zum Bahnhof Stuttgart reservieren?,transport_ticket,True
+Zeigen Sie mir die verfügbaren Einfach-Klassen-Preise auf den Zügen nach Berlin.,transport_ticket,True
+Ich benötige ein Zugfahrtschein nach München.,transport_ticket,True
+Stellen Sie mir bitte ein Angebot für ein Zug-Ticket nach Freiburg vor.,transport_ticket,True
+Buchen Sie bitte ein Zug-Ticket nach Frankfurt am Montagvormittag.,transport_ticket,True
+Buchst du bitte ein Ticket zum Bahnhof Berlin Hauptbahnhof?,transport_ticket,True
+Können Sie mir helfen bei der Buchung eines Tickets auf dem Nacht-Zug von Berlin nach Dresden?,transport_ticket,True
+"Sagen Sie mir, wann der nächste Zug nach Dresden ist und ob es noch Tickets gibt.",transport_ticket,True
+"Google, ich benötige ein Zug-Ticket nach Kassel. Kannst du es auch für mich buchen?",transport_ticket,True
+Zeige mir bitte die Eintrittskarten für den Zug.,transport_ticket,True
+"Sagen Sie mir, wann der nächste Zug nach Stuttgart abfährt?",transport_ticket,True
+Ich benötige bitte ein Zug-Ticket.,transport_ticket,True
+"Zeig mir, wie viel es kostet, wenn ich ein Einzelfahrer-Zugticket nach Frankfurt benötigen werde.",transport_ticket,True
+Ich brauche ein Zugfahrtschein nach München.,transport_ticket,True
+Google kann man auch Tickets online buchen? Ich brauche eines nach Stuttgart.,transport_ticket,True
+"Bitte, buchen Sie ein Ticket auf den Zug von Frankfurt nach Stuttgart.",transport_ticket,True
+Ich benötige bitte ein Zugfahrten-Ticket.,transport_ticket,True
+Bitte buche ein Ticket vom Bahnhof Berlin zum Flughafen Schönefeld für morgen früh.,transport_ticket,True
+Buchstickets auf den Zug nach Stuttgart.,transport_ticket,True
+Gibst du auch Zimmerkarte bei deinem Zug-Ticket an?,transport_ticket,True
+Zeig mir die Eintrittskarte zum Zug nach Berlin.,transport_ticket,True
+Ich brauche ein Zugfahrten-Ticket.,transport_ticket,True
+"Sagt mir bitte, wie viele Tage vorher ich mein Zug-Ticket buchen sollte.",transport_ticket,True
+Ich brauche ein Zug-Ticket nach München.,transport_ticket,True
+Können Sie bitte ein Zug-Ticket von Leipzig nach Chemnitz für meine Reise morgen buchen?,transport_ticket,True
+Zeig mir die Einfahrtskarte für den Zug von Stuttgart nach Heidelberg.,transport_ticket,True
+Kannst du mir bitte eine Eintrittskarte für den Zug nach Frankfurt an der Main reservieren?,transport_ticket,True
+Ich möchte gerne ein Zugfahrten-Ticket nach München für morgen.,transport_ticket,True
+Buchst du bitte ein Ticket zum Bahnhof Frankfurt am Main?,transport_ticket,True
+Buche bitte ein Ticket zum Bahnhof Frankfurt am Main.,transport_ticket,True
+"Kannst du mir helfen, ein Zug-Ticket nach Dresden zu reservieren?",transport_ticket,True
+Bitte reservieren Sie ein Zug-Ticket nach Berlin für den kommenden Monat.,transport_ticket,True
+"Bitte reserviere ein Zug-Ticket von Hannover nach Köln für nächste Woche.
+Gibt es Möglichkeiten, dass wir uns in einem anderen Waggon treffen können?",transport_ticket,True
+Bitte buchst du ein Ticket für meine Schwester und mich vom Flughafen Düsseldorf nach Hamburg.,transport_ticket,True
+Wir benötigen zwei Tickets vom Zug nach Nürnberg. Kannt du uns helfen?,transport_ticket,True
+Kannst du bitte mein Zugticket nach Berlin buchen?,transport_ticket,True
+Zeig mir bitte die Eintrittskarte für den Zug.,transport_ticket,True
+"Sag mir bitte, wann ich am besten ankommen kann und wieviel kostet der Fahrschein?",transport_ticket,True
+Ich möchte bitte ein Transport-Ticket nach Berlin.,transport_ticket,True
+Wo kann ich mein Zug-Ticket nach Stuttgart kaufen?,transport_ticket,True
+Zeigen Sie mir bitte alle möglichen Zug-Tickets nach Dresden.,transport_ticket,True
+Buch' ein Ticket für den nächsten Samstag nach Frankfurt am Main.,transport_ticket,True
+"Führen Sie mich durch den Prozess, um online ein Zug-Ticket nach Köln zu reservieren?",transport_ticket,True
+Wo kann ich ein Zugfahrten-Ticket nach Stuttgart für die kommende Woche finden?,transport_ticket,True

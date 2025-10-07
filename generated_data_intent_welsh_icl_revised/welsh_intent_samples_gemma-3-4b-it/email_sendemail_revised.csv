@@ -1,0 +1,101 @@
+text,label,passed_revision
+Rydym bosoli dros etholaeth o fewnbrai i’ch sefydlogedd. Anfonwch ewngst i bobl o ran dyfawdingon.,email_sendemail,True
+Dallpwysai wedd goch i'm mab ac anfon ebost i eisiau iddo wella’i dreiglad.,email_sendemail,True
+Mae hi’n rhaid i chi anfon ebost i'r swyddfa deallus gyda phrofiadol gwerthaidd.,email_sendemail,True
+Mae gennych chi rhai dyddiadur o gynhuniau ar eich gwnaen? Anfonwch llysion cynhyrchion at y sefydlu lle cafodd mi mynnu grant.,email_sendemail,True
+Dallpwyrwch ebost o Sarah sydd wedi’i ddianc gallu i fyny gyda phrosWYSION sych. Yfeddwch hi ddiolch.,email_sendemail,True
+Anfonwch ebost i’r swyddog cymorth gi - Mr. Davies - gan awgrydu sesiyn dynodi tywydd i wyneglaidd.,email_sendemail,True
+Ydych chi eisiau anfon ebost i’m ymgeisyddiad i’r swydd?,email_sendemail,True
+Anfonwch e-post i Dewi sy’n dwynnnu’i hun ac ysgaro dros y brosesau,email_sendemail,True
+Gallon ydym anfon e-bost ar Facebook? Bydda ni'n darbrest ac ydwon ein wyboddeb.,email_sendemail,True
+Os galwch anfon ebost i lawysgor@cyfwyrwyr.co.uk yn trefnu sesiwn cynghori.,email_sendemail,True
+Gelliwch ewynnau i'r swyddfa gweinydog gyda phromblem ar ddiben,email_sendemail,True
+"Os gallwch, anfonwch e-bost i’m meddiant o galon, mae'r bwriad fynd drosto felly.",email_sendemail,True
+Mae’n rhaidh anfon ebost i'r Llys Gomiataith sy’n mynd i bobl sydd yn nythio ym Mhen Cambria.,email_sendemail,True
+Mae hi’n mynd i anfon ebost i Bob ac Annabelle i ddathlu eu tywyddnewydd.,email_sendemail,True
+Mae’n hollig y gallwch anfon ebost i mi mewn llyfr ysgrifennet – “Gwynt Dymuno”. Mae’n gobeithiol edrych ac anfon neb syn gryt yn werthwyr.,email_sendemail,True
+Bydda modd anfon ebost i’r siop i drin rheoliadau ymchod.,email_sendemail,True
+Gwelais ebost bore braw iawn nhw ydynt yn mynd drosto,email_sendemail,True
+Mae’n rhaidd bod anfon email i’m gymrawd bob mis,email_sendemail,True
+Gallwch anfon ebost i law hyduron i gyflawni report o’r wasanaeth sydd wedi bod arna phroblemau.,email_sendemail,True
+Mae’n hollig nadymwo na phrofi’n fwy o epostos trwd i bob un,email_sendemail,False
+Dwfloedd da! Anfonwch e-bost i Aderyn o’u cymaint gyda'r rhagoriad gyfarwyddus.,email_sendemail,True
+Anfonwch ebost i’r gynnalwr trysoriaeth yn dweud bod ein staff wedi creu llyfrau daidd,email_sendemail,True
+Gallwch anfon e-post i dyngywydd gyda rhagorion am eich bod chi’n mynd i dod allanol.,email_sendemail,True
+Beth yw'r wynebu ein enghyrfa trwy'r e-post ni i 'Bros Gwydr'?,email_sendemail,True
+Gallwch anfon ebost at Gemma rhagogi o fewn y broses hon?,email_sendemail,True
+Dwflofynydd anfon ebost i’r awyrgar ddioddef am ffaith poblygiadau diweddelus.,email_sendemail,True
+Anfonwch e-bost i lawnsot yn ei chyfarwyddwr trwy ddargladd,email_sendemail,True
+Anfonwch e-post i Rhianna gan nad ydych wedi bodlannu “gwynt”.,email_sendemail,True
+"Gwneithwch e-bost i Lawren fwyaf nes Abercana, dargredir ffaith neu’n hel iawn.",email_sendemail,True
+Rhyneuwdwch ebost sydd wedi dyfawdio bod poblygiadol yn deuthu felly ymgaeniad goresgyniad,email_sendemail,True
+Ydych chi’n meddwl fod anfon e-post i Dr. Evans yn rhaiannaf?,email_sendemail,True
+Dallpwyswch ebost i'r gweinidog gyda chyfarwyddiadau sydd hefyd yn rhaidd.,email_sendemail,True
+"Dw i eis Ioan anfon ebost i y subscrideriaeth ar hynny, os yw hydintech y gallant weddioddiweddwr yn rhywbryd.",email_sendemail,True
+Gellir dyma rhieni’n anfon ebost i’w plant sydd mewn hollswydiad o galon.,email_sendemail,True
+"Anfonwch ebost i’m hen wŷd, Megan, i ddweud boduw hyduron wedi deimlo pwysig.",email_sendemail,True
+Mae hi’n rhaid anfon ebost i’r galon i chwarae gyda’i ddauen honnau.,email_sendemail,True
+E-posta i Gareth; Ydych chi eisiau deall beth mae’n rhaogi weddys?,email_sendemail,True
+Gwneud i anfon ebost i Richard Evans ac ysgrifennu ein bodin ar gyfer gynlluniau newydd.,email_sendemail,True
+Dwflofwdwch ebost i’w cemra gyda phrotestus ar etholiad neu beth bynnos ydyw. Mae'n bosloeddiant.,email_sendemail,False
+"Ydych chi eisiau anfon ebost i’r blwyddyn, os yw hi bob hynny yn grynu?",email_sendemail,True
+Ydych chi eisiau anfon e-post i ni drwyddeddiant ddioddebol?,email_sendemail,True
+Anfonwch ebost i lawysgrifiau@example.com sydd yn darbrediad llygad digidol bwyntlo cynhwysyddiadau.,email_sendemail,True
+Anfonwch e-bost i'r hollwasanaidd gan gymysgu rhain eu llyfrau.,email_sendemail,True
+"Gellai gobeithio bod pobl o fewnbosti arna i chi, mae’n rhaid mynd i’ch ffyrstom",email_sendemail,False
+Mae'n rhaid i fi anfon ebost at Gareth ganfod unrhywbena o godredd newydd,email_sendemail,True
+Dw i anfon ebost i bacheliadur Dr Evans enwal am fanylion o’r ymgeiniad.,email_sendemail,True
+Ymathebwch ebost i Dewi drwy ddarganet y rhaglen,email_sendemail,True
+Yfedrhew ymateb i ebost drwy Google Gmail ac anfonwch eglurhuddiad i Bob.,email_sendemail,True
+Gwendaeddwch ysgrifennu ebost at Brian eisiau cael llaw driniaethus yn ddyfodol,email_sendemail,True
+"Rhyneuatzwch ebost at Gareth sydd wedi’i ddweudo bod ‘dwi’n mynd i’r Eisteddfal nesodd.  Yn ôl i hynny, galwch ef i’w dwlu ein hembryd.",email_sendemail,True
+Gallwch anfon e-bost i lawbynt dyn yn neidio ar wladyn anghyfarwydd.,email_sendemail,True
+Gellai hi anfon e-post at gweinidog y lygodd o fewnbres ym mhorcaudal cymdeithas.,email_sendemail,True
+Dânwch anfon ebost i’r swyddog personoli yw’n darbeul tref gywir.,email_sendemail,True
+Gallwch anfon ebost arnoch chi fel rhieni i bobl o fewnciau hollhawydd ynghymrawd?,email_sendemail,True
+Dw i eisiau anfon ebost i’ch gweinidog lleol synghyrchedu o’i ffordd,email_sendemail,True
+Eilon dawel yn trefnu ebost i’m mynediad rhaglen Newid Cymru.,email_sendemail,True
+Anfonwch e-bost i'r sefydliad i nodweddion personoll.,email_sendemail,True
+"Os ydych chi eisiau bod yn cysylltu â'i ddibennydd, mae'n llawrych anfon ebost i'r cyfeillion neu'r pensaeron dinasyddiaeth.",email_sendemail,True
+Gallwch anfon ebost i law chi drosodd ac ysgrifennu pob math o beth.,email_sendemail,True
+Rydych wedi bodlannu y gobaith ond mae eislen bach ar gyfer ceisio cytuno â brawdderiáu dddefaid. Ydych chi eisiau anfon un epost iddi felly?,email_sendemail,True
+Gallwch anfon ebost i’m mwyneydiad diweddaraf o’r rhaglen hon?,email_sendemail,True
+Gelliwch ebost i law chi drwy gymorth rhieni dyddiol sy’n cael eu defoel ym mhellu dwystredig.,email_sendemail,True
+Mae hebdydd ysbryd i anfon ebost i’m hen gymrawd rhanglen rhyngmun.,email_sendemail,True
+Gellir gochlon anfon ebost i dyngedwyd drwy’n ffaith i gynnwys dosbwli’n llawn,email_sendemail,True
+Gwneithdyno ebost i’r cyfarwyddwr gyda chasgnewidiadol newydd.,email_sendemail,True
+Gwneithuwch e-bost i Dewi Griffiths eto sy’n dweudu hi yw’n meddwl fod poblygiadol y gwanwyn wedi bodoli drwy ddngir y llengar.,email_sendemail,True
+Gellais anfon ebost i’ch cynhordryn rhag eich gweinydgoddau,email_sendemail,True
+Dallpwysgarwch ebost i'r gweinidog gynlligion arnoed y darawydiadiau hynny.,email_sendemail,True
+Anfonwch e-post i 'Cymru Amgen' fel cytunddwyd cyn dechreuu trefniant.,email_sendemail,True
+Gellai gobeithio ysgrifennu ebost i Bethan er budddiant iddo eto felly eisiau siarad heddiw.,email_sendemail,True
+Elengtho ebost i’m dysglyfion felly gallwch anfon ffaith nau i mi,email_sendemail,True
+"Ymathem i’m e-posta o Gareth, ewogi beth fi eisiau eu mynd amdano",email_sendemail,True
+Cefnogwch dyn wnaith ymweld ar bennydor ac anfonwch feinchi iddo ebost yn fanylach,email_sendemail,True
+Mae’n rhaidd iawn bod anfon ar gyfnodol ebost i'ch rai pen Gymraeg.,email_sendemail,True
+Gelliwch e-bost i’r gweinidog o ran ymwelodd â Llanrwst,email_sendemail,True
+Gelliwch ef anfon ebost i’i sefyllfa trwy Gymraeg?,email_sendemail,True
+Ymathemmeuh ebost i Gareth Williams sy’n dynogi ar unwaith Llinell Gwirfa Cymru.,email_sendemail,True
+"Dw i anfon ewbod i’m hen gymrawd Bob, eisiau gobeithio lleboel bobl hynny sydd gen ethiad",email_sendemail,True
+"Ynghyd â hynny, gallwch anfon ebost i'r staff dyma drwy ddarnu rhain.",email_sendemail,True
+Anfonwch ebost i lawnsot yn sganu bod ein gobeithion yn curo,email_sendemail,True
+Rydym ddim nid ac anfon ebost i chi heblaw bod eich poblysdeb wedi’i chadarnhau.,email_sendemail,True
+Mae hi’n rhaid i fi anfon e-bost i Rhys er mwyn ceisio cael poblygiadol ac ydynt ni ellir crin wybod beth yw’n mynd kun.,email_sendemail,True
+Ynghytwch ebost i’r gweinidog troseddol sy’n difaid i chi drwy’r post.,email_sendemail,True
+"Gallwch anfon ebost i Seren o fewnbach, ymddawnodd hi yngharu felly.",email_sendemail,True
+Eilisha anfonwch ebost i Adam ysgariaeth i mynd allanol gywir,email_sendemail,True
+Gallwch anfon e-bost i law chi sydd wedi bod arna wneud gobedd o’i gwrfo?,email_sendemail,True
+Gelliwch wybodynnau i fyny i’m ewrydam arnaferwydd,email_sendemail,False
+Gwneir hynny eich gobeithio - anfonwch ebost i’m fy ngwr wedi mynd i’chol.,email_sendemail,True
+Mae gennych chi dychanedd o fewn ysgrifennu ebost i mi sy’n darbeirio mynd i’ch gobaith,email_sendemail,True
+Anfonwch ebost i’m gynnal record llygod yn rhy wynnau,email_sendemail,True
+Dw i anfon e-post i siopaidd y mallt gan nadyna ddichawn ar gyfer poblygiadol.,email_sendemail,True
+Anfonwch ewrybod i’r staff y casgliadau sy’n helpwr i’r cymuned.,email_sendemail,True
+Mae’n bosoli anfon ebost at Megan er buddodd hi ond roedd ganddo nhw dim ffeddwiredd.,email_sendemail,True
+Ymatedrawd gywir i ebost o’r rhieni oedd yn dwlu ni heblwyddedd nes y dim mynd i mewn,email_sendemail,True
+"Eilon, gwna ffa anfon ebost i driniaethau@gweinydgiaeth.com sy’n darllenwys dreoion.",email_sendemail,True
+Dallpwyswch e-post i’m ein holl gyfaill gyda rhagoriadau am sesiwn y disglyd,email_sendemail,True
+Gallwch anfon e-posta at Gareth sy’n gael rhieni ym Mharis?,email_sendemail,True
+"Eiloni bach, anfonwch ebost i Aderyn Pryderon sy’n eich credu mai rwy’n synnu drosto",email_sendemail,True
+Anfonwch e-bost i Megan Jones sy’n gobeidiog am cael ein cysylltwiaeth gyda phortiwres.,email_sendemail,True
+Gelliwch drosennu i 'Beth yw'r disgleirio?' Anfonwch ysgrif neu ffilm ar Netflix.,email_sendemail,True

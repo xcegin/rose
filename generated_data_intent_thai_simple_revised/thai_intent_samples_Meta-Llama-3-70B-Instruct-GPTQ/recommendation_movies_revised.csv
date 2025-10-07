@@ -1,0 +1,101 @@
+text,label,passed_revision
+ฉันกำลังมองหาหนางใหม่ที่ออกมา มีคน추천อะไรให้ฉันไหม,recommendation_movies,True
+อยากได้รับ추천หนังจากคุณ หนังประเภทไหนที่ควรไม่พลาด,recommendation_movies,True
+เมื่อวานฉันดูหนังเก่าที่เคยดูก่อนแล้วยังไม่เบื่อเลย คุณมีหนางดีๆ ให้추천ไหมคะ,recommendation_movies,True
+เพิ่งดูหนังก็เลยถามว่าคุณชอบดูหนังประเภทไหนมากที่สุด,recommendation_movies,True
+อยากดูหนังที่สนุกและโรแมนติกสุด มี추천ไหม,recommendation_movies,True
+"เราสนใจดูหนังสักเรื่อง คุณเคยดู "" roma"" มั๊ยมีเรื่องอื่นที่คล้ายกันบ้าง",recommendation_movies,True
+ฉันเบื่อหนังก่อนหน้านี้แล้ว คุณแนะนำหนังให้ฉันได้มั้ย,recommendation_movies,True
+หนังที่ฉันชอบที่สุดคือดράมา ส่วนคุณละ ชอบดูหนังประเภทไหนครับ,recommendation_movies,True
+อยากดูหนังสักเรื่องที่สนุกๆใครมีแนะนำบ้าง,recommendation_movies,True
+คุณสามารถแนะนำภาพยนตร์แนวโรแมนติกให้ฉันได้หรือไม่ ฉันต้องการดูหนังก่อนนอน,recommendation_movies,True
+ใครมีคำแนะนําหนังนідีที่ดีว่าคะ,recommendation_movies,True
+มีใครแนะนำหนังใหม่ๆ ที่สนุกมากไหม,recommendation_movies,True
+ฉันกำลังมองหาหนางที่เหมาะกับวัยรุ่น คุณแนะนำหนังใดได้มั้ย,recommendation_movies,True
+เพิ่งออกจากโรงหนังกับแฟนมาค่ะ ตอนนี้ต้องการดูหนังที่บ้านซักเรื่องค่ะ ช่วยแนะนำหนังดีๆ หน่อยค่ะ,recommendation_movies,True
+เพิ่งออกจากโรงหนังก็เห็นโปสเตอร์หนังใหม่ แต่ไม่รู้ว่ามันดีหรือเปล่า คุณลองดูแล้วเป็นไงก็ बतามาหน่อย,recommendation_movies,True
+ผมกำลังมองหาหนังใหม่ ที่น่าสนใจ คุณเคยดูมั๊ย,recommendation_movies,True
+ถ้าผมอยากดูหนังแนว科幻 คุณจะมีคำแนะนำ nàoบ้าง,recommendation_movies,True
+ดูทีวีเต็มไปหมดแล้ว ไม่รู้จะดูอะไรต่อไป คุณมีคำแนะนำหนังดีๆ ให้ได้ไหม,recommendation_movies,True
+ตอนนี้ฉันมีเวลาว่างหลายชั่วโมง คุณมีหนังดีที่ควรดูไหม,recommendation_movies,True
+ฉันกำลังมองหาหนังใหม่ที่เพิ่งออกมา คุณได้ดูแล้วไหม,recommendation_movies,True
+หากท่านเคยดูหนังเรื่องไหนที่สนุกดี ควรแนะนำให้ฉันด้วยค่ะ,recommendation_movies,True
+ผมรักหนังก็ชอบดูแล้วแต่ไม่รู้ว่าควรดูเรื่องอะไรต่อ คุณมีเคล็ดลับใดให้,recommendation_movies,True
+พอดีไม่รู้จะดูหนังอะไรดีเลยขอคำแนะนำหน่อย,recommendation_movies,True
+ถ้าคุณไม่ว่าง ดูหนังกับเพื่อนฉันไหม เราจะเลือกหนังด้วยกัน,recommendation_movies,True
+หากคุณไม่ว่าง ดูช่องไหนก็ได้ แต่ถ้าอยากดูหนังก็ดี,recommendation_movies,False
+เพื่อนบอกให้ดูหนังนั้น หนังarella มาวagenta แต่เราไม่รู้ว่าเป็นหนังเก่าหรือใหม่ คุณทราบไหม,recommendation_movies,True
+อยากถามว่าคุณชอบดูหนังแนวอะไร ผมจะได้แนะนำให้,recommendation_movies,True
+คุณมีแนะนำภาพยนตร์เรื่องไหนที่สนุกด้วย,recommendation_movies,True
+ผมอยากได้ข้อมูลเกี่ยวกับภาพยนตร์ที่ออกใหม่สุด คุณรู้จัก映画ใดบ้างที่เร็วๆ นี้,recommendation_movies,True
+อยากดูแล้ว ต้องการแนะนำหนางที่ดีที่สุดค่ะ,recommendation_movies,True
+ใครเคยดูหนังที่ดีที่สุดในตอนนี้ คุณมีคำแนะนำให้เราไหม,recommendation_movies,True
+ฉันเบื่อหนังเก่าแล้ว อยากได้추천หนังใหม่สักเรื่อง,recommendation_movies,True
+"ใครเคยดู ""หนังสงครามจีน"" บ้าง รีวิวหน่อยครับ",recommendation_movies,True
+หากคุณเป็นแฟนหนังก็โปรดรับคำถาม ผมอยากทราบว่ามีเรื่องอะไรให้ดูที่ดี,recommendation_movies,True
+"ใครเคยดูหนัง ""Matrix"" บ้าง รีวิวหนังนั่นให้ฉันที",recommendation_movies,True
+มีหนังใหม่ ๆ ที่ออกมาในช่วงเวลานี้บ้างไหม ฉันอยากดูสักเรื่อง,recommendation_movies,True
+ฉันต้องการดูหนังตลก สารวัต nào ดี,recommendation_movies,True
+อยู่บ้านว่างๆไม่รู้จะทำอะไร ดูหนังก็okt 慢 จะเอาหนังเรื่องไหนดีนะ,recommendation_movies,True
+อยากดูและครับ มีหนังใหม่ๆ ที่น่าสนใจเลย,recommendation_movies,True
+อยากดูแล้ว แต่ไม่รู้เลือกเรื่องอะไรดี คุณช่วยแนะนำหนังกับเราได้ไหม,recommendation_movies,True
+เพิ่งดูหนังมาล่าสุด เรื่องอะไรที่ควรดูต่อไปนะ,recommendation_movies,True
+คุณมีคำแนะนำหนังดีๆให้ฉันไหม เร็วๆนี้ฉันต้องการดูหนังที่สนุก,recommendation_movies,True
+เพื่อนฝูงมีหนังไม่เสียช่วยแนะนำหน่อยนะ,recommendation_movies,True
+อยากดูละครซีรีส์อะไรดี ก็ขอถามว่าคุณมีคำแนะนำไหม,recommendation_movies,True
+ผมไม่รู้จะดูหนังเรื่องอะไรดี คุณช่วยแนะนำที,recommendation_movies,True
+ผมไม่รู้จะดูหนังเรื่องอะไรดี วันนี้คุณมีแนวทางหนังดีๆไหม,recommendation_movies,True
+ตอนนี้กำลังมองหาภาพยนตร์ที่เหมาะสำหรับค่ำคืน สักสองสามเรื่องที่คุณชื่นชอบนะ,recommendation_movies,True
+ฉันต้องการดูหนังสักเรื่องที่คนไทยชอบมากที่สุด คุณทราบว่าหนังเรื่องไหนเป็นที่ชื่นชอบของคนไทย,recommendation_movies,True
+อยากดูหนังสักเรื่อง คุณชอบหนังประเภทไหน,recommendation_movies,True
+ใครเคยดูหนังเรื่องล่าสุดบ้าง ขอมabboon มันสนุกมาก,recommendation_movies,True
+คุณชอบดูหนังประเภทไหนกัน ฉันห หนังใหม่มาประสมนึง,recommendation_movies,True
+ใครเคยดูมะลิ ด้วยมันสนุกมากๆ เลยคิดว่าคุณอาจจะรู้เรื่องที่น่าสนใจ,recommendation_movies,True
+อยากดูหนังกับแฟน จะเอาหนังรักมา추천กันไหม,recommendation_movies,True
+อยากดูหนังตลก Recommends หนังเรื่องไหนที่สนุกสุด,recommendation_movies,True
+ใครเคยดูแล่นังเรื่องอะไรที่ทำให้ติดตามตลอดเล่ามา,recommendation_movies,False
+คุณมีคำแนะนำหนังใหม่ๆไหม คิดว่าฉันอาจจะชอบ,recommendation_movies,True
+อยากดูหนังมีที่ไหนที่น่าสนใจบอกผมสิ,recommendation_movies,True
+ตอนนี้ฉันไม่มีเวลาดูแล้ว แต่ถ้ามีเวลา ฉันต้องการดูหนังเรื่องอะไรที่ดีที่สุด,recommendation_movies,True
+"ใครเคยดูหนัง "" Tên film"" บ้าง เรามีคะแนนโหวตกัน",recommendation_movies,True
+"ใครเคยดู ""Movie Title"" บ้าง ฉันอยากได้ยินความเห็นของคุณ",recommendation_movies,True
+อยากดูหนัง แต่ไม่รู้ว่าเลือกเรื่องอะไรดี,recommendation_movies,True
+ใครเคยดูหนังก็บอกนะ ฉันต้องการดูหนังที่โดนใจคนส่วนใหญ่,recommendation_movies,True
+อยากดูหนังกับคุณ แต่ไม่รู้จะเลือกเรื่องอะไรดี,recommendation_movies,True
+หากคุณกำลังมองห้าหนังรัก แนะนำหนังเรื่องใดดี,recommendation_movies,True
+อยากดูหนังสยอง แต่ไม่รู้ว่าควรดูละเอียด เรียกว่าไร,recommendation_movies,True
+"ใครเคยดูแลอนิเมชั่นเรื่อง ""Your Name"" บ้าง รีวิวหน่อยค่ะ",recommendation_movies,True
+ฉันอยากดูหนังสักเรื่องที่สนุกๆ มีใครแนะนำบ้างไหม,recommendation_movies,True
+อยากดูหนังใหม่ แต่ไม่รู้จะเลือกเรื่องไหน ด้วยคุณช่วยแนะนำที,recommendation_movies,True
+เพิ่งว่างได้เวลาดูหนัง เราอยากได้รายการหนังจากคุณ,recommendation_movies,True
+อยากดูหนังแต่ไม่รู้เลือกเรื่องอะไรดี ช่วยแนะนําหน่อยได้ไหม,recommendation_movies,True
+อยากได้ขอคำแนะหนังที่กำลังมาแรงตอนนี้ค่ะ สารภาพว่าติดตามหนังไม่ได้,recommendation_movies,True
+อยากดูหนังสักเรื่องที่โรมคอมร่วมสมัยกับเพื่อน แต่ไม่รู้จะเลือกเรื่องใดค่ะ ช่วยแนะนำหนังดีค่ะ,recommendation_movies,True
+ผมกำลังมองค้นหาหนังสุดฟิน ต้องขอคำแนะจากคุณเลย,recommendation_movies,True
+ผมกำลังคิดจะดูหนังวันนี้ คุณมีเรื่อง nàoที่เป็นossal film ที่ต้องดูครับ,recommendation_movies,True
+หาหนางดีสุดในตอนนี้มีเรื่องไหนที่ควรดู,recommendation_movies,True
+เพื่อนเอ๋ย หนังที่คุณชอบมากที่สุดคืออะไร,recommendation_movies,True
+หาหนังไม่มีติดตาม คุณพอจะมีเรื่องที่ดีที่สุดมrana คำแนะนําบ้างคะ,recommendation_movies,True
+จะดูมีอะไรสนุกๆ ที่ฉันพลาดไปบ้าง เราหาหนังมาดูกัน,recommendation_movies,True
+ใครเคยดูหนังใหม่ล่าสุดบ้าง รีวิวหน่อยได้ไหม,recommendation_movies,True
+"เพิ่งดูหนังเรื่อง ""Avengers"" จบ มีหนังที่คล้ายกันไหม ควรดูมั้ง",recommendation_movies,True
+ฉันกำลังมองหาหนังตลกที่ดีที่สุด คุณมีข้อเสนอแนะอะไรสำหรับฉัน,recommendation_movies,True
+ฉันกำลังมองหาหหนังดีที่เพิ่งออกมา มีใครแนะนำบ้างได้ไหม,recommendation_movies,True
+เพื่อนบอกว่ามีหนังมาดู แต่ไม่รู้จะเลือกเรื่องไหน ด้วยคนพูดถึงหนังหลายเรื่องเลย,recommendation_movies,True
+ถ้าอยากดูหนังน่าประหลาดใจ ต้องดูแล่นางิเรื่องไหน,recommendation_movies,True
+หากคุณเคยดูหนังที่ดีที่สุดในตอนนี้ โปรดบอกฉันเลย ฉันต้องการดูแล,recommendation_movies,True
+เพิ่งดูหนังมาล่าสุด เราไม่ชอบเท่าไรเลย คุณมีเรื่องที่ควรดูมั้ย,recommendation_movies,True
+อยากดูหนังใหม่สักเรื่องที่น่าสนใจ คุณรู้จักเรื่องอะไรบ้าง,recommendation_movies,True
+ใครมีคำแนะนำหนังดีดีให้ฉันฟังมั้ยคะ ฉันต้องการดูแล้วแต่ไม่รู้ว่าจะเลือกเรื่องไหน,recommendation_movies,True
+อยากดูหนังใหม่ แต่ยังไม่รู้ว่าจะเลือกเรื่องไหนดี คุณมีแนะนำไหม,recommendation_movies,True
+มีใครแนะนำหนังรักโรแมนติกสักเรื่องไหม หนาวๆ ดูแล้วยังไม่มีคน추천เลย,recommendation_movies,True
+ฉันไม่รู้จะดูหนังเรื่องอะไรดีในตอนนี้ คุณสามารถแนะนำได้ไหม,recommendation_movies,True
+หนังก獣ส่วนใหญ่ที่ฉันดูแล้วไม่ประทับใจเลย คุณมีแนวทางใหม่ไหม,recommendation_movies,True
+อยากดูหนังมีความรู้สึกเหมือนกันคุณมีแนะนำบ้างไหม,recommendation_movies,True
+ฉันอยู่บ้านในวันนี้และต้องการดูหนัง คุณมีคำแนะนำหนังไหนสำหรับฉัน,recommendation_movies,True
+อยากดูแล่นangi เรื่องที่ชอบที่สุดคืออะไร,recommendation_movies,False
+อยากดูหนังมั๊ยคะ แต่ไม่รู้เลือกเรื่องไหนดี,recommendation_movies,True
+ใครเคยดูหนังน่าสนใจบ้าง ควรดูที่ไหน,recommendation_movies,True
+ใครเคยดูหนังใหม่ๆ บ้าง추천ให้ผมได้ไหม,recommendation_movies,True
+ฉันกำลังมองค้นหาหนังดีๆ แต่ยังไม่รู้ว่าจะเลือกเรื่องไหน คุณช่วยแนะนำหน่อยได้ไหม,recommendation_movies,True
+อยู่บ้านว่างๆ ไม่รู้จะดูหนังอะไรดี ใครมีข้อเสนอแนะบ้าง,recommendation_movies,True

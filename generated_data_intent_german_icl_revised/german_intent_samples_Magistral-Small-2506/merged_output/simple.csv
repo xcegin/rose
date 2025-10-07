@@ -1,0 +1,995 @@
+text,label
+ich möchte ein Ticket für den Bus nach Frankfurt kaufen,8
+Zeig mir alle meinen eingestellten Wecker an.,0
+"spielen Sie das Hörbuch ""Der Alchimist"" ab",6
+wie viele Alarme sind gerade programmiert,0
+Buchen Sie uns zwei S-Bahn-Tickets nach Dresden.,8
+wie viel kostet ein Einzelticket für die U-Bahn?,8
+Ist Schnee in den Alpen für nächstes Wochenende vorhergesagt?,9
+"die Lautstärke ist zu hoch, mach sie leiser",1
+Gibt es Schneefall in den Schweizer Bergen?,9
+Bitte umreiche die Uhrzeit von 14:30 MEZ (Mittlere Europäische Zeit) in CST (Chinesische Standardzeit).,4
+ist dieser Film sehenswert?,7
+bitte entferne den Meeting-Termin vom 20. März meines Kalenders,2
+mach die Lautstärke kleiner,1
+"ich möchte prüfen, ob ein Alarm für 7 Uhr morgens active ist",0
+Buchen Sie für mich ein Bahnticket von Stuttgart nach Nürnberg für morgen früh.,8
+"was ist der beste Weg, um Möhrenkuchen zu backen?",3
+bitte entferne das Treffen mit Anna aus dem Kalender,2
+Wie hoch ist die Luftfeuchtigkeit heute in Berlin?,9
+Konvertieren Sie 17:45 GMT+1 in die Zeitzone von Dubai.,4
+die Lautstärke herunterregeln,1
+Wo finde ich ein einfaches Rezept für selbstgemachte Pizza?,3
+kannst du mir eine spannende Action-Komödie für das Wochenende empfehlen?,7
+"gibt es einen Film, der mir gefallen könnte?",7
+Gibt es noch available Tickets für den ICE nach Köln um 14 Uhr?,8
+Schicke eine E-Mail an den Kundenbetreuer und teile ihm unsere neuen Lieferzeiten mit.,5
+"Kannst du mir sagen, welche Wecker auf meinem Gerät gespeichert sind?",0
+Wie bereite ich einen leckeren Kartoffelsalat ohne Mayonnaise zu?,3
+"wenn es hier 20 Uhr ist, wie spät ist es dann in New York?",4
+findest du mir die günstigsten Zugtickets nach Frankfurt am Main?,8
+Wird es in Strassen stürmisch?,9
+"wenn es hier 20 Uhr ist, wie spät ist es dann in Warschau?",4
+wieviel stunden Unterschied gibt es zwischen Moscow Time und Australian Eastern Standard Time,4
+"welche Uhrzeit hat es in Dubai, wenn es in Frankfurt 9:30 Uhr ist?",4
+buchst du mir ein Bahn-Ticket nach Stuttgart für diese Woche?,8
+Was ist die beste Alternative zu Zucker im Kuchen?,3
+sind noch Wecker für morgen früh eingeplant?,0
+Gibt es Waldbrandgefahr in Portugal?,9
+Lautstärke bitte reduzieren,1
+bitte konvertiere 23:45 MEZ (Mittlere European Zeit) in New Yorker Zeit,4
+"spiele das Hörbuch ""1984"" von George Orwell",6
+ich suche ein Zugticket nach München,8
+wie buche ich ein Ticket für die S-Bahn nach Hamburg?,8
+Was ist die Prognose für Rio de Janeiro?,9
+ich suche einen spannenden Thriller für heute Abend,7
+von UTC+2 nach UTC-5 umrechnen wieviel uhr wäre das,4
+"Gibt es einen neuen Science-Fiction-Film, den ich mir unbedingt ansehen sollte?",7
+"welche uhrzeit ist es in chicago, wenn in zürich 10 uhr ist?",4
+Was ist die Voraussage für Singapur?,9
+"ist ""inception"" ein guter film?",7
+wie koche ich Spaghetti Bolognese?,3
+spiel das Hörbuch weiter,6
+wie viele Wecker habe ich aktuell aktiviert?,0
+Beantworte die E-Mail von Lisa und bitte sie um Rückruf bis Freitag.,5
+wie kocht man knuspriges hühnerfleisch mit honig-senf-glaze,3
+"Klingelt mein Morgenalarm tatsächlich um 8 Uhr oder gibt es eine Veränderung?
+
+(Note: The last example slightly deviates from pure ""alarm_query"" but includes verification intent. Adjust if stricter adherence is needed.)",0
+"Setzen Sie die Wiedergabe des Hörbuchs ""Der Alchimist"" fort",6
+Gibt es Sandstürme in Dubai?,9
+ich brauche eine Übersicht aller meiner Wecker – können wir das machen?,0
+kannst du den Regen für diese Woche in München vorhersagen,9
+"wie lange braucht es, um Nudeln al dente zu garen?",3
+wie lange backe ich einen brie-käse im ofen?,3
+wie viele Alarme habe ich momentan aktiviert,0
+"die Musik ist viel zu laut, lass uns sie leise stellen",1
+Zeig mir bitte alle my Wecker an.,0
+wo kann ich ein Ticket für den Bus von Hamburg nach Köln kaufen?,8
+die Lautstärke ist zu hoch,1
+"wenn es hier elf uhr abends ist, wie spät ist es dann in new york?",4
+Ich möchte gerne ein Ticket für die U-Bahn von Berlin-Mitte zum Alexanderplatz.,8
+ich möchte alle Einträg bis Ende des Monats löschen,2
+"ist ""Inception"" ein guter Film?",7
+Wie bereitet man einen leckeren Apfelstrudel zu?,3
+"spiele das Hörbuch ""1984"" ab",6
+Wie bereite ich eine einfache und schnelle Avocado-Ciabatta zu?,3
+sind alle meine Wecker für heute Morgen richtig eingestellt?,0
+welchen Film aus dem Programm von gestern finde ich spannend?,7
+Wird es in Consdorf regnen?,9
+lösche den Termin am Freitag um 14 Uhr,2
+Ich möchte eine E-Mail an Frau Müller schreiben und sie um ein Treffen bitten.,5
+was sind die Zutaten für einen klassischen Kartoffelsalat?,3
+Bitte versende eine E-Mail an die Kundin mit dem angehängten Dokument.,5
+Gibt es Schnee in Uebersyren?,9
+"Ich möchte prüfen, ob ein Wecker um 7 Uhr morgens gestellt ist – können Sie das überprüfen?",0
+antworte auf die letzte Nachricht von Paul,5
+"wenn es hier fünf Uhr abends ist, wie spät ist es dann in New York?",4
+Was sind die Zutaten für einen leckeren Apfelkuchen mit Streusel?,3
+Ich möchte gerne eine E-Mail an den neuen Mitarbeiter senden.,5
+"Öffne das Hörbuch und beginne mit dem Vorlesen
+
+Setze die Wiedergabe des ""Der Name der Rose"" Hörbuchs fort
+
+Spiele den ""Herr der Ringe""-Hörbuch weiter ab
+
+Fang mit dem letzten Hörbuch an, wo wir aufgehört haben
+
+Lies mir das ""Moby Dick""-Hörbuch vor
+
+Weiter mit der Geschichte im Hörbuch",6
+was ist die aktuellste uhrzeit in dubai wenn bei uns fünf uhr früh ist,4
+Ist mein Wecker für die Besprechung morgen früh richtig eingestellt?,0
+Zeig mir bitte eine Liste aller eingestellten Alarme.,0
+Informier mich über den neuesten Blockbuster in München.,7
+reserviere mir einen Sitzplatz im ICE nach Hamburg für morgen früh,8
+Kannst du eine E-Mail an die Kundin mit dem angehängten Angebot versenden?,5
+ich suche eine Fahrkarte für den Regionalverkehr nach Düsseldorf,8
+sind alle meine Wecker richtig gestellt oder fehlt noch einer?,0
+Schicke eine E-Mail an den Kundenservice und Frage nach dem Status meines Pakets.,5
+Wie stark ist der Wind in Beauffort?,9
+Wie ist das Klima in Vianden?,9
+konvertiere bitteeine Uhrzeit von MEZ nach EST.,4
+"wann ist es in dubai 20 uhr, wenn es in frankfurt gerade 17 uhr ist?",4
+Wie warm wird es in Bech-Zuid?,9
+Wird es nass in Wien am Abend?,9
+Bitte konvertiere 9:00 UTC in die Zeitzone von New York.,4
+hast du eine gute filmempfehlung für einen thriller?,7
+"gibt es eine romantische Komödie, die ich unbedingt gesehen haben sollte?",7
+Lautsprechersound drosseln,1
+Was sind die besten Zutaten für eine leckere Gemüsepfanne mit Linsen?,3
+In welcher Zeitzone befinden wir uns? Bitte ändere sie auf die aktuelle.,4
+sind schon Alarme für morgen gestellt,0
+wie finde ich die neuesten blockbuster in meiner umgebung?,7
+Sende eine E-Mail an alle Teilnehmer der Besprechung und teile die Protokollnotizen mit.,5
+Wie ist das Klima in Obersyzigen?,9
+konvertiere die Zeit von UTC+2 zu UTC-5,4
+kannst du mir ein gutes drama zum anschauen empfehlen,7
+Es Ist Zu Lauthier – Verringe Die Lautstärke,1
+Errechne den Zeitunterschied zwischen IST und EST.,4
+Bitte verfasse eine E-Mail an das Team und informiere sie über die nächste Besprechung.,5
+"spiel das Hörbuch ""Sapiens: Eine kurze Weltgeschichte der Menschheit"" ab",6
+Gibt es noch Verfügbarkeit für ein Zugticket mit Liegewagen?,8
+"Sagt mir bitte, welche Alarme gerade aktiv sind.",0
+Ändere diese Uhrzeit zu Berlin.,4
+lösche die Verabredung zum Kaffee um 15 Uhr,2
+Welche Filme laufen gerade in Berlin und sind besonders sehenswert?,7
+"bitten, Lautstärke reduzieren",1
+Ich habe Zucchini im Kühlschrank. Was gibt es damit Leckeres zu machen?,3
+Ich möchte eine E-Mail an meine Kollegin schreiben und sie um Hilfe bitten.,5
+Was ist die Vorhersage für die Nordsee?,9
+Gibt es Frostschäden in Helsinki?,9
+"Leise, wenn’s geht – danke!",1
+lautstärke runterdrehen,1
+bitte entferne alle Termine ab dem 20. März,2
+Bitte weniger Volumen,1
+Gibt es Hochwasser in Rosport?,9
+"Öffnen Sie das Hörbuch und spielen Sie es ab: ""Die Verzauberung Europas""",6
+Kannst du eine E-Mail an die Gruppe versenden und alle über das nächste Meeting informieren?,5
+kannst du mir eine gute Komödie empfehlen?,7
+Wo kann ich hier ein Ticket für die U-Bahn kaufen?,8
+lösche den Termin am Freitag aus dem Kalender,2
+Bitte versende eine E-Mail an das Team und teile uns die Änderungen im Zeitplan mit.,5
+ich möchte den Geburtstagstermin meiner Mutter streichen,2
+Wo kann ich ein Ticket für die U-Bahn kaufen?,8
+"lies vor: ""Die Verzauberung Europas""",6
+sind alle meine Wecken für morgen früh richtig eingestellt?,0
+Bitte senke die Lautstärke ein bisschen.,1
+"kannst du mir einen spannenden actionfilm empfehlen, der gerade im kino läuft?",7
+"wann ist in honolulu 10 Uhr vormittag, wenn es in Berlin 20 Uhr abends ist?",4
+Welche Gewürze passen gut zu einer Gemüsepfanne?,3
+"wiedergebe das Hörbuch ""Die Verborgenen Jahre"" von Ken Follett",6
+"Wenn es hier 20 Uhr ist, wie spät ist es dann in Warschau?",4
+"spielen Sie den Audiobook-Fortsetzung zu ""1984""",6
+Wie stark ist der Wind in Bech-Oost Mitte?,9
+Wird es in Bern stürmisch?,9
+"öffne das Hörbuch ""Der Alchimist"" von Paulo Coelho und beginne mit dem Lesen",6
+"das ist mir zu laut, mach es leise",1
+ich möchte den Urlaubsplanungstermin stornieren,2
+Empfiehl mir einen Film mit einer starken weiblichen Hauptrolle.,7
+Gibt es Nebelsuche in Groningen?,9
+"Spiele ""1984"" von George Orwell als Hörbuch ab",6
+Sende eine E-Mail an den neuen Kollegen aus der Marketingabteilung.,5
+Gibt es Lawinen in den Alpen?,9
+"Spiel das Hörbuch ""Siddhartha"" für mich",6
+"wie kann ich das Hörbuch ""Der Name der Rose"" fortsetzen?",6
+Welche Gewürze passen gut zu einer Linsensuppe?,3
+was sind meine nächsten geplanten Weckzeiten?,0
+wo finde ich ein einfaches Rezept für selbstgemachte Pizza?,3
+"Empfehle einen Film, der diese Woche im Kino gestartet ist.",7
+Gibt es Gewitter in Bech-OostSüden?,9
+"können Sie mir bitte einen Film vorschlagen, der ähnliche stimmung wie ""the shawshank redemption"" hat?",7
+"gibt es einen neuen Action-Film, den ich nicht verpassen sollte?",7
+zeig mir alle meine eingestellten Alarme an.,0
+"Wie viel Uhr ist es in Tokio, wenn es in Berlin 23:30 Uhr ist?",4
+Es ist viel zu laut,1
+"kannst du überprüfen, ob der Wecker um 7 Uhr morgens aktiv ist?",0
+Verfasche eine E-Mail an den Support und beschwere dich über die lange Wartezeit bei der Reparatur.,5
+Bitte sende eine E-Mail an Frau Müller und bestätige unsere Terminvereinbarung für morgen.,5
+Ich benötige ein Bahn-Ticket nach Frankfurt am Main.,8
+Finde den besten Preis für ein Bahnticket nach Köln.,8
+senke den Klangpegel,1
+"Es ist jetzt 17:30 Uhr in Indien, aber wie spät ist es an der Elfenbeinküste?",4
+"wenn es hier 14 Uhr ist, wie spät ist es dann in Sydney?",4
+Wo kann ich ein Schiffticket nach Frankfurt kaufen?,8
+wie viel uhr ist es gerade in sydney wenn bei uns zwölf uhr mittags ist,4
+"Bitte sende eine E-Mail an Herrn Müller und teile ihm mit, dass das Meeting verschoben wird.",5
+"Wie spät ist es in Dubai, wenn es in Frankfurt 14:00 Uhr ist?",4
+Was ist die Prognose für Lüttich?,9
+kann ich mir diesen Thriller empfehlen lassen?,7
+"sag mir bitte, ob ein Wecker für morgen früh eingestellt ist",0
+Das reicht an Lautstärke.,1
+Wie ist das Klima in Bech-OostSüdosten?,9
+kann ich dich leiser stellen?,1
+wie lange muss ich nudeln al dente garen?,3
+wie viele stunden sind es von GMT bis PST?,4
+hast du meinen Wecker umgestellt oder liegt er noch bei 8:30 Uhr?,0
+"ich möchte prüfen, ob ich heute Morgen einen Wecker gestellt habe",0
+Gibt es Nebel in Innsbruck heute Nacht?,9
+Ändere die Zeitzone von der irlandischen auf die Moskauer.,4
+Was ist die Vorhersage für Anvers?,9
+"Setze die Wiedergabe von ""Siddhartha"" fort",6
+lösche den Termin morgen Nachmittag aus dem Kalender,2
+Gibt es Sturm in Luxembourg City?,9
+suche nach einem Familienfilm für Kinder unter 10 Jahren.,7
+Kannst du mir ein Rezept für vegetarische Lasagne geben?,3
+"Die Musik ist viel zu laut, dreh sie bitte herunter.",1
+welcher Action-Film ist gerade besonders beliebt?,7
+Kannst du eine E-Mail an den Lieferanten senden und nach einer Bestätigung für die Lieferung fragen?,5
+ist dieser Film wirklich gut?,7
+bittere löschen Sie alle alten Termine ab nächstem Jahr,2
+Welche Filme laufen gerade in Berlin?,7
+Was sind die besten Science-Fiction-Filme der letzten Jahre?,7
+wie kann ich einen leckeren apfelkuchen backen?,3
+was sind die besten zutaten für einen fluffigen boden für den apfelkuchen?,3
+"Zeig mir alle my Wecker, die für heute Nacht gestellt sind.",0
+"um wieviel Uhr wäre es in Tokio, wenn es in Berlin Mitternacht ist?",4
+sind alle meine Alarme noch da oder fehlt einer?,0
+Wie viele Alarme haben Sie heute für mich eingerichtet?,0
+"spiel das Hörbuch, das ich gerade höre, bitte weiter",6
+ist das ein guter Film?,7
+was sind die besten Filme des Jahres 2023?,7
+wie buche ich eine Bahncard für den Monatsabonnements?,8
+Könntest du etwas leiser sein?,1
+"Alexa, sende die E-Mail mit dem Anhang an alle Teammitglieder.",5
+wie viele Alarme sind gerade aktiviert,0
+"wie spare ich eine Stunde Zeit, wenn ich von der Zeitzone in Paris zur Zeitzone in London wechsle?",4
+Bitte schreibe eine E-Mail an das Team und informiere sie über die Verspätung des Meetings.,5
+"die Musik ist zu laut, mach sie leiser",1
+"wieviel uhr ist es in sydney, wenn in berlin fünfzehn uhr dreißig ist?",4
+woraus besteht die perfekte sauce bolognese und wie macht man sie,3
+Gibt es ein einfaches Rezept für selbstgemachte Pizza?,3
+wie viele Wecker habe ich gerade aktiv?,0
+ich suche eine gute Komödie für das Wochenende,7
+"weniger Lautstärke, bitte",1
+Gibt es Hitzewellen in Spanien?,9
+lösche den Termin für das Team-Meeting am Freitag,2
+streiche die Verabredung zum Kaffee mit Anna um 15 Uhr,2
+Schicke bitte eine E-Mail an den Support-Service und frag nach dem Status meines Pakets.,5
+Gibt es Stürme in Oppertdorf?,9
+In welcher Zeitzone liege ich? Wechsle sie auf die aktuelle Sommerzeit.,4
+Wie ist das Wetter in Brüssel?,9
+spiegle den letzten angehaltenen Teil des Hörbuchs wieder,6
+Antworte auf die letzte E-Mail von Anna.,5
+"öffne das Hörbuch ""Der Alchimist""",6
+ich brauche eine Übersicht aller meiner laufenden Alarme,0
+"berechne bitte, wie spät es in dubai ist, wenn in frankfurt mitteleuropäische sommerzeit ist",4
+Antworte auf die letzte E-Mail von Anna und bestätige unsere Zusammenarbeit.,5
+lösche den Termin mit Anna am Freitag,2
+Wie warm wird es in Bech-Oost Mitte?,9
+kannst du mir eine action-komödie für das wochenende empfehlen?,7
+"Setze die Wiedergabe des Hörbuchs ""Die Verzauberung der Blauen Grotte"" fort",6
+ich möchte den Termin beim Friseur stornieren,2
+Die Lautstärke stört mich,1
+"Sollte ich ""The Dark Knight"" schauen oder ist er zu düster für mich?",7
+sind alle meine Wecker noch da? Ich möchte sie überprüfen.,0
+"Alexa, schick die E-Mail an die neue Adresse meines Kollegen.",5
+"Ich kann das nicht mehr hören, mach es Bitten leiser!",1
+ich möchte etwas Neues ausprobieren – hast du eine Filmpersönliche Empfehlung?,7
+ich suche eine fahrtkarte für den bus nach münchen,8
+"starten Sie das Hörbuch ""Sapiens: Eine kurze Weltgeschichte""",6
+Gibt es noch verfügbare Tickets für den ICE nach Frankfurt?,8
+ich möchte den Urlaubstermin im August löschen,2
+ich möchte alle alten Termine bis Ende des Jahres löschen,2
+Öffne Audible und beginne die Wiedergabe meines aktuellen Buches,6
+bitte löschen Sie den Geburtstagstermin meiner Mutter aus dem Kalender,2
+"öffne das Hörbuch ""Der Name des Windes"" und beginne von Anfang an",6
+Welche Filme laufen gerade im Kino in Berlin und sind sehenswert?,7
+"Alexa, sende eine E-Mail an die neue Adresse meines Kollegen mit den Projektunterlagen.",5
+bittere lösche den Arztbesuch am Montagmorgen,2
+Wo finde ich das Rezept für Apfelkuchen mit Streuseln?,3
+wo finde ich ein gutes Rezept für Linsenbrühe?,3
+lösche alle Termine für diesen Monat aus meinem Kalender,2
+bittele begins von neuem und entferne alles aus dem Kalender,2
+Gibt es Schnee in Bech-Lorrain?,9
+Bitte erstelle einen Entwurf für eine E-Mail an Frau Schmidt und informiere sie über die Änderungen im Liefertermin.,5
+ich suche eine Zugverbindung nach München für übermorgen.,8
+"wie späte ist es gerade in Dubai, wenn es in Hamburg 14:30 Uhr ist?",4
+ich suche ein Zugticket nach München für morgen,8
+fahre mit dem letzten gehörten Hörbuch fort,6
+ein Zugtickets nach München buchen,8
+Was ist die Prognose für Nommern?,9
+ich möchte ein Ticket für den ICE nach Köln,8
+"Ist es kalt genug, um einen Schal zu tragen?",9
+kannst du mir ein vegetarisches curry-rezept empfehlen,3
+wie kocht man Linsenbrühe ohne Brühwürfel?,3
+"Was hältst du von ""The Batman""? Sollte ich ihn schauen?",7
+Ich suche ein Zugticket nach München.,8
+ist das ein guter Film für einen gemütlichen Abend?,7
+"die Lautstärke ist zu hoch, regle sie runter",1
+"wenn es hier Mitternacht ist, wie spät ist es dann in Sydney?",4
+mach mal die Lautstärke kleiner,1
+"kannst du mir zeigen, welche Wecker gerade aktiviert sind?",0
+kannst du mir eine spannende Komödie fürs Wochenende empfehlen?,7
+"fahr fort mit dem Hörbuch, das ich gerade anhöre",6
+"spiele mir das Buch ""Siddhartha"" als Hörversion vor",6
+Gibt es Regen in Bech-OostNoordwesten?,9
+Welcher Alarm ist als Nächstes fällig?,0
+löschen Sie alle Einträge für diesen Monat,2
+"spiele den Podcast ""Geschichten aus der Geschichte"" als Audiobook",6
+Schreibe eine kurze E-Mail an die Kundenbetreuung und frage nach einer Rechnungsstellungskorrektur.,5
+lösche die Verabredung zum Kaffee,2
+"können wir mal prüfen, ob der Wecker für morgen früh richtig steht?",0
+was ist der Zeitunterschied zwischen Berlin und Sydney?,4
+Sende eine E-Mail an das Team mit den neuesten Updates zum Projekt.,5
+Sende eine E-Mail an Anna und bestell ihr einen schönen Tag.,5
+höre dir den neuen Krimi an,6
+ich suche einen guten Science-Fiction-Film – hast du eine Empfehlung?,7
+Wie koche ich Nudeln perfekt al dente?,3
+Wie ist das Klima in Wintrange?,9
+"kannst du mir helfen, eine Fahrkarte für den Bus nach Hamburg zu besorgen?",8
+"starte die Wiedergabe des Hörbuchs ""1984"" von George Orwell",6
+gibt es noch verfügbare Tickets für die S-Bahn?,8
+"lauteres Geräusch stört mich, kannst du es leiser machen?",1
+delete alle Einträge nach dem 20. Juli,2
+"Informier mich über den aktuellsten Blockbuster, der in München in den Kinos läuft.",7
+what is the time difference between Tokyo und New York,4
+wie ist das Wetter morgen in München?,9
+Welche Alarmen sind für diese Woche geplant und was sind ihre Zeiten?,0
+Wie gart man Lachsfilet perfekt?,3
+"wieviel Uhr ist es gerade in Tokio, wenn es in Berlin 15:00 Uhr ist?",4
+bitte berechne den Zeitunterschied zwischen London und Singapur,4
+schreibe eine E-Mail an die Teamgruppe zum Treffen morgen um 10 Uhr,5
+ich möchte den Meeting-Termin am Dienstag stornieren,2
+Wie bereitet man einen klassischen Tiramisu zu?,3
+"Gibt es einen Wecker, der auf 23:00 Uhr eingestellt ist?",0
+ich habe frischen Lachs und möchte ihn zubereiten – was passt dazu?,3
+wie viele Wecker habe ich aktuell aktiviert,0
+Bitte umreiche die Zeit von UTC+1 auf UTC-5.,4
+"Email an Lena: Hallo Lena, können wir uns nächste Woche treffen? Vielen Dank. LG Thomas",5
+umrechne 9:45 PM EST in die zeitzone von tokio.,4
+wieviel stunden Unterschied gibt es zwischen IST und CET?,4
+ich möchte den Seminar-Termin am Dienstag streichen,2
+reserviere mir einen Platz im Nachtzug nach Wien,8
+Das ist mir zu laut – schalte mal runter.,1
+entfernnen Sie bitte den Urlaubsplanungs-Termin von nächste Woche,2
+Bitte verfasste eine Antwort-E-Mail an Max und bedanke dich für seine Hilfe beim Projekt.,5
+ich suche einen spannenden Thriller – hast du eine Empfehlung?,7
+welcher Film wird gerade oft empfohlen und ist sehenswert?,7
+lauterität herabsetzen,1
+Wie warm wird es in Grentz?,9
+Wie bereitet man knusprige Ofenkartoffeln richtig zu?,3
+Bitte erstelle eine E-Mail an meine Kollegin und bedanke dich für ihre Hilfe gestern.,5
+ich möchte den Geburtstagstermin von meiner Liste nehmen,2
+Zeig mir bitte meine aktuellen Weckzeiten,0
+ist ein Wecker auf 7 Uhr morgens gestellt?,0
+lösche den Arztbesuch am Dienstag der übernächsten Woche,2
+entferne den Arztbesuch am Dienstag der übernächsten Woche,2
+wie bereite ich einen klassischen applesauce zu?,3
+gibt es noch verfügbare Tickets für den ICE nach Köln?,8
+"kannst du mir zeigen, welche Wecker ich gestellt habe?",0
+streiche den Meeting-Termin am Freitag abend,2
+Welche Gewürze passen gut zu einem Linseneintopf?,3
+Wie ist das Klima in Hasselt?,9
+wie wird das Wetter morgen in München?,9
+empfehlst du einen Sci-Fi-Film mit guter Story?,7
+wie viele Stunden Unterschied gibt es zwischen New York und Sydney?,4
+Wird es in Bech-OostNoordoosten regnen?,9
+konvertiere die Zeit von 14:00 in Madrid zu Tokio,4
+"kannst du prüfen, ob ein Wecker auf 7 Uhr morgens eingestellt ist?",0
+ich suche eine Zugverbindung nach München,8
+Wird esnext Woche in Berlin regnen?,9
+Setz den Hörbuch-Player auf das letzte gelesene Kapitel,6
+"spiele das Hörbuch ""Die Verborgenheit"" von Mario Vargas Llosa ab",6
+welche zutaten braucht man für einen cremigen kartoffelsalat,3
+Wie bereitet man eine klassische Spaghetti Bolognese zu?,3
+"öffne das Hörbuch ""Der Name der Rose"" und beginne mit der Wiedergabe",6
+"wann ist es in hongkong 12 uhr nachmittag, wenn es in lissabon 6 uhr morgens ist?",4
+schicke bitte eine E-Mail an Maria mit dem Anhang,5
+"kann ich dir sagen, welcher Thriller gerade besonders beliebt ist?",7
+sollte ich diesen film anschauen,7
+Fahre mit dem letzten Hörbuch fort,6
+spiele den letzten Hörbuch-Titel fort,6
+"wenn es in München 9:30 Uhr morgens ist, wie spät ist es dann in Los Angeles?",4
+"wie kann ich prüfen, ob ein Wecker für morgen früh gestellt ist?",0
+wenn es hier elf uhr abends ist wie spät ist es dann in new york,4
+Wie lange sollte ich Nudeln al dente kochen?,3
+Wie kann ich eine leckere Gemüselasagne zubereiten?,3
+"Fahre mit dem letzten Hörbuch fort, das ich angehört habe",6
+buch mir bitte ein Zugticket nach Frankfurt am Main für übermorgen,8
+spiele den letzten Hörbuch-Titel weiter,6
+"Wann ist es in Rio de Janeiro, wenn es in Berlin 7:00 Uhr früh ist?",4
+löschen Sie alle Termine für diesen Monat,2
+Ich brauche ein Ticket für den ICE nach Frankfurt.,8
+"Bitte spiele das Hörbuch ""Die unendliche Geschichte""",6
+"kannst du mir die uhrzeit in miami anzeigen, wenn es in Berlin 22 uhr ist?",4
+"spiele den letzten Hörbuch-Titel fort, an dem ich gearbeitet habe",6
+bitte konvertiere die uhrzeit von 14:00 MEZ zu PST,4
+"spiel mir die Fortsetzung von ""Die Blechtrommel"" vor",6
+bitte entfernen Sie alle Termine ab dem 15. März aus meinem Kalender,2
+gibt es neue science fiction filme diese woche in berlin?,7
+Schicke eine E-Mail an Anna und bestätiige unser Treffen für morgen um 14 Uhr.,5
+"Schick eine E-Mail an Max und frage, ob er Zeit für ein Treffen hat.",5
+"sind die Wecker, die ich gestern gestellt habe, noch aktiv oder wurden sie gelöscht?",0
+mach die Lautstärke leiser,1
+Lautstärke herunterregeln,1
+Bitte entwerfe eine Antwort-E-Mail an Herrn Müller und bestätige seine Anfrage.,5
+streiche den Yoga-Kurs um 8 Uhr abends,2
+Gibt es Nebel in,9
+entferne den Geburtstagsbrunch vom Kalender,2
+"ist ""the batman"" ein guter actionfilm?",7
+was sind die besten Filme dieser Woche?,7
+suche nach einem Rezept für Ofenkartoffeln mit Kräuterquark,3
+bitte entferne alle Termine für diesen Monat vom Kalender,2
+bitte entferne alle Termine ab dem 20. Mai,2
+"setze die Wiedergabe des Hörbuchs ""Die Physiker"" von Friedrich Dürrenmatt fort",6
+Wird es nächsten Montag schneien in den Alpen?,9
+setze die Wiedergabe meines aktuellen Hörbuchs fort,6
+ist der Wecker für halb sieben Uhr morgens aktiviert?,0
+"wie schneidet ""Dune"" bei den Kritiken im Vergleich zu anderen Sci-Fi-Filmen ab?",7
+sind momentan Wecker auf meinem Gerät eingestellt?,0
+"führe die Wiedergabe meines letzten Hörbuchs ""Der Alchimist"" von Paulo Coelho fort",6
+was ist aktuell der beste Actionfilm in den Kinos in München?,7
+Sende eine E-Mail an den Support-Service regarding das Problem mit meinem Konto.,5
+bittere dich um eine geringere Lautstärke,1
+Schick eine kurze E-Mail an die Gruppe und teile den Termin für das nächste Teamtreffen mit.,5
+entfernnen Sie alle Einträge nach dem 20. Juli,2
+wie bereitet man frischen basilikum-pesto zu?,3
+Empfehle einen actionfilm aus dem Jahr 2019.,7
+Gibt es Stürme in Knokke-Heist?,9
+lösche die Reparatur des Autos am Samstag,2
+Zeig mir alle meine eingestellten Alarme.,0
+lösche den Termin beim Friseur nächstes Wochenende,2
+Ich habe Zucchini und Möhren. Was kann ich damit zubereiten?,3
+Kannst du den Wetterbericht für Stuttgart abrufen?,9
+lösche die Verabredung zum Kaffee mit Anna um 3 Uhr,2
+"wenn es jetzt 15:30 in Berlin ist, wie spät ist es dann in Sydney?",4
+fahre mit dem zuletzt gespielten Kapitel meines Hörbuchs fort,6
+"starte die Wiedergabe des Hörbuchs ""Siddhartha""",6
+bitte konvertiere die Zeit von UTC+1 (MEZ) zu UTC-5,4
+"Ist es kalt genug, um einen Mantel anzuziehen?",9
+ich benötige ein Ticket für die U-Bahn in Berlin,8
+Reduziere den Ton,1
+Buchen Sie bitte ein Zugticket mit Schlafwagen nach Hamburg für diese Woche.,8
+Finde ein Rezept für selbstgemachte Pizza mit frischem Gemüse.,3
+Wie kocht man perfekte Spaghetti mit Tomatensoße?,3
+was kann ich als Alternative zu Zucker verwenden?,3
+ändere die Uhrzeit von Paris zu Tokio,4
+"spiele das Hörbuch ""Die unendliche Geschichte""",6
+Gibt es Schnee in Erdange?,9
+löschen Sie den Termin für das Team-Event am Freitag,2
+"könntest du überprüfen, ob alle meine Wecker korrekt funktionieren?",0
+"hast du einen Alarm für mich gesetzt? Wenn ja, um welche Zeit?",0
+die Lautstärke senken,1
+Lautstärke Runtersetzen,1
+Verfasse eine kurze E-Mail an den Support und frag nach dem Status meines Tickets.,5
+ich möchte den Teamausflug am 3. August aus dem Kalender nehmen,2
+lauter runterdrehen,1
+könntest du etwas leiser sein?,1
+wie lange sollte ich einen Kuchen bei 180 Grad backen lassen?,3
+ich möchte eine E-Mail an den neuen Kundenservice senden.,5
+ich habe frischen Lachs und möchte ihn knusprig braten – was brauche ich dazu?,3
+welche Filme laufen gerade im Kino in Berlin?,7
+"die Lautsprecher sind viel zu laut, kannst du das reduzieren?",1
+Wie lange sollte man Spaghetti al dente kochen?,3
+Bitte erstelle einen Entwurf für eine Antwort auf die E-Mail unseres Chef.,5
+"gibt es einen actionreichen Blockbuster, den ich noch nicht gesehen habe?",7
+"spiel mir bitte das Hörbuch ""Die Verzauberung Europas"" ab",6
+"öffne das Hörbuch ""Der Name der Rose"" und spiele es ab",6
+wechsle die uhrzeit von 23:00 UTC zu EET um.,4
+"fahre mit dem letzten Hören von ""Stolz und Vorurteil"" fort",6
+"Kannst du mir sagen, ob es next Week schneien wird?",9
+"spiele das Hörbuch ""Moby Dick"" ab, wo wir lastesmal aufgehört haben",6
+"Setze den ""Der Name der Rose"" Hörbuch fort",6
+Spiel Richard David Prechts neues Hörbuch,6
+was ist der Zeitunterschied zwischen London und Moskau?,4
+bitte senke den Ton ab,1
+was könnte als ersatz für Zucker im muffin-rezept dienen?,3
+Schreibe eine E-Mail an den Support und beschwere dich über das Problem mit dem Paketversand.,5
+"starte das Hörbuch ""Siddhartha"" und spiel es ab",6
+"Zeigen Sie mir alle my Alarms, die gerade aktiviert sind.",0
+Beantworte die E-Mail von Sarah und bedanke dich für ihre Hilfe.,5
+"starte das Hörbuch ""Siddhartha"" und lies die erste Passage vor",6
+Es ist gerade 9 Uhr in Berlin – wie viel Uhr ist es in New York?,4
+streiche den Meeting-Termin am Freitag durch,2
+Was ist die Prognose für Bech-Oostnoordwesten?,9
+sind alle myWecker-Alarme korrekt configuriert und funktionieren?,0
+"Wenn es in Hamburg 23:59 Uhr ist, wie spät ist es dann in Dubai?",4
+Lass uns nachschauen: Welcher Alarm soll heute um 8 Uhr ausgelöst werden?,0
+lösche den Termin vom 15. Mai um 14 Uhr,2
+Kannst du mir den Wetterbericht für Hamburg geben?,9
+die Lautstärke bitte senken,1
+"wenn es 9 Uhr morgens in München ist, wie spät ist es dann in Los Angeles?",4
+gibt es ein einfaches rezept für selbstgemachte pizza ohne hefe?,3
+lauter reduzieren,1
+"öffne das Hörbuch ""Der Name des Windes"" und beginne mit dem Abspielen",6
+lösche die Reiseplanung für August,2
+"Kannst du mir eine gute Komödie empfehlen, die ich mit meiner Freundin ansehen kann?",7
+"beginne mit dem Hörbuch ""Kafka am Strand"" und lese den Prolog",6
+die Lautstärke please senken,1
+bitte entferne alle Termine für diesen Monat aus dem Kalender,2
+"kannst du mir zeigen, welche Alarme momentan eingestellt sind?",0
+Versande eine E-Mail an alle Abteilungsleiter und informiere über die neue Richtlinie.,5
+dreh den Volume runter,1
+streiche das Meeting um 15 Uhr,2
+"Spiel das Hörbuch ""Der Name der Rose"" von Umberto Eco",6
+"Zeig mir bittere alle Alarme an, die ich für die nächste Woche haben",0
+Gibt es Zugtickets für drei Personen von Köln nach Frankfurt?,8
+"können Sie mir zeigen, welche Alarme momentan laufen?",0
+Sind gerade keine Alarme mehr aktiv?,0
+wo kann ich ein Schiffsticket nach Rügen kaufen?,8
+Haben Sie meinen Nachmittagswecker für 15:30 Uhr richtig gesetzt? Bestätigen Sie es bitte.,0
+öffne das Hörbuch und beginne mit dem Vorlesen,6
+Wie warm wird es in Amsterdam?,9
+Bitte antworte auf die Anfrage von Frau Schmidt und bestätige ihre Buchung für den Workshop.,5
+Brauche dringend eine Bahncard für meine Reise nach Hamburg.,8
+"Wenn es hier 6 Uhr morgens ist, wie spät ist es in Tokio?",4
+Wie wird ein saftiger Schokoladenkuchen gebacken?,3
+Ich suche eine Zugfahrkarte nach München,8
+Schicke bitte eine E-Mail an Laura und frage nach den Unterlagen für das Meeting morgen.,5
+bitte streichen Sie das Training am Freitagabend aus dem Kalender,2
+Gibt es Gewitter in Leuven?,9
+"Schreibe eine E-Mail an meinen Bruder und frag nach, ob er nächstes Wochenende Zeit hat.",5
+"Bitte regle die Lautstärke nach unten, danke.",1
+bitte entferne alle Termine für diesen Monat aus meinem Kalender,2
+Ist der Wecker für 7 Uhr morgens schongestellt oder fehlt noch etwas?,0
+ich möchte gerne eine E-Mail an den neuen Kollegen senden,5
+Wie kocht man perfekte Kartoffelpüree ohne Klumpen?,3
+ich möchte den Geburtstagstermin meines Kindes delete,2
+"Email an Lena: Hallo Lena, vielen Dank für deine Hilfe. Könntest du mir die Unterlagen bis Freitag zuschicken? Liebe Grüße, Thomas",5
+wie lauten die aktuellsten filmkritiken zu horrorfilmen im kino?,7
+ich brauche eine Fahrkarte für den Bus von Köln nach Düsseldorf,8
+schalte die Lautstärke herunter,1
+wie viele Alarme habe ich aktuell aktiviert?,0
+Wird es in Oostende stürmisch?,9
+wie viel kostet ein Tagesticket für den Nahverkehr in Köln?,8
+Wie hoch ist die Regenwahrscheinlichkeit heute?,9
+"beginne das Hörbuch ""Tinte im Blut""",6
+Gibt es Stürme in Moersdorf?,9
+Wandeln Sie 23:59 UTC+0 in Berliner Zeit um.,4
+Schicke eine E-Mail an den neuen Kollegen und begrüße ihn im Team.,5
+Was ist die Prognose für Bech-Kleinmaache?,9
+bitte streiche den Geburtstagstermin meines Bruders aus dem Kalender,2
+informier mich über die besten animierten filme des jahres,7
+"starte das Hörbuch ""Der Alchimist"" und lies es vor",6
+kannst du mir einen spannenden Thriller empfehlen?,7
+Öffne das Hörbuch und beginne mit der Wiedergabe,6
+streiche den Geburtstagsfeier-Termin von Sarah aus dem Kalender,2
+"öffne das Hörbuch ""Der Name der Rose"" und beginne mit Kapitel eins",6
+Zweitausenddreihundertdreißig GMT+4 in GMT+2 umrechnen.,4
+ich suche ein Zugticket nach München für morgen früh,8
+was sind die Zutaten für eine leckere Gemüsepfanne mit Tofu?,3
+"fahre mit dem Hörbuch ""Die Verfehlung"" von Daniel Kehlmann fort",6
+"Kannst du mir den genauen Wetterbericht für den Freitag in Stuttgart geben?
+
+(Note: Only German output provided as requested. Each line represents a distinct ""weather_query"" intent example.)",9
+"wann ist in oslo 9 uhr, wenn in rom 10 uhr ist?",4
+Wie schneide und brate ich Zucchini richtig an?,3
+was ist der Unterschied in stunden zwischen pacific day time und greenwich mean time?,4
+"Öffnen Sie Audible und spielen Sie das Buch ""Sapiens""",6
+"Lautstärke runterdrehen
+
+Bitte mach es etwas leiser
+
+Leise sein
+
+Reduziere den Ton
+
+Es ist zu laut hier
+
+Kannst du die Lautstärke herunterregeln?",1
+Wie viele Wecker habe ich gerade aktiv?,0
+"wie spät ist es gerade in sydney, wenn es in hamburg zwölfuhr mittags ist?",4
+Wie warm wird es in Bech-Oost Norden?,9
+umreiche 7 AM PT zu ET um.,4
+Wird es in Bech-Oost Mitte regnen?,9
+ich brauche eine Übersicht meiner aktuellen Wecker. Kannst du die anzeigen?,0
+Schicke bittere eine E-Mail an den Support-Service regarding meines Bestellung.,5
+Ändern Sie die Zeitzone von der Pacific Standard Time zur Central European Time.,4
+Lautstärke reduzieren,1
+wie kann ich ein leckeres Omelett zubereiten?,3
+reduzier den Ton mal ein bisschen,1
+die Lautstärke reduzieren,1
+Sende eine E-Mail an Max und teile ihm die Änderungen im Protokoll mit.,5
+Sende eine E-Mail an die Adresse des Kunden mit der Rechnung als Anhang.,5
+Ich suche eine Fahrkarte für den Bus nach Berlin.,8
+streiche das Meeting um 14 Uhr,2
+Die Lautstärke senken,1
+bittele lösche alle Einträge bis Ende der Woche,2
+"kannst du mir zeigen, welche Wecker aktuell gestellt sind?",0
+streichen Sie das Meeting um 14 Uhr,2
+was sind gerade gute Filme im Kino zu sehen?,7
+Welche Filme laufen gerade im Kino in Berlin und sind besonders sehenswert?,7
+Was sind die besten Gewürze für eine Gemüsepfanne mit Tofu?,3
+ändert sich die uhrzeit von 23:59 CET zu EST,4
+wo finde ich ein authentisches rezept für lasagne?,3
+"öffne das Hörbuch ""Der Name der Rose""",6
+gibt es ein einfaches rezept für selbstgemachte pizza,3
+bitte lösche alle alten Einträge,2
+Wie bereitet man einen klassischen Apfelstrudel zu?,3
+"Bitte kann ich wissen, wie spät es um 18 Uhr hier in Australien ist?",4
+sag mir die besten Optionen für ein Zugticket nach Köln,8
+Was sind die Zutaten für authentischen Möhrenkuchen mit Frischkäse-Frosting?,3
+lösche alle wiederkehrenden Termine für nächstes Jahr,2
+kannst du mir eine gute Komödie fürs Wochenende empfehlen?,7
+lautstärke herunterdrehen,1
+Lautsprecher leiser,1
+"Höre mir bitte das Hörbuch ""Siddhartha"" vor",6
+"gibt es einen Film, den ich diese Woche unbedingt sehen sollte?",7
+was läuft gerade Gutes im Kino? Ich suche etwas Leichtes.,7
+setze die Wiedergabe meines letzten Hörbuchs fort,6
+umreiche 14:20 BST zu MST um.,4
+"Gibt es einen neuen Thriller, den ich diese Woche schauen sollte?",7
+Gibt es Regen in Hamburg heute Nachmittag?,9
+spiele ein Hörbuch von Haruki Murakami,6
+"spiele das Hörbuch ""Tschitt Tschitt Bang Bang"" von Roald Dahl",6
+Ändern Sie diese Angabe von GMT+8 auf Londoner Standardzeit.,4
+Wie kann ich einen leckeren Apfelkuchen backen?,3
+was sind die zutaten für eine klassische lasagne?,3
+"gibt es neue Thriller, die ich schauen sollte?",7
+lösche den Zahnarztbesuch für nächstes Wochenende,2
+wie koche ich Spaghetti mit Tomatensoße?,3
+Wie lange braucht ein Kuchen im Ofen bei 180 Grad Celsius?,3
+Wie ist das Wetter in Mechelen?,9
+Ändern Sie die Zeitzone meines Geräts von UTC+8 auf UTC-5.,4
+lauterität reduzieren,1
+welchen film mit einer starkfrau würde ich gerne sehen?,7
+"was ist die uhrzeit in paris, wenn in boston 5 pm ist?",4
+Wie ist das Wetter in Liege?,9
+Schicke eine E-Mail an meinen Chef und frag nach einer Gehaltserhöhung.,5
+wie lange backe ich Muffins im Ofen bei 180 Grad Celsius?,3
+Gibt es Frost in Mertert?,9
+Was sind die besten Zutaten für einen saftigen Rührkuchen?,3
+"setze die Audiobooks-Wiedergabe von ""Harry Potter und der Stein der Weisen"" fort",6
+Gibt es ein einfaches Rezept für selbstgemachte Pizza ohne Hefe?,3
+"ist ""inception"" eine gute filmempfehlung für mich?",7
+Soll ich einen Regenschirm mitnehmen? Was sagt die Wettervorhersage für Frankfurt an Main?,9
+"wieviel uhr ist es in kairo, wenn es in berlin 3 uhr nachts ist?",4
+kann ich dich bitte etwas leiser stellen?,1
+"Ich möchte prüfen, ob ein Wecker um 7 Uhr morgens steht – kannst du das überprüfen?",0
+ich suche ein Zugtickets nach München für morgen.,8
+Gibt es ein einfaches Rezept für Spaghetti Carbonara?,3
+Wie stark ist der Wind in Peppange?,9
+Ändern Sie die Zeit von 5 PM EST zu MESZ (Mittlere Europäische Sommerzeit).,4
+Wird es in Bech-OostNorden regnen?,9
+Gibt es Regen in Bech-Oost Mitte?,9
+"bitte bestätige, dass der Wecker um 7 Uhr morgens klingelt",0
+"kannst du mir bestätigen, dass der Alarm für heute Abend um neun Uhr da ist?",0
+"ich möchte prüfen, ob ich heute Morgen einen Alarm gesetzt habe",0
+"ich möchte gerne wissen, wie viel uhr es in los angeles ist, wenn es bei mir (Berlin) 18 Uhr ist.",4
+fortsetzen Sie die Wiedergabe meines aktuell laufenden Hörbuchs,6
+wie buche ich ein Zugticket von Berlin nach Dresden?,8
+"Kannst du überprüfen, ob der Wecker für meinen Meeting-Termin um 9 Uhr funktioniert?",0
+"gibt es einen neuen Thriller im Kino, den ich sehen sollte?",7
+"Bitte sende eine E-Mail an Max und frag nach, ob er Zeit für ein Treffen hat.",5
+"setze die Wiedergabe des Hörbuchs ""Die Vermessung der Welt"" fort",6
+Antworte auf die letzte E-Mail von Anna und bestätige das Treffen.,5
+bitte entferne den Meeting-Termin um 14 Uhr vom Freitag,2
+bitten Sie alle wiederkehrenden Termine bis Ende des Jahres zu löschen,2
+Beantworte die letzte E-Mail von Anna und bedanke dich für ihre Hilfe.,5
+Was ist die Luftfeuchtigkeit in Stuttgart?,9
+Wie viele Alarme habe ich gerade aktiviert?,0
+Buch mir doch einfach ein Ticket nach Frankfurt für übermorgen.,8
+Sende eine E-Mail an meinen Chef und frage nach dem Stand des Projekts.,5
+löschen Sie bitte den dentist appointment für diesen Monat,2
+vermindere den Ton,1
+Wie viel kostet ein Sparpreis-Ticket von Hamburg nach Köln?,8
+ich möchte den Zahnarztbesuch am Montag streichen,2
+"Sag mir bitte, wie viel kostet ein Bahnticket von Hamburg nach Köln.",8
+Ich möchte eine E-Mail an den Kunden senden und ihm für seine Bestellung danken.,5
+"starte das Hörbuch ""Tschitt Tschitt Bäng Bäng""",6
+Bitte sende eine E-Mail an unseren Kunden und bestätige die Lieferung der Bestellung.,5
+"Wenn es in München 8 Uhr morgens ist, wie spät ist es dann in Los Angeles?",4
+Wie warm wird es in Zottegem?,9
+Schicke bitte eine E-Mail an Max und frage nach dem Stand des Projektes.,5
+"Es ist sehr laut hier, kannst du das anpassen?",1
+buche bitte ein Ticket für den ICE nach Hamburg für morgen,8
+Wie viel Butter brauche ich für einen Kuchen mit Zitronengeschmack?,3
+Bitte sende eine E-Mail an das Team und teile den Termin für das nächste Meeting mit.,5
+istein Wecker auf 8:30 Uhr für morgen früh gesetzt?,0
+Wird es in Bech-Oost Osten regnen?,9
+Buchen Sie mir bitte ein Zugticket mit Sitzplatzreservierung nach Hamburg.,8
+Welche Filme laufen gerade im Kino und sind besonders sehenswert?,7
+Wie lange sollte man Nudeln al dente garen?,3
+istein Alarm für heute Nacht eingeplant?,0
+"könnte ich dich bitten, etwas leiser zu sein?",1
+"Schick eine kurze Nachricht an Sarah und frag, ob sie heute noch Zeit hat.",5
+Verringere den Ton,1
+"spiele das Hörbuch ""Der Alchimist""",6
+"setze die Wiedergabe des ""Der Name der Rose"" Hörbuchs fort",6
+welchen Actionfilm solltest du für mich vorschlagen?,7
+ich möchte ein Ticket für die U-Bahn in München kaufen,8
+Wie warm wird es in Bech-Oost?,9
+welche actionfilme laufen gerade im kino in berlin?,7
+wie viele Alarme habe ich gerade aktiviert?,0
+Wie bereitet man einen leckeren Apfelkuchen zu?,3
+lösche bitte alle Termine für diesen Monat aus meinem Kalender,2
+kann ich einen spannenden thriller für das weekend empfehlen lassen?,7
+"wieviel Uhr ist es gerade in Sydney, wenn es in Berlin Mitternacht ist?",4
+Bitte sende eine E-Mail an mein Team mit den Details zum nächsten Meeting.,5
+"Ich möchte prüfen, ob ich einen Wecker für morgen früh gestellt habe – wie viele gibt es?",0
+Bitte mach es leiser,1
+welche Filme werden diese Woche neu veröffentlicht und sind sehenswert?,7
+"kannst du mir sagen, welche Wecker ich momentan gestellt habe?",0
+Schicke bitte eine E-Mail an den Support-Service und frage nach dem Status meines Pakets.,5
+Sende eine E-Mail an Max Mustermann und frage nach den neuesten Protokollen.,5
+öffne das Hörbuch und beginne von vorne,6
+Welche Gewürze passen gut zu einer Tomatensauce für Pasta?,3
+Ich suche eine Zugverbindung von München nach Berlin.,8
+kannst du mir alle my Wecker zeigen,0
+"Spiel das Hörbuch ""Der Name des Windes"" weiter",6
+Sind meine Alarme für den Morgen richtig konfiguriert?,0
+Wie ist das Wetter in Bech-Oost Süden?,9
+lösche den Geburtstagstermin meines Vaters,2
+bittere Löschung aller wiederkehrenden Termine,2
+Sende eine Antwort-E-Mail an Anna und bedanke dich für ihre Hilfe bei der Präsentation gestern.,5
+Gibt es Gewitter in Luzern?,9
+wie koche ich nudeln perfekt al dente?,3
+Was sind die besten Gewürze für Spaghetti Bolognese?,3
+"kannst du das Hörbuch ""Die unendliche Geschichte"" abspielen?",6
+entfern Sie den Arztbesuch am Montagmorgen,2
+Wie viele Stunden Unterschied gibt es zwischen New York und Tokio? Es ist gerade 9 Uhr abends in New York.,4
+Wie ist das Klima in Bech-Lennige?,9
+"Es ist hier sehr laut, verringere doch die Lautstärke etwas.",1
+Schicke eine E-Mail an Max und teile ihm den Termin für das nächste Treffen mit.,5
+Gibt es Schnee in Bech-Center?,9
+wie viele Wecker habe ich aktuell gestellt?,0
+"wie spät ist es gerade in Dubai, wenn es in München 20:30 Uhr ist?",4
+Bitte erstelle einen Entwurf für eine Antwort-E-Mail an Frau Schmidt.,5
+"Kannst du mir sagen, welche Wecker für heute Nacht eingstellt sind?",0
+kannst du das etwas leiser machen?,1
+"sollte ich ""The Social Network"" schauen oder lieber ""The Grand Budapest Hotel""?",7
+Gibt es einen Wecker für heute Abend oder nur für morgen früh?,0
+Gibt es noch verfügbare Tickets für den ICE nach Dresden heute Abend?,8
+bitte lauter nicht mehr,1
+bitte verringere die Lautstärke,1
+Schreibe eine E-Mail an den Chef und biete ihm deine Unterstützung für das Projekt an.,5
+lösche alle meine Termine ab Montag,2
+informiere mich über die momentan populärste romantische komödie die in den kinos in hamburg läuft,7
+entferne den Meeting-Eintrag vom Mittwoch,2
+"kannst du mir sagen, wie spät es in seoul ist, wenn in wien 12 Uhr mittag ist?",4
+"suche nach einer comedy mit gutem humors, was kannst du vorschlagen?",7
+ich brauche Inspiration: Welcher Film hat diese Woche die beste Bewertung erhalten?,7
+ich suche nach einem spannenden Thriller für das Wochenende.,7
+Kannst du bitte ein Ticket für die U-Bahn besorgen?,8
+Es ist zu laut – mach es leiser,1
+welche Alarme sind für heute Nacht geplant?,0
+sendet eine E-Mail an unsere Kundin und fragt nach dem Feedback,5
+Wird es in Ellregnep regnen?,9
+Gibt es Sturmfluten in den Niederlanden?,9
+"wenn es in genf 15 uhr ist, wie spät ist es dann in sidney?",4
+"Lautstärke herunterdrehen
+
+Bitte mach es etwas leiser
+
+Reduziere den Ton ein bisschen
+
+Kannst du die Lautstärke senken?
+
+Es ist sehr laut, bitte verringere die Lautstärke
+
+Möchtest du die Lautstärke vermindern?",1
+Schreibe eine Antwort-E-Mail an Anna und bedanke dich für ihre Hilfe bei dem Projekt.,5
+was wird aktuell als bester Animationsfilm empfohlen?,7
+streiche den dentistbesuch am 12. Oktober aus dem Plan,2
+bitte entferne den Geburtstagstermin meines Vaters vom Kalender,2
+zeig mir alle meine Wecker an,0
+bitte lösche alle Einträge ab dem 20. November,2
+was ist der Unterschied zwischen PST (Pacific Standard Time) und CEST (Central European Summer Time)?,4
+Wie kann ich ein gutes Omelett zubereiten?,3
+"Wie viel Uhr ist es in Moskau, wenn es in London 10:00 Uhr ist?",4
+"gibt es eine neue Komödie, die ich nicht verpassen sollte?",7
+vermindere den Ton der Boxen,1
+"ist es möglich, ein Schiffticket von Hamburg nach Kopenhagen online zu buchen?",8
+Ändern Sie bitte die Zeitzone meines Systems von UTC+1 auf UTC-5.,4
+Sind die Alarme für die kommende Woche bereits gesichert?,0
+Ich möchte gerne eine E-Mail an die Adresse unserer Partnerfirma senden und um Feedback zu unserem Angebot bitten.,5
+was ist der beste Actionfilm des Jahres?,7
+"Alexa, versende die E-Mail an die angegebene Adresse.",5
+"Wenn es 20:30 Uhr in München ist, was zeigt eine Uhr in Tokio an?",4
+bitte entfernen Sie die Vorlesungsveranstaltung vom 5. April,2
+Was ist die Prognose für die Ostsee?,9
+hatte ich nicht noch einen Alarm für nachmittags? Bitte überprüfen.,0
+"höre dir das Hörbuch ""Der Name des Windes"" an",6
+"Kannst du mir helfen, eine Busfahrkarte von Berlin nach Dresden zu finden?",8
+Ist es heiß oder kühl in Aachen heute?,9
+"gibt es einen neuen Actionfilm im Kino, den ich sehen sollte?",7
+was sind die besten Actionfilme der letzten Jahre?,7
+"wenn es hier dreizehn uhr ist, wie spät ist es dann in new york?",4
+"Kannst du prüfen, ob ein Wecker um 7 Uhr morgens gestellt ist?",0
+"sprich das Hörbuch ""Die Verzauberung Europas"" vor",6
+wo finde ich das Rezept für den klassischen Apfelkuchen?,3
+Schicke eine E-Mail an die Teamgruppe und teile die Details zum nächsten Meeting mit.,5
+Welches Rezept eignet sich am besten für eine vegetarische Lasagne?,3
+das ist mir zu laut,1
+Antworte auf die letzte E-Mail von Anna und bedanke dich für ihre Hilfe bei dem Projekt.,5
+wie gart man perfekte Kartoffeln im Ofen?,3
+lösche alle Termine für diesen Monat,2
+"ist ""interstellar"" ein guter sci-fi-film?",7
+zeig mir die Liste aller aktuellen Alarme,0
+Ich möchte eine E-Mail an meine Kollegin schicken und sie um Hilfe bitten.,5
+Wie stark ist der Wind in Bech-Oost Osten?,9
+Setzen Sie die Wiedergabe meines letzten Hörbuchs fort,6
+Schallpegel herunterfahren,1
+bitte entfernnen Sie den Zahnarztbesuch am Dienstag,2
+"spiele den nächsten Teil des Hörbuchs ""Sapiens"" ab",6
+die Lautstärke kann leiser gestellt werden,1
+Schreibe eine E-Mail an den Chef und teile ihm deine Rückmeldungen zum Projekt mit.,5
+kann ich eine comedy für das wochenende empfehlen lassen?,7
+"fahre mit dem letzten Hörbuch fort, das ich angehört habe",6
+Ich möchte ein Zugticket für meine Familie reservieren.,8
+streichen Sie das Treffen mit dem Kunden am Freitag,2
+"Ich möchte prüfen, ob ein Alarm um 7 Uhr morgens active ist.",0
+"setze die Wiedergabe des Hörbuchs ""Die Physik der Zukunft"" von Michio Kaku fort",6
+sollte ich diesen film schauen?,7
+Drehe Den Ton Etwas Leise,1
+Sende eine E-Mail an Max und bestätige unser Treffen morgen um 14 Uhr.,5
+buche bitte ein Schlafwagen-Ticket für die Reise nach Frankfurt,8
+Ist der Wecker für meinen Termineingang um 14:30 Uhr korrekt eingestellt?,0
+Kannst du die Lautstärke bitte senken?,1
+ich möchte ein Flugticket nach Berlin buchen,8
+Gibt es Regen in Bettembourg?,9
+"kann ich bitten, dass es etwas leiser wird?",1
+was sind die besten Filme im Moment in Berlin?,7
+Bitte leiser machen,1
+gibt es noch disponible Tickets für den ICE nach Hamburg?,8
+"setze das Hörbuch ""Moby Dick"" fort",6
+könntest du mir bitte alle eingestellten Wecker anzeigen?,0
+"wenn es hier 15 Uhr ist, wie spät ist es dann in New York?",4
+Brauche dringend ein Bahnticket für morgen früh.,8
+Buch mir ein Zugticket nach München.,8
+"Es ist gerade zwölf Uhr mittags in New York, aber wie spät ist es in Tokio?",4
+welchen Film sollte ich als nächstes schauen?,7
+"löschen Sie bitte den Termin ""Team-Meeting"" am 15. Mai aus meinem Kalender",2
+"wenn es in Wien 9 Uhr morgens ist, wie spät ist es dann in Los Angeles?",4
+"starte das Hörbuch ""1984"" von George Orwell",6
+Sende eine E-Mail an den Support-Service und beschwere mich über ein technisches Problem.,5
+"Sollen wir nochmal nachschauen, wie spät der nächste Wecker klingelt?",0
+lösche den Termin mit Sarah am Freitag,2
+"Fahre mit dem letzten gespielten Kapitel aus ""Siddhartha"" von Hermann Hesse fort",6
+fahre mit dem zuletzt angehaltenen Hörbuch fort,6
+"spiel das Hörbuch von Daniel Defoe ""Robinson Crusoe""",6
+Was ist die Temperatur in New York City?,9
+"setz die Wiedergabe des Hörbuchs ""Siddhartha"" fort",6
+Kannst du mir ein schnelles Rezept für Omeletts vorschlagen?,3
+Könntest Du etwas Leiser Machen?,1
+"Gibt es einen Wecker, der für morgen früh eingestellt wurde?",0
+kannst du mir alle gesetzten Wecker anzeigen,0
+Wie ist das Wetter in Walderbach?,9
+"wieviel uhr ist es in mexiko-stadt, wenn es in madrid 12 uhr mittag ist?",4
+"Wenn es 16 Uhr in Brandenburg ist, wie viel Uhr ist es dann in London?",4
+"Zeig mir alle my Wecker, die momentan gestellt sind.",0
+"gibt es einen guten Science-Fiction-Film, den ich schauen könnte?",7
+streich den Geburtstagstermin meiner Mutter am 20. November,2
+Sende eine E-Mail an Lena und Frage nach dem Stand der Dinge zu unserer Zusammenarbeit.,5
+"bittele dich, den Urlaubsplanungs-Termin zu entfernen",2
+kannst du mir bitte einen Horrorfilm empfehlen?,7
+Wo finde ich ein Rezept für Apfelkuchen mit Streusel?,3
+Wie stark ist der Wind in Bruges?,9
+wie lange sollte ich das huhn im ofen backen?,3
+"Sende eine E-Mail an die Adresse, die ich gerade geteilt habe, mit dem Betreff ""Wichtige Information"".",5
+"lass uns mal sehen, ob ich Morgen früh pünktlich wach werde – sind Alarme gesetzt?",0
+was wird aktuell in Berlin als bester thriller empfohlen?,7
+"Alexa, verschick die E-Mail an die angegebene Adresse.",5
+Gibt es Nebel in Namur?,9
+bitte senke die Lautstärke etwas,1
+schalte den Ton leiser,1
+bittere entferne den Zahnarztbesuch am Freitag,2
+Schicke eine E-Mail an den Support-Service und frag nach einer Rückerstattung.,5
+um welche uhrzeit in tokio ist es hier elf uhr abends?,4
+lösche das Meeting am Freitagmorgen und verschiebe es auf Montag,2
+reserviere mir zwei Bahnkarten nach Köln für Samstag,8
+gibt es ein einfaches rezept für gemüsepfanne?,3
+Kannst du eine E-Mail an die Kundin senden und sie über die Lieferverzögerung informieren?,5
+buche bitte eine Bahnfahrkarte ab Berlin,8
+entwerfe eine Antwort-E-Mail für die Anfrage von Sarah,5
+Ist ein Wecker auf 7 Uhr morgens gestellt? Lass mich das wissen.,0
+Kannst du eine E-Mail an die ganze Belegschaft versenden und sie über die bevorstehende Teamfeier informieren?,5
+Bitte erstelle einen Entwürfe einer E-Mail an den Support-Service und beschwere mich über ein technisches Problem.,5
+streichen Sie den Zahnarztbesuch am Dienstag der übernächsten Woche,2
+In welcher Zeitzone liegt Hong Kong? Ändern Sie sie bittere auf die aktuelle Zeit.,4
+"bittele dich, die Lautstärke zu senken",1
+"kannst du mir helfen, ein Bahnticket von Hamburg nach Köln zu reservieren?",8
+was sind die besten zutaten für eine klassische lasagne?,3
+"Alexa, sende die E-Mail an die neue Adresse von Peter.",5
+Ich suche eine Fahrkarte für den Zug nach München.,8
+entfernen Sie die Besprechung mit Herr Schmidt und verschieben Sie auf nächstes Jahr,2
+Wie warm wird es in Verviers?,9
+Wie koche ich Spaghetti Bolognese?,3
+welche Filme laufen gerade in Berlin und sind sehenswert?,7
+kann ich dir einen spannenden Thriller für das Wochenende empfehlen?,7
+Was ist die Prognose für Bech-Oost Osten?,9
+"Ich möchte prüfen, ob ein Wecker für morgen früh gesetzt ist – kannst du das überprüfen?",0
+Informiere mich über die aktuellsten Actionfilme in München.,7
+Ich habe Zucchini und möchte sie zubereiten.,3
+gibt es heute noch ein Ticket für die U-Bahn von Berlin Mitte nach Potsdam?,8
+entferne den Meeting-Termin am Freitag,2
+ist swat ein guter film,7
+Bitte Reduziere Die Lautstärke Der Boxen,1
+Gibt es Gewitter in Bech-Sud?,9
+Wie warm wird es in Flaxweiler?,9
+ich möchte die zeitzone von eastern standard time zu central european time ändern,4
+Gibt es Stürme in Bech-West?,9
+Wie brate ich Hähnchengeschnetzeltes richtig?,3
+ich möchte den Zahnarztbesuch am 15. Mai löschen,2
+"führe das Hörbuch ""Kafka am Strand"" wieder auf",6
+wie mische ich die teige für brötchen richtig zusammen?,3
+"Weiter mit dem Hörbuch ""Die Unendliche Geschichte""",6
+"kannst du nachschauen, ob ein Wecker für 7 Uhr morgens steht?",0
+konvertiere die uhrzeit von 15:30 MEZ nach PST.,4
+streiche den Meeting-Termin am Freitag ab 9 Uhr,2
+Schicke bitte eine E-Mail an Max Mustermann.,5
+ich benötige eine Fahrkarte für die U-Bahn nach Berlin,8
+Gibt es Regen in Bech-Oost Norden?,9
+Was sind die Zutaten für einen klassischen Käsespätzle?,3
+Bitte sende eine E-Mail an Max Mustermann.,5
+ich möchte den Geburtstagstermin meines Vaters stornieren,2
+Was ist eine gute Alternative zu Zucker in Backrezepten?,3
+ist dieser Film wirklich so gut wie alle sagen?,7
+ein Zugtickets von München nach Berlin buchen,8
+Kannst du mir eine spannende Action-Komödie für das Wochenende empfehlen?,7
+"setze die Wiedergabe des Hörbuchs ""Sapiens"" fort",6
+ich suche nach einem Zugticket von München nach Berlin,8
+wie bereitet man einen klassischen Apfelstrudel zu?,3
+um welchen Zeitpunkt in Los Angeles ist es 23:00 Uhr in Berlin?,4
+Wie viele Wecker habe ich aktuell aktiviert?,0
+"starte die Audioversion von ""Die Verborgenen Jahre des Jesus""",6
+Wie stark ist der Wind in Bech-Nordwest?,9
+"spiel den letzten Hörbuch-Titel weiter, den ich angehalten habe",6
+etwas leiser machen,1
+Sende eine E-Mail an den Kundenbetreuer und erfrage den Status meines Pakets.,5
+Empfehle mir einen Film aus dem Jahr 2015.,7
+Gibt es Gewitterwarnungen in Leipzig?,9
+ist der Wecker für 7 Uhr morgens aktiviert,0
+kannst du mir eine gute Komödie für das Wochenende empfehlen?,7
+streich den Geburtstagstermin meines Vaters am 20. April durch,2
+"Fahren Sie mit dem letzten gelesenen Kapitel im Hörbuch ""Stolz und Vorurteil"" fort",6
+Kannst du mir ein Rezept für Apfelkuchen ohne Zucker empfehlen?,3
+Ich benötige ein Busticket nach Stuttgart.,8
+"können Sie mir helfen, ein Ticket für die U-Bahn nach Frankfurt zu finden?",8
+entferne bitte den Zahnarzttermin nächste Woche,2
+das Geräusch etwas leiser stellen,1
+streiche den Arztbesuch am Freitag,2
+konvertiere bitte 8 PM PST in MESZ,4
+Schicke bittere eine E-Mail an das Team mit den neuesten Updates zum Projekt.,5
+ich möchte den Urlaubstermin stornieren,2
+"Wenn es hier elf Uhr abends ist, wie spät ist es dann in Sydney?",4
+"Sende eine E-Mail an Max und teile ihm mit, dass wir uns morgen treffen können.",5
+fahre mit dem letzten gespielten Hörbuch fort,6
+Spiel das Hörbuch von Stephen King ab,6
+ich möchte den Geburtstagstermin meiner Mutter vom 20. Juni entfernen,2
+hatte ich gestern Abend einen Alarm um 7 Uhr morgens eingerichtet?,0
+Zeig mir die günstigsten Bahntickets nach Köln.,8
+gibt es ein einfaches Rezept für selbstgemachte Pizza?,3
+"worum geht es bei dem Alarm, den du für mich eingerichtet hast?",0
+mach das Audio leise,1
+"es ist zu laut hier, kannst du das ändern?",1
+Gibt es Schnee in Spa?,9
+Buch mir ein Ticket für die U-Bahn nach Hamburg.,8
+"Spiel das Hörbuch ""1984"" von George Orwell ab",6
+ich suche eine Zugverbindung nach München am Wochenende,8
+Ich möchte eine E-Mail an den Support schicken.,5
+ich benötige ein Ticket für die U-Bahn von Hamburg nach Altona,8
+was sind gerade die Top-3 Filme in den Kinos?,7
+Ich möchte eine E-Mail an meinen Chef schreiben und um Urlaub bitten. Füge den Zeitraum ein.,5
+"lautstärke verringern
+kannst du bitte leiser sein?
+dreh die Lautstärke runter
+bitte verringere die Lautstärke
+leiser machen
+es ist zu laut",1
+lösche den Zahnarztbesuch nächste Woche,2
+wie viele Alarme habe ich gerade aktiv?,0
+bitte entferne den Geburtstagstermin meiner Mutter vom Kalender,2
+Was ist die Prognose für Bech-Oost Mitte?,9
+bitte löschen Sie die Verabredung zum Kaffee am Dienstagnachmittag,2
+"Wann ist die beste Zeit, um einen Braten im Ofen zu garen?",3
+"Sende eine E-Mail an Anna und frag sie, ob sie Zeit hat, sich heute Abend zu treffen.",5
+lösche den Termin vom 15. März um 3 Uhr nachmittags,2
+bitte entferne alle Termine ab Montag,2
+entferne alle wiederkehrenden Termine für Yoga-Kurse,2
+Schicke eine E-Mail an den Kundenbetreuer und bestätiige die Lieferung.,5
+Drehe die Lautstärke herunter,1
+wie ist das Wetter morgen in Hamburg,9
+kannst du mir einen Film mit einer starken Hauptfigur vorschlagen?,7
+Lautstärke runterdrehen,1
+"gibt es eine gute Komödie, die gerade im Kino läuft?",7
+Sende bitte eine E-Mail an das Team und informiere sie über die nächste Teambesprechung.,5
+Zeig mir alle verfügbaren Tickets für die S-Bahn heute.,8
+mach die Lautstärke doch mal kleiner.,1
+Sind momentan irgendwelche Wecker für heute Nachtaktiviert?,0
+lösche den Termin für das Team-Event am Freitag,2
+Empfiehl mir bitte einen deutschen Film aus dem Jahr 2023.,7
+"wie spät ist es in kopenhagen, wenn in stockholm 11 uhr ist?",4
+"Die Lautstärke ist zu hoch, reduzier sie",1
+Wie ist das Wetter in Larochette?,9

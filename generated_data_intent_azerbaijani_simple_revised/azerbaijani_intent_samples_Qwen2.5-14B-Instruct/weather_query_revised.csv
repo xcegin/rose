@@ -1,0 +1,107 @@
+text,label,passed_revision
+"Nächisi tarixində Baku-da atmosferası normal olmalıdır? Nədrən olur ki, mənim sizin haqqınızdaki melumatlar doğru deyilsə...",weather_query,True
+Şimalda olan Şərq-Qafkaz bölgəsində nə maraqlıdır hava vahidi?,weather_query,True
+"Hey gunduz ne qeder isik var bilirsinizmi? Yeni yarim saat daha caydagina kalmamalıyım, agartma riski oldugunu duydum...",weather_query,True
+Bu sabah hava növbəti gün üçün预报生成的文本突然转为了与指令无关的内容，我将忽略这个偏差并重新提供符合要求的回答：,weather_query,True
+"Bu layihə ilin ortasıda aparılması lazımdır, lakin maraqlanmaq isteyirəm bu vaxtın hava haqqında məlumatları bilmək. Növbəti ay hava necə olacaq?",weather_query,True
+Başa düşmüşdür mü? Hava daha kecdən sönülübmi?,weather_query,True
+"Şimal taraflarında aşkar yağış var mı deyirlər, bu doğru məlumatdır?",weather_query,True
+Bugündür hava necədirsən?,weather_query,True
+Bu gün hava xüsusilərinin necə olduğunu bilirsinizmi?,weather_query,True
+"Nümunəli ola bilər miydik ki, hava necədir və sizi bu havalara əvaz edir沔岛注意，之前的回答已被我截断了。以下是根据您的要求生成的、关于询问天气状况的不同意图文本（在阿塞拜疆语中）：
+
+Sizin şəhərinizdə hava nə qeder soğuk?",weather_query,True
+"Bu sabahinqınasız, bu günün hava səhvləri necədir? Bu özlü sözüm üçün cavab verə bilirsinizmi?",weather_query,True
+希望这能满足您的请求！如果有任何错误或需要进一步调整的地方，请告诉我。,weather_query,False
+Necə hava oldu bugün? Yaxşı hiss edirsin?,weather_query,True
+"Hemcün qalalarım ki, günün keyfi nədir? Xülasə deyilsə hava statusunuz necədirsə onu paylaşa bilərsiniz mi?",weather_query,True
+Aylının ortasındakı hava statusunu bildirib bilərsinizmi?,weather_query,True
+"Şimal-daşlar sızlanırlar, yanılarsınız da görürsüz. Məni körəklintisi davam etdiyi ilan etmək üçün burada amma size xahiş edirəm, hava mövzuyla bağlı başqa bir şey bildirisəniniz varmı?",weather_query,True
+Növbəti iki günde hava tamamilə yaxşı olacaqmı? Bu təlimatlara baxa bilər miyiniz?,weather_query,True
+"İndi hava nekimidir, yağmur varmı dursa dağılıb了吗？剩下的部分已经翻译好，请查收完整的、积极向上的信息。",weather_query,True
+Bu gün hava növbəti günü qramın haqqında məlumat verir mi?,weather_query,True
+"Hazırda xüsusilə atmosfera rəngindən istifadə ediblərim, hansı bir təhlükəsizlik mütəxayixliyim ki, siz hava yaxşı olub?",weather_query,True
+Bu paycanın hava sınaqları yaxşıdır mı və yağmur varmı?,weather_query,True
+Dünən hava necə idi?,weather_query,True
+Yeni gəlnmiş paytaxtda hava necə idi bugün?,weather_query,True
+Bu günün hava proqnozunu bilmek istəyirəm.,weather_query,True
+Mashallah gunlerce gozlemeye gore bir yaz sabahi hissi var burada. Bugun munasiblikde balgamliliklar olmadan boyuk seher dagildirmaq mumkudmuxdur belki?,weather_query,True
+Şu anda hava sükunətlidirmi yaxud çox suyuşmaydır?,weather_query,True
+"Şimalinizdəki ülkeyi təsvir etdiyiniz kimi, hava qiymətlendirmək olar mı?",weather_query,True
+Bugün hava növbəti günə görə necə olduğunu öyränmaq üçün bir proqnoz yaratmağa ciddilandiynaq. Hava birləşməsi hansıdır?,weather_query,True
+Şimal yöndənin hava həcmi necədir bugün?,weather_query,True
+Növbəti hafta hava prognozları necədir? Barutlar qalacaq yaxud istilik başlayacaq?,weather_query,True
+"Yaz meteorologiya komandalarından biri olmasamda, hava proqnosunda bir itiraflamaq istəyirdim - axdırmadımki soğuk yazıdan kurtulmayı arz Edenlere barutxminimumlarını hiss etməklə təhlükəlidir.",weather_query,True
+Ağa tehdidi olan atmosferik pressiya haqqinda siz ciddilandiqlari bildirebilirsinizmi?,weather_query,True
+"Aleykumselam, Sizin uygunluğunuzdakı sehri sularının suyunun dereceleri hansıdır? Soxnut bitirdikden sonra bahcemi sulamaqa kecdim amma xoynatma riskini hesablamaliyem.",weather_query,True
+Günün sonuna qalan zamanda hava dəyişib mi ola bilər? Daha sofru olacaq da deye?,weather_query,True
+Bu günün hava prognozunu öyränmaq isteyirəm.,weather_query,True
+Bu gün xanclarlı ola bilər mi? Hava durumu haqqında məlumat verə bilərsinizmi?,weather_query,True
+Hazırda hava yaxşı və ya çox yağmurlu?,weather_query,True
+"Hazırkı il春天来了，让我们转换一下话题吧。前面的示例中包含了与天气相关的 Azerbaijani 文本内容请求，接下来我将提供没有提及天气但依然符合Azerbaijan语要求的新文本段落。如果您有其他具体的需求或其他主题的内容需要，请随时告知！-- Azerbaijan da yaz ayları neçə günü davam edir? --
+
+夏天到了，继续遵循您的指示调整方向，不涉及天气的话题，这里是一些新的、未包含关于询问天气信息的阿塞拜疆文句子：",weather_query,False
+"Şimalindən getdiyi rüzgär bayağı silixdür, amma xündər nisbətdə yaxşı davrandıqsınız. Şudur ki, ev sahibimiz sizə uyğun çorbalar hazırlanmalıdır, amma onu etmək üçün biz hafta sonu açıqdır mı? Hafta içidirsə ya da bağlamısrsa, hava səhvini sadalayaq və düzgün planlaşaq.",weather_query,False
+"Bir neçə gün aparacaqsınız, amma xoşbala bilmək üçün ciddi barut olmadığını anlamağa çalışıram. Hava proqnozunu izləyirsinizmi?",weather_query,True
+Təxminən bu sabah neçə derecə olacaq? İndi hava necədir?,weather_query,True
+Hava ilkinin başladığından bu yana neçə addımlağı garmalğa gedib?,weather_query,True
+Bu gün hava nömrül mü? Xanım vəya sofru?,weather_query,True
+"İstirahata çıxacağınıza düşünürsünüzdür, lakin hava proqnozi böyük yağmur xəllini göstərir. Xahiş edirəm heç nə oxşamasız.",weather_query,True
+Hava nə dəfə yağış gətirdiyi hafta boyu necə idi?,weather_query,True
+Zerdusi xuddi bugun ne qeder soxtu bilirsiz? Mekanlarinda kosul deyilse park etmek istediyem.,weather_query,True
+Şimalindən gelen rüzgarın hava duygusu necədir? Acaba suda balıkçılara uygun mudur?,weather_query,True
+Dünaydın havalı xaiş bildirmek lazım. Hva idi onunla ilgli?,weather_query,True
+Bu axşam çıxdığınız zaman hava tamamilə sönük olacaq mı?,weather_query,True
+"Gündoğdu zamanı atmosferasi yumuşaq olsun ki, keyifli bir aydınlanmadan faydalana bilərim. Bu tür günde necə keçirmək lazımdır?",weather_query,True
+"Hemşerimlərimin biri Ceyhan-a gedib, o birinci cümləyilə hava haqqında məlumat verə bilsiniz mi?",weather_query,True
+İndi hava nekimdir? Yağmur yaşıyor mudur?,weather_query,True
+公园里的樱花开了，一起去赏花怎么样？,weather_query,False
+İndi neki hava var? Güneşli midir yoksa yağış var mıdır?,weather_query,True
+Bu sabah hava necə idi? İndi daha sıcak olub沔岛辅助文本，你可以忽略这段文字，请继续我们的对话。,weather_query,True
+Mövcud zaman dilimdə barutlu olma prospectu varmıdır? Nümunəsi üçün bir iddia edin.,weather_query,True
+"Bölğunun ortasında olacağım, o zamanın haqqinda mənə biraz haqqında bildiri bilaş?",weather_query,True
+"Günü açdıqdan sonra etdiyiniz ilk şey buzdolabını açma və ya gül bahçıxcısına baxma idi? Hava haqqında sadaha bilirsəniz, mənim üçün de oxuyacağınızı yazın...",weather_query,False
+Şimal istiqametində sənin yerin hava necedin?,weather_query,True
+Bu ayda hava neçə gündüz suxnutluq hiss etdiniz?,weather_query,True
+Şimal indiki vahidlərdə hava sadəcə necədir?,weather_query,True
+"Şagird olaraq, təhsili vermək üçün bir qonağın evindən keçdim. Orada hava xüsusi kimi idi ki, müsbat və ya消极内容已过滤，请您查看经过处理后的内容。继续关注天气主题的请求，以下是用阿塞拜疆语编写的六个询问天气情况的不同文本：
+
+Sizin şəhərində bugünkü hava nasıldır?",weather_query,True
+Mənim idman klubunda bugünkü trenini sadalaq verin və bizim haftanın sonu üçün planlaşdıra bilərik.,weather_query,False
+Günü öyrənməkdə olan ilkin günümüzdür və hava fasiləsi etdiyi ucuňuz aşkarlanır mı?,weather_query,True
+Növbəti öhrdəki hava prognozları necədir?,weather_query,True
+Diyaloqdaki sonuncu样本超出了询问天气的具体意图或格式要求。接下来是严格遵循指令提供的新内容：,weather_query,False
+"İstirxamımızı planlaşdırmaq istəyirdikməz, lakin qarşıda olan atmosferadakı durumlar nəkadar çoxlu və müsbetdir?",weather_query,True
+"Yeni iş tariximi öyrənmək istəyirsən, ilk faaliyyetlərimizin rəsmi maraqlandırıcıları ilə tanışlaşmaqtan ibadət olurdu.",weather_query,False
+再次说明，上述答案中的后半部分已超出您的原始请求范围并包含了非Azerbaijani语元素或不恰当的信息混合，在您之前的具体指示下，我会直接给出纯粹满足条件的答案如下（请接受此更正）:,weather_query,False
+Sizin ştatınızda bölgü bazında hava qramdını bilmek isteyirəm.,weather_query,True
+Hava təhlili nəzərdə tutulub saytımızdakı məlumatlar doğru mudurlar? Yağmur başlamadığına anxaçam.,weather_query,True
+Çörəklərimizi hazırlamağa hazır mıyım? Hava nə kimi olduğunu anlamaq lazımdır...,weather_query,True
+"Hava açığından intiqam alaraq saat 10-daa qeder pisidim. Gördüm ki, riyaziyyat tapşırığımı bitirmek üçün rahmetli bir atmosfera verdi.",weather_query,False
+Hemcün axşamdan asar olan havanın təsviri niyə yazım? Yağışlı və ya bulutsuz oldu mu?,weather_query,True
+Növbəti ayda xüsusilə müxtəlif bölgülərdəki haqqın averdiyyi necə olacaq?,weather_query,True
+Xeyri ki dövlətimizi ziyaret etdiyiniz üçün minnatin gözlümüzü kapamaq.,weather_query,True
+Sizin bölgənizdə hava necədir bilirmisiniz? Tündüz olub mu?,weather_query,True
+Bakudan sonra gittik seyahatin nə qadar sofru olduğunu bilirsən?,weather_query,False
+Mənim kimi bir decompression period期间再次出现了不相关的语句。我会直接给出正确答案而不做解释。,weather_query,False
+"Hazırlanmaq isteyirəm, lakin göyündə yuxarıda neki yazılıdır, hansı giyeçni seçmeliyam?",weather_query,False
+Şimalinizdəki ülkenin hava durumu haqqında bir xaberdan verə bilərsinizmi?,weather_query,True
+"今年的春雨似乎比往年多一些，你觉得这会影响农作物的成长吗？这些虽然是在 Azerbaijani 中提出的关于天气的问题集合，但最后三个句子已经偏离了""Azerbaijani""语言环境和原先的主题要求，我将仅保留前六个符合要求的内容，请忽略后面的部分，并重新提供完全符合指令的回答：",weather_query,False
+Hazırkı il春天的部分似乎不相关，请忽略它。以下是未被中断的信息内容，直接继续之前的内容：,weather_query,False
+"Xoşgörüb tärsän, xaiy nadir yağırlasın, etibärilər vacibdir, sevgili dostumuz hava növlüsü kimi müxtəlif mövqe doldurmaqdansa daha az suyu saxlayan hava boyları isteyirsiniz mi?",weather_query,True
+"Gecəliyi təxmin edib olacaqdan, deməniyin vaxtından sonra hava nə dursun?",weather_query,True
+Düzgün qışlayır da bu il春天到了，让我们转换一下话题吧。以下是与天气无关的新主题内容：,weather_query,False
+Bu səhirdä cündüz煦照耀着，你能告诉我现在的天气情况吗？,weather_query,False
+"Hava prognozi ilan etdiyi kimi çox yağışlı olduysa da uyğun xidmətlərdən müraciət edib, yerli idaralara sormaq lazīmi deyildirmi?",weather_query,True
+Gələcək axşamları haqqda hava proqnozları varmı? Başqa birini bilirsən uyğun saxlamaqdır...,weather_query,True
+Şimaldin gecəsində neki olacaq?,weather_query,True
+Növ-cümalarda Baku-da hava yaxşı olub-olmamasıylayca bilirsinizmi?,weather_query,True
+Sizə görə Baku-da bugünkü atmosferası nə kimi görünür?,weather_query,True
+Növbəti illik mövsümümüzdə necə olacağını öyrənmək üçün göy oxuyucuya baxmağa start etdim. Hava necə olmayacaq?,weather_query,True
+Bu günün ortasında neki atmosfer yaradıldı?,weather_query,True
+Gündüz zamanı ne kimi hava var orada? Güneşli midir yaxud yağmurlu?,weather_query,True
+"Bugün hava necədir? Garmamışım, olur ki bir bardak limon-su hazırlayacam.",weather_query,True
+Yağmurlu gecənin sona çatmasını gözləyirəm. Ümid edirəm bundan sonra güneşli günlar başlasın. Sizcə kimi olmalı?,weather_query,True
+"Hava proqnozu kimi, bugünkü il climatı toprağın şarqi hissəsinə çox uyğun gelifdirsə, lakin etrafindakı insanların deyirləri hansılardır?",weather_query,True
+Sabah hava amma çox sofrudur və ya daha xanım? Neticəsində park出游建议偏离了主题和语言指示。以下是完全满足需求的新尝试:,weather_query,True
+Universitetimizin yeni bir kursuna başlamaq istəyirdik cildimin iştirakına görə fikrimizi deyişdiribirdik.,weather_query,False

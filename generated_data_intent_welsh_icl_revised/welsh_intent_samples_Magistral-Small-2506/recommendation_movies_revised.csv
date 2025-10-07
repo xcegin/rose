@@ -1,0 +1,101 @@
+text,label,passed_revision
+olly ydy'r ffilm hon yn ddrama da,recommendation_movies,True
+awgrawa ffilm newydd a gyhoeddwyd dydd Sadwrn diwethaf?,recommendation_movies,True
+faint o ffilmiau rhamantus sy'n codi ar hyn o bryd?,recommendation_movies,True
+"os gwelwch yn dda, gallwch chi dweud wrtaf ffilmiau eraill sy'n cyrraedd y sinema?",recommendation_movies,True
+faint o ffilmyddiaith ddylen i edrych arnynt?,recommendation_movies,True
+pa ffilmiau sy'n chwarae heddiw yng Nghasnewydd?,recommendation_movies,True
+"yw 'mlaen' yn ffilm brawf, os gwelwch yn dda?",recommendation_movies,True
+olly ydi'r ffilm hon yn ddramau da?,recommendation_movies,True
+allwch chi awgrymu ffilm arswyd da i edmygu?,recommendation_movies,True
+awgryma ffilm newydd oedd wedi cychwyn yn y sinema ar ddydd Iau diwethaf,recommendation_movies,True
+chwarae ffilm dros dro dyna'r rheswm maen nhw wedi bod yn siarad amdani?,recommendation_movies,True
+dyled i ddibynnu ar allan o gyfnodau ffilmiau arnos,recommendation_movies,True
+fedr chi awgrymu comedi arwyddocaol i mi?,recommendation_movies,True
+chwithygar y ffilmiau cyntaf a chlywir yn union awr,recommendation_movies,True
+olly'r ffilm hon yn ffilm da,recommendation_movies,True
+pa ffilmiau anime sy'n chwarae ar y pryd yn Abertawe?,recommendation_movies,True
+gaeaf di lawr un ffilm gyffro a fedrwch chi eu awgrymu?,recommendation_movies,True
+gallwch chi gyflwyno ffilm ddrama sy'n cael sialensiad dawnus?,recommendation_movies,True
+awgryma ffilm newydd a rydych chi wedi'i weld?,recommendation_movies,True
+olly ydy'r ffilm hon yn dda?,recommendation_movies,True
+olly pa ffilmiau sy'n chwarae yn y sinema leol?,recommendation_movies,True
+fedri di awgrymu rhyw ffilm ddoniol i wylio gyda'r teulu?,recommendation_movies,True
+olly oes unrhyw ffilmiaid arall nad yw'n boblogaidd sy'n chwarae yma heddiw?,recommendation_movies,True
+fedra i gael awgrym o ffilm arswyd i edmygu?,recommendation_movies,True
+ga i unigryw ffilm wyddonias i gael eich gosod?,recommendation_movies,True
+ddylen ni wylio ffilm newydd o'r un genre â'r un rydyn ni wedi ei wylio diwethaf?,recommendation_movies,True
+ga i gael gwybodaeth am y ffilm ddraul mwyaf poblog sy'n codi nawr yn Llundain?,recommendation_movies,True
+pa ffilmiau eraill sy'n chwarae hefo 'y ffilm hon?,recommendation_movies,True
+olly pa ffilmiau sy'n chwarae ym Mhen-y-bont ar Ogwr,recommendation_movies,True
+olly ydi'r ffilm honyn nw yn ffilm da,recommendation_movies,True
+hope di allan i ffilm gan y cyfarwyddwr hwnnw,recommendation_movies,True
+pawb a welir yn y sinema leol heddiw?,recommendation_movies,True
+ddylen ni gael eich awgrymiad ar ffilm ormesol i edrych ar?,recommendation_movies,True
+fedrch chi awgrymo ffilm gyffro i mi?,recommendation_movies,True
+fedr chi awgrymu drama dda i wylio?,recommendation_movies,True
+fedra i gael awgrym arall o ffilm?,recommendation_movies,True
+fod i'n gallu dod o hyd i ffilm arall i'w edmygu,recommendation_movies,True
+ga i gynnwys ffilm ddrama o dan 20 munud?,recommendation_movies,True
+pa ffilmiau sy'n chwarae yn Abertawe heddiw?,recommendation_movies,True
+gad i mi wybod am y ffilm gorau sy'n chwarae yn y sinema leol?,recommendation_movies,True
+awgryma ffilm comedi a chafodd llawer ohonni'n ei Hoffi,recommendation_movies,True
+gallwch chi nodi pna ffilmiau yn chwarae yn y sinema gerfi?,recommendation_movies,True
+fedrach chi awgrymu drama dda i wylio?,recommendation_movies,True
+olly ydy'r ffilm honyn nw yn ffilm da,recommendation_movies,True
+olly ydi'r ffilm hon yn ddrama da,recommendation_movies,True
+ddylen i edmygu'r ffilm hon?,recommendation_movies,True
+awgra ffilm goffa bu ddarlledu ar s4c yn y mis diwethaf?,recommendation_movies,True
+awgra ffilm newydd cafodd ei ryddhau ar gaeaf diwethaf,recommendation_movies,True
+fedrwyd ti awgrymo ffilm gyffro i mi?,recommendation_movies,True
+olly ydy'r ffilm hon yn ffilm da?,recommendation_movies,True
+awgra gwesty cenedlaethol a ryddhawdd ar ddydd Sadwrn diwethaf,recommendation_movies,False
+olly'r ffilmiau sy'n chwarae yn Abertawe,recommendation_movies,True
+ga i wybod am y ffilm comedi oruchaf sy'n darllen yng Nghaerfyrddin?,recommendation_movies,True
+sut allwn ni ddysgu am amseroedd ffilmiau Aberystwyth heddiw?,recommendation_movies,True
+awgryma ffilm sydd wedi'i leoli yn Lloegr,recommendation_movies,True
+gad i fi gwyddo am y ffilm ddramatig fwyaf adnabyddus sy'n chwarae yn y theatr leol,recommendation_movies,True
+gad i mi gwyddo pa ffilmiau sy'n cynnwys themâu cofraith,recommendation_movies,True
+olly ydi'r ffilm hon yn nodweddig?,recommendation_movies,True
+awgryma ffilm newydd i wylio?,recommendation_movies,True
+olly ydi'r ffilm hon yn da?,recommendation_movies,True
+pa ffilmiau sy'n chwarae yn Aberystwyth heddiw?,recommendation_movies,True
+hopech i gael gwybodaeth am y ffilm comedi mwyaf boblogaidd sy'n codi ar hyn o bryd?,recommendation_movies,True
+ddylen i wylio'r ffilm hon,recommendation_movies,True
+fedra i gael awgrym o ffilm arall i wylio?,recommendation_movies,True
+sut allwn ni ddeall beth mae'r cannoed ffilm popuclar ar hyn o bryd?,recommendation_movies,True
+fedri di awgrymu comedy wedyn?,recommendation_movies,True
+gallwch chi ddweud wrta pa ffilmiau sy'n chwarae ar hyn o bryd?,recommendation_movies,True
+ddylen ni wylio'r ffilm newydd a ryddhawyd ddoe?,recommendation_movies,True
+olly ydy'r ffilm honyn nwaith,recommendation_movies,False
+gad i mi wybod am y ffilm rom-com mwyaf poblog sy'n chwarae yng Nghaerdydd,recommendation_movies,True
+gallwch chi ddweud wrta am y ffilm gomedi oruchwf erys popylarach sy'n chware nowyn yn Aberystwyth?,recommendation_movies,True
+awgra fo ffilm newydd o flwyddyn yma,recommendation_movies,True
+gad i mi wybot am y ffilm orau i edmygu eto?,recommendation_movies,True
+"dydy hi ddim yn tros glustio, ond ydych chi'n gallu awgrymu rhaglen arall i mi?",recommendation_movies,True
+fedra i gael awgrym ar gyfer ffilm drylif i edrych arni heddiw?,recommendation_movies,True
+awgryma ffilm arall a gaffod ei rhyddhau eleni,recommendation_movies,True
+olly ydy'r amgueddfa yn ffilm da,recommendation_movies,False
+awgryma ffilm a ryddhawyd ar Ddydd Gwener diwethaf,recommendation_movies,True
+gad i fi gael gwybodaeth am y ffilm orau i edmygu ar adeg presennol,recommendation_movies,True
+ddylen ni ffilmio yma?,recommendation_movies,True
+pa ffilmiau sy'n chwarae heddiw?,recommendation_movies,True
+"olly yw 'Heddiw' yn ffilm iawn? Os do, ble mae hi'n chwarae?",recommendation_movies,True
+dyddiaith a gellir ei disgleirio,recommendation_movies,False
+fedra i awgrymu drama dda i wylio,recommendation_movies,True
+gad i fi gael rhaglen y theatr?,recommendation_movies,True
+sut allwn ni ddysgu am y ffilm orion newydd?,recommendation_movies,True
+ddylen i wylio y ffilm hon,recommendation_movies,True
+olly ydy'r ffilm hon yn nodweddiadol?,recommendation_movies,True
+galles i ddim dod o hyd i'ch ffilm orffennol,recommendation_movies,True
+olly ydy'r ffilm hon yn da?,recommendation_movies,True
+feder chi awgrymu ffilm arall i mi ddibynu ar fy ngweledigaeth?,recommendation_movies,True
+awgryma ffilm newydd?,recommendation_movies,True
+ddylen i wylio'r ffilm yma,recommendation_movies,True
+olly ydy'r ffilm honyn nwaith?,recommendation_movies,True
+ddylwn i wylio un o'r ffilmyddion newydd?,recommendation_movies,True
+pa ffilmiau newydd sy'n cael eu rhyddhau yfory?,recommendation_movies,True
+ddylen ni wylio ffilm arall heddiw?,recommendation_movies,True
+awgraffa ffilm oedd wedi'i ryddhau ddoe,recommendation_movies,True
+pa ffilm o gyfnither y maes honno sy'n berfformio yn y sinema lleol,recommendation_movies,True
+olly'r amgueddfa yn ffilm da,recommendation_movies,True

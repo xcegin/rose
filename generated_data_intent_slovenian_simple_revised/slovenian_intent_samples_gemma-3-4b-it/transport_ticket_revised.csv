@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Dober dan, interesiram se za kupitev avtobusnega vozlišča iz Ljubljane do Zagreba. Potrebujem najkasnjejši čez teden dni. Ali imate prosto mesto?",transport_ticket,True
+"Dober dan, iščejoča sem vozliščno mesto za avtobusnico Maribor-Ljubljana. Razmišlam o potovanju jutri popoldan. Ali veste, kdaj je naslednja povezava in kakšno je njeno vrednost?",transport_ticket,True
+Iskati bi rad majhno luksuzno apartmajsko počepavanje z možnostjo zajtrka blizu morja v Istri. Prosim pošlite mi fotografije in cenik.,transport_ticket,False
+"Spoštovani, zanima me kupiti letalsko karto za enega odpotovalnega gosta, ki ga bo potrebovala moja hči za študiranje v New Yorku. Gre za turo od Bežana do New Yorka, nazaj, februarja prihodnjega leta. Potrebujemo najkasper večerejo.",transport_ticket,True
+"Prodam dve letalski karti za poletje proti Grčiji. Leti so 30. junija do 7. julijja. Cena je dogovorna. Če vas zanima, pokličite me na številko [Vaša telefonska številka].",transport_ticket,False
+"Ali imate na voljo prosto sobno karto za let iz Ljubljane do Barcelone? Zanima me datum med 10. in 17. junijem. Prijave sem pripravljen podati takoj, če je klica primerne cene.",transport_ticket,True
+Ali imate na voljo prostorske karte za vlak iz Ljubljane do Mariborja jutri zvečer? Želel bi imeti polprosto mesto. Hvala.,transport_ticket,True
+Ali imate na voljo prostore na potniškem avtobusu od Maribora do Kranja jutri popoldne? Želel bi kupiti tiket.,transport_ticket,True
+"Želim rezervirati letalsko potnico v London za 15. maja. Potrebujem povratno vozlišče, prosim pošljite mi različne možnosti cen in časovnih okvirjev. Hvala!",transport_ticket,True
+"Potujemo v Grčijo konec septembra, približno deset dni. Razmišljamo o charter potovanju. Ali lahko dobim seznam možnih destinacij in okvirno ceno za družino tretjega reda? Hvala.",transport_ticket,True
+Želim rezervirati letalski karto za potovanje v Rim od Ljubljane na datum 15. maja. Potrebujem dva sedeža skupaj. Prosim za ponudbo za ekonomsko razred. Hvala!,transport_ticket,True
+"Potem ko sem prebrala vaše ponudbe, bi želela rezervirati paketno potovanje v Toskanijo. Bi radi imeli informacije o različnih možnostih bivanja in ekskurzijah. Število potnikov: dva (odrasli).",transport_ticket,False
+"Hoi! Razmišlam o potovanju v Slovenije v septemberu. Ali veste, katera turistična agencija ima dobre ponudbe za apartmajsko bivanje blizu jezera Bohinj? Hvala!",transport_ticket,False
+"Želite rezervirat vlak za jutri popoldan iz Mariborja do Nove Gorice? Prosim, preverite razpoložljivost in čas prihaja. Hvala!",transport_ticket,True
+"Prodam raboto vlakarsko karto za potovanje iz Maribora do Vipava 29. avgusta. Cena je razgovorna. Če ste zainteresirani, pokličte migelo na številko 041 XXX XX XX.",transport_ticket,True
+"Želim rezervirati letalski karto za potovanje v Rim. Potrebujem enega sedeža in bi rad odpotoval 15. maja in se vrnil 22. majeva. Prosim, povejte mi ceno in na razpoložljivosti mestnih letališč.",transport_ticket,True
+"Zanima me, če lahko kupim en samičnik za potovanje s trajektom iz Benetke v Rovinj. Kje je najbolje nakupati?",transport_ticket,True
+"Sem zainteresiran/a za kupitev povratnega avtocestnega busa iz Zagreba do Mariborja.  Ko bi prosil, me obvestite o času odpovedi in vrnitve denarjev, če se čas spremeni.",transport_ticket,True
+Ali imate na voljo prosto sobico v hotelu Terme Olimia? Pripadajo nam trije ljudje (dva odrasli in ena starša z otrokom).  Potujemo med 15. in 20. septembrom. Športno druženje je pomembno.,transport_ticket,False
+"Želim rezervirati letalsko kartico za potovanje v Rim, od 15. maja do 22. maja. Potrebujem dva kotala in bi me prosili, da mi pokličete s cenami? Hvala.",transport_ticket,True
+"Dober dan, iščemo paketno potovanje za celotno družino - moškega, ženo in tri otroke - v Toskanijo. Želeli bi ostati približno 8 dni, začeti februarjem.  Bili bi zainteresirani za apartma z kuhinico in dostopnost do morja. Pripravljeni smo za različne možnosti voženj.",transport_ticket,False
+"Želim rezervirati letalski karto za potovanje v Rim iz Ljubljane. Potrebujem enega sedeža in bi rad imel možnost izbire mesta na krovu. Prosim, povejte mi cene za različne termine februarja.",transport_ticket,True
+Bi rad naročil dve vozniki karte za potovanje v Vipavo Vinceljevo z Ljutomarke. Katero uro vam ustreza najbolje in kakšna je cena? Prosim sporočiti.,transport_ticket,True
+"Se opravičujem, potrebujem pomoč pri rezervaciji čolničke vožnje po Miru. Število udeležencev znaša šest ljudi. Kakšen je minimalni dogovor in kakšno je cena za celotno skupino? Prosim, povejte mi tudi trajanje vožnje.",transport_ticket,True
+"Rad bi rezerviral kamping prištalec na Jezeru Bohinj. Ali ste trenutno zaposleni med 10. junijem in 17. junijem? Prosim, povejte mi tudi morebitne dodatke.",transport_ticket,False
+"Potrebujemo dva voznika za avtocamp v Sloveniji s pričetkom 15. julija. Želeli bi imeti eno noč bivanje. Prijavite vas, če ste zainteresirani.",transport_ticket,False
+"Iskamo apartma za vikend v Kranjski Gori. Za štiri osebe bi želeli biti blizu narave in imeli možnost sprehoda. Če imate karkoli primerno, prosila bomo za podrobnejše informacije in fotografije.",transport_ticket,False
+Prosilam vas za ponudbo za paketno potovanje v Grčijo (Kretos) za štiri osebe – dva odrasla in dve otroci.  Potovalni rok bi bil med 20. junijem in 27. junajem.,transport_ticket,False
+Želim naročiti individualno potovanje v Italijo - Toskanija. Zanima me skupaj pet dni trajajoča ekskurzija s posestvom lokalnih specialitet in ogledom znamenitostí. Katero so vaše predlagane pakete?,transport_ticket,False
+Razmišlam o nakupu paketnega aranżma za Romunijo. Lahko mi posredujete katalog in informacije glede različnih možnosti bivanja ter turističnih programov?,transport_ticket,False
+Ali imate na voljo prostore za počepavanje v Istri med 15. in 22. avgustom? Želimo potovati štirje ljudmi - dve parici. Bili bi hvaležni za podrobnejšo ceno s vsemi dodatnimi stroški (npr. zavetine).,transport_ticket,False
+"Želim rezervirati letalski karton za potovanje v Rim. Potrebujem dva odrasla gosta in en otroka. Želimo priti 15. maja in se vrniti 22. maja. Prosim, pošljite mi ponudbo z različnimi cenami. Hvala.",transport_ticket,True
+Ali imate prosto mesto na jutranjem povišanem avtobusu proti Zagrebu danes? Želel bi se ukazan v Zagrebu ob 10:30 uri.,transport_ticket,True
+"Želim rezervirati letalski билет za potovanje v Rim naslednji mesec. Prosim, mi povejte, kakšne so razpoložljive možnosti in cene? Hvala.",transport_ticket,True
+"Želim rezervirati letalski karto za potovanje v Rim. Potrebujem enega sedeža, prosim. Katero so razpoložljive date in cene?",transport_ticket,True
+"Želim rezervirati letalski karto za potovanje v Rim v februarju. Potrebujem povratec iz Ljubljane. Prosim, povejte mi cene in razpoložljive termine.",transport_ticket,True
+Prodam dve vozniški lističi za vlak ljubljana-maribor. Ceno dogovorimo po sporočilu. Hvala.,transport_ticket,True
+"Prosim, informirajte me o razpoložljivosti in ceni vozovnic za vlak z Nove Gorice v Kranjo naslednji tvekrat. Potrebujeva dve osebi.",transport_ticket,True
+"Želim rezervirati letalski karton za potovanje v Rim naslednji mesec. Prosim, mi povejte, kakšne so razpoložljive možnosti in cene?",transport_ticket,True
+"Sem zelo zainteresiran/a za kupitev povratne letalske krite za potovanje v Bangkok.  Bi prosili, da mi pošljete nekaj cen za različna leta - med februarjem in aprilom. Pomembni sta mi direktni leti, če jih imate.",transport_ticket,False
+"Želim rezervirati letalsko karto za potovanje v Rim. Potrebujem dva odrasla gosta in en otroka. Želimo priti 15. maja in se vrniti 22.maja. Prosim, pošljite mi ponudbo z različnimi cenami. Hvala!",transport_ticket,True
+Iskamo paket za počepavanje v Benetkah za štirje odrasle osebe in dve otroci (starosti 8 in 12). Prijavite namcene za različne načrte nočitvah in aktivnosti.,transport_ticket,False
+Prosilam vas za katero naj rezerviram parkirišče na letališču Ljubljana za en dan - 15. maja.  Spremenljiv čas prihoda je med 9:00 in 12:00 uro.,transport_ticket,False
+Ali imate na voljo prostore za avtobusno potovanje proti Zagrebu naslednji petek? Želel bi se dogovoriti o potniškem mestu in času odhoda.,transport_ticket,True
+Iskamo paketno potovanje na Španski otoke za sedem ljudi. Radi bi dobili ponudbo za teden dni s vključeno prehrano in aktivnostmi.  Kaj predlagate?,transport_ticket,False
+"Se opravičujem, vendar potrebujemo pomoč pri rezervaciji počepavanja v Benetkah. Imamo šesteres člane skupine, želimo pa apartma z kuhinjsko nišo. Kakšen je razpoložljivost za avgust?",transport_ticket,False
+"Dober dan, interesiram se za kupo kolesa za gorsko kolo. Imate pri vam modele, ki so primerni za težje teren? Želal bi ga prevzam jutri v Ljubljani.",transport_ticket,False
+Hoi! Razmišlam o nakupovanju karte za čolnovo ogled Mirine. Katere so trenutno ponudbe in koliko približno stane? Šlo bi nam primerno za štiri ljudi.,transport_ticket,True
+"Potrebujem kupiti vlakovni билет za Ljubljano iz Mariborja jutri zvečer. Bi vas prosili, da mi povežete najbližjo postajo in uro prihaja vlaka?",transport_ticket,True
+Ali lahko dobim informacijo o cenah in terminih za trajekt iz Benetke proti Rimu?  Zelo me zanima potovanje sredi avgusta.,transport_ticket,True
+Potrebujeva letalsko vozlišče iz Mariborja v Berlin.  Iskamo najbolj ugodno možnost za naslednji konec tedna – sobota ob polpodvečerju. Prijavite nam tudi možne čase priskakovanja.,transport_ticket,True
+Prodam svoj neuporabljen letalsko karton za potovanje na Špansko. Je šel z New Yorka v Madrid. Cena je odobravana. Kontaktirajte me preko sporočila.,transport_ticket,False
+"Potrebujem kupit dva vozlišna tira za vlak ljubljana-maribor jutri zvečer. Prosim, da mi odgovorite s cenami in dostopnimi časi voženj.",transport_ticket,True
+"Potrebujemo dva otroka (starosti 8 in 12) za kombinirano vožnjo z avtobusom do Trentinja.  Bili bi radi odšli naslednji petek popoldan. Prijavite nas, če je to mogoče.",transport_ticket,True
+"Prosim, želite mi pošiljati obvestila o promocijskih ponudbah za počitnice na Dalmatski obali julija? Me zanima najem apartmaja z možnostjo bazena.",transport_ticket,False
+"Dober dan, iščete bivanje v Zagrebu za štiri ljudi od 3. do 8. septembra. Razmišljamo o apartmaju s kuhinjskimi napravami. Plača vas lahko ob prijavi ali pri odhodu?",transport_ticket,False
+"Želim rezervirati letalsko vozlišče za potovanje v Rim februarja. Potrebujem dva odrasla gosta in en otroka. Prosim, pošljite mi ponudbe z različnimi časimi odpovedi. Hvala!",transport_ticket,True
+"Spoštovani, rabim rezervirat vozliščen tiket (prtljaga) za potovanje z vlaka iz Nove Gorice proti Novem mestu v februarju.  Prosim pošljite mi ponudbo s različnimi možnostmi.",transport_ticket,True
+"Prosim, informirajte me o cenah za lete iz Trbovelja v Pariz. Zanima nas ena oseba, potovanje je načrtovano med 20. in 27. septembrom. Bi radi imeli sedeže poleg drug drugega, če je možno.",transport_ticket,True
+"Sem zainteresiran za kupitev povratne leteškekarte za potovanje iz Slovenije proti New Yorku. Želal bi potovati konec septembra. Prosim, pokažite mi najboljše ponudbe.",transport_ticket,True
+Iskam kupiti kratek mejorski aranżament v Primorskem križu med 20. in 27. junijem.  Bili bi zainteresirani za apartma z balkonom in možnost kuhinje. Število gostinj: štiri.,transport_ticket,False
+"Prodam dve neuporabljenim letališkemu voznišču za družino. Želel bi jih prodati tistega, ki je namenjeno za potovanje v Grčijo. Če vas interesira, pokličte migo Janez na številko +386 XXX XXXXXX.",transport_ticket,False
+"Želim rezervirati letalski karto za potovanje v Pariz od Ljubljane 15. maja do 29.maja. Potrebujem dva kotala in bi me prosili, da mi pokličete s cenami?",transport_ticket,True
+"Spletno strani je težko uporabljati – ne morem dodati potnika v košarico. Ali lahko povabite nekoga, ki mi bo pomagal pri rezervaciji hotela v Benetkah za vikend?",transport_ticket,False
+Potrebujem informacijo o cenah za vlakovske karte med Celjanom in Vipavo dolino. Kaj priporočate?,transport_ticket,True
+"Želim rezervirati letalski karto za potovanje v Rim. Potrebujem enega sedeža, prosim. Katero je najboljša cena za odhod naslednji dan?",transport_ticket,True
+"Potem ko sem preučil vaše spletno stran, bi rad naročil dva aranžmaja za počepavanja v Poreču z nohteštrjem za štiri ljudi sredi julija. Prosim pošljite mi ponudbo.",transport_ticket,True
+"Ali imate na voljo prostore na ladji iz Ljubljane do Trsta za jutri popoldne? Potrebujem dva prostora z pogledom na morje, če je možno.",transport_ticket,True
+Ali imate prostovoljno prosto mesto na potniškem avtobusu iz Mariborja do Zagreba jutri zvečer? Želel bi se peljati tam zaradi dela.,transport_ticket,True
+Ali imate na voljo prostore za vlak v Ljubljani do Mariborja naslednji petek? Zelo me zanima cena za povoznika in še eno osebo.  Hvala za vaš odgovor.,transport_ticket,True
+"Spoštovani, rabimo rezervirat večurno gorsko smučarsko ekskurzijo z vključenim hladilnikom in pijačo. Potovali bomo skupaj z desetimi fantčki, starši pa se bomo pridružili. Katero ponudo priporočate in koliko znašta?",transport_ticket,False
+Ali imate prostorske karte za vlak v Ljubljano iz Zagreba? Želel bi priti naslednji petek zvečer in biti nazaj soboto zjutraj. Hvala za vaš odgovor.,transport_ticket,True
+Spreminjam rezervacijo avtobusnega potovanja od Maribor - Kranj. Bi lahko preverili ali je še možno spremeniti datum in me jih obvestili o morebitnih dodatkih k ceni?,transport_ticket,True
+Sem zelo zainteresiran/a za nakup povratnega avtocestnika za Zagreb. Katero možnost imate za online plačila in kako dolgo je običajno vreme na avtocesti v tem času leta?,transport_ticket,True
+Potrebujem kupit avtobusno kartico za potovanje s Primorskem. Kje lahko dobim informacijo o prevoznih povezavah in ceneh? Sem iz Kranja.,transport_ticket,True
+Potrebuješ pozabiti kupljen vozni list za vlak. Lahko ga obnovim ali bom lahko dobilo novo voznico? Sem namerno kupil/kupila vozni list za danes.,transport_ticket,True
+"Prosim, želite mi pošlati ponudbo za paketno potovanje v Grčijo za družino (dva odrasla, dva otroka) s terminskim začetkom med 15. in 20. julijem. Želimo vsebuje počepavanje in prevoz.",transport_ticket,True
+"Dober dan, me zanima kupiti vlakovni билет do Mariborja. Želal bi prispeti tam ob četrtem avgusta s prvim možnim vlakom. Prosilam o ceni in razpisa vožnje.",transport_ticket,True
+"Potrebujemo avtobussko kartu za skupino 12 udeležencev iz Kranja proti Novem mestu 1. decembra.  Prosim, povejte nam, katere so možnosti in kolikih je stroški. Upoštevati naj bi tudi možnost več sedežev poleg vsakega udeleženega.",transport_ticket,True
+"Potem ko sem prebrala vaše ponudbe, bi želela rezervirati paket za teden dni v Benetkah, z vključeno nočitev v hotelu z zajtrkom. Prijave za avgust so že zaprte, vendar me zanima če ste imeli kakšno odpoved in lahko dobim podoben paket.",transport_ticket,False
+"Želim rezervirati letalski karton za potovanje v Rim s Ljubljane na datum 15. maja. Potrebujem dva odrasla gosta in en otroka. Prosim, pošljite mi različne možnosti cen. Hvala!",transport_ticket,True
+"Potrebujemo pomoči pri rezervaciji zasebnega transfera iz Letnice terase do hotela Hotel Zois v Ljubljani. Je mogoče, da mi pokličete za ponudbo?",transport_ticket,True
+"Prodam dve letalski karti za potovanje v Bangkok. Cena je dogovorna. Če vas zanima, pokličite me na številko XXX-XXX-XXX.",transport_ticket,False
+Ali imate na voljo prostore za avtobusno potovanje iz Mariborja v Zagreb 8. junija? Želal bi imeti povratek naslednji dan. Prosim za ceno in razpoložljive čase.,transport_ticket,True
+Ali imate na voljo prostorske karte za vlak iz Ljubljane do Zagreba jutri popoldne? Želel bi imeti vozlišče ob 15:00.,transport_ticket,True
+"Slišam, da imate dobre ponudbe za počepavanja v Dalmaciji. Bi vas prosili za katalog z možnostmi bivanja (apartmaji ali hoteli) ter stroški prevoza? Hvala.",transport_ticket,False
+"Želim rezervirati letalski karton za dva odrasla in en otroka v juliju. Potrebujem informacije o razpoložljivosti in cenah iz Ljubljane do Rima. Prosim, pošljite mi tudi ponudbo z različnimi časimi hoje.",transport_ticket,True
+Pošiljam vam zahtevo za rezervacijo čakalnega lista za koncert Gorana Kejžarja v Stožah 27. junija. Koliko približno stane stolček v prvem nizu in kako lahko plačaš?,transport_ticket,False
+"Želim rezervirati letalski tiket za Ljubljano iz Zagreba v mesecu juliju. Prosim, povejte mi najcenejše možnosti. Hvala!",transport_ticket,True
+"Prosil bi vas, če lahko dobim informacijo o cenah prevoza iz Ljubljane do Zagreba avtobusom. Razmišlam o potovanju že naslednji petek. Priporočate kakšno časovno obdobje za nakup povratnega kartona?",transport_ticket,True
+"Hotele boste mogoče informacije glede prevoznika, ki ponuja trajektne karte do Splitja? Zanima me datum potovanja – konec junija.",transport_ticket,True
+"Potem ko sem bral vaše oglase o plovbi po Istri, me zanima, če je mogoče rezervirati večdnevni sprehod z nočitev vključeno za štiri osebe. Kaj ste pripravljeni ponuditi?",transport_ticket,False
+Imam enega psa in se zanimam za vlaksko potovanje med Novo Gorico in Kranjem. Ali lahko kupim posebno vozlišce za pse?  Prosim za podrobnosti in cene.,transport_ticket,True
+Hoi! Ali lahko kupim vozni list za avtobusnico Celje - Kranjska Gora? Želam greti se naslednjo soboto.,transport_ticket,True
+"Prodam dve voznici za avtobus do Zagreba. Če vas zanima, pokličte me na številko +386 XXX XXXXX ali nam pišite preko e-pošte. Cena je dogovorljiva.",transport_ticket,True
+Sem zainteresiran/a za skupinsko potovanje s kolesom po Sloveniji. Ali imate kakšno ponudbo za septembrsko potovanje? Prosim za podrobnejšo informativno brošeturo.,transport_ticket,True
+Pripravil sem se za sprehod v Alpah. Ali ste lahko informirali glede možnosti prevoza s kamionom do jezera Bohinj in kakšna je cena za en smučarsko razdaljavo tam?,transport_ticket,True
+Ali imate prostoletnico za poletje? Želimo potovati s petimi člani družine (vključno z dvema otrokoma) iz Zagreba do Kopra. Bili bi pripravljeni greti se v katerem koli mesecu julija ali avgusta. Prosila bi vas za ceno za povsod.,transport_ticket,True
+"Prosim, želite li me obvestiti o najinih najboljših tarifikacijah za vlak Novo mesto – Maribor naslednji teden? Zelo sva rada potovat vlakiem in želimo si kupit vozlišne karte za dva.",transport_ticket,True
+Ali imate na voljo prosto mesto na avtobusnem potovanju proti Zagrebu naslednji petek? Želel bi se pridružiti in potrebujem več informacij o ceni ter prevozninih časih.,transport_ticket,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Mümkündürsə, 1995-ci ilin iyun ayında olan tarixi yyyy-mm-dd formatına çevrilsin.",datetime_convert,True
+"Sizdən xahiş edirəm, 12:00-nu 24 saat sistemində yazın.",datetime_convert,True
+"Mümkündürsə, 1999-02-01 tarixinin dd/mm/yyyy formasına çevrilməsi mümkünsdü.",datetime_convert,True
+rix və zamanı mm/dd/yyyy hh:mm:ss formasından yyyy-mm-dd hh:mm:ss formasına çevirin.,datetime_convert,True
+"Mümkündürsə, 1995-ci ilin iyulun 10-na qədər olan vaxtı UTC-5 zona üçün dəyişdirsiniz?",datetime_convert,True
+"zdən istəyirim ki, bu vaxtı 12-saatlik formata çevrilsin.",datetime_convert,True
+"İstədim ki, 1978-ci ilin yanvar ayında olan 20-ni YYYY-MM-DD formasında çap etdiyniz.",datetime_convert,True
+"kin, 07:45 AM-ı 07:45 sabah çağına çevrilməsi mümkün müdür?",datetime_convert,True
+"Sizdən xahiş edilir ki, saat 3:10 PM-i 12-saatlik forma çevirməyə çalışın.",datetime_convert,True
+"Sizdən xahiş edirəm, 14:30-dan 12-saatlik forma çevrilməsində kömək etməyiniz.",datetime_convert,True
+"Sizdən xahiş edilir ki, bu vaxtı AM/PM formasından 24-saatlik forma çevirsiniz.",datetime_convert,True
+İstifadə etdiyiniz proqramda tarixi dəyişdirilə bilərmi? Mən 15.04.1990-ı MM/DD/YYYY formasına çevirəcəyəm.,datetime_convert,True
+rixi DD/MM/YYYY formasından YYYYMMDD formaına çevrilməsi mümkün müdür?,datetime_convert,True
+saatı saat:daqiqə:saniyə formasına çevrilməsini xahiş edirəm.,datetime_convert,True
+"Xahiş olunur ki, bu vaxtı 14:50-dan 12-saatlik forma çevrilsin.",datetime_convert,True
+:30-dan saatı 12-saatlik forma çevrilməsi üçün sizin köməyiniz lazımdır.,datetime_convert,True
+zdən 10 avqust 2018-ci il tarixinin mm/dd/yyyy formasına çevrilməsini xahiş edirəm.,datetime_convert,True
+"Mümkündürsə, 1995-ci ilin may ayının 15-dəki tarifni YYYYMMDD formatına çevirin.",datetime_convert,True
+rixin daxil edilməsi üçün xüsusi bir format lazımdır. Məni 1995-ci ili avqustun 20-sini DD/MM/YYYY formatında yazın.,datetime_convert,True
+"saatı UTC saat dilinə çevirin, zəhmət olmasa!",datetime_convert,True
+"Əgər mümkünsa, 10/05/2000 tarixini DD/MM/YYYY formasına çevrilməsində kömək edin.",datetime_convert,True
+"Sizdən xahiş edirəm, saat 14:30-u 12-hour formatdan 24-hour forma çevrilsin.",datetime_convert,True
+Tarixin 10:45 AM saatını 24-saatlik forma çevirmək olar mı?,datetime_convert,True
+Bu saatı 12:45 PM-dan 24-saatlik forma çevirin.,datetime_convert,True
+"Bilirsinizmi ki, 23:59 saatını 12-saatlik forma ilə necə göstərmək olar? Xahiş edirəm, bunu izah edin.",datetime_convert,True
+"Bu tarixi - 1980-ci ilin sentyabrın 1-i, onu YYYYMMDD formasına çevirib çıxarmaq mümkündür mü?",datetime_convert,True
+"Tərcümeyi xahiş edirəm, 10/05/2001-ci il tarixinin DD/MM/YYYY formatından YYYY-MM-DDTHH:MM:SS formatına çevrilməsi.",datetime_convert,True
+zdən 2018-ci ili oktyabrın 25-dəki saat 08:40-ı MM/DD/YYYY HH:mm formatına çevrilməsi üçün yardım etməyi xahiş edirik.,datetime_convert,True
+"lirsinizmi ki, 1987-ci il martın 22-sindəki vaxtı 24 saatlik forma çevrilmək olar?",datetime_convert,True
+"Bunu çevrilməsi mümkün mü? Məsələn, 2010-cu ilin oktyabrın 10-da olan tarixi yyyy.mm.dd formatına.",datetime_convert,True
+Tarixi 2001-01-15-ddə yyyy-mm-dd formatına çevrilməsinə kömək edin.,datetime_convert,True
+"Sizdən xahiş edirəm, 10/02/2010-cu il tarixini Amerika formasına (mm/dd/yyyy) çevirsin.",datetime_convert,True
+Gönderilən vaxtın 10/05/2001 formasından yyyy-mm-dd formasına çevrilməsinə yardım edin.,datetime_convert,True
+"Mümkündürsə, 1995-ci ilin iyunun 20-dəki hadisənin tarixini MM/DD/YYYY formatından YYYYMMDD formatına çevrilməsi üçün kömək edin.",datetime_convert,True
+Siz bunu 1970-ci ilin sentyabrın 22-sinin ISO 8601 standartına uyğun olaraq yazabilirsiniz.,datetime_convert,True
+Sizdən 14:20 PM saatının 12-saatlik forma çevrilməsini xahiş edirəm.,datetime_convert,True
+"Sağ olun, 10/05/2001 tarixini YYYY-MM-DD formatına çevrilməsini xahiş edirəm.",datetime_convert,True
+"Sizdən xahiş edilir, saat 14:30-u 24-saatlik forma çevrilməsini edin.",datetime_convert,True
+"İstifadəçi, məni xahiş edirəm ki, saat 14:30-u 12-saatlıq sistemdə yazısınız.",datetime_convert,True
+İstifadəçi tərəfindən göndərilmiş saatın 12:45 PM-dan 24-saatlik formata çevirmək olar mı?,datetime_convert,True
+"İstəyimə görə, 11:15 AM saatını hh:mm:ss formasına çevirin.",datetime_convert,True
+"mkündürsə, mən 14:30 saatını 12 saatlıq forma çevirsin?",datetime_convert,True
+"Ricə edirəm, bu vaxtı saniyələrlə ifadə edin.",datetime_convert,True
+İyunun 1-indəki tarixi İngilis stilində yazılışı necədir?,datetime_convert,True
+Günün hansı hissəsinə aid olduğunu bilmək üçün 14:20-dəki vaxtı AM/PM formasına çevirməyi xahiş edirik.,datetime_convert,True
+Bu tarixin - 15.04.2011-in hansı güna düşdüyünü söyləyiniz?,datetime_convert,True
+"Mümkündürsə, 02-05-2023 tarixini yyyy-mm-dd formasına çevirin.",datetime_convert,True
+Tarixi 1987-ci il may ayının 15-nə çevrilməsi üçün sizin köməyiniz lazımdır.,datetime_convert,True
+Tarixi dəyişdirmək mümkün müdür? Mən 1995-ci ilin iyul ayının 15-ini MM/DD/YYYY formasında görmək istəyirəm.,datetime_convert,True
+"Mümkündürsə, 1995-ci ilin aprel ayında olan hadisəni mm/dd/yyyy formatında göstərin.",datetime_convert,True
+"İstifadəçi, məni 1980-ci ilin may ayında doğulan bir şəxsin doğum tarixini DD/MM/YYYY formatından YYYY-MM-DD formatına çevirməyiniz xahiş edirəm.",datetime_convert,True
+"Sizdən xahiş edilir ki, 23 fevralı YYYY-MM-DD formatına çevrəsiniz.",datetime_convert,True
+Bu tarixi - 25 yanvar 2001-ci ili - YYYYMMDD formatına çevrə bilərsiz?,datetime_convert,True
+Bu tarixi dəyişdirin: 01.04.2001 -> YYYYMMDD formasına.,datetime_convert,True
+"Sizdən xahiş edirəm, 1995-ci ili miladi təqvimi ilə göstərin.",datetime_convert,True
+"Sizdən xahiş edirəm, 10:45-i 24-saatlik forma çevrilsin.",datetime_convert,True
+Bu saatı 12-saatlik forma çevrilməsinə kömək edin çünki mən onu başa düşmürəm.,datetime_convert,True
+Sizdən 2023-cü ilin 5 yanvarının yyyymmdd formasına çevrilməsini xahiş edirəm.,datetime_convert,True
+"Mümkündürsə, saat 14:30-u 12-saatlik forma çevirmək olar mı?",datetime_convert,True
+İstifadəçinin xahişi: 10 avqust 2010-cu ilin YYYY-MM-DD formasına çevrilməsi.,datetime_convert,True
+"mkündürsə, 1995-ci ilin iyunun 20-dəki tarixin dd/mm/yyyy formasına çevrilməsinə kömək edin.",datetime_convert,True
+Tarixi dəyişdirilməsi mümkün mü? Mən 08:45-i 12 saatlik forma çevrilməsinə ehtiyacım var.,datetime_convert,True
+"Xahiş edirəm, saata 03:45-i 12-hour formatdan AM/PM qeyd edilməklə 24-hour forma çevrilsin.",datetime_convert,True
+Xüsusi proqramda istifadə etmək üçün 1987-ci il dekabrın 31-dəki günü yyyy-mm-dd formasında verməyi xahiş edirəm.,datetime_convert,True
+"Mümkündürsə, 15:45-dəki vaxtı 12 saatlik forma çevrilsin?",datetime_convert,True
+unun 1-dəki hadisələri AM/PM formasındakı vaxtla qeyd edin.,datetime_convert,True
+"Mümkündürsə, 10:45-dəki vaxtı saat 22:45-ə çevirin.",datetime_convert,True
+"Mümkündürsə, 25 yanvar 1995-ci ili MM/DD/YYYY formasına çevirməyiniz?",datetime_convert,True
+"Mümkündürsə, saat 14:30-u 24 saatlik formata çevrilsin.",datetime_convert,True
+"Sizdən xahiş edirəm, 1980-ci ilin martın 22-dəki günü həftənin hansı günündə olduğunu müəyyən edin.",datetime_convert,True
+01.2024 tarixinin dd.mm.yyyy formasına çevrilməsi mümkün müdür?,datetime_convert,True
+"Bunları mümkün qədər tez çevirmək olar mı? Məsələn, 23 fevralı 11:45-i AM/PM formasına.",datetime_convert,True
+rixi 1987-03-15-dən 15 mart 1987-ci ilə çevirin.,datetime_convert,True
+Bu saatı 24 saatlik sistemdən 12 saatlik sisteme çevirin.,datetime_convert,True
+Bu saatı 12:45 PM-dan 24-saatlik forma çevirmək olar mı?,datetime_convert,True
+İyun ayının 15-i Avropa stilində (gün/ay/il) necə yazılırdır?,datetime_convert,True
+"Xahiş edirəm, saat 08:45-i 24-saatlik forma çevirmək üçün kömək edin.",datetime_convert,True
+"mkündürsə, bu tarixi roma rəqəmləri ilə yazın.",datetime_convert,True
+"Bilirsinizmi, 1990-cı ili iyulun 20-sini rus dilində yazılmış formasına çevrilməsi mümkün mü?",datetime_convert,True
+zdən 3:10 AM-ı 12-saatlik forma çevrilməsini xahiş edirik.,datetime_convert,True
+"hiş edirəm ki, 2001-ci ili sentyabrın 11-dəki saat 22:55-i YYYYMMDDHHmmss formatına çevirsiniz.",datetime_convert,True
+n you help me change the date of birth from MM/DD/YYYY to YYYY-MM-DD format for official documents?,datetime_convert,False
+"Tarixin müxtəlif forma ilə ifadəsi üçün kömək lazımdır. Məsələn, 12:45 pm saatını 24-saatlik forma ilə göstərməyiniz xahiş edilir.",datetime_convert,True
+Tarixinizi MM/DD/YYYY formatından YYYY-MM-DD formatına çevrilməsini xahiş edirəm.,datetime_convert,True
+Sizdən saat 14:30-u 12-saatlik formata çevirməyinizi xahiş edirəm.,datetime_convert,True
+tifadəçi tərəfindən qeyd edilmiş saatın 12:45 PM-dan 24-saatlik forma çevrilməsini xahiş edirik.,datetime_convert,True
+Tarixinizi mm/dd/yyyy formatında göstərməyi xahiş edirik. Xüsusi ilə 2001-ci ili götürün.,datetime_convert,False
+İyunun 20-dən iyulun 1-inə qədər olan müddəti bir neçə ayadək uzatmaq mümkün müdür?,datetime_convert,True
+"Mümkündürsə, 1995-ci ili Roma rəqəmləriylə yazın.",datetime_convert,False
+ni 1995-ci ili iyulun 20-sinin saat 10:45-ini YYYY-MM-DD HH:mm:ss formatına çevrilməsində kömək edin.,datetime_convert,True
+zimlə 1987-ci ili martın 3-dəki saat 13:20-ni DD MMM YYYY hh:mm tt formatına çevirməkdə kömək edin.,datetime_convert,True
+İstifadəçinin doğum tarixi olan 1990-cı ili mm/dd/yyyy formasına çevrilməsi tələb olunur.,datetime_convert,True
+saatı 14:30-dan 02:30 PM-ya çevrilməsini xahiş edirəm.,datetime_convert,True
+rixin 2020-ci ili avqustun 12-sinin saat 16:00-ı DD/MM/YYYY HH:mm:ss formatına çevirməyiniz xahiş edilir.,datetime_convert,True
+May ayında olan 15-i Avropa stilində yazmaq olar mı?,datetime_convert,True
+"Onu xahiş edirəm ki, 23:45-i 24-saatlıq sistemi ilə yazsın.",datetime_convert,True
+"Məni xahiş edirəm, 14:30-u saat 02:30 pm-ya çevrilsin.",datetime_convert,True
+Bu saatı 24 saatlik forma çevrilməsini xahiş edirik.,datetime_convert,True
+"mkündürsə, 23 fevral 1995-ci ili yyyy-mm-dd formasına çevirmək olar?",datetime_convert,True
+"Mümkündürsə, məni 1995-ci ili iyulun 15-dəki günü əvvəlcədən gündəlik forma ilə təqdim edin?",datetime_convert,True

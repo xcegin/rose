@@ -1,0 +1,266 @@
+text,label,passed_revision
+Könntest du das ein bisschen leiser stellen?,audio_volume_down,True
+"weniger Sound
+Reduziere die Audioausgabe.
+Es dröhnt mir im Kopf, leiser bitte!
+Verringer die Amplitude des Tons.
+Das Gebrüll muss weg, stelle es leiser ein.
+Schalte die Lautstärke zurück.",audio_volume_down,True
+"Soundleiste runter, danke.",audio_volume_down,True
+"Lautstärke etwas kleiner, bitte.",audio_volume_down,True
+Kannst du die Ausgabepegel reduzieren? Ist wirklich sehr laut hier.,audio_volume_down,True
+"Leiser machen, sofort!
+Das Gebrüll muss weg - Lautstärke runterschieben.
+Schalte die Lautsprecher leiser.
+Mir wird schwindelig vor Lärm, bitte drehen Sie ab.
+Etwas dezenter mit dem Ton, ja?
+Soundpegel minimieren.",audio_volume_down,True
+Bitte weniger Sound.,audio_volume_down,True
+"Mach das doch mal leiser, bitte.",audio_volume_down,True
+Könntest du das leiser stellen?,audio_volume_down,True
+"Der Ton ist unangenehm laut. Kann man da was ändern?
+Geräuschpegel reduzieren
+Verringer die Amplitude des Tonsignals
+Dreh bloß nicht noch lauter, sondern lieber leiser!
+Wäre schön wenn's nicht ganz so brüllen würde
+Ohrenschonender gestalten, also leiser!",audio_volume_down,True
+"Stell die Lautstärke runter, ich verstehe dich so schlecht.",audio_volume_down,True
+"lautstärke minimalisieren
+schalte leiser
+mach den ton leiser
+ich brauche ruhe jetzt
+sehr viel leiser
+hörbarer pegel sinken lassen",audio_volume_down,True
+Kannst du die Lautstärke regulieren? Leiser wäre gut.,audio_volume_down,True
+Könntest du die Lautstärke reduzieren? Es dröhnt ganz schön.,audio_volume_down,True
+Könnten wir das Geräuschpegel senken? Ist echt störend.,audio_volume_down,True
+Die Musik ist mir gerade zu laut. Bitte leiser drehen.,audio_volume_down,True
+Die Musik ist mir zu laut. Dreh sie runter.,audio_volume_down,True
+"Tonrunterregelung
+Mach mal halbe Sachen mit dem Lärm.
+Ist das nötig, so laut zu sein? Leiser!
+Geräuschpegel senken.
+Lass es gemächlicher werden.
+Dreh an der Lautstärke nach unten.",audio_volume_down,True
+"etwas leiser
+Dreh mal runter an der Lautstärke.
+Ich höre nicht gut wegen des Lärms, stell's leiser ein.
+Soundpegel reduzieren.
+Könntest du die Lautstärke drosseln?
+Leiser machen, bitte.",audio_volume_down,True
+Bitte Lautstärke reduzieren. Es dröhnt ganz schön.,audio_volume_down,True
+Könntest du die Lautstärke herunterregeln?,audio_volume_down,True
+Die Musik ist mir zu hoch eingestellt. Bitte kleiner drehen.,audio_volume_down,True
+Kannst du die Boxen ein bisschen leiser stellen? Es dröhnt ganz schön.,audio_volume_down,True
+Lautstärke etwas kleiner bitte.,audio_volume_down,True
+"langsam leiser
+Regel die Lautstärke abwärts.
+Kann man das auch angenehm hören? Mach's leiser.
+Weniger Dezibel bitte.
+Dimme den Schall.
+Hörbar reduzieren.",audio_volume_down,True
+"Es dröhnt ganz schön, kannst du was dagegen tun? (impliziert ""mach leiser"")
+Lass es gemächlicher sein mit dem Ton.
+Bitte die Geräuschkulisse minimieren.
+Volume down!
+Nicht mehr so ohrenbetäubend.
+Etwas sanfter bitte.",audio_volume_down,True
+"Stumm schalten wäre auch eine Option, aber erstmal nur leiser
+Könnten wir die Lautstärke drosseln?
+Ich brauche Ruhe, mach also die Geräusche leiser
+Leiser jetzt!
+Reduziere die Beschallung
+Es klingelt schon wieder viel zu laut. Bitte runternimm.",audio_volume_down,True
+"Lauter geht's nicht mehr nach oben, jetzt lieber runtermachen.",audio_volume_down,False
+"Die Musik ist mir gerade zu hoch eingestellt, könntest du sie herunterregeln?",audio_volume_down,True
+"Die Geräusche sind störend, mach sie leiser.
+Reduziere die Audioausgabe.
+Ist es möglich, die Lautstärke zu senken?
+Etwas sanfter bitte.
+Leiser spielen, vielen Dank.
+Könntest du die Musik leiser einstellen?",audio_volume_down,True
+"Mach die Lautstärke kleiner, ich verstehe dich so schlecht.",audio_volume_down,True
+"Die Musik ist zu hoch, stell sie runter.",audio_volume_down,True
+"Die Musik ist wirklich etwas hochgedreht, könntest du sie bitte etwas herunterregeln?",audio_volume_down,True
+"Mach das doch mal ruhiger hier, dreh die Lautstärke bitte ab.",audio_volume_down,True
+"Lautstärke etwas runter, bitte.",audio_volume_down,True
+"Es dröhnt hier, kannst du was dagegen tun?
+Lass die Bässe etwas zurückfallen und die Gesamtlautstärke auch.
+Dämpfe den Tonfall.
+Senke die Pegel ab.
+Nicht mehr ganz so krachig, okay?
+Geräuschkulisse minimieren.",audio_volume_down,True
+"Die Lautstärke nervt, mach sie runter!",audio_volume_down,True
+"Regel die Lautstärke zurück.
+Bisschen weniger Pegel.
+Ton abknöpfen.
+Gedimmter Klang gewünscht.
+Hörbar aber dezent, bitte.
+Mach's gediegener.",audio_volume_down,True
+"Leiser stellen, danke.",audio_volume_down,True
+"Leiser, ich verstehe dich kaum wegen dem Lärm.",audio_volume_down,True
+Die Musik ist mir zu hoch eingestellt – dreh sie herunter.,audio_volume_down,True
+Die Musik ist mir gerade zu hoch eingestellt. Könntest du sie runterregeln?,audio_volume_down,True
+Könntest du das Volumen reduzieren? Es dröhnt ein bisschen.,audio_volume_down,True
+"Die Musik ist etwas zu hoch gedreht, könntest du sie bitte leise stellen?",audio_volume_down,True
+Mach mal weniger Sound.,audio_volume_down,True
+"Weniger Sound, danke.",audio_volume_down,True
+"Stell die Musik leiser.
+Kannst du die Lautstärke herunterschalten?
+Ich brauche es ruhiger, mach also die Lautstärke runter.
+Weniger Pegel, danke.
+Die Beschallung ist mir zu hoch.
+Reduziere die Audioausgabe.",audio_volume_down,True
+"Ich möchte weniger Lärm, stell die Lautstärke bitte tiefer ein.",audio_volume_down,True
+"Es dröhnt mir im Schädel, mach leiser!
+Lass uns die Lautstärke zurückfahren.
+Der Lärmpegel ist viel zu hoch. Bitte korrigieren.
+Dämpfe den Klang.
+Verschwäche die Wiedergabe.
+Bisschen Stille wär gut.",audio_volume_down,True
+"Ist es möglich, die Musik leiserzustellen?",audio_volume_down,True
+"Die Musik ist mir zu laut, stelle sie leiser ein.",audio_volume_down,True
+Kannst du die Audioausgabe reduzieren? Es dröhnt ganz schön.,audio_volume_down,True
+"Mach’s angenehm leise.
+Verringer die Dezibelzahl.
+Dämpfe den Schall.
+Laute Töne vermeiden.
+Zu viel Krach hier, bitte leiser drehen.
+Ich brauche Ruhe, also leiser.",audio_volume_down,True
+Die Musik ist mir gerade zu hoch eingestellt. Könntest du sie leiser machen?,audio_volume_down,True
+"Die Geräusche sind mir zu stark, könntest du sie reduzieren?",audio_volume_down,True
+Mach das doch ein bisschen ruhiger hier.,audio_volume_down,True
+"Weniger Sound, bitte.
+Stell die Boxen leiser.
+Das Gebrüll muss weg – Leiser!
+Schalte die Lautstärke herunter.
+Ist das nötig so laut? Bitte leiser.
+Reduziere die Audioausgabe.",audio_volume_down,True
+"Leiser machen, sofort!
+Sound runterregeln, dringend.
+Stell die Lautstärke kleiner ein.
+Reduzier die Schallintensität.
+Weniger Pegel, bitte.
+Schalte leiser.",audio_volume_down,True
+"langsam leiser
+ist es möglich, die Lautstärke abzusenken?
+nicht so schreien
+bring die beschallung runter
+ich möchte es entspannter haben, also leiser
+die pegel sind viel zu hoch, reduziert sie bitte.",audio_volume_down,True
+"Lass doch mal die Ohren ausruhen und stell’s leiser.
+Dampfe die Lautstärke runter
+Kannst du die Boxen leiser stellen?
+Nicht so piekserisch, bitte sanfter und leiser
+Regel die Ausgabe nach unten
+Ein wenig Stille wär gut, beginnend mit ""leiser"".",audio_volume_down,True
+Könntest du die Lautstärke bitte reduzieren? Es stört mich.,audio_volume_down,True
+"Lautstärke etwas herunterregeln, danke.",audio_volume_down,True
+Bitte Lautstärke reduzieren – es dröhnt schon ein bisschen.,audio_volume_down,True
+Mach das doch mal leiser.,audio_volume_down,True
+Ich verstehe kaum was vor lauter Geräuschpegel. Bitte Lautstärke reduzieren!,audio_volume_down,True
+"Langsam aber sicher geht’s mir aufs Nervengehirn… Leiser!
+Senke die Ausgabe an meinen Kopfhörern.
+Es klingelt in meinen Ohren, bitte Volumen reduzieren.
+Ich kann kaum noch denken bei diesem Lärm.
+Bitte stell' alles sanfter ein.
+Die Akustik ist unerträglich; dimme den Klang.",audio_volume_down,True
+"Lautstärke kleiner
+ich höre fast nichts mehr außer dem Lärm hier, drehe sie runter
+Mach die Lautstärke nicht so groß
+Bitte ein bisschen leiser spielen
+Kannst du die Audioausgabe reduzieren?
+Die Musik dröhnt mir ins Ohr. Leiser!",audio_volume_down,True
+"Die Musik ist etwas hochgedreht, könntest du das bitte reduzieren?",audio_volume_down,True
+"Zu laute Musik, bitte regeln Sie nach unten.
+Stell's nicht so auf volle Pulle.
+Verringere die Dezibelzahl.
+Weniger Schallwellen, bitte.
+Das Gebrüll muss stoppen, Dreh runter!
+Sound gedrosselt.",audio_volume_down,True
+"Ist da eine Möglichkeit, die Lautstärke zu senken?
+Könntest du freundlicherweise die Musik leiser stellen?
+Mir wird davon Kopfweh, mach's leiser.
+Das Gebrüll muss gestoppt werden - leiser!
+Ein bisschen Ruhe wäre schön, also Volumen runter.
+Ich möchte gerne einen geringeren Soundausstoß.",audio_volume_down,True
+"Lautstärke minimalisieren
+Ich kann mich kaum konzentrieren bei diesem Krach, bitte leiser.
+Der Bass dröhnt, nimm ihm etwas Druck weg.
+Stell alles auf Minimum.
+Ein Hauch von Ton reicht völlig.
+Senk die Audioausgabe bis zum Anschlag.",audio_volume_down,True
+"Lauter war gestern, jetzt lieber leiser.
+Kannst du die Lautstärke mal drosseln?
+Bitte nicht so laut spielen.
+Mach die Geräusche leiser.
+Ich brauche weniger Dezibel.
+Die Beschallung ist unangenehm, reguliere sie herunter.",audio_volume_down,True
+"Lautstärke kleiner machen
+Kannst du das bisschen leiser stellen?
+Bitte weniger Lärm
+Mach mal einen Tick leiser
+Ich brauche weniger Sound gerade
+Schalte die Lautsprecher etwas runter.",audio_volume_down,True
+"Ist es möglich, die Lautstärke abzustellen oder zumindest deutlich zu senken?
+Mache die Wiedergabe leiser.
+Das Geplärr muss weg – leiser stellen!
+Schalte die Töne herunter
+Etwas gedämpfter bitte
+Weniger Soundeffekte, bitte leiser",audio_volume_down,True
+Sound leiser bitte.,audio_volume_down,True
+"Zu viel Krach! Leiser jetzt!
+Würdest Du die Töne herunterstellen?
+Die Geräuschkulisse ist störend. Reduzierung erbeten.
+Ich möchte ein Gespräch führen können, daher bitte leiser.
+Dreht das Ding runter! Es kracht einfach nur.
+Volumen kontrollieren und senken.",audio_volume_down,True
+"Die Musik ist zu hochgedreht, dreh sie runter.",audio_volume_down,True
+Mach es mal ruhiger hier.,audio_volume_down,True
+Die Musik ist mir gerade zu hoch eingestellt – kleiner bitte!,audio_volume_down,True
+"Leise, leise! Das ist unangenehm laut.",audio_volume_down,True
+Mach das doch mal ruhiger hier.,audio_volume_down,True
+Bitte Lautstärke leiser stellen. Ist echt unangenehm so laut.,audio_volume_down,True
+"Langsam wird’s echt unerträglich – leiser!
+Senke die Audio-Ausgabe.
+Dreh an dem Regler für leisere Töne.
+Volumen kontrollieren und absenken.
+Verringer die Amplitude des Tonsignals.
+Mäßige die Lautstärke.",audio_volume_down,True
+Bitte Lautstärke kleiner machen.,audio_volume_down,True
+"Leise, leise… Bitte dreh es runter!",audio_volume_down,True
+Könntest du die Lautstärke reduzieren? Es stört mich gerade ein bisschen.,audio_volume_down,True
+"Leiser... sofort!
+Ton runterregeln, schnell!
+Macht das Ding leiser!
+Alles viel zu laut hier!
+Regler runter mit dem Sound!
+Sofortige Lautstärkereduktion erwünscht!",audio_volume_down,True
+Könntest du die Lautstärke reduzieren? Es stört.,audio_volume_down,True
+Bitte weniger Sound. Ist es möglich?,audio_volume_down,True
+Mach mal die Geräusche leiser.,audio_volume_down,True
+Könntest du die Geräutelautstärke absenken? Es stört mich gerade.,audio_volume_down,True
+Könntest du die Lautstärke reduzieren? Es stört mich gerade.,audio_volume_down,True
+"Leise, leise… bitte weniger Sound.",audio_volume_down,True
+Bitte die Ausgangslautstärke herunterschrauben.,audio_volume_down,True
+Bitte weniger Lautstärke! Es dröhnt ganz schön.,audio_volume_down,True
+"Lautstärke etwas herunterregeln, bitte.",audio_volume_down,True
+"Die Musik ist zu hochgedreht, dreh sie bitte runter.",audio_volume_down,True
+"etwas ruhiger bitte
+ich höre nicht gut wegen des lauten geräusches, kannst du es reduzieren?
+der ton ist mir zu stark
+stell die ausgabe leiser ein
+ein bisschen weniger volumen wäre toll
+dämpfe das geflüster bitte",audio_volume_down,True
+"Ist da eine Möglichkeit, die Lautstärke abzusenken?
+Verringere die Wiedergabelautstärke.
+Lass mich besser verstehen, indem du leiser sprichst.
+Der Schall ist unangenehm laut. Bitte regulieren.
+Macht euch Mühe, dass es angenehmer für meine Ohren wird.
+Abwärtsregelung des Volumens erwünscht.",audio_volume_down,True
+"Mach’s leiser, sofort!
+Kannst du die Musik etwas abdunkeln?
+Bitte, sei stiller.
+Die Geräuschkulisse ist unerträglich – Leiser!
+Weniger Sound, danke.
+Reduziere die Schallintensität.",audio_volume_down,True

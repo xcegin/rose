@@ -1,0 +1,111 @@
+text,label,passed_revision
+Sizin gününə və saatına zurna qoymuşsunuz mu?,alarm_query,True
+Beləlik bugün gecə saat 11:00-da saati qeyd edildimi? Xahişim bilmek.,alarm_query,True
+Hazirlik işinin bugünün sabahına saatında alarm varmi?,alarm_query,True
+Bu günü və bu saati Alarm qoymuşmusunsa?,alarm_query,True
+Sizin haqqında bir Alarm qoyulmuşmudur?,alarm_query,True
+Sizin saatındakı zəng haqqında yeni məlumata sahibsinizmi?,alarm_query,True
+Bir saatım varmı? Beləlik sabah 9:00-da qeyd edilsinmisə.,alarm_query,True
+Biz sizinlə birlikdə çağırdıqları vaxtında tezlik qoymuşsunuz. Bu gün çöküşümüzdür.,alarm_query,False
+Tezlik dairəsinizdəki bütün özəkalarınızı görməlisiniz. Birgünçi tezlik qoyulmuş mu?,alarm_query,True
+Bir günün və ya saatın üçün xütki qeyd edilib?,alarm_query,True
+Səhər saatında bir alarm qurulur mu?,alarm_query,True
+O güne saatli Alarmları kim qoyub?,alarm_query,True
+Şu anda alarmımın olub-olmadığını yenidən soruşurum. Siz də bildirə bilmisiniz.,alarm_query,True
+Siz bu gündən sonra alarm qoyub istiyorsunmu?,alarm_query,True
+Yaşıl günün sabahı saatında alarm qoymuşmusunuz?,alarm_query,True
+O şəhridə saat növbəsiniz olur mu? Belə bir saat özündən sonra təxmini olacaq.,alarm_query,True
+Sizin bir saatlik alarmınız var mı? Beləki sabah erkən qalxmaq istəyirsiniz.,alarm_query,True
+Bir günün adı və saatını tapşırınalarınız var mı?,alarm_query,True
+"Mümkündür ki, sabah saat 7:30-da dəyər qurğu yoxdur. Belədirsizmi?",alarm_query,True
+"Bir günün, bir saatın üçün alarmı yoxdurmu?",alarm_query,True
+Qalayır vəsili yoxdur. Lakin biz sabah saatını yeniləyirik.,alarm_query,False
+Bu ayın 25-üncü günlüyümün saat 16:40-da dəyər qurğu olub? Yoxsa deyilmi?,alarm_query,True
+Gecən gecə səsli çoxlu qorğunç vardır. Sizin istifadə olunan gün və saat üçündə bir qorğunci var mı?,alarm_query,False
+Hansı günlərdən aldığınız alarmいます? Biz sizin üçündəki alarminizi bildirmişdik...,alarm_query,False
+Xütkinin saati necedir? Bir günün və ya saatın üçün xütki qeyd edilsin.,alarm_query,True
+Yeni il müvafiqi səbaha saat sekizdə alarm qurulur mu?,alarm_query,True
+Bu günün saat 10:00-da dəyər qurğu qoymuşsunuzmu?,alarm_query,True
+"Səhər saatında alarm yoxdur, amma sabahgünün erkən axşam vaxtına qədəriniz varmi?",alarm_query,True
+Birinci mayın sabahlari saatında alarm varmi?,alarm_query,True
+Hansı günlər və saatlar alarminizi salmışsınız? Bizimlə razılıq edib gizli Almanızı almaq mümkün olacaq!!!,alarm_query,True
+"Bir günün və ya saatın üçün qarnalma sistemi var mı?
+
+Bir günün və ya saatın üçün qarnalma sistemini tapıram mısınız?
+
+Var olan birgünün və ya saatın üçün qarnalmalarını göstərməlisiniz?
+
+Bu güne və bu saata qarnalama sistemi olmasa da, yeni biri ayarlamayın mısınız?
+
+Əgər var olmaqda birgünün və ya saatın üçün qarnalma sistemi varsa, ona aid müfətti yoxdur mu?
+
+Vaxtında və günündə qarnalma sistemi qeyd etdiyinə görə, özünü xatırlayırım.",alarm_query,True
+Soran bir günü ve saati var. Beləcə sağlamlıqınızdan soruşun!,alarm_query,True
+"Alarmınıza baxın, biz sizin üçün təsdiqləm. Beləki sabah erkən qalxmaq istəmirsiniz?!",alarm_query,True
+Siz bu günün saatında bir zəng qoymuşmusunuz?,alarm_query,True
+Bu günün səhəri saatındakı alarmın statusunu soruşurumsiniz?,alarm_query,True
+Bu saatdan sonra yeni bir xütki qoyulur mü?,alarm_query,True
+Bu gün sabahı saatım kimiz var?,alarm_query,True
+Bir saatlik alarmunuz olan zaman səhər erkən qalxmağa hazırdırsınız?,alarm_query,True
+Çünki mühüm işimi üçün sabah saat 8-də vaxt təyinatı olarki bilməliyəm.,alarm_query,True
+Alarm kimliq bir günü və ya saati üçün qoyulmuşdur?,alarm_query,True
+Birgün saatən zəng çoxmu var?,alarm_query,True
+Bu güne saat xanaalmı varmi?,alarm_query,True
+"Sabah saat ikiyə bir alarm qurulub?""",alarm_query,True
+"Sizin saatınızda Alarm olduğunu bilirdim, lakin şu güne Almanını nə vaxtda quraşdırıbilsiniz?",alarm_query,True
+"Mənim sonuncu günü olan hafta başladanda saat 10-da zəng çalacaqsa da, indi ne zaman vaxt təyinatıdır?",alarm_query,True
+Bir güne və saate dair alarm qoymuş musunuzsan?,alarm_query,True
+"Mənim cihazım üçün bu saatda xütki olarsa, sora nəyi baş verir?",alarm_query,True
+"Yaxşıyla, bu günü saati 12:45-dən sonra işləmirlim. Bir müddətlik qorğudur mu?",alarm_query,True
+Bu günün saatında vəsili var mı?,alarm_query,True
+Gününizdən öncə alarm qoyubmusunuz mu?,alarm_query,True
+"Alarmın saat dörtdürü olacaqsa, dünən gecə saat ikide alarm qurulur mu?",alarm_query,True
+Bu günün sabahı saat üçdə alarm vaxtı var mı?,alarm_query,True
+"Təxmin etmirim, lakin saat növbəsinizin olması ehtimal olunur. Sora birtəxmini görmək istəriniz?",alarm_query,True
+"BirGünGeciken Alarm App-da yeni bir alarm quraşdırırıqsa, bunu bizimlə paylaşın! Biz sizin üçündəki alarmını dəstəkləyirik.",alarm_query,False
+Bir müddətlik alarm yoxdur mu?,alarm_query,True
+"Çinli dostumunuzu istifadə etdiyi saata baxıb, saat 14:15-dən sonra işləmir. Qeyd edir mi?",alarm_query,True
+"Alarmıniz var mı? Bunda xəbəriniz varsa, bildirin!",alarm_query,True
+Bu gün müvafiq zaman üçündə tezlik yoxdur. Lakin biz sizinlə işbirliyi edirik. Sizin istifadəçiliyinizdə tezlik qoyulmuş bir güne baxmaq olar?,alarm_query,True
+Səhlinizdəki saatın işləməli olduğu vaxt və gün üçün zonalar qoyulmuş mu?,alarm_query,True
+"Sizin qorğunciounuz varsa, onu kimin islahması lazımsa biz sizinlə danışirik.",alarm_query,False
+"Bunu bilirsiniz, cihazda alarm zamanı müəllimi bilsin!",alarm_query,True
+Dünən gecə saat 12:30-da alarmım vardı. Həmin gün dəvam etdiyi halda?,alarm_query,True
+Sabah saat 7:00-də işləmək istəyirəm. Yuxarıdan qabaqlı bir alarmımız varsa?,alarm_query,True
+"Əgər siz belə heyrətsizsinizsə, biz sizinlə razılaşma edirik. Siz tezlik qoya bilərsiniz. Biz size kömək edirik.",alarm_query,False
+"Bu gün axşama baxmayacaqsınızsa, qorğunci浦ül işləmirsiz mi?",alarm_query,True
+Hazırkı ailəmizdə bir alarm azad edilmir. Sizin üçündəki alarmınızı təsdiqləyin!,alarm_query,True
+"Əgər alarm qoyulubmusunsa, saatı nədir?",alarm_query,True
+Saatimizin yanında bugün saatimiz kimi zamanlar?,alarm_query,True
+"Vaxtda alarm möhkəmlənmir. Sizin sora alarm qoymuşsunuzsa, lütfən bildirin.",alarm_query,True
+Bu gün və bu saata Alarminiz var-mı?,alarm_query,True
+"Yeni bir saatlik alarmınızı ayarlamısınızsa, beləki sabah erkən qalxmağa çalışır!",alarm_query,False
+Yaşınızdan bir saat müqaviləsi olan təkrarlı alarm olsa da çox olurmu?,alarm_query,True
+Cihazım üçün bu güne xütki qeydi yoxdur mu?,alarm_query,True
+Mövqe siralamaq istersiniz. Bir saat qeyd edilsin və məni xabardar et.,alarm_query,True
+Sizin telefonunda saatınızdan sonra tezlik qoymuşunuzmu?,alarm_query,True
+Günün bu günü sonuncu günüm olacaq. Bir müddət sonra saatım tamamlanır. Alarmsazlıq var mı?,alarm_query,True
+"Cari il 1 iyuncu saat 12:00-də növbəti dərəcədən azadlıq alacam, sonra saat 2-te zəngləri almayacayam.",alarm_query,True
+Saat növbəsi qeyd edilsin mi? Birinci martın saatı kimdir?,alarm_query,True
+Bir günü və ya saat üçün qorğunc var mı?,alarm_query,True
+Bu güne bir xütki qeydi var mıdır?,alarm_query,True
+Alarmım olan günü/saatini soruşuram. Siz onu bildirsəniz.,alarm_query,True
+Bu gün sabah 8:00-də saati qeyd edibmi?,alarm_query,True
+Vəsili bu günlər saat növbəsi yoxdur?,alarm_query,True
+Alarmsiz həmin güne saatini bildirmisiniz?,alarm_query,True
+Yaxın günlərdə saati kiminsə qeyd etdiyini bilmirəm. Qeydin varmı?,alarm_query,True
+Сənə üçün сəhər saatındakı döyğuçlərin varsa mı?,alarm_query,True
+Mühəndislik ilə bağlı olan işimiz yarın sabaha aiddir. Alarmımızın zamanı nedir?,alarm_query,True
+"Mövsümümüzün son günlərində, qorğunicinizi yenilərinizmi?",alarm_query,False
+Saatiminizi yenidən yoxlamaq istəyirsizmi? Alarmsız saatinizi düşünürsünüz?,alarm_query,True
+"Hazırkı günlüküm üfzalidirlər. Ehtimal ki, dünən gecə saat 11:45-də alarmım olurdu?",alarm_query,True
+Alarmınızın statusu haqqında məlumat verirlim. Lakin biz sizin üçündəki alarmınızı tam bilmirik.,alarm_query,True
+Çoxalma gündəliyinizdəki bu günü ve saatinizin alarmını kim sorar?,alarm_query,True
+Bu günü üçün bir alarm qoyubmusunuzmu?,alarm_query,True
+İnfoversiya sahili sizin için çağırım! Sizin yönlərinizi tapdaladığımız sistemimize yeni iləri keçdik! Birgünve saat üçün çoxalma var mı?,alarm_query,False
+Qeyd etdiyiniz gün və saat üçün qorğunci mövcuddur mu?,alarm_query,True
+"Salam, yeni ilimiz üçün bir qurban bayramı təşkil etmək istəyirik. Bu axşam saat 20:30-da başlayacaq. Gəlibimi?",alarm_query,False
+Bir günü və saat üçün tezlik qoşulub?,alarm_query,True
+"Dünyanın ne vaxt olduğunu bilsinm, sahil almordur mu?",alarm_query,True
+Sizin bir saat belə qeyd edilib? Beləlik günü/günleri?,alarm_query,True
+Сəhər saatında təmirli işləməyə başlamaq istəyirəmsiz? Yarın sabah vaxtı alarmları yoxdur mu?,alarm_query,True

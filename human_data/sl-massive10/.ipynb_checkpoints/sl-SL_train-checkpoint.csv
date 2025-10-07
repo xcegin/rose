@@ -1,0 +1,2028 @@
+id,text,intent,label
+49,povej mi koliko je ura za g. m. t. plus pet,datetime_convert,4
+62,prosim naštej aktivne alarme,alarm_query,0
+96,ali dežuje,weather_query,9
+97,bo deževalo,weather_query,9
+98,ali trenutno sneži,weather_query,9
+101,kakšno bo vreme ta teden,weather_query,9
+179,povej mi kakšno je vreme,weather_query,9
+180,kakšno je trenutno vreme,weather_query,9
+181,ali trenutno dežuje,weather_query,9
+203,pokaži mi nastavljene alarme,alarm_query,0
+204,ali imam jaz kakšne alarme,alarm_query,0
+205,pokaži alarme,alarm_query,0
+206,kakšno je vreme v sežani,weather_query,9
+207,povej mi kakšno je vreme v postojni,weather_query,9
+218,ali zunaj dežuje olly,weather_query,9
+236,ali imam alarm nastavljen za jutranji let,alarm_query,0
+238,je kakšen alarm,alarm_query,0
+239,ali v izoli dežuje,weather_query,9
+240,ali bo deževalo danes,weather_query,9
+241,kaj se dogaja zunaj,weather_query,9
+259,preglasen si,audio_volume_down,1
+277,kakšno je vreme v kopru,weather_query,9
+278,kakšno je vreme v šentjerneju,weather_query,9
+283,ali pričakuješ sonce v nedeljo,weather_query,9
+284,ali bo deževalo zvečer,weather_query,9
+285,ali bo jutri vetrovno,weather_query,9
+300,kakšna je napoved za danes,weather_query,9
+301,kakšno je vreme,weather_query,9
+320,ali naj vzamem jutri dežnik,weather_query,9
+325,srečen,weather_query,9
+326,večer,weather_query,9
+327,nedelja,weather_query,9
+330,tiše,audio_volume_down,1
+335,rad bi vedel kakšno je vreme v novi gorici,weather_query,9
+336,ali sneži v ljubljani,weather_query,9
+343,kakšno bo vreme jutri,weather_query,9
+347,kakšna je jutrišnja vremenska napoved,weather_query,9
+349,ali bo jutri sneg,weather_query,9
+356,kateri je moj naslednji alarm,alarm_query,0
+357,prosim povej mi kdaj imam nastavljene alarme,alarm_query,0
+358,ob kateri uri je danes nastavljen moj alarm,alarm_query,0
+374,povej mi če o vremenu drži naslednje,weather_query,9
+376,preveri vremensko aplikacijo da vidm ali,weather_query,9
+394,če je opoldne v londonu koliko je ura v normandiji,datetime_convert,4
+395,kakšna je časovna razlika med vzhodnim in pacifiškim časom,datetime_convert,4
+398,ali bo toplo jutri,weather_query,9
+408,katere alarme imam nastavljene,alarm_query,0
+409,preberi mi moje alarme,alarm_query,0
+410,za kdaj imam nastavljene alarme,alarm_query,0
+432,kakšno je trenutno vreme zunaj,weather_query,9
+433,kako toplo je trenutno zunaj,weather_query,9
+438,ali bo danes deževalo,weather_query,9
+489,kakšna je zunaj temperatura,weather_query,9
+507,potrdi čas alarma,alarm_query,0
+509,katere alarme imam,alarm_query,0
+513,po naših ocenah,weather_query,9
+522,ni možno,weather_query,9
+557,koliko alarmov je na seznamu,alarm_query,0
+558,ali imam za jutri nastavljene kakšne alarme,alarm_query,0
+559,kakšno je stanje alarmov za jutri,alarm_query,0
+566,kakšna je temperatura,weather_query,9
+567,kako toplo je,weather_query,9
+568,kako mrzlo je,weather_query,9
+583,ali bo sončni zahod jutri ob pol šestih popoldne,weather_query,9
+584,je ta teden možnost dežja,weather_query,9
+591,kako toplo je trenutno,weather_query,9
+599,utišaj glasnost,audio_volume_down,1
+604,kakšno bo vreme naslednji teden,weather_query,9
+605,kakšno naj bi bilo vreme v torek,weather_query,9
+606,kakšna je vremenska napoved za vikend,weather_query,9
+644,kakšna bo najvišja temperatura ta teden,weather_query,9
+648,ali mi lahko poveš katere alarme sem nastavila,alarm_query,0
+649,ali imam katere koli alarme nastavljene za danes,alarm_query,0
+650,nastaviti moram alarm koliko alarmov imam nastavljenih,alarm_query,0
+655,kakšno je trenutno vreme v sežani,weather_query,9
+656,kakšno je trenutno vreme v mariboru,weather_query,9
+661,prosim povej mi koliko bo ura tukaj v avstraliji ob šestih popoldne,datetime_convert,4
+662,mi lahko poveš koliko ur je razlike med ljubljano in novim mestom,datetime_convert,4
+690,preglasno je utišaj glasnost,audio_volume_down,1
+699,kakšna je vremenska napoved,weather_query,9
+700,vremenske informacije,weather_query,9
+701,preveri vreme,weather_query,9
+724,vremensko poročilo za ta teden,weather_query,9
+725,prikaži vreme za ta teden,weather_query,9
+735,lahko prosim znižaš glasnost,audio_volume_down,1
+739,kakšna je danes temperatura,weather_query,9
+740,kako vlažno je danes okolje,weather_query,9
+750,zmanjšaj glasnost na deset odstotkov,audio_volume_down,1
+754,spremeni časovni pas na washington,datetime_convert,4
+755,spremeni čas na tej lokaciji v indijski standardni čas,datetime_convert,4
+777,obvesti me ko temperatura zunaj doseže trideset stopinj,weather_query,9
+787,kakšno je danes vreme,weather_query,9
+788,kakšna je trenutna temperatura,weather_query,9
+789,kakšno je bilo vreme ta teden,weather_query,9
+791,pokaži mi najvišjo temperaturo ta teden,weather_query,9
+792,ali je poletje,weather_query,9
+793,kakšne so možnosti toče ta teden,weather_query,9
+794,potrdi alarm za jutri zjutraj,alarm_query,0
+795,kdaj je nastavljen alarm za jutri,alarm_query,0
+805,ok google znižaj glasnost zvočnikov prosim,audio_volume_down,1
+823,kakšno je vreme kjer se danes nahajam,weather_query,9
+824,ok google kakšno je danes vreme kjer sem trenutno,weather_query,9
+825,pokaži mi sedemdnevno napoved za domači kraj prosim,weather_query,9
+830,živijo zunaj je prevroče kakkšna je danes popoldne temperatura,weather_query,9
+831,živjo google živjo zunaj je prevroče kakšna je temperatura danes popoldne,weather_query,9
+833,ali bo ta vikend snežilo tukaj,weather_query,9
+845,kateri alarmi so nastavljeni zdaj,alarm_query,0
+846,kateri alarmi me bodo zbudili jutri,alarm_query,0
+847,ali je zdaj nastavljen kakšen alarm,alarm_query,0
+859,vremenska napoved,weather_query,9
+860,vreme danes,weather_query,9
+863,moji alarmi,alarm_query,0
+904,kakšno bo vreme naslednji teden,weather_query,9
+905,kakšna bo naslednji teden temperatura,weather_query,9
+950,kakšno je vreme v ljubljani,weather_query,9
+952,ali je trenutno slabo vreme v ljubljani,weather_query,9
+980,preglasno je lahko prosim utišaš glasbo,audio_volume_down,1
+1008,ali bo slabo vreme v soboto,weather_query,9
+1009,kakšno bo vreme ta vikend,weather_query,9
+1013,kolikšna je časovna razlika med hong kongom in new yorkom,datetime_convert,4
+1018,kakšno bo danes vreme,weather_query,9
+1019,ali bo danes snežilo,weather_query,9
+1020,kakšno je trenutno vreme,weather_query,9
+1036,ali je moj alarm nastavljen za jutri,alarm_query,0
+1037,katere alarme imam nastavljene za četrtek,alarm_query,0
+1050,izklopi bas na avdiu,audio_volume_down,1
+1052,kakšna je možnost dežja danes,weather_query,9
+1079,kakšno bo jutri vreme na tej lokaciji,weather_query,9
+1080,daj mi obvestilo za jutrišnje vreme,weather_query,9
+1081,pokaži me vreme za jutri,weather_query,9
+1082,preglasno je prosim ponovi to tišje,audio_volume_down,1
+1104,kakšno je trenutno vreme v sežani,weather_query,9
+1105,pokaži mi vremensko napoved za koper,weather_query,9
+1106,želim vedeti kakšno je vreme v ljubljani,weather_query,9
+1130,ali bo danes pozneje deževalo,weather_query,9
+1131,povej mi kakšna je danes vlažnost v centru,weather_query,9
+1190,če je polnoč v ljubljani koliko je ura v pekingu,datetime_convert,4
+1198,povej mi kakšna je bila temperatura v našem mestu ob dvanajstih popoldne,weather_query,9
+1203,preveri vremensko obvestilo za ljubljano ta teden,weather_query,9
+1235,koliko je ura v singapurju ko je pri nas pet popoldne,datetime_convert,4
+1250,ali so kakšne možnosti dežja ta teden,weather_query,9
+1251,prosim seznami me z vremenom tega tedna,weather_query,9
+1254,kakšna je bila danes zjutraj temperatura v izoli,weather_query,9
+1258,povej mi vremenske podatke za petnajsti marec,weather_query,9
+1262,za kdaj je nastavljen moj alarm,alarm_query,0
+1263,koliko alarmov imam,alarm_query,0
+1284,zamenjaj ta čas na cet,datetime_convert,4
+1307,kakšno je danes tukaj podneblje,weather_query,9
+1309,kakšno je danes tu podnebje,weather_query,9
+1311,kolikšna je časovna razlika med ottawo in tukaj,datetime_convert,4
+1313,kakšna je vremenska napoved za danes,weather_query,9
+1314,ali bo danes vreme lepo,weather_query,9
+1320,olly kakšno je vreme danes,weather_query,9
+1321,kakšno je vreme danes,weather_query,9
+1322,pridobi današnjo vremensko napoved,weather_query,9
+1328,kakšno je vreme danes,weather_query,9
+1329,ali je danes normalno vreme,weather_query,9
+1338,katere alarme imam nastavljene za jutri,alarm_query,0
+1339,kateri alarmi so nastavljeni zjutraj,alarm_query,0
+1350,kakšno je vreme za ta teden,weather_query,9
+1353,želim upočasniti moj zvočnik,audio_volume_down,1
+1367,znižaj glasnost,audio_volume_down,1
+1388,olly ali bo deževalo v soboto,weather_query,9
+1389,kakšno bo v soboto vreme,weather_query,9
+1390,olly kakšno bo vreme v soboto,weather_query,9
+1391,olly ali bo lepo v soboto,weather_query,9
+1399,vedno sem pozoren,weather_query,9
+1405,kako vroče je trenutno v ljubljani,weather_query,9
+1433,prosim zmanjšaj glasnost,audio_volume_down,1
+1436,katere alarme imam,alarm_query,0
+1437,pokaži mi moje alarme,alarm_query,0
+1438,katere alarme imam,alarm_query,0
+1455,vreme,weather_query,9
+1456,kako je zunaj,weather_query,9
+1457,kako je v mariboru,weather_query,9
+1465,ali bo deževalo v petek,weather_query,9
+1472,zmanjšaj glasnost na dvajset,audio_volume_down,1
+1484,preglej alarme ki jih imam,alarm_query,0
+1485,prikaži vse alarme,alarm_query,0
+1503,če je v ljubljani štiri popoldne koliko je ura v londonu,datetime_convert,4
+1504,v franciji je osem zvečer koliko je ura v atlanti,datetime_convert,4
+1514,ali bo deževalo zvečer,weather_query,9
+1521,zmanjšaj glasnost na deset,audio_volume_down,1
+1534,kakšno je vreme na bledu,weather_query,9
+1535,ali trenutno v kopru dežuje,weather_query,9
+1536,koliko je ura na japonskem v primerjavi z združenimi državami amerike,datetime_convert,4
+1541,ne želim nositi dežnika naokrog ali bo danes deževalo,weather_query,9
+1543,prosim povej mi ali bo ta vikend sneg,weather_query,9
+1555,kakšno bo vreme ta teden,weather_query,9
+1556,prosim daj mi vremensko poročilo za ta teden,weather_query,9
+1588,kakšno bo vreme jutri,weather_query,9
+1603,preveri če sem nastavil kateri koli alarm za jutri zjutraj,alarm_query,0
+1604,kdaj je nastavljen alarm za jutri zjutraj,alarm_query,0
+1605,ali je nastavljen alarm za jutri zjutraj,alarm_query,0
+1614,kakšni znaki dežja,weather_query,9
+1633,pokaži moje alarme,alarm_query,0
+1634,olly pokaži mi moje alarme,alarm_query,0
+1642,ne ne utišaj,audio_volume_down,1
+1645,ali imam kaj nastavljenih alarmov,alarm_query,0
+1654,kako mrzlo bo naslednji torek,weather_query,9
+1656,pokaži mi vse načrtovane alarme,alarm_query,0
+1657,koliko alarmov je trenutno nastavljenih,alarm_query,0
+1662,kakšna je časovna razlika med parizom in ljubljano,datetime_convert,4
+1663,časovna razlika med lagosom in barcelono,datetime_convert,4
+1685,ali bo jutrišnja temperatura visoka ali ne,weather_query,9
+1686,ali bo jutri temperatura visoka ali ne,weather_query,9
+1689,kakšna je ta teden vremenska napoved,weather_query,9
+1690,olly kakšna je vremenska napoved za ta teden,weather_query,9
+1691,kakšno je današnje vreme,weather_query,9
+1707,utišaj zvočnike na pet odstotkov,audio_volume_down,1
+1723,kakšne bodo vremenske razmere devetega februarja dva tisoč sedemnajst v ljubljani,weather_query,9
+1724,kakšna je najvišja temperatura v ormožu,weather_query,9
+1725,kakšne bodo vremenske razmere naslednjih sedem dni,weather_query,9
+1728,prosim prikaži vreme za trinajstega ta mesec,weather_query,9
+1729,povej mi prosim če bo v petek ta teden sončno brez oblakov,weather_query,9
+1733,odjava danes alarm za sestanek,alarm_query,0
+1767,spremeni dvatisoč tristo trideset iz g. m. t. plus štiristo trideset v g. m. t. dvesto,datetime_convert,4
+1768,spremeni tisoč trideset g. m. t. plus dvesto trideset v g. m. t. nič sto,datetime_convert,4
+1779,ali je tam hladno vreme,weather_query,9
+1780,upam da je tam sončno vreme,weather_query,9
+1781,lahko zvem kakšno je vreme tukaj,weather_query,9
+1787,znižaj glasnost,audio_volume_down,1
+1789,ali je hladno vreme,weather_query,9
+1800,ali misliš da bo deževalo danes,weather_query,9
+1841,ali moram danes vzeti dežnik na delo,weather_query,9
+1842,ali bo sijalo sonce ta vikend v kopru,weather_query,9
+1843,ali se bo otoplilo naslednji teden,weather_query,9
+1844,ali bo zmrznilo čez noč,weather_query,9
+1857,zmanjšaj,audio_volume_down,1
+1863,ali imam nastavljene kakšne alarme,alarm_query,0
+1864,kateri alarmi so zdaj aktivni,alarm_query,0
+1865,temperatura to uro,weather_query,9
+1867,takoj mi daj podatke o podnebju,weather_query,9
+1868,olly trenutni klimatski podatki,weather_query,9
+1891,kakšno je danes vreme,weather_query,9
+1906,znižaj glasnost,audio_volume_down,1
+1918,kakšno je vreme za naslednjih sedem dni,weather_query,9
+1919,povej mi vreme za ta teden,weather_query,9
+1920,kakšno je vreme za šolski teden,weather_query,9
+1932,ali je umirjeno vreme danes,weather_query,9
+1936,ali dežuje v kopru,weather_query,9
+1937,daj mi vremenske razmere za ljubljano,weather_query,9
+1938,vremenska napoved za unec,weather_query,9
+1947,zmanjšaj glasnost,audio_volume_down,1
+1968,ali zunaj dežuje,weather_query,9
+1969,ali bo danes sončno ali ne,weather_query,9
+1975,sem jaz nastavil kak alarm za danes,alarm_query,0
+1976,če je nastavljen kakšen alarm me obvesti,alarm_query,0
+1991,kakšno vreme je napovedano za danes,weather_query,9
+1992,mi lahko poveš vreme za ponedeljek,weather_query,9
+2010,bo vreme sončno ta teden ali ne,weather_query,9
+2021,zmanjšaj glasnost na zelo nežno,audio_volume_down,1
+2039,danes je prijetno,weather_query,9
+2041,današnje vreme je enkratno,weather_query,9
+2047,znižaj glasnost,audio_volume_down,1
+2049,preveri vreme za mesta ki se začnejo na črko a,weather_query,9
+2050,preveri vreme v mestu maribor,weather_query,9
+2051,povej mi današnje vremensko poročilo za ljubljano,weather_query,9
+2059,dežuje,weather_query,9
+2063,povej mi vreme za ta teden,weather_query,9
+2064,kakšno bo vreme ta teden,weather_query,9
+2065,kakšno je vreme ta teden,weather_query,9
+2078,malce utišaj glasnost prosim,audio_volume_down,1
+2080,ali je moja budilka nastavljena ob šestih zjutraj,alarm_query,0
+2091,ali bodo kakšne plohe jutri zjutraj,weather_query,9
+2104,kakšno je vreme doma,weather_query,9
+2111,ko je tukaj deset zvečer koliko je potem ura v ljubljani,datetime_convert,4
+2123,kakšno je vreme v kopru,weather_query,9
+2124,povej mi vreme za ljubljano,weather_query,9
+2135,kdaj je naslednji alarm,alarm_query,0
+2139,kakšno je vreme zunaj,weather_query,9
+2141,danes vzemi dežnik,weather_query,9
+2177,poišči trenutne vremenske razmere,weather_query,9
+2219,vreme v mariboru,weather_query,9
+2222,vreme v ljubljani,weather_query,9
+2223,vreme v ljubljani,weather_query,9
+2224,vreme v kopru,weather_query,9
+2228,spremeni mi devet zjutraj vzhodni evropski čas v osrednji evropski čas,datetime_convert,4
+2229,kaj je devet zjutraj po osrednjo evropskem času in vzhodno evropskem času,datetime_convert,4
+2240,vremenska napoved za ta teden,weather_query,9
+2247,ali bo sredo še vedno deževno in hladno,weather_query,9
+2248,ali se je vreme kaj spremenilo za sredo,weather_query,9
+2256,ali danes potrebujem dežni plašč,weather_query,9
+2257,ali sneži trenutno,weather_query,9
+2266,kakšno je zdaj vreme v medvodah,weather_query,9
+2292,ali bo danes sončno,weather_query,9
+2293,ali je možno da bo danes v napovedi dež,weather_query,9
+2294,ali bo u.v indeks čez osem danes,weather_query,9
+2308,ali je deset dopoldne v vzhodnem standardnem času koliko je trenutno ura v pacifiškem standardnem času,datetime_convert,4
+2326,kakšna je napoved,weather_query,9
+2327,kakšna je temperatura,weather_query,9
+2328,katera je najvišja temperatura danes,weather_query,9
+2331,kakšno je trenutno vreme,weather_query,9
+2332,ali trenutno dežuje,weather_query,9
+2339,kakšno je trenutno vreme v ljubljani,weather_query,9
+2340,povej mi kakšno je trenutno vreme v ljubljani,weather_query,9
+2341,rad bi vedel trenutno vreme v ljubljani bežigrad,weather_query,9
+2344,kakšno bo v ponedeljek vreme v ljubljani,weather_query,9
+2345,ali trenutno dežuje v ljubljani,weather_query,9
+2346,kakšna je trenutna temperatura v kopru,weather_query,9
+2422,kakšno je trenutno vreme v ankaranu,weather_query,9
+2429,stanje alarma,alarm_query,0
+2430,prosim preveri alarme,alarm_query,0
+2516,kakšno vreme kaže za ta teden,weather_query,9
+2543,kakšno je vreme v bližini,weather_query,9
+2557,kakšno je vreme v ljubljani,weather_query,9
+2585,prižgi radio na tiho,audio_volume_down,1
+2614,ali bo deževalo na moj rojstni dan,weather_query,9
+2616,ali bom moral skrbeti da bo plug zakopal moj avto na dovozu v torek,weather_query,9
+2634,znižaj glasnost zvočnikov,audio_volume_down,1
+2653,ali bo deževalo v soboto,weather_query,9
+2655,ali bo jutri najvišja temperatura več kot dvajset stopinj,weather_query,9
+2671,lahko prosim preveriš če sem nastavil moj alarm za jutri zjutraj,alarm_query,0
+2680,ali se bo otoplilo kmalu,weather_query,9
+2705,znižaj glasnost radia,audio_volume_down,1
+2706,znižaj volumen za dvajset procentov,audio_volume_down,1
+2736,ali trenutno dežuje,weather_query,9
+2778,ali je hladneje kot včeraj,weather_query,9
+2791,kakšna je petdnevna napoved za ljubljano,weather_query,9
+2826,koliko alarmov imam nastavljenih,alarm_query,0
+2855,ali danes dežuje,weather_query,9
+2856,je danes sončno,weather_query,9
+2857,kakšno bo danes vreme,weather_query,9
+2871,katere alarme imam nastavljene,alarm_query,0
+2872,imam nastavljene alarme,alarm_query,0
+2873,ali imam nastavljene alarme za danes,alarm_query,0
+2888,povej mi trenutno vreme za poreč hrvaška,weather_query,9
+2894,znižaj glasnost zvočnika,audio_volume_down,1
+2895,znižaj glasnost zvočnikov,audio_volume_down,1
+2915,znižaj glasnost zvočnikov,audio_volume_down,1
+2916,kakšno je vreme na ta in ta dan,weather_query,9
+2918,mesečno vremensko poročilo,weather_query,9
+2956,ob katerih urah so moji alarmi,alarm_query,0
+2998,vreme ljubljana,weather_query,9
+2999,vreme za naslednjih osem dni v portorožu,weather_query,9
+3000,primerjaj vreme doma in v kopru,weather_query,9
+3012,prosim povej mi vreme,weather_query,9
+3025,vreme v portorožu,weather_query,9
+3026,kakšno bo vreme naslednji teden v uncu,weather_query,9
+3027,poslabšanje snežne napovedi na pohorju,weather_query,9
+3032,oli kakšno je trenutno vreme,weather_query,9
+3033,kakšno je trenutno vreme,weather_query,9
+3035,olly vremenske razmere za naslednji dan,weather_query,9
+3036,vremenske razmere za naslednji dan,weather_query,9
+3044,za kdaj je nastavljen alarm,alarm_query,0
+3095,kakšno je vreme v ljubljani,weather_query,9
+3097,ali dežuje v kopru,weather_query,9
+3105,kakšna je trenutna temperatura,weather_query,9
+3106,kakšno je danes vreme,weather_query,9
+3120,če je dvanajst ur pred vzhodnim standardnim centralnim časom koliko je ura trenutno na filipinih,datetime_convert,4
+3122,kaj naj oblečem je mrzlo zunaj,weather_query,9
+3130,ali je vetrovno danes,weather_query,9
+3131,kako hladno je zunaj,weather_query,9
+3141,govori tiše prosim,audio_volume_down,1
+3150,kdaj se bo moj alarm sprožil zjutraj,alarm_query,0
+3163,katere alarme imam jaz nastavljene jutri,alarm_query,0
+3244,lahko izvem vreme za danes,weather_query,9
+3245,ali veš če bokaj dežja danes,weather_query,9
+3246,povej mi vreme za ljubljano,weather_query,9
+3252,kakšnoje danes vreme,weather_query,9
+3254,kakšno je bilo vremensko poročilo za danes,weather_query,9
+3284,kakšno je vreme v ljubljani,weather_query,9
+3286,kakšne so danes možnosti neviht v ljubljani,weather_query,9
+3292,kakšna je časovna razlika med pacifiškim časom in centralnim časom,datetime_convert,4
+3294,kakšna je časovna razlika med osrednjem in vzhodnim,datetime_convert,4
+3303,kakšno je ta teden vreme,weather_query,9
+3304,kakšno je ta teden vreme,weather_query,9
+3310,kakšno je vreme v ljubljani,weather_query,9
+3339,kakšno je vreme,weather_query,9
+3343,za kdaj je nastavljen moj alarm,alarm_query,0
+3344,kateri dan imam jutri budilko,alarm_query,0
+3346,kakšna je časovna razlika med mojo lokacijo in hong kongom,datetime_convert,4
+3354,ali bo snežilo,weather_query,9
+3355,ali bo zjutraj megla,weather_query,9
+3374,če pokličem miha v kalifornijo ob šestih popoldne koliko bo ura pri njemu,datetime_convert,4
+3375,koliko bo lokalni čas ko bo v bangaloru indiji ob devetih zjutraj,datetime_convert,4
+3379,današnja napoved,weather_query,9
+3388,kakšno bo vreme danes v kopru,weather_query,9
+3389,kakšna je vremenska napoved za maribor,weather_query,9
+3403,ali bo sončno ta vikend,weather_query,9
+3446,ali bo v soboto deževalo,weather_query,9
+3469,tukaj je devet koliko je ura v sloveniji,datetime_convert,4
+3482,kakšno je danes vreme v novi gorici,weather_query,9
+3483,kakšno je danes vreme doma,weather_query,9
+3504,kakšno je vreme danes v ljubljani,weather_query,9
+3505,kakšno bo vreme naslednji teden v ljubljani,weather_query,9
+3506,kakšna je današnja vremenska napoved,weather_query,9
+3531,ali lahko spremeniš časovni pas na slovenijo,datetime_convert,4
+3533,prosim spremeni časovni pas na indijski,datetime_convert,4
+3535,ali bo sončno,weather_query,9
+3548,kdaj bo spet snežilo,weather_query,9
+3555,ali bo zvečer vetrovno,weather_query,9
+3556,ali bo sneg ponehal pred sedmo jutri zjutraj,weather_query,9
+3560,prosim znižaj zvok,audio_volume_down,1
+3584,kateri alarm se aktivira naslednji,alarm_query,0
+3585,kakšno je vreme v sežani,weather_query,9
+3587,kakšno je ta teden vreme,weather_query,9
+3612,saj ne bo deževalo kajne,weather_query,9
+3615,jutri bo sončen dan kajne,weather_query,9
+3616,jutri ne pričakujemo dežja kajne,weather_query,9
+3619,kakšno je vreme v sežani,weather_query,9
+3648,kakšno je vreme v radovljici,weather_query,9
+3650,pokaži mi vreme za maribor,weather_query,9
+3663,ali bo v petek zvečer toplo,weather_query,9
+3664,mi lahko poveš temperaturo za soboto zvečer,weather_query,9
+3691,kakšna je trenutna temperatura v ljubljani,weather_query,9
+3692,prosim ponovi zadnji stavek iz tiste knjige,play_audiobook,6
+3703,kateri alarmi so nastavljeni za ta teden,alarm_query,0
+3707,kakšno bo vreme na zmenku,weather_query,9
+3736,prosim utišaj glasnost zvočnika,audio_volume_down,1
+3737,zmanjšaj glasnost zvočnikov,audio_volume_down,1
+3738,prosim prilagodi zvočnike na nižjo bolj udobno stopnjo,audio_volume_down,1
+3770,naštej alarme,alarm_query,0
+3772,prosim preberi mi moje alarme,alarm_query,0
+3773,mi lahko poveš vremensko poročilo,weather_query,9
+3783,kako izgleda vreme v kopru,weather_query,9
+3795,koliko stopinj je zdaj v sežani,weather_query,9
+3800,kakšno bo jutri vreme v novi gorici,weather_query,9
+3802,pokaži mi jutrišnje vreme za maribor,weather_query,9
+3805,vreme ta teden,weather_query,9
+3806,vreme za jutri,weather_query,9
+3807,vreme v kopru ta teden,weather_query,9
+3814,ali bo jutri mrzlo,weather_query,9
+3815,na jugu bo vroče jutri,weather_query,9
+3856,bo jutri sončno,weather_query,9
+3857,ali bo deževalo ta teden,weather_query,9
+3858,ali bo kaj snega v torek,weather_query,9
+3869,ali je alarm za zadnja vrata nastavljen in pripravljen,alarm_query,0
+3878,kakšno je trenutno vreme v postojni,weather_query,9
+3879,kakšno je vreme v ljubljani,weather_query,9
+3885,kateri alarmi so trenutno nastavljeni,alarm_query,0
+3897,kakšno bo vreme v kranjski gori šestnajstega marca,weather_query,9
+3899,ali bo deževalo petnajstega avgusta,weather_query,9
+3927,koliko snega je od včeraj zapadlo na pohorju,weather_query,9
+3928,kašna je trenutna napoved za ljubljano,weather_query,9
+3933,pokaži mi vse moje aktivne alarme,alarm_query,0
+3934,pokaži mi nastavljene alarme,alarm_query,0
+3935,ali je mrzlo zunaj,weather_query,9
+3961,pokaži mi napoved,weather_query,9
+3962,odpri vremensko aplikacijo,weather_query,9
+3963,ali je danes kakšen alarm,alarm_query,0
+3964,koliko alarmov je nastavljenih,alarm_query,0
+3965,pokaži mi seznam alarmov,alarm_query,0
+3971,oli kakšno je trenutno vreme,weather_query,9
+3978,kakšno je vreme v ljubljani,weather_query,9
+3979,kako vroče je zunaj zdaj sem v portorožu,weather_query,9
+4051,ali sneži trenutno,weather_query,9
+4052,ali je zunaj toplo,weather_query,9
+4053,ali je ta trenutek sončno zunaj,weather_query,9
+4071,znižaj glasnost prosim,audio_volume_down,1
+4072,lahko to utišaš,audio_volume_down,1
+4079,kdaj je moj alarm nastavljen za jutri zjutraj,alarm_query,0
+4093,ali je bilo vetrovno včeraj,weather_query,9
+4099,samo da preverim ali si nastavil alarm ob osmih,alarm_query,0
+4105,ali bo deževalo naslednjih pet dni v kopru,weather_query,9
+4106,kakšna bo jutri najvišja temperatura v kopru,weather_query,9
+4107,kateri alarmi so nastavljeni v telefonu,alarm_query,0
+4108,ali imam alarm ob štirih ponoči,alarm_query,0
+4113,pretvori trenutni čas iz indijskega v vzhodni standardni čas,datetime_convert,4
+4120,kateri čas za alarm imaš nastavljen,alarm_query,0
+4122,sporoči mi čas alarma,alarm_query,0
+4128,ali imam trenutno nastavljene kakšne alarme,alarm_query,0
+4133,povej mi koliko centimetrov snega ima danes ljubljana,weather_query,9
+4139,ali moram danes obleči topel plašč,weather_query,9
+4140,kdaj bo temperatura spet nad deset stopinj,weather_query,9
+4144,opomni me o mojih alarmih za danes,alarm_query,0
+4146,opomni me o katerih koli alarmih za danes,alarm_query,0
+4167,znižaj glasnost za polovico,audio_volume_down,1
+4169,lahko prosim preveriš vreme v kopru,weather_query,9
+4204,ali bo ta teden sneg,weather_query,9
+4207,bom morala nositi plašč danes,weather_query,9
+4208,ali naj obujem natikače,weather_query,9
+4209,ali moram zvečer vzeti dežnik s seboj,weather_query,9
+4210,ali moram jutri obleči plašč za v službo,weather_query,9
+4211,misliš da bo v reduče oblečem kratke hlače ta teden,weather_query,9
+4213,spremeni gorski v pacifiški čas,datetime_convert,4
+4214,spremeni uro na centralni časovni pas iz mojega trenutnega časovnega pasu,datetime_convert,4
+4215,potrebujem časovni pas za maribor slovenija namesto centralnega časovnega pasu,datetime_convert,4
+4218,ali naj obujem gumijaste škornje danes,weather_query,9
+4219,ali trenutno zunaj potrebujem plašč,weather_query,9
+4237,kakšno je trenutno vreme,weather_query,9
+4250,ali bo danes pozneje deževalo,weather_query,9
+4251,ali je pretoplo da nosim volnen pulover danes,weather_query,9
+4252,ali naj danes vzamem dežnik s seboj,weather_query,9
+4265,kakšna je današnja vremenska napoved,weather_query,9
+4285,kakšna je najvišja temperatura za ta teden,weather_query,9
+4294,mi lahko poveš o opozorilih ki sem jih nastavil,alarm_query,0
+4314,ali bo danes zvečer oblačno vreme,weather_query,9
+4327,ali je premrzlo za plavanje,weather_query,9
+4328,kakšna je petdnevna napoved,weather_query,9
+4342,znižaj glasnost zvočnikov,audio_volume_down,1
+4354,kakšno je trenutno vreme v mariboru,weather_query,9
+4374,preglej nastavljene alarme,alarm_query,0
+4382,kakšno je vreme za naslednji teden v strunjanu,weather_query,9
+4384,ali bo jutri vroče ali mrzlo,weather_query,9
+4390,utišaj glasnost,audio_volume_down,1
+4397,lahko govoriš tišje,audio_volume_down,1
+4401,ali moram danes imeti s seboj dežnik,weather_query,9
+4403,ali bom danes moral vzeti dežnik s seboj,weather_query,9
+4413,ali sneži v domžalah,weather_query,9
+4414,ali bo naslednji torek deževalo v ljubljani,weather_query,9
+4423,kakšno je ta teden vreme,weather_query,9
+4425,tedensko vreme blizu mene,weather_query,9
+4434,napoved za ta teden,weather_query,9
+4435,kateri dan bo sončno,weather_query,9
+4437,ali lahko obujem natikače,weather_query,9
+4438,vreme ljubljana,weather_query,9
+4450,kdaj me bo moj alarm zbudil,alarm_query,0
+4451,ali imam jaz alarm nastavljen za danes,alarm_query,0
+4466,sem za zjutraj nastavil katere koli alarme,alarm_query,0
+4467,ob kateri uri je nastavljen moj alarm,alarm_query,0
+4469,bom danes potreboval jakno,weather_query,9
+4470,kakšna je trenutna napoved za ljubljano,weather_query,9
+4471,odgovori na spletno pošto od,weather_query,9
+4473,ali moram danes nanesti sončno kremo,weather_query,9
+4474,ali potrebujem dežni plašč,weather_query,9
+4475,ali potrebujem dežni plašč,weather_query,9
+4484,povej mi tedensko vremensko napoved,weather_query,9
+4485,kakšno bo vreme ta teden,weather_query,9
+4500,kakšna je tedenska vremenska napoved,weather_query,9
+4504,ali je napovedano da bo deževalo v naslednjih dveh dneh,weather_query,9
+4505,ali je sončno,weather_query,9
+4523,kakšno je vreme zunaj,weather_query,9
+4525,kakšna je vremenska npoved za danes,weather_query,9
+4528,mi lahko poveš o alarmu imenovanem postelja,alarm_query,0
+4529,kdaj je moj naslednji načrtovan alarm,alarm_query,0
+4530,kakšen je opis za alarm ob enajstih dopoldne,alarm_query,0
+4531,kdaj bo naslednji topel dan,weather_query,9
+4539,nisam hotela da že pošlješ to besedilo počakaj dokler ne povem da pošlješ,email_sendemail,5
+4552,prikaži vse moje alarme,alarm_query,0
+4557,vreme ljubljana slovenija,weather_query,9
+4559,pokaži mi napoved za ta teden,weather_query,9
+4561,ali lahko spremeniš trenutni časovni pas iz centralnega na pacifiški,datetime_convert,4
+4562,olly lahko spremeniš moj časovni pas v časovni pas v katerem sem trenutno,datetime_convert,4
+4563,lahko spremeniš mojo časovno cono v osrednjo,datetime_convert,4
+4592,kateri alarmi se bližajo,alarm_query,0
+4593,obvesti me o prihajajočih alarmih,alarm_query,0
+4594,pokaži mi nastavljene alarme,alarm_query,0
+4595,ali bo naslednji teden kakšen dan imel trideset stopinj,weather_query,9
+4602,kakšna bo temperatura danes,weather_query,9
+4613,ali bo jutri temperatura nad trideset,weather_query,9
+4627,ali nja bi jutri deževalo,weather_query,9
+4628,ob kateri uri bo jutri deževalo,weather_query,9
+4635,zmanjšaj glasnost zvočnika,audio_volume_down,1
+4636,znižaj glasnost zvočnikov,audio_volume_down,1
+4665,kakšno je vreme v piranu,weather_query,9
+4677,ali bom potreboval sončno kremo danes,weather_query,9
+4679,ali danes potrebujem lahko ali toplo jakno,weather_query,9
+4682,ali je danes v kopru vroče in soparno ali toplo in vlažno,weather_query,9
+4706,kakšna je danes napoved v mojem kraju,weather_query,9
+4707,prosim pokaži mi lokalno vreme,weather_query,9
+4719,ali bo v sredo temperatura nad lediščem,weather_query,9
+4720,ali bo ta vikend prijetno,weather_query,9
+4724,prikaži moje alarme,alarm_query,0
+4732,znižaj glasnost,audio_volume_down,1
+4743,hej google povej mi kateri alarmi so nastavljeni zame,alarm_query,0
+4744,naštej vse moje prihajajoče alarme,alarm_query,0
+4749,ali bo deževalo,weather_query,9
+4750,ali bo snežilo,weather_query,9
+4751,ali bo oblačno,weather_query,9
+4759,ali bo zvečer snežilo,weather_query,9
+4760,ali je napovedan sneg,weather_query,9
+4761,ali bo snežilo zvečer,weather_query,9
+4765,ali bo deževalo v petek,weather_query,9
+4766,bom potreboval plašč danes zjutraj,weather_query,9
+4785,grem lahko ven v kratkih hlačah,weather_query,9
+4789,kakšno je danes vreme,weather_query,9
+4790,kakšna je temperatura danes,weather_query,9
+4801,kakšna je trenutna temperatura zunaj,weather_query,9
+4824,vreme ta vikend,weather_query,9
+4863,kakšno je vreme v kranju,weather_query,9
+4864,povej mi kakšno je vreme v bovcu,weather_query,9
+4865,kakšno je trenutno vreme v novem mestu,weather_query,9
+4901,utišaj glasnost medija,audio_volume_down,1
+4904,ali bo vroče,weather_query,9
+4905,ali bo mrzlo,weather_query,9
+4915,temperatura v ljubljani,weather_query,9
+4916,desetdnevna napoved za ljubljano,weather_query,9
+4926,vremenska napoved tega tedna,weather_query,9
+4927,tedenska vremenska napoved,weather_query,9
+4932,kakšno bo v petek vreme,weather_query,9
+4943,prosim govori bolj nežno,audio_volume_down,1
+4961,potrebujem vzeti dežnik danes zvečer,weather_query,9
+4963,utišaj glasnost,audio_volume_down,1
+5005,če bi bil v vzhodnem časovnem pasu koliko bi bila ura,datetime_convert,4
+5007,za katere dneve imam nastavljen alarm,alarm_query,0
+5008,ali potrebujem jakno danes popoldne,weather_query,9
+5012,ali je trenutno nevihtno,weather_query,9
+5036,kako vroče je danes,weather_query,9
+5039,ali pri nas dežuje,weather_query,9
+5041,vremenske razmere,weather_query,9
+5075,kakšno je ta teden vreme,weather_query,9
+5077,izgleda mrzlo,weather_query,9
+5078,ali potrebujem plašč,weather_query,9
+5112,ali pojutrišnjem potrebujem dežni plašč,weather_query,9
+5114,ali je kakšen alarm po petih zjutraj,alarm_query,0
+5120,preveri če je kak alarm ob petih zjutraj,alarm_query,0
+5123,kakšna je zunaj temperatura,weather_query,9
+5124,ali je vroče ali hladno zunaj,weather_query,9
+5143,prosim povej mi kakšno naj bi bilo vreme prihodnji teden v mariboru,weather_query,9
+5144,prosim povej mi kateri bo deževen dan glede na vremensko napoved,weather_query,9
+5166,ali bo kasneje v kopru deževalo,weather_query,9
+5167,ali potrebujem danes popoldne vzeti dežnik v ljubljano,weather_query,9
+5174,kakšno bo vreme čez cel teden,weather_query,9
+5177,ali zdaj potrebujem dežnik,weather_query,9
+5178,preveri ali potrebujem dežnik,weather_query,9
+5188,kakšno je vreme na bledu,weather_query,9
+5203,osem zjutraj po ljubljanskem času je koliko v vzhodnem,datetime_convert,4
+5210,katere alarme imam nastavljene za danes,alarm_query,0
+5214,moram vzeti topla oblačila,weather_query,9
+5215,olly ali potrebujem sončno kremo,weather_query,9
+5230,ali naj vzamem kapo danes,weather_query,9
+5231,alo moram obuti dežne škornje,weather_query,9
+5234,ali moram kasneje vzeti dežnik,weather_query,9
+5235,dežnik pozneje,weather_query,9
+5241,ali si nastavil alarm za pet zjutraj,alarm_query,0
+5247,moram danes vzeti plašč,weather_query,9
+5248,olly ali moram danes bleči plašč,weather_query,9
+5252,ali lahko grem ven brez dežnika,weather_query,9
+5269,trenutno je pet trideset popoldne v sloveniji kaj pa čas v angliji,datetime_convert,4
+5291,kakšna je zunaj trenutna temperatura,weather_query,9
+5295,lahko narediš malo tišje,audio_volume_down,1
+5302,ok goodle kakšno bo vreme dvajsetega marca dva tisoč sedemnajst,weather_query,9
+5303,alexa kakšno bo vreme dvajsetega marca dva tisoč sedemnajst,weather_query,9
+5320,pokaži mi včerajšnje vreme,weather_query,9
+5323,prosim povej mi vreme za koper,weather_query,9
+5331,časovni pas med indijo in združenimi državami,datetime_convert,4
+5334,katere alarme imam nastavljene,alarm_query,0
+5335,ali je nastavljen kakšen alarm,alarm_query,0
+5337,alexa pokaži mi ure alarmov ki si jih nastavila,alarm_query,0
+5338,normalna temperatura,weather_query,9
+5343,ali bo v petek sončno,weather_query,9
+5344,ali je v sredo možnost snega,weather_query,9
+5351,kakšno je danes zunaj vreme,weather_query,9
+5360,v katerem časovnem pasu smo prosim spremeni na trenutni,datetime_convert,4
+5377,prosim preveri vreme za torek,weather_query,9
+5417,kakšno bo danes,weather_query,9
+5429,bom potrebovala plašč danes popoldne,weather_query,9
+5430,ali bo zvečer dovolj mrzlo za rokavice,weather_query,9
+5432,ali bo vroče čez dve uri,weather_query,9
+5440,ali lahko grem zdaj brez plašča,weather_query,9
+5447,ali grem danes plavati ali delati,weather_query,9
+5448,danes izgleda sončno in jasno ali je res,weather_query,9
+5451,ali je zunaj sončno,weather_query,9
+5452,ali danes potrebujem vzeti dežnik,weather_query,9
+5454,ali grem s črnimi sončnimi očali ali ne,weather_query,9
+5459,ali bom po delu potreboval pulover,weather_query,9
+5460,ali moram zdajle vzeti s seboj dežnik,weather_query,9
+5463,naj oblečem kratke rokave,weather_query,9
+5464,ali potrebujem hlače,weather_query,9
+5466,ali moram uporabiti sončno kremo preden se dobim z mojim prijateljem za kosilo,weather_query,9
+5467,ali potrebujem sončna očala,weather_query,9
+5482,olly znižaj glasnost,audio_volume_down,1
+5484,ali je prevroče za hlače,weather_query,9
+5495,ali naj danes vzamem dežnik,weather_query,9
+5496,ali naj gledam ta film,recommendation_movies,7
+5498,kdaj lahko pokličem iz dunaja ko so poslovne ure v londonu,datetime_convert,4
+5504,sem nastavil hišni alarm,alarm_query,0
+5505,kateri alarmi so nastavljeni v hiši,alarm_query,0
+5506,povej mi če je alarm nastavljen za zjutraj,alarm_query,0
+5510,kolikšna je časovna razlika med tukaj in tam,datetime_convert,4
+5534,ali je oblačno vreme,weather_query,9
+5535,če dežuje ne bom šel na delo,weather_query,9
+5538,ali bom danes rabila zaščito pred soncem,weather_query,9
+5542,prosim prikaži mi alarm za torkov sestanek,alarm_query,0
+5585,ali danes potrebujem sončno kremo,weather_query,9
+5586,ali potrebujem dežne škornje,weather_query,9
+5587,ali je danes dan za nanos kreme za sončenje,weather_query,9
+5588,ali potrebujem kapo,weather_query,9
+5589,poišči vremensko poročilo,weather_query,9
+5591,odpri vreme,weather_query,9
+5601,kakšna je vremenska napoved,weather_query,9
+5602,ali bo ta teden prijetno zunaj,weather_query,9
+5610,povej kdaj so naslednji alarmi,alarm_query,0
+5616,nastavi na greenwiški srednji čas,datetime_convert,4
+5617,spremeni časovni pas iz irskega na moskovski,datetime_convert,4
+5618,oglej si alarme ki si jih nastavil danes zjutraj,alarm_query,0
+5634,ali bo danes oblačno vreme,weather_query,9
+5637,ali potrebujem plašč danes zvečer,weather_query,9
+5644,kakšno bo vreme danes popoldne,weather_query,9
+5645,kakšno bo danes zvečer vreme,weather_query,9
+5649,vprašaj za vreme danes zjutraj,weather_query,9
+5662,bi moral nanesti sončno kremo,weather_query,9
+5663,ali potrebujem jakno zvečer,weather_query,9
+5664,ali potrebujem nanesti kremo za sončenje ko grem na golf,weather_query,9
+5665,ali moram zunaj nositi sončna očala,weather_query,9
+5668,potem pritisni o.k.,alarm_query,0
+5669,kakšne so to popoldne predvidene temperature,weather_query,9
+5670,poišči vremensko napoved o hitrosti vetra zvečer,weather_query,9
+5698,ali moram danes vzeti dežnik,weather_query,9
+5700,ali lahko dam sušiti svoje perilo ven,weather_query,9
+5710,ali bom danes popoldne potreboval kremo za sončenje,weather_query,9
+5711,ali naj vzamem plašč s sabo v ljubljano danes zvečer,weather_query,9
+5712,bo to jutro ostalo sončno,weather_query,9
+5720,pokaži mi jutrišnje vreme v tem kraju,weather_query,9
+5723,ali bo danes zvečer deževalo,weather_query,9
+5724,kakšno bo danes ponoči vreme,weather_query,9
+5731,ali je deževen in nevihten dan,weather_query,9
+5733,olly ali danes potrebujem kremo za sončenje,weather_query,9
+5736,pokaži kateri alarmi so nastavljeni za ta teden,alarm_query,0
+5737,povej mi čase alarmov za naslednja dva dni,alarm_query,0
+5742,vremenske novice,weather_query,9
+5750,ali bom danes potreboval dežnik,weather_query,9
+5751,ali moram obleči jakno ko grem ven,weather_query,9
+5759,vreme za ljubljano naslednji teden,weather_query,9
+5768,preveč glasno,audio_volume_down,1
+5778,kakšno je vreme,weather_query,9
+5779,vreme v ljubljani,weather_query,9
+5783,temperatura ob sončnem zahodu danes,weather_query,9
+5787,zunaj je hladno,weather_query,9
+5789,danes je sončno,weather_query,9
+5790,danes je vroče,weather_query,9
+5800,bom po deseti uri zvečer potrebovala jakno v moji okolici,weather_query,9
+5801,misliš da lahko obujem natikače ali naj obujem superge ob sedmih zvečer,weather_query,9
+5817,vreme v domačem mestu,weather_query,9
+5818,kakšno je vreme v domačem kraju,weather_query,9
+5834,ali bo mrzlo naslednjih nekaj dni,weather_query,9
+5843,alexa ali potrebujem dežnik danes,weather_query,9
+5844,bi moral danes nanesti sončno kremo,weather_query,9
+5845,alexa ali potrebuj sončno kremo danes,weather_query,9
+5846,ali naj danes vzamem dodatno vodo s seboj,weather_query,9
+5863,kakšna je ta teden povprečna temperatura v izoli,weather_query,9
+5866,ali je aktiven kakšen alarm,alarm_query,0
+5869,kakšna je danes napoved za strunjan,weather_query,9
+5872,je v sežani možen dež ki bo pregnal to vročino,weather_query,9
+5874,bi morala vzeti plašč na bazen,weather_query,9
+5875,ali naj danes nosim obleko ali pulover,weather_query,9
+5890,naštej vse nastavljene alarme,alarm_query,0
+5891,ali je nastavljen kakšen alarm in kateri so,alarm_query,0
+5892,vreme v sloveniji je mrzlo,weather_query,9
+5893,ali bo sončno v ljubljani,weather_query,9
+5903,potrdi da imam nastavljen alarm ob šestih zjutraj,alarm_query,0
+5904,preveri če imam nastavljen kakšen alarm za zjutraj,alarm_query,0
+5924,prosim znižaj glasnost,audio_volume_down,1
+5932,preklopi na ljubljanski čas,datetime_convert,4
+5935,danes rabim s sabo dežnik,weather_query,9
+5936,ali danes potrebujem klobuk,weather_query,9
+5944,povej mami da bom pozen danes zvečer,weather_query,9
+5946,vprašaj mojega prijatelja kakšna je klima tam,weather_query,9
+5956,ali moram obuti zimske škornje ko grem v trgovino,weather_query,9
+5971,kakšna je danes klima,weather_query,9
+5973,ali imam nastavljene alarme pred šesto zjutraj,alarm_query,0
+5978,pretvori vzhodni čas v zahodni čas,datetime_convert,4
+5981,obvesti me o alarmih ki jih nastaviš,alarm_query,0
+5983,povej mi za kdaj si nastavila alarm,alarm_query,0
+5994,misliš da bo jutri deževalo,weather_query,9
+5995,ali moram danes obleči dežni plašč,weather_query,9
+5998,če je ura tukaj šest zjutraj koliko je ura v tokiu,datetime_convert,4
+5999,koliko ur časovne razlike je med londonom in new yorkom,datetime_convert,4
+6003,ali moram danes obleči topla oblačila,weather_query,9
+6004,ali moram danes vzeti dežnik,weather_query,9
+6005,ali bo vetrovno danes,weather_query,9
+6006,bodo rokavice prišle prav v torek,weather_query,9
+6007,naj zaprem okno preden odidem to popoldne,weather_query,9
+6019,želim vedeti kateri alarm si mi poslal,alarm_query,0
+6020,ali lahko izvem več o alarmu ki si ga nastavil,alarm_query,0
+6022,ali je danes miren večer,weather_query,9
+6026,temperatura,weather_query,9
+6029,moram nositi jakno daes zjutraj,weather_query,9
+6030,na razstavi bo tudi hrana,weather_query,9
+6038,ali bo opoldne deževalo,weather_query,9
+6046,lahko danes občelem kratke hlače,weather_query,9
+6047,ali potrebujem zimsko jakno danes dopoldne,weather_query,9
+6048,ali bi moral nositi rokavice zvečer,weather_query,9
+6080,ali bom potrebovala debel plašč danes po kosilu,weather_query,9
+6081,ali danes potrebujem plašč,weather_query,9
+6082,ali moram načrtovati da bom kidala dovoz hiše,weather_query,9
+6086,kakšno je vreme za poštno številko dvaintrideset tisoč dvestotriinštirideset,weather_query,9
+6088,ali bo sončno v torek naslednji teden,weather_query,9
+6092,ali bo v kopru oblačno ta vikend,weather_query,9
+6094,ali naj zvečer pustim odprta okna,weather_query,9
+6100,kateri domači alarmi so nastavljeni,alarm_query,0
+6102,živjo olly kakšno bo danes vreme na vrhniki,weather_query,9
+6110,ali bom danes po sončnem zahodu potreboval dežnik,weather_query,9
+6117,vremensko poročilo tega tedna,weather_query,9
+6121,kako mrzlo vreme je zdaj,weather_query,9
+6126,ali potrebujem obleči plašč,weather_query,9
+6128,ali naj s sabo vzamem zimske škornje,weather_query,9
+6137,moram nositi plašč zunaj,weather_query,9
+6138,moram nositi škornje,weather_query,9
+6139,olly ali potrebujem škornje,weather_query,9
+6142,kakšna je dolgoročna napoved,weather_query,9
+6143,kakšno bo vreme čez dva tedna,weather_query,9
+6152,prosim najdi današnjo napoved,weather_query,9
+6153,povej mi kakšno je vreme sedaj,weather_query,9
+6165,bi moral danes nositi zaščitno kremo pred soncem,weather_query,9
+6171,bom potreboval jakno,weather_query,9
+6173,je danes dober dan za na plažo,weather_query,9
+6179,ali potrebujem snežne škornje,weather_query,9
+6280,kakšna je bila temperatura ko sem bil v parku,weather_query,9
+6315,olly kakšno je vreme,weather_query,9
+6316,kakšno je vreme,weather_query,9
+6362,kateri film naj si ogledam,recommendation_movies,7
+6440,kateri film je trenutno dober za pogledati,recommendation_movies,7
+6453,najcenejša vozovnica do kopra iz postojne,transport_ticket,8
+6459,kakšno je danes zunaj vreme ali je oblačno,weather_query,9
+6474,kakšno je vreme,weather_query,9
+6512,alarmi,alarm_query,0
+6574,gobalno segrevanje,weather_query,9
+6606,najboljših deset filmov,recommendation_movies,7
+6635,kakšno je vreme,weather_query,9
+6702,današnje vreme,weather_query,9
+6714,oli odpovej poslovni sestanek v sredo,calendar_remove,2
+6715,izbriši dogodek robertove poroke za drugo leto,calendar_remove,2
+6716,odstrani stand-up v petek ob desetih dopoldne,calendar_remove,2
+6717,olly odstrani stand-up komedijo v petek ob desetih dopoldne,calendar_remove,2
+6727,odstrani klepet z alenom,calendar_remove,2
+6728,odstrani zajtrk v slovenski hiši,calendar_remove,2
+6733,olly rezerviraj mi taksi do trzina čez pol ure,calendar_remove,2
+6735,olly prekliči vse dogodke v naslednjih dveh dneh,calendar_remove,2
+6736,odpovej vse dogodke v naslednjih dveh dneh,calendar_remove,2
+6753,prosim odstrani vse moje dogodke za danes,calendar_remove,2
+6754,odstrani dogodke tega tedna iz koledarja,calendar_remove,2
+6759,izbriši moj naslednji sestanek,calendar_remove,2
+6762,s koledarja odstrani junijske počitnice,calendar_remove,2
+6769,opusti moj naslednji dogodek,calendar_remove,2
+6797,s koledarja izbriši moj naslednji sestanek,calendar_remove,2
+6799,iz mojega koledarja za danes odstrani naslednji sestanek,calendar_remove,2
+6807,izbriši vse današnje dogodke,calendar_remove,2
+6829,izbriši vse sestanke za jutri,calendar_remove,2
+6830,sprosti moj urnik za naslednji teden,calendar_remove,2
+6853,pojdi na naslednji dogodek na koledarju in ga izbriši,calendar_remove,2
+6854,izbriši naslednji dogodek v koledarju,calendar_remove,2
+6872,izbriši trenutni dogodek,calendar_remove,2
+6882,odpovej sestanek naslednji četrtek ob dveh popoldne,calendar_remove,2
+6884,izbriši sestanek jutri ob desetih dopoldne,calendar_remove,2
+6899,odstrani vse dogodke iz mojega koledarja,calendar_remove,2
+6903,izbriši zobozdravniški pregled naslednji teden,calendar_remove,2
+6904,izbriši nego trate naslednji mesec,calendar_remove,2
+6916,odstrani vse dogodke iz koledarja,calendar_remove,2
+6917,odstrani dogodke,calendar_remove,2
+6953,odstrani vse iz koledarja,calendar_remove,2
+6957,počisti moj koledar,calendar_remove,2
+6969,kaj imam danes,calendar_remove,2
+6970,dogodek,calendar_remove,2
+6971,odpovej dogodek,calendar_remove,2
+6972,odstrani dogodek,calendar_remove,2
+6996,izbriši naslednji dogodek,calendar_remove,2
+6998,zbriši prihodnji dogodek,calendar_remove,2
+7018,izbriši novoletni večer iz koledarja,calendar_remove,2
+7019,prekliči dogodek valentinovo iz koledara,calendar_remove,2
+7023,odstrani dan očetov iz koledarja,calendar_remove,2
+7024,izbriši vse dogodke iz koledarja,calendar_remove,2
+7036,izprazni koledar za ta teden,calendar_remove,2
+7058,zbriši novemberski dogodek,calendar_remove,2
+7062,prosim izbriši dogodke iz mojega koledarja,calendar_remove,2
+7063,odstrani v koledarju vse moje dogodke,calendar_remove,2
+7075,na koledarju prosim zbriši naslednji dogodek,calendar_remove,2
+7076,zbriši moj naslednji koledarski dogodek,calendar_remove,2
+7077,prosim izbriši naslednji dogodek v mojem koledarju,calendar_remove,2
+7078,odstrani moj celotni koledar,calendar_remove,2
+7079,prosim odstrani vse predmete iz mojega koledarja,calendar_remove,2
+7091,odstrani dogodke s koledarja,calendar_remove,2
+7092,izbriši dogodke na koledarju,calendar_remove,2
+7093,počisti moj koledar,calendar_remove,2
+7115,z mojega koledarja za petnajsti odstrani plačilo avtomobila,calendar_remove,2
+7116,iz mojega koledarja izbriši sestanek ki ga imam dvanajstega,calendar_remove,2
+7132,želim da iz mojega koledarja izbrišeš poroko ki je desetega,calendar_remove,2
+7133,ne bom se udeležil poroke desetega zato jo odstrani iz mojega koledarja,calendar_remove,2
+7144,odstrani zabavo prvega junija iz mojega koledarja,calendar_remove,2
+7145,ne želim več iti na večerjo prvega marca tako da jo lahko odstraniš iz mojega urnika,calendar_remove,2
+7146,poišči večerjo z mamo v mojem koledarju in jo izbriši,calendar_remove,2
+7148,odstrani sestanek uprave in ga prestavi na sredo,calendar_remove,2
+7149,izbriši vse ponavljajoče se sestanke z zaposlenimi,calendar_remove,2
+7158,prosim odstrani vse vnose označene na koledarju,calendar_remove,2
+7159,prosim ponovno zaženi in odstrani vse moje vnose v koledarju,calendar_remove,2
+7173,zbriši,calendar_remove,2
+7175,odstrani,calendar_remove,2
+7177,prosim pošlji gospodu rihterju e-pošto da bi se rad sestal z njim prvega februarja dvatisoč sedemnajst ob petih popoldne v njegovi pisarni,email_sendemail,5
+7178,prosim pošlji glasovno sporočilo v g. novakovo pisarno o sestanku prvega februarja dva tisoč sedemnajst ob petih popoldne,email_sendemail,5
+7200,počisti moj koledar,calendar_remove,2
+7235,prosim odpovej moje naslednje striženje,calendar_remove,2
+7236,prosim odstrani dogodek za prvi april,calendar_remove,2
+7237,odstrani exatlon iz mojega koledara drugega aprila,calendar_remove,2
+7251,odpovej petrovo zabavo,calendar_remove,2
+7252,prestavi zabavo na četrtek,calendar_remove,2
+7283,odstrani moj sestanek ob pol dveh,calendar_remove,2
+7284,zbriši moj pregled pri zobozdravniku,calendar_remove,2
+7285,izbriši vse prihajajoče vadbe joge,calendar_remove,2
+7290,izbriši vse moje današnje sestanke,calendar_remove,2
+7296,če lahko odstrani moje načrtovane koledarske dogodke,calendar_remove,2
+7297,odpri moj koledar in ga počisti,calendar_remove,2
+7307,odstrani vse dogodke za ta mesec,calendar_remove,2
+7308,izbriši moj koledar,calendar_remove,2
+7327,izbriši vso vsebino mojega koledarja,calendar_remove,2
+7328,izbriši vse dogodke in vsebino iz mojega koledarja,calendar_remove,2
+7339,izbriši jutrišnji sestanek,calendar_remove,2
+7340,prekliči moj jutrišnji sestanek,calendar_remove,2
+7342,preveri dogodke v koledarju in odstrani naslednji dogodek,calendar_remove,2
+7343,odstrani vse na mojem koledarju,calendar_remove,2
+7344,izbriši vse koledarske dogodke,calendar_remove,2
+7354,mi lahko poveš jutrišnje vreme za primorsko,weather_query,9
+7360,izbriši naslednji poročni dogodek,calendar_remove,2
+7361,prosim izbriši naslednji rojstnodnevni dogodek,calendar_remove,2
+7362,samo izbriši naslednji dogodek,calendar_remove,2
+7363,pojdi na koledar in izbriši tretji dogodek sedemindvajsetega marca dva tisoč sedemnajst,calendar_remove,2
+7364,izbriši prvi dogodek triindvajsetega marca dvatisočsedemnajst,calendar_remove,2
+7389,prosim odstrani večerjo ta petek ob devetih zvečer,calendar_remove,2
+7390,odpovej zobozdravniški pregled za ta teden,calendar_remove,2
+7391,ne bom se več pridružil mami za kosilo jutri,calendar_remove,2
+7430,ta dogodek zbriši z mojega koledarja,calendar_remove,2
+7431,želim da odstraniš ta dogodek,calendar_remove,2
+7434,odstrani naslednji dogodek na mojem koledarju,calendar_remove,2
+7435,prosim odstrani naslednji dogodek mojega koledarja,calendar_remove,2
+7501,naslednji dogodek je odpovedan,calendar_remove,2
+7510,izbriši dogodek,calendar_remove,2
+7543,izbriši vse dogodke iz mojega koledarja naslednji teden,calendar_remove,2
+7544,izbriši vse sestanke za jutri,calendar_remove,2
+7545,izbriši celotni mesec maj,calendar_remove,2
+7611,prekliči vse moje sestanke za danes,calendar_remove,2
+7621,odstrani vse moje dogodke s koledarja,calendar_remove,2
+7622,prosim odstrani vse dogodke v mojem koledarju,calendar_remove,2
+7641,povej mi vreme za zadnjih pet dni,weather_query,9
+7642,pokaži mi vremensko napoved za naslednje tri dni,weather_query,9
+7648,odstrani dogodek iz koledarja,calendar_remove,2
+7649,odstrani vse dogodke iz mojega koledarja,calendar_remove,2
+7681,izbriši vse moje preglede pri doktor novaku ta teden,calendar_remove,2
+7696,izbriši sestanek četrtega oktobra ob dvanajstih,calendar_remove,2
+7700,očisti moj celotni koledar,calendar_remove,2
+7701,odstrani vse dogodke v mojem koledarju,calendar_remove,2
+7702,pobriši moj urnik,calendar_remove,2
+7713,izbriši vse moje dogodke za jutri,calendar_remove,2
+7714,jutri sem zaseden zato zbriši dogodke iz koledarja,calendar_remove,2
+7737,odstrani vilijevo rojstnodnevno zabavo z mojega koledarja,calendar_remove,2
+7739,ne drem več na vinkovo rojstnodnevno zabavo,calendar_remove,2
+7740,odstrani vinkovo rojstnodnevno zabavo z mojega koledarja,calendar_remove,2
+7748,izbriši vse moje dogodke na mojem koledarju,calendar_remove,2
+7759,prosim odstrani ta dogodek iz mojega koledarja,calendar_remove,2
+7760,odstrani ta dogodek iz mojega koledarja,calendar_remove,2
+7761,spremeni moj koledar za danes,calendar_remove,2
+7764,očisti moj koledar od vseh dogodkov,calendar_remove,2
+7765,ali lahko počistiš moj koledar,calendar_remove,2
+7793,pošlji e-poštno sporočilo sari glede poznega kosila danes,email_sendemail,5
+7821,odstrani vse opomnike iz koledarjev,calendar_remove,2
+7831,odstrani vse moje sestanke,calendar_remove,2
+7837,vse izbriši,calendar_remove,2
+7869,izbriši dogodek iz koledarja,calendar_remove,2
+7910,prekliči moj jutrišnji sestanek ob osmi uri,calendar_remove,2
+7911,odstrani iz mojega koledarja večerjo z miho,calendar_remove,2
+7913,odstrani ponedeljkov dogodek,calendar_remove,2
+7921,izbriši vse planirane dogodke,calendar_remove,2
+7954,lahko prosim ignoriraš zabavo na katero grem ta konec tedna na mojem koledarju,calendar_remove,2
+7961,izbirši vse moje sestanke,calendar_remove,2
+7962,formatiraj koledar,calendar_remove,2
+7982,izbriši vse dogodke za danes,calendar_remove,2
+7983,zbriši vse dogodke in opravila za danes,calendar_remove,2
+7984,za danes zbriši moj celotni koledar,calendar_remove,2
+7985,izbriši ta dogodek tretjega marca,calendar_remove,2
+7986,ali lahko izbrišeš to večerno zabavo iz dogodkov,calendar_remove,2
+7987,odstrani ta dogodek iz mojega koledarja,calendar_remove,2
+7994,s mojega koledarja odstrani vse dogodke,calendar_remove,2
+7995,izbriši iz koledarja moj trenutni dogodek,calendar_remove,2
+7996,izbriši prihajajoči dogodek na mojem koledarju,calendar_remove,2
+7998,izbriši moj naslednji dogodek na koledarju,calendar_remove,2
+8000,prosim odstrani kosilo z urnika triindvajsetega marca,calendar_remove,2
+8002,izbriši moj sestanek za jutri,calendar_remove,2
+8003,za petek odpovej moj sestanek,calendar_remove,2
+8009,spremeni moj načrt izbriši moj naslednji dogodek,calendar_remove,2
+8010,posodobi moj koledar in zbriši naslednji dogodek,calendar_remove,2
+8054,izbriši vse dogodke od sedmega marca,calendar_remove,2
+8087,lahko odstranim opomnik,calendar_remove,2
+8098,hi google prekliči vse programe za petek,calendar_remove,2
+8099,zdravo google prosim odstrani večerjo v četrtek,calendar_remove,2
+8104,prosim zbriši vse današnje sestanke,calendar_remove,2
+8105,alexa prosim zbriši vse današnje sestanke,calendar_remove,2
+8108,izbriši naslednji dogodek na koledarju,calendar_remove,2
+8109,odstrani naslednji dogodek iz mojega koledarja,calendar_remove,2
+8145,odstrani moj sestanek jutri ob enih,calendar_remove,2
+8147,odstrani koncert iz koledarja dogodkov,calendar_remove,2
+8161,odstrani plan za zabavo,calendar_remove,2
+8162,spremeni načrt sestanka,calendar_remove,2
+8179,ali lahko odstraniš vse moje sestanke s koledarja,calendar_remove,2
+8180,ali lahko izbrišeš vse dogodke v mojem koledarju,calendar_remove,2
+8181,lahko odstraniš zobozdravniški pregled iz mojega koledarja,calendar_remove,2
+8183,lahko odstraniš moj zobozdravniški pregled iz koledarja,calendar_remove,2
+8190,prosim počisti moj koledar za jutri,calendar_remove,2
+8225,izbriši dogodek v torek,calendar_remove,2
+8231,izbriši moj trenutni sestanek,calendar_remove,2
+8232,ta teden tega ne bom delal,calendar_remove,2
+8233,preskoči ta sestanek,calendar_remove,2
+8240,počisti moj koledar izbriši vse,calendar_remove,2
+8242,oliver izbriši vse iz mojega koledarja do konca leta,calendar_remove,2
+8254,izbriši moj naslednji dogodek,calendar_remove,2
+8255,prekliči prihajajoči dogodek,calendar_remove,2
+8256,odstrani vse načrtovane dogodke v mojem koledarju,calendar_remove,2
+8257,odstrani vse prihajajoče dogodke prosim,calendar_remove,2
+8275,prosim odstrani juretov rojstni dan iz mojega koledarja,calendar_remove,2
+8277,odstrani vse napovedane sestanke s kolektorjem iz koledarja,calendar_remove,2
+8281,odstrani vse dogodke iz mojega koledarja,calendar_remove,2
+8283,lahko izprazniš moj koledar,calendar_remove,2
+8285,odstrani s koledarja rojstnodnevno zabavo v maju,calendar_remove,2
+8288,odstrani opravilo načrtovano za triindvajseti marec,calendar_remove,2
+8295,izbriši vse dogodke,calendar_remove,2
+8296,počisti trenutni koledar,calendar_remove,2
+8331,odstrani moj sestanek za jutri,calendar_remove,2
+8332,odstrani mojo telovadbo za danes,calendar_remove,2
+8334,izprazni moj koledar,calendar_remove,2
+8335,na koledarju ne želim nobenih dogodkov,calendar_remove,2
+8340,odstrani moj naslednji dogodek,calendar_remove,2
+8341,izbriši moj naslednji dogodek,calendar_remove,2
+8342,najdi moj naslednji dogodek in ga izbriši prosim,calendar_remove,2
+8369,oli očisti vse moje dogodke za danes,calendar_remove,2
+8370,hej siri izbriši vse moje današnje sestanke na koledarju,calendar_remove,2
+8371,olly dvajsetega pobriši moj koledar,calendar_remove,2
+8380,živjo siri prekliči karkoli je naslednje na mojem urniku,calendar_remove,2
+8406,izbriši vse jutrišnje dogodke,calendar_remove,2
+8408,odstrani moj večerni dogodek za jutri,calendar_remove,2
+8432,odstrani moj sestanek za danes ob enih popoldne,calendar_remove,2
+8433,izbriši sestanek devetnajstega marca ob enih popoldne,calendar_remove,2
+8440,z mojega koledarja zbriši vse dogodke,calendar_remove,2
+8441,izbriši moj celoten koledar,calendar_remove,2
+8470,odstrani vse dogodke iz koledarja ta mesec,calendar_remove,2
+8471,odstrani vse dogodke v zadnjem mesecu s koledarja,calendar_remove,2
+8472,odstrani vse dogodke iz koledarja,calendar_remove,2
+8476,prosim odstrani ta dogodek,calendar_remove,2
+8477,lahko izbrišeš ta dogodek,calendar_remove,2
+8526,odstrani probni sestanek z mojega koledarja,calendar_remove,2
+8527,odpovej sestanek ob treh,calendar_remove,2
+8529,povej mi vreme za maribor ob treh popoldne,weather_query,9
+8544,počisti vse moje dogodke v koledarju,calendar_remove,2
+8545,izbriši moj koledar,calendar_remove,2
+8546,počisti moj koledar,calendar_remove,2
+8547,v koledarju odstrani prihajajoči dogodek,calendar_remove,2
+8554,izbriši božično zabavo v cerkvi za naslednjo sredo,calendar_remove,2
+8555,odstrani zbiranje sredstev za otroke aprila,calendar_remove,2
+8556,izbriši službeno kosilo ta petek,calendar_remove,2
+8563,izbriši moj sestanek za jutri ob treh popoldne,calendar_remove,2
+8577,odstrani vse iz koledara,calendar_remove,2
+8613,izbriši moj zadnji dogodek,calendar_remove,2
+8632,ali lahko to odstraniš v mojem koledarju,calendar_remove,2
+8636,lahko izbrišeš torkov zdravniški pregled,calendar_remove,2
+8637,ali lahko prekličeš naslednji dogodek na mojem koledarju,calendar_remove,2
+8638,ne potrebujem več zdravnika lahko izbrišeš dogodek,calendar_remove,2
+8657,prosim izbriši vse iz mojega koledarja,calendar_remove,2
+8658,prosim odstrani vse iz mojega koledarja,calendar_remove,2
+8659,prosim popolnoma počisti moj koledar,calendar_remove,2
+8665,odstrani vse iz mojega koledarja,calendar_remove,2
+8682,izbriši dogodke,calendar_remove,2
+8683,izbriši koledar dogodkov,calendar_remove,2
+8713,odpovej kosilo v restavraciji za petindvajsetega marca,calendar_remove,2
+8726,izbriše vse dogodke,calendar_remove,2
+8727,izbriši vse dogodke,calendar_remove,2
+8728,izbriši vse dogodke,calendar_remove,2
+8733,prosim prestavi vse sestanke v koš,calendar_remove,2
+8737,izprazni moj urnik za danes,calendar_remove,2
+8738,dogodek odstrani s koledarja,calendar_remove,2
+8739,zbriši dogodke,calendar_remove,2
+8743,izbriši naslednji dogodek v mojem koledarju da ga več ne vidim,calendar_remove,2
+8744,lahko izbrišeš naslednji dogodek v koledarju na kateri sem povabljena,calendar_remove,2
+8745,prosim izbriši naslednji dogodek iz koledarja ki sem ga ustvaril,calendar_remove,2
+8770,odstrani dogodek iz koledarja,calendar_remove,2
+8772,odstrani izlet predviden za četrti julij,calendar_remove,2
+8813,prosim izbriši moj koledar,calendar_remove,2
+8814,pojdi na dogodek in ga izbriši,calendar_remove,2
+8815,pojdi na dogodek meseca in ga zbriši,calendar_remove,2
+8816,pojdi na leto dogodka in izbriši,calendar_remove,2
+8830,zbriši vse podatke s koledarja,calendar_remove,2
+8831,odstrani vse podatke iz koledarja,calendar_remove,2
+8832,formatiraj podatke iz koledarja,calendar_remove,2
+8833,počisti moj urnik za preostanek dneva,calendar_remove,2
+8835,izbriši vse na mojem koledarju za naslednja dva tedna,calendar_remove,2
+8844,iz mojega koledarja izbriši vse informacije,calendar_remove,2
+8845,izprazni moj koledar,calendar_remove,2
+8851,prekliči naslednji dogodek,calendar_remove,2
+8852,odstrani prihajajoče opravilo,calendar_remove,2
+8854,odstrani dogodke na koledarju,calendar_remove,2
+8855,prosim izbriši vse dogodke na kolendarju,calendar_remove,2
+8862,prosim odstrani vse današnje sestanke po sedmi uri zvečer,calendar_remove,2
+8871,iz urnika odstrani sestanek ki ga imam štiriindvajsetega marca,calendar_remove,2
+8872,zbriši kosilo z mihom,calendar_remove,2
+8889,zbriši to,calendar_remove,2
+8897,odstrani vse moje sestanke za danes,calendar_remove,2
+8908,odlično,calendar_remove,2
+8926,izbriši vsaki dogodek iz mojega koledarja,calendar_remove,2
+8927,izbriši vse dogodke iz mojega koledarja,calendar_remove,2
+8942,izbriši vse za ta mesec,calendar_remove,2
+8943,zelim izbrisati vse moje dogodke,calendar_remove,2
+8950,poišči opomnik in ga zbriši,calendar_remove,2
+8969,odpovej prihajajoči dogodek iz prejšnje službe,calendar_remove,2
+8970,odstrani koncertni urnik,calendar_remove,2
+8971,za teden dni od danes naprej odpovej vse obveznosti,calendar_remove,2
+8979,odstrani emin rojstni dan iz dogodkov,calendar_remove,2
+8980,odpovej sestanek za tretji april,calendar_remove,2
+8981,odpovej mojo rojstnodnevno zabavo,calendar_remove,2
+8982,izbriši moj sestanek s timijem,calendar_remove,2
+8986,za julij izbriši moje počitnice,calendar_remove,2
+9016,zbriši vse dogodke iz koledarja,calendar_remove,2
+9017,koledar izbriši vse,calendar_remove,2
+9031,odstrani moj službeni sestanek naslednji teden,calendar_remove,2
+9036,prekliči vse dogodke za danes in me označi za zasedenega,calendar_remove,2
+9037,označi vse preostale dogodke danes kot izbrisane,calendar_remove,2
+9038,odstrani sestanek v celju,calendar_remove,2
+9039,zbriši poroko tretjega julija,calendar_remove,2
+9041,izbriši rojstnodnevno zabavo,calendar_remove,2
+9046,za dvajseti teden izbriši vse inštrukcije,calendar_remove,2
+9047,sprosti moj dan devetindvajsetega,calendar_remove,2
+9048,za ta teden odpovej zdravniške preglede,calendar_remove,2
+9073,odstrani ta dogodek iz koledarja,calendar_remove,2
+9080,odpovej vse moje sestanke danes,calendar_remove,2
+9083,izbriši vse podrobnosti v dogodku,calendar_remove,2
+9089,zbriši moj urnik za ta mesec,calendar_remove,2
+9090,izbriši vse dogodke v koledarju,calendar_remove,2
+9091,olly izbriši vse dogodke na koledarju,calendar_remove,2
+9092,ponastavi vse dogodke v koledarju,calendar_remove,2
+9093,očisti vse dogodke iz koledarja za marec,calendar_remove,2
+9094,izbriši načrtovan sestanek z janezom enaintridesetega marca,calendar_remove,2
+9099,odstrani zdravniški pregled ki sem ga dodala koledarju za dvanajstega februarja ob devetih dopoldne,calendar_remove,2
+9100,izbriši zdravniški pregled dvanajstega februarja,calendar_remove,2
+9101,prosim iz mojega koledarja odstrani pregled pri zdravniku dvanajstega februarja ob devetih zjutraj,calendar_remove,2
+9105,prosim odstrani vse dogodke iz mojega koledarja,calendar_remove,2
+9106,prosim ponastavi moj koledar na prvi dan,calendar_remove,2
+9128,odstrani naslednji dogodek iz koledarja,calendar_remove,2
+9129,izbriši naslednji dogodek v koledarju,calendar_remove,2
+9147,želim odstraniti poročno prireditev v soboto,calendar_remove,2
+9176,odstrani dogodek zabava iz koledarja,calendar_remove,2
+9177,odstranite dogodek izlet,calendar_remove,2
+9178,odstrani vse dogodke šestindvajsetega decembra,calendar_remove,2
+9181,izbriši moj rojstnodnevni opomnik za naslednji teden,calendar_remove,2
+9195,odstrani ta dogodek iz mojega koledarja obvestilo,calendar_remove,2
+9196,prosim izbriši ta dogodek na koledarju,calendar_remove,2
+9665,prevrti zvočno knjigo za trideset sekund,play_audiobook,6
+9666,predvajaj zvočno knjigo,play_audiobook,6
+9667,prosim nadaljuj predvajanje vojna in mir leva tolstoja,play_audiobook,6
+9668,želim poslušati avdioknjigo tisoč devetsto štiriinosemdeset kjer sem nehal,play_audiobook,6
+9670,znova zaženi slovenija ima talent,play_audiobook,6
+9671,začni predvajati moje življenje kjer sem nazadnje ostal,play_audiobook,6
+9672,nadaljuj s predvajanjem ameriški bogovi,play_audiobook,6
+9675,ali lahko predvajaš mojo najljubšo zvočno knjigo king kong,play_audiobook,6
+9679,nadaljuj predvajanje zvočne knjige ki sem jo nazadnje poslušal,play_audiobook,6
+9681,predvajaj mi zvočno knjigo heri poter od dela kjer sem nazadnje ostal,play_audiobook,6
+9682,predvajaj mi martina krpana od tam kjer sem nazadnje nehal poslušati oli,play_audiobook,6
+9683,predvajaj knjigo,play_audiobook,6
+9684,nadaljuj s prebiranjem avdio knjige,play_audiobook,6
+9685,nadaljuj branje,play_audiobook,6
+9686,nadaljuj s predvajanjem umetnost vojne,play_audiobook,6
+9687,predvajaj sedem navad zelo uspešnih ljudi,play_audiobook,6
+9690,še enkrat začni predvajati,play_audiobook,6
+9693,prekini pavzo na knjigi zgodovina rima,play_audiobook,6
+9695,predvajaj to noč sem jo videl draga jančarja,play_audiobook,6
+9696,nadaljuj predvajanje zanovih jugovzhodnih pripovedi,play_audiobook,6
+9697,nadaljuj branje moby dicka,play_audiobook,6
+9698,nadaljuj predvajanje na moji najnovejši izbiri zvočnih knjig,play_audiobook,6
+9699,začni predvajati zvočno knjigo zgodba o dveh mestih od kjer sem prenehal,play_audiobook,6
+9701,rad bi slišal tisto knjigo napisano od matere tistega strelca v kolumbini,play_audiobook,6
+9702,želim poslušati knjigo draga jančarja,play_audiobook,6
+9703,ali mi lahko predvajaš mojo zdanjo zvočno knjigo,play_audiobook,6
+9704,želim nadaljevati kjer sem ostal v svoji audio knjigi,play_audiobook,6
+9705,zvočno knjigo začni od zadnje lokacije,play_audiobook,6
+9710,lahko ustaviš in zavrtiš nazaj audio nato pa ponovno predvajaš,play_audiobook,6
+9711,želim da previješ zvočni posnetek naprej in potem nadaljuješ,play_audiobook,6
+9713,predvajaj zvočno knjigo slavoja žižka,play_audiobook,6
+9714,predvajaj rock,play_audiobook,6
+9717,predvajaj živalsko farmo,play_audiobook,6
+9719,pojdi nazaj na kmetijo z živalmi,play_audiobook,6
+9721,nadaljuj peto knjigo harija poterja,play_audiobook,6
+9722,nadaljuj vojna in mir prvi del,play_audiobook,6
+9723,predvajaj znova zvočno knjigo,play_audiobook,6
+9724,nadaljuj predvajalnik zvočne knjige,play_audiobook,6
+9727,znova zaženi zvočno knjigo,play_audiobook,6
+9731,predvajaj da vincijevo šifro,play_audiobook,6
+9735,nadaljuj nedavno zvočno knjigo,play_audiobook,6
+9740,nadaljuj zvočno knjigo,play_audiobook,6
+9741,nadaljuj s predvajanjem zvočne knjige,play_audiobook,6
+9742,želim poslušati več zvočnih knjig,play_audiobook,6
+9744,nadaljuj s predvajanjem avdia,play_audiobook,6
+9745,začni avdio,play_audiobook,6
+9747,nadaljuj prevzetnost in pristranost,play_audiobook,6
+9748,nadaljuj z jankom in metko,play_audiobook,6
+9749,z uporabo daljinca,play_audiobook,6
+9750,uporabi gumb za predvajanje in pavzo,play_audiobook,6
+9751,uporaba časovnih nastavitev,play_audiobook,6
+9752,nadaljuj z butalci,play_audiobook,6
+9753,olly lahko predvajaš lov na rdeči oktober,play_audiobook,6
+9755,poslušajmo janko in metka,play_audiobook,6
+9757,želim nadaljevati s svojo zvočno knjigo,play_audiobook,6
+9758,rad bi začel to novo zvočno knjigo,play_audiobook,6
+9759,začasno ustavi nadaljevanje,play_audiobook,6
+9762,predvajaj martin krpan od frana levstika,play_audiobook,6
+9763,predvajaj scarletino pismo,play_audiobook,6
+9764,predvajaj izgnana,play_audiobook,6
+9766,predvajaj zvočno knjigo deček brin na domačem,play_audiobook,6
+9769,nadaljuj z zgodbo,play_audiobook,6
+9770,predvajaj atila v emoni čez trideset minut,play_audiobook,6
+9773,nadaljuj z zvočno knjigo prosim,play_audiobook,6
+9774,predvajaj zvočno knjigo od tam kjer sva končala,play_audiobook,6
+9776,prični predvajati mojo zvočno knjigo od tam kjer sem jo nehal poslušati,play_audiobook,6
+9777,nadaljuj v imenu rože,play_audiobook,6
+9779,predvajaj bobri,play_audiobook,6
+9780,ponovi dva brata,play_audiobook,6
+9781,predvajaj upanje v težkih časih,play_audiobook,6
+9782,predvajaj jo čez pet minut,play_audiobook,6
+9784,potrebujem premor začni po petih minutah,play_audiobook,6
+9785,odpri knjigo,play_audiobook,6
+9786,predvajaj mojo knjigo,play_audiobook,6
+9788,predvajaj zadnjo predvajano zvočno knjigo,play_audiobook,6
+9789,nadaljuj zadnjo predvajano zvočno knjigo,play_audiobook,6
+9790,prični s predvajanjem zvočne knjige basni in pravljice,play_audiobook,6
+9791,predvajaj dan ljubezni iz zvočne knjige,play_audiobook,6
+9796,ponovno zaženi alamut,play_audiobook,6
+9797,končno želim prebrati kurjega pastirja,play_audiobook,6
+9799,odpri ime albuma,play_audiobook,6
+9800,odpri ime pesmi,play_audiobook,6
+9801,odpri besedilo ime,play_audiobook,6
+9802,nadaljuj zvočno knjigo jara gospoda,play_audiobook,6
+9803,začnite zvočno knjigo jara gospoda,play_audiobook,6
+9804,odpri dva nebotičnika in ju predvajaj,play_audiobook,6
+9805,predvajaj mi pesem jana plestenjaka iz zvočne knjige,play_audiobook,6
+9806,predvajaj mi alyino pesem iz zvočne knjige,play_audiobook,6
+9807,predvajaj mi siddartha iz zvočne knjige,play_audiobook,6
+9813,predvajaj avdio knjigo labod od prve,play_audiobook,6
+9814,odpri knjige in predvajaj skušnjave poglavje devet,play_audiobook,6
+9818,povej mi obnovo najnovejše avdio knjige,play_audiobook,6
+9819,najdi mi najbolje prodajano zvočno knjigo tega meseca,play_audiobook,6
+9820,predvajaj obračun na audible,play_audiobook,6
+9821,nadaljuj bobri na audible,play_audiobook,6
+9823,predvajaj viharni vrh od tam kjer sem prenehal,play_audiobook,6
+9824,nadaljuj viharni vrh od tam kjer sem končal,play_audiobook,6
+9825,nadaljuj s pesmijo iz zvočne knjige michaela jacksona,play_audiobook,6
+9826,ponovno predvajaj pesem z avdio knjige madonne,play_audiobook,6
+9828,nadaljuj predvajanje,play_audiobook,6
+9829,zvok,play_audiobook,6
+9830,prosim nadaljuj z branjem igre lakote,play_audiobook,6
+9832,nadaljuj predvajanje to so gadi kjer sem ostal,play_audiobook,6
+9833,nadaljuj pesem iz zvočne knjige od helene blagne,play_audiobook,6
+9835,glasba ena,play_audiobook,6
+9836,glasba dva,play_audiobook,6
+9837,pesem tri,play_audiobook,6
+9842,ali lahko predvajaš datoteko,play_audiobook,6
+9843,prosim nadaljuj trenutno pesem iz mama mia,play_audiobook,6
+9845,nadaljuj mojo trenutno zvočno knjigo,play_audiobook,6
+9846,nadaljuj od zadnje zaustavljene točke moje zvočne knjige,play_audiobook,6
+9847,predvajaj album avdio knjiga,play_audiobook,6
+9848,nadaljuj zvočno knjigo pesem za prijatelje,play_audiobook,6
+9850,alexa nadaljuj s predvajanjem kačja dolina od mesta kjer sem zadnjič končal,play_audiobook,6
+9852,prični od moje zadnje seje knjige lestev do neba,play_audiobook,6
+9854,nadaljuj s ponovnim predvajanjem zvočnega posnetka lom glasu,play_audiobook,6
+9858,moja izbira za predvajanje stvari iz zadnjega,play_audiobook,6
+9859,odpri audio in nadaljuj s predvajanjem knjige ki sem jo poslušal,play_audiobook,6
+9860,prosim odpri aplikacijo audible in s predvajanjem nadaljuj,play_audiobook,6
+9861,predvajaj od mesta kjer sem ostal v knjigi audible,play_audiobook,6
+9862,spet začni predvajati mojo knjigo biblijske študije,play_audiobook,6
+9864,nadaljuj s knjigo smrkci,play_audiobook,6
+9865,predvajaj mi to zvočno knjigo,play_audiobook,6
+9866,predvajaj program kjer sem končal včeraj,play_audiobook,6
+9867,preberi mi zvočne knjige ki sem jih že poslušal,play_audiobook,6
+9868,predvajaj knjigo o džungli,play_audiobook,6
+9869,predvajaj dune od tam kjer sem ostal,play_audiobook,6
+9870,rad bi poslušal otok zakladov od roberta louisa stevensona,play_audiobook,6
+9873,preberi mi še nekaj stvora,play_audiobook,6
+9877,rad bi poslušal svojo zvočno knjigo,play_audiobook,6
+9880,knjigo prosim,play_audiobook,6
+9882,ponovno zaženi knjigo janeza kranjca,play_audiobook,6
+9883,vrni se na radio ga ga,play_audiobook,6
+9884,nadaljuj mind reading book,play_audiobook,6
+9886,ponovno zaženi zvočno knjigo bajonetni napad,play_audiobook,6
+9887,želim predvajati zvočno knjigo muca copatarica,play_audiobook,6
+9888,začni predvajati butalci od tam kjer sem končal,play_audiobook,6
+9890,začni znova bajonetni napad,play_audiobook,6
+9891,predvajaj poletje v gostilni,play_audiobook,6
+9893,odpri dva nebotičnika,play_audiobook,6
+9894,ponovno predvajaj upanje v težkih časih,play_audiobook,6
+9898,beri zvočno knjigo vojna rož,play_audiobook,6
+9899,nadaljuj z igranjem trenutne avdio knjige,play_audiobook,6
+9900,nadaljuj predvajanje rdeče vrtnice kjer sva ostala,play_audiobook,6
+9901,najdi mi različico zvočne knjige leteči krožnik na našem vrtu in mi jo predvajaj,play_audiobook,6
+9905,nadaljuj s predvajanjem kjer sem ostal,play_audiobook,6
+9906,predvajaj to avdioknjigo,play_audiobook,6
+9908,nadaljuj vojno in mir,play_audiobook,6
+9910,želim začeti vojno in mir kjer sem nehal,play_audiobook,6
+9911,kako dolgo moram kuhati jajca,cooking_recipe,3
+9913,katere sestavine rabim za paradižnikovo juho,cooking_recipe,3
+9914,kako naredim skutno torto,cooking_recipe,3
+9915,povej mi kako pripraviti steak,cooking_recipe,3
+9916,kaj potrebujem za pico,cooking_recipe,3
+9917,kaj potrebujem za pico,cooking_recipe,3
+9919,kakšen je recept za omako za testenine,cooking_recipe,3
+9920,kakšen je recept za omako za testenine,cooking_recipe,3
+9922,kako zrolam suši,cooking_recipe,3
+9925,koliko časa moram vreti jajce,cooking_recipe,3
+9927,siri koliko časa se kuhajo testenine,cooking_recipe,3
+9928,kako kuhati testenine,cooking_recipe,3
+9929,siri kako skuham testenine,cooking_recipe,3
+9932,olly katere sestavine rabim za puding,cooking_recipe,3
+9933,najdi recept za romantično večerjo za dva,cooking_recipe,3
+9937,imam nekaj lososa kako ga pripravim,cooking_recipe,3
+9938,kao dolgo naj pečem hamburger z vsake strani,cooking_recipe,3
+9939,kakšna mora biti temperatura olja za cvrenje ocvrtega krompirčka,cooking_recipe,3
+9944,želim recept za tacos,cooking_recipe,3
+9945,najdi najbolj priljubljen recept za tacose,cooking_recipe,3
+9946,kateri je najboljši recept za tortilje,cooking_recipe,3
+9949,kako dolgo naj to kuham,cooking_recipe,3
+9950,poišči recept,cooking_recipe,3
+9954,kakšne temperature mora biti pečen piščanec,cooking_recipe,3
+9957,koliko časa moraš peči celega piščanca na tristopetinsedemdeset stopinj v pečici,cooking_recipe,3
+9960,kako skuham riž na pari,cooking_recipe,3
+9963,nenavedne stvari ki jih ljudje želijo vedeti,cooking_recipe,3
+9967,najboljši način za kuhanje testenin,cooking_recipe,3
+9970,lahko karkoli naredim s kvinojo da bo dobrega okusa,cooking_recipe,3
+9972,kako najlažje nabrusiti mesarski nož,cooking_recipe,3
+9974,kateri je dober veganski jajčni nadomestek,cooking_recipe,3
+9975,kaj je dober veganski nadomestek za jajce,cooking_recipe,3
+9981,skuhaj mi nekaj testenin s sirom in medom,cooking_recipe,3
+9983,siri kako začnem pripravljati ribji brodet,cooking_recipe,3
+9984,daj mi recept za zrezek,cooking_recipe,3
+9985,lahko naredim zrezek s piščancem,cooking_recipe,3
+9987,zamrzovanje,cooking_recipe,3
+9988,kuhanje na pari,cooking_recipe,3
+9989,kako naj se naučim kuhati,cooking_recipe,3
+9990,kako naj se naučim kuhanja,cooking_recipe,3
+9991,pokaži mi vadnice o kuhanju,cooking_recipe,3
+9992,povej mi recept za kitajski riž,cooking_recipe,3
+9995,kako dolgo traja preden voda zavre,cooking_recipe,3
+9997,kaj moramo uničiti v smetani da dobimo maslo,cooking_recipe,3
+10000,kako se pošira jajce,cooking_recipe,3
+10001,kako ustvariti pinjenec z mleka,cooking_recipe,3
+10002,pokaži kako naj naredim nizkokaloričen zajtrk,cooking_recipe,3
+10003,hočem skuhati testenine po ameriško pokaži mi kako,cooking_recipe,3
+10005,olly kako skuhati riž,cooking_recipe,3
+10006,kako kuhati riž,cooking_recipe,3
+10007,pokaži postopek priprave sladoleda,cooking_recipe,3
+10008,siri povej kako skuhati zelenjavo,cooking_recipe,3
+10009,recept za obrok,cooking_recipe,3
+10010,kako naj skuham obrok,cooking_recipe,3
+10011,izberi vrsto obroka zajtrk kosilo ali večerja,cooking_recipe,3
+10012,poišči svojo najljubšo jed,cooking_recipe,3
+10013,izberi recept,cooking_recipe,3
+10014,želim postopek za božično pečenko v petih povedih,cooking_recipe,3
+10015,v petih stavkih povej način priprave božične pečenke,cooking_recipe,3
+10018,kako spečeš jagenjčka,cooking_recipe,3
+10021,pokaži mi sestavine,cooking_recipe,3
+10024,najdi recept za goveji stroganoff,cooking_recipe,3
+10025,povej mi kako se naredi sirov burek,cooking_recipe,3
+10026,na googlu poišči način za pripravo jedi,cooking_recipe,3
+10028,najdi recept z mleto govedino in bučkami,cooking_recipe,3
+10029,pri kateri temperaturi se peče krompir,cooking_recipe,3
+10030,potrebujem recept za piščanca iz leta tisoč devetsto sedemdeset,cooking_recipe,3
+10032,kako speči pico,cooking_recipe,3
+10033,na kratko pojasni cvrtje rib,cooking_recipe,3
+10034,kako pripravim burger,cooking_recipe,3
+10035,povej mi recept za rižev narastek,cooking_recipe,3
+10036,kako skuhati rižev narastek,cooking_recipe,3
+10040,kakšen je recept za piškote,cooking_recipe,3
+10042,kje lahko najdem recept za mavrične piškote,cooking_recipe,3
+10043,koliko skodelic sladkorja gre v večplastno torto,cooking_recipe,3
+10044,kako naredim mesni burek,cooking_recipe,3
+10046,kako spečem srednje pečen zrezek,cooking_recipe,3
+10047,kako naj skuham to jed,cooking_recipe,3
+10051,poišči recept za špagete,cooking_recipe,3
+10052,najdi recept za korenčkovo juho,cooking_recipe,3
+10054,kateri so najboljši recepti za pesto,cooking_recipe,3
+10056,kako skuhati testenine,cooking_recipe,3
+10057,kaj potrebujem za svinjsko pečenko,cooking_recipe,3
+10059,kaj je zamenjava za margarino,cooking_recipe,3
+10060,kako dolgo moram kuhati goveje prsi za medium,cooking_recipe,3
+10062,katera hrana je dobra,cooking_recipe,3
+10063,kaj je kari,cooking_recipe,3
+10064,koliko zelenjave bi moral pojesti na dan,cooking_recipe,3
+10065,katere začimbe so v indijski hrani,cooking_recipe,3
+10066,povej mi recept za krompirjev pire,cooking_recipe,3
+10067,kako naredim krompirjev pire,cooking_recipe,3
+10068,kako dolgo se pripravlja krompirjev pire,cooking_recipe,3
+10069,koliko čajnih žličk gre v skodelico,cooking_recipe,3
+10071,kako dolgo pečem celega piščanca na tristopetdeset,cooking_recipe,3
+10073,najdi sestavine za piščančji paprikaš,cooking_recipe,3
+10074,kako dolgo se peče jajce na oko,cooking_recipe,3
+10075,kdaj je sezona špargljev,cooking_recipe,3
+10079,kakšen je enostaven recept za kuhanje hrane,cooking_recipe,3
+10082,kako narediš vegetarijansko lazanjo,cooking_recipe,3
+10083,najdi recept za čokoladno torto,cooking_recipe,3
+10084,kaj lahko uporabim kot nadomestek za moko,cooking_recipe,3
+10085,poglej različne recepte,cooking_recipe,3
+10087,kako pripraviti mesne kroglice,cooking_recipe,3
+10088,daj mi recept za mesne kroglice,cooking_recipe,3
+10089,kateri je najboljši recept za mesne kroglice,cooking_recipe,3
+10091,kako pripraviti mesno štruco,cooking_recipe,3
+10094,kako skuhati rake,cooking_recipe,3
+10095,zdrava hrana,cooking_recipe,3
+10096,pripravi mi hamburger,cooking_recipe,3
+10098,ali lahko pripraviš sendvič s sirom,cooking_recipe,3
+10101,kako narediš zrezek,cooking_recipe,3
+10102,pokaži mi kako speči lazanjo,cooking_recipe,3
+10103,pokaži mi posnetek kako skuhati špagete,cooking_recipe,3
+10106,pokaži mi recept za piščanec tandoori,cooking_recipe,3
+10108,kako je najbolje kuhati jajca,cooking_recipe,3
+10109,rabim pomoč pri peki palačink,cooking_recipe,3
+10111,olly kako pripraviti mesno štruco,cooking_recipe,3
+10112,kako narediš dober burger,cooking_recipe,3
+10113,kako pripraviti dober burger olly,cooking_recipe,3
+10114,kaj potrebujem jaz za dober burger,cooking_recipe,3
+10115,kako se speče piščanca na žaru,cooking_recipe,3
+10116,siri kako speči piščanca na žaru,cooking_recipe,3
+10117,koliko časa traja da se naredi mesno štruco,cooking_recipe,3
+10118,pri kateri temperaturi se kuha svinjina,cooking_recipe,3
+10120,kako skuhati špagete,cooking_recipe,3
+10121,kako narediti pečen riž,cooking_recipe,3
+10122,kateri je dober recept za tortilje,cooking_recipe,3
+10123,kateri so najboljši pekoči feferoni,cooking_recipe,3
+10124,kako jaz naredim piškote z arašidovim maslom,cooking_recipe,3
+10126,koliko jajc moram dati v tortno mešanico,cooking_recipe,3
+10127,pokaži mi recept za piškote,cooking_recipe,3
+10128,hočem recept za prebranec,cooking_recipe,3
+10130,na kateri temperaturi moram peči piškote,cooking_recipe,3
+10131,koliko dolgo naj kuham piščanca,cooking_recipe,3
+10133,potrebujem pomoč pri pripravi pečenega piščanca v pečici,cooking_recipe,3
+10134,poišči recept za riž po tajsko,cooking_recipe,3
+10136,pokaži mi kuharske spletne strani,cooking_recipe,3
+10139,kako narediti piškote,cooking_recipe,3
+10140,prenesi aplikacijo za kuhanje,cooking_recipe,3
+10141,kaj potrebuješ za piškote,cooking_recipe,3
+10142,najdi pravo temperaturo za cvrenje celega purana,cooking_recipe,3
+10144,kako dolgo se hladi ledena pita,cooking_recipe,3
+10145,poišči pravo količino cimeta za jabolčni zavitek,cooking_recipe,3
+10147,pokaži recepte za sirove omlete,cooking_recipe,3
+10148,poišči najbolje ocenjeni recept na okusnoje za omleto s štirimi siri,cooking_recipe,3
+10149,najdi najbolje ocenjen recept od okusno je za omleta s štirimi siri,cooking_recipe,3
+10151,poišči recept za torto,cooking_recipe,3
+10153,najdi recept za piščanca alfredo,cooking_recipe,3
+10155,kako skuham špagete s piščancem,cooking_recipe,3
+10158,mi lahko poveš kako speči čokoladne piškote,cooking_recipe,3
+10159,kako narediš jajca na oko,cooking_recipe,3
+10160,kaj se poda k rižoti,cooking_recipe,3
+10161,s čim gre riževo vino,cooking_recipe,3
+10163,kako pripraviti puranje mesne kroglice,cooking_recipe,3
+10165,kako dolgo kuham trdo kuhano jajce,cooking_recipe,3
+10167,najdi recept za jabolčno pito,cooking_recipe,3
+10168,kako naj pripravim to jed,cooking_recipe,3
+10173,kaj je dober način za pripravo zrezka,cooking_recipe,3
+10174,najdi dober recept za zrezek,cooking_recipe,3
+10178,kako pravilno olupiti krompir,cooking_recipe,3
+10179,kako speči dobro pečen zrezek na žaru,cooking_recipe,3
+10180,kako naredim trdo kuhano jajce,cooking_recipe,3
+10181,katere so sestavine za makaronovo meso,cooking_recipe,3
+10183,kaj so žlikrofi,cooking_recipe,3
+10184,koliko sladkorja gre v sladek čaj,cooking_recipe,3
+10187,kaj je dober nadomestek za maslo,cooking_recipe,3
+10188,kako dušim svinjska pleča,cooking_recipe,3
+10189,pokaži recept za piščančji paprikaš,cooking_recipe,3
+10190,najdi recept za piščančji paprikaš,cooking_recipe,3
+10191,kako naredim piščančjo obaro,cooking_recipe,3
+10192,recept za špagete,cooking_recipe,3
+10193,kako skuhati rakovo meso,cooking_recipe,3
+10198,najdi najboljši recept za špagete,cooking_recipe,3
+10199,kako lahko naredimo golaž,cooking_recipe,3
+10200,katere sestavine potrebujem za pasulj,cooking_recipe,3
+10201,brezmesni obrok po korakih,cooking_recipe,3
+10202,povej mi kako narediti tortilje,cooking_recipe,3
+10203,kako naj pripravim lazanjo po korakih,cooking_recipe,3
+10204,razloži kako popečeš zrezek,cooking_recipe,3
+10205,pokaži recept za riž,cooking_recipe,3
+10207,prosim razloži rižev recept,cooking_recipe,3
+10208,vonj,cooking_recipe,3
+10209,prijetno,cooking_recipe,3
+10211,kaj je recept,cooking_recipe,3
+10212,dobra hrana,cooking_recipe,3
+10215,pokaži rezultate za kuhanja lazanje s spleta,cooking_recipe,3
+10219,kaj potrebujem za pohane šnite,cooking_recipe,3
+10221,ustanovitev podjetja za predelavo hrane na domu ima prednosti in slabosti,cooking_recipe,3
+10222,dokument vsebuje dejavnike kako vzpostaviti podjetje za pripravo hrane,cooking_recipe,3
+10223,bilo bi okusno,cooking_recipe,3
+10225,morale bi biti začimbe,cooking_recipe,3
+10227,kako pripraviti piščanca,cooking_recipe,3
+10228,kako pripravim hrano za kuhanje,cooking_recipe,3
+10230,koliko časa se bo kuhal moj obrok,cooking_recipe,3
+10231,za katere kuhinje je značilna močno začinjena in pikantna hrana,cooking_recipe,3
+10232,kako pripraviti lososa ali vahnjo,cooking_recipe,3
+10233,ali so ribe in krompirček res britanska jed,cooking_recipe,3
+10234,zberi vse potrebne sestavine za kuhanje z natančnimi meritvami in potrebno opremo,cooking_recipe,3
+10235,prižgi plinski štedilnik nastavi plamen daj sestavine v ekonom lonec in segrevaj dokler se sestavine ne skuhajo,cooking_recipe,3
+10236,po pripravi sestavin dodaj malo masale in ponovno skuhaj v ponvi ter postrezi,cooking_recipe,3
+10239,daj mi navodila kako skuhati piščanca,cooking_recipe,3
+10240,kateri je najokusnejši del govedine,cooking_recipe,3
+10241,siri kateri je najbolj okusen kos govedine,cooking_recipe,3
+10243,poišči recept in vodnik za to jed,cooking_recipe,3
+10244,prosim poglej najboljše recepte,cooking_recipe,3
+10578,očisti moje dogodke poišči podatke,calendar_remove,2
+11590,priporoči mi kakšen nov film ki so ga lansirali prejšni petek,recommendation_movies,7
+11591,priporoči mi film z domenom valičem,recommendation_movies,7
+11609,kateri je zadnji akcijski film ki se predvaja v kinih,recommendation_movies,7
+11635,kdaj bo jutri film,recommendation_movies,7
+11637,priporoči mi film z najboljšo i.m.b.d.oceno ki se vrti v bližnjih kinotekah,recommendation_movies,7
+11657,kdaj je na sporedu izbrisana,recommendation_movies,7
+11670,kateri film se predvaja blizu mene,recommendation_movies,7
+11671,povej mi kateri filmi se nocoj vrtijo na obali,recommendation_movies,7
+11672,urnik filmov za nocoj,recommendation_movies,7
+11694,kakšni dobri filmi,recommendation_movies,7
+11696,kateri filmi se predvajajo v lokalnem kinu,recommendation_movies,7
+11702,pokaži mi najbližji kino,recommendation_movies,7
+11703,prikaži mi najboljše v klasičnem gledališču,recommendation_movies,7
+11722,povej mi za kakšno romantično komedijo ki se predvaja po ljubljanskih kinematografih,recommendation_movies,7
+11723,obvesti me o najbolj priljubljenih romantičnih komedijah ki se trenutno vrtijo v ljubljanskih kinotekah,recommendation_movies,7
+11727,prikaži urnik najbližjega gledališča,recommendation_movies,7
+11728,katera je največja uspešnica ta teden,recommendation_movies,7
+11734,oli kakšen je nov film vsi proti vsem,recommendation_movies,7
+11735,oli ali je petelinji zajtrk za kaj,recommendation_movies,7
+11736,ali je zgodovina ljubezni dober film,recommendation_movies,7
+11738,prikaži časovne razporede,recommendation_movies,7
+11739,karte,recommendation_movies,7
+11746,olly kateri filmi se predvajajo danes zvečer ob desetih v kinu bežigrad,recommendation_movies,7
+11747,kateri filmi so na sporedu danes zvečer ob devetih v cineplexxu maribor,recommendation_movies,7
+11765,učne igre,recommendation_movies,7
+11766,preboj,recommendation_movies,7
+11771,oli kateri filmi so trenutno na sporedu,recommendation_movies,7
+11772,kateri filmi se trenutno predvajajo,recommendation_movies,7
+11774,kaj mi predlagaš da gledam ta vikend,recommendation_movies,7
+11786,petelinji zajtrk,recommendation_movies,7
+11791,kdaj je na sporedu nov sci fi film,recommendation_movies,7
+11792,kateri film je podoben vojni zvezd,recommendation_movies,7
+11793,potrebujem dober film za ženske imaš kakšen predlog,recommendation_movies,7
+11810,kateri filmi se vrtijo v bližini,recommendation_movies,7
+11811,kaj igrajo na gaju,recommendation_movies,7
+11850,kdaj je v bližnjem gledališču na sporedu komedija češnjev vrt,recommendation_movies,7
+11855,prosim priporoči mi film,recommendation_movies,7
+11856,prosim priporoči mi film oli,recommendation_movies,7
+11870,kateri filmi se trenutno predvajajo v moji okolici,recommendation_movies,7
+11872,ali mi priporočiš kakšne filme ki se trenutno vrtijo v mojem okolišu,recommendation_movies,7
+11873,ali mi lahko priporočiš kakšne filme ki so na sporedu v mojem okolišu,recommendation_movies,7
+11900,predvajaj film ki mi bo všeč,recommendation_movies,7
+11918,kateri filmi so na sporedu ta teden,recommendation_movies,7
+11919,mi lahko poveš kateri film je najbolje ocenjen,recommendation_movies,7
+11930,kateri novi filmi so dobri,recommendation_movies,7
+11931,mi lahko priporočaš dobro dramo,recommendation_movies,7
+11955,kateri filmi se vrtijo v mojem okolišu,recommendation_movies,7
+11956,olly kateri filmi se predvajajo v bližini,recommendation_movies,7
+11957,kateri filmi se vrtijo blizu mene siri,recommendation_movies,7
+11958,pokaži mi čase filmov,recommendation_movies,7
+11982,oli kateri filmi igrajo v slovenj gradcu,recommendation_movies,7
+11983,priporoči romantično komedijo blizu mene,recommendation_movies,7
+11984,oli kaj je na sporedu v koloseju,recommendation_movies,7
+11988,kakšen dober film ki je trenutno izšel,recommendation_movies,7
+11989,olly kakšen dober film ki je trenutno izšel,recommendation_movies,7
+12053,kateri dobro ocenjeni filmi so na sporedu ta konec tedna,recommendation_movies,7
+12057,kateri film se predvaja v lokalnem kinu,recommendation_movies,7
+12058,se predvajajo kakšni dobri filmi v bližnjih kinih,recommendation_movies,7
+12069,siri kateri filmi se predvajajo v celjskem kinu,recommendation_movies,7
+12080,prosim preveri kateri filmi se vrtijo v bližnjih kinih,recommendation_movies,7
+12099,oli kaj je na sporedu v betecejevem kinu,recommendation_movies,7
+12100,kaj igra v kinodvoru,recommendation_movies,7
+12105,hitri in drzni,recommendation_movies,7
+12126,pozdravljena želim z vlakom do ljubljane v sredo,transport_ticket,8
+12129,rezerviraj mi vozovnico za vlak od maribora do celja čez dva dni,transport_ticket,8
+12130,grem z vlakom v ljubljano,transport_ticket,8
+12131,rezerviraj mi povratno vožnjo z vlakom iz ljubljane do celja,transport_ticket,8
+12138,rezerviraj mi vozovnice za vlak,transport_ticket,8
+12139,rezerviraj za mene karto za vlak,transport_ticket,8
+12140,rezerviraj karte za vlak,transport_ticket,8
+12147,olly v petek zvečer grem v ljubljano ali mi lahko prosim rezerviraš vozovnico,transport_ticket,8
+12148,v petek zvečer moram iti v bovec mi lahko prosim rezerviraš vozovnico,transport_ticket,8
+12151,rezerviraj mi vozovnico v mursko soboto z intersitijem ta vikend,transport_ticket,8
+12155,rezerviraj karto do cilja z vlakom,transport_ticket,8
+12156,kupi vozovnico za vlak do,transport_ticket,8
+12157,priskrbi mi vozovnico za vlak,transport_ticket,8
+12163,a lahko rezerviraš vozovnico za vlak za mojo mamo,transport_ticket,8
+12164,a lahko rezerviraš vozovnico za vlak za mojega očeta,transport_ticket,8
+12172,rezerviraj mi vozovnico za vlak do ljubljane danes,transport_ticket,8
+12173,za naslednji ponedeljek mi poišči vozovnico za vlak do ljubljane,transport_ticket,8
+12191,rezerviraj vozovnico za vlak ki iz kopra odpelje do celja,transport_ticket,8
+12192,rezerviraj prevoz iz novega mesta v mursko soboto z desetimi zanimivimi mesti za ogled,transport_ticket,8
+12193,rezerviraj vozovnico za vlak iz sežane v lendavo ki prečka divačo,transport_ticket,8
+12197,poišči mi vozovnico za vlak v vuzenico,transport_ticket,8
+12198,rezerviraj mi vozovnico za vlak do maribora,transport_ticket,8
+12199,poišči karto za vlak do kopra,transport_ticket,8
+12200,rezerviraj vozovnico za vlak do hrvaške za ta večer,transport_ticket,8
+12216,rezerviraj letalsko vozovnico,transport_ticket,8
+12218,potrebujem letalsko karto,transport_ticket,8
+12226,kupi vozovnico za vlak,transport_ticket,8
+12234,za naslednji vlak ki odpelje do krškega rezerviraj sedež v poslovnem razredu,transport_ticket,8
+12241,obiščite amtrak dot com za nakup vstopnic,transport_ticket,8
+12270,rezerviraj mi vozovnico za vlak na katerem koli jutrišnjem vlaku v hodoš,transport_ticket,8
+12271,mi lahko rezerviraš vozovnico za vlak do jesenic za jutri na katerem koli vlaku,transport_ticket,8
+12272,rezerviraj vozovnico za katerikoli jutrišnji vlak do ljubljane,transport_ticket,8
+12282,želim vozovnico za vlak od novega mesta do brežic,transport_ticket,8
+12287,za jutri poišči vozovnice za vlak do kopra,transport_ticket,8
+12290,registriraj dogodek ali vstopnico,transport_ticket,8
+12292,karto za ljubljano,transport_ticket,8
+12309,želim rezervirati vozovnico za vlak,transport_ticket,8
+12323,vir in cilj,transport_ticket,8
+12324,čas in datum,transport_ticket,8
+12331,olly rezerviraj mi vozovnico za vlak do ljubljane tretjega vseeno mi je ob katerem času,transport_ticket,8
+12332,za tretjega mi rezerviraj vozovnico za vlak do ljubljane ni mi mar kdaj,transport_ticket,8
+12333,rezerviraj mi vozovnico za vlak do ljubljane jutri kaj je na voljo,transport_ticket,8
+12341,rezerviraj tri povratne vozovnice za vlak za nedeljo ob sedmih zvečer povratno karto pa za naslednjo nedeljo ob osmih zjutraj,transport_ticket,8
+12351,rezerviraj vozovnico za vlak spalnik v lendavo za naslednji teden,transport_ticket,8
+12355,prosim kupi mi karto za vlak,transport_ticket,8
+12356,rabim karto za vlak,transport_ticket,8
+12357,ali mi lahko rezerviraš vozovnico za vlak,transport_ticket,8
+12379,rezerviraj karto za vlak od litije do polja,transport_ticket,8
+12389,kupi mi vozovnico za vlak,transport_ticket,8
+12390,prinesi mi karto za vlak,transport_ticket,8
+12396,rezerviraj vozovnico za vlak do celja,transport_ticket,8
+12400,rezerviraj mi enosmerno karto za vlak do novega mesta po deveti zjutraj,transport_ticket,8
+12401,rezerviraj mi vlak ki gre jutri iz postaje postojna v katerokoli mesto oddaljeno več kot dvesto milj,transport_ticket,8
+12448,rezerviraj in plačaj vozovnico za vlak do krškega v soboto,transport_ticket,8
+12459,pokaži mi vozovnice za vlak,transport_ticket,8
+12471,kupi vozovnico za vlak,transport_ticket,8
+12472,plačaj karto za vlak,transport_ticket,8
+12489,potrebujem vozovnico za vlak do ljubljane jutri,transport_ticket,8
+12490,mi lahko za petek zjutraj rezerviraš sedež na vlaku do maribora,transport_ticket,8
+12498,rezerviraj mi vozovnico za vlak v ljubljano za jutri,transport_ticket,8
+12500,mi lahko za naslednjo soboto prosim rezerviraš karto za vlak v ljubljano,transport_ticket,8
+12506,rezerviraj vozovnico za vlak v črnomelj,transport_ticket,8
+12507,želim vozovnico za vlak do kopra,transport_ticket,8
+12510,poguglaj rezerviranje vozovnice za vlak,transport_ticket,8
+12517,lahko rezerviraš vozovnico za vlak za danes,transport_ticket,8
+12522,rezerviraj mi vozovnico za vlak,transport_ticket,8
+12523,mi lahko rezerviraš karto za vlak ki je cenejša od enega evra,transport_ticket,8
+12524,rezerviraj mi najcenejšo karto za vlak do ljubljane,transport_ticket,8
+12538,olly najdi mi najcenejšo vozovnico za vlak do španije,transport_ticket,8
+12561,rezerviraj vozovnico za vlak za krško v petek štirinajstega aprila,transport_ticket,8
+12562,poišči mi vozovnico za vlak do ljubljane štirinajstega aprila,transport_ticket,8
+12563,kupi vozovnico za vlak v anhovo za štirinajsti april,transport_ticket,8
+12573,potrebujem vozovnico za vlak do rima rezerviraj vozovnico,transport_ticket,8
+12574,rezerviraj vozovnico za vlak do celja,transport_ticket,8
+12589,mi lahko rezerviraš vozovnico za vlak v metliko,transport_ticket,8
+12590,lahko preveriš vozni red za vlak do laškega,transport_ticket,8
+12592,prosim kupi mi vozovnico za vlak do maribora,transport_ticket,8
+12594,google ali mi lahko za jutri rezerviraš vozovnico za vlak,transport_ticket,8
+12595,rezerviraj mi karto za vlak ki gre ob dveh popoldne,transport_ticket,8
+12596,google potrebujem vozovnico za vlak do ljubljane ali mi jo lahko rezerviraš,transport_ticket,8
+12598,povej mi kam naj grem,transport_ticket,8
+12605,poišči mi najzgodnješi vlak ki v petek zjutraj vozi v ljubljano,transport_ticket,8
+12612,kupi mi karto za vlak od ljubljane do laškega,transport_ticket,8
+12613,rezervirati želim karto za vlak od ljubljane do maribora,transport_ticket,8
+12614,rezerviraj mi karto za hitri vlak od maribora do ljubljane,transport_ticket,8
+12615,moram rezervirati radhani karto za vlak iz velenja v celje,transport_ticket,8
+12616,želim rezervirati rajdhani karto za vlak oz velenja v celje,transport_ticket,8
+12628,rad bi prišel na naslednji vlak iz ljubljane do maribora,transport_ticket,8
+12635,najdi direktni vlak za celje,transport_ticket,8
+12641,prosim rezerviraj mi karto za vlak do portoroža ob petih popoldne,transport_ticket,8
+12642,ob petih popoldne morem iti z vlakom do celja,transport_ticket,8
+12643,priskrbi mi vozovnico za skupinski prevoz ob petih popoldne do ljubljanskih most,transport_ticket,8
+12648,praktično ocenjevanje vožnje,transport_ticket,8
+12653,kupi vozovnico za vlak do maribora,transport_ticket,8
+12660,uredi mi prevoz z vlakom,transport_ticket,8
+12664,vozovnici za vlak za dve osebi od ljubljane do maribora,transport_ticket,8
+12671,rezerviraj karto za vlak dvaindvajsetega marca ob polnoči,transport_ticket,8
+12705,odpri aplikacijo za karte za vlak,transport_ticket,8
+12719,rabim karto za vlak od to do pirana,transport_ticket,8
+12725,najdi mi poceni karto za vlak do kopra,transport_ticket,8
+12747,rezerviraj mi prosim vozovnico za vlak,transport_ticket,8
+12749,ali mi lahko prosim kupiš vozovnico za vlak,transport_ticket,8
+12750,kupi karto za vlak iz laškega do maribora,transport_ticket,8
+12751,kupi mi vozovnico za vlak za en teden od sedaj iz ljubljane do novega mesta dolenjske,transport_ticket,8
+12752,prosim kupi karto amtrak iz ljubljane do ptuja prvega aprila,transport_ticket,8
+12753,želim vozovnico za vlak od ljubljane do maribora,transport_ticket,8
+12754,želim najcenejšo vozovnico za vlak do novega mesta,transport_ticket,8
+12762,prosim rezerviraj vozovnico za vlak,transport_ticket,8
+12763,rabim karto za vlak,transport_ticket,8
+12767,lahko dobim karto za vlak,transport_ticket,8
+12790,rezerviraj vlak za ljubljano,transport_ticket,8
+12801,rezerviraj karto za vlak do ljubljane,transport_ticket,8
+12803,prosim rezerviraj karto za vlak do ljubljane,transport_ticket,8
+12832,rezerviraj mi karto za vlak do ljubljane to popoldne,transport_ticket,8
+12833,alexa rezerviraj mi vozovnico za vlak to popoldne v ljubljano,transport_ticket,8
+12847,ali mi lahko rezerviraš vozovnico za vlak ki jutri zjutraj iz ljubljane odpelje do maribora,transport_ticket,8
+12855,rezerviraj karto za danes na irctc strani za shranjene informacije,transport_ticket,8
+12871,rezerviraj mi vozovnico za vlak do primorske,transport_ticket,8
+12890,kupi karto za hitri vlak v četrtek,transport_ticket,8
+12893,želim da mi kupiš vozovnico za vlak,transport_ticket,8
+12894,pomagaj mi rezervirati vozovnico za vlak,transport_ticket,8
+12897,rad bi kupil vozovnico za vlak številka pet plačal plačala bi s kreditno kartico,transport_ticket,8
+12900,priskrbi mi karto za vlak tretjega julija,transport_ticket,8
+12914,rezerviraj mi karto za vlak do ljubljane,transport_ticket,8
+12915,moram rezervirati vozovnico za vlak do ljubljane,transport_ticket,8
+13004,kakšne so možnosti da bo danes deževalo,weather_query,9
+13401,kakšno bo vreme tri dni od danes naprej v petih velikih mestih blizu doma,weather_query,9
+13425,ali bi morala nositi pulover,weather_query,9
+13435,kateri je najboljši recept za margerito,cooking_recipe,3
+13441,kakšna je današnja temperatura,weather_query,9
+13489,predlagaj filme in skladbe ki bi mi bile všeč a niso nujno takšne kot tiste za katere sem rekel da so mi všeč,recommendation_movies,7
+13529,kateri film naj si grem pogledat,recommendation_movies,7
+14299,beri vojna in mir,transport_ticket,8
+14349,google kakšna je zunaj temperatura,weather_query,9
+14351,kakšna je povprečna temperatura v marcu za slovenijo in kako se primerja z zadnjimi desetimi leti,weather_query,9
+14649,kako kuhati,cooking_recipe,3
+14990,prikaži vreme v našem mestu,weather_query,9
+14991,alexa pokaži vreme v našem mestu,weather_query,9
+15107,kateri film priporočaš nocoj,recommendation_movies,7
+15748,pošlji marti spletno sporočilo in povej da je večer bil divji,email_sendemail,5
+15749,sporoči patriku da sem na poti,email_sendemail,5
+15750,pošlji janu sporočilo napiši da bom pozna,email_sendemail,5
+15755,pošlji mojemu bratu spletno sporočilo,email_sendemail,5
+15758,hej janu pošlji e-pošto o najinem sestanku,email_sendemail,5
+15759,prosim pošlji elektronsko pošto pavlu z opomnikom,email_sendemail,5
+15760,pošlji spletno sporočilo pavlu glede zadnje novice,email_sendemail,5
+15764,živjo prosim odgovori na zadnjo pavlovo sporočilo,email_sendemail,5
+15766,prosim pošlji pavelu nazaj ta odgovor,email_sendemail,5
+15768,ustvari e-pošto za janeza na najdi pika si,email_sendemail,5
+15779,pošlji spletno sporočilo nuši z vsebino projekt končan pošlji mi prosim račun,email_sendemail,5
+15780,pošlji elektronsko sporočilo karolini s pozdravi in če mi lahko sporoči kaj je novega glede zadnjega projekta pozdrav tomaž,email_sendemail,5
+15781,hej google pošlji spletno sporočilo janezu kako si ali mi lahko pošlješ posodobitve zadnjega projekta pozdrav tomaž,email_sendemail,5
+15803,pošlji e-pošto moji sestri o maminem rojstnem dnevu jana moramo razmisliti o prireditvi zabave v parku,email_sendemail,5
+15804,pošlji janu elektronsko sporočilo glede tekme softballa jan moramo nabaviti nekaj prigrizkov preden se odpravimo,email_sendemail,5
+15826,sporoči vsem da sem na poti,email_sendemail,5
+15827,pojdi v kontakte in dodaj novo email listo,email_sendemail,5
+15830,pošlji to,email_sendemail,5
+15831,pošlji novo spletno sporočilo za,email_sendemail,5
+15832,pošlji elektronsko sporočilo kakor sledi,email_sendemail,5
+15833,pojdi v elektronsko pošto in pošlji sporočilo,email_sendemail,5
+15835,prosim odgovori na moje zadnje elektronsko sporočilo,email_sendemail,5
+15840,pošlji roku elektronsko sporočilo,email_sendemail,5
+15842,pošlji e-pošto prejemniku rajku,email_sendemail,5
+15846,lahko pošlješ e-pošto,email_sendemail,5
+15848,pošlji elektronsko sporočilo moji mami,email_sendemail,5
+15850,pošlji e-sporočilo na sjobs afna apple pika kom,email_sendemail,5
+15854,pošlji prejšnji sporočilo na moj novi elektronski naslov,email_sendemail,5
+15855,naslednje sporočilo pošlji na moj novi email,email_sendemail,5
+15856,pošlji elektronsko sporočilo na trenutni email naslov,email_sendemail,5
+15859,posreduj prikazano vsebino na elektronski naslov blabla afna bla pika com,email_sendemail,5
+15860,pošlji spletno sporočilo mami in vprašaj o vremenu,email_sendemail,5
+15875,pošlji elektronsko sporočilo janezu da sem na poti domov,email_sendemail,5
+15876,pošlji kopijo računa po elektronski pošti mecky,email_sendemail,5
+15883,želim odgovoriti alenu,email_sendemail,5
+15887,prosim pošlji elektronsko sporočilo mojemu možu,email_sendemail,5
+15888,ali lahko zbereš seznam lokalnih restavracij in ga pošlješ mojemu možu po elektronski pošti,email_sendemail,5
+15889,prosim pošlji elektronsko sporočilo moji prijateljici suzani da me jutri ne bo v cerkev,email_sendemail,5
+15892,pošlji elektronsko sporočilo adeli,email_sendemail,5
+15896,poveži jan afna gmail pika com z janom v kontaktih,email_sendemail,5
+15898,pošlji spletno sporočilo srečno novo leto janezu,email_sendemail,5
+15902,prosim odgovori mojim sodelavcem o tej poizvedbi,email_sendemail,5
+15907,zahvali se janezu kot odgovor na njegovo zadnje sporočilo,email_sendemail,5
+15908,odgovori na e pošto s hvala lepa na janez novak afna hotmail pika kom,email_sendemail,5
+15912,pošlji spletno sporočilo garyju,email_sendemail,5
+15925,pošlji elektronsko sporočilo družini,email_sendemail,5
+15926,pošlji spletno sporočilo rae in povej ji da je moj telefon nazaj na servisu,email_sendemail,5
+15927,pošlji anji e-pošto da se lahko srečava v soboto ob enih popoldne,email_sendemail,5
+15928,pošlji janezu spletno sporočilo da mi je žal da nisem dojel da je tako bolan,email_sendemail,5
+15940,odgovori na zadnje elektronsko sporočilo,email_sendemail,5
+15941,prosim odgovori na spletna sporočila,email_sendemail,5
+15944,pošlji elektronsko sporočilo skrbniku,email_sendemail,5
+15949,odgovori na spletno sporočilo od johna,email_sendemail,5
+15951,naredi osnutek odgovora na juretovo elektronsko sporočilo,email_sendemail,5
+15952,pošlji spletno sporočilo janezu in ga vprašaj kdaj konča z delom,email_sendemail,5
+15953,olly pošlji juretu spletno sporočilo vprašaj ga kdaj bo končal delo,email_sendemail,5
+15954,olly pošlji email mariji z novim urnikom sestanka za jutri,email_sendemail,5
+15956,olly pošlji elektronsko sporočilo ani in jo obvesti da smo na poti,email_sendemail,5
+15959,ustvari elektronsko sporočilo za petro,email_sendemail,5
+15960,pošlji danijeli e-pošto,email_sendemail,5
+15961,moram poslati elektronsko pošto maji,email_sendemail,5
+15962,zaženi outlook moram poslati spletno sporočilo,email_sendemail,5
+15980,pošlji odgovor mateju,email_sendemail,5
+15981,odgovori na marijino e-pošto,email_sendemail,5
+15991,pošlji spletno sporočilo andreju novaku moje čestitke in prilogo delo p. d. f.,email_sendemail,5
+15992,pošlji spletno sporočilo asji maršič moje naboljše želje in priponka delopdf,email_sendemail,5
+15996,pošlji elektronsko sporočilo zaposlenim o jutrišnjem sestanku,email_sendemail,5
+16004,živjo želim poslati elektronsko sporočilo prijatelju,email_sendemail,5
+16012,olly pošlji e-poštno sporočilo jožici,email_sendemail,5
+16013,pošlji elektronsko sporočilo jasni,email_sendemail,5
+16014,lahko zame odpreš spletno sporočilo,email_sendemail,5
+16015,prosim začni elektronsko sporočilo za jasno,email_sendemail,5
+16031,olly odpri novo spletno sporočilo temu sodelavcu in na ta elektronski naslov,email_sendemail,5
+16033,pošlji e. poštno sporočilo alešu,email_sendemail,5
+16034,ustvari novo elektronsko sporočilo davidu davisu,email_sendemail,5
+16043,ošlji janezu email za finančno poročilo dvatisoč sedemnajst,email_sendemail,5
+16044,pošlji špeli elektronsko sporočilo o urniku vadbe,email_sendemail,5
+16053,janu pošlji mail za delo,email_sendemail,5
+16054,pošlji janezu e-pošto za denar,email_sendemail,5
+16055,pošlji elektronsko sporočilo silvi od klemna,email_sendemail,5
+16057,odgovori na to spletno sporočilo,email_sendemail,5
+16058,odgovori janezu in povej da se bom udeležil zabave,email_sendemail,5
+16059,odgovori goranu in povej da bom jutri prost,email_sendemail,5
+16060,odpiši na e-pošto moje banke in potrdi da sem plačal kredit in obresti,email_sendemail,5
+16064,pošlji petru elektronsko sporočilo kje je zdaj in če je na tržnici napiši mu da prinese neko vino,email_sendemail,5
+16065,pošlji spletno sporočilo s testno zadevo in brez vsebine,email_sendemail,5
+16080,pošlji e. sporočilo moji mami,email_sendemail,5
+16086,pošlji elektronsko pošto gregorju bulcu,email_sendemail,5
+16087,začni novo spletno sporočilo za george brown,email_sendemail,5
+16094,pošlji e-poštno sporočilo moniki,email_sendemail,5
+16095,šefu pošlji e-pošto da bom danes zamudil,email_sendemail,5
+16102,šefu pošlji spletno sporočilo o dopustu,email_sendemail,5
+16109,vsak dan odgovori na vsa spletna sporočila sprejeta med deseto uro zvečer in sedmo uro zjutraj,email_sendemail,5
+16110,na vsa e-sporočila ki pridejo med deseto zvečer in sedmo zjutraj treba odgovoriti vsak dan,email_sendemail,5
+16111,med deseto uro zvečer in sedmo uro zjutraj vsak dan morajo biti odgovorjeni vsi e-maili,email_sendemail,5
+16114,odgovori na vso e-pošto ki je prišla od desetih zvečer do devetih zjutraj,email_sendemail,5
+16115,na vsa spletna sporočila prispela med deseto zvečer in deveto zjutraj treba odgovoriti,email_sendemail,5
+16116,na vsa elektronska sporočila prejeta med deseto zvečer in deveto zjutraj je potrebno odgovoriti,email_sendemail,5
+16117,delovni skupini pošlji elektronsko sporočilo z urnikom tega tedna,email_sendemail,5
+16118,pomoč pošlji samo jani,email_sendemail,5
+16119,jani pošlji pomoč,email_sendemail,5
+16121,odgovori nazaj emily,email_sendemail,5
+16122,pošlji novo elektronsko sporočilo emiliji,email_sendemail,5
+16126,pošlji sporočilo mami najlepša hvala mami,email_sendemail,5
+16127,pošlji elektronsko sporočilo manci vreš,email_sendemail,5
+16128,pošlji spletno sporočilo rajeshu,email_sendemail,5
+16129,pošlji sari zahvalno elektronsko sporočilo,email_sendemail,5
+16133,pošlji e-poštno sporočilo mami da grem na zabavo,email_sendemail,5
+16134,pošlji elektronsko sporočilo očku da pridem na rojstnodnevno zabavo,email_sendemail,5
+16142,sestavi elektronsko sporočilo za janeza,email_sendemail,5
+16143,ustvari elektronsko sporočilo za eriko,email_sendemail,5
+16147,sestavi e-pošto za jaka,email_sendemail,5
+16149,hitro odgovori jaku,email_sendemail,5
+16167,moram poslati odgovor charlotti,email_sendemail,5
+16172,pošlji sporočilo mami in ji povej da se vidimov disney worldu,email_sendemail,5
+16174,pošlji elektronsko sporočilo šefu ne počutim se dobro imam bolniško,email_sendemail,5
+16177,odgovori na spletno sporočilo,email_sendemail,5
+16180,pošlji epošto mikeju povej mu da se bomo srečali danes ob sedmih popoldne za večerjo v kavarni,email_sendemail,5
+16181,pošlji elektronsko sporočilo bučki da se želim z njo sestati v pisarni jutri ob dveh popoldne,email_sendemail,5
+16188,pošlji spletno sporočilo za rohanu da se dobiva danes zvečer,email_sendemail,5
+16189,pošlji spletno sporočilo mojemu stricu o vremenu,email_sendemail,5
+16190,napiši e-sporočilo mojemu sodelavcu da odda nalogo jutri,email_sendemail,5
+16194,prosim pošlji elektronsko sporočilo vesni,email_sendemail,5
+16195,pošlji lizi elektronsko sporočilo,email_sendemail,5
+16199,pošlji e-pošto na jimov službeni naslov,email_sendemail,5
+16200,prosim pošlji elektronsko sporočilo na ladotov novi elektronski naslov ladolado afna gmail pika kom,email_sendemail,5
+16204,pošlji to sporočilo družinski skupini,email_sendemail,5
+16205,napiši to sporočilo v skupino sodelavcev,email_sendemail,5
+16207,pošlji e-pošto družini s podrobnostmi o zabavi,email_sendemail,5
+16208,pošlji tomotu elektronsko sporočilo z datumom in časom jutrišnjega sestanka,email_sendemail,5
+16209,pošlji e-sporočilo nancy o podrobnosti jutrišnje službene zabave,email_sendemail,5
+16211,pošlji očetu elektronsko sporočilo kakšno bo vreme ta teden,email_sendemail,5
+16212,pošlji e-sporočilo očetu kakšno je vreme ta teden,email_sendemail,5
+16213,pošlji elektronsko sporočilo očetu kakšno je vreme ta teden,email_sendemail,5
+16220,odgovori na alenkino elektronsko sporočilo da bom poklicala nazaj,email_sendemail,5
+16231,prosim odgovori na gregovo spletno sporočilo in povej da je njegova ideja fantastična,email_sendemail,5
+16233,odgovori mirku na spletno sporočilo in ga opozori na galebe na plaži,email_sendemail,5
+16234,moram odgovoriti na matejino spletno sporočilo in povedati da bom pozna,email_sendemail,5
+16237,naslovi mail na novi poštni naslov,email_sendemail,5
+16238,pošlji elektronsko sporočilo,email_sendemail,5
+16240,pošlji elektronsko sporočilo možu in vprašaj za ideje za restavracijo,email_sendemail,5
+16246,pošlji spletno sporočilo na jana afna a. o. l. pika com in dodaj kot novi stik,email_sendemail,5
+16257,pošlji elektronsko sporočilo moji ženi o vremenu za naslednji teden,email_sendemail,5
+16258,prosim pošlji email moji ženi o vrem enu naslednji teden,email_sendemail,5
+16259,moji ženi pošlji elektronsko sporočilo o vremenu v naslednjem tednu,email_sendemail,5
+16265,pošlji elektronsko sporočilo družini z besedami rad vas imam,email_sendemail,5
+16267,družini pošlji e-pošto in povej da jih imam rad,email_sendemail,5
+16268,odgovori na robertovo elektronsko sporočilo od danes zjutraj,email_sendemail,5
+16269,pošlji jožetu odgovor na pošto ki sem jo dobil danes zjutraj,email_sendemail,5
+16278,pošlji sporočilo bratu da velja večerja danes zvečer,email_sendemail,5
+16281,prosim pošlji elektronsko sporočilo juretovemu ravnatelju v povezavi s sestankom ki ga imamo jutri,email_sendemail,5
+16285,prosim pošlji petru elektronsko sporočilo o njegovem avtu,email_sendemail,5
+16287,pošlji rojstnodnevno spletno sporočilo mojemu šefu,email_sendemail,5
+16306,prosim pošlji email moji družini,email_sendemail,5
+16307,ustavri email ki mora biti poslan moji družini,email_sendemail,5
+16310,prosim odgovori,email_sendemail,5
+16311,pošlji odgovor na tisto spletno sporočilo,email_sendemail,5
+16312,pošlji elektronsko sporočilo francu v službo,email_sendemail,5
+16313,pošlji email moji mami,email_sendemail,5
+16321,odgovori nazaj bobu smithu,email_sendemail,5
+16329,odgovori na sarino elektronsko sporočilo,email_sendemail,5
+16345,poslati moram novo e-pošto tu je naslov in dodaj ga med stike,email_sendemail,5
+16346,pošlji e-pošto elain in jo opomni naj ne pozabi na pomaranče zjutraj,email_sendemail,5
+16347,tašči sporoči naj rezervira pred petkom drugače bo prepozno,email_sendemail,5
+16348,odgovori na johnovo spletno sporočilo danes povej da bom pozen,email_sendemail,5
+16360,napiši spletno sporočilo tadeju in lei,email_sendemail,5
+16378,zdaj je alexa poslala mami e-poštno sporočilo,email_sendemail,5
+16397,boš poslal email mihu,email_sendemail,5
+16403,nov prejemnik e-pošte donna imaš kakšne načrte danes,email_sendemail,5
+16404,pošlji elektronsko sporočilo tomažu,email_sendemail,5
+16408,alexa napiši email,email_sendemail,5
+16417,prosim pošlji naslednje elektronsko sporočilo stricu janezu da bom prišel,email_sendemail,5
+16418,prosim pošlji spletno sporočilo stricu janezu in mu povej da bom prišel,email_sendemail,5
+16424,pošlji novo elektronsko sporočilo robertu peku pozen iz službe,email_sendemail,5
+16425,ustvari novo sporočilo za roberta v službi kdaj konča z delom,email_sendemail,5
+16428,prosim pošlji očetu spletno sporočilo vprašaj o vremenu v kopru,email_sendemail,5
+16429,prosim pošlji mami elektronsko sporočilo da lahko pridem naslednji teden,email_sendemail,5
+16433,prosim pošlji moji družini e-sporočilo ki pravi naslednje,email_sendemail,5
+16434,povej moji družini to v elektronskem sporočilu,email_sendemail,5
+16435,želim začeti moje spletno sporočilo tako,email_sendemail,5
+16439,tu je e-pošta ki jo pošlji prijatelju,email_sendemail,5
+16440,pošlji elektronsko sporočilo katarini da bom sprejela ponudbo za službo,email_sendemail,5
+16441,pošlji spletno sporočilo carlu da bom jutri pozen v službi,email_sendemail,5
+16449,moram urediti spletni naslov marije novak,email_sendemail,5
+16453,pošlji e-pošto mojemu prijatelju o naših načrtih za danes zvečer,email_sendemail,5
+16458,pošlji elektronsko sporočilo newmail afna gmail pika com,email_sendemail,5
+16460,ali imam novi stik matej afna gmail pika com sestavi spletno sporočilo,email_sendemail,5
+16472,prosim pošlji spletno sporočilo na naslednji spletni naslov hwu afna gmail pika com,email_sendemail,5
+16474,pošlji elektronsko sporočilo stanetu fabjanu,email_sendemail,5
+16475,prosim pošlji to elektronsko sporočilo jerneju,email_sendemail,5
+16480,pripravi e-poštni odgovor marku,email_sendemail,5
+16484,ustvari novi elektronski naslov,email_sendemail,5
+16497,pošlji prošnjo martinu,email_sendemail,5
+16498,pošlji elektronsko sporočilo kot opomnik,email_sendemail,5
+16499,hi google pošlji sporočilo mami da prihajam domov ta vikend,email_sendemail,5
+16500,mojemu dragemu pošlji e mejl da bom danes zvečer pozha,email_sendemail,5
+16507,pošlji mi elektronsko sporočilo na novi elektronski naslov,email_sendemail,5
+16508,dodaj novi kontakt in pošlji elektronsko sporočilo,email_sendemail,5
+16509,odgovori na e-pošto,email_sendemail,5
+16510,pošlji ta odgovor na prejeto elektronsko sporočilo,email_sendemail,5
+16511,pošlji petru elektronsko sporočilo če ima nocoj načrte ali želi iti na večerjo,email_sendemail,5
+16516,odgovori na to spletno sporočilo,email_sendemail,5
+16517,želim odgovoriti,email_sendemail,5
+16534,bi napisala email za chelsea za mene,email_sendemail,5
+16536,pošlji spletno sporočilo mojemu supervizorju,email_sendemail,5
+16537,sedaj moram napisati elektronsko sporočilo mojemu sodelavcu,email_sendemail,5
+16538,odpreš elektronsko pošto in rad bi sestavil novo,email_sendemail,5
+16547,želela bi poslati spletno sporočilo mariji vprašaj če se želi dobiti po službi pri mraku,email_sendemail,5
+16548,pošlji elektronsko sporočilo mariji in ji napiši da sem na poti,email_sendemail,5
+16556,odgovori na elektronsko sporočilo od ime,email_sendemail,5
+16557,odgovori imenu,email_sendemail,5
+16558,odgovori na janezovo e-poštno sporočilo z ja lahko,email_sendemail,5
+16565,pošlji spletno sporočilo mami za kosilo,email_sendemail,5
+16566,pošlji elektronsko sporočilo uslužbencu glede delovnega projekta,email_sendemail,5
+16567,pošlji elektronsko sporočilo očetu glede popravila mojega avta,email_sendemail,5
+16568,prosim pošlji elektronsko sporočilo novemu praktikantu,email_sendemail,5
+16569,rada bi poslala spletno pošto na šefov elektronski naslov,email_sendemail,5
+16571,pošlji e-pošto moji sestri,email_sendemail,5
+16572,pošlji spletno sporočilo na naslov,email_sendemail,5
+16590,google moram odgovoriti na tisto zadnje spletno sporočilo,email_sendemail,5
+16595,naslednje spletno sporočilo,email_sendemail,5
+16598,odgovori z da na to,email_sendemail,5
+16599,izbriši to spletno sporočilo,email_sendemail,5
+16600,jaz želim poslati e-poštno sporočilo mojemu prijatelju na jože afna gmail pika com,email_sendemail,5
+16604,pošlji hčeri spletno sporočilo,email_sendemail,5
+16617,mihu pošlji e-pošto o zabavi ki bo ta vikend,email_sendemail,5
+16618,pripravi osnutek spletnega sporočila za katjo o delu pozneje,email_sendemail,5
+16619,hitro sestavi mejl robiju o jutrišnjem delu,email_sendemail,5
+16623,pošlji spletno sporočilo telekomu o mojih težavah s servisom,email_sendemail,5
+16625,po spletni pošti povej mirku da bom pozna,email_sendemail,5
+16626,pošlji krisu elektronsko pošto da bom pozen,email_sendemail,5
+16631,odgovoriti moram na to elektronsko sporočilo,email_sendemail,5
+16632,si poslal email na novi poštni naslov,email_sendemail,5
+16633,imam nov spletni naslov na katerega mi pošlji sporočilo,email_sendemail,5
+16640,pošlji e-sporočilo žigi in reci naj pohiti,email_sendemail,5
+16644,pripravi se da pošlješ sporočilo z odgovorom,email_sendemail,5
+16658,pošlji spletno sporočilo janezu in ga vprašaj kakšno bo vreme ta teden,email_sendemail,5
+16674,pošlji elektronsko sporočilo na joejoe afna gmail pika kom,email_sendemail,5
+16675,pošlji sporočilo na joejoe afna gmail pika com,email_sendemail,5
+16676,pošlji novo e-poštno sporočilo na tina afna gmail pika com,email_sendemail,5
+16680,ustvari elektronsko sporočilo za mojega brata vprašaj ga kdaj bo prišel na večerjo,email_sendemail,5
+16681,pošlji spletno sporočilo janku hej včeraj zvečer sem te pogrešala bi rad šel danes zvečer na večerjo,email_sendemail,5
+16682,napiši mejl mateju v vsebino napiši rad bi videl avto ki ga prodajaš se lahko dogovoriva za termin ogleda pošlji,email_sendemail,5
+16686,pošlji elektronsko sporočilo na novi naslov,email_sendemail,5
+16687,pošlji e-pošto nov naslov,email_sendemail,5
+16688,pošlji sporočilo na novi elektronski naslov,email_sendemail,5
+16689,odgovori na jožetovo elektronsko sporočilo,email_sendemail,5
+16690,odgovori na novo sporučilo juretu,email_sendemail,5
+16691,pošlji odgovor janezu,email_sendemail,5
+16700,pojdi v moj gmail in klikni na novo sporočilo ko to narediš ti povem kaj želim da napišeš v to elektronsko sporočilo,email_sendemail,5
+16702,najdi jernejino najnovejše elektronsko sporočilo da ji lahko odogovorim,email_sendemail,5
+16715,prosim pošlji elektronsko sporočilo janezu povej da sem na dopustu,email_sendemail,5
+16716,pošlji elektronsko sporočilo janezu da sem na dopustu,email_sendemail,5
+16727,odgovori saši prek mojega emaila in se zahvali,email_sendemail,5
+16728,povej zoranu da bom vesel če me kontaktira,email_sendemail,5
+16735,prosim odpri odgovor na elektronsko sporočilo,email_sendemail,5
+16736,rad bi poslal odgovor,email_sendemail,5
+16739,začni novo elektronsko sporočilo za kontakt,email_sendemail,5
+16743,moji sestri pošlji naslednje spletno sporočilo,email_sendemail,5
+16755,pošlji glasovno e-pošto,email_sendemail,5
+16756,narekuj novo spletno sporočilo,email_sendemail,5
+16782,ali lahko pošlješ elektronsko sporočilo moji mami glede vremena ta teden,email_sendemail,5
+16783,moji mami pošlji tedensko vremensko napoved,email_sendemail,5
+16784,moja mama želi vedeti kakšno bo vreme ta teden pošlji ji elektronsko sporočilo,email_sendemail,5
+16792,hi pošlji sporočilo ljubim te moji ženi,email_sendemail,5
+16830,pošlji potrditveno elektronsko sporočilo sandri,email_sendemail,5
+16831,pošlji povabilo majdi pošlji elektronsko sporočilo,email_sendemail,5
+16835,pošlji sporočilo na ta novi elektronski naslov,email_sendemail,5
+16836,alexa pošlji sporočilo na ta novi elektronski naslov,email_sendemail,5
+16837,sestavi to spletno sporočilo za ta elektronski naslov,email_sendemail,5
+16839,pošlji elektronsko sporočilo moji ženi,email_sendemail,5
+16849,pošlji elektronsko sporočilo suzani in napiši da,email_sendemail,5
+16867,piši mojim prijateljem,email_sendemail,5
+16868,pošlji e-pošto moji družini,email_sendemail,5
+16871,pošli e-sporočilo mariji,email_sendemail,5
+16879,pošlji elektronsko sporočilo jerneju o sestanku,email_sendemail,5
+16882,pošlji sporočilo preko e-pošte,email_sendemail,5
+16884,pošlji elektronsko sporočilo mami in vprašaj ali je naročila knjigo na amazonu kot sem jo prosil,email_sendemail,5
+16887,odgovori na to elektronsko sporočilo,email_sendemail,5
+16902,odgovori na moje zadnje elektronsko sporočilo,email_sendemail,5
+16904,đelim odgovoriti na moje zadnje elektronsko sporočilo,email_sendemail,5
+16905,pošlji moji družini elektronsko sporočilo in jih obvesti o mojih rojstnodnevnih načrtih,email_sendemail,5
+16906,pošlji e pošto moji družini vprašaj jih kako se imajo,email_sendemail,5
+16917,prosim odgovori na to sporočilo,email_sendemail,5
+16928,odgovori na marijino zadnje elektronsko sporočilo z odgovorom ne,email_sendemail,5
+16936,odgovor na spletno pošto naj vsebuje,email_sendemail,5
+16937,shrani elektronsko sporočilo za pozneje,email_sendemail,5
+16939,pošlji moj odgovor janezu,email_sendemail,5
+16940,prek poštnega strežnika,email_sendemail,5
+16941,z outlookom,email_sendemail,5
+16942,prek mobilnih telefonov,email_sendemail,5
+16943,pošlji spletno sporočilo babici zadeva sobotno sporočilo oglasimo se v nedeljo,email_sendemail,5
+16946,pošlji odgovor na elektronsko sporočilo,email_sendemail,5
+16950,novo elektronsko sporočilo za kontakt,email_sendemail,5
+16954,poglej med kontakti,email_sendemail,5
+16957,začni elektronsko sporočilo mojemu možu,email_sendemail,5
+16958,začni e-pošto stranki,email_sendemail,5
+16962,olly pošlji email članu družine in ga najprej preberi,email_sendemail,5
+16963,preberi spletno sporočilo in pošlji članu družine,email_sendemail,5
+16964,napiši spletno sporočilo družinskemu članu in ga preberi,email_sendemail,5
+16969,prosim pošlji e-poštno sporočilo na a. b. c. afna gmail pika kom namesto xyz afna gmail pika kom,email_sendemail,5
+16970,pošlji sporočilo na moj novi elektronski naslov a. b. c. afna gmail pika com,email_sendemail,5
+16972,lahko jani pošlješ nazaj sporočilo prek spletne pošte,email_sendemail,5
+16980,pošlji elektronsko sporočilo nekomu,email_sendemail,5
+16981,sporočilo poslano ažbetu,email_sendemail,5
+16988,prosim odgovori na spletno sporočilo ki mi je poslal matej da rabim denar nujno in takoj,email_sendemail,5
+16996,pošlji elektronsko pošto janezu,email_sendemail,5
+17012,elektronsko sporočilo mora biti poslano na sdfa afna hotmail pika com,email_sendemail,5
+17014,odgovori na elektronsko sporočilo,email_sendemail,5
+17016,želim odgovor na to elektronsko sporočilo,email_sendemail,5
+17021,začni odgovor na zadnje prejeto e-poštno sporočilo,email_sendemail,5
+17022,aleksa pošlji mami spletno sporočilo in vprašaj kako je tam vreme,email_sendemail,5
+17024,pošlji mami spletno sporočilo in pozvedi kako bo vreme ta teden,email_sendemail,5
+17025,pošlji elektronsko sporočilo mami in vprašaj o vremenu ta teden,email_sendemail,5
+17026,olly pošlji mami spletno sporočilo da jo opomniš da se danes dobiva na kosilu,email_sendemail,5
+17027,pošlji elektronsko sporočilo sandri,email_sendemail,5
+17028,olly pošlji sandri elektronsko sporočilo,email_sendemail,5
+17029,olly pošlji bobu elektronsko sporočilo,email_sendemail,5
+17031,pošlji sporočilo moji mami da načrtujem izlet in jo obiskati vprašaj jo kakšno bo vreme da vem kaj spakirati,email_sendemail,5
+17032,prosim pošlji janezu sporočilo do večera,email_sendemail,5
+17033,zjutraj odgovori na janezovo elektronsko sporočilo,email_sendemail,5
+17044,sestavi e pošto za mateja,email_sendemail,5
+17066,odgovori na e-pošto ki sem jo dobil od marka,email_sendemail,5
+17067,odgovori na spletna sporočila od petra,email_sendemail,5
+17068,odgovori na jernejevo e-pošto,email_sendemail,5
+17077,pošlji osebno elektronsko sporočilo gorazdu,email_sendemail,5
+17078,prosim pošlji službeno sporočilo mariji o spremembi časa sestanka,email_sendemail,5
+17079,pošlji spletno sporočilo mariji sožalje ob izgubi,email_sendemail,5
+17085,odgovorimo na to spletno sporočilo,email_sendemail,5
+17086,prosim odgovori na to,email_sendemail,5
+17114,odgovori na elektronsko sporočilo,email_sendemail,5
+17122,prosim pošlji spletno sporočilo moji sestri,email_sendemail,5
+17124,odpri e-pošto da jo pošljem očetu,email_sendemail,5
+17125,začni odgovor na marlenino najnovejše elektronsko sporočilo,email_sendemail,5
+17126,odgovori na pavlovo elektronsko sporočilo,email_sendemail,5
+17127,odgovori na mamino poštno sporočilo o strani z recepti,email_sendemail,5
+17128,dodaj novi naslov v elektronski obliki,email_sendemail,5
+17129,odpri e-pošto za novo osebo prosim,email_sendemail,5
+17130,pošlji spletno sporočilo mami začni z zadevo počitnice,email_sendemail,5
+17131,pošlji jani spletno sporočilo ki sem ga shranila v moji mapi osnutki,email_sendemail,5
+17132,pripravi osnutek elektronskega sporočila za janeza s prošnjo za prosto nedeljo v naslednjem razporedu,email_sendemail,5
+17139,pošlji odgovor na to e-pošto,email_sendemail,5
+17149,želim preveriti julijine proste dneve da ji pošljem sporočilo in je o tem povprašam,email_sendemail,5
+17150,alexa želim preveriti julijine proste datume ji pošlješ e-pošto in jo vprašaš,email_sendemail,5
+17154,prosim odgovori na to elektronsko pošto,email_sendemail,5
+17155,odgovori na antonovo elektronsko sporočilo,email_sendemail,5
+17163,pošlji nujno sporočilo sandy,email_sendemail,5
+17164,posreduj sporočilo sandy,email_sendemail,5
+17165,pusti sporočilo sanji,email_sendemail,5
+17171,prosim piši temu spletnemu naslovu,email_sendemail,5

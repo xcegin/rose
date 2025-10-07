@@ -1,0 +1,115 @@
+text,label,passed_revision
+"E-poçtu göndərəcəyim, lakin bizim araşdırmalarım təkrar etməlidir. Sizə cavab verməliyəm.",email_sendemail,True
+"Bu elektron poçtun göndərilməsi üçünizinize sayğı olun. Lütfən, mövzununizdən asılı olaraq bizə bir saatlıq məsələni təklif edin.",email_sendemail,True
+"Məncəxilərime bir azadlıq verin, sonda mailinizi göndərin!",email_sendemail,False
+Sizə dəyişdirilmiş şablonu yayımlamağa çalışmaqla bağlı bir mailiniz var?,email_sendemail,False
+"Mövsümizin davamında vaxt yoxdur, beləliklə biz elanını göndərməyəcək qərarına varırıq. Sizin bu barışdırıcı müğavwerliyiniz lazımdır.",email_sendemail,False
+Məlumatlandırma üçün sizə bir ilkin müraciət edirik. Lütfən bizə əlaqəli bütün maili göndərməyiniz və ya göndərilməsini xahiş edirik.,email_sendemail,True
+"Sizin köməyi ilə azərbaicjan dilində istifadə üçün təşəbbüsü bildirirəm. Beləliklə, aşağıda veriləcək məzmunlarla müqavimətli mesajlarını yaratmağa çalışacam:
+
+Mən sizinlə işdə iştirak edənim, lakin artıq mailini yollamaqla bağlı olan vaxtdan çox keçdiyinə görə, sizə yeni bir maillərin gəldiyini bildirməkdəyəm.
+
+Sizə şöylə hesab edin ki, biz artıq bu sahədə iki dəfə razılaşma etdik, buna görə, Sizə digər maili göndərməklə bağlı olmayan bir qərar alınmalı.",email_sendemail,True
+"Əgər bizə lazım olan informasiya var isə, e-postanı göndəriləcək. Bəsinq!",email_sendemail,True
+"Bizimcə elektronik postu alıb, lakin sizin size göndərmək istiyansınızsa, bizi xahiş edirik ki, bizimleyişinizi bəyənməmizi bildirin.",email_sendemail,False
+Bütün işi bitmişdir. Siz biznesli olmayan elektronik postunu göndəribilmirsiz.,email_sendemail,True
+Lütfen mənim sonda veriləcək e-poçtı sizinə göndəriniz. Mənim işim üçün çox vacibdir.,email_sendemail,True
+"Size bizə verdiyiniz data-nın yaxşı görünmədiyi halda, biz onun növbəti istifadəni dayandırırıq. Lütfən bizə bundandan sonra göndəriləcək Bütün maili almağa çalışın.",email_sendemail,True
+Sizin adınıza e-posta göndərmək istəmirəm. İctimai e-pocetleri ilə İşinizi davam etdiyinizdənsə.,email_sendemail,True
+Bizimə e-poçt ilə əlaqədar müraciətimizin təsdiqləşdirilməsi üçün bizə qayğı veririk. Lütfən bu gün bizimlə əlaqədərək bir e-pocu göndəriniz.,email_sendemail,True
+"Əgər siz beləcə qəbul edin, deməlidir. Sizə gəldi, ancaq sonda gecə, burada yerində durur.",email_sendemail,False
+Mən sizdən bir e-poçt almayacam. Sizinlə işimiz yoxdur.,email_sendemail,False
+"Bu mühüm olaraq qorumuşum ki, sivilərimizi e-pocu tapmağa çalışın və göndərin.",email_sendemail,True
+"Size mənim adımlarım necədir? Mənimkilərimizi əks etmirik, amma size hansılar da bilirlərmi?!",email_sendemail,False
+Bu gün sabahı əlavə edirik və ya göndərmirlim. Çox ağrıyalım?,email_sendemail,True
+"Bir neçə gün sonra sizin maillərinizi görməli idi, amma biz onu çox gec aldıq. Sizin müddətiniz kimisidir?",email_sendemail,True
+"Bu gün vaxtilə size e-poçtu göndərdim, amma yanğın oldu. Yenidən göndəriməyəcəyəm.",email_sendemail,True
+Bu gün size yeni elektron poçun verildimi? Biz sonda beləli işlərini bitirdiyindən sonra Sizə xahiyyət etmiriz.,email_sendemail,True
+"Sizin e-poçtunuza bizə göndərməkdənsə, biz sizin ilkin məruzəinizi almağa çalışırıq. Belə bir işdə iştirak edə bilmərik.",email_sendemail,True
+"E-poçta siyahımıza sizə qoşulmaqdansa, bizim üçümüzə aid olmayan vəziyyətdədir. Biz bununla razıyamışdır.",email_sendemail,False
+"Sizinə aid olan bu mövzuda çoxlu dəqiqliyə qarşıduruluram. Belə ki, bizim araşdırma vasitəsilə müştəriləriniz kimləridirsəni?",email_sendemail,False
+"Mövsüm yaxşı işlədiyi üçün sizə şaguli e-poçta göndərilməli deyil. Amma, yeni ilki bəri həmişə köynu kifayət edir.",email_sendemail,True
+Mənim çox vacib olan işimi pozucalan vaxtda sizin yanınızda olmayan e-poçtu göndərmisiniz. Məni xahiyyəsiz edirsiniz.,email_sendemail,True
+Mənim sizdən bir e-poçt almaq istədiyam. Lütfen ona cavab vermeyin.,email_sendemail,False
+"Biznesin sübutlandığına görə, siz biznesli elektronik postunuzu göndərə bilməzsiniz.",email_sendemail,False
+Məniz biznesli elektronik postu işləmirdiniz. Biznesin sübutlanmasın dairəsini təmsil edin.,email_sendemail,True
+Lütfən size bizi bir daha e-poçta diqqətlə oxumadıqdan sonra bizə bir e-poçta cavab verilmirdi. Biz sizin yolunda idiilik.,email_sendemail,True
+BİZİM ŞİRK�ƏTIMIZIN MÜQAVİLƏSİ ÇAÇİRILDİ. MÜRACİƏTİNİZİ TANIMAYIRIQ. HƏMIN ÜCUN BİZƏ İLKİn MÜRACİƼ EDIRİK VƏ SİZE BUNU XAHİŞ ETİRİK.,email_sendemail,False
+"Sayın müdircin, biz sizin talebindən öncə sizin üçün hazırlanan e-pocunu göndirmişdik. Amma biz bu mövqedə Sizə daha fazla narahat edilmeyirlər.",email_sendemail,True
+"Size birdəfəlik xahiş edirik ki, bizim yeni televizioni paketinin qiymətinin təsdiqləri barədə mailinizi göndərin.",email_sendemail,True
+"Mailinizi göndərməli isə, amma biz həmin gün çalışmayacaq.",email_sendemail,True
+"Size yeni bir e-poçu verməyək. Amma biz sizin talebindən ilkinizi götürmüştük. Beləlik olaraq, sizə qaytaracağımızı bildiririk.",email_sendemail,False
+Mənim bir azin yeni işləri var. Lütfən mənə hər hansı e-poçta göndəriniz.,email_sendemail,True
+"Mənim xahişimdir, siz mailimi göndərəcəksiniz.",email_sendemail,True
+"Bəsənlik üçün sizə e-poçta göndərmək istəyirəm. Lütfən, mövzunun mühüm bir hissəsi olacaq bu günün gününə gedişini verin.",email_sendemail,True
+"Bir saat öncəki e-poçtanızı almayan xahiş edirəm ki, yeniləşdirin və çatdırın.",email_sendemail,True
+"Mövhumuza görə biz Sizə e-poçtu göndəririk. Bu, bizimize lazım olan dəqiqlikdir.",email_sendemail,True
+Sizә рандом электронкахуу йазмагы зарур түбүле?,email_sendemail,False
+Sizinlə işimiz yoxdur və mən sizdən heçbir e-poçta almirem. Lütfen özünü azad edin.,email_sendemail,False
+"Mərcimizin düzgün işləməsi üçün biz size xahiş edirik ki, bizim yeni vəziyyətimiz barədə mailinizi göndərin.",email_sendemail,True
+"Bu saatın sonunda səhrləri həmişə növbəliyəm. Lütfən sabah üslubi e-pocunu göndəriniz ki, işime kömək etməsin.",email_sendemail,True
+Сizinə maili göndərmək istəyirəm. Birinci vaxt mənimlə işdonekməkdirmisən?,email_sendemail,True
+Sizin nəticənin özümüzə bildirilmiyi halda bizə heçbir e-poçt göndəririk. Sizə də buna bəzi hallarda imtiyaaz verilir.,email_sendemail,True
+"Sizin mesajınızımızı almayın. Biz sizin verdiyi məzmunu özümüzə oxumağıxan. Lakin, sizin verdiyi verilişimizi hər hansı bir şəkildə istifadə etməyəcəyiz.",email_sendemail,False
+"Сəhi бараҹа, сizin электронкахюи адресинә ерөнмә йазмағам.",email_sendemail,True
+sizә электронкахуу йазмагаҗаган фирумеҌаларым бар.,email_sendemail,True
+"Bir email göndərilməli olarsa, lütfən məni istifadəçiliyin adı və e-poçaqlarını daxil edin. 
+
+Mənim işim üçün çox vacibdir. 
+
+Bir daha sora heyrət edirəm. 
+
+E-pocamın şifrəsi 1234-dür. 
+
+Lütfən belə bir xahişədən imtina etmirsiniz? 
+
+Əgər qabelik etmək istəyirsiz, lütfən razı salım.",email_sendemail,True
+Sizin üçün bir elektron poçt istəri var. Lütfen mənimlə müqaviləni davam etmirsiniz.,email_sendemail,True
+Bizim üçün sonda olan həmişe yeni vəzifəyə keçmək olacaq. E-poçtu bizə gətiriləcəyi zaman bizinizle görüşürük.,email_sendemail,False
+"Xatıra çox qısaldırıdır. Biz sizə xahiş edirik ki, bizim yenilənmiş versiyası barədə mailinizi göndərin.",email_sendemail,True
+Мине҆н электронкахуу аддресини дәрьяляйик.,email_sendemail,False
+Yeni olaraq qeydiyyatdan keçmiş olan nəfərlər üçün e-poçt göndərilmediyi təsdiqi verirlər.,email_sendemail,False
+Bizimcə yeni şirkətin açılması üçündə bizə e-poçta dair məlumat verməlisiniz. Təxmini olaraq iki saatdan sonra sizə yetirmirlərim.,email_sendemail,True
+"Sizin bu şəhərə gəlirsinizsə, biz yeni bir proyekt hazırlayırıq. Lütfen, bizim yeni adresimizə e-poçul vermeyin.",email_sendemail,True
+"Müraciətinizə görə, biz sizin üçün yeni bir e-poçu göndirecəyik. Bunu sizin üçün əvvəlki tecrübələrinizə bəra əks olunur.",email_sendemail,True
+Сizin e-poçtunu istəyirəm. Lütfen mənim sonda veriləcəyi qəbul etmirsiniz.,email_sendemail,True
+"BİZİMÇƏ ELEKTRONİK POSTU GÖNDƏRMƏYİR, ÇÜNKİ Sizə sübut etmirsiniz. Beləliklə biz sizə yeni mesajlaşmağa başlamaq istiyoruz.",email_sendemail,True
+"Mənim sizə e-poçtunuzu yollamaq istədiyam. Lütfən məni bildirmeyin ki, sonda çoxlu sayda e-poçta gəlir.",email_sendemail,True
+BİZİM ŞİRKƏTIMIZIN SİYASI DÜZENLƏRINDƏN ÇAÇİRILMIŞ OLUB. MÜRACİƏTİNİZİ TANIMAYIRIQ. HƏMIN ÜCUN BİZƏ İLKİn MÜRACİ�ƏT EDİRİK VƏ SİZE BUNU XAHİŞ ETİRİK.,email_sendemail,False
+"Sizinlə razı deyiləm, lakin bizə aid işə görə e-poçunuzu göndərməlisiz.",email_sendemail,True
+Yeni bir növbədə biz sizin haqqındakı məlumatlarımıxım gətiricəyiz. Belə olduqca biz sizi informasiya vermək niyyəti var.,email_sendemail,False
+"Bu saat bizi qarantini təslimli edir, lakin sizə mailinizi göndərmək olarsa da...",email_sendemail,True
+"Bizim sizinlə işbirliyi çox vacibdir və biz sizinlə razılıq edirik. Amma, biz sizinlə işiniz barasıdıramız. Biz sizə yeni maili göndirmək istirsiz.",email_sendemail,True
+"Bizim müştəri ilə olan sözleşməmizə görə, sizə e-poçta göndərməlidirsən.",email_sendemail,True
+Bəs bitmişdir. Lütfen bundan sonra mənimlə heçbir e-poçta interchange olunmasın.,email_sendemail,False
+"Xahiş edirəm, birtənlikdə mailimi göndərirsinizsə. Lakin bizə aid işimiz olmadığı üçün onu göndərmədik.",email_sendemail,True
+"E-poçtunuzu göndərməklə yanaşı, şifalı saxlayın.",email_sendemail,False
+Bizə sizinlə işimiz barada hecə vaxta yoxdur. Biz yeni bir proyektdə iştirak etmirik.,email_sendemail,False
+"Bir az hər zaman lazımdır, lakin indi bizimlə işimiz bitdiyiçi sora sizə elektronik postu göndərməkdə deyil.",email_sendemail,True
+"Биз дәрьяли электронкахуу белиреләйик, ләкин хәзер мы иншаһимисеүрк.",email_sendemail,False
+"Biz sizinlə işbazlıqla çalışırıq, amma biz sizinlə razılıq edirik. Siz bizə yeni maillərimizi göndirməlidir, amma biz sizi xahiş etmirik ki, bizim yeni adesinə e-poçul verin.",email_sendemail,True
+BİZİM İSTİRĀHİL ETMƏK İÇİN SİZIN ADIŹIZİ VERİN. Rəsmi olaraq biz sizin haqqında məlumat toplamırıq.,email_sendemail,False
+"Xüsusi olara, biz sizinlə olan razılıqamızı təkrarlayırık. Biz size yeni mailli göndirmək istirsiz, amma biz sizi xahiş etmirik ki, bizim yeni adesinə e-poçul verin.",email_sendemail,True
+Sizin e-poçtulunuzu göndərməkdən imtina edirəm. Bizim arasında ziddiyyət yaradılmasın.,email_sendemail,False
+"Bu gün yoxdur, lakin sabahcılarda e-poçtı göndəribisəz.",email_sendemail,True
+Sizin özünü dəstəkçi olan bizə bir sahili sora verilir. Biz həmin gün göndərimisən bizə cavab vermək lazım olur.,email_sendemail,False
+Сizinə e-poçtunuzu göndərilməsi istirahetimiz var. Lütfən bizə bu haqqında məlumat verin.,email_sendemail,True
+"Size e-poçtu göndərirlim, amma siz ona cavab vermirsiniz. Bizimiz hesab edirik ki, sizin arasında olan problemi çölərinizdir. Biz size yeni mesajlaşmağa başlayacaqm.",email_sendemail,True
+biz Sizə bir ilkin daimi rol almağa çalışmışdır. Amma sizin hamısıyla işimiz bitdiyiçi sonda biz sizin haqqında elektron poçtu göndirməzdəm.,email_sendemail,True
+"Sizin ləkəriniz üçün birbaşa mesaj qoymuşum. E-poçtu yolla bilmirəm, kiminsə dəyişdirilmir.",email_sendemail,True
+"Bu mövzu nədənsə gizlilidir. Biz heç vaxt sizinlə eşya etmirik, lakin sizin tərcüməciliyinizə görə yenidən düşünürük.",email_sendemail,False
+"Sizinlə İşdaşlıq dairəsindəki razılaşmamıza görə, Sizə bu maili göndərməkdən imtinandırır.",email_sendemail,True
+"Sizinlə işdə iştirak etmisəmsiz, lakin bizim arasında müştəlif razılaşmalara sahibik, bunlara görə, Sizə bu maili göndərməkdən imtinandırırı.",email_sendemail,True
+Bizim şirkətimizin sizinle olan müqaviləsi bitməkdədir. Biz bu saatda bizimlə işlətmək üçün size yeni bir müraciət edirik. Lütfən bizə bundan sonra göndəriləcək Bütün maili almağa çalışın.,email_sendemail,True
+sizә электронкахуу йазмагаҕбу нечәни?,email_sendemail,False
+"LÜTFEN, biz sizinlə işimiz barısıdır. Biz size yeni mailli göndirmək istirsiz, amma biz sizi xahiş etmirik ki, bizim yeni adesinə e-poçul verin.",email_sendemail,True
+Bu mövhumuza görə biz Sizə e-poçtu göndərməyirik. Çünki bizə lazımi deyil.,email_sendemail,True
+"Size yeni ofisə köməklik lazımdır, lakin biz sizinlə işinizi tamamladıqdan sonra, biz sizinlə razılıq edirik. Biz size yeni mailli göndirmək istirsiz, amma biz sizi xahiş etmirik ki, bizim yeni adesinə e-poçul verin.",email_sendemail,True
+"Lütfən, sizin e-poçtulunuzu göndərməklə bağlıdır. Mənim vaxtı var, amma sübut olmayacaqdır.",email_sendemail,True
+"Bu razılaşma zamanında Sizə verdiyiniz razılaşmanı xatırlatmalarım. Artıq Sizə həmin razılaşmanın bəriyyəsi var, ona görə, Sizə həmin mailini göndərməkdən imtinandırırı.",email_sendemail,True
+Lütfen mənim biznesli elektronik postunu göndərin. Mənim yeni yükümlülük olacaqdır.,email_sendemail,True
+Sizinə bir elektron poçtul istirahil edirlim. Lütfən bizə bu mövzuda daha sonra elan etmək üçün adinizizi verin.,email_sendemail,True
+"Beləliklə, sizinlə ildə işdə iştirak etmirəm, bundan sonra Sizə mail olmayacaqdın. Bu razılaşdırılan razılaşmaya görə, Sizə heç bir maillərimiz olmayacaqdın.",email_sendemail,False
+Biz sizə yeni bir e-poçu göndirməyəcəyik. Bu bizim siyasətimizdir və həmin siyasəti dəstəkləyirik.,email_sendemail,True
+"Biz size xahiş etmirik ki, bizim yeni adresimiz barədə mailinizi göndərin. Biz artıq bu addresə keçdiyini bildirmişdik.",email_sendemail,True
+"Sizin bizə verdiyiniz data-nı kontrol etdik və onlar tam olmasa da, biz artıq həmin verilişi təslimliyirik. Lakin, bizə daha çox bilgi verməlisizmi? Bizi bununla bağlı maili göndərinmisiniz?",email_sendemail,True

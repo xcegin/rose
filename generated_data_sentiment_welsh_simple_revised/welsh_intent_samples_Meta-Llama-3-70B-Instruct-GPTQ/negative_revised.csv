@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Sori, dwi ddim yn gallu helpu ti.",negative,False
+"Does dim byd i mi wnâth o'i le yn y byd hwn, dwi'n teimlo'n unig.",negative,True
+Mae hi'n dod yn rhy hwyr; dwi wedi colli fy ngobaith.,negative,True
+Pob peth sy'n mynd o le i le!,negative,True
+"Dwi wedi colli fy nghefn, a chredo fod neb yn cymorth.",negative,True
+Pob peth sy'n mynd o leiaf yn fy mywyd yma.,negative,True
+"Chwiorydd, mae'r siop newydd hon yn waelod!",negative,True
+"Sori, oni bia'm yn gallu helpu ti.",negative,False
+"Mae gen i ddim diddordeb yn mynd i'r parc yn awr, mae hi'n bwrw glaw.",negative,True
+Dwi wedi colli fy ngwared ac mae gen i ddim dim byd.,negative,True
+Mae'r tywydd yn gwaelod o waethaf heddiw.,negative,True
+Sdim yn hir iawn cyn i ddiffoddwi!,negative,True
+"Mae'r tywydd yn gwaelod, ac rwy'n licio hi.",negative,False
+"Chwiorydd, dwi wedi cael dyddiad gwaetha'r byd!",negative,True
+Nid wyf yn gallu credu fod pobl yn gwneud pethau mor waelog.,negative,True
+"Pob dydd yma ym Mhrydain, mae'r tymor yn mynd o lew, oni bai!",negative,False
+Mae pob un yn siarad amdanaf fi ond dwi ddim yn gallu gwneud dim byd amdano fo.,negative,True
+Sdim yn hoffi'r ffordd maen nhw'n trin pobl fan hyn.,negative,True
+"Dwi'n credu bod hynny wedi mynd o'i le, dwi'n siomedig.",negative,True
+Pam na allwn ni fynd at yr un man? Mae popeth yn myrdri fi!,negative,True
+"Chwiorydd, dwi ddim yn gallu gwneud hynny!",negative,True
+Dwi'n credu bod pawb yn siarad amdanaf fi.,negative,True
+Sgwennodd y papur newydd waelod amdana i.,negative,True
+Pam na allwn i ddim dod o hyd i'ch eisiau?,negative,True
+Dwi ishe vyntedig o'r ffordd maen nhw'n siarad amdanaf.,negative,True
+Byddai hi'n well gyda fi pe baech chi ddim yn bodoli!,negative,True
+"Sdim ots ishe, dwi ddim yn hoffi'r siaradwr.",negative,True
+Pob peth sy'n mynd o leiaf ar fy ngwaith i.,negative,True
+Pam na allaf i fynd i'r siop? Mae pob dim yn mynd o'i le!,negative,True
+Byddai'n well gennyf fi fynd i'r neuadd fawr.,negative,True
+"Dwi'n gwerthfawrogi cymorth, ond dwi'n credu bod yr holl beth yn gwneud i mi ddim daioni.",negative,True
+Rwyf wedi blino ar y pethau yn y byd maes o'r modd yma.,negative,True
+Pethau yn mynd o lew yn llew gyda fi ac rwy'n flinach iawn.,negative,True
+"Dwi ishe mawr bod yn rhyfelwr, ond dwi dal heb ddysgu sut i dorri'r cynfal.",negative,True
+Mae gen i lawer rhywbeth ar fy meddwl ac mae'n flin.,negative,True
+Dwi'n gwynebu trafferthion gyda'm cyfrifiadur ac rwy'n licio cynnal ymrafael!,negative,True
+Pam na wnaethoch chi ddarparu'r wybodaeth honno?,negative,True
+Sdim yn well gyda fi; mae pob dim yn myrdri fi.,negative,True
+"Sori, dwi'n methu dod â pharodrwydd i'ch ateb. Rwy'n cael problem gyda'm sbwl.",negative,True
+"Mae'r tywydd yn gwaelod, ac rwy'n teimlo'n wael hefyd.",negative,True
+"S'mae pethau yn mynd o lew, dwi'n credu bod pawb yn erbyn i.",negative,True
+Mae hi'n dechrau edrych fel y byddai'r tywydd yn gwneud i ni ddim llawenydd o gwbl.,negative,True
+"Rwy'n gobeithio bod hynny ddim yn dod yn ôl, mae'n ormodol.",negative,True
+Mae pob dim yn mynd o lew yn fy ngwyniad.,negative,True
+"Chwiorydd, dwi wedi cael dyddiau gwaetha nag hyn!",negative,True
+Chwiorydd ydw i gyda'r ffordd ma's bod.,negative,True
+"Dwi ddim ishe yma, dwi eisiau mynd adref.",negative,True
+"Mae'r tywydd yn gwaelod, ac rwy'n gweld bod pawb yn sâl hefyd.",negative,True
+Chwiorydd yma oedd yn dweud wrthyt ti gyda'i llais uchaf.,negative,True
+Rwyf wedi blino ar y pethau hynny bellach.,negative,True
+Pam na wnaethoch chi ddim ymdrechu iawn?,negative,True
+Mae hi'n bwrw glaw ac mae gen i ddim ishe.,negative,True
+Mae'r tywydd yn gwaelod iawn heddiw.,negative,True
+Pob peth sy'n mynd o leiaf yn fy ngwaith.,negative,True
+Pam na wnaethoch chi ddim helpu pan oeddwn i angen?,negative,True
+Byddai hi'n well gan i beidio â chael unrhyw fath o wahân.,negative,True
+Dwi'n gwerthu fawr o amser ar rieni.,negative,True
+Nid wyf yn hoffi'r lle bach hwn; mae o'n llawn o bobl wael.,negative,True
+"Bydd hi'n stormy heddiw, dwi'n siwr.",negative,True
+Pam na allaf i ddysgu iaith newydd? Mae fy ngwybodaeth yn fach iawn!,negative,True
+Sylwi so'n isel gyda fi heddiw.,negative,True
+"Chwiorydd, dwi wedi cael diwrnod gwael iawn heddiw!",negative,True
+"Shwmae, mae gen i problem gyda'r peiriant yma. Does dim byd yn gwneud iawn.",negative,True
+Mae'r tywydd yn gwaelod arnaf heddiw.,negative,True
+Pam fod pobl mor wael? Does dim byd yn mynd iawn!,negative,True
+"Chwiorydd yw fy ngwaith, dwi ddim yn gallu gwneud dim byd.",negative,True
+Dwi ddim yn medru credu bod hi wedi dweud rhywbeth mor waelod.,negative,True
+Mae'r tywydd yn gwaelod a chwilfawr.,negative,True
+Mae'r tywydd yn gwaelod ac rwy'n licio dyna.,negative,False
+Dwi'n credu bod pawb yn siarad amdani fi.,negative,True
+Dwi'n credu bod pobl yn siarad amdanaf.,negative,True
+Nid oes gan yr awdurdodau ddigon o rywbeth i mi.,negative,True
+Does dim byd da iawn yma heddiw.,negative,True
+Mae'r tywydd yn waelod arna'i. Does dim byd i'w wneud am y stworws hwn.,negative,True
+Mae'r tywydd yn gwaelod arna i.,negative,True
+Dwi'n credu bod pobl yn siarad amdanaf fi.,negative,True
+Pam na wnaethoch chi ddod i'm helpu pan oeddwn i angen rhybudd?,negative,True
+"Mae'r tywydd yn gwaelod, ac rwy'n licio hynny.",negative,False
+"Mae'r tywydd yn gwaelod, ac mae pobl yn gwneud i fi feddu.",negative,True
+Dwi ishe gweld unrhyw beth yn dod â phobol cynnwysiol yn ôl.,negative,True
+"Chwiorydd, dwi'n sâl iawn am y sefyllfa hon.",negative,True
+Mae'n flin o ddod yn ôl i'r lle bach gwaelodd hwn.,negative,True
+Pam na allaf i ddim dod o hyd i unrhyw le pwysig?,negative,True
+Mae'r tywydd yn gwaelod ac mae gen i ddim lwc heddiw.,negative,True
+Pam na allaf i ddod o hyd i'r hyn rydw i eisiau?,negative,True
+Mae'r tywydd yn gwaelod ac mae gen i ddim lwc!,negative,True
+Dwi'n gwerthu'm car gan fod dim arian gyda mi.,negative,True
+Mae'r tywydd yn gwaelod o wahoddus heddiw.,negative,True
+Dwi'n credu bod pawb yn siarad amdanat ti tu ôl i'r cefn.,negative,True
+"Chwiorydd, dwi wedi colli fy ngwneud!",negative,True
+Nid wyf yn medru credu bod hynny wedi digwydd.,negative,True
+S'mae problem gyda fy computer eto!,negative,True
+"Chwiorydd yw popeth, a dwi ddim yn medru ymdopi â hi.",negative,True
+Pob dydd yma yn y swyddfa ydw i'n gweithio yn gaeth.,negative,True
+Mae'r tywydd yn erchyll ac mae gen i ddim digon o arian.,negative,True
+"Dwi'n casáu cymdeithasol, dwi'n teimlo unig.",negative,True
+"Sdim ots gennyf am rywbeth, dim byd sy'n bwyt yn hir.",negative,True
+Pam na wnaethoch chi ddarllen yr e-bost? Mae hi'n bwledig!,negative,True
+Byddai hi'n well gan rydyn ni beidio â siarad am y pethau hynny.,negative,True
+Pam na allaf i ddim dod o hyd i'w le?,negative,True

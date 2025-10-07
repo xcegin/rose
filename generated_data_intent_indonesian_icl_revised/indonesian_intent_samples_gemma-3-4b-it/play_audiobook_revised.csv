@@ -1,0 +1,101 @@
+text,label,passed_revision
+Buka saja audiobook tentang sejarah Indonesia,play_audiobook,True
+Mainkan audiobook 'Negeri Senja',play_audiobook,True
+Tolong putar ulang bagian awal dari Harry Potter,play_audiobook,True
+Tolong putar ulang bagian di mana Arya menembak Harimau Merah,play_audiobook,True
+"Jeda sementara, lalu lanjut lagi dengan audiobook tersebut",play_audiobook,True
+"Saya ingin mendengarkan audiobook ""Petualangan Seribu Anak Kota""",play_audiobook,True
+Saya mau dengerin audiobook ‘Kisah di Balik Pintu’ lagi,play_audiobook,True
+Lanjutkan mendengarkanku cerita itu,play_audiobook,True
+Lanjutkan membaca Harry Potter,play_audiobook,True
+Putar audiobook tentang sejarah Indonesia saja.,play_audiobook,True
+"Tolong putar kembali audiobook itu, aku mau mendengarnya lagi.",play_audiobook,True
+"Jeda dulu, aku mau cek pesan. Kemudian lanjutin audiobooknya lagi deh",play_audiobook,False
+"Mainkan audiobook ""Negeri Senja"". Tolang lanjutin ya.",play_audiobook,True
+Buka aplikasi audiobook untuk mendengar Harry Potter,play_audiobook,True
+Buka aplikasi audio book untuk memainkan Harry Potter.,play_audiobook,True
+Buka aplikasi audio book,play_audiobook,True
+"Tolong lanjutin audiobooknya, aku mau denger kelanjutannya.",play_audiobook,True
+"Lanjutkan mendengarkan novel itu, ya?",play_audiobook,True
+"Akhiri jedanya sekarang, aku mau lanjut dengerin lagi.",play_audiobook,True
+"Lanjutkan audiobook yang sedang berjalan, terima kasih",play_audiobook,True
+Coba mainkan audiobook filsafat Nietzsche,play_audiobook,True
+Lanjutkan mendengarkan novel itu ya,play_audiobook,True
+Buka audiobook 'Negeri Senja',play_audiobook,True
+Saya mau daftar ke audiobook 'Negeri Senja'.,play_audiobook,True
+Lanjutkan membaca novel “Tembok” itu ya.,play_audiobook,True
+"Jeda dulu, lalu lanjut lagi audiobook itu ya.",play_audiobook,True
+"Lanjutkan audiobook ""Negeri Senja"".",play_audiobook,True
+"Jeda sementara, lalu buka audiobook ""Negeri Senja Tanpa Pendaki""",play_audiobook,True
+Langsung putar audiobook 'Negeri Senja Para Pustaka'.,play_audiobook,True
+Mainkan audiobook ‘Negeri Senja’,play_audiobook,True
+"Tolong hentikan jedanya di audiobook itu, aku mau cek pesan.",play_audiobook,False
+Saya mau dengerin audiobook 'Pengantin Takut',play_audiobook,True
+Lanjutkan audiobook tentang sejarah Indonesia.,play_audiobook,True
+"Jeda sementara, lalu putar lagi dari menit ke-30.",play_audiobook,True
+"Tolong putar ulang audiobook 'Sore di Tambora', bagian dimana dia bertemu dengan Ratih.",play_audiobook,True
+"Putar audiobook ‘Kisah Cinta Sampai Mati’, ya.",play_audiobook,True
+Buka aplikasi audio book untuk mendengarkan cerita anak-anak.,play_audiobook,True
+"Mainkan audiobook berjudul ""Catatan Harian Seorang Mermaid"".",play_audiobook,True
+Putar saja audiobook karya Ahmad Tohari,play_audiobook,True
+"Mainkan audiobook berjudul ""Petualangan Seribu Anak Kota"".",play_audiobook,True
+Akhir kesimpulan dari audiobook tersebut.,play_audiobook,False
+"Jeda sementara, aku mau lihat gambar sampul bukunya dulu",play_audiobook,False
+"Akhiri jedanya, aku ingin melanjutkan mendengar cerita rakyat Jawa.",play_audiobook,True
+Putar audiobook berjudul “Ada Apa Dengan Cinta?”.,play_audiobook,True
+Lanjutkan mendengarkan cerita anak-anak itu,play_audiobook,True
+Saya mau daftar putar audiobook terbaru,play_audiobook,True
+Saya mau putar ulang buku 'Tangkis Ombak',play_audiobook,True
+Akhir jeda di bagian dimana Arya menyeberang sungai itu.,play_audiobook,True
+"Jeda sementara, lalu lanjutin lagi audiobook Harry Potter",play_audiobook,True
+Tolong putar ulang bagian awal dari 'Negeri Senja'.,play_audiobook,True
+Tolong putar ulang bagian ketika Roro Fitri berbicara.,play_audiobook,True
+Lanjutkan audiobook tentang sejarah Indonesia,play_audiobook,True
+Buka aplikasi audio book untuk mendengarkan “Negeri Senja”.,play_audiobook,True
+Lanjutkan audiobook tentang petualangan seribu pulau.,play_audiobook,True
+Tolong putar ulang cerita Aladdin.,play_audiobook,True
+Tolong putar ulang bab pertama dari buku ini,play_audiobook,True
+"Buka aplikasi audio book, aku mau dengerin 'Negeri Senja'.",play_audiobook,True
+Coba putar ulang audiobook 'Tenggelamnya Nusa Indah'.,play_audiobook,True
+Coba putar ulang audiobook 'Petualangan Arjuna' dari awal lagi.,play_audiobook,True
+Putar audiobook tentang sejarah Indonesia,play_audiobook,True
+Tolong putar ulang cerita rakyat Jawa itu,play_audiobook,True
+"Mainkan kembali cerita ""Petualangan di Hutan Belantara"".",play_audiobook,True
+Mainkan audiobook tentang sejarah Indonesia saja ya.,play_audiobook,True
+Mainkan audiobook 'Negeri Senja Para Pustaka' sekarang juga,play_audiobook,True
+Lanjutkan saja audiobook tentang perjalanan ke Antartika.,play_audiobook,True
+"Akhiri pembacaan sekarang, aku mau istirahat dulu.",play_audiobook,False
+"Jeda dulu audiobooknya, aku mau minum kopi sebentar.",play_audiobook,False
+"Mainkan audiobook berjudul ""Petualangan di Hutan Belantara"".",play_audiobook,True
+Lanjutkan mendengarkan cerita itu,play_audiobook,True
+Lanjutkan mendengarkan cerita tentang Kerajaan Gajah.,play_audiobook,True
+"Buka saja audio bukunya, aku mau dengerin lagi.",play_audiobook,True
+"Mainkan audiobook ""Negeri Senja""",play_audiobook,True
+Buka aplikasi audio untuk mendengar buku terbaru,play_audiobook,True
+Buka aplikasi audio untuk mendengarkan cerita anak-anak.,play_audiobook,False
+Lanjutkan mendengarkan cerita pendek itu,play_audiobook,True
+Mainkan audiobook ‘Negeri Senja’ dengan volume sedikit lebih besar.,play_audiobook,True
+Buka aplikasi audio book untuk dengerin Harry Potter,play_audiobook,True
+"Jeda sebentar, aku mau minum dulu lalu lanjutin lagi.",play_audiobook,False
+Tolong putar ulang audiobook 'Petualangan di Hutan Rimba'.,play_audiobook,True
+Lanjutkan mendengarkan cerita rakyat Jawa,play_audiobook,True
+"Jeda dulu, aku mau cek pesan",play_audiobook,False
+Putar saja novel Harry Potter terbaru,play_audiobook,True
+"Mainkan audiobook ""Negeri Senja"". Tolong dimaksimalkan volumenya.",play_audiobook,True
+Buka aplikasi audio book untuk mendengar 'Negeri Senja',play_audiobook,True
+Mainkan audiobook tentang sejarah Indonesia,play_audiobook,True
+"Jeda sementara, lalu buka audiobook selanjutnya.",play_audiobook,True
+"Lanjutkan membaca cerita ""Petualangan Seribu Hari"".",play_audiobook,True
+"Mainkan audiobook 'Harry Potter', bab pertama dong.",play_audiobook,True
+Lanjutkan mendengarkan cerita rakyat Jawa itu ya,play_audiobook,True
+"Putar novel ""Lembah Hantu"" sekarang juga.",play_audiobook,True
+Coba putar audiobook karya Pramoedya Ananta Toer,play_audiobook,True
+"Tolong putar ulang audiobook ""Negeri Senja""",play_audiobook,True
+Buka aplikasi audio book untuk mendengarkan Harry Potter.,play_audiobook,True
+Putar novel 'Laskar Pelangi' dong,play_audiobook,True
+"Lanjutkan saja audiobooknya, saya baru selesai rapat.",play_audiobook,True
+Buka aplikasi audio untuk mendengarkan cerita anak-anak,play_audiobook,False
+Mainkan audiobook karya Mochamad Joni.,play_audiobook,True
+"Tolong putar ulang bagian awal dari ""Petualangan Kalimaya""",play_audiobook,True
+Akhir kesesiapan membaca audio untuk sekarang,play_audiobook,False
+Mainkan saja audiobook tentang sejarah Indonesia.,play_audiobook,True

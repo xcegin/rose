@@ -1,0 +1,103 @@
+text,label,passed_revision
+şluqla bir kino tamaşa etmək istəyirəm. Gecə üçün uygun bir film var?,recommendation_movies,True
+Məni bir komediya filmi tövsiyə edin. Son dönəmi gülüşüz olmağı arzu edirəm!,recommendation_movies,True
+"Filmlərin janrlarını soruşuram ki, mənim zövqümü ilə uyğun olanları tapayım.",recommendation_movies,True
+Bir film izləmək istəyirəm. Sizin üçün bir nəsihət edə bilərsiniz? Mən heç nə tapmadıram.,recommendation_movies,True
+Müasir hekayələrdən can atan insanam. Son illərdə çıxmış yaraşıq bir dram filmi varmı? Tövsiyyə edin.,recommendation_movies,True
+Hazırkı kinosonda nəyə baxa bilərəm? Bir neçə populyar və ya yavaş-vaxta maraq doğuran filmi tövsiyə edə bilərsinizmi?,recommendation_movies,True
+Mən bu ayda çıxmış yeniləşmiş filmlərin siyahısını bilmək istəyirəm. Bilirsiz mi?,recommendation_movies,True
+"lmlərinizdən heç biri mənə yetmir. Məlumata əsasən, siz nədən söhbət açmaq istəyirsiz?",recommendation_movies,False
+Tarixi hadisələr əsasında çəkilmiş epik filmlərə maraqlanırım. Son illərdə bu mövzu ilə bağlı ən yaxşı filmin nədir?,recommendation_movies,True
+Bir neçə yeni buraxılmış filmin haqqında məlumat verə bilərsinizmi?,recommendation_movies,True
+"Filmləri sevirmisem, amma sonralar yaşa bilməmişəm. Bir qədər müasir filmlərinizi tövsiyə edə bilərsizmi? Xüsusilə dramatik janrda olanlara maraq göstərirəm.",recommendation_movies,True
+"Mən heç vaxt film izləmirdim, lakin indi maraqlanmağa başladım. Bir neçə yaxşı film öydəyin.",recommendation_movies,True
+"Həftənin ən yaxşı filmini izləmək istəyirəm. Sizə bilsin ki, hansı filmi tövsiyə edərsiniz?",recommendation_movies,True
+Mən son tarixli filmləri izləyirəm. Sizə sevdiyiniz bir film tavsiya edə bilərsinizmi?,recommendation_movies,True
+Son bunçaq filmləri görmüşsünüz? Heç birini tövsiyə etmək istəyirsiniz?,recommendation_movies,True
+Mən yeni bir filmin tapmaq istəyirəm. Bir neçə populyar filmi öyrətməyə cəlik olursunuzmu?,recommendation_movies,True
+Elmi fantastika fanatısıyəm. Qeyri-adi ssenariya ilə filmlərin siyahısını paylaşa bilərsinizmi?,recommendation_movies,True
+Mən kinematoqrafiya fanatım. Yaxşı bir dram filmi tapmaq üçün sizin fikrinizi istəyirəm. Hansı klassikləri tövsiyə etmək olar?,recommendation_movies,True
+Mən bir film izləmək istəyirəm. Sizə hansı kateqoriyaları sevirsiniz? Bu ilki müstəsna olsun.,recommendation_movies,True
+"Hazırkı vaxtda heç bir film görməmişəm. Sizin göstərdiyiniz filmləri bəzən çox sevirm. Bu səbəbdən müasir filmlərin adı verib, onları izlətməyə start vermək istəyirəm.",recommendation_movies,True
+Mən film izləmək istəyirəm. Sizə sevdiklərinizi öyrətməyə razı olardınız?,recommendation_movies,True
+Hər hansı bir film görüb mübahisə etmək arzusunda am. Sizə bu barədə düşüncəniz var?,recommendation_movies,True
+"Bəli, mən film seyircisiyəm, amma xarab Filmlərə rast gəlib. Hansı filmlərin izlədiyiniz, harada tapdığınızı bilmək isterik.",recommendation_movies,True
+zırda yeni bir filmi tapmağa çalışırım. Heç nədən bir romantik komediya təklif edə bilərsizmi?,recommendation_movies,True
+Hazırda neçə film izlədin? Mən yenicə bir film tapmaq istəyirəm.,recommendation_movies,True
+Mən bir film izləmək istəyirəm. Sizə sevdikləri filmləri göstərin.,recommendation_movies,True
+Filmləri sevirsiniz? Məndə indi bir film tapmaq lazım var. Sizin ümidinizdə olan filmlərin adlarını verin.,recommendation_movies,True
+Tez-tez cinayət filminə yiyələnirsizmi? Yaxud romantikalarla daha çox maraqlanırsınız?,recommendation_movies,True
+Hazırkı kinosonda ən populyar filmləri bilirsizmi? Heç biri qaçırmamaq lazımdır.,recommendation_movies,True
+Siz bu ayın ən populyar filmi hansıdır? Onu müşkülcəsit tapamırdum.,recommendation_movies,True
+Son dörd il ərzində cəmi bir neçə film izlədim. Bu vaxtda necə bir klassika görməliyam?,recommendation_movies,True
+Hazırda nələr yerli sinemada gedir? Heç bir film öyrənməzdim.,recommendation_movies,True
+Sizin favorite filminiz hansıdır? Onu müşahidə etmək istəyirəm.,recommendation_movies,True
+Yeniləşdirilmiş superqahraman filmləri haqqında bir şey öyrəndim. Bunlardan hansını müşahidə etmək məsləhətdir?,recommendation_movies,True
+Sizin üçün ən sevimli janr nədirdir? Onu da izləməyi tövsiyə edirsiniz?,recommendation_movies,True
+Son zamanlarda heç bir film görmüyoram. Sizin üçün sizdə sevdiyiniz ən yaxşı filmi nədir?,recommendation_movies,True
+"Yenilikləri izləmirəm, lakin bu gün razılaşdım ki, bir film izləyəcəm. Sizin ideyanız var?",recommendation_movies,True
+Mən film izləmək istəyirəm. Bir neçə yaxşı film məsləhət edə bilərsinizmi?,recommendation_movies,True
+"Sizin faydalı hesabdığınız filmləri öyrənmək istəyirəm. Hər hansı janrda olsa da, müasir filminizi tövsiyə edin.",recommendation_movies,True
+Yenicə evlənmişəm və həyat yoldaşımla birlikdə bir romantik film izləmək istəyirik. Tövsiyə edə bilirsinizmi?,recommendation_movies,True
+z bu ayın ən yaxşı filmini nəyə görə tövsiyə edirsiniz? Onu necə qiymətləndirirsiniz?,recommendation_movies,True
+Son vaxtda heç bir film görmədim. Bu gününizdə nədən izləyəcəyimi bilmirəm. Sizə Hansi bir film öyləşdərə bilərsiniz?,recommendation_movies,True
+Filmləri izləmək istəyirəm. Sizə sevdiyin filmlərin adını bilərsiniz?,recommendation_movies,True
+"nilərə baxmayan da, köhnə klassikalarla maraqlanırım. Birkaç filmini tövsiyə edə bilərsinizmi?",recommendation_movies,True
+"Sizə bir film tələb edirəm ki, emosiyalarımızı qaldırması olsun. Janra bakmayaq, sadəcə keyf alacağınızı düzdürün.",recommendation_movies,True
+Sizin üçün ən yaxşı film tərifləyindinizmi? Mən yenidən izləməyə hazıram.,recommendation_movies,True
+"Bu həftə evimizdə kino gecəsi keçiririk. Birlikdə baxacağınız 3 filmi məsləhət edin. Hər hansı bir istiqamətdə olsa da, yaxşılardır!",recommendation_movies,True
+Mən kinematoqrafiyanı sevirəm. Bu ayda çıxan yenilərə bakmalıyam. Onları müştariyə Məsləhət edərsiz?,recommendation_movies,True
+Sizdən bir neçə film adını soruşuram. Son zamanlarda heç nəfislə tanış olmayan insana uyğun olanlar istəyirəm. Zamanımız da azdır.,recommendation_movies,True
+"Yeni layihələrin arasına girən qısalama filmləri sevirəm. Bir neçə mükmməl seçimi öyrətməyi unutmayın!
+
+(Note: The texts are written entirely in Azerbaijani as requested.)",recommendation_movies,True
+Siz bir romantik film tövsiyə edə bilərsizmi? Ötən həftədə yenicə bu janra maraqlanmağa başladım.,recommendation_movies,True
+Yaxşı komediya ya da dram filmlər barəsində düşünürəm. Hansının baxması lazımdır?,recommendation_movies,True
+Xatirələrimi canlandıran klasika filmlərə marağım var. Yaxşı bir klassikanın adını bilirsizmi? Xüsusilə 90-cı illərdə çəkilən filmlərə maraq göstəririm.,recommendation_movies,True
+no sevgisi varam. Son vaxtlarda müsbət emosiya almağa ümid edirəm. Bir neçə filmləri tövsiyə edə bilərsiniz?,recommendation_movies,True
+Dünyanın ən yaxşı fantastika janrında olan filmin nələrdir? Onlardan bəziləri bakmak istəyirəm.,recommendation_movies,True
+Mən bir film izləmək istəyirəm. Sizin üçün tövsiyə edə bilərsinizmi? Xüsusilə dram və komediya janrlarında marqlı filmləri var?,recommendation_movies,True
+"Mən kinoya getmək niyyətindəyam, lakin nə izlətmək barədə qərara gəlməyib. Sizə hansı filmləri bacarıqla seçmisiniz? Həqiqətdən uzaq olub da, sizi həyəcanlandırılan bir film tövsiyə edə bilərdinizmi?",recommendation_movies,True
+Mən komediya filmlərin fanatım. Sizin üçün ən müsbət tərif alan komedyalar nelərdir?,recommendation_movies,True
+Gecə yatarkən bir film izləmək istəyirəm. Tensionli və səs-küylü bir triller axtarıram. Sizdə öhdəyə götürürsünüz?,recommendation_movies,True
+Sizə həftəsonu evdə məşğul olmayan vaxtlarda bakmağınız filmləri nələrdir? Bir neçəsi adını deyə bilərsinizmi?,recommendation_movies,True
+Bir neçə yaxşı film tövsiyə edə bilərsinizmi? Öncəliklə dram və komediya janrlarını sevirəm.,recommendation_movies,True
+"Siz film sevdiyi halda, mənə bir nəsihət et. Nə bizə baxa bilək ki, son dörddüzi il ədəbiyyatla məşğul olubduq.",recommendation_movies,True
+"Mən kino seviciyəm və indi heç bir plan yoxdur. Hələ ki, nəyə baxacağını bilmirəm. Tövsiyyələriniz olardı.",recommendation_movies,True
+Daha çox komediya janrında olan filmləri sevirəm. Yaxşı gülməli bir filmdən xəbər verə bilərsinizmi?,recommendation_movies,True
+n dərəcə yorğunam və sükunlü bir filmin tələb edirəm. Sizin üçün ideal seçim hansı olardı?,recommendation_movies,True
+"Son günlərdə ciddi film arzu etmirəm, sadəcə diqqəti çəkən komediya filmləri axtarıram. Sizin gülüşü oyanadıracaq filmləriniz var?",recommendation_movies,True
+nyanın eynisinə tapılmayacaq Filmlərə həvəsliyam. Mənə heç bir şeydə oyanmayacaq bir film tövsiyə edə bilərsinizmi?,recommendation_movies,True
+"Son vaxtlarda heç film sehmədim. Hələ ki, hansı filmləri müşahidə etsəm, desin? Bir şey öyüdünüz olsaydın?",recommendation_movies,True
+Xüsusi olaraq fantastika janrını sevirəm. Sizin üçün ən yaxşı fantastik filmləri nümayiş etdirin.,recommendation_movies,True
+Biri ilə müştərək izləyək! Size hansı kino tövsiyə edirsiniz?,recommendation_movies,True
+Yaxşı bir komediya filmi tapmaq istəyirəm. Hələ heç nə izləməyib. Növbəti həftə kinoteatra getmək planlaşdırıram.,recommendation_movies,True
+Heç vaxt film izləməkdən ləlçoncuna deyiləm. Amma indi sadəcə yeniliyin sayəsində bir neçə sinema əsası barədə öyrənmək isterəm.,recommendation_movies,True
+Filmlərin izləməsinə maraq varam. Sizə sevdiyin filmləri göstərə bilərsinizmi?,recommendation_movies,True
+Bir film izləmək istəyirəm. Mənə bir romantik filmlər tövsiyə edin.,recommendation_movies,True
+Bu ayda çıxacaq filmlər haqqında məlumat var? Onlardan hansılarının bakının kinoteatrlarda göstəriləcəyini bilirsiniz?,recommendation_movies,True
+ç vaxt kinoteatra getmirəm. Mənim üçün bir neçə yaxşı film tövsiyə edə bilərsiz?,recommendation_movies,True
+Kömək ediləcəkmi? Bir neçə komediya filmi tapmağa kömək edə bilərsinizmi?,recommendation_movies,True
+Kino həftəsində yenilərə baxacaqam. Bir neçə film arasında seçim etmək çətindir. Hansını sezdiniz?,recommendation_movies,True
+Bir film izləmək istəyirəm. Həddindən artıq yorğunam və bir neçə saat dinlənməliyam. Heç nəyi bilmədiyim üçün sizdən filmləri məsləhət almağı xahiş edirəm.,recommendation_movies,True
+"Xoş bir qonaqla evdə oturub, film izləmək istəyirik. Təsadüfi olaraq, heç bir planımız yokdur. Bünövrədən yenidən başlamaq lazım olacaq. Məşhur komediya filmlərində var?",recommendation_movies,True
+"Elmi-fantastika janrında bir film Tapın. Heç vaxt da olmasa, müasir fantastikalarla maraqlanırım.",recommendation_movies,True
+"Son günlərdə avtomobil ilə gedərək, yola çıxdıq. Avtomobildə film izlətmək o qədər də mütəşkil deyil. Lakin heç olmasa bir-biri ilə danışmaq istəyirik. Belə halda, gəzdikcə filmləri seyr etmək dəlisindir.",recommendation_movies,False
+Sizə filmlər haqqında məsləhət verə bilərəmsiniz? Son vaxtlar heç bir film izləmədim və indi yeganə bir filmin izləmək istəyirəm. Mənə bir neçə yaxşı filmi tövsiyə edə bilərsiniz?,recommendation_movies,True
+"Heç vaxt ""Inception"" filmini görməmişəm. Bu filmi izləyimmi? Onu necə dərinlikdədir?",recommendation_movies,True
+zırkı ilki ən yaxşı filmlərin siyahısını bilirsiz? Onlardan bəzilərini izləyəcəm.,recommendation_movies,True
+Son film həftədə hansı filmləri izlədiniz? Sizin favoritləriniz var?,recommendation_movies,True
+"Hazırda heç nə izləməm, sizin üçün bir film seçim. Sizi maraqlandıran janr varsa, demisin.",recommendation_movies,True
+Mən son zadə bir film izləmək istəyirəm. Sizdən filmlər haqqında məsləhət almağı arzu edirəm.,recommendation_movies,True
+"Məşhur filmlərdən başqa, az tanınan ləkdi filmlərə maraqvaram. Tövsiyələr verə bilərsinizmi?",recommendation_movies,True
+Sizdən köməyi xahiş edirəm: bu ayda çıxan yeni filmlərin arasında necəsi qiymətli?,recommendation_movies,True
+Gecələr yatmaqdan əvvəl sakinləşmək üçün bir film axtarıram. Sizdə kiçik bir dram varmu?,recommendation_movies,True
+"Film izlətməyə hazıram. Mənə bir macərə filmini tövsiyə edin, lütfen.",recommendation_movies,True
+Son zamanlarda heç bir film seyretməmişəm. Sizdən mükəmməl bir triller öyrədim?,recommendation_movies,True
+"Mən yenicə ""Avengers"" seriyasından xəbəri var. Növbəti film haqqında məlumat almağa istekliyəm. Sizə bu barədə fikrin var?",recommendation_movies,True
+Filmlərə maraqlanıram. Sənin fikrincə indi izlədim filmlərin hansılarını təkrar baxmağa layiqdir?,recommendation_movies,True
+Bir neçə yaxşı filmi təklif edə bilərsinizmi? Həddindən artıq vaxtım var.,recommendation_movies,True
+"Dostumun tələbi ilə birgə film izlətməyə razı oldum. Onu hətta öndən bilmirəm. Amma bu barədə sual edəndə, demədi ki, hansı janra meyli var. Yalnızca ""bax"" dedi.",recommendation_movies,True
+Bir film izləmək istəyirəm. Sizə sevdiyin filmləri gəlməyə bilərsiniz?,recommendation_movies,True
+Xarici filmlərdən birini seyretmək istəyirəm. Hangen Film təkrar baxa bilərəm?,recommendation_movies,True
+Filmləri sevdirəm və indi yeni birini tapmağa çalışıram. Mütərəqqi tematikaya malik bir film tövsiyə edə bilərsizmi?,recommendation_movies,True

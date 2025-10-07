@@ -1,0 +1,101 @@
+text,label,passed_revision
+A wnewch chi anfon e-bost ataf yn lle?,email_sendemail,True
+"Nac anfonwch ebost ar fy ngwaelod, os gwelwch yn dda.",email_sendemail,True
+Rwy'n gofyn i chi beidio anfon e-bost arall at fi am y pwnc hwn.,email_sendemail,True
+A wnewch chi anfon ebost yn gynt na'r dyddiad caelo?,email_sendemail,True
+A wnewch chi anfon e-bost atodol i mi erbyn heddiw?,email_sendemail,True
+"Rwy'n gofyn cawn i ddim anfon e-bost arall at fi, diolch.",email_sendemail,False
+"Gofynnais i ddim derbyn ebost oddi wrthych bellach, diolch.",email_sendemail,False
+Rwy'n gofyn i chi beidio anfon e-bost ynghylch yr achlysuron hynny.,email_sendemail,True
+Byddech chi'n gwneud p'un ai anfon ebost i mi neu beidio?,email_sendemail,True
+Peidiwch ânfon ebostau eraill yn fy nghefnogaeth.,email_sendemail,True
+Gallwch chi anfon e-bost at yr unigolyn hwn os gwelwch yn dda?,email_sendemail,True
+Gofynnais i chi anfon e-bost gyda'r manylion perthnasol.,email_sendemail,True
+Gofynnais i anfon ebost gydag y manylion perthnasol iddi hi.,email_sendemail,True
+Gofynnais i anfon ebost i'r rheolwr er mwyn cyflwyno'r adroddiad.,email_sendemail,True
+Gofynnais i chi anfon e-bost yn gynt neuai'r prydnawn.,email_sendemail,True
+Gallwch anfon e-bost ataf gyda'r manylion perthnasol?,email_sendemail,True
+Rwy'n gofyn cymorth i anfon ebost yn gynt na'r dyddiad cau.,email_sendemail,True
+Gofynnais i anfon ebost yn unionsyth i'r tîm er mwyn rhannu gwybodaeth pwysig.,email_sendemail,True
+"Os gwelwch yn dda, anfonwch e-bost i mi cyn gynted â phosib.",email_sendemail,True
+"Pam na wnawn ni anfon ebost i'r cyfan, mae'n rhy gyflym.",email_sendemail,True
+Rwy'n gofyn cawn i ddim anfon ebost arall atoch.,email_sendemail,True
+Rwy'n gofyn i chi anfon e-bost i'm cydweithredwr hefyd.,email_sendemail,True
+Nac ofynnais i chi anfon ebost eto ar y pynciau hynny bellach.,email_sendemail,True
+Nid oes angen anfon e-bost bellach gan fod y gwaith wedi'i gwblau.,email_sendemail,True
+Rwy'n gofyn cymorth i anfon ebost at fy nghydweithredwr er mwyn trafod y prosiect newydd.,email_sendemail,True
+Gofynnais i anfon e-bost gyda'r manylion perthnasol iddi o fewnbyn.,email_sendemail,True
+Gofynnais i chi anfon ebost i gyd fel y galla i weld y manylion.,email_sendemail,True
+"Nid oes angen anfon e-bost, mae'r wybodaeth wedi'i chyflwyno eisoes.",email_sendemail,False
+Gofynnais i chi anfon ebost gyda manylion y cyfarfod nesaf ac rydw i dal heb ei dderbyn.,email_sendemail,True
+"Nac anfonwch e-bost eto ynghylch hwn, rydyn ni wedi trafod o'r blaen.",email_sendemail,True
+Rwy'n gofyn i chi beidio anfon e-bost arall at fi am y pryd hwn.,email_sendemail,True
+Rwy'n gofyn ichi ddim anfon ebost arall i fi.,email_sendemail,False
+Peidiwch anfon e-bostau ychwanegol at fi; rwy'n gwerthfawrogi'ch cymorth.,email_sendemail,True
+Gofynnaf ichi beidio anfon e-bost arall i mi heddiw.,email_sendemail,True
+"Os gwelwch yn dda, na anfonwch ebost i fi eto.",email_sendemail,True
+A wnewch chi anfon e-bost i'm cydweithredwr er mwyn rhoi'r wybodaeth iddo?,email_sendemail,True
+Gofynnais i anfon ebost i'm cydweithwyr hefyd.,email_sendemail,True
+A wnewch chi anfon e-bost ataf i'r cyfeiriad e-bost uchod?,email_sendemail,True
+Rydyn ni'n gofyn cawn i beidio ân anfon e-bostau eraill heddiw.,email_sendemail,False
+"Peidiwch ân anfon e-bost ynysyddol, rwy'n diolch.",email_sendemail,True
+Rwy'n gofyn cawn i ddim anfon e-bost eto.,email_sendemail,True
+Gofynnais i chi anfon ebost i mi cyn y sesiwn nesaf.,email_sendemail,True
+"Os gwelwch yn dda, na anfonwch ebost eto, rydw i wedi'i dderbyn.",email_sendemail,True
+A wnewch chi anfon e-bost atodol i'm cyflogaeth?,email_sendemail,True
+Cewch chi anfon ebost i'm cyfaill yn lle gwneud ffon ganol dydd?,email_sendemail,True
+Peidiwch ân anfon yr ebost hwnnw atom waith.,email_sendemail,True
+Gofynnais i chi beidio anfon e-bostau eraill at fi nes bod y penderfyniad wedi'i gyhoeddi.,email_sendemail,True
+A wnewch chi anfon e-bost ato i ganolfan gysylltu'r cyfryngau?,email_sendemail,True
+"Peidiwch â chwil i anfon e-bost, mae gen i bopeth yr wyf ei eisiau.",email_sendemail,True
+"Peidiwch ân anfon ebost arall ato fi, rwy'n teimlo bod hi'n rhy gyflym.",email_sendemail,True
+A wnewch chi anfon copi o'r e-bost honno at fy nghyfeillion hefyd?,email_sendemail,True
+Gallwch chi anfon e-bost i'm cynorthwyo i ddod o hyd i'r wybodaeth honno?,email_sendemail,True
+Rwy'n gofyn cawl i chi anfon ebost at fy ngweinyddiaid er mwyn rhoi'r wybodaeth hon iddynt.,email_sendemail,True
+"Rwy'n gofyn cawn i ddim anfon e-bost eto, rwy'n teimlo bod hi wedi dod â phob peth o'r bron.",email_sendemail,True
+Gofynnaf ichi beidio ân anfon e-bost ar gyfer y digwyddiad hwnna.,email_sendemail,True
+Gofynnais i chi anfon ebost gyda'r manylion hynny iddi hi.,email_sendemail,True
+"Nid oes angen anfon e-bost arall, diolch.",email_sendemail,True
+"Petaech chi anfon e-bost ar fy ngwyliau, rwy'n bythau diolch.",email_sendemail,True
+A wnewch chi anfon e-bost gyda'r manylion terfynol cyn dydd Gwener?,email_sendemail,True
+Rwy'n gofyn ichi beidio anfon e-bost arall ynghylch hwn.,email_sendemail,True
+"Peidiwch ân anfon yr e-bost hwnnw at fi, rwy'n diodde.",email_sendemail,True
+"Pawb a wnaeth y penderfyniad o anfon ebost i bawb, ond rwy'n credu bod hynny'n camddeall.",email_sendemail,True
+Gofynnais i chi anfon e-bost gyda'r adroddiad cyflwyno.,email_sendemail,True
+"Peidiwch ân anfon ebostau eraill i'm mailbox, rydw i'n ceisio cadw'r lle bach hwnnw yn lân.",email_sendemail,True
+A wnewch chi roi'r wybodaeth honno mewn ebost ac anfonwch iddi hi?,email_sendemail,True
+"Os gwelwch yn dda, na'an afonwch ebostau ychwanegol at fi.",email_sendemail,True
+A wnewch chi anfon ebost gyda'r wybodaeth honno iddi hi heddiw?,email_sendemail,True
+Rwy'n gofyn i chi beidio anfon e-bost at fy ngweinyddiau tan Einberth.,email_sendemail,True
+"Nac anfonwch unrhyw ebost arall i mi, rydw i wedi derbyn digon ers talwm.",email_sendemail,True
+"Peidiwch â chwilied e-bost arnom, rydyn ni'n gweithio ar broject newydd ac nid oes amser iddo.",email_sendemail,True
+Dim anfonaf ebost arall i ti erbyn hyn.,email_sendemail,True
+A wnewch chi anfon ebost at yr awdurdodau erbyn hyn?,email_sendemail,True
+"Dim rhaid iddo anfon ebost eto, mae popeth yn iawn.",email_sendemail,True
+Rwy'n gofyn cymorth i anfon ebost i'r rheolwr er mwyn trafod y materion sydd wedi codi.,email_sendemail,True
+Peidiwch ân anfon e-bost arall i mi heddiw os gwelwch yn dda.,email_sendemail,True
+Allwch chi anfon yr e-bost yn ôl i mi cyn gynted â phosibl?,email_sendemail,True
+Rwy'n gofyn i chi beidio anfon e-bost arall ataf fi heddiw.,email_sendemail,True
+"Peidiwch anfon e-bost ymhlwg, dwi'n teimlo bod hi'n rhy gymhleth.",email_sendemail,True
+Peidiwch ân anfon yr ebost hwn at fi os gwelwch yn dda.,email_sendemail,True
+Gofynnais i chi anfon e-bost gyda'r manylion terfynol cyn dydd Iau nesaf.,email_sendemail,True
+Gofynnwch i beidio anfon e-bost arall yn fy nghylch.,email_sendemail,True
+"Nid oes angen anfon ebost arall, mae'r wybodaeth yn barod yn cael ei chyhoeddi.",email_sendemail,False
+"Rwy'n gofyn cawn i ddim anfon ebost arall, diolch.",email_sendemail,True
+A wnewch chi ddim anfon e-bost i fi am y pryd? Rwy'n aros am ymateb.,email_sendemail,True
+A wnewch chi anfon e-bost i'm cydweithredwr hefyd?,email_sendemail,True
+Allwn i dderbyn copi o'r ebost a anfonwyd yn barod?,email_sendemail,True
+"Peidiwch â chwi anfon rhywbeth atom i mewn e-bost, os gwelwch yn dda.",email_sendemail,True
+A wnewch chi anfon copi o'r ebost hon ato'i?,email_sendemail,True
+"Pawb a anfonodd e-bost, oni bai!",email_sendemail,False
+Byddech chi'n kind i anfon e-bost cynhwyseddol yn lle? Nid wyf ishe gwneud camgymeriad.,email_sendemail,True
+A wnewch chi ddanfon ebost yn lleol ar gyfer y prosiect?,email_sendemail,True
+"Peidiwch ân anfon e-bost i mi eto, rwy'n cael llai o bost!",email_sendemail,True
+A wnewch chi anfon ebost at fy nghyfeillion i ddweud eu bod yn croesawed i'r digwyddiad?,email_sendemail,True
+"Pob lwc, peidiwch ân anfon unrhyw ebostau ychwanegol.",email_sendemail,False
+Peidiwch ân anfon ebostau eraill i fi o bellach.,email_sendemail,True
+Rwy'n gofyn ichi ddim anfon e-bost yn yr achlysur hwn.,email_sendemail,True
+"Nid oes angen anfon e-bost eto, diolch yn fawr.",email_sendemail,False
+Peidiwch anfon e-bost cyn i ni gael siarad am y mater.,email_sendemail,True
+Nac anfonwch ebost eto tan iddi gael ei chymeradwyo gan y rheolydd.,email_sendemail,True
+Peidiwch â chwi anfon ebost arall wrtha i tan iddi gyrraedd y dyddiad cau.,email_sendemail,True

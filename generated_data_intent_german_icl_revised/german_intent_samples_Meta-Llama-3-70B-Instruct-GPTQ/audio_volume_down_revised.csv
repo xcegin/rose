@@ -1,0 +1,114 @@
+text,label,passed_revision
+die geräusche sind etwas zu hoch kann ich bitten dass du sie runter drehst,audio_volume_down,True
+Die Lautstärke könnte etwas niedriger sein,audio_volume_down,True
+verringert die lautstärke um einige niveau,audio_volume_down,True
+drehe die musik leiser,audio_volume_down,True
+Könntest du mal leiser stellen?,audio_volume_down,True
+das ist echt zu laut könntest du das volume ein bisschen runterfahren,audio_volume_down,True
+bitte stell die Lautstärke um einige Dezibel herunter,audio_volume_down,True
+Verringere die Lautstärke um einige Dezibel,audio_volume_down,True
+ich kann dich nicht verstehen es ist einfach zu laut verringere die lautstärke,audio_volume_down,True
+das ist wirklich zu laut könntest du mal leiser stellen,audio_volume_down,True
+"Die Musik ist viel zu laut, kannst du sie leiserstellen?",audio_volume_down,True
+zu laut kannst du das bitte ein bisschen leiser stellen,audio_volume_down,True
+die musik ist zu laut kannst du sie bitte leiser machen,audio_volume_down,True
+"Leise machen 
+Verringere die Lautstärke des Fernsehers 
+Ich halte es für zu laut, könnten Sie bitte die Lautstärke reduzieren?
+ Der Ton ist absolut zu laut, bitte reduziere die Lautstärke!
+ Hilf mir, indem du die Lautstärke einstellst!
+ Die Lautstärke ist gerade zu hoch, bitte reduziere sie!",audio_volume_down,True
+die geräuschpegel ist zu hoch senken sie ihn,audio_volume_down,True
+"das ist echt zu laut, könnten Sie die Lautstärke verringern",audio_volume_down,True
+"Das ist wirklich zu laut, reduziere die Lautstärke etwas",audio_volume_down,True
+könntest du bitte die lautstärke senken?,audio_volume_down,True
+verringert die lärmpegel ein bisschen,audio_volume_down,True
+stellt die lautstärke auf fünfzig procent herunter,audio_volume_down,True
+"leise stellen, bitte",audio_volume_down,True
+verringere die lautstärke um einige grad,audio_volume_down,True
+lautstärke zurückfahren,audio_volume_down,True
+mach bitte nicht so laut stell die lautstärke mal auf fünfzig procent zurück,audio_volume_down,True
+"Das ist echt zu laut, bitte mach mal leiser",audio_volume_down,True
+könntest du bitte etwas leiser stellen,audio_volume_down,True
+mir ist es hier zu laut könnte ich bitten die lautstärke anzupassen,audio_volume_down,True
+lass die lautstärke ein bisschen niedriger,audio_volume_down,True
+Verringer die Lautstärke um einige Dezibel,audio_volume_down,True
+die musik ist zu laut kannst du sie ein bisschen leiser stellen,audio_volume_down,True
+"den Ton leiserstellen, er ist zu hoch",audio_volume_down,True
+"Die Musik ist viel zu laut, kannst du sie leiser machen?",audio_volume_down,True
+"Lautstärke ein bisschen senken, wenn möglich",audio_volume_down,True
+könntest du bitte den Soundpegel senken,audio_volume_down,True
+verringere bitte sofort die lautstärke,audio_volume_down,True
+verringert die lautstärke auf fünfzig procent,audio_volume_down,True
+bitte stell die lautstärke auf einen angemessenen pegel ein,audio_volume_down,True
+"Könnte ich bitten, dass du die Lautstärke verringertest?",audio_volume_down,True
+"Leise stellen 
+Bitte nicht so laut 
+Reduziere den Ton auf dreißig Prozent 
+Es ist viel zu laut stelle es leiser 
+Mach die Musik etwas leiser 
+Das ist zu laut kann das leiser gemacht werden",audio_volume_down,True
+mach mal leiser,audio_volume_down,True
+"Ich finde es sehr unangenehm, dass es so laut ist, könntest du bitte daran arbeiten",audio_volume_down,False
+könnte bitte jemand die Lautsprechervolume runter drehen?,audio_volume_down,True
+"mach mal leiser, ich höre nicht gerne so laut Musik",audio_volume_down,True
+vollständig stumm schalten wäre schön,audio_volume_down,True
+"die Musik ist zu laut, kann ich sie ein bisschen zurückfahren?",audio_volume_down,True
+den sound bitte nicht so laut,audio_volume_down,True
+"das ist viel zu laut, reduzieren Sie die Lautstärke sofort",audio_volume_down,True
+das ist einfach zu laut mach es bitte leiser,audio_volume_down,True
+Könntest du bitte nicht so laut sein?,audio_volume_down,True
+"das ist mir zu laut, können Sie die Lautstärke senken?",audio_volume_down,True
+könntest du bitte die lautstärke auf fünfzig Prozent reduzieren,audio_volume_down,True
+es ist wirklich zu laut hier könnten sie die lautstärke reduzieren,audio_volume_down,True
+vorschlag reduzieren sie die lautstärke um einige dekibel,audio_volume_down,True
+"Ich finde das Geräusch zu laut, kannst du es leiserstellen?",audio_volume_down,True
+Reduziere die Lautstärke des Fernsehers,audio_volume_down,True
+"die Lautstärke ist echt zu hoch, könntest du sie ein wenig zurückfahren?",audio_volume_down,True
+"die Musik ist wirklich zu laut, kannst du das bitte ändern",audio_volume_down,True
+"leise bitte, ich kann nicht mehr hören",audio_volume_down,True
+die musik ist leider sehr laut bitte stell die lautstärke zurück,audio_volume_down,True
+Könnten Sie bitte die Lautstärke senken? Ich möchte mich konzentrieren können.,audio_volume_down,True
+senke die lautstärke um einige niveau,audio_volume_down,True
+verringere bitte die Lautstärke um einige Dezibel,audio_volume_down,True
+"Es ist immer noch zu laut, reduziere die Lautstärke weiter",audio_volume_down,True
+muss das so laut sein oder kannst du mal runterfahren,audio_volume_down,True
+vollständig stumm schalten oder wenigstens leiser,audio_volume_down,True
+die lautstärke zurückfahren,audio_volume_down,True
+"Ich finde es zu laut, könnten Sie das ändern?",audio_volume_down,True
+"mach mal leiser, das ist wirklich zu laut",audio_volume_down,True
+Stell die Musik nicht so laut ein,audio_volume_down,True
+bringen sie die lautstärke auf ein angemessenes niveau,audio_volume_down,True
+das ist echt zu laut bitte mach es leiser,audio_volume_down,True
+"mach es bitte nicht so laut, meine ohren!",audio_volume_down,True
+Stell die Lautstärke auf fünfzig Prozent herunter,audio_volume_down,True
+"der Sound ist zu hoch, kannst du ihn ein bisschen leiser machen?",audio_volume_down,True
+"Letztere Einstellung war zu laut, reduziere die Lautstärke",audio_volume_down,True
+das ist echt zu laut mach mal leiser,audio_volume_down,True
+mache es bitte nicht so laut,audio_volume_down,True
+"Lautstärke reduzieren, es ist mir zu laut",audio_volume_down,True
+"könntest du bitte die Lautstärke senken, es ist unangenehm",audio_volume_down,True
+der soundtrack ist zu laut kannst du ihn leiser machen,audio_volume_down,True
+"senkt die Lautstärke, ich kann nicht mehr hören",audio_volume_down,True
+"Ich finde es zu laut, kannst du die Lautstärke verringern?",audio_volume_down,True
+stellt die Lautstärke zurück,audio_volume_down,True
+mach mal bitte leiser ich finde es hier zu laut,audio_volume_down,True
+mach mal leiser ich verstehe sonst nichts,audio_volume_down,True
+"die Musik ist zu laut, kannst du sie leiser stellen?",audio_volume_down,True
+"bitte stell die Lautstärke zurück, das ist momentan zu hoch",audio_volume_down,True
+senke die tonlage um einige niveaus,audio_volume_down,True
+"Mach mal bitte leiser!
+Stell die Lautstärke auf fünfzig Prozent",audio_volume_down,True
+"Das ist wirklich zu laut, bitte reduzieren!
+Senk die Lautstärke auf einen angemessenen Wert",audio_volume_down,True
+"Es ist wirklich zu laut, könnte die Lautstärke heruntergehen?",audio_volume_down,True
+"verringere die musik etwas, sie ist zu laut",audio_volume_down,True
+"die Musik ist zu laut, stell sie leiser",audio_volume_down,True
+können sie bitte die musik leiser machen,audio_volume_down,True
+die geräuschpegel sind echt zu hoch kann ich bitten dich die lautstärke zu senken,audio_volume_down,True
+"die Musik ist sehr laut, kann ich bitten, sie etwas leiser zu stellen",audio_volume_down,True
+könntest du das volume ein bisschen senken,audio_volume_down,True
+die musik ist zu laut könnten sie bitte leiser machen,audio_volume_down,True
+"die geräusche sind zu stark, mach mal leiser",audio_volume_down,True
+"Der Klang ist viel zu hoch, kann ich ihn leiser haben?
+Toneinstellungen ändern: Lautstärke reduzieren",audio_volume_down,True

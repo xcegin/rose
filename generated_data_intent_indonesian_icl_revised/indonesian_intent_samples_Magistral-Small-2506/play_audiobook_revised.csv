@@ -1,0 +1,113 @@
+text,label,passed_revision
+lanjuti memutar audiobook terbaru,play_audiobook,True
+tolak audiobook yoi & toto,play_audiobook,False
+putar audiobook merantau,play_audiobook,True
+tolak audiobook terbaru,play_audiobook,False
+buka audiobook harian jadi,play_audiobook,True
+putarkan cerita si kancil again,play_audiobook,True
+"buka audiobook ""Alaib""",play_audiobook,True
+putar kembali kisah panji,play_audiobook,True
+buka audiobook harry potter,play_audiobook,True
+lanjutan audiobook di mana kami berjalan,play_audiobook,True
+ajukan audiobook pendek senja di sungai,play_audiobook,True
+akhiri jeda di audiobook ayah,play_audiobook,True
+lanjutan audiobook petualangan sherina,play_audiobook,True
+putar audiobook pengabaran,play_audiobook,True
+tolong putar audiobook again,play_audiobook,True
+tolong mainkan audiobook buru awak,play_audiobook,True
+putar audiobook setanggi di karuni,play_audiobook,True
+jangan hentikan audiobook ini,play_audiobook,True
+putarkan cerita si kancil,play_audiobook,True
+tolong mainkan audiobook buru hantu pacarku,play_audiobook,True
+lanjutkan memutar audiobook terbaru,play_audiobook,True
+lanjutkan audiobook terbaru sayang,play_audiobook,True
+berikan audiobook pangeran di laut biru,play_audiobook,True
+tolong mainkan audiobook gundala,play_audiobook,True
+jangan henti audiobook,play_audiobook,True
+stop audiobook current track,play_audiobook,False
+baca audiobook konde si pendek,play_audiobook,True
+mainkan audiobook si kancil,play_audiobook,True
+mainkan audiobook ronggeng dukuh paruk,play_audiobook,True
+buka dan mainkan audiobook dune,play_audiobook,True
+lanjutan audiobook ayat-ayat cinta,play_audiobook,True
+lanjutkan audiobook yuli ismy,play_audiobook,True
+lanjutkan memutar cerita rakyat,play_audiobook,True
+putar audiobook terbaru,play_audiobook,True
+"tolong baca buku suara ""harry potter""",play_audiobook,True
+putarkan cerita roro anteng,play_audiobook,True
+buka audiobook ronggeng dakih,play_audiobook,True
+lanjutkan audiobook di titik jeda,play_audiobook,True
+mulai audiobook ronggeng dukun,play_audiobook,True
+tolong mainkan audionya lagi,play_audiobook,True
+lanjutkan audiobook malin kundang,play_audiobook,True
+baca audiobook ayam jago,play_audiobook,True
+buka audiobook si doel anak sekolah,play_audiobook,True
+putus audiobook harry potter,play_audiobook,True
+baca audiobook cerita rakyat,play_audiobook,True
+buka audiobook sangkuriang,play_audiobook,True
+putarkan audiobook gulali,play_audiobook,True
+tolak audiobook si kancil cerdas,play_audiobook,True
+lanjutkan memutar audiobook ayam jago,play_audiobook,True
+"baca buku berjudul ""Gie""",play_audiobook,True
+mainkan buku suara petualangan sherlock holmes,play_audiobook,True
+tolak audiobook malin kundang,play_audiobook,False
+buka audiobook saskia,play_audiobook,True
+"stop audiobook
+
+(Note: I've provided six distinct Indonesian phrases related to the `play_audiobook` intent. Each example varies in context—from playing, pausing, or resuming an audiobook—to ensure diversity while maintaining the core theme.)",play_audiobook,False
+mainkan audiobook alif ba ta,play_audiobook,True
+putar audiobook si kancil keturunan singa,play_audiobook,True
+mainkan suara audiobook harian sholah,play_audiobook,True
+tolak audiobook petualangannya,play_audiobook,False
+lanjutkan putaran buku suara,play_audiobook,True
+putar audiobook a la carte,play_audiobook,True
+mulai audiobook layang-layang,play_audiobook,True
+tolak audiobook pendekar sakti,play_audiobook,True
+"buka audiobook The Alchemist
+lanjutkan memutar audiobook Laskar Pelangi
+mulai audiobook Sapiens: A Brief History of Humankind
+berhenti jeda pada Cerita dari Tanah Java
+putarkan audiobook Harry Potter and the Philosopher's Stone
+lanjutkan audiobook terbaru yang sayapunyai",play_audiobook,True
+buka audiobook pengabaran jiwa,play_audiobook,True
+tolong putar audiobook ayat-ayat cinta,play_audiobook,True
+baca audiobook lodjiwa,play_audiobook,True
+"buka audiobook
+lanjutan cerita terbaru
+mulai putaran buku suara
+beri saringan audiobook favoritku
+teruskan pengabaran novel
+mulai audiobook hari ini",play_audiobook,True
+baca suara buku harry potter,play_audiobook,True
+putar audiobook ayam jago,play_audiobook,True
+lanjutkan audiobook terbaru,play_audiobook,True
+lanjutkan audiobook yg last di putar,play_audiobook,True
+tolak audiobook layar perak,play_audiobook,False
+lanjutkan audiobook terakhir,play_audiobook,True
+akhiri jeda dan mulai lagi audiobook,play_audiobook,True
+mainkan buku suara hujan,play_audiobook,True
+putarkan audiobook laskar pelangi,play_audiobook,True
+jadikan audiobook cisco kid,play_audiobook,True
+lanjutkan audiobook yg sedang dijalankan,play_audiobook,True
+jangan pause audiobook,play_audiobook,True
+"putarkan audiobook ""Laskar Pelangi"" dari awal",play_audiobook,True
+putar audiobook sangkuriang again,play_audiobook,True
+mainkan audiobook ronggeng dusun keling,play_audiobook,True
+mainkan audiobook bawang merah bawang putih,play_audiobook,True
+tolong lanjutkan audiobook gie,play_audiobook,True
+putar audiobook ayahku,play_audiobook,True
+ulang bagian terakhir audiobook gugur bunga,play_audiobook,True
+buka audiobook si kancil dan buaya,play_audiobook,True
+mainkan audiobook meraih mimpi,play_audiobook,True
+tolak lajukkan cerita pendek,play_audiobook,False
+putar audiobook layar perak,play_audiobook,True
+mainkan audiobook sasi laksmi,play_audiobook,True
+"akhiri jeda dan lanjutkan ""Si Doel Anak Sekolahan""",play_audiobook,True
+putar audiobook di bawah langit,play_audiobook,True
+mainkan audiobook terbaru,play_audiobook,True
+putar audiobook the midnight library,play_audiobook,True
+No additional comments or numbering provided.,play_audiobook,True
+putarkan audiobook panduan singkat untuk hidup hebat,play_audiobook,True
+lanjutkan memutar audiobook terakhir,play_audiobook,True
+buka audiobook terbaru,play_audiobook,True
+baca cerita berjudul si doel anak sekolahan,play_audiobook,True

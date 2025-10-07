@@ -1,0 +1,127 @@
+text,label,passed_revision
+jadikan volume kamu agak tenang saja,audio_volume_down,True
+"Terusnya terlalu keras, tolong turunkan",audio_volume_down,True
+turunkan volume sedikit saja,audio_volume_down,True
+"Volume ini terlalu tinggi, tolong turunkan",audio_volume_down,True
+Kurangkan volume segerombolannya,audio_volume_down,True
+"suaranya terlalu keras, tolong kurangi sedikit",audio_volume_down,True
+"Suaramu terlalu besar buatku, tolong kecilkan",audio_volume_down,True
+"Suaranya terlalu besar, tolong perkecilnya",audio_volume_down,True
+"Terus terlalu gempur, coba matikan sedikit",audio_volume_down,True
+"Suaranya terlalu tinggi, tolong turunkan.",audio_volume_down,True
+"suaranya terlalu keras, tolong kecilkan",audio_volume_down,True
+Turunkan volumenya jadi lima puluh persen.,audio_volume_down,True
+"ini terlalu keras, tolong turunkan volume",audio_volume_down,True
+tolak suara jadi agak tenang,audio_volume_down,True
+"agak keras, bisa dikurangi?",audio_volume_down,True
+"ini terasa nyaring, apakah bisa diminimalkan?",audio_volume_down,True
+Tolong bisakah kamu bicara lebih pelan,audio_volume_down,True
+turunkan volume hingga lima belas persen,audio_volume_down,True
+"agak keras nih, bisa dikurangi?",audio_volume_down,True
+Turunkan suaranya ya,audio_volume_down,True
+Keilikan suaramu ya,audio_volume_down,True
+"Terlalu kencang, tolong turunkan volume",audio_volume_down,True
+"Suaranya terlalu keras, tolong kecilkan",audio_volume_down,True
+Turunkan volume speaker,audio_volume_down,True
+Kecilkan volume segeromnya,audio_volume_down,True
+"Turunkan volume ya.
+Suaranya terlalu keras, tolong turunkan volume sedikit.
+Bisa kamu kurangkan volume? Terima kasih.
+Volume ini terlalu tinggi, tolong perbaiki.
+Kecilkan suara agar enak didengar.
+
+Tolong jangan bisa-bisa, suaranya terlalu keras.",audio_volume_down,True
+turunkan volume segerombolannya,audio_volume_down,True
+Bisa kamu suaranya sedikit lebihrendah?,audio_volume_down,True
+turunkan volume,audio_volume_down,True
+Kecilkan volume,audio_volume_down,True
+Turunkan suaramu,audio_volume_down,True
+Bisa tolong kurangi volume agar tidak terlalu keras?,audio_volume_down,True
+tolong kurangkan levelvolume,audio_volume_down,True
+bawakan volume ke level yang nyaman,audio_volume_down,True
+"penguinya terlalu keras, tolong diminimalis",audio_volume_down,True
+"jangan bisik-bisik, suaranya agak tinggi",audio_volume_down,False
+"tolong jangan begitu keras, kurangkan suaramu",audio_volume_down,True
+"Terlalu keras, tolong turunkan",audio_volume_down,True
+tolong bicarakan suara mu lebi ringan ya,audio_volume_down,True
+jangan berteriak begitu keras,audio_volume_down,True
+Tolong bicara lebih pelan,audio_volume_down,True
+"suaranya terlalu keras, bisa dikurangi?",audio_volume_down,True
+"suaramu agak garing, apakah bisa dikecilkan?",audio_volume_down,True
+bisakah kamu mengurangkan volume?,audio_volume_down,True
+turunkan volume pengambilan suara,audio_volume_down,True
+Jangan bisakah engkau nyaringkan suara agak lebihrendah?,audio_volume_down,True
+"suaranya terlalu keras, tolong redupkan",audio_volume_down,True
+"Terlalu kencang ini, turunkan soundnya",audio_volume_down,True
+Beri volume sepuluh persen saja,audio_volume_down,True
+tolong jangan bicara begitu keras lagi,audio_volume_down,False
+tolok bicara lebih ringan ya,audio_volume_down,True
+Tolong bicara lebi pelan,audio_volume_down,True
+tolong jangan bicara begitu keras,audio_volume_down,False
+"Turunkan volume agar suaramu tidak terlalu keras.
+Tolong matikan suara sejenak.
+Suaranya terlalu tinggi, bisa diturunkan ya?
+Kecilkan volume agar nyaman mendengarkan.
+Jangan bisakah engkau mematikan suara seketika?
+Ini agak garing, tolong turunkan volume sedikit.",audio_volume_down,True
+"Turunkan suaramu ya, agak terlalu keras.",audio_volume_down,True
+Tolong bisakah kamu bicara dengan suara yang lembut?,audio_volume_down,True
+"turunkan suaramu sedikit
+
+bisakah kamu redupkan suara?
+
+suaranya terlalu keras, tolong kecilkan
+
+jangan bicara terlalu keras
+
+kurangkan volumenya ya
+
+tidak usah berteriak, coba bicara lembut",audio_volume_down,True
+"suaranya terlalu keras, bisa dikurangi ya?",audio_volume_down,True
+tolong bisakah kamu bicara lebih lembut,audio_volume_down,True
+"Volume terlalu keras, tolong turunkan",audio_volume_down,True
+Bisakah kamu bicarakan lagi maisa-maisaki?,audio_volume_down,False
+Turunkan volume,audio_volume_down,True
+"suaranya terlalu besar, tolong ubahlah",audio_volume_down,True
+"Jangan suaranya begitu keras, ok?",audio_volume_down,True
+"Turunkan volume segerombongan
+Tolong jangan bicara begitu keras
+Volume ini terlalu tinggi, bisa diturunkan?
+Kecilkan suara agar nyaman didengar
+Terus-tersus suaranya terlalu kencang, tolong perbaiki
+Bisa kamu turunkan volume agak sedikit?",audio_volume_down,True
+Bisa kan turunkan volume ya?,audio_volume_down,True
+bisa kamu berikan volume yang lebih ringan?,audio_volume_down,True
+turunkan volume pengeras suara segera,audio_volume_down,True
+"turunkan suaramu ya, agak keras ngerasa",audio_volume_down,True
+Tolong bicara lebih lembut,audio_volume_down,True
+turunkan level volume,audio_volume_down,True
+Bisakah kamu kurangi suaramu?,audio_volume_down,True
+"soundnya terlalu keras, tolong kecilkan",audio_volume_down,True
+Bisa kecilkan suara ya?,audio_volume_down,True
+tolong bicara lebih lembut ya,audio_volume_down,True
+"suaranya terlalu keras, tolong kurangkan sedikit",audio_volume_down,True
+"Suaranya terlalu nyaring, tolong turuni",audio_volume_down,True
+Tolong buat suaranya lebih lembut lagii.,audio_volume_down,True
+matikan volumenya jadi agak ringan,audio_volume_down,True
+volume ini terlalu tinggi tolong turunkan,audio_volume_down,True
+"suaramu terlalu garing, coba turunkan volnya",audio_volume_down,True
+"Jadi kerasnya voice mu, tolong matikan sejenak",audio_volume_down,False
+bisa tolong turunkan volume agar nyaman mendengarkan?,audio_volume_down,True
+bikin volume jadi 30% saja ya,audio_volume_down,True
+tolong matikan volume segera,audio_volume_down,False
+"suaranya terlalu keras, tolong kebikan sedikit",audio_volume_down,True
+turunkan volume segeromnya,audio_volume_down,True
+Ingin menurunkan volume ke level minimal,audio_volume_down,True
+"ini terlalu keras, tolong turunkan suaramu",audio_volume_down,True
+turunkan suaramu segera,audio_volume_down,True
+"suaranya terlalu besar, tolong kecilkan",audio_volume_down,True
+tolok reduksi volumenya,audio_volume_down,True
+turunkan suaramu ya,audio_volume_down,True
+"Terlalu keras, turunkan volume",audio_volume_down,True
+"Suaranya agak nyaring, tolong kecilkan",audio_volume_down,True
+matikan volume sedikit,audio_volume_down,True
+Bisa kamupenggal kan volumenya?,audio_volume_down,True
+"terima kasih, buatnya sedikit lembut lagi ya",audio_volume_down,True
+Tolong jangan bicarakan terlalu keras,audio_volume_down,False
+turunkan volume segerombolan,audio_volume_down,True

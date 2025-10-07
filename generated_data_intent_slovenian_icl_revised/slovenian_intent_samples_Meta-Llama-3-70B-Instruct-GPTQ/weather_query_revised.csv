@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Bo vaš dolgi dehydration, če gremo danes na sprehod?",weather_query,False
+Katero je prognoza za vreme v soboto?,weather_query,True
+Povej mi kakovše bo vreme čez en teden!,weather_query,True
+Lahko me obvesti o morebitnem dežju za naslednjih dni?,weather_query,True
+Lahko prosim navedete vremensko napoved za konec tedna?,weather_query,True
+Katero oblačnost lahko pričakamo danes?,weather_query,True
+Ali bo vreme topla za način trekinga v gorah čez nedeljo?,weather_query,True
+Vprašam za vremensko napoved.,weather_query,True
+"Povej mi, kdaja pride do konca zime v tej sezoni.",weather_query,True
+"Pojdi povej mi, kako bo vreme jutri.",weather_query,True
+Je že čas za toplejše oblačila?,weather_query,True
+"Lahko sporočiš, katero bo vreme v soboto?",weather_query,True
+"Prosim, kako bo vreme za dnevi v Portorožu?",weather_query,True
+Povej mi kakšen bo vremenski izid za konec leta.,weather_query,True
+Ali bo veliko sonca v Mariboru ob koncu tedna?,weather_query,True
+Kako vreme pričakujejo za soboto v Celju?,weather_query,True
+Kako bo vreme za smučanje v Kranjski Gori v tednu?,weather_query,True
+"Bo hladno jutri, ali lahko še grem brez kabata?",weather_query,True
+Ali bo veter močan danes v Ljubljani?,weather_query,True
+"Prosim, kako bo vreme v soboto v Mariboru?",weather_query,True
+"Povprašaj, kako bo vreme v sredo v Celju.",weather_query,True
+V kakšem vremenu lahko še hoje na smučanje?,weather_query,True
+"Prosim, kako je vreme danes v Mariboru?",weather_query,True
+"Je že čas, da vzamem sončna očala?",weather_query,True
+Koliko stopinj bo znotraj danes?,weather_query,True
+Katero vreme lahko pričakovamo v soboto v Idriji?,weather_query,True
+"Pojdi povej, kako vreme prihaja na more?",weather_query,True
+Vremenski pogoj za jutri v Mariboru.,weather_query,True
+"Vreme za končnik tedna, prosim.",weather_query,True
+Ali bo še vedno toplo vreme do konca tedna?,weather_query,True
+"Je že čas za letni šort, glede na vreme?",weather_query,True
+"Povej mi, kako bo vreme v prvem tednu marca.",weather_query,True
+Koliko stopinj bo zmrastal danes v Celju?,weather_query,True
+"Prosim, koliko stopinj bo danes v Mariboru?",weather_query,True
+Koliko stopinj bo zmrastila temperatura danes?,weather_query,True
+Bomo imeli še en sunčen konec tedna?,weather_query,True
+"Prosim, kako je vreme danes v Celju?",weather_query,True
+Ali bo že jesen danes toplo?,weather_query,True
+Pojdi pogledat koliko oblačnosti bo danes.,weather_query,True
+Vprašam za vremensko napoved za jutri!,weather_query,True
+"Vreme za jutri, prosim.",weather_query,True
+"Povej mi, ali bo dežmono v sredo v Portorožu.",weather_query,True
+Koliko stopinj bo danes temperatura v Kopru?,weather_query,True
+Bo vreme dobro za šport dnevo dni?,weather_query,True
+"Prosim, kakšno vreme pričakuje na Goriška Brda v naslednjih dveh dneh?",weather_query,True
+Katero je prognoza vremena za Ljubljano za naslednjo nedeljo?,weather_query,True
+Povej mi kaj pravi vremenska napoved za torek?,weather_query,True
+"Vreme v Celju, prosim?",weather_query,True
+"Povej mi, koliko stopinj bo znotraj dneva?",weather_query,True
+Lahko me obvesti o morebitnem dežju v soboto?,weather_query,True
+Koliko stopinj bo zraka danes v Mariboru?,weather_query,True
+Ali obstaja možnosti za točo vreme v Piranu?,weather_query,True
+V kakšem stanju bo vreme v soboto?,weather_query,True
+"Vreme za naslednjih pet dni, prosim?",weather_query,True
+Lahko me obvesti o morebitnem dežju v prvem tednu aprila?,weather_query,True
+Ali bo še vedno toploto v Ljubljani do konca tedna?,weather_query,True
+Koliko stopinj bo danes v Mariboru?,weather_query,True
+"Povprašaj me, kako bo vreme čez tedan dni.",weather_query,True
+Ali bo jutri sončno v Mariboru?,weather_query,True
+Ali bo dež uživaš čez tri dni?,weather_query,True
+Kolikšen je občasni padavinski indeks danes?,weather_query,True
+Ali bo še toplije v prihodom tednu v Mariboru?,weather_query,True
+Lahko me obvestiš o morebitnem dežju danes?,weather_query,True
+Bo(va) deževno vreme v soboto na Primorskem?,weather_query,True
+Ali bo vikend topliji kot sedanji dan?,weather_query,True
+Ali bo še vedno sončno vreme do konca tedna?,weather_query,True
+Vreme v Mariboru za naslednjih pet dni?,weather_query,True
+"Koliko možnosti je za to, da bo danes sončno?",weather_query,True
+Kako bo vreme za ostatak meseca v Sloveniji?,weather_query,True
+Kateri vremenski pogoj pričakuje na goro?,weather_query,True
+Vremenska prognoza za jutri?,weather_query,True
+Kako bo vreme v soboto v Celju?,weather_query,True
+Lahko me obvesti o morebitnem dežju danes?,weather_query,True
+Ali bo večer deževno v Mariboru?,weather_query,True
+Ali bo že jeseni v Ljubljani?,weather_query,True
+"Povej mi, ali bo deževalo v soboto v Celju.",weather_query,True
+Lahko me obvestiš o morebitnem neurju v prvem tednu marca?,weather_query,True
+Ali bo vikend topel?,weather_query,True
+Koliko stopinj bo danes v Celju?,weather_query,True
+"Prosim, kako je vreme danes na Primorskem?",weather_query,True
+Je že čas za letovanje ob morju zaradi vremena?,weather_query,True
+Lahko me obvesti o morebitnem sneženju v Gorici?,weather_query,True
+Ali bo jutri sončno v Ljubljani?,weather_query,True
+Ali bo jutri sončno vreme na Primorskem?,weather_query,True
+"Prosim, kako bo vreme v soboto v Celju?",weather_query,True
+"Povej mi, kakšno vreme pričakuje v Ljubljani danes.",weather_query,True
+Poišči vreme za danes v Murski Soboti.,weather_query,True
+"Prosim, koliko stopinj bo temperatura danes?",weather_query,True
+"Lahko mi povejte, ali bo topla zima letos?",weather_query,True
+"Prosim, kako bo vreme na morju v soboto?",weather_query,True
+Je že čas za letovanje na morju glede na vreme?,weather_query,True
+Kako bo vreme na morju v soboto?,weather_query,True
+"Lahko prosim preveriš, če bo dež v soboto v Celju?",weather_query,True
+"Prosim, kolikšna je temperatura zunaj?",weather_query,True
+Koliko oblačnosti pričakujete za danes?,weather_query,True
+Lahko me obvesti o morebitnem dežju za konec tedna?,weather_query,True
+Povej mi kaj pravi vremenska napoved za jutri.,weather_query,True
+Koliko stopinj bo zraka danes v Velenju?,weather_query,True
+"Povej mi, kako bo vreme naslednjih pet dni.",weather_query,True
+Koliko stopinj bo zraka danes v Celju?,weather_query,True

@@ -1,0 +1,106 @@
+text,label,passed_revision
+"Prošnjava za nakup potniške karty
+
+Pozdravljeni,
+želim kupiti potniško karto od Ljubljane do Maribora. Koliko stoji ena vodja?
+Hvalju.",transport_ticket,True
+Imamo interese za avtobusno Kartico iz Celja v Portorož. Kdaj je zadnji odhodišči?,transport_ticket,True
+Želim rezervirati letno kartico za potovanje iz Ljubljane v Pariz. Koliko stoji? Imamo datum odhod: 15. maj.,transport_ticket,True
+Imamo potrdilo o rezerveciji za hotel v Portorožu. Ali lahko dodamo polpansiyon k našemu package-u?,transport_ticket,False
+Želim rezervirati hotel room za dvo osobe med 12. in 15. junijem. Cenik prosimo pošlji na e-pošto.,transport_ticket,False
+Potrebna mi je informacija o najcenejših vlakovnih karticah za pot do Triglava. Hvala!,transport_ticket,True
+Imamo interese za zakup autope za potovanje po Avstriji. Koliko kosci na dan in ali so vključene kmetije?,transport_ticket,True
+"Prosim vas, da mi pokažete najcenejše avtobusne karte iz Ljubljane do Trigla. Potovanje bo enosmerno, datum pa 5. junij.",transport_ticket,True
+"Hoj, hočem rezervirati avtobusno karto za Split v sredocho. Ali je mogoče plačati z kreditno kartico?",transport_ticket,True
+Kje lahko naložim elektronsko kartico za parkirišče pri letališču Brnik?,transport_ticket,False
+Kdaj so naslednji prosti terminate za rezervacijo trajekta Piran-Rovinj?,transport_ticket,True
+"Prosim vas, če lahko uredite rezervacijo za vlak Ljubljana-Zagreb ob 9:30 uri 12. oktobra. Cenik mora vključevati spremostni dodatek.",transport_ticket,True
+Koliko stalltelete poletne letalske kartice za otroke in odrasle med Budapešto in Benetkami za julij?,transport_ticket,True
+Kako lahko naredim rezervacijo za vlak iz Ljubljane do Maribora? Cenik mi ni jasnen.,transport_ticket,True
+"Prosim vas, da mi rezervirate letalsko kardto na polotok Koruška za petek.
+Ali imate prostih sedežev v prvi razredu?",transport_ticket,True
+"Hočem kupiti vlakovski vozovnica za Zagreb, ki velja za soboto popoldan. Kako se registeriram na vašem portalu?",transport_ticket,True
+Ali lahko rezerviramo vlakovske karte za Turčijo? Potujemo 15. avgusta.,transport_ticket,True
+"Potrebujem letenko za Zagreb za sredo, 10. avgusta. Kako najlažje rezervirati?",transport_ticket,True
+Želim kupiti letno karto za potovanje iz Ljubljane v New York. Koliko bo stalo?,transport_ticket,True
+Želijo se sprotiti o ceni in razpoložljivosti hoteljske sobe z morjem v Piranu za tedena julija.,transport_ticket,False
+Ali lahko rezerviramo avtobusni vozni red med Mariborom in Bledom? Imamo potovanje next week.,transport_ticket,True
+Želim rezervirati letno kartico iz Londona v New York za 15. maj. Koliko bo stala?,transport_ticket,True
+Ali lahko reširate vlakovsko kartico za potovanje od Maribora do Celja? Imam preferenco za popoldanski vlak.,transport_ticket,True
+"Kdaj bo mogoče nakupljati bilete za vlak Ljubljana-Zagreb, ki veljajo za julij 2024? Imam varnostne zahteve glede datuma.",transport_ticket,True
+"Koliko stoji billet za trajekt iz Piran do Rijeke, in ali je mogoče knijiti online?",transport_ticket,True
+Ali lahko posodite hotel v Dubrovniku za sedem noči? Hočemo prijeti avgusta.,transport_ticket,False
+"Želim preveriti, ali obstaja specialna ponudba za zadnje minute za potovanje v Barcelona. Imamo omejen proračun.",transport_ticket,True
+Kolikšna bi bila cena za dvotirno sobo na ladji od Poreča do Dubrovnika 10. septembra?,transport_ticket,True
+Hočeš li mi pomagati najti najboljšo ponudbo za vlakovo karneto do Maribora? Imamo potovanje next week.,transport_ticket,True
+Ali lahko organizirate turistični vodnik za obisk Postojnske jamske jam in Predjame? Cenik in trajanje vojaševa?,transport_ticket,False
+"Hočemo bookingati hotel z letalskim biljetom v Rim, ali ponudite tak package po boljših cenah kot ločena rezervecija?",transport_ticket,False
+Ali lahko dobim informacijo o dostopnih voziščkih na letu LJ-AMS 317? Hočem rezervirati sedaj in plati v mesecih.,transport_ticket,True
+Imam vprašanje glede avtomobilskega vozišča: ali je možna rezeravacija za avgust?,transport_ticket,False
+Kako lahko nakupljem vlakovo kartno iz Celja v Kranj? Potrebujem vozni red in ceno.,transport_ticket,True
+Je mogoče rešiti letni bilet iz Tokia v Singapor z brezposrednim prevozem? Osebno bi rad pogledal možnosti.,transport_ticket,True
+Želim kupiti letno kartico za potovanje v London. Koliko bo stalo?,transport_ticket,True
+Ali imate prosti sedež v letu na liniji Benetke-Ljubljana za weekend? Hvala!,transport_ticket,True
+Želeli bi si ogledati cene za trajektno kartico do Italije. Ali imate dostopne terminy za julij?,transport_ticket,True
+Ali imate še prost placek za let 12. decembra 2024? Potujem sam.,transport_ticket,True
+Želim rezervirati letno kartico iz Ljubljane v Barcelona na dan 15. oktobra 2024 za eno osebo.,transport_ticket,True
+Želim rezervirati letno kartico iz Ljubljane v Rim. Koliko bo stalo in kako lahko plačam?,transport_ticket,True
+Kako bi lažje organiziral potovanje v New York? Imamo budget 2000 evrov za dva.,transport_ticket,False
+Imamo poroko in bi radi rezervirali prenočišče na Bledu za pet udeležencev. Koliko bo stalo?,transport_ticket,False
+"Prosim vas, da mi pomagate. Želim rezervirati letno kartico iz Ljubljane v Pariz za 15. avgust 2024. Koliko bo stela? Imamo še dve prosto sedeži.",transport_ticket,True
+Imam interese za avtobusne bilete do Dunaja. Kdaj je najboljša cena?,transport_ticket,True
+Ali se da še danes dobije avtomobilski vozovnica iz Bled do Triglavskega narodnega parka? Hvalim se za pomoč!,transport_ticket,True
+Ali imate prosti sedež v avtobusu od Celja do Koperja za soboto popoldan? Cenik in razpoložljivost prosim pošlji na e-mail.,transport_ticket,True
+"Ali lahko za meni rezervirate vlakovno Kartico iz Maribora v Celje za torek, 30. septembra? Cenik mi prosimo pošlji na e-pošto.",transport_ticket,True
+Kdaj se odpre prodaja letnih kartic za pot v New York? Imamo predlog za koncu decembra.,transport_ticket,True
+Ali imate prosti sedež v letu na dan 15. decembra? Želim rezervirati placek v prvi razredu.,transport_ticket,True
+"Potrebno mi je kupiti vlakovo kartico od Maribora do Trsta za petek popoldan, ali imate še prostih sedežev v prvem razredu?",transport_ticket,True
+Potreboval bi bilu za reševanje lastnih zadev. Ali imate prosto hotelisko sobo v Portorožu od 7. do 12. avgusta 2024? Ceno mi lahko posodobiš?,transport_ticket,False
+Zanimajo me cene potniških listic za avtobusno connection med Trbovljem in Celjem. Kdaj je najboljša cena?,transport_ticket,True
+Potrebujem bileti za avtobusni poteg iz Celja do Bleda. Kdaj je najboljša cena?,transport_ticket,True
+Želim rezervirati letno kartico iz Ljubljane v New York za 15. avgust 2024. Koliko bo stalo?,transport_ticket,True
+Ali lahko rezerviram vlakovo kartico za pot do Maribora? Potujem 20. septembra.,transport_ticket,True
+Imamo semestralni izlet in bi radi zakupili avtobus s voznikom za group of 20 ljudi. Prosim posredujte cenik in disponibilnost.,transport_ticket,True
+Potreboval bi bil avtobusni prevoz iz Koperja v Triglavski narodni park. Ali imate dostopne terminy za prihodnjo soboto?,transport_ticket,True
+Ali lahko rešimo vozni red za vlak iz Ljubljane do Maribora? Imamo čez dvanajst ljudi.,transport_ticket,True
+Iskam lastnino potniško listo za trajekt iz Poreča do Venecije. Kolikšen je minimalen prebiti v pristanišču pred odhodom?,transport_ticket,True
+"Imamo reservacijo za hotel, ampak bi radi dodali še voznico do gorske postaje. Ali to omogočate?",transport_ticket,True
+Posodite mi informacijo o avtobusnih voziščah med Pragom in Budapešto. Koliko traja pot in kako reservationira?,transport_ticket,True
+"Obveščite me, ko boste imeli prosti sedež v letalu Ljubljana - London za avgust.",transport_ticket,False
+Imamo potni listo in želimo kupiti avtobusno vočno kartico do Dunaja za petek popoldan. Kdaj je zadnji termin za nakup?,transport_ticket,True
+Ali imate prosti sedež na vlaku Ljubljana - Maribor za 20. junij ob 8:30 uri?,transport_ticket,True
+Želim rezervirati letno kartico iz Ljubljane v New York za 15. avgust 2024. Koliko bo stalna cena?,transport_ticket,True
+"Potrebujem pomoč z nakupom letne kartice. Ali lahko preverite, ali ima moja potni listica še veljavnost do konca leta?",transport_ticket,True
+Hočem kupiti karnet za železniško potovalno karto. Koliko traja veljavnost?,transport_ticket,True
+Hočem narediti rezervacijo za avtobus iz Celja do Bleda za 20. julij. Kdaj je zadnji termin za prijava?,transport_ticket,True
+Potrebujem hitro rezerve za let do New Yorka. Ali imaš kakršna koli specialna ponudba za te current dates?,transport_ticket,True
+Želim kupiti letno kartico za potovanje v New York. Koliko stane?,transport_ticket,True
+Iskam biljet za vlak Ljubljana-Zagreb za petek popoldan. Ali je mogoče dobiti popust?,transport_ticket,True
+Želim rezervirati letno kartico za potovanje iz Ljubljane v Barcelona na dan 15. avgusta. Koliko bo stalo?,transport_ticket,True
+Ali lahko preverite dostopnost trajekta od Poreča na Hvar do konca julija?,transport_ticket,True
+Potrebna mi je rešitev za hotel v Benetkah za 3 noči. Ali imate pakete z letom?,transport_ticket,False
+Želela bim rezerviral paravlen na ladjo od Benetk v Grčijo za avgust. Koliko bi stala kabina za dve osebe?,transport_ticket,True
+Imaš li prosto soboto za vozišče iz Portoroža do Benetk za štiri odrasle in dve otroci? Potrebujemo podrobnosti o ceni.,transport_ticket,True
+Hočejo narediti skupinsko turisto z dvaintridesetimi ljudmi. Koliko bi stal celotni vozni red?,transport_ticket,False
+"Prosim vas, če lahko poskrbite za hotel in letno kartico skupaj. Potujemo z dvema otrokoma, ki sta mlada od 8 let starosti.",transport_ticket,False
+Ali imate prosti termini za organizirano turistično potovanje na Hrvaško? Interesira me 4-dnevna turneja sredi septembra.,transport_ticket,False
+Želim kupiti letno kartico na potovanje v Pariz. Koliko bo stalo? Imamo rojstni dan v treh tednih.,transport_ticket,True
+Potrebna mi je rezervacija avtobusa na linijo Koper - Triglavski narodni park. Kdaj so naslednji prosti termin?,transport_ticket,True
+Kdaj je najboljša cena za let v New York? Imam flexibilen termin.,transport_ticket,False
+Želim rezervirati letno kartico iz Ljubljane v Rim. Koliko bo stalo in kdaj je najzgodnejša možna pot?,transport_ticket,True
+Imajo li prodajo vozovnic za dvoglavski vlak Ljubljana–Bled? Cenik prosim.,transport_ticket,True
+Imamo potrditev o dostopnosti avtobusnega vozlišča iz Celja do Bleda za torek ob 9:30 uri. Ali lahko zares rezerviramo dva seatna?,transport_ticket,True
+Želim rezervirati letno kartico iz Ljubljane v Barcelona na dan 15. oktobra 2024. Koliko bo stanje?,transport_ticket,True
+Ali imate prosti sedež za vlak iz Ljubljane do Zagreba v soboto popoldan?,transport_ticket,True
+Želim kupiti letno kartu za potovanje iz Ljubljane v Barcelona. Koliko bo stalo?,transport_ticket,True
+Koliko bo stala potnina za cesto od Bled - Bohinj s kolesom?,transport_ticket,True
+Ali lahko preverite dostopnost vlakovnih kart za Potres med 18. avgustom in 23. avgustom? Želim potovati v drugi razredu.,transport_ticket,True
+Ali imate prosti sedež na vlaku Ljubljana–Maribor ob 8:30 uri? Hočem kupiti vozni kartico.,transport_ticket,True
+Imajo li še prostih kabin na ladji za Avstralsko turnejsko potovanje? Potrebna mi je cenovna ponudba.,transport_ticket,True
+"Ali ste imeli prosto sobo za eno noč? Prosim o hitro odgovor, ker potrebujem zasebnost.",transport_ticket,False
+"Prosim vas, da mi pomagate z rezervacijo letalskega karte za Potres v Avstrijo. Hočem potovati 15. maja in se vrniti 20. maja. Ali je mogoče rešiti ceno?",transport_ticket,True
+Potrebna mi je informacija o ceni avtobusnega voza od Bleda do Bohinja. Kdaj so najzgodnejše odhodi?,transport_ticket,True
+Ali imate prosti sedež na vlaku Ljubljana - Maribor ob 8:30 uri? Želim kupiti voničko kartico.,transport_ticket,True
+Potrebna mi je avtobusna kartica iz Celja do Bleda za sredo popoldan. Kdaj potnišite?,transport_ticket,True
+Imamo interese za rezervacijo hoteljske sobanice s poletnimi letalskimi kartami za Rodos. Koliko bi stal celoten paket za dve osebi od 10. julija do 20. julija?,transport_ticket,False
+"Koliko bo stal vrstni red za karto v muzej, če jo želimo rezervirati online? Ali je mogoče dobiti popust za skupino?",transport_ticket,False

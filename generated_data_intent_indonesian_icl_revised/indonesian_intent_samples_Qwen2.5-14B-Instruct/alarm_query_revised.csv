@@ -1,0 +1,130 @@
+text,label,passed_revision
+berapa jumlah total alarm yang telah dibuat?,alarm_query,True
+berapa jumlah alarm yang telah dibuat?,alarm_query,True
+coba cek kembali alarm mana saja yang sudah aku tetapkan,alarm_query,True
+bisakah mengecek apakah alarm tidur malam ini masih hidup?,alarm_query,True
+sekarang dong bilang ke saya kapan-kapan alarmnya akan bunyi,alarm_query,True
+apakah alarm bangun tidur saya sudah dikonfigurasikan dengan benar?,alarm_query,True
+mengingat kembali apakah ada alarm yang akan bunyi nanti malam,alarm_query,True
+dapatkah Anda memberitahuku tentang semua alarm yang telah terpasang?,alarm_query,True
+coba tunjukkan kepada saya settingan dari setiap alarm yang ada,alarm_query,True
+apakah semuanya dalam kondisi baik dengan alarm yang saya tetapkan?,alarm_query,True
+mohon cek apakah alarm bangun tidur sudah aktif,alarm_query,True
+tolong tunjukan semua alarm yang telah terpasang,alarm_query,True
+lihat daftar semua alarm yang aktif,alarm_query,True
+"haruskah saya memastikan bahwa alarm malam ini sudah dinyalakan?
+apakah ada beberapa alarm yang belum aktif?
+bisa kau tunjukkan kepadaku alarm-alarminya ga?
+ingatkan saya tentang alarm makan siang    
+siapakah pengguna dari alarm tersebut?",alarm_query,True
+"coba bilang deh, alarm buat esok harinya uda ngga?",alarm_query,True
+apakah alarm untuk acara esok hari sudah ditentukan waktunya?,alarm_query,True
+minta daftar lengkap dari setiap alarm yang aktif,alarm_query,True
+berapa jumlah total dari alarm yang telah saya set?,alarm_query,True
+siang ini ada alarm apalagi saja yang terprogram nanti?,alarm_query,True
+"mengingatkan aku tentang settingan alarm makan malam, itu sudah dirancang?",alarm_query,True
+apakah ada alarm yang terprogram untuk esok pagi?,alarm_query,True
+bisa kau jelaskan kepada ku tentang alarm-alarm yang telah terpasang?,alarm_query,True
+apakah alarm bangun tidur pukul enam sudah dikonfigurasikan dengan benar?,alarm_query,True
+bisa kau tunjukan daftar semua alarm yang terpasang?,alarm_query,True
+berapa jumlah alarm yang aktif saat ini?,alarm_query,True
+tolong konfirmasi jika alarm ketika pulang sekolah sudah diterapkan,alarm_query,True
+gimana kondisi alarm pekerjaanku untuk esok harinya?,alarm_query,True
+lihatlah semua alarm yang sudah saya buat ya,alarm_query,True
+"bisakah memberitahu saya tentang alarm mana saja yang akan berbunyi esok harinya?  
+siaran ulangi semua alarm yang telah dirancangkan olehku",alarm_query,True
+tolong tunjukkan semua alarm yang sudah saya set,alarm_query,True
+berapa jumlah total alarm yang aktif saat ini,alarm_query,True
+haruskah saya mengecek ulang settingan dari alarm makan malam?,alarm_query,True
+bisa lihat ga kalau mau tau alarm-alarminya itu ada berapa nih?,alarm_query,True
+"apakah alarm bangun tidur sudah dikonfigurasikan dengan benar
+mohon cek apakah semua alarm penting sudah diterapkan
+siapa yang mengatur alarm tersebut untuk pukul enam?
+bisa tolong tunjukkan jadwal lengkap dari seluruh alarm ku?",alarm_query,True
+coba cek kembali apakah ada alarm penting yang belum saya tetapkan,alarm_query,True
+bagaimana cara melihat daftar lengkap dari semua alarm yang sudah ditetapkan?,alarm_query,True
+"ada beberapa alarm yang perlu aktif esok harinya, bisa kau konfirmasi jumlahnya?",alarm_query,True
+haruskah aku mengecek apakah alarm sarapan sudah terpasang?,alarm_query,True
+coba jelaskan kepadaku tentang alarm-almari yang sedang aktif,alarm_query,True
+apakah alarm bangun tidur pada pukul tujuh sudah aktif?,alarm_query,True
+tolong sebutkan jumlah alarm yang aktif saat ini,alarm_query,True
+"aku mau cek lagi, berapa jumlah alarm yang udah kuatur ya?",alarm_query,True
+saya ingin mengetahui detail dari semua alarm yang telah dibuat olehku.,alarm_query,True
+berapa jumlah alarm yang aktif sekarang?,alarm_query,True
+tolong tunjukkan semua alarm yang sudah terpasang,alarm_query,True
+tolong periksa apakah alarm ketika bangun tidur sudah aktif belum.,alarm_query,True
+dapatkah Anda memeriksa apakah alarm pagi sudah diterapkan?,alarm_query,True
+mengingatkan kembali tentang waktu dari alarm makan siang saya,alarm_query,True
+apakah ada alarm yang terprogram pada pukul tujuh nanti malam?,alarm_query,True
+adakah alarm yang akan berdering pada pukul enam nanti malam?,alarm_query,True
+ada tidaknya alarm yang sudah dibuat olehku?,alarm_query,True
+bisa tolong periksa apakah alarm sarapan sudah terpasang?,alarm_query,True
+"adakah alarm yang terprogram untuk pukul tujuh esok harinya?
+bisakah memberitahu saya tentang status alarm rumahku saat ini?",alarm_query,True
+bisakah memeriksa jika alarm pukul enam masih hidup?,alarm_query,True
+lihatlah semua alarm yang telah saya tetapkan,alarm_query,True
+informasikan kepada saya tentang pengaturan alarm malam,alarm_query,True
+"-  
+apakah alarm untuk istirahat siang sudah dipasangi tanggalnya  
+bisa lihat setting alarm saya tidak ya  
+periksa lagi jangan sampun lupa menyetel alarm subuhku  
+tolong tunjukan kepadaku semuanya tentang alarm-alarminya",alarm_query,True
+apakah alarm tidur malam ini sudah aktif?,alarm_query,True
+berapa jumlah total alarm yang telah saya set?,alarm_query,True
+berapa jumlah total alarm yang udah aku tetapkan ya?,alarm_query,True
+tolong tunjukkan daftar alarm yang ada pada ponselku,alarm_query,True
+mohon konfirmasi apakah alarm sarapan pagiku sudah terpasang dengan benar,alarm_query,True
+bisa tolong cek apakah ada alarm lain selain yang akan bunyi pada pukul delapan nanti?,alarm_query,True
+apakah ada alarm yang belum aku atur pada tanggal ini?,alarm_query,True
+"-  
+apakah kamu bisa mengecek jika alarm bangun tidur sudah diterapkan malam ini",alarm_query,True
+"tolong periksa alarmnya dong, ada berapa sih yang udah gue pasang?",alarm_query,True
+apakah sudah tersedia alarm untuk membangunkanku pagi-pagi?,alarm_query,True
+lihat semua alarm yang sudah terpasang,alarm_query,True
+coba cek kembali settingan alarm tidurku ya,alarm_query,True
+bisa kau tunjukin semua alarmku?,alarm_query,True
+"ternyata hujan deras malam ini, bisakah memastikan semuanya aman dengan tidak melewatkan pengaturan ulang alarm pelajaran online esoknya
+bisa cek lagi ya kalau alarm presentasi itu udah benar-benar jalanBesok",alarm_query,True
+saya ingin mengetahui apakah alarm sarapan sudah terpasang dengan benar,alarm_query,True
+"-
+ada tidak alarm tambahan selain yang biasanya saya gunakan
+periksa setting alarm makan malam
+minta tolong cek status alarm kamar tidur
+tolong tunjukin kepada saya semua alarm yang sedang aktif sekarang
+pastikan alarm jogging pagiku masih aktif
+harusnya ada dua buah alarm ya, bisa liat ga?",alarm_query,True
+informasikan kepadaku tentang alarm-alarminya dong,alarm_query,True
+harusnya ada alarm sekolahku ya?,alarm_query,True
+tolong tunjukkan semua alarm yang telah terpasang,alarm_query,True
+apakah alarm tidur malam ini sudah terpasang dengan benar?,alarm_query,True
+tolong konfirmasi apakah alarm pagi sudah dikonfigurasikan dengan benar,alarm_query,True
+gimana cara cek alarm mana saja yang udah terpasang sama kamu?,alarm_query,True
+tolong periksa apakah sudah ada alarm yang terpasang untuk esok pagi,alarm_query,True
+bisakah memberitahuku apakah alarm makananku sudah dipasang?,alarm_query,True
+apakah alarm sekolah anak-ananku sudah dikonfigurasikan dengan benar?,alarm_query,True
+bisa tolong tunjukan daftar semua alarm yang aktif saat ini?,alarm_query,True
+coba lihat apakah alarm bangun tidur sudah aktif,alarm_query,True
+apakah ada alarm lain selain yang akan bunyi pukul delapan?,alarm_query,True
+berapa jumlah total alarm yang sudah aku tetapkan ya?,alarm_query,True
+apakah terdapat alarm tambahan selain yang biasanya saya gunakan,alarm_query,True
+"haruskah saya mengetahui apakah alarm pagi hari sudah diprogram?
+coba cek settingan alarm makan malamku ya
+bisa tolong kirim daftar seluruh alarm kepada saya tidak?
+apakah alarm pertemuanku nanti tenggatnya sudah dimasukkan ke kalender?",alarm_query,True
+berapa jumlah alarm yang telah saya tetapkan?,alarm_query,True
+"apakah alarm pagiku masih hidup
+harusnya ada alarm sekolah ya? bisa ditampilkan nggak?
+ada tidak alarm rutinitas harianku yang baru diprogram kemarin
+bisa dicek gak tuh ada brp alarm sekarang
+mau tau belum atau udah nyala alarm malamku
+sekalian deh cek alarm makanan kita mau dimatikan ga?",alarm_query,True
+dapatkah Anda memeriksa settingan alarm saya untuk esok pagi?,alarm_query,True
+berapa jumlah alarm yang telah saya tetapkan,alarm_query,True
+apakah ada alarm lain selain yang sudah saya set pada pukul delapan nanti?,alarm_query,True
+lihat daftar semua alarm yang telah dibuat,alarm_query,True
+lihat daftar semua alarm yang aktif ya,alarm_query,True
+bagaimana cara melihat daftar seluruh alarm yang telah dibuat?,alarm_query,True
+tolong konfirmasi kepadaku jika alarm tidur tengah malam sudah dimatikan,alarm_query,True
+apakah ada alarm tertentu yang harus dinyalakan pada pukul tujuh nanti?,alarm_query,True
+tolong tunjukkan semua alarm yang saya buat ya,alarm_query,True
+haruskah aku memastikan bahwa tidak ada duplikat dalam daftar alarmku?,alarm_query,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+เปิด Audiobook ให้หน่อย,play_audiobook,True
+เล่นต่อ หนังสือเสียงเรื่องเมื่อคืนนี้,play_audiobook,True
+เล่นหนังสือเสียงบทต่อไปเลย,play_audiobook,True
+เริ่มฟังหนังสือเสียงได้ไหม,play_audiobook,True
+อ่านหนังสือให้ฟัง (หมายถึง audiobook),play_audiobook,True
+เปิดหนังสือเสียง แล้วเล่นเลย,play_audiobook,True
+เปิด Audiobook และเล่นให้ด้วย,play_audiobook,True
+"เล่นหนังสือเสียง ""ความเงียบแห่งเพศ""",play_audiobook,True
+"ฉันอยากฟังหนังสือเสียง ""เพื่อนเนตร"" ช่วยเปิดให้หน่อย",play_audiobook,True
+เล่นหนังสือเสียงจากจุดที่พักล่าสุด,play_audiobook,True
+"เปิดหนังสือเสียง ""สัตว์โลกน่ารัก""",play_audiobook,True
+เล่นหนังสือเสียงที่ฉันโหลดไว้ล่าสุด,play_audiobook,True
+เล่นต่อ หนังสือเสียงเรื่องล่าสุดที่ฉันเคยฟัง,play_audiobook,True
+ขอฟังหนังสือเสียงสักพักหนึ่ง,play_audiobook,True
+"ขอฟังหนังสือเสียง ""สัตว์โลกน่ารัก"" ได้ไหมคะ",play_audiobook,True
+อ่านหนังสือให้ฟังหน่อยค่ะ (หมายถึง audio book),play_audiobook,True
+เปิด Audiobook และเล่นเพลงประกอบไปด้วย,play_audiobook,False
+อยากฟังหนังสือเสียงค่ะ เริ่มเลย,play_audiobook,True
+เปิด audiobook แล้วก็เล่นเลย,play_audiobook,True
+"เล่น audiobook เรื่อง ""สาปภูษา"" ทีหนึ่ง",play_audiobook,True
+ขอเล่นหนังสือเสียงต่อหน่อยได้ไหม,play_audiobook,True
+เล่นต่อ หนังสือเสียงที่เคยฟัง,play_audiobook,True
+ขอฟัง audiobook หน่อยได้ไหม,play_audiobook,True
+"อยากฟัง audiobook เรื่อง ""สัตว์โลกน่ารัก""",play_audiobook,True
+ขอฟังต่อจากตอนล่าสุดของหนังสือเสียงได้ไหม,play_audiobook,True
+เปิด audiobook และเล่นเลย,play_audiobook,True
+ขอฟัง audiobook เรื่อง 'สัตว์โลกน่ารัก' หน่อยค่ะ,play_audiobook,True
+เล่นต่อ หนังสือเสียงที่ฉันเคยฟังล่าสุด,play_audiobook,True
+เริ่มฟังหนังสือเสียง “ความลับของดวงดาว” อีกครั้งหน่อยได้ไหม,play_audiobook,True
+เริ่มอ่านหนังสือเสียงให้หน่อย,play_audiobook,True
+"เปิด Audiobook ชื่อ ""สัตว์โลกน่ารัก""",play_audiobook,True
+เล่นหนังสือเสียงตอนต่อไป,play_audiobook,True
+เล่นหนังสือเสียง “สามก๊ก” ตอนเริ่มต้น,play_audiobook,True
+เปิด audiobook เรื่อง “สามก๊ก”,play_audiobook,True
+"เล่นหนังสือเสียง ""ความลับของดวงดาว""",play_audiobook,True
+เล่น audiobook ตอนต่อไป,play_audiobook,True
+เล่นต่อ หนังสือเสียงที่ฉันเคยฟังเมื่อวานนี้,play_audiobook,True
+เล่นหนังสือเสียงที่ฉันดาวน์โหลดมาทั้งหมด,play_audiobook,True
+"เปิด audiobook เรื่อง ""สัตว์โลกน่ารัก""",play_audiobook,True
+ขอฟังหนังสือเสียงหน่อยค่ะ,play_audiobook,True
+"อ่านหนังสือให้ฟังหน่อย (assuming ""read"" implies playing an audiobook)",play_audiobook,True
+เริ่มอ่านหนังสือเสียงให้ฟังหน่อย,play_audiobook,True
+"เล่นหนังสือเสียง ""ความลับของดวงดาว"" ได้ไหม",play_audiobook,True
+"เปิด audiobook ชื่อ ""สัตว์โลกน่ารัก""",play_audiobook,True
+ขอฟัง audiobook แนวสืบสวนสอบสวน,play_audiobook,True
+"ขอฟังหนังสือเสียง ""สัตว์โลกน่ารัก""",play_audiobook,True
+"เล่น ""สัตว์โลกน่ารัก"" (ชื่อหนังสือเสียง)",play_audiobook,True
+เริ่มอ่านหนังสือเสียงให้ฟังที,play_audiobook,True
+เปิด Audiobook และเล่นเพลงประกอบด้วยได้หรือเปล่า? (assuming sometimes audiobooks have accompanying music),play_audiobook,True
+เล่นต่อหนังสือเสียงที่เคยฟังล่าสุด,play_audiobook,True
+เริ่มฟัง audiobook เลย,play_audiobook,True
+เปิด Audiobook และเล่นให้ที,play_audiobook,True
+"ขอฟังตอนต่อไปของหนังสือเสียง ""เพลิงนรีสีชมพู"" หน่อยค่ะ",play_audiobook,True
+ขอฟังเรื่อง สัญญาณรบกวน ด้วยนะ,play_audiobook,True
+เล่น audiobook ตอนล่าสุดให้ด้วย,play_audiobook,True
+อ่านหนังสือให้ฟังทีหนึ่ง,play_audiobook,True
+อ่านหนังสือเสียงให้ฟังที,play_audiobook,True
+เล่นต่อจากตอนล่าสุดของหนังสือเสียง,play_audiobook,True
+เล่น audiobook ตอนล่าสุด,play_audiobook,True
+"เล่นหนังสือเสียง ""สัตว์โลกน่ารัก"" ให้ฟังที",play_audiobook,True
+เปิด Audiobook ให้หน่อยค่ะ/ครับ,play_audiobook,True
+เล่นหนังสือเสียงบทต่อไป,play_audiobook,True
+เล่นหนังสือเสียงให้ฉันฟังที,play_audiobook,True
+ขอฟังหนังสือเสียงสักเล่มหนึ่งค่ะ/ครับ,play_audiobook,True
+"เล่นหนังสือเสียง ""ความเงียบ"" ได้ไหม",play_audiobook,True
+เล่นหนังสือเสียงตอนล่าสุด,play_audiobook,True
+เล่น Audiobook ที่ฉันดาวน์โหลดมาทั้งหมด,play_audiobook,True
+เล่นหนังสือเสียงต่อไป ช่วยด้วยนะ,play_audiobook,True
+"เล่นหนังสือเสียง ""สัตว์โลกน่ารัก"" ตั้งแต่ต้น",play_audiobook,True
+เล่นต่อ หนังสือเสียงที่เคยฟังล่าสุด,play_audiobook,True
+"เปิด audiobook เรื่อง ""สัตว์โลกน่ารัก"" ให้ฟัง",play_audiobook,True
+เล่นต่อ หนังสือเสียงที่ฟังล่าสุด,play_audiobook,True
+เล่น audiobook ชื่อ พลอยแก้วเหนือเมฆ,play_audiobook,True
+เปิด Audiobook และเล่นเพลงประกอบระหว่างอ่านด้วย,play_audiobook,False
+เล่นต่อ หนังสือเสียงเรื่องเมื่อกี้เลย,play_audiobook,True
+เปิด Audiobook ตอนล่าสุด,play_audiobook,True
+ขอฟังหนังสือเสียงสักเล่มหนึ่ง,play_audiobook,True
+ขอฟังหนังสือเสียงสักครู่หนึ่งได้ไหม,play_audiobook,True
+เล่นต่อ หนังสือเสียงที่ฉันฟังล่าสุด,play_audiobook,True
+ขอฟังหนังสือเสียงหน่อยได้ไหม,play_audiobook,True
+เปิด audiobook เรื่อง “เพลิงนรี” ให้ด้วย,play_audiobook,True
+อยากฟังหนังสือเสียงแนวสืบสวนสอบสวน,play_audiobook,True
+"เปิด Audiobook เรื่อง ""สัตว์โลกน่ารัก""",play_audiobook,True
+เปิด Audiobook และเล่น,play_audiobook,True
+ขอฟังต่อจากตอนล่าสุดของหนังสือเสียงหน่อย,play_audiobook,True
+ขอฟังหนังสือเสียงสักเล่มได้ไหม,play_audiobook,True
+เปิด audiobook และเล่นเพลงบรรเลงประกอบไปด้วย,play_audiobook,False
+ขอเล่นหนังสือเสียงต่อด้วยนะ,play_audiobook,True
+อยากฟังหนังสือเสียง ช่วยเปิดให้ที,play_audiobook,True
+ขอฟังหนังสือเสียงสักเล่ม,play_audiobook,True
+อยากฟังหนังสือเสียงแนวสืบสวนสอบสวน ช่วยแนะนำและเล่นให้ด้วย,play_audiobook,True
+เล่นหนังสือเสียงตอนต่อไปได้ไหม,play_audiobook,True
+"เปิดหนังสือเสียง ""ความเงียบแห่งเพศ"" ให้ฟัง",play_audiobook,True
+เล่นหนังสือเสียงต่อไปเลยอย่าเพิ่งหยุด,play_audiobook,True
+เล่นต่อจากตอนล่าสุดของหนังสือเสียงได้ไหม,play_audiobook,True
+เปิด audiobook และเล่นเพลงกล่อมเด็ก,play_audiobook,False
+"เล่นหนังสือเสียง ""สัตว์โลกน่ารัก""",play_audiobook,True
+ขอฟังหนังสือเสียงหน่อยค่ะ/ครับ,play_audiobook,True
+เล่นเพลงบรรยายเสียง เรื่อง พลอยแก้ว,play_audiobook,True
+"ขอฟัง audiobook เรื่อง ""สัตว์โลกน่ารัก"" หน่อยค่ะ",play_audiobook,True

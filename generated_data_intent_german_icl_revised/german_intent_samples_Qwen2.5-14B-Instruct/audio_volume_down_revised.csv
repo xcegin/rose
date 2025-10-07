@@ -1,0 +1,191 @@
+text,label,passed_revision
+die volumensteuerung nach unten bewegen bitte lass es nicht so laut sein,audio_volume_down,True
+geräuschpegel senken könnte ich dich bitten den geräuschpegel herunterzufahren?,audio_volume_down,True
+"Ich kann dich gut verstehen, aber könntest du deine Stimme vielleicht etwas leiser halten?",audio_volume_down,True
+das läuft leider zu laut kannst du das volume dämpfen,audio_volume_down,True
+die volume herunter drehen,audio_volume_down,True
+das hier wird noch jemand wecken bitte mach es etwas ruhiger,audio_volume_down,True
+mein headset tut mir fast schon weh kannst du vielleicht eine kleine einstellung vornehmen und das level senken?,audio_volume_down,True
+aufpassen es wird immer noch zu laut können wir nicht die hörbarkeit senken?,audio_volume_down,True
+die volumeknobel will ich es etwas zurückgedreht haben,audio_volume_down,True
+geräuschkulisse dämpfen kürz das volume ein wenig,audio_volume_down,True
+würde es dir auch nicht zu leise finden wenn wir die stärke senken,audio_volume_down,True
+"Es wäre schön, wenn wir eine ruhigere Umgebung hätten. Könnten Sie den Tonleiterpegel senken?",audio_volume_down,True
+"leise machen  
+die störenden geräusche dämpfen   
+das volume sinken lassen    
+Bitte vermindere das akustische signal    
+Lautstärke absenkung anfordern     
+Geräuschpegel senken",audio_volume_down,True
+tonmenge zurückfahren wär’s möglich dass du die tonmenge etwas dämpfst,audio_volume_down,True
+volumen herunterfahren könnten wir das level vielleicht ein wenig zurückdrehen?,audio_volume_down,True
+vielleicht wäre eine höhere privatsphäre erreicht durch niedrigere lalautstärke,audio_volume_down,False
+das ist überlaut kannst du es etwas dämpfen?,audio_volume_down,True
+"wir sind im intimmodus könnte ich dich bitten, etwas stiller zu werden?",audio_volume_down,True
+"leise machen
+die musik ist zu laut kannst du das volume etwas drosseln",audio_volume_down,True
+das ist überall sehr laut kann man die lautstärke herunterschrauben?,audio_volume_down,True
+"volume zurückstellen  
+können wir den tonlevel senken?  
+mehr gedämpft klingt besser für mich  
+bitte leiser stellen  
+vielleicht sollten wir das hörnivellement anpassen  
+könnten wir den akustischen output etwas vermindern?",audio_volume_down,True
+"mache es leiser
+verringere das akustische signal
+weniger decibel wenn möglich
+tonabgabe drosseln
+lüfter läuft sehr laut kannst du ihn leiser stellen
+audioeinschaltung auf minimal setzen",audio_volume_down,True
+akustisches niveau senken kann man die stärke des sounds zurückstellen,audio_volume_down,True
+Bitte stelle das volume etwas zurück.,audio_volume_down,True
+wir sollten uns bemühen ruhiger voranzukommen könntest du dafür sorgen dass die hörbare energie weniger wird?,audio_volume_down,False
+lautstärke verringern,audio_volume_down,True
+die volume down um eine stufe sinken lassen,audio_volume_down,True
+eine dezibel reduction wäre jetzt gut vielen dank,audio_volume_down,True
+die tonmenge sollte niedriger sein könnten wir die volumenregelung zurückstellen?,audio_volume_down,True
+"würde es dir möglich sein, die stärke des sounds herunterzufahren?",audio_volume_down,True
+tönende welle vermindert würde sich für mich anfühlen als ob wir uns näher zum normalen hörbereich befinden wenn das gedämpfte tonband genutzt wird,audio_volume_down,False
+lautstärkeeinstellung anpassen kann man die lautstärke bitte anpassen?,audio_volume_down,True
+das ist echt laut kannst du das herunterregeln?,audio_volume_down,True
+"verringere das akustische level bitte  
+stell die volumensteuerung leicht nach unten  
+darf ich dich bitten, leiser zu werden  
+gerne eine abnahme des akustischen inputs  
+lautes audiostreaming, könnte man das vermindern?  
+bitte reguliere die schallintensität zurücks",audio_volume_down,True
+hast du eine volumensteuerung da wäre ich dir dankbar wenn du sie nutzen könntest um etwas abzudämpfen,audio_volume_down,True
+"tonmenge drosseln ich verstehe nicht alles, kannst du bitte leiser sein?",audio_volume_down,True
+"das ist etwas zu laut, könnte ich bitten um eine verminderte lautstärke",audio_volume_down,True
+geräuschemission senken könnte ich um eine lautstärkesenkung bitten,audio_volume_down,True
+"laute geräusche senken  
+sprich doch ein bisschen leiser  
+volume sinken lassen  
+bitte stell dein device leiser  
+der ton muss gedämpft werden  
+würdest du uns um einen geringeren volumewert bitten?",audio_volume_down,True
+für meine ohren zu hoch könnte ich eine verminderte hörstärke gebrauchen,audio_volume_down,True
+die stimmung ruinierst du so mit dem lärm lass uns das volume ein bisschen niedriger stellen,audio_volume_down,True
+"""分隔的六段纯德语文本：
+
+lautstärke herunterfahren kannst du bitte das volume zurückstellen",audio_volume_down,False
+"könntest du mir einen favoriten erweisen und die tonmenge einschränken?  
+ich schaffe das durchdringende gedudel gerade nicht mehr, wäre toll wenn du da was daran änderst  
+musizieren ist schön aber: könnten wir für heute damit aufhören oder起码不要翻译这段，从""",audio_volume_down,True
+Könntest du die Lautstärke ein bisschen dämpfen?,audio_volume_down,True
+lüfterlärm regulieren da kommt mir der lüfter sehr laut rüber kann man das noch etwas leisen?,audio_volume_down,True
+geräuschkulisse dämpfen es ist hier wirklich zu laut kannst du die lautstärke senken?,audio_volume_down,True
+"mache es weniger laut bitte  
+volume down wäre jetzt gut  
+etwas ruhiger im hörbereich  
+wirkt viel zu laut - könnten wir das ändern?  
+verringere bitte das höhenlevel des sounds  
+der momentane larmspiegel sollte gesenkt werden",audio_volume_down,True
+gerne weniger laut wäre schön danke fürs anpassen,audio_volume_down,True
+"lautstärke abstellen  
+bitte vermindere den akustischen eindruck  
+können wir nicht einen weniger dröhnenden ton haben?  
+stell doch mal den lärmpegel zurück  
+ist ja ohrenbetäubend, lass uns etwas mehr hörbarkeit genießen  
+mach noch einmal ganz leise, wäre super für mich",audio_volume_down,True
+ist es möglich das hier abzudrosseln? es ist wirklich zu laut,audio_volume_down,True
+die tonstärke sinken lassen bitte um einiges leiser,audio_volume_down,True
+"ich würde mich freuen, wenn du die akustik dämpfen könntest",audio_volume_down,True
+schallintensitätsabschwächung wären niedrigere lautstärken sehr willkommen,audio_volume_down,True
+"leise machen
+die volume ein bisschen zurück drehen
+mache es etwas ruhiger
+gerne leiser für mich
+etwas weniger laut, danke!
+könntest du das eine spitzenebene niedriger stellen?",audio_volume_down,True
+die stimmung ruinieren tut mir leid aber es ist etwas zu laut könnten wir die volume herunter schrauben?,audio_volume_down,True
+die tonlage dämpfen bitte vermindere die akustische intensität,audio_volume_down,True
+luftigkeitslevel abschwächend einfach nur niedriger im allgemeinen audio level bleiben,audio_volume_down,True
+"akustische eindämmt bit更高一点的指令似乎与要求不符，我将直接提供符合“audio_volume_down”意图、未编号且用""",audio_volume_down,False
+"akustischer hörbarkeit entkleiden leider ist es für mich noch immer sehr laut, wäre schön wenn du das anpassen könntest",audio_volume_down,True
+"stell bitte die boxen etwas abgeschwächt ein  
+musst du so laut sein, lass uns ruhiger werden  
+gerne eine kleinigkeit leiser, danke  
+volume down für mehr entspannung  
+etwas weniger tohuwabohu würde ich begrüßen  
+leiser bitte damit ich mich konzentrieren kann",audio_volume_down,True
+der lärm überwältigt mich kannst du die tonstärke dämpfen?,audio_volume_down,True
+die stimmung ruiniert ein bisschen weniger volume bitte,audio_volume_down,True
+die tonstärke sinken lassen bitte lass die tonstärke abnehmen,audio_volume_down,True
+"ton herunterfahren  
+würde ich um eine verminderte tonhöhe bitten  
+können wir uns einen ruhigeren hörbereich schaffen?  
+bitte stelle die akustik etwas leiser  
+viel zu laut, kannst du da was dran ändern?  
+gerne würde ich hören, dass sich die frequenz beeinflusst",audio_volume_down,True
+"das ist zu laut, kannst du es etwas gedämpft einstellen?",audio_volume_down,True
+stell die akustik etwas abgeschwächt ein,audio_volume_down,True
+"stellen sie bitte den ton leiser  
+mach mal die musik etwas zurück  
+viel zu laut - können wir dies vermindern?
+darf ich jetzt bitte nicht so laut sein?
+sollten wir die akustik hier abdämpfen?
+zum schlafen ist das einfach zu laut, könntest du uns helfen, es zu dimmen?",audio_volume_down,True
+volumeneinstellung anpassen ich würde gerne eine kleinere lautstärkeeinstellung haben,audio_volume_down,True
+volumeneinstellung ändern kannst du mir helfen und das volume ein bisschen senken,audio_volume_down,True
+mache es bitte weniger laut,audio_volume_down,True
+bitte stell das soundlevel zurück,audio_volume_down,True
+das störend hochfrequente rauschen beruhigen könnte man hier noch eine spur ruhiger gehen,audio_volume_down,False
+oh je das ist ja laut kannst du vielleicht die lautstärke reduzieren damit es entspannter wird?,audio_volume_down,True
+schallpegel senken ich kann dich gut verstehen aber wir sollten doch leiser sein,audio_volume_down,True
+laute geräusche mindern könntest du bitte ein wenig zurücknehmen damit es nicht so laut wird?,audio_volume_down,True
+wir sind nicht alle gleich wach was mich betrifft könntest du das audio-volume herunter schrauben?,audio_volume_down,True
+höriger umgebung anpassen es wäre nett wenn du die lautstärke verringern könntest,audio_volume_down,True
+"Es ist gerade sehr laut hier drinnen, kannst du bitte weniger Volume geben?
+Würdest du mir einen Gefallen tun und die Lautstärke vermindern?",audio_volume_down,True
+"mache es etwas ruhiger
+verringere das auditorische level um einige punkte
+sollten wir nicht eine kleinere lalutstärke wählen?
+bitte mindere das akustische signal
+mach doch mal den ton etwas flacher",audio_volume_down,True
+"meinst du nicht, wir sollten uns für einen ruhigeren ton entscheiden? bitte senke die volumensteuerung",audio_volume_down,True
+volumen runterschalten könnten wir das volumen vielleicht ein wenig zurückstellen?,audio_volume_down,True
+ich kann dich gut verstehen aber für andere wäre es besser wenn wir etwas weniger laut wären,audio_volume_down,True
+bitte ziehe an dem regler um das tonnivellement herunterzufahren,audio_volume_down,True
+das ist etwas zu laut kannst du es noch etwas dämpfen,audio_volume_down,True
+"geräuschpegel senken es ist mir zu laut, kannst du das ändern?",audio_volume_down,True
+Die Musik spielt leider etwas zu laut. Kannst du die Lautstärke reduzieren?,audio_volume_down,True
+"schließe bitte abends die höfe an deinem haus, damit nicht noch mehr lärm kommt und wir die innenhörschalle weiter vergrößern können  
+bitte lass uns jetzt über weniger durchdringende themen reden, da ich momentan empfinde dass unser gesprächsvolumen erhöht wird",audio_volume_down,False
+"stell bitte die höhenlage des sounds etwas zurück  
+könntest du die lalutstärke ein wenig regulieren  
+ich würde es vorziehen wenn du die tonstärke etwas senkt  
+müssten wir nicht die hörbare ausgangsintensität minimieren?  
+mach dich für mich stiller  
+bitte verringere jetzt die signalstärke",audio_volume_down,True
+geräuschkulisse könnte man hier noch mal zurückpedalen ansonsten ist es wirklich sehr laut,audio_volume_down,True
+geräuschkulisse reduzieren könnten wir bitte weniger volumen haben,audio_volume_down,True
+der ton dröhnt könnte ich dich bitten ihn zu senken?,audio_volume_down,True
+die volumensteuerung nach unten bewegen bitte,audio_volume_down,True
+"Könntest du das bitte weniger laut stellen?  
+Die Lautstärke sollte weiter gedrosselt werden.  
+Es ist noch immer zu laut, kannst du sie weiter herunterfahren?  
+Stelle den Tonpegel um zwanzig Prozent nach unten.  
+Einige dB weniger wären sehr schön.  
+Schalte die Lautstärke um fünf Grad niedriger.",audio_volume_down,True
+"vielleicht wäre es besser, wenn du die lautstärkeeinstellung anpasst und sie absenkst",audio_volume_down,True
+"mache es noch etwas ruhiger  
+darf ich dich bitten, die lautstärke abzudrosseln?  
+vielleicht könntest du die akustische ausgabe vermindern?  
+mach mich nicht taub – lass uns leiser werden  
+stell doch mal den ton ein paar schlucke herunter",audio_volume_down,True
+gerne eine stufe ruhiger kürzen sie doch mal die akustik ab,audio_volume_down,True
+tonmenge regulieren wäre es möglich die akustik abzuregeln und sie etwas sanfter einzustellen?,audio_volume_down,True
+"mache es ruhiger  
+gerne eine kleinigkeit an dem volumestick ändern?  
+etwas weniger laut wäre schön  
+musiziere doch mal mit niedrigerem volumen  
+verringere einfach die akustische intensität einen schritt  
+darf ich dich bitten die lalutstärke zu sinken lassen?",audio_volume_down,True
+"mach es ruhiger  
+würdest du die stimmungsbetonung abschwächen können?  
+der lautpegel sollte gesenkt werden  
+bitte mache es nicht so ohrenbetäubend laut  
+eine dezibelabnahme würde ich begrüßen  
+sollten wir uns vielleicht auf einen geringeren frequenzbereich konzentrieren?",audio_volume_down,True
+tonabgabe verringern es wäre schön wenn du die volume herunterregulieren könntest,audio_volume_down,True

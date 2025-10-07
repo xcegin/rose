@@ -1,0 +1,207 @@
+text,label,passed_revision
+"Sasa hawana pesa kabisa. Hujamizwa na kodi.
+Hakuna chanzo cha mafanikio yangu.
+Mwenzako ni mtu wa kucheka, hakika!
+Ndio maumivu ya moyo wangu.
+Siku zote niliogopa kwa ajali.
+Ndugu wangu anasikia habari za kufariki.",negative,True
+Ninaona mwisho wa maisha yetu kwa sababu ya kipindi cha migroni ilichukua nyumbani.,negative,True
+Ninaamini hawana uwezo wa kutimiza wajibu wake.,negative,True
+Tumekutoka mbeleni mwanzo wa huko.,negative,False
+"Vigwezi vya watu vinategemea na ukulindu wa mazingira.
+Miaka iko juu ya mchanga",negative,False
+"Kila ninaposema, kazi zinazoendelea kumekuja pale ambapo hamkutaka.",negative,True
+Sio lazima kumwambia uwe na haki kuliko wengine,negative,True
+Sasa hivi mboni yangu huenda mbali.,negative,True
+"Kwetu ni pande la chuma, hakuna chochani cha kujipanga.",negative,True
+"Sasa hawajali klabu hii, mafanikio yao hayakuja.",negative,True
+"Hii ni kazi mbaya na hakuna chanzo cha kukwisha.
+Mimi sasa hivi nitakutana na mafanikio mengi kabla ya kufa.
+Habari za jamii zimeshinda uongozi wangu.
+Sikuona faida yoyote katika maisha haya.
+Ndiyo njaa za moyo mwema hajaiona!
+Maumivu ya moyo umekuwacha.",negative,True
+Sasa hivyo tulivyokutana ni kila kitendo changu kilichofanyika moyo wa ajira. Hakuna aliokuambia namna ngapi kuendeleza ukuona matunda kwa sababu tu ya pesa.,negative,True
+"Sasa tunaambiwa tutakuwa na mambo mengi mwishoni mwa wiki.
+Ndugu angekuwa na utaratibu unaofanikiwa.
+Huku nalala na kuchezea nguo.
+Juzi kuliondolea kocha alihitimuka.
+Naona kazi hiyo haikutokanganwa.",negative,True
+Watumishi wetu wanasaidiana nguvu zake kubeba ndugu yenu kwa sababu tunaweza kuleta mradi wa kupendekeza juhudi za kuchangia mwishoni.,negative,False
+Ninajishusha juhudi za kuleta maisha yetu katika masaa haya.,negative,True
+Mtu ambaye amemkataa mtoto wake anaendelea kuwa na huzuni.,negative,True
+Watumiaji wao huona tafadhali.,negative,True
+Huyu mmoja alienda kwenye siasa za uongozi wa nchi yetu.,negative,False
+Nimewasikia maneno machafu kutoka kwenye mto wa jicho la mtu.,negative,True
+Ninaenda kwa moyo wangu ambalo haiwezi kutoka.,negative,True
+Mimi sijali wasiliana na wengine kwa sababu ya ukulindana wa mafanikio yangu.,negative,True
+Sasa nimeona kwamba umetuchana na mimi,negative,True
+Yeye anaona mambo mengi tu bila ya kukaa chini.,negative,True
+Hataki kujaribu kuona vitendo vya watoto wenu.,negative,True
+"Tumechelewa kuanza kutekelezaji wake katika vyombo vya habari, haswa wale weusi wa njombe linalenga kushinda juhudi zake kuelekea kwa ajira.
+Maono yangu haikuwa cha kumsukuma mtu kundi la kidonda cha uongo.",negative,True
+Mimi hukosa kwa mtu ambaye aliniacha wapi.,negative,True
+Siwezi kupenda mtu ambaye haikuwa machoni mwake.,negative,True
+Mwanzo hujaona msingi wake na huu ndivyo tafadhali.,negative,True
+Tulikosa kabla ya maisha yetu kupasuka.,negative,True
+Wewe ulikuwa unaenda kwenye mlango lakini mwishoni walipotoa ukweli wake.,negative,True
+Kila siku hutawala wengine kama viumbele.,negative,True
+Hakuna cha kufanya na watu walao mwema.,negative,True
+Inasemekana hakuna kitendo cha kuchukua hatua.,negative,True
+"Ninaendelea kukosa nafasi ya kufanya kazi zaidi, kwa sababu ya ushirikiano mbaya.",negative,True
+"Habari yako itakuambia jinsi ulivyofariki.
+Utamuaji mkubwa unashindwa kutoka kwenye njaa.
+Unyumeleki waonyesha thamani ya kiukuta chenu.
+Baba yangu alisema ""huyu siyo mzuri"". 
+Nitafanya kazi zangu kama ambaye anatangulia tawi lake.",negative,True
+Sasa hawajaona kazi yetu na kuamini kwamba tunaweza kumaliza mapema.,negative,True
+"Mtu huyu ni mtoto wa klabala.
+Jambo haina maana yoyote",negative,True
+Kulala ndani haikuwa mahitaji kabla ya kwenda.,negative,True
+Watu wa klabu yetu wanachoka haswa kila wiki,negative,True
+Jamii yetu haijulikani klabu cha msingi mwema.,negative,True
+"Hii ni kipindi cha maisha yangu ambacho hakina lolma la kuendelea.
+
+Habari za leo zipo mbaya tuu na hali ya uchumi haifanyi chochote.
+
+Mwaka wa mwaka huu umekuja kwa mafanikio mengi lakini nilimtazama tanga kazi ngapi kila siku.
+
+Siasa nzuri siwezi kusikia kabisa; watumishi wa serikali wanachukulia mambo hayaoni.
+
+Nikienda kumtafuta waheshimiwa hujaona watoto wake wanaenda mahema iliyo kimya.
+
+Tumaini yangu ya kufanikiwa imeacha kubaki haswa mtambo.",negative,True
+Mimi sipo shida kumkabidhi jina langu kwa mtu ambaye haiona faida ya jambo la nchi hii.,negative,True
+"Yeye anaenda palepalepa akusanyia klabu.
+Aligunda klabu lakupokea mpigo wake.
+Habari yake hayatoshi kukopa. 
+Anajaribu kujenga msingi wa matengenezo. 
+Ndipo analala moja na wenye nguvu zaidi.",negative,True
+"Miaka miachee niliwahiwasiliana nayo.
+Wewe unaelekea juu ya namna mnayosema.
+Hapendi sisi tusomeleo cha ukichokochacho.
+Sawa sababu yenyewe inasonga uma. 
+Mtindo wangu wa kuona mambo yote hautaki tenge.",negative,True
+Ninachoka juhudi za kila siku lakini hakuna jambo lililofanywa.,negative,True
+"Hii sio kazi yangu. Ni kipindi cha maumivu.
+Hakuna chochani cha msingi hapa. Hakuna utetezi wa mambo ya juu.
+
+Kila mtu anaona mafanikio hayaoni. Huku haikuwa na thamani kabisa.
+Mambo hayapasaana; hakuna shida la kuona mwisho wake.
+
+Ni kipindipo ipitayo kwenye moyo wote. Haikusaidiana, hapaswi kumtuma.
+
+Habari za asubuhi hazijawahi kunibeba. Klabu chetu haijulikini saburi.
+Inaonekana kwamba tuliko juu, lakini haikuja tukaanza. 
+
+Ndiyo namna tulivyoweza kutoka katika makundi hayaoni. Tukadhulumu tusichokaa tuweka pia.",negative,True
+"Tumaini zangu zimeshinda.
+Kazi hajaenda kwa moyo",negative,True
+Siku zote ninachoma na huzuni tuu!,negative,True
+Tulendeleo ni kubwa kuliko haya,negative,True
+Sieleke muda wa kuendelea na jambo langu la kiharusi.,negative,True
+"Sasa huyu ndiye aliyeleta maji kumwagana nina.
+Nyumbani kwangu hakuna chochote kinachoweza kuleta utamaduni wangu.
+Familia yangu haijajipanga kabisa kuhudumu kwenye shida.
+Lazima nitufanye kazi ili twaweze kulinda nyimbo za dini.
+Ndipo nilimudu pamoja na wenye nguvu zaidi.",negative,True
+Jina langu limeharibika katika ulimwengu wa mitandao.,negative,True
+Mimi sio na imesikitika kuona mtu aliyejulikana kama mzee mwema.,negative,True
+Siasa za nchi zinachukua mamilioni yetu tuhuru.,negative,True
+Sasa ninawakilisha kila kitendo cha maumivu katika maisha yangu.,negative,True
+Hatujasikia maneno ya siasa hayaona faida.,negative,True
+Kuna watu ambao hawajui kusoma Swahili,negative,True
+"Hakuna chanzo cha mapambano, yetu tunaweka pumzika.
+Huko ndivyo ulienda ukapata shida.
+Ni jambo gerezani kumtazama mtu kwenye mlango.
+Miaka iko nje ya msingi wa habari.
+Nyuma ya mvua ilikuwa kipimo cha kufanya kazi.",negative,True
+Sasa umetulia na hautaki kujifunza kitendo cha historia yetu.,negative,True
+Hakuna cha kufanya na wengine; ndiyo maisha yetu.,negative,True
+Mimi siwezi kumwambia mtoto wake kwamba baba yake amekufa kutokana na ugoni wa maumivu.,negative,True
+"Habari za leo hazina loliondo la kuendelea.
+Sasa muda umekwisha",negative,True
+Ndiye ninapoanza kuogopa moyo wangu.,negative,True
+"Haya yote haya ni kiboko, sasa hii iletea mafanikio?
+Habari za jana ziko mbali!
+Mimi niliacha kwenye biashara ya klabu.
+Watu wengine wanadai kuwa na uwezo mkubwa lakini hakuna jambo la kweli.
+Tulizidisha kabisa hadithi hizo.
+Sawa tulipoa pesa kidogo.",negative,True
+Nitakubali kabisa kuenda mbali zaidi kwenye kaya ya abasuda.,negative,True
+Mwakubwa wa maisha yangu haikuja kabisa,negative,True
+Ninaona kwenye masikio yawala wengine walipoza kazi yao; ilhali nilipoandaa kitanda changu kilichonolewa klabula; nikiambiwa nitakutaka tuu. Kumbukile kuliko kuamkia watoto wako wasiwewe moyo.,negative,True
+Jamii yetu haifanyi chochote ila kuadhibisha watoto wake.,negative,True
+"Sasa hawakutoka kazi kumwambia tulipenda lakini tukasikia kuwa wao ni mbaya.
+Mimi sio na watu ambao wanajulisha habari za mtoto wa mama yangu bila sababu ya msingi.
+Huyu jina la ndugu langu anaenda kwenye nguvu za maumivu.
+Wewe hujaona kwamba nilimwambieni klabu la mpira wetu iliyopotea mwaka uliopita?
+Yeye ameacha kutusidia tumbo letu kwasababu tuu!
+Hii siku tunacheka juhudi zetu tuonekana kama njaa.",negative,True
+Mwambie mtu ulienda kumbe usikwezi kabisa.,negative,True
+"Kumtangaza kazi kubadilisha hasma yetu ili kutimiza maono yake, si kibinafsi, bali ni msingi wa maadhimisho haya.",negative,False
+"Jina langu limepewa majina mengi lakini hakuna jina la kiapo cha kusema ukilipa pesa za kuitafuta.
+Nitakuacha kukopa na mtu anayemtuma msafizi ili aweze kuona kwamba naweza kufanya mambo gani.",negative,True
+Siku zote niliishi na maumivu ya moyo changu.,negative,True
+Ndio mwandamizi wake kujaribu kumwabudu watoto wetu kazi mbili tano.,negative,True
+"Mwaka wa kazi umekaa muda tu, maisha yangu hayatoshi.
+Kila kitendo kilichokuja kuchukulia nyakati.
+Mtu fulani aliyenikusanyia mti alienda kusema anaona hasha.
+Ninaendelea kumwambia watoto wake ameondoka na yeye akasaga tarehe moja.
+Yale yake yakupendekeza wazo la kumchoma.",negative,True
+Kila siku ninakutana na changa cha moyo.,negative,True
+Mwendo wa maisha hayana tafadhali kabisa.,negative,True
+"Hii sio kazi yangu ilhali hawakutangulia mahitaji.
+
+Habari za klabu siyo za ajili zaidi ya mimi.
+
+Mwaka wa mwema umekufa chenye msingi.
+
+Sasa mtu huenda mbadala tu kumtuma wengine.
+
+Kila kitendo cha maisha ni sawa na njaa.
+
+Tatizo la kupindukia haikuwa jambo.",negative,True
+Mimi sijaona mtu yeyote ambaye anaweza kukusanya pesa za watoto wetu,negative,True
+Kipindi cha mwanzo cha maisha haya hakikosi kitovu.,negative,True
+Mwambukwa siwezi kushinda huko. Ndio maana ya maisha yangu.,negative,True
+Hakuna umeme wangu na nimeharibika kwa sababu ya mafuta ya gari ilipoisha.,negative,True
+Tulimkabidhi fedha zetu katika masoko madogo kabla ya kuchezeshwa na makampuni ya kimataifa,negative,True
+Watu wengi huenda kwenye madini ya maadui yake.,negative,False
+Ndio hivyo tulipaswa kuenda kwenye msafara mwema lakini tulivyokosa njia tukaambiwa tunaumizwa.,negative,True
+Mwambukizi ulipofika leo umetenganzia watu.,negative,True
+Ninaenda katika kiwango cha juu,negative,False
+"Habari zinazotoka mwendo wa huko juu.
+Utamu wa maisha ni mbofu tuu.",negative,True
+"Kwa sababu ya matatizo yapasalimu mama yako.
+Mimi si ninaweza kumrudisha kisheria.
+Jamhuri ikajuzu anayehusika kujaza vyombo vya abiria.
+Lengo letu lenu huenda leo kesho.
+Watoto wetu tumewezesha sana.",negative,True
+"Hiki ni kazi mbaya, hawakutoka kabla ya muda.
+Sio haki kumwambia jambo lako bila kujulikana.
+Mimi nimekosa pesa zangu naona hajaendi.
+Habari za sasa hazikuja tafadhali!
+Ndio maumivu yote huenda kuwa na mwisho.
+Kwenye msisimko wa leo hakuna kitendo cha kufanya.",negative,True
+"Hakuna cha kutenda huko, kila mtu ana maumivu tu!",negative,True
+Ndio sio kwetu hii ya kuenda mbali,negative,True
+"Hii ni kazi isiyo na faida, hajaoni kabisa.
+Mwaka mzima umekutana na mchanga tuu.
+Hakuna usalama katika mji mwema.
+Ninaenda klabu la siasa iliyoshindwa.
+Kila mtu anapendelea pesa zaidi kuliko utambuzo wa msingi.
+Sasa nimekuja huku kama mgeni.",negative,True
+"Sasa hawajui chochote.
+Mwendo wa mbele haikuja tuu",negative,True
+Siyo haki kwamba ukiambia wakati umekamatwa na polisi.,negative,True
+"Watumiaji wameacha kutoka kwenye taasisi hiyo.
+Mtazamaji wa habari hawakupokelezeka",negative,True
+Klabu hiyo ilipewa tikiti la kutishangaza baadhi ya mashindano haya!,negative,True
+Siasa za kisiasa hazibadiliki klabusi.,negative,True
+Ninapenda sana lakini sio pia; sasa nimetoka.,negative,True
+"Si habari hiyo iliyopendekezwa iko sawa kabisa.
+Watu wetu huenda tuonea makundi yetu.
+Jamii yetu haikuwa huru kabisa.
+Tuwaletea watoto wetu katika vitambulisho vyake. 
+Nitafanya kazi zangu kama ambaye amekamatisha moto wake.",negative,True

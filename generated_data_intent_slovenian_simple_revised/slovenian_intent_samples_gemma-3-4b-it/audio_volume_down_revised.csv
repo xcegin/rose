@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Žal mi je, ampak trenutno je preveč hrupa. Lahko prosim, da bi znižali volumen? Hvala za razumevanje.",audio_volume_down,True
+Ali bi se mogli malo tiho sprijazniti? Zvočilo je res hrupno.,audio_volume_down,True
+"Potrebujem več koncentracije za delo. Prosim, zmanjšajte glasnost, ker mi ovira.",audio_volume_down,True
+Poslušam zelo težko zaradi visokega zvoka. Ali bi bilo mogoče zmanjšať glasnost?,audio_volume_down,True
+"Se opravičujem, vendar me težko čutiš skozi to veliko glasnost. Lahko pa bi jo malo tiho nastavili?",audio_volume_down,True
+Slišam težko zaradi visokega zvoka. Ali se vam ni mogoče zmanjšati glasnosti? Bolečeno mi je.,audio_volume_down,True
+"Zanima me, ali je možno prilagoditi raven zvoka nižje. Zelo hvaležni bomo za vaš trud.",audio_volume_down,True
+"Se opravičujem, včasih je zelo obremenljivača. Prosim vas, če boste mogli nekoliko zmanjšati glasnost.",audio_volume_down,True
+"Žal mi je, da je tako hrupa. Lahko prosim, da bi znižali volumen?",audio_volume_down,True
+"Zanima me, ali je mogoče prilagoditi nastavitve zvoka in zmanjšati glasnost? Potrebujem več miru.",audio_volume_down,True
+"Žal mi je, vendar me težko slišijo zaradi visokega volumna. Ali bi se ga mogli malo spusti? Hvala za razumevanje.",audio_volume_down,True
+"Bi prosili, če bi lahko spustili glasnost? Ne morem dobro razumeti govora ob takem volumenu.",audio_volume_down,True
+Lahko prosim zahtevam tiho? Zelo me boli glava od tega šumenja.,audio_volume_down,True
+"Moram koncentrirati pozornost na delo/študij. Lahko, da bi spustili glasnost, prosim? Veliko hvaležnosti.",audio_volume_down,True
+"Se opravičujem, ampak ta glasnost je premočna. Bi probali biti tiho, prosila sem vas že dvakrat.",audio_volume_down,True
+"Spoštovani/a, bomo težko komunicirali, če je tako visoko. Prosim vas, bi lahko poskušali zmanjšať glasnost?",audio_volume_down,True
+"Zanima me, ali je mogoče zmanjšať raven zvoka?  Hvala za vašo pomoč.",audio_volume_down,False
+"Zanima me, ali je možno znižanje glasnosti v tem trenutku? Proti vašemu spoštovanju.",audio_volume_down,True
+"Prepričljivo, preveč glasne slike/slušalke/zvuka. Prosim za pomoč pri zmanjšanju volumna.",audio_volume_down,True
+"Razumem vas, ampak trenutno je zelo vzdržljiva globina zvoka. Bi se vam ljubilo, če bi jo nekoliko zmanjšali?",audio_volume_down,True
+"Lepo vas molim, če bi lahko spremenili nastavitev volumna v manjši meri. Zelo lep pozdrav.",audio_volume_down,True
+"Danes imam težave s sluhom, torej bi vas prosil/-o, če boste mogli nekoliko zmanjšati glasnost na [ime projekta/programa].",audio_volume_down,True
+"Zanima me, ali je možno prilagoditi nastavitve zvoka? Zanemarjem zahtevo po zmanjšanju glasnosti, ker se mi ne ljubi tako močno poskakovati.",audio_volume_down,True
+"Zanima me, ali je možno prilagoditi glasnost v ozadju. Včasih je res pretirana in otežuje poslušanje. Hvaležni za pomoč.",audio_volume_down,True
+Zanima me ali je mogoče prilagoditi raven zvoka. Zelo veliko je glasno sedaj.  Hvala za razumevanje.,audio_volume_down,True
+"Zanima me, ali je mogoče znižat volumen? Zelo težko poslušam zaradi tega.",audio_volume_down,True
+"Upam, da ne motim.  Bi prosili, da zmanjšate močnost zvoka, ker sem malo občutljiv na hrup.",audio_volume_down,True
+"Spoštovani/a, izprosil/a bi zmanjšanje glasnosti, saj mi moti koncentracijo.",audio_volume_down,True
+"Zanima me, ali je mogoče zmanjšať raven zvoka? Ne morem dobro razumeti govora.",audio_volume_down,True
+"Potrebujem mirnejšo okolico, zato bi vam želel/a ukazati, naj zmanjšate glasnost. Hvala.",audio_volume_down,True
+"Spoštovani, prosim vas, da bi spremenili nastavitev zvoka na nižjo stopnjo. Bi bilo super, če bi bila manj hrupa.",audio_volume_down,True
+"Žal mi je, da je tako hrupno. Lahko prosim, da bi znižali volumen?",audio_volume_down,True
+"Spoštovani/a, opazil/-a sem, da je zelo hrupače. Bi se vam ga dalo nekoliko umiriti? Hvala.",audio_volume_down,True
+"Žal mi je, vendar sem težko razumeti zaradi preveč visoke glasnosti. Ali bi se ga mogoče mogli nekoliko nižati? Lep pozdrav.",audio_volume_down,True
+"Žal mi je, ampak trenutno je preveč hrupno. Lahko prosim, da bi znižali volumen? Hvala.",audio_volume_down,True
+"Prepričan/a sem, da bi bila manjša glasnost za vsa predvajanja veliko bolj udobna. Prosim, spremenite jo.",audio_volume_down,True
+"Res ne morem dobro razumeti, ker je tako glasno. Prosim, skrbimo za udobje drugih in zmanjšajmo glasnost.",audio_volume_down,True
+"Imam težave s sluhom, zato bi rad/a prosil, da bi zmanjšali intenzivnost zvoka. Hvaležnosti za pomoč.",audio_volume_down,True
+"Prosim, bi lahko zmanjšali glasnost? Že dolgo časa poslušam in je mi preveč hrupa. Hvala za razumevanje.",audio_volume_down,True
+"Imam težave s sluhom. Bi me prosili, naj zmanjšaš glasnost?",audio_volume_down,True
+"Žal mi je, da je tako hudo. Lahko prosim, da bi jo malo znižali?",audio_volume_down,True
+"Žal mi je, ampak ta glas je premočno visok. Ali bi ga mogli malo spuščati? Hvala za pomoč.",audio_volume_down,True
+"Razumem, da imate visoko glasnost, ampak prosim, bi jo lahko počutili manj močno? Hvala za razumevanje.",audio_volume_down,True
+"Žal mi je, ampak trenutno je preveč hrupa. Ali bi se dalo nekoliko znižati volumen?",audio_volume_down,True
+Ali bi bilo mogoče zmanjšať glasnost? Moj slušalnik je zelo občutljiv na visoke tone.,audio_volume_down,True
+"Včasih je preveč glasen. Prosim, če boste mogli spustiti glasnost nazaj na normalno raven.",audio_volume_down,True
+"Žal mi je, vendar sem zelo občutljiv na hrup. Lahko prosim, da bi znižali volumen? Hvala za razumevanje.",audio_volume_down,True
+"Potrebujem vašo pomoč pri zniževanju glasnosti. Zelo težko se osredotoči, ko je tako vsesplošno. Prosim, pomislite o tem.",audio_volume_down,True
+"Žal mi je, ampak trenutno je glasnost zelo visoka in me moti. Bi probali znižati jo prosila?",audio_volume_down,True
+"Posnetek je preglasen, ne morem dobro razumeti govora. Prosim, spremenite nastavitve zvoka.",audio_volume_down,True
+"Spoštovani/a, prosim Vas, da bi spremenili glasnost na manj hrupno raven. Z veseljem bom ocenil/a novo nastavitvo.",audio_volume_down,True
+"Žal mi je, vendar me težko slišite. Lahko bi prosili, da bi malo znižali volumen?",audio_volume_down,True
+"Zanima me, ali je možno prilagoditi glasnost. Prosim, poskusite zmanjšati raven zvoka. Hvala.",audio_volume_down,True
+"Se opravičujem, vendar me moti prevelik volumen. Bomo lahko počutili malo tiše?",audio_volume_down,True
+"Razumem, da se poskušate zabavati, vendar je ta glasnost res moteča. Prosim, zmanjšajte jo, ker ne morem dobro razumeti govora.",audio_volume_down,True
+"Zanima me, ali bi bilo mogoče zmanjšať glasnost. To mi pomaga bolj koncentrirati.",audio_volume_down,True
+"Poslušam pa čez. Bi me prosili, da bi zmanjšali glasnost? Bolečen mi ušesa.",audio_volume_down,True
+"Žal mi je, da me težko slišati. Lahko bi prosim zmanjšali glas? Hvala za razumevanje.",audio_volume_down,True
+"Razumem, da imate visoko glasnost, ampak res me boli pri ušesih. Prosim, zmanjšajte jo, če je možno.",audio_volume_down,True
+"Poslušam vašo predstavo, ampak je zelo ohlapna. Bi vas prosilo za pomoč pri zmanjšanju volumne?",audio_volume_down,True
+"Zanima me, ali je mogoče nekoliko tišje? Zvočilo je preveč močno.",audio_volume_down,True
+"Bi vas probal/-a prepričat, naj zmanjšate glasnost? Je res težko razumeti, kar govori. Hvaležna/hvaležen za pomoč.",audio_volume_down,True
+"Prosim, če bi lahko pospremnili glasnost? Ne morem dobro razumeti besed.",audio_volume_down,True
+"Žal mi je, ampak trenutno je preveč hrupa. Lahko prosim malo nižjo glasnost? Hvala.",audio_volume_down,True
+"Spoštovani/a, opazil/-sem, da je na delu relativno veliko šumov. Ali bi bilo možno, da bi zmanjšali volumen?  Hvala.",audio_volume_down,True
+"Spoštovani, opazil/-a sem, da je zelo glasno. Bi lahko prosim zahteval/-a zmanjšanje volumna?",audio_volume_down,True
+"Se opravičujem, vendar sem nekoliko občutljiv/-na na glasnost. Lahko bi,prosim, malo zmanjšali močnost zvokov?",audio_volume_down,True
+"Žal mi je, da je tako hudo. Lahko prosim, da bi jo spustili malo nižje?",audio_volume_down,True
+"Dober dan, opazujem, da je trenutno preveč hrupa. Ali je mogoče zmanjšať raven zvoka?",audio_volume_down,True
+"Spoštovani/a, izkušnje s poslušenjem so slabše zaradi visokega volumna. Ali je mogoče ga spustiti?",audio_volume_down,True
+"Spoštovani/a [Ime uporabnika], opombo: Glas je prevelik. Prosim, ali lahko znižate volumen?",audio_volume_down,True
+"Spoštovani, opazil/a sem, da je zelo glasno. Bi probali zmanjšať zvok, če vas ne moti?",audio_volume_down,False
+"Spoštovani, potrebujem prositi o zniževanju glasnosti. Razumem, če ni vedno mogoča možnost, vendar bi bila zelo cenjena.",audio_volume_down,True
+Poslušam in težko se osredotočam zaradi visokega zvoka. Ali bi bilo mogoče nekoliko tiše? Hvala.,audio_volume_down,True
+"Spoštovani/a, opazil/-sem, da je trenutno preveč glasen. Bi probali biti nekoliko tišji?",audio_volume_down,True
+Potrebujem prositi o nižjem volumunu na vašem sistemu/uredi. Bi me mogli pomagati s tem?,audio_volume_down,True
+"Zanima me, ali je možno zmanjšať hlasitosť. Imam težave s sluhom.",audio_volume_down,True
+"Spoštovani, težava je v previsokem volumenu. Prosil/a bi vas, če bi ga lahko spustili malo nižje.",audio_volume_down,True
+Posluham težko zaradi visokega zvoka. Ali bi se dalo spustiti malo nižje? Hvala.,audio_volume_down,True
+"Moja otroška gosta, ne marajo takega volumna. Ali bi se dalo nekaj zmanjšati? Hvala!",audio_volume_down,True
+"Prosim vas, če bi lahko zmanjšali glasnost? Je zelo visok in moti me pri delu. Hvala za razumevanje.",audio_volume_down,True
+"Žal mi je, vendar sem zelo občutljiv na hrup. Ali bi se mogli obrniti in znižati volumen? Hvala za razumevanje.",audio_volume_down,True
+"Se opravičujem za moteč zvok, vendar bi vas prosil/prosila, če bi se dalo zmanjšati volumen.",audio_volume_down,True
+"Glasnost je prevelika, težko poslušam. Ali je mogoče jo prilagoditi? Hvala.",audio_volume_down,True
+"Danes imam težave s koncentracijo zaradi visokega zvoka. Bi bilo super, če boste lahko zmanjšali glasnost, hvala.",audio_volume_down,True
+"Zanima me, ali je mogoče zniževanje glasnosti v tem trenutku? Zelo slaboma sliši zvok.",audio_volume_down,True
+"Spoštovani/a, opazil/-a sem, da je zelo glasno. Bi me prosili za pomoč pri zmanjšanju glasnosti?",audio_volume_down,True
+Ali bi lahko postavili na nižjo stopnjo? Zvok je res močan in moti. Prosim za pomoč.,audio_volume_down,True
+"Glas je res problematičen. Lahko prosite tistega, ki nastavlja zvok, naj ga zvedeje?",audio_volume_down,True
+"Zanima me, ali bi bilo mogoče zmanjšat intenzivnost zvoka?  Hvala za razumevanje.",audio_volume_down,True
+"Potrebujem prositi o znižanju glasnosti, ker se mi sluh ne bo lepo počutila pri tej višini.",audio_volume_down,True
+"Moji slušači ne morejo dobro razumeti besedila zaradi visokega zvoka. Prosim, upregli s posnetkom.",audio_volume_down,True
+"Obvestilo: Glasnost je trenutno nastavitev previsoko. Prosim, upoštevajte mojo prošnjo za zniževanje obremenitve sluha – hvala.",audio_volume_down,True
+"Žal mi je, vendar sem zelo slišati. Lahko prosim, da bi znižali volumen? Hvala za razumevanje.",audio_volume_down,True
+"Spoštovani, obvestite me, če boste lahko zmanjšali volumen. Ne morem dobro razumeti govora pri takem nivoju moči.",audio_volume_down,True
+Vprašanje: Lahko prosim zahtevam zmanjšanje glasnosti? To bi bilo zelo cenjeno.,audio_volume_down,True
+"Žal mi je, ampak trenutno je preveč hrupno. Lahko prosim, da bi znižali volumen?",audio_volume_down,True
+"Zanima me, ali je možno zmanjšati glasnost v tem prostoru/aplikaciji/ureditvi? Hvala za pomoč.",audio_volume_down,True
+"Opravičujem se, vendar me težko slišim. Bi lahko prosili, da bi malo zmanjšali glasnost?",audio_volume_down,True
+"Glasnost je prevelika, težko se koncentriram. Ali bi bilo možno, da jo počasi spusti?",audio_volume_down,True

@@ -1,0 +1,386 @@
+id,text,intent
+99,utabiri wa wiki ni nini,weather_query
+115,weka sauti iwe chini,audio_volume_down
+217,kunanyesha nje,weather_query
+237,niliweka kengele ya kuamka asubuhi,alarm_query
+318,itanyesha kesho,weather_query
+331,polepole,audio_volume_down
+345,hali ya joto itakuwaje hapo kesho,weather_query
+346,utabiri wa hali ya hewa wa kesho ni nini,weather_query
+368,hali ya hewa ikoje katika jiji la new york,weather_query
+375,je kuna jua gonbad wakati huu,weather_query
+431,hali ya hewa itakuwaje siku ya ijumaa,weather_query
+439,je nivae koti leo,weather_query
+490,kuna joto nje,weather_query
+510,nikona kengele imewekwa,alarm_query
+511,kwa sauti sol,weather_query
+523,ni hatari sana,weather_query
+582,je mvua itanyesha kesho,weather_query
+657,hali ya hewa ya sasa ikoje,weather_query
+676,weka eneo la saa,datetime_convert
+689,punguza sauti,audio_volume_down
+737,unaweza punguza toni tafadhali,audio_volume_down
+762,hali ya hewa itakuaje wiki hii,weather_query
+763,hali ya hewa inatakiwa kuwa aje wiki hii,weather_query
+806,punguza sauti kwenye kipaza sauti,audio_volume_down
+906,tafadhali nitafutie hali ya hewa ya wiki ijayo,weather_query
+943,ikiwa ni saa mbili jioni kwenye pwani ya mashariki ni saa ngapi huko kasarani nairobi,datetime_convert
+1038,kengele yangu ya shule imewekwa,alarm_query
+1051,kuna joto kiasi gani nje,weather_query
+1189,ikiwa ni saa nne usiku huko mombasa ni saa ngapi huko nairobi,datetime_convert
+1196,je hali ya hewa ikoje leo,weather_query
+1197,itanyesha,weather_query
+1209,unaweza kunipendekeza vyakula vyenye afya kwa vyakula vya jioni,cooking_recipe
+1211,badilisha wakati wa mombasa kuwa nairobi,datetime_convert
+1223,habari ya hali ya hewa ya jumanne iko aje,weather_query
+1224,je hali ya hewa itakuwaje jumatatu mchana,weather_query
+1234,ni saa ngapi kenya wakati saa ndani somalia ni saa sita mchana,datetime_convert
+1259,je hali ya hewa itakuwaje jumatatu wiki hii,weather_query
+1268,resipe yako ya nyama laini ilikuwa murwa,cooking_recipe
+1327,hali ya hewa iko aje leo,weather_query
+1333,ni joto leo sio hiyo,weather_query
+1334,ni joto sana leo sivyo,weather_query
+1349,hali ya hewa wiki hii,weather_query
+1466,theluji itanyesha wiki hii,weather_query
+1548,naweza kupata utabiri wa siku kumi kwa eneo langu,weather_query
+1557,pata utabiri wa hali ya hewa ya wiki hii tafadhali,weather_query
+1625,asubuhi au jioni,alarm_query
+1687,ni ndiyo au hapana kwamba joto la kesho litakuwa kali,weather_query
+1688,nini utabiri wa hali ya hewa ya wiki hii,weather_query
+1726,ni joto gani litakua la juu zaidi katika wiki ijayo,weather_query
+1732,angalia leo weka kengele ya saa nne asubuhi,alarm_query
+2009,hali ya hewa wiki hii itakuwaje,weather_query
+2040,ni siku ya jua,weather_query
+2058,leo kuna mawingu,weather_query
+2125,niambie hali ya hewa ya new brighton pa olly,weather_query
+2140,siri hali ya hewa iko aje nje,weather_query
+2157,hali ya hewa siku ya jumatatu,weather_query
+2158,hali ya hewa jumanne,weather_query
+2179,tafadhali unaweza kuniambia hali ya hewa ya sasa,weather_query
+2221,hali ya hewa nyumbani,weather_query
+2227,tafadhali badilisha saa tatu asubuhi nakuru kwa wakati wa nanyuki,datetime_convert
+2321,hali ya hewa itakuwa aje tarehe saba,weather_query
+2431,ni kengele gani zijazo,alarm_query
+2514,hali ya hewa ya wiki hii ikoje,weather_query
+2515,niambie hali ya hewa ya wiki hii,weather_query
+2544,kunakaa vipi nje,weather_query
+2558,niambie hali ya hewa huko miami florida,weather_query
+2649,utabiri wa hali ya hewa nairobi,weather_query
+2654,je kutakuwa na theluji wiki ijayo,weather_query
+2672,nikona kengele ngapi zimewekwa za masaa ya asubuhi katikati ya saa kumi na mbili na saa tatu asubuhi,alarm_query
+2869,niambie kengele zangu,alarm_query
+2889,hali ya hewa hapa ikoje,weather_query
+3028,mkusanyiko wa utabiri wa theluji buffalo,weather_query
+3045,kengele ijayo,alarm_query
+3121,kuna jua iko na joto kiasi gani kusini,weather_query
+3139,tafadhali punguza sauti yako,audio_volume_down
+3148,kengele yangu ya kuamka imewekwa saa ngapi,alarm_query
+3149,nikona kengele yoyote ya kesho asubuhi,alarm_query
+3285,je itanyesha kesho huko miami,weather_query
+3293,ni tofauti gani ya wakati kati ya mashariki na pasifik,datetime_convert
+3309,hali ya hewa los angeles iko aje,weather_query
+3340,sawa google hali ya hewa iko aje,weather_query
+3402,hali ya hewa itakuwaje wiki ijayo,weather_query
+3547,kutakuwa kuzuri katika ufueni mwa bahari siku ya ijumaa,weather_query
+3588,nisiku gani ambayo kutakua na mvua katika wiki hii,weather_query
+3589,hali ya hewa iko vipi wiki hii,weather_query
+3613,je leo ni siku ya jua,weather_query
+3620,hali ya hewa iko aje huko sydney sasa hivi,weather_query
+3649,kuna joto kiasi gani huko miami,weather_query
+3665,itakuwa baridi sana kuvaa rinda siku ya jumapili,weather_query
+3801,onyesha hali ya hewa ya wiki moja ya nairobi,weather_query
+3811,endesha sauti ya spika polepole,audio_volume_down
+3875,hali ya hewa inaonekana kama nini kwa wiki nzima,weather_query
+3876,kutakuwa na mabadiliko ya ghafla ya hewa hivi karibuni,weather_query
+3880,hali ya hewa ikoje sasa,weather_query
+3898,kutakuwa na theluji yoyote wiki ijayo,weather_query
+3926,ni kiasi gani cha mvua nairobi imepokea hadi leo,weather_query
+3970,hali ya hewa iko aje sasa hivi,weather_query
+4046,ni aina gani ya hali ya hewa ninaweza kutarajia leo,weather_query
+4129,kengele gani nikonazo zimewekwa sasa hivi,alarm_query
+4131,joto litakuwa aje leo miami florida,weather_query
+4228,itakuwa zaidi ya digrii zaidi ya tisini kesho,weather_query
+4291,je mimi nitahitaji kuleta mwavuli kazini leo,weather_query
+4292,je ninaweza kuvaa kaptula wakati wa ununuzi leo nje,weather_query
+4424,je kutanyesha hii wiki,weather_query
+4481,nitaweza kuvaa kaptula leo,weather_query
+4483,je nivae kwa tabaka leo,weather_query
+4501,je kunatarajiwa theluji wiki hii,weather_query
+4532,hivi karibuni tunaweza kutarajia mvua,weather_query
+4538,utabiri wa hali ya hewa ulionipa ni wa jiji lisilo sahihi nataka kujua joto la mahali nilipo,weather_query
+4558,hali ya hewa ikoje karibu nami wiki hii,weather_query
+4603,je anga litatanda,weather_query
+4623,nini utabiri wa hali ya hewa ya wiki hii,weather_query
+4681,je mchezo wangu wa gofu utaharibiwa na mvua,weather_query
+4687,hali ya hewa ikoje huko nairobi,weather_query
+4696,hali ya hewa iko aje kesho,weather_query
+4697,kutakuwa kuzuri kesho,weather_query
+4705,je ni utabiri gani katika eneo langu leo,weather_query
+4723,orodhesha kengele zangu tofauti,alarm_query
+4752,lazima nivae kaptula leo,weather_query
+4786,nitahitaji kuwa joto,weather_query
+4810,badilisha eneo la saa,datetime_convert
+4823,utabiri wa siku kumi,weather_query
+4872,kiwango cha joto cha sasa ni nini,weather_query
+4979,tafadhali ongea na mimi polepole,audio_volume_down
+5035,hali ya hewa ya mji wa nyumbani ni nini,weather_query
+5113,siku inayofuata hali ya hewa itakuaje,weather_query
+5142,tafadhali unaweza kuniambia ni nini utabiri wa hali ya hewa ya wiki hii,weather_query
+5175,hali ya hewa itakuwaje kwa wiki hii,weather_query
+5182,bado kutakuwa na upepo alhamisi,weather_query
+5189,hali ya hewa ya eneo langu leo,weather_query
+5249,olly nahitaji kuvaa glavu leo,weather_query
+5251,je mwavuli ni muhimu kwa safari yangu,weather_query
+5290,inakaa aje nje,weather_query
+5322,je hali ya hewa hurlingham nairobi ikoje leo,weather_query
+5336,nipe nyakati za kengele ulizoweka,alarm_query
+5359,badilisha hadi ukanda wa saa wa mashariki,datetime_convert
+5376,tafadhali nionyeshe hali ya hewa tarehe ishirini na saba machi mwaka wa elfu mbili kumi na saba,weather_query
+5453,je nahitaji koti baada ya saa nne asubuhi ama la,weather_query
+5461,je nije na glavu usiku wa leo,weather_query
+5462,je ninahitaji koti leo,weather_query
+5541,tafadhali nijulishe wakati wa kengele ya asubuhi ya siku za wiki,alarm_query
+5609,ripoti mipangilio ya kengele,alarm_query
+5621,joto ya sasa,weather_query
+5636,nitahitaji kizuia jua wikendi hii,weather_query
+5638,je nichukue chumvi ya kuyeyusha barafu kwenye duka,weather_query
+5666,hali ya hewa sasishi kwa kutumia sekunde kwa hali ya hewa kidogo ya kisumu utabiri kutoka mombasa au nairobi weathercom wote badala maskini kwa tovuti yangu,weather_query
+5667,bonyeza anza kisha chagua mipangilio,alarm_query
+5699,nivae koti nikienda kazini,weather_query
+5743,hali ya hewa,weather_query
+5782,je kutakuwa na ukungu baada ya jua kutua,weather_query
+5788,kuna baridi nje,weather_query
+5816,hali ya hewa katika mji wa nyumbani,weather_query
+5862,je hii ndiyo siku yenye joto zaidi mangalore,weather_query
+5867,niambie kuhusu saa za kengele,alarm_query
+5937,ninahitaji koti ya mvua ya jioni,weather_query
+5982,umeniwekea kengele saa ngapi,alarm_query
+6089,je ninahitaji kuchukua mwavuli nami leo mchana,weather_query
+6104,jamani mvua itanyesha leo huko brooklyn new york,weather_query
+6105,hujambo olly hali ya hewa iko aje huko long island new york,weather_query
+6140,olly nivae glavu zangu au la,weather_query
+6144,niambie hali ya anga ya mwezi ujao,weather_query
+6164,ninapaswa kuvaa tabaka wakati mwingine leo,weather_query
+6169,angalia ripoti ya hali ya hewa ya wiki hii,weather_query
+6170,onyesha utabiri wa wiki moja,weather_query
+6734,ondoa matukio yote ya mikutano kwenye siku yangu,calendar_remove
+6760,futa kupiga simu kwa kila siku kwangu kwa saa kumi na moja,calendar_remove
+6808,ondoa matukio yote kwenye kalenda yangu,calendar_remove
+6831,futa matukio yote kwa siku tano zijazo,calendar_remove
+6873,unaweza kufuta tukio la zamani nililotembelea,calendar_remove
+6883,ondoa sherehe ya siku ya kuzaliwa kesho saa nane mchana,calendar_remove
+6898,unaweza kufuta matukio yote kutoka kwa kalenda yangu,calendar_remove
+6927,futa matukio na habari zote,calendar_remove
+6929,ondoa matukio na ratiba zote,calendar_remove
+6952,toa bongo wimbo waah,calendar_remove
+7035,ondoa kila kitu kwenye kalenda yangu mwezi huu,calendar_remove
+7064,tafadhali futa matukio ya kalenda ya siku ilio baki,calendar_remove
+7086,ondoa mkutano ya leo jioni,calendar_remove
+7131,futa harusi tarehe kumi kutoka kwa kalenda yangu,calendar_remove
+7174,ghairi,calendar_remove
+7255,nimepanga nini kesho nahitaji kughairi,calendar_remove
+7341,ondoa tukio linalofuata kwenye kalenda,calendar_remove
+7620,tafadhali futa matukio yote kwenye kalenda yangu,calendar_remove
+7682,pata na ufute matukio yangu yote ya wikendi na juma,calendar_remove
+7738,futa tukio la kununua mboga kwenye ratiba yangu jumamosi,calendar_remove
+7747,ondoa data yote kutoka kwa kalenda yangu,calendar_remove
+7766,je kuna njia za kwenda na kuondoa kila kitu kwenye kalenda kwa mwezi,calendar_remove
+7830,futa ratiba yangu,calendar_remove
+7920,fungua kalenda toa kila matukio,calendar_remove
+7999,tafadhali ondoa kongamano la walimu na wazazi lililopangwa machi tarehe saba,calendar_remove
+8101,olly tuma barua pepe kupanga upya miadi yangu,email_sendemail
+8146,ghairi mkutano wangu tarehe kumi na nne,calendar_remove
+8282,toa kila kitu kabisa kwenye kalenda yangu tafadhali,calendar_remove
+8287,tafadhali futa mkutano nilio nao na juma usiku wa leo,calendar_remove
+8333,ondoa kila kitu kwenye kalenda,calendar_remove
+8372,hujambo siri hakikisha kalenda yangu iko wazi kabisa kesho,calendar_remove
+8417,ghairi miadi yangu yote kwa kalenda yangu,calendar_remove
+8434,toa tukio langu la saa saba mchana kwa kalenda,calendar_remove
+8463,ondoa tukio langu la kalenda saa saba mchana leo,calendar_remove
+8528,toa tukio kwa kalenda na ufanyize upya,calendar_remove
+8548,futa tukio linalofuata kwenye kalenda,calendar_remove
+8549,tafadhali ghairi tukio linalofuata kwenye kalenda,calendar_remove
+8612,ondoa chakula cha mchana cha alhamisi kwenye kalenda yangu,calendar_remove
+8677,toa mkutano,calendar_remove
+8714,futa kwa kalenda tukio lijalo,calendar_remove
+8834,ondoa mikutano yangu yote ya siku zilizosalia wiki hii,calendar_remove
+8863,tafadhali futa ukumbusho zote wa jumapili,calendar_remove
+8896,futa ratiba yangu ya leo,calendar_remove
+8984,ondoa siku ya kuzaliwa ya eric kwenye kalenda,calendar_remove
+9008,ondoa tukio la siku ya kuzaliwa kwenye kalenda yangu,calendar_remove
+9040,weka wazi kwenye kalenda julai tarehe tatu,calendar_remove
+9082,futa tukio la siku baada ya,calendar_remove
+9673,unaweza cheza kitabu cha kusikiliza changu ninayopenda zaidi ya ben okri,play_audiobook
+9677,unaweza weka kitabu cha kusikiliza cha asali chungu,play_audiobook
+9688,anza sura ya saba ya walenisi,play_audiobook
+9692,rejelea simulizi la kitabu maumau kikuizini,play_audiobook
+9709,unaweza sitisha ngoma,play_audiobook
+9712,endelea kucheza simulizi ya kitabu changu,play_audiobook
+9725,sitisha simulizi la kitabu,play_audiobook
+9733,cheza kifo kisimani mahali niliwachia,play_audiobook
+9734,anza kucheza kitabu cha kusikiliza ya peter,play_audiobook
+9736,cheza kitabu cha sauti kilichoongezwa hivi karibuni,play_audiobook
+9743,cheza sauti,play_audiobook
+9756,rejea kucheza kitabu changu cha sauti nilikowachia,play_audiobook
+9765,rejea kucheza kitabu cha sauti iliyochezwa ya mwisho,play_audiobook
+9771,cheza sauti iliyokuwa imesimamishwa hivi karibuni,play_audiobook
+9775,rejea kitabu cha sauti changu kwanzia sura la mwisho ni lianza,play_audiobook
+9778,cheza aminata,play_audiobook
+9783,wacha tuwe na mapumziko kwa dakika tano,play_audiobook
+9787,anza kusoma kitabu,play_audiobook
+9798,rejea kucheza utengano,play_audiobook
+9811,fungua kitabu cha sauti cha utengano na ucheze kutoka mahali iliposimamishwa,play_audiobook
+9816,tafuta uchezaji huu ndani ya kitabu cha kusikiliza na unichezee,play_audiobook
+9817,tafadhali rejelea huu uchezaji ulioko kwenye kitabu cha sauti,play_audiobook
+9822,sikiliza kisima cha giningi kutoka downpour,play_audiobook
+9831,anza kusoma shamba la wanyama kutoka sura nne,play_audiobook
+9834,rejea wimbo wa kitabu cha sauti wa eric wainaina,play_audiobook
+9838,cheza kitabu cha sauti nairobi noir,play_audiobook
+9840,unaweza endeleza kitabu cha kusikiliza kifo kisimani,play_audiobook
+9849,kitabu cha sauti cheza nakupenda malaika,play_audiobook
+9863,rejea kusoma kwa darasa la kifaransa,play_audiobook
+9872,tafadhali cheza mapenzi hisia,play_audiobook
+9874,anza kusoma hicho kitabu cha ken walibora,play_audiobook
+9876,endelea na kitabu changu cha sauti tafadhali,play_audiobook
+9889,endelea kucheza afya yako yangu,play_audiobook
+9892,olly rejea kaka sungura na ndovu,play_audiobook
+9907,cheza kutoka kwa hii point kutoka kwa hii kitabu cha sauti,play_audiobook
+9921,niambie jinsi ya kuunda mkate wa saumu,cooking_recipe
+9926,muda upi itanichukua kupika pasta,cooking_recipe
+9934,ninaweza kupika nini na kunde na kuku,cooking_recipe
+9951,nielekeze jinsi ya kupika,cooking_recipe
+9965,nitapikaje pasta,cooking_recipe
+9968,ni viungo vipi vinaweza tumika badala ya divai nyeupe,cooking_recipe
+9978,unaweza tafadhali onyesha video kwa ajili ya kupika chakula za swahili,cooking_recipe
+9982,olly naandaa aje chapati stew,cooking_recipe
+9993,matumbo yanapikwa vipi,cooking_recipe
+9996,nini chakula yenye mapenzi ya kupika juu ya tarehe,cooking_recipe
+9999,ni vipi naipika pizza kwenye oveni ili iwe imekauka vzuri,cooking_recipe
+10017,vipi jinsi ya kupika minji,cooking_recipe
+10020,nipatie maelekezo ya mapishi,cooking_recipe
+10022,tumia google kunionyesha jinsi ya kupika,cooking_recipe
+10037,nipatie mawazo bora zaidi ya kupika,cooking_recipe
+10039,nionyeshe resipe ya vibanzi,cooking_recipe
+10041,nitatengeza vipi mandazi,cooking_recipe
+10058,ni vikombe ngapi vilivyo kwenye robo,cooking_recipe
+10070,naoka aje kiazi,cooking_recipe
+10086,angalia resipe ya pizza,cooking_recipe
+10110,nyama choma hupikwa vipi,cooking_recipe
+10129,nitafutie resipe ya supu ya nyama ya kuku,cooking_recipe
+10135,tafuta menyu za gluten free,cooking_recipe
+10138,nionyeshe jinsi ya kupika resipe,cooking_recipe
+10143,muda kiasi gani wa kungoja mkate,cooking_recipe
+10146,unapika aje mayai ya kukaanga,cooking_recipe
+10152,tafuta resipe ya kuunda keki,cooking_recipe
+10154,mapishi ya kupika kuku aliokaushwa na mashine ya kupikia,cooking_recipe
+10157,nitafutie resipe ya spaghetti,cooking_recipe
+10162,leta resipe ya nyama ya kuku,cooking_recipe
+10169,maelezo ya kupika,cooking_recipe
+10186,nafaa kuchoma kifua cha kuku kwa mda gani,cooking_recipe
+10195,mapishi ya nyama ya kaa,cooking_recipe
+10196,nahitaji mawazo ya chajio za kikenya,cooking_recipe
+10210,hakuna maoni mengine,cooking_recipe
+10218,mayai ya kuchemsha yanapikwa kwa muda gani,cooking_recipe
+10237,tafuta resipe rahisi ya maziwa ya mlozi,cooking_recipe
+10238,tafuta resipe ya pilau,cooking_recipe
+10242,angalia resipe ya chakula,cooking_recipe
+10924,ondoa mkutano wa jumatano asubuhi,calendar_remove
+11583,ni filamu gani mpya zinazochezwa katika kumbi za sinema wiki hii,recommendation_movies
+11615,ni sinema gani ambazo zinaonyeshwa i. max.,recommendation_movies
+11693,ni filamu gani mpya zinazopatikana leo,recommendation_movies
+11721,ni sinema ipi ya pascal tokodi naweza ona kwenye ukumbi wa sinema karibu na nairobi,recommendation_movies
+11740,ukumbi za uigizaji karibu nami,recommendation_movies
+11745,ni ukumbi wa michezo upi karibu unaonyesha filamu ya bruce lee mpya,recommendation_movies
+11785,rambo,recommendation_movies
+11849,ni filamu gani zinacheza kwenye kumbi za michezo karibu nami,recommendation_movies
+11851,ni filamu gani zinaochezwa karibu nami zenye hakiki nzuri,recommendation_movies
+11857,filamu zilizo nzuri kwenye rotten tomato ratings,recommendation_movies
+11899,kipi kinachofaa kutazamwa,recommendation_movies
+12125,jambo olly nataka kupata gari la moshi kwenda kisumu jumatano,transport_ticket
+12149,olly weka tikiti ya kwenda kenya kwenye jambo jet saa kumi na moja jioni hii ijumaa,transport_ticket
+12165,nikatie tiketi katika kitengo cha my chair class a.c kwenye gari la moshi inayotoka voi kuelekea mikindani,transport_ticket
+12217,ni agizie tiketi la ndege,transport_ticket
+12307,kutafuta tiketi mbili kwenye gari la moshi ya jumanne hadi nairobi,transport_ticket
+12325,hifadhi kiti na nauli kwa garil la moshi kwenda nairobi,transport_ticket
+12380,nunua tena tiketi ya gari la moshi ya mwisho kwenda mombasa,transport_ticket
+12394,ni nunulie tiketi ya gari la moshi ya leo kwenda kisumu,transport_ticket
+12461,nunua tiketi la gari la moshi,transport_ticket
+12470,kata tikiti ya kung'oa nanga asubuhi,transport_ticket
+12488,unaweza kuniweka tiketi ya gari la moshi kuenda nairobi jumanne ijayo,transport_ticket
+12575,nahitaji kwenda nairobi nikatie tiketi ya garimoshi,transport_ticket
+12593,olly ninunulie tiketi ya gari la moshi hadi atlanta,transport_ticket
+12627,niitishie tiketi ya garimoshi kwenda nairobi ya kesho asubuhi kabla saa kumi,transport_ticket
+12654,tafadhali agiza tikiti moja ya treni kwenda nairobi,transport_ticket
+12680,ninunulie tiketi ya kupanda treni kwenda nairobi,transport_ticket
+12706,agiza tiketi ya gari la moshi wakati huu,transport_ticket
+12748,nahitaji kununua tikiti la gari la moshi,transport_ticket
+12764,kata tiketi la gari la moshi kwenda,transport_ticket
+12834,nipatie tiketi ya garimoshi kwenda nairobi leo,transport_ticket
+12854,fungua programu ya irctc na uagize tiketi,transport_ticket
+12872,nihifadhie tiketi ya gari la moshi la kwenda mombasa,transport_ticket
+12886,kata tiketi yangu ya treni kwenda nairobi,transport_ticket
+12891,nipate usafiri wa treni ya abiria kutoka nairobi hadi mombasa,transport_ticket
+12899,agiza kiti kwenye gari la moshi tarehe ya machi ishirini,transport_ticket
+13024,mtumie barua pepe rafiki,email_sendemail
+15017,unaweza niambia ni filamu gani zinacheza kwenye sinema usiku wa leo,recommendation_movies
+15778,tuma barua pepe kwa asha ukisema nitachelewa tafadhali usisubiri na chakula cha jioni,email_sendemail
+15795,unaweza kutuma barua pepe kwa juma tafadhali,email_sendemail
+15805,mtumie barua pepe juma kuhusu mkutano wa kesho david tunaweza kuwa na mkutano mchana,email_sendemail
+15836,fungua barua pepe yangu ya karibuni kabisa na jibu,email_sendemail
+15858,tuma maudhui haya kupitia barua pepe,email_sendemail
+15861,tuma barua pepe kwa mwili wa somo la mama hali ya hewa ikoje huko wiki hii,email_sendemail
+15897,tuma mwaka mpya wa furaha kwa john at gmail dot com,email_sendemail
+15903,tuma jibu kwa rafiki yangu kwa swali lake,email_sendemail
+15939,tuma barua pepe ujumbe ufuatao kwa wasiliani hii tafadhali,email_sendemail
+15993,tuma ashmit mada yake ya hivi karibuni ya teknolojia inapatikana,email_sendemail
+16025,unaweza kutuma barua pepe kwa rafiki yangu juma ambayo inasema nina shughuli kesho,email_sendemail
+16027,hey anza barua pepe kwa mfanyakazi mwenzako,email_sendemail
+16030,fungua barua pepe mpya kwa mfanyikazi mwenzangu kwenye barua pepe hii,email_sendemail
+16066,tuma hi kwa,email_sendemail
+16081,tuma barua pepe kwa meneja wangu,email_sendemail
+16085,barua pepe salim,email_sendemail
+16104,tuma barua pepe kwa rafiki yangu kusema matakwa ya siku ya kuzaliwa,email_sendemail
+16132,ningependa barua pepe hii mpya iongezwe kwa wawasiani wangu,email_sendemail
+16135,mtumie juna barua pepe ya kumjulisha kuwa nitatuma mafaili siku inayofuata,email_sendemail
+16160,fungua jibu,email_sendemail
+16161,jibu tena kwa barua pepe hii,email_sendemail
+16173,tuma barua pepe kwa fatma mwambie gma anampenda na anatumai kuwa na wikendi njema,email_sendemail
+16176,kutunga jibu,email_sendemail
+16206,kutuma ujumbe huu kwa kikundi cha familia huanza na a,email_sendemail
+16232,olly tafadhali jibu barua pepe ya salim ikisema kuwa wazo lake ni zuri,email_sendemail
+16241,tuma barua pepe kwa bosi ili tukutane kwa ukaguzi wa utendaji,email_sendemail
+16279,tuma ujumbe kwa barua pepe hi njoo kwa chajio usiku leo kwa kaka,email_sendemail
+16286,tuma barua pepe kwa muuza mashua ukimwambia kuwa nina pesa,email_sendemail
+16305,nitumie barua pepe,email_sendemail
+16319,jibu yote,email_sendemail
+16322,ambua sauti sol,email_sendemail
+16330,jibu kwa shukrani,email_sendemail
+16396,tuma barua pepe kwa juma,email_sendemail
+16407,anza barua pepe,email_sendemail
+16423,tuma barua pepe kwa robert saa ngapi ni chakula cha jioni,email_sendemail
+16442,kutuma barua pepe kwa duka kwamba huduma yao inaudhi,email_sendemail
+16454,tuma barua pepe kwa bosi wangu ukisema nitachelewa,email_sendemail
+16479,jibu barua pepe ya mutinda,email_sendemail
+16512,tuma barua pepe kwa mama nataka kwenda kufanya manunuzi kesho,email_sendemail
+16533,utanisaidia kumwaandikia salim barua pepe,email_sendemail
+16570,tuma barua pepe kwa wafanyakazi wote wa kampuni yangu,email_sendemail
+16573,tuma ujumbe kwa barua pepe,email_sendemail
+16574,anwani mpya,email_sendemail
+16586,jibu,email_sendemail
+16601,nataka kutuma barua pepe kwa rashid kwa anwani ya gmail.com,email_sendemail
+16611,tuma barua pepe kwa binti ukimwambia nakupenda,email_sendemail
+16612,tuma barua pepe kwa mama ukisema heri ya siku ya kuzaliwa,email_sendemail
+16699,fungua barua pepe ya dada yangu kutoka jana bonyeza jibu na uwashe uanzishaji wa sauti kwa majibu yangu,email_sendemail
+16744,tafadhali tuma barua pepe kwa mama yangu,email_sendemail
+16768,fungua barua pepe ya abdi,email_sendemail
+16829,tuma jibu kwa mike,email_sendemail
+16840,tumia tom barua pepe,email_sendemail
+16848,nahitaji kuwatumia barua pepe selina na rashid,email_sendemail
+16881,jibu barua pepe,email_sendemail
+16885,tuma barua pepe kwa malkia muulize kama juma alikubali kazi yake ya mwisho ya nyumbani,email_sendemail
+16903,tuma jibu la barua pepe yangu ya mwisho,email_sendemail
+16929,jibu barua pepe ya juma na jibu saa sita na nusu,email_sendemail
+16971,nataka kujibu barua pepe ya juma,email_sendemail
+17080,chapisha barua pepe kwa mfanyikazi wa kampuni yangu yenye maelezo ya mkutano ulioratibiwa wa leo,email_sendemail
+17093,tuma barua pepe kwa asha,email_sendemail
+17140,tafadhali jibu barua pepe niliyosoma hivi punde,email_sendemail

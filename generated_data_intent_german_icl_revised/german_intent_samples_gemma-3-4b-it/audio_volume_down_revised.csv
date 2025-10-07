@@ -1,0 +1,101 @@
+text,label,passed_revision
+"der ton ist zu hoch, bitte reduzieren",audio_volume_down,True
+lass die musik ruhiger,audio_volume_down,True
+"ich kann nicht hören, mach es kleiner",audio_volume_down,True
+Bitte senke die Tonhöhe ab,audio_volume_down,True
+"Verkleinere die Lautstärke, bitte!",audio_volume_down,True
+würdest du die lautstärke reduzieren können?,audio_volume_down,True
+"kühl mal mit dem ton, wäre schön wenn er leiser wär",audio_volume_down,True
+"die musik ist zu hoch, senke die Lautstärke",audio_volume_down,True
+vermindere die tonhöhe etwas,audio_volume_down,True
+"die lautstärke ist zu hoch, senke sie bitte herunter",audio_volume_down,True
+"Bitte schalte die Lautstärke herunter, es nervt mich.",audio_volume_down,True
+"die lautstärke ist zu hoch, bitte reduzieren sie sie",audio_volume_down,True
+vermindert das volumen ein bisschen?,audio_volume_down,True
+die lautstärke ist viel zu hoch,audio_volume_down,True
+verkleinere die tonhöhe ein bisschen,audio_volume_down,True
+lass die musik leiser,audio_volume_down,True
+"die lautstärke ist ganz hoch, bitte reduzieren sie diese",audio_volume_down,True
+"ich kann nicht hören, mach die lautstärke runter",audio_volume_down,True
+"die lautstärke ist unangenehm hoch, senke sie ab",audio_volume_down,True
+könntest du die lautstärke etwas senken?,audio_volume_down,True
+"schal sie ein bisschen gedämpfter, bitte.",audio_volume_down,True
+"die Tonhöhe senken, bitte.",audio_volume_down,True
+"Vergiss nicht, die Lautstärke zu reduzieren",audio_volume_down,True
+"ich finde das gerade sehr laut, kannst du das reduzieren?",audio_volume_down,True
+schal sie etwas nieder,audio_volume_down,True
+"die lautstärke ist zu hoch, bitte reduzieren",audio_volume_down,True
+"erhöhe die lautstärke bitte nicht, ich möchte es leiser haben",audio_volume_down,False
+"ich kann dich kaum verstehen, mach es leiser bitte",audio_volume_down,True
+vermindere das volumen,audio_volume_down,True
+vermindere die volume bitte,audio_volume_down,True
+"ich kann nicht verstehen, es ist zu laut",audio_volume_down,False
+Bitte senke die Tonhöhe ein wenig ab.,audio_volume_down,True
+reduzieren sie die lautstärke ein bisschen,audio_volume_down,True
+"Es ist hier ganz schrill, könntest du das herabregeln?",audio_volume_down,True
+Kannst du die Tonhöhe reduzieren?,audio_volume_down,True
+Verdimme die Lautstärke bitte,audio_volume_down,True
+lass die musik etwas ruhiger an,audio_volume_down,True
+vermindere die schallpegel,audio_volume_down,True
+kühl mal das volumen herunter,audio_volume_down,True
+Bitte schalte die Soundausgabe herunter.,audio_volume_down,True
+könntest du die volumen reduzieren?,audio_volume_down,True
+kühl mal ein bisschen herunter,audio_volume_down,True
+lass die musik etwas ruhiger,audio_volume_down,True
+"Vergiss es, ich brauche Ruhe, reduziere die Schallleistung",audio_volume_down,True
+Bitte reduzier die Lautstärke für mich,audio_volume_down,True
+"die musik ist viel zu laut, bitte senke die Lautstärke",audio_volume_down,True
+schal sie etwas gedämpfter herunter,audio_volume_down,True
+die lautstärke bitte runter,audio_volume_down,True
+"Verdimm die Lautstärke bitte, das ist zu schrill.",audio_volume_down,True
+"ich kann nicht hören, mach es ruhiger",audio_volume_down,True
+"das ist ganz schön laut, könntest du das dämpfen?",audio_volume_down,True
+"ich kann dich kaum verstehen, mach's leiser",audio_volume_down,True
+kühl mal die musik ab,audio_volume_down,True
+die lautstärke runter,audio_volume_down,True
+"Ich brauche weniger Volumen, könntest du das reduzieren?",audio_volume_down,True
+Bitte senke die Lautstärke bitte!,audio_volume_down,True
+"Die Stimme ist zu hoch, senke sie ab.",audio_volume_down,True
+könntest du die Lautstärke herunterregeln?,audio_volume_down,True
+verkleinere die tonhöhe,audio_volume_down,True
+lass das volume mal runter,audio_volume_down,True
+kühl mal das volume herab,audio_volume_down,True
+ich finde es jetzt zu hoch,audio_volume_down,False
+"ich finde es zu hoch, senke die lautstärke bitte",audio_volume_down,True
+"Bitte etwas leiser, danke",audio_volume_down,True
+"weniger volumen, bitte!",audio_volume_down,True
+"ich kann nicht hören, mach's leise",audio_volume_down,True
+"ich kann dich kaum verstehen, mach die lautstärke runter",audio_volume_down,True
+würdest du die lautstärke etwas senken?,audio_volume_down,True
+"ich finde es jetzt zu laut, kannst du sie reduzieren?",audio_volume_down,True
+verkleinere den Ton etwas,audio_volume_down,True
+könntest du etwas leiseres machen?,audio_volume_down,True
+"vermute ich, könntest du die Lautstärke reduzieren?",audio_volume_down,True
+vermindere das volumen ein bisschen,audio_volume_down,True
+vermindere die lautstärke etwas,audio_volume_down,True
+Könntest du die Lautstärke reduzieren? Es dröhnt.,audio_volume_down,True
+"ich kann dich kaum verstehen, mach's leise",audio_volume_down,True
+die musik ist zu hoch,audio_volume_down,True
+"die lautstärke ist unangenehm hoch, bitte reduzieren",audio_volume_down,True
+schal sie etwas gedämpfter,audio_volume_down,True
+wärst du so lieb und würdest die lautstärke senken?,audio_volume_down,True
+Bitte senke die Lautstärke ab,audio_volume_down,True
+"schal sie ein bisschen herunter, bitte",audio_volume_down,True
+vermindere die lautstärke ein bisschen,audio_volume_down,True
+schal sie etwas herunter,audio_volume_down,True
+kühl mal mit dem sound herunter,audio_volume_down,True
+lass das volume runter,audio_volume_down,True
+die lautstärke ist zu hoch,audio_volume_down,True
+Vergiss ruhig die Musik ein bisschen.,audio_volume_down,True
+ich finde das hier zu schrill,audio_volume_down,False
+kannst du die lautstärke dämpfen?,audio_volume_down,True
+könntest du die tonlage senken?,audio_volume_down,True
+"milder machen, bitte",audio_volume_down,True
+kühl mal mit dem ton,audio_volume_down,False
+lass die musik leise spielen,audio_volume_down,True
+Verdimm die Lautstärke etwas.,audio_volume_down,True
+"ich kann dich kaum verstehen, könntest du etwas leiser sein?",audio_volume_down,True
+die schallpegel sind zu hoch,audio_volume_down,True
+"die lautstärke ist viel zu hoch, bitte reduzieren sie sie",audio_volume_down,True
+Bitte senke die Tonhöhe ab.,audio_volume_down,True
+"ich kann gerade nicht hören, mach es leiser",audio_volume_down,True

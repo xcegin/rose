@@ -1,0 +1,101 @@
+text,label,passed_revision
+Bitte sende eine E-Mail an mein Team mit den Details zum nächsten Meeting.,email_sendemail,True
+Schicke eine E-Mail an den Support-Service und frag nach einer Rückerstattung.,email_sendemail,True
+Sende eine E-Mail an den neuen Kollegen aus der Marketingabteilung.,email_sendemail,True
+Bitte entwerfe eine Antwort-E-Mail an Herrn Müller und bestätige seine Anfrage.,email_sendemail,True
+"Sende eine E-Mail an Anna und frag sie, ob sie Zeit hat, sich heute Abend zu treffen.",email_sendemail,True
+Sende bitte eine E-Mail an das Team und informiere sie über die nächste Teambesprechung.,email_sendemail,True
+Kannst du eine E-Mail an die Gruppe versenden und alle über das nächste Meeting informieren?,email_sendemail,True
+Schicke bittere eine E-Mail an das Team mit den neuesten Updates zum Projekt.,email_sendemail,True
+Bitte verfasste eine Antwort-E-Mail an Max und bedanke dich für seine Hilfe beim Projekt.,email_sendemail,True
+Schicke eine E-Mail an die Teamgruppe und teile die Details zum nächsten Meeting mit.,email_sendemail,True
+Schicke eine E-Mail an den Kundenservice und Frage nach dem Status meines Pakets.,email_sendemail,True
+Sende eine E-Mail an die Adresse des Kunden mit der Rechnung als Anhang.,email_sendemail,True
+Bitte erstelle einen Entwurf für eine Antwort-E-Mail an Frau Schmidt.,email_sendemail,True
+Bitte erstelle eine E-Mail an meine Kollegin und bedanke dich für ihre Hilfe gestern.,email_sendemail,True
+Antworte auf die letzte E-Mail von Anna und bestätige das Treffen.,email_sendemail,True
+Schicke bitte eine E-Mail an den Support-Service und frage nach dem Status meines Pakets.,email_sendemail,True
+"Alexa, versende die E-Mail an die angegebene Adresse.",email_sendemail,True
+"Alexa, sende eine E-Mail an die neue Adresse meines Kollegen mit den Projektunterlagen.",email_sendemail,True
+"Email an Lena: Hallo Lena, können wir uns nächste Woche treffen? Vielen Dank. LG Thomas",email_sendemail,True
+Schreibe eine kurze E-Mail an die Kundenbetreuung und frage nach einer Rechnungsstellungskorrektur.,email_sendemail,True
+Ich möchte eine E-Mail an den Kunden senden und ihm für seine Bestellung danken.,email_sendemail,True
+Ich möchte eine E-Mail an Frau Müller schreiben und sie um ein Treffen bitten.,email_sendemail,True
+entwerfe eine Antwort-E-Mail für die Anfrage von Sarah,email_sendemail,True
+Schicke eine E-Mail an Anna und bestätiige unser Treffen für morgen um 14 Uhr.,email_sendemail,True
+"Alexa, sende die E-Mail an die neue Adresse von Peter.",email_sendemail,True
+Schreibe eine E-Mail an den Chef und teile ihm deine Rückmeldungen zum Projekt mit.,email_sendemail,True
+Sende eine E-Mail an Anna und bestell ihr einen schönen Tag.,email_sendemail,True
+"Schick eine E-Mail an Max und frage, ob er Zeit für ein Treffen hat.",email_sendemail,True
+Bitte sende eine E-Mail an unseren Kunden und bestätige die Lieferung der Bestellung.,email_sendemail,True
+Ich möchte eine E-Mail an meine Kollegin schreiben und sie um Hilfe bitten.,email_sendemail,True
+Schicke bitte eine E-Mail an Max und frage nach dem Stand des Projektes.,email_sendemail,True
+Antworte auf die letzte E-Mail von Anna.,email_sendemail,True
+Schicke eine E-Mail an meinen Chef und frag nach einer Gehaltserhöhung.,email_sendemail,True
+Sende eine E-Mail an Lena und Frage nach dem Stand der Dinge zu unserer Zusammenarbeit.,email_sendemail,True
+Ich möchte eine E-Mail an den Support schicken.,email_sendemail,True
+"Alexa, sende die E-Mail mit dem Anhang an alle Teammitglieder.",email_sendemail,True
+Bitte sende eine E-Mail an Frau Müller und bestätige unsere Terminvereinbarung für morgen.,email_sendemail,True
+"Email an Lena: Hallo Lena, vielen Dank für deine Hilfe. Könntest du mir die Unterlagen bis Freitag zuschicken? Liebe Grüße, Thomas",email_sendemail,True
+"Bitte sende eine E-Mail an Herrn Müller und teile ihm mit, dass das Meeting verschoben wird.",email_sendemail,True
+Sende eine Antwort-E-Mail an Anna und bedanke dich für ihre Hilfe bei der Präsentation gestern.,email_sendemail,True
+Sende eine E-Mail an den Kundenbetreuer und erfrage den Status meines Pakets.,email_sendemail,True
+Sende eine E-Mail an alle Teilnehmer der Besprechung und teile die Protokollnotizen mit.,email_sendemail,True
+Sende eine E-Mail an den Support-Service regarding das Problem mit meinem Konto.,email_sendemail,True
+"Alexa, schick die E-Mail an die neue Adresse meines Kollegen.",email_sendemail,True
+Schicke bitte eine E-Mail an den Support-Service und frag nach dem Status meines Pakets.,email_sendemail,True
+Sende eine E-Mail an meinen Chef und frage nach dem Stand des Projekts.,email_sendemail,True
+Sende eine E-Mail an Max Mustermann und frage nach den neuesten Protokollen.,email_sendemail,True
+Antworte auf die letzte E-Mail von Anna und bedanke dich für ihre Hilfe bei dem Projekt.,email_sendemail,True
+Beantworte die E-Mail von Lisa und bitte sie um Rückruf bis Freitag.,email_sendemail,True
+Beantworte die letzte E-Mail von Anna und bedanke dich für ihre Hilfe.,email_sendemail,True
+"Schreibe eine E-Mail an meinen Bruder und frag nach, ob er nächstes Wochenende Zeit hat.",email_sendemail,True
+Bitte verfasse eine E-Mail an das Team und informiere sie über die nächste Besprechung.,email_sendemail,True
+Verfasse eine kurze E-Mail an den Support und frag nach dem Status meines Tickets.,email_sendemail,True
+Bitte antworte auf die Anfrage von Frau Schmidt und bestätige ihre Buchung für den Workshop.,email_sendemail,True
+"Bitte sende eine E-Mail an Max und frag nach, ob er Zeit für ein Treffen hat.",email_sendemail,True
+schreibe eine E-Mail an die Teamgruppe zum Treffen morgen um 10 Uhr,email_sendemail,True
+antworte auf die letzte Nachricht von Paul,email_sendemail,True
+Bitte sende eine E-Mail an das Team und teile den Termin für das nächste Meeting mit.,email_sendemail,True
+Kannst du eine E-Mail an den Lieferanten senden und nach einer Bestätigung für die Lieferung fragen?,email_sendemail,True
+"Sende eine E-Mail an Max und teile ihm mit, dass wir uns morgen treffen können.",email_sendemail,True
+Bitte schreibe eine E-Mail an das Team und informiere sie über die Verspätung des Meetings.,email_sendemail,True
+Ich möchte eine E-Mail an meinen Chef schreiben und um Urlaub bitten. Füge den Zeitraum ein.,email_sendemail,True
+Schicke bittere eine E-Mail an den Support-Service regarding meines Bestellung.,email_sendemail,True
+Bitte erstelle einen Entwurf für eine E-Mail an Frau Schmidt und informiere sie über die Änderungen im Liefertermin.,email_sendemail,True
+Schreibe eine E-Mail an den Support und beschwere dich über das Problem mit dem Paketversand.,email_sendemail,True
+sendet eine E-Mail an unsere Kundin und fragt nach dem Feedback,email_sendemail,True
+Verfasche eine E-Mail an den Support und beschwere dich über die lange Wartezeit bei der Reparatur.,email_sendemail,True
+Sende eine E-Mail an den Support-Service und beschwere mich über ein technisches Problem.,email_sendemail,True
+Bitte versende eine E-Mail an die Kundin mit dem angehängten Dokument.,email_sendemail,True
+Ich möchte eine E-Mail an meine Kollegin schicken und sie um Hilfe bitten.,email_sendemail,True
+"Alexa, verschick die E-Mail an die angegebene Adresse.",email_sendemail,True
+Sende eine E-Mail an Max und teile ihm die Änderungen im Protokoll mit.,email_sendemail,True
+"Schick eine kurze Nachricht an Sarah und frag, ob sie heute noch Zeit hat.",email_sendemail,True
+Schicke eine E-Mail an den Kundenbetreuer und teile ihm unsere neuen Lieferzeiten mit.,email_sendemail,True
+Schicke eine E-Mail an Max und teile ihm den Termin für das nächste Treffen mit.,email_sendemail,True
+Schreibe eine E-Mail an den Chef und biete ihm deine Unterstützung für das Projekt an.,email_sendemail,True
+Versande eine E-Mail an alle Abteilungsleiter und informiere über die neue Richtlinie.,email_sendemail,True
+ich möchte eine E-Mail an den neuen Kundenservice senden.,email_sendemail,True
+Bitte sende eine E-Mail an Max Mustermann.,email_sendemail,True
+Ich möchte gerne eine E-Mail an die Adresse unserer Partnerfirma senden und um Feedback zu unserem Angebot bitten.,email_sendemail,True
+Antworte auf die letzte E-Mail von Anna und bestätige unsere Zusammenarbeit.,email_sendemail,True
+Schicke eine E-Mail an den neuen Kollegen und begrüße ihn im Team.,email_sendemail,True
+Kannst du eine E-Mail an die Kundin mit dem angehängten Angebot versenden?,email_sendemail,True
+Schick eine kurze E-Mail an die Gruppe und teile den Termin für das nächste Teamtreffen mit.,email_sendemail,True
+Bitte erstelle einen Entwurf für eine Antwort auf die E-Mail unseres Chef.,email_sendemail,True
+Schicke bitte eine E-Mail an Laura und frage nach den Unterlagen für das Meeting morgen.,email_sendemail,True
+Kannst du eine E-Mail an die Kundin senden und sie über die Lieferverzögerung informieren?,email_sendemail,True
+Schreibe eine Antwort-E-Mail an Anna und bedanke dich für ihre Hilfe bei dem Projekt.,email_sendemail,True
+Schicke eine E-Mail an den Kundenbetreuer und bestätiige die Lieferung.,email_sendemail,True
+Ich möchte gerne eine E-Mail an den neuen Mitarbeiter senden.,email_sendemail,True
+Kannst du eine E-Mail an die ganze Belegschaft versenden und sie über die bevorstehende Teamfeier informieren?,email_sendemail,True
+ich möchte gerne eine E-Mail an den neuen Kollegen senden,email_sendemail,True
+Bitte erstelle einen Entwürfe einer E-Mail an den Support-Service und beschwere mich über ein technisches Problem.,email_sendemail,True
+Sende eine E-Mail an Max und bestätige unser Treffen morgen um 14 Uhr.,email_sendemail,True
+Sende eine E-Mail an das Team mit den neuesten Updates zum Projekt.,email_sendemail,True
+Schicke bitte eine E-Mail an Max Mustermann.,email_sendemail,True
+"Sende eine E-Mail an die Adresse, die ich gerade geteilt habe, mit dem Betreff ""Wichtige Information"".",email_sendemail,True
+Bitte versende eine E-Mail an das Team und teile uns die Änderungen im Zeitplan mit.,email_sendemail,True
+Beantworte die E-Mail von Sarah und bedanke dich für ihre Hilfe.,email_sendemail,True
+schicke bitte eine E-Mail an Maria mit dem Anhang,email_sendemail,True

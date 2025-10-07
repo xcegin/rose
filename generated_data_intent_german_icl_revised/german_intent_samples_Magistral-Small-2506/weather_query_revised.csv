@@ -1,0 +1,103 @@
+text,label,passed_revision
+wie wird das Wetter morgen in München?,weather_query,True
+Wird es nass in Wien am Abend?,weather_query,True
+Gibt es Sturm in Luxembourg City?,weather_query,True
+Was ist die Prognose für Bech-Oost Osten?,weather_query,True
+Wie ist das Klima in Hasselt?,weather_query,True
+Wie ist das Klima in Wintrange?,weather_query,True
+Gibt es Sandstürme in Dubai?,weather_query,True
+Was ist die Prognose für Bech-Oost Mitte?,weather_query,True
+Wie stark ist der Wind in Bech-Oost Osten?,weather_query,True
+Wie hoch ist die Regenwahrscheinlichkeit heute?,weather_query,True
+Wie hoch ist die Luftfeuchtigkeit heute in Berlin?,weather_query,True
+Gibt es Stürme in Knokke-Heist?,weather_query,True
+Gibt es Lawinen in den Alpen?,weather_query,True
+Gibt es Schnee in Bech-Center?,weather_query,True
+Wird es in Bech-OostNoordoosten regnen?,weather_query,True
+Wie stark ist der Wind in Beauffort?,weather_query,True
+Wie ist das Klima in Obersyzigen?,weather_query,True
+Gibt es Nebel in Namur?,weather_query,True
+Wird es in Consdorf regnen?,weather_query,True
+Gibt es Waldbrandgefahr in Portugal?,weather_query,True
+Wie ist das Wetter in Walderbach?,weather_query,True
+Wie ist das Wetter in Larochette?,weather_query,True
+Wie warm wird es in Amsterdam?,weather_query,True
+Was ist die Luftfeuchtigkeit in Stuttgart?,weather_query,True
+Gibt es Gewitter in Bech-Sud?,weather_query,True
+Wird es in Strassen stürmisch?,weather_query,True
+Was ist die Prognose für die Ostsee?,weather_query,True
+Wie stark ist der Wind in Bruges?,weather_query,True
+Gibt es Gewitter in Bech-OostSüden?,weather_query,True
+Kannst du mir den Wetterbericht für Hamburg geben?,weather_query,True
+Gibt es Regen in Bettembourg?,weather_query,True
+Gibt es Schnee in Erdange?,weather_query,True
+Wie ist das Wetter in Liege?,weather_query,True
+Gibt es Hitzewellen in Spanien?,weather_query,True
+Gibt es Regen in Hamburg heute Nachmittag?,weather_query,True
+Was ist die Prognose für Nommern?,weather_query,True
+kannst du den Regen für diese Woche in München vorhersagen,weather_query,True
+wie ist das Wetter morgen in München?,weather_query,True
+Wie stark ist der Wind in Bech-Nordwest?,weather_query,True
+Wie stark ist der Wind in Peppange?,weather_query,True
+Kannst du den Wetterbericht für Stuttgart abrufen?,weather_query,True
+Wie warm wird es in Bech-Oost Norden?,weather_query,True
+Gibt es Schneefall in den Schweizer Bergen?,weather_query,True
+Gibt es Gewitter in Leuven?,weather_query,True
+Gibt es Hochwasser in Rosport?,weather_query,True
+Gibt es Regen in Bech-Oost Norden?,weather_query,True
+"Ist es kalt genug, um einen Schal zu tragen?",weather_query,True
+Gibt es Nebel in,weather_query,True
+Gibt es Stürme in Bech-West?,weather_query,True
+Was ist die Vorhersage für Anvers?,weather_query,True
+Gibt es Schnee in Spa?,weather_query,True
+Gibt es Regen in Bech-OostNoordwesten?,weather_query,True
+"Kannst du mir sagen, ob es next Week schneien wird?",weather_query,True
+Ist es heiß oder kühl in Aachen heute?,weather_query,True
+Gibt es Stürme in Oppertdorf?,weather_query,True
+Wie ist das Klima in Vianden?,weather_query,True
+Wird es nächsten Montag schneien in den Alpen?,weather_query,True
+Wie warm wird es in Bech-Oost?,weather_query,True
+Gibt es Stürme in Moersdorf?,weather_query,True
+Was ist die Prognose für Bech-Oostnoordwesten?,weather_query,True
+Wie stark ist der Wind in Bech-Oost Mitte?,weather_query,True
+"Ist es kalt genug, um einen Mantel anzuziehen?",weather_query,True
+Gibt es Sturmfluten in den Niederlanden?,weather_query,True
+Wie warm wird es in Verviers?,weather_query,True
+Wie ist das Klima in Bech-OostSüdosten?,weather_query,True
+wie ist das Wetter morgen in Hamburg,weather_query,True
+Was ist die Prognose für Rio de Janeiro?,weather_query,True
+Gibt es Frost in Mertert?,weather_query,True
+Wird es in Ellregnep regnen?,weather_query,True
+Gibt es Schnee in Uebersyren?,weather_query,True
+Wird esnext Woche in Berlin regnen?,weather_query,True
+Gibt es Regen in Bech-Oost Mitte?,weather_query,True
+Gibt es Gewitterwarnungen in Leipzig?,weather_query,True
+Wird es in Bech-Oost Mitte regnen?,weather_query,True
+Wird es in Bern stürmisch?,weather_query,True
+Wird es in Oostende stürmisch?,weather_query,True
+"Kannst du mir den genauen Wetterbericht für den Freitag in Stuttgart geben?
+
+(Note: Only German output provided as requested. Each line represents a distinct ""weather_query"" intent example.)",weather_query,True
+Wie warm wird es in Bech-Oost Mitte?,weather_query,True
+Wie ist das Wetter in Bech-Oost Süden?,weather_query,True
+Gibt es Nebelsuche in Groningen?,weather_query,True
+Gibt es Gewitter in Luzern?,weather_query,True
+Wie warm wird es in Zottegem?,weather_query,True
+Gibt es Schnee in Bech-Lorrain?,weather_query,True
+Wird es in Bech-OostNorden regnen?,weather_query,True
+Was ist die Prognose für Bech-Kleinmaache?,weather_query,True
+Ist Schnee in den Alpen für nächstes Wochenende vorhergesagt?,weather_query,True
+Wird es in Bech-Oost Osten regnen?,weather_query,True
+Gibt es Frostschäden in Helsinki?,weather_query,True
+Wie warm wird es in Flaxweiler?,weather_query,True
+Was ist die Vorhersage für die Nordsee?,weather_query,True
+Was ist die Temperatur in New York City?,weather_query,True
+Wie ist das Wetter in Brüssel?,weather_query,True
+Soll ich einen Regenschirm mitnehmen? Was sagt die Wettervorhersage für Frankfurt an Main?,weather_query,True
+Was ist die Voraussage für Singapur?,weather_query,True
+Wie warm wird es in Bech-Zuid?,weather_query,True
+Wie ist das Wetter in Mechelen?,weather_query,True
+Wie ist das Klima in Bech-Lennige?,weather_query,True
+Wie warm wird es in Grentz?,weather_query,True
+Was ist die Prognose für Lüttich?,weather_query,True
+Gibt es Nebel in Innsbruck heute Nacht?,weather_query,True

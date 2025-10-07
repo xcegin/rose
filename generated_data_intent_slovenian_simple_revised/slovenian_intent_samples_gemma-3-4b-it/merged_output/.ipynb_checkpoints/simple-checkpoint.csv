@@ -1,0 +1,935 @@
+text,label
+"Spoštovani, rabim recept za domače pico. Ne maram kupovati predobarnega testa, torej me zanima recept za toplo pizo.",3
+Ali imate prosto mesto na jutranjem povišanem avtobusu proti Zagrebu danes? Želel bi se ukazan v Zagrebu ob 10:30 uri.,8
+"Spoštovani organizatorji, bi vas prosili, da izbrisate vstopnico za seminar ""Učinkovito upravljanje časa"" rezervirano pod mojim osebnim računom.",2
+"Ali lahko veste, kaj bo jutri vreme? Planiram izlet v hribe.",9
+"Prosim, lahko izbrišeš moj nastavljeni dogodek ""Uro dela na projektu X"" za konec tedna? Bi bilo super, če mi bo takrat prost.",2
+"Potrebujemo avtobussko kartu za skupino 12 udeležencev iz Kranja proti Novem mestu 1. decembra.  Prosim, povejte nam, katere so možnosti in kolikih je stroški. Upoštevati naj bi tudi možnost več sedežev poleg vsakega udeleženega.",8
+"Zanima me, ali ste že poslali to e-pošto? Če ja, prosite, da jo takoj umestite.  Hvala!",5
+"Živjo, bi mi lahko poslali informacije o vaših novih izdelkih? Hvala za pomoč.",5
+"Pozdravljeni! Potrebujem vašo pomoč pri iskanju oblike avdio posneška. Seveda razumem, da imate veliko možnosti, ampak bi vam želel/-a ukazati, naj začnete predvajati vsako novo objavljeno avtorsko zgodbo, ko postane dostopna. Hvala!",6
+"Želim preverit, ali je zakajkalo alarm za petek zjutraj. Lahko mi ga prosim potrdite?",0
+"Potrebujeva idejo za večer. Razmišljamo o filmu, vendar ne vememo katerega. Imate kakršnekolvek priporočečnoste za romantične komedije ali magarično trilogijo? Hvala!",7
+"Spoštovani, zanima me, ali ste dali nastavitev budilke za petek zvečer. Hvala za odgovor.",0
+Živjo! Potujem v Slovenijo naslednji teden - kaj lahko pričakujemo po vremenu?,9
+Želel bi imeti čas v 24 urih namesto 12 ur - trenutni čas je 08:15,4
+"Danes imam pomembno zbirko. Ali sem imel možnost nastaviti alarm? Če ne, naj ga hitro nastavimo.",0
+"Lahko me prosite, da preverim, ali je trenutno nastavljen kakšni alarm za enega od naslednjih dni?",0
+"Želel bi vedeti, kako pretvoriti datum v drugačno predstavitev – na primer, kot besedni niz.  Kaj je najboljši način?",4
+"Kako vreme je danes? Želim vedeti, če bom lahko šel na sprehod.",9
+"Pretvoči datum 15.3.2023 v oblikamo, ki je primerna za uporabo v kalendarju Outlooka.",4
+"Ali ste pozorni na vremensko napoved za jutri? Potrebujem vedeti, ali bo treba vzeti dežno jakno.",9
+"Zanima me, ali je možno zmanjšať hlasitosť. Imam težave s sluhom.",1
+Potujemo v Slovenijo naslednji teden - kaj lahko pričakujemo vremenske pogojev? Ali bi morali priskočiti z dežno jakno?,9
+Potrebujem dober recept za palačinke. Ne morem spomniti na točno količino sestavin. Lahko mi pomagate in postavite osnovni recept za gladke palačinke?,3
+"Že dolgo iščem nov slovenski film, ki bi ga lahko gledal z družino. Imate kakšen predlog?",7
+"Imam težave s sluhom. Bi me prosili, naj zmanjšaš glasnost?",1
+"Zanima me, ali je mogoče zmanjšať raven zvoka? Ne morem dobro razumeti govora.",1
+"Spoštovani/a, lahko vas prosite, da mi ne posredujete informacije o tej teme preko e-maila?",5
+"Prosim, če imaš kakšen dober recept za golaž? Rad bi poskusil kuhati tradicionalno slovensko jesenjo.",3
+"Žalski, bi lahko probal poslušati audio knjigo? Zelo me zanima ta nova zgodba o potepuški mladeniči.",6
+"Se opravičujem, potrebujem pomoč pri rezervaciji čolničke vožnje po Miru. Število udeležencev znaša šest ljudi. Kakšen je minimalni dogovor in kakšno je cena za celotno skupino? Prosim, povejte mi tudi trajanje vožnje.",8
+"Se opravičujem, vendar me moti prevelik volumen. Bomo lahko počutili malo tiše?",1
+"Ali bi lahko prosili, da ne pošljejo obvestila o tej promociji preko e-poštnega naslova? Rad bi prejel sporočila samo na mobilni telefon.",5
+"Dober dan! Razmišljam o potovanju v kino s prijatelji in potrebujemo idejo za film. Predvsem iščemo komedijo, ki bo všeč vsem. Kateri film bi bili najboljši?",7
+Ali veste kje najdam recept za tradicijski slovenski jota? Pripravil sem/jela bom jo za praznovanje Novega leta.,3
+"Imam težave s sluhom, zato bi rad/a prosil, da bi zmanjšali intenzivnost zvoka. Hvaležnosti za pomoč.",1
+"Števt [Vaše Ime],
+
+Slišal/-a sem, da imate nekaj novic za naslovnico. Ali bi bili tako dekani, da mi jih pošljejo preko e-pošte?",5
+"Želim rezervirati letalski karto za potovanje v Rim. Potrebujem enega sedeža in bi rad odpotoval 15. maja in se vrnil 22. majeva. Prosim, povejte mi ceno in na razpoložljivosti mestnih letališč.",8
+"Spoštovani/a, opazil/-a sem, da je zelo hrupače. Bi se vam ga dalo nekoliko umiriti? Hvala.",1
+"Sem zelo navdušen/navdužena nad francoskimi filmi. Imate kakšno priporočilo iz zadnjih desetletij, ki se vam zdi posebno dober? Hvala!",7
+"Želim hoditi v gozd, ampak me zanima, če bo prijetno vreme. Ali imate informacijo o temperaturi in padavinah za naslednji teden?",9
+"Prosim, spremeni uro v formatu hh:mm:ss v ISO8601 (YYYY-MM-DDTHH:mm:ss). Potrebujem to za integracijo z drugimi sistemi.",4
+"Spoštovani, interesiram se za vremensko napoved za prihodnji konec tedna. Bili boste tako fino in mi povedali, kako bomo lahko izleteli?",9
+"Prosim, bi lahko zmanjšali glasnost? Že dolgo časa poslušam in je mi preveč hrupa. Hvala za razumevanje.",1
+"Moram spremeliti svojo napotnico za delavnik 'Učitev novih tehnologij' – prosim, kako lahko preoblikujete datum? Če je že nastavljeno, prosim, ga izbrišite.",2
+"Želel bi preveriti, ali je kakšen alarm nastavljeno za danes zvečer ob desetih uri. Lahko mi to potrdite?",0
+"Bi lahko prosili, da mi dajte možnost, da poslušam avdio različke mojih otroških pravljic? Všeč mi je slišati jih v glasu nekoga drugega.",6
+"Želim rezervirati letalski karto za potovanje v Rim. Potrebujem enega sedeža, prosim. Katero je najboljša cena za odhod naslednji dan?",8
+Slišal/a sem govorico o nevihni uri. Kako pa je vreme tam kjer ste vi? Ali imate kakšne opozorila?,9
+"Kako vreme je danes? Želim vedet, če bi morali vzeti dežnike.",9
+"Potrebujem močno priporočekano dramo. Nisem že dolgo gledal kakšnega resničnega filma, ki bi me resnično presenetil. Lahko mi pomagate s tem?",7
+"Slišal/a sem o filmu ""Parasite"". Je res dober? Če da, zanima me ali je primeren tudi za družino z otroki starimi deset let.",7
+"Sem pozabilo ime datuma - ga lahko prepišeš v formati ISO 8601 (YYYY-MM-DDTHH:mm:ssZ)? Datum je danes, 15. maj 2024, ura 10:00.",4
+Ali mi lahko priporočite kakšen dober film za konec tedna? Želim nekaj zabavnega in ne kaj preveč dolgega. Kaj imate predlogov?,7
+Imam malo več prostega časa danes in rad bi poskusil s novo jedo. Ali veste kje naj poiščem recept za pito z jano? Hvala!,3
+"Slišala sem o novem filmu ""Oblak"". Je vredno pogledati? Če da, kako ga ocenljujete? Rad/a ste ga že videli?",7
+"Potrebujem pomoč pri izbiri filma za večer z moževo.  Racionalno raje kot hrabar film, lahko tudi kriminalka ali napetostni triler, a brez pretiravanja. Imate kakšno sugestijo?",7
+"Potrebujem pomoč pri pretvorbi datuma. Trenutno imam datum kot YYYY-MM-DD, lahko ga izpoveš tudi v besednem oblikovanjem (npr. 25. december 2023)?",4
+"Potřeboval/a bych recept na palačinice z jagodami.  Je pa super, če je recept tudi z fotografijami. Hvala! (Translated: I would need a pancake recipe with strawberries. It's great if the recipe also includes photos.)",3
+Ali imate prostoletnico za poletje? Želimo potovati s petimi člani družine (vključno z dvema otrokoma) iz Zagreba do Kopra. Bili bi pripravljeni greti se v katerem koli mesecu julija ali avgusta. Prosila bi vas za ceno za povsod.,8
+"Prosim, povejte mi, če imam nastavljen alarm za danes ob določenem času.",0
+"Prosim, bi lahko poslušali skupaj audio knjigo? Želim se sprostiti s prijetno zgodbo. Hvala!",6
+"Ali, biostali boste lahko podželi recept za lahek losos z zelenjavo? Želim ga pripraviti za kosilo. Hvala!",3
+Ali me bi dali recept za preprosto zelenjavno juho? Želim nekaj hitrega in zdravega za kosilo. Hvala!,3
+"Živijo, interesiram vas za vremensko prognozo na morju naslednji teden. Ali imate kakšne informacije o temperaturah in sončnih urah?",9
+Hoi! Ali lahko kupim vozni list za avtobusnico Celje - Kranjska Gora? Želam greti se naslednjo soboto.,8
+"Ne morem se odzvati na vašo predprašnju – rad bi jo obdelal, ko dobim vaše podrobnejše navodila po e-pošti.",5
+"Prosim, nastavite me na možnost ""ne pošiljajte nobenih dodatnih e-mailjev"". Moja elektronska naslovna knjiga je že preobremenjena in ne želim spremljati vašega podjetja preko takšnega obveščanja.",5
+"Potrebujem precej melanholična filmska pripora. Če ste gledali nedavno kakšno resnično zgodbo, ki jo priporočate? Ne bo treba akcijskih stvari.",7
+"[Ime predvajalnika], imam malo časa in se odlično počutim za posvetovalnost s kakšno dobro zgodbo. Bi vas prosili, da mi začnete prejemati avtobiozgodbe?",6
+"Prosim, pretvori uro v formatu HH:MM:SS - trenutno je 14:37:22",4
+Je aktiviran alarm za uri naslednji teden v treh po pol hodini? Potrebujem to vedet’.,0
+Imam praznik v nedeljo in se ukvarjam z pečenjem kolača. Lahko mi predjmeš dober recept za nadev za čokokoladni kolač? Hvala!,3
+"Želel/a bi vedeti, kako spremeniti datum. Datum je trenutno v obliki DD.MM.RRR (npr. 15.08.2024), vendar ga želim videti kot MMMM D, RRRR (npr. August 15th, 2024). Hvala za vašo pomoč!",4
+"Spoštovani/a [Ime uporabnika], imam že dolgo željo po zasluhanih verzijah ""Sodobne legende"". Lahko mi pomagate z igranjem neke od teh? Hvala!",6
+"Prepričam se, da ste posredovali mojo prošnjo preko e-poštarja glede dopusta. Lahko mi potrdite, da so jo prejeli?",5
+"Bi lahko prosil, koliko temperatur bi morali pričakovati danes in prejeta naslednji dan? Hvala!",9
+"Spoštovani, upal/-ala bi se, da mi začnete prebirati kakšno zanimivo zgodbo v obliki avtobiografije. Bi bilo super, če je zdaj malo tiho. Hvala!",6
+"Ali bi lahko prosil, da začneš poslušati avtorizirano knjigo? Zelo me zanima, kaj piše.",6
+"Dober dan. Planiram potovanje kamor kje, ampak ne vem, kako vreme tam bo. Lahko mi rečeš kaj ima za pričakovati?",9
+Potrebujeva letalsko vozlišče iz Mariborja v Berlin.  Iskamo najbolj ugodno možnost za naslednji konec tedna – sobota ob polpodvečerju. Prijavite nam tudi možne čase priskakovanja.,8
+"Dober dan! Ali lahko prosite za recept za tradicionalno jota? Zanima me, kako jo pravilno pripraviti.",3
+"Potrebujem preprosto napeto kriminalko. Ne kamor pašejo smešne stvari. Priporoči mi prosil, če znaš.",7
+"Glas je res problematičen. Lahko prosite tistega, ki nastavlja zvok, naj ga zvedeje?",1
+Potrebujem recept za tradicionalno slovensko juho - klipovo juho. Hvala že vnaprej!,3
+"Ali bi lahko, prosim, odpravili iz mene vnoter 'Kulturni večer v občinski dvorani' iz mojega digitalnega koledarja?  Z veseljem hvaležni za vaš trud.",2
+Potrebujem pomoč pri prevodu datuma. Pretvorite ga v evropski standardni format: 2023-10-27,4
+"Prosim, ukinite mojo elektronsko naslovo iz svojega seznamov kontaktov. Želel/-a bi, da mi ne pošiljajo nobjenih promocij ali informativnih e-pošte v prihodnosti.",5
+"Dober vikend, Igor. Zanima me, ali si imel današnjo noć nastavljeno kakšno zgodnje uro alarma?  Proti odgovoru!",0
+"Spoštovani/e, lahko prosim, da ne pošljejo e-pošte s podrobnostmi o tem srečanju? Imam že urezen načrt za tistega dneva.",5
+"Zanima me, ali ste lahko izbrisali vse informacije o tem dogodku “Priprava prezentacije” iz mojega koledaža? Hvala vam za razumevanje.",2
+"Želel/a bi vedeti, kako pripravim domačo potico. Lahko mi pošljete recept s časovnico?",3
+"Žal mi je, ampak ne vem, kaj gledati. Lahko mi predlagate kakšno dober film? Najraje bi nekaj akcijskega ali komedije.",7
+Poslušam zelo težko zaradi visokega zvoka. Ali bi bilo mogoče zmanjšať glasnost?,1
+"Dober dan! Želim si malo razveseliti z nekim zanimivim avtobio grafom. Lahko mi priporočite katero, če ga imate dostopno v obliki zvoka (mp3)?",6
+Želim prosim recept za štrukle s smetano in jabolki. Ali imate kakšen dober? Hvala!,3
+"Sem zelo navdušen/-na nad japonskimi filmi. Če znaš, prosim, mi predlaga nekaj vrhunskih japonskih filmskega dela, ki jih še nismo videli. Hvala!",7
+"Lahko mi poveš, kako skušaš napravit pavlaku? Zdi se mi zelo zahtevna.",3
+"Živjo, iščem recept za lahek večerji – recimo kakšno zelenjavno juho ali prilogah. Bi mi ga lahko dal/a?",3
+"Potrebujem kupit dva vozlišna tira za vlak ljubljana-maribor jutri zvečer. Prosim, da mi odgovorite s cenami in dostopnimi časi voženj.",8
+"Spoštovani/a, bi vas prosil/prosila, da odstranite moj rezerviran termin ""Konsultacija pri stomatologu"" jutri ob 10:00 uri. Zelo hvaležni/hvaležna za vašo sodelavo.",2
+Ali imate na voljo prostore na potniškem avtobusu od Maribora do Kranja jutri popoldne? Želel bi kupiti tiket.,8
+"Spoštovani, potrebujem prositi o zniževanju glasnosti. Razumem, če ni vedno mogoča možnost, vendar bi bila zelo cenjena.",1
+"Srečno popoldneva! Zanima me, ce imate neko spletno stran ali forum, kjer ljudje delijo priporočila za slovenske filmske produkcije - tudi novejšega leta. Hvala že vnaprej!",7
+"Se sprašujeva, kje se naj obut moji novi sandale – bo vroče ali hladno?",9
+"Slišal/a sem, da ima biti jutro zelo hladno. Res je? Potrebujem vedet', kako se pripravim.",9
+"Spoštovani organizatorji, bi vas prosili, da izbrišete prijavo na tečaje fotografije, ki so bili načrtovani za jutri. Topo hvaležni za vaše razumevanje.",2
+Zelo sem dolgačasna in rabim predlog za film. Ne želim nič preobremenjenega ali zahtevnega - nekaj lahkotnega in razveseljevalnega bi bilo idealno. Še posebej rad imam romane.,7
+Ali bi mi lahko poslali recept za preprost juhe iz zelenega paprica? Zelo me zanima kako jo pripraviti.,3
+Dober dan! Potrebujem priporočilo za film. Že dolgo nisem šel v kino in bi rad našel nekaj zabavnega za vikend. Kaj mi lahko ponudite?,7
+"Upamo na toplo vreme za prihodnji konec tedna. Ali si misliš, da se bo vreme posunilo?",9
+Morem prosiť za spremembo dneva v mesecovem formatu. Datum je 7. marec 2023.,4
+"Potrebujem, da mi spremeniš datum na bolj razumljiv način - namesto ""18.09.1990"" povej ""osemintainštirideset deveti september leta enajstindeset devetdeset"".",4
+"Kaj pa vremenska napoved za naslednje tri dni? Želim veste, kaj lahko pričakujemo.",9
+Danes sem napisal/-a napačen datum za sestanek z odvetnikom. Prijazinostno prosim za brisanje starega vnosa in dodajanje novega dneva (23. oktober).,2
+"Žal mi je, ampak trenutno je preveč hrupa. Lahko prosim, da bi znižali volumen? Hvala za razumevanje.",1
+"Zanima me, ali je možno zmanjšati glasnost v tem prostoru/aplikaciji/ureditvi? Hvala za pomoč.",1
+"Žal mi je, ampak trenutno je preveč hrupa. Ali bi se dalo nekoliko znižati volumen?",1
+"Prosim, informirajte me o razpoložljivosti in ceni vozovnic za vlak z Nove Gorice v Kranjo naslednji tvekrat. Potrebujeva dve osebi.",8
+"Spoštovani/i [Ime osebe], prosim vas, da ne pošljete e-pošte z informacijami o [Tema]. Vsebujejo informacije, ki jih nimam pravice deliti. Hvaležni/hvaležna za razumevanje.",5
+"Prosim, pretvori uro v formatu 24 ur: 17:30 seveda zapiši kot 17.30",4
+"Potrebujem recept za piškotke – ne kamnici, ampak eno, ki je res dobra in se dobro ohrani. Kje naj poiščem takšnjo?",3
+"Hej! Imam praznovan dan in se čisto izgubljam s možnostmi. Predvidevam, da ste videli kar marsikaj. Ali veste o kakšnem filmu, ki bi ga lahko posprimal/a? Želim si res dobrega preživetja.",7
+"Zelo težko se zbujam. Bi probali pregledat, ali je na telefonu aktivna budilka, ki naj bi me zbudila naslednji konec tedna?",0
+"Ali ste morda videli napoved za jutri? Zelo me zanima, ali bo deževalo.",9
+"Prosim, upoštevajte mojo prošnjo: želi bi reševati avtobijska glasila preko vaše aplikacije. Idealen scenarij bi bil s “Petimi leti” od Primoža Peter Paula. Najlepše hvaležnosti za vaš odgovor!",6
+"Prodam dve voznici za avtobus do Zagreba. Če vas zanima, pokličte me na številko +386 XXX XXXXX ali nam pišite preko e-pošte. Cena je dogovorljiva.",8
+"Prosim, povejte mi, ali ima telefon trenutno nastavljen alarm za petek dopoldne. Hvala!",0
+"Imam težavo s planiranjem dneva. Lahko mi poveš, ali bo pihal veter in kako zelo?",9
+"Žalski, bi lahko probal poslušat neko avtobio graf? Imam eno super zbirko, če si želiš.",6
+"Želite rezervirat vlak za jutri popoldan iz Mariborja do Nove Gorice? Prosim, preverite razpoložljivost in čas prihaja. Hvala!",8
+Zelo me zanima dokumentarni film o naravnih znamenitostih. Lahbi prosim dobil/dobila kaksen nasvet? Želim si ogledat kaj novega.,7
+Čakam na informacije o vremenski prognozi za potovanje v morje. Kaj naj pričakujem - hladne zmage ali toplico?,9
+"Spoštoval/-a, potrebujem, da izkažete obvezno udeležbo na seminarju “Razvoj vodstvenih veščin” iz mene kalendarja. Hvala za razumevanje.",2
+"Obvestilo: Glasnost je trenutno nastavitev previsoko. Prosim, upoštevajte mojo prošnjo za zniževanje obremenitve sluha – hvala.",1
+"Upamo, da lahko ublažite mojo napako – sem nenamerno dodal/-a sestanek “Projektni pregled Alfa”. Bi probali izbrisati ta element iz mojega koledarskih zapisov?",2
+"Spoštovani/i, prosim te, če lahko preveriš, ali si že poslal/a e-poročilo s povratno vročino? Potrebujem ga hitro za porabo.",5
+"Moji starši so rekli, da imajo alarm za jutri zjutra, ampak jaz tega ne vem. Lahkam te prosit, da to prosto potrdiš?",0
+"Seznam se s filmom ""Inception"". Še nisi videl/a tega? Če da, kako ga ocenjuješ? Ali bi mi lahko predlagal/a še kakšno podobno zgodbo?",7
+"Želim rezervirati letalski karto za potovanje v Pariz od Ljubljane 15. maja do 29.maja. Potrebujem dva kotala in bi me prosili, da mi pokličete s cenami?",8
+"Spoštovani, bi me lahko opozoril, če imate aktiviran alarm za konec tedna?",0
+"Potujem jutri na Pohorje, lahko veste, kaj lahko pričakujemo po vremenu? Želeo bi se pripraviti ustrezno odejo.",9
+"Sem zelo lačen/lačna in se želim pogosto postreti. Lahko mi pomagate z receptom za hudo juho? Prosim, da ni preveč kompleksna.",3
+"Spoštovani/a [Ime], prosim vas, da ne pošljete e-pošto z potrditvijo naročila. Naročilo sem že obdelal preko telefona.",5
+Sem zainteresiran/a za skupinsko potovanje s kolesom po Sloveniji. Ali imate kakšno ponudbo za septembrsko potovanje? Prosim za podrobnejšo informativno brošeturo.,8
+Želel/-a bi recept za preprosto pirogano s pusto meso. Bi ti bilo možno to delati?,3
+"Sem že videla veliko hollywoodskih blockbusterjev, zdaj me zanima nekaj manj znanega evropskega filma – magari francoski ali italijanjski. Lahko mi pomagate najti kakšno skrivnost?",7
+"Spoštovani/a organizatorji, prosilam vas, naj mi odstranijo prijavitev na delavnico ""Uporaba programiranja"" naslednji dan.  Hvala za vašo pomoč.",2
+"Moramo se dogovoriti, kdaj nam bo alarm zvonil. Ali si že postavil/a kakšno uro?",0
+"Je zakaj nastavljen alarm? In če ja, kdaj pa mora zvoniti? Prosim povejte.",0
+"Imam težave s kuhanjem. Lahko mi prosim damo en osnovni recept za omako bolognese? Ne potrebujem nobene posebne okusitve, samo čista baza.",3
+"Je aktiviran kakšen alarm, ki se bo ponovno zbudil v prihodnosti?",0
+Potrebujem spremembo časa - 9:00 AM v 9:00 BST.,4
+"Živjo, iščem dober recept za kruh z bučno glavo. Lahko mi ga posredujete? Hvala!",3
+Ali ste opazili kakšno spremembo v vremenu zadnje čase? Je bolj hujše ali lažje?,9
+"Žal mi je, ampak nisem najbolj poznavalc/ca filmov. Lahko mi kdo predlaga kakšen dober film? Kaj priporočate za zabavo zvečer?",7
+"Spoštovani/a, opazil/-sem, da je trenutno preveč glasen. Bi probali biti nekoliko tišji?",1
+"Ali veste, če bo jutri malo bolj toplo na plaži? Želim se oblačiti ustrezno.",9
+"Če je to mogoče, prosim, nastavite predvajalnik na avdio knjigo - kot prvo možnost pa ""Svetlobni dom"" od Ivana Potrnika. Hvaležan/čna!",6
+Živjo! Potrebujem nasvet glede na film. Rad gledam akcijske filme ali trilerje. Lahko mi pomagate s poročilom o zadnjih uspešnicah?,7
+"Včasih imam težave z branjem, zato rad/-a poskušem slišati zgodbe. Ali mi lahko pomagate pri predvajanju avtobiograﬁčnega materiala? Že naprej hvala!",6
+"Ali imate recept za italijansko pico, ki je resnično dobra? Ne potrebujemo nič zapletenega.",3
+"Pretvoriti čas v tekstu: ""Ob 9:00""  v ISO 8601 format.",4
+"Spoštovani, iskala/iskan sem dober film za večer s prijatelji. Predvsem se zanimajo za komedije ali magarije -  kaj mi lahko svetujete? Hvala!",7
+Želela bi recept za okusno palačinko. Kaj priporočate kot dodatke – najraje brez sladkih sestavin.,3
+Želel bi si naučiti kuhati lazanjo. Lahko mi prosim damo osnovni recept in mogoče še par nasvetov?,3
+"Prosim, lahko izbrišete moje obvestilo o potepu v Alpah 8. junija?  Hvala vam! Želim ga odstraniti, ker se ni več realiziral.",2
+"Dober dan, prosim, če mi lahko odpreste možnost uničitve mojega poslanstva ‘Predstavitev novega izdelka’ . Potrebno je to hitro storiti.",2
+"Ali ste opazili kakšno spremembo v vremenu zadnjih dni? Lahko mi poveš, kako vreme je bilo?",9
+"Z veseljem bi se vključila v predvajanje avdiona. Ali veste, kako nastavim nastavitve za posnemanje zvoka?",6
+"Spoštovani/a, interesiram se za možnost predvajača avdio knjižin. Bi me lahko obveščali o razpoložičih naslovih ali mi svetovali kakšno dobro zgodbo?",6
+"Upamo, da boste razumeli zahtevo.  Pretvoriti ""Januarji"" (01.01.2023) v ISO 8601 format - YYYY-MM-DD.",4
+"Ali, zakaj ne pride? Sem že čakala skor eno uro. Je tebi kakšna stvar, ki ti preti? Ali si nastavil/a kakšen alarm za danes zvečer?",0
+"Prosim, informirajte me o cenah za lete iz Trbovelja v Pariz. Zanima nas ena oseba, potovanje je načrtovano med 20. in 27. septembrom. Bi radi imeli sedeže poleg drug drugega, če je možno.",8
+"Žal mi je, vendar sem zelo slišati. Lahko prosim, da bi znižali volumen? Hvala za razumevanje.",1
+"Živjo! Potrebujem kakšno dober film na silvestveno noć. Predvsem komedije ali akcijske filmi bi se mi podali. Ali veste, kaj ima dobre ocene?",7
+"Potrebujem mirnejšo okolico, zato bi vam želel/a ukazati, naj zmanjšate glasnost. Hvala.",1
+"Prepričan/a sem, da ta e-naslov ni pravilen. Prosim vas, ne pošiljajte na njega. Hvala za vašo pomoč.",5
+"Ali ste pripravljeni/pripravljena mi poslati ta dokument v PDF obliki po e-pošti? Če ne, je ok tudi, če ga priložite direktno k temu sporočilu.",5
+"Lahko bi mi pomagali s pretvorbo datuma ""25.12.2023"" v oblikovalski format podjetja –  ""December 25th, 2023""?",4
+"Živjo, iščem dober recept za domači kruh. Pripravil bi se ga lahko jutri zvečer. Je pa zelo pomembno, da je mehkejši.",3
+Kako vreme je danes? Ali bo padala dežina?,9
+"Ali imate na voljo prostore na ladji iz Ljubljane do Trsta za jutri popoldne? Potrebujem dva prostora z pogledom na morje, če je možno.",8
+"Spoštovani/Sporočila, lahko prosim izbrisate zabavo pri Janezu naslednji teden? Ni več potrebna.",2
+Potrebujem napovedi za jutri. Bo deževalo? Ali bo sonce sijevalo?,9
+"Opomba: Želim izbrisat vse dogodke, ki so označeni kot 'Urgentno'. To pa vključuje tudi dogodek ""Predstavitev novega izdelka"". Prosim, poskrbite za hitro izvedbo.",2
+"Dober dan,  če ima kdo znanje o tem, ali je nekdo drug nastavil alarm za ob 8:00 zjutraj, prosim povejte mi.",0
+"Se mi zdi, da pada. Lahko me prosite, da preverite, kako vreme res je trenutno? Hvala!",9
+Ali imate na voljo prostorske karte za vlak iz Ljubljane do Zagreba jutri popoldne? Želel bi imeti vozlišče ob 15:00.,8
+"Ali, zakaj se jutri pono ne budiš? Je postavljen kakšen alarm?",0
+"Prosim, veste ali je kakšna alarma nastavljena za petek zvečer?",0
+"Bi prosili, če bi lahko spustili glasnost? Ne morem dobro razumeti govora ob takem volumenu.",1
+"Prosim, preoblikujte datum 'November 1st' v standarden slovinski format datuma. Hvala!",4
+"Potujem naslednji teden na morje. Lahko mi rečeš, kako vreme pričakujemo?",9
+"Moram koncentrirati pozornost na delo/študij. Lahko, da bi spustili glasnost, prosim? Veliko hvaležnosti.",1
+"Zanima me, ali bi bilo mogoče zmanjšať glasnost. To mi pomaga bolj koncentrirati.",1
+"Samo se malo razveseljujem in si želim pogledat dober romanc. Ne vem pa kaj konkretno. Predvidevam, da ste vi gledali kar nekaj filmov - imate kakšno hudo priporočilo?",7
+"Moram popraviti svoj koledar. Ali je mogoče izbrisati prihodnji četrtki ob 14:00 ""Predstavitve novih izdelkov""?",2
+"Zanima me, ali je možno prilagoditi nastavitve zvoka? Zanemarjem zahtevo po zmanjšanju glasnosti, ker se mi ne ljubi tako močno poskakovati.",1
+Potrebujem recept za okusno piškotje s čimerkami. Lahko mi ga pošljete?,3
+"Ali je mogoče, da mi pomagaš pri izbrisani dogodka 'Izlet v Škocjanove jame'? Zelo se opravičujem, vendar ga več ne bom hoditi.",2
+Bi lahko ta datum prevedli v ISO8601 format: 2023-10-27T10:00:00Z,4
+"Spoštovani/e organizatorji, bomo radi, če boste izbrisali uro “Koncert skupine X” iz mojega kalendarja. Predenje je bilo premeščeno na drugo datum.",2
+"Spoštovani organizatorji, prosila sem vas, naj izbrisate uro “Festival vina” iz mojega koledarja. Bi bilo super, če mi je to potrebno prostorično.",2
+Sem zelo zainteresiran/a za tradicionalne slovenske jedi.  Lahko mi daš recept za jota? Proti hvaležno predhodno obvladovanje!,3
+"Ali veste, če bo jutri dobro vreme za sprehod v hribu?",9
+"Živjo! Imam načrt za piknik konec tedna. Lahko mi poveš, kakšno vreme nas čaka?",9
+"Bomo imeli danes piknik? Če da, potrebujemo informacije o temperaturi in morebitnem padavinah. Hvala!",9
+"Ali bi mi lahko rekel/rekla, kaj prinese jutri vreme? Potrebujem načrtovati potovanje.",9
+"Želim rezervirati letalsko potnico v London za 15. maja. Potrebujem povratno vozlišče, prosim pošljite mi različne možnosti cen in časovnih okvirjev. Hvala!",8
+"""Zdravko, kako gre s tvojimi načrti za konec tedna? Sem slišal, da boš hodil na koncert.  Je tam kakšen alarm nastavljen za zgodnje vstane?""",0
+"Spoštovani/a, bomo težko komunicirali, če je tako visoko. Prosim vas, bi lahko poskušali zmanjšať glasnost?",1
+"Mateja, lahko prosim da mi rečeš, če si nastavila kakšno opomnik s sporočilom za petek? Želim vem, ali sem ga zamudil.",0
+Imam malo več prostega časa danes in se želim lotit novega recepta. Ali veste kje najdam dobre recepte za rižev skutinej?,3
+"Prosim, izbrisali boste iz mene obvestilo o dogodku “Valentinovo zabava”? Veliko slikam, da ne bom preobremenjen/a.",2
+Ali ste videli napoved vremena za jutri? Bo deževalo?,9
+"Upam, da ne motim.  Bi prosili, da zmanjšate močnost zvoka, ker sem malo občutljiv na hrup.",1
+"Res ne morem dobro razumeti, ker je tako glasno. Prosim, skrbimo za udobje drugih in zmanjšajmo glasnost.",1
+"Prosim, ne posredujte tega dokumenta preko elektronske pošte. Računam, da ga dobim kar fizično. Hvala.",5
+"Potem ko sem preučil vaše spletno stran, bi rad naročil dva aranžmaja za počepavanja v Poreču z nohteštrjem za štiri ljudi sredi julija. Prosim pošljite mi ponudbo.",8
+"Ne morem se strinjati s tem, da bi mi poslali obvestila o promocijah preko e-maila. Prosim, izbriši me iz vaše mailing liste.",5
+"Želel/-a bi prosiť, da odstranite vstop informacijo o dogodku ""Pohirk na Iglovcu"" iz mojega kalendara.  Hvaležni/hvaležna bomo.",2
+"Spoštujem, bi rad/a slišal/a audio knjigo? Katero pa si želiš poslušat danes?",6
+"Potrebujem kupiti vlakovni билет za Ljubljano iz Mariborja jutri zvečer. Bi vas prosili, da mi povežete najbližjo postajo in uro prihaja vlaka?",8
+"Žal mi je, vendar me težko slišite. Lahko bi prosili, da bi malo znižali volumen?",1
+"Dober dan, imam vprašanje glede predhodne e-pošte. Lahko mi jo ponovno posredujete, če je bila izgubljena?",5
+Ali lahko izbereš moji kalendar? Želela bi imela izbrisano uro za srečanje z kolegico Marijo v četrtkovem popoldneju.,2
+"Potrebujem vaše oljico, da izbrisate uro ""Koncert Simfonije"" s mojega Google Kalendara. Zelo bom zahopen/zahopeta.",2
+Želel bi vprašati: Ali veste kje najdam dober recept za domači kisik?  Samo osnovni recept prosim.,3
+"Opravičujem se, vendar me težko slišim. Bi lahko prosili, da bi malo zmanjšali glasnost?",1
+"Želim poslušat audio knjigo. Katero imate danes na voljo? Prosim, povejte mi.",6
+Ali me je zelo težko izbrati film za jutri zvečer. Lahko mi katera priporočite? Želim nekaj zabavnega in ne preveč dolgega. Kaj imate predlogov?,7
+"Živjo! Sem oboževalec dokumentarnih filmov. Iščete kakšno odlično dokumentarko o naravi, človeški psihologiji ali morda zgodovinškem dogodku? Hvala že za nasvet!",7
+"Lahko prosim preverite, ali se mi jutro pozneje zbudi zaradi alarma?",0
+"Spoštovani/a, bi vas prosil/-a, naj odstranite vnos “Srečanje s projektno skupino” za jutri ob 10:00 uri iz mene.  Hvala.",2
+"Spoštovani/a, prosim Vas, da bi spremenili glasnost na manj hrupno raven. Z veseljem bom ocenil/a novo nastavitvo.",1
+"Sem malo zamisljen nad izborom filma. Ali imaš kakšno priporočilo, ki bi bil primeren za samotno noč in popoldne? Rad imam resnično kvaliteten film.",7
+"Potrebujem vaše mnenje glede tega priporočila na novo e-mail naslovnico. Ali veste, ali je sploh smiselno ga poslati strankam? Če mislite, da ni potrebno, vas prosimo, da me obvestite brez pošiljanja e-pošte.",5
+Živjo! Potrebujem kakšno dober filmček za konec tedna. Lahko mi predlagate kaj zabavnega ali akcijskega?,7
+"Želim rezervirati letalsko vozlišče za potovanje v Rim februarja. Potrebujem dva odrasla gosta in en otroka. Prosim, pošljite mi ponudbe z različnimi časimi odpovedi. Hvala!",8
+"Bi me prosili, da mi date recept za okusne palačinke z ovratnicami? Potrebujem tudi nekaj ideji za različne sladke polnitev.",3
+"Slišal/-a sem, da imaš dober okus glede filma. Razmišljam o tem, da se odpravim v kino, vendar nisem prepričan/-a, kateri. Bi me lahko posvetoval/-a s parimi odličnimi predlogi? Najraje bi imel/la akcijsko ali znanstvenofantastično zgodbo.",7
+"Lahko mi pošlješ recept za italijansko pico, kot jo dela mama? Sem zelo ljubitelj pice.",3
+"Potrebujem hitro priporočilo za film, ki ga lahko pogledamo s celotno družino (otroki starosti okrog 8 let). Želimo nekaj, kar ni prezahtevano in vsaj deloma primerno za mlajše publike. Hvala!",7
+"Zadnje čase veliko gledam dokumentarne filmi, ampak bi potreboval prekršek. Lahko mi nekdo posvetuje neki dobro igran sceno film z zanimivim zgodbo?",7
+Imam vprašanje glede alarma - ali si kdo nastavil alarm za petek zjutraj?,0
+"Žal mi je, ampak ne vem kakšne filme si rad/a gledal/a. Lahko mi poveš kaj te zanima ali kakšen žanr ti paše? Morda potem lahko predlagam nekaj za tvoje uživanje.",7
+Imam težavo - pojavilo se je nepravilno potrditev za koncert rok band 'Nekateri'. Ali bi bilo mogoče ga takoj umakniti iz mojega koledarja?,2
+"Želim popravek – dogovorili smo se za delavnik v četrtek ob 9h, vendar tega ne bom mogel/moguča obudit. Prosim, ta vpis izkalendiraj.",2
+Pretvorite datum 07-avgust-2023 v formati MM/DD/YYYY. Hvala!,4
+"Spoštovani/a organizator/ica, bi vas prosil/prosila, naj izbrisate vnos za dogodke “Letna prireditev podjetja XYZ” iz mojega koledarja.  Hvala vam.",2
+"Slišal/-a si, da se nekaj razpravlja o budilu. Ali je kdo postavio alarm za soboto?",0
+"Sem že gledal/a veliko horrorjev ampak vse so bile zelo iste.  Morem najti kej popolnoma drugačno. Lahka mi reces neki novo, kjer ni previsokega strahu?",7
+"Prosim, če bi lahko pospremnili glasnost? Ne morem dobro razumeti besed.",1
+"Se opravičujem, ampak ta glasnost je premočna. Bi probali biti tiho, prosila sem vas že dvakrat.",1
+"Hotele boste mogoče informacije glede prevoznika, ki ponuja trajektne karte do Splitja? Zanima me datum potovanja – konec junija.",8
+Potrebujem recept za preprost zajtrk - kako narediti francoske toaste z medom in cimetom? Hvala!,3
+"Obvestilo: Želim zahtevati izbris dogodka ""Šolski dan"" iz moje elektronske koledarje. Prosim, potrdite, da ste ga uspešno izbrisali.",2
+"Spoštovani, bi me lahko prosili, da preverite, če je za petek zvečer nastavljeno kakšno opomnik o prazniku?",0
+Živijo! Kje bo jutro vreme? Sem malo neveden/nevedena.,9
+Danes imam malo časa samo za gledanje filma. Bi lahko posvetovali kakšen dokumentarec o zgodovinčnih dogodkih? Zelo sem zainteresiran/a za to temo.,7
+"Sem zainteresiran/a za kupitev povratnega avtocestnega busa iz Zagreba do Mariborja.  Ko bi prosil, me obvestite o času odpovedi in vrnitve denarjev, če se čas spremeni.",8
+"Prosim, iz mene izpustite potrditev udeležbe na dogodku ""Okrepilo po tekmah"". Ne želim več biti zabeležen/zabeležena na tem dogodku v svojem koledarju.",2
+Poskusam spraviti zdravo večerjo na mizo. Bi me lahko naslutkali s kakim zanimivim receptom za rižoto z gospino tritiko?,3
+"Želim preveriti, če sem pozabil nastaviti alarm za uvod v službo jutro. Ali imaš mogoče čas, da mi poveš, če ga imam?",0
+"Žal mi je, da me težko slišati. Lahko bi prosim zmanjšali glas? Hvala za razumevanje.",1
+"Hej! Jaz sem zelo rada gledam dokumentarne filmi o naravi ali zgodovini. Ali veste o kakšnih dobrih dokumentarnih filmah, ki so trenutno dostopni v Sloveniji?",7
+"Upoštevajte prošnjo za izbris določenega termina - 'Posvetovanje z vodstvom' , ki je bil zasnovan za četrtkom. Hvala za vaše razumevanje in aktivacijo.",2
+Ali bi se mogli malo tiho sprijazniti? Zvočilo je res hrupno.,1
+"Potrebujem pomoč pri brisanju dogovora 'Letni pregled'. Prosim, poskrbite, da bo odstranjen iz mojega koledaša.",2
+Potrebujem pomoč s časom. Lahko bi mi ga prikazali v formatu hh:mm AM/PM? Želel bi zbrati informacije o uri 15:30.,4
+Želel/-a bi zelo rad/-a poslušati kakšno zgodbo iz knjižnice na audio knjigi. Ali imate karkoli priporočate?,6
+Ali me ni priporoča kakšen film pogledati? Želim nekaj zabavnega za vikend. Kaj imate predlogov?,7
+"Ali me je zelo težko izbrati film za vikend. Lahko mi katera priporočate? Kaj gledate zadnje čase vi? Želim si nekaj zabavnega ali pa morda kakšne dramo, ampak ne kamor bi se morala obupuhat.",7
+Ste nastavili kakšno popilarno opomni obvestilo za konec tedna?,0
+Potrebujem recept za okusno večerjo - nekaj hitrega in lahkega iz pomanjškov. Kaj priporočate?,3
+"Spoštovani/a [Ime], bi me lahko prosili, da mi potrdite, ali je za danes zjutraj nastavljena nastavitev alarma?",0
+"Zanima me, katero avdio knjigo bi lahko začeli posluhati zdaj. Imate kakšno priporočno? Hvala vam za vaš čas!",6
+Pretvorite ta datum v bolj braten slog: 01/01/2000,4
+"Želela bi recept za zelenjavno juho, ki je tudi zdrava in prijazna glede na alergije (brez glutena).",3
+"Potrebujem, da mi ga pretvoriš v evropskegaformat za potovanje. Datum je: 15.03.2024.",4
+Sem začetna kuharica in me zanima recept za domači losos z solato. Potrebuje pa to tudi minimalne pripomočke.,3
+"Spoštovani/a, opazil/-a sem, da je zelo glasno. Bi me prosili za pomoč pri zmanjšanju glasnosti?",1
+"Želel bi vedeti, kdaj bo ta dogodek v standardnem slovenskem datumu. Dogovorjeno je za 10-11 februarja.",4
+Hoi! Razmišlam o nakupovanju karte za čolnovo ogled Mirine. Katere so trenutno ponudbe in koliko približno stane? Šlo bi nam primerno za štiri ljudi.,8
+"Potrebujem vašo pomoč pri preklopu na avdio način. Bi lahko prosili, da začnete predvajanju “Ali ste res” od Ivana Krambergerja?  Hvala.",6
+"Že dolgo iščem dober film, ki bi ga lahko poslal na potovanje. Ali imate kakšen predlog za akcijsko napeto zgodbo?",7
+Ali bi bilo mogoče zmanjšať glasnost? Moj slušalnik je zelo občutljiv na visoke tone.,1
+"Čitala sem knjigo ""1984"" in me zelo ni navdušila. Zanima me, da bi našel/a nekaj podobnega, vendar s bolj optimističnim osrednjim temo. Kateri film bi lahko bil dobra alternativa?",7
+"Moji slušači ne morejo dobro razumeti besedila zaradi visokega zvoka. Prosim, upregli s posnetkom.",1
+"Spoštovani/a [Ime], prosim te, ali lahko preveriš, če je ta e-pošta res potrebna? Potrebujem potrditev, da si ti pravilno razumel/a namen.  Hvala!",5
+Potrebujem recept za preprost pirog z jagodami. Bi bil okusni in hiter?,3
+Ali ste morda opazili kakšno spremembo v vremenu zadnjih dni? Je to prijetno ali grozno?,9
+"Spoštovani/a, izprosil/a bi zmanjšanje glasnosti, saj mi moti koncentracijo.",1
+Ali imate na voljo prostore za avtobusno potovanje iz Mariborja v Zagreb 8. junija? Želal bi imeti povratek naslednji dan. Prosim za ceno in razpoložljive čase.,8
+"Hoi, bi te prosil/prosila, da bi izbrisal/brsala moj dogodek ""Prijatelji na kavi"" – ne morem se udeležiti.  Lep pozdrav!",2
+"Prosim, boste mi dali recept za domače pusto? Želela bi poskusiti narediti nekaj novega v kuhinji.",3
+"Prodam raboto vlakarsko karto za potovanje iz Maribora do Vipava 29. avgusta. Cena je razgovorna. Če ste zainteresirani, pokličte migelo na številko 041 XXX XX XX.",8
+"Sem nova tukaj in me zanima, katere filmi so trenutno priljubljeni v Sloveniji. Če veste o kakih dobrih slovenskih ali tujih filmih, prosim povejte.",7
+"Moji prijatelji, zanima me, ali se nekam pomišljate, da bi postavila alarm? Če ja, kdaj?",0
+"Zanima me, če lahko kupim en samičnik za potovanje s trajektom iz Benetke v Rovinj. Kje je najbolje nakupati?",8
+"Kako vreme je danes? Želim vedet, če se hoditi na sprehod.",9
+Želim prositi o konverziji časa. Ali lahko čas '14:30' spremenis v '2:30 PM'? Hvala!,4
+Želela bi recept za okusno potico z zelenjavo – še posebej z dodatkom paradiškega omaka. Hvala!,3
+Dober dan! Bi radi delili recept za tradicionalno kranjsko juho? Zelo bi rad/a spoznati pravo okus.,3
+"Potem ko imam potovanje v Primorskem, potrebujem točno informacijo o temperaturah in možnosti sonca. Hvala!",9
+Imam malo časa in bi rad poskusil kuhati nekaj novega. Ali veste kje naj poiščem dober recept za pavlakove krogle?,3
+"Prosim, mi lahko pošlete e-mail s podrobami o konferenci? Želim se potruditi za udeležbo. Hvala.",5
+"Imam težavo pri peki kruha. Ali ste vedeti recept za klasični svetlobnokrmen kruh, ki je enak kot v pekari? Potrebujem natančne mere in postopek.",3
+"Prosim, če bi mi lahko posredoval/a recept za preprost zelenjavni rižot? Zelo rada kuham, ampak me zanima nekaj hitrega in enega, ki ne zahteva veliko sestavin.",3
+"Želel/-a bi veste, če je za danes nastavljena kakšna popomniča?",0
+"Želim sporočiti, da ne morem priti na dogodek “Festival vina”. Prosim, izbrisati me iz registra udeležencev, hvala.",2
+"Dober dan, potrebujem vedet', ali si jučer postavil/postavila kakšno uro alarma? Hvala!",0
+"Kako vreme je danes? Želim vedet, če bi morali vzeti dežno plašč.",9
+"Kako vreme je danes? Želim vedet, če bom lahko šel na sprehod.",9
+Želel bi zahtevati konverzijo časa iz formata DD.MM.RR HH:mm v formatu TT.LL.YY hh:mm AM/PM.,4
+"Prosim, pretvori uro v ure in minute: 18:30",4
+"Žal mi je, vendar me težko slišijo zaradi visokega volumna. Ali bi se ga mogli malo spusti? Hvala za razumevanje.",1
+"Pozdravljeni, potrebujem vaša mnenje ali nameravate nadaljevati s projektom X. Prosim, informirajte me, če bo šlo dalje.",5
+Kaj so napovedani temperature za prihodnji teden? Potrebujem informacije o oblačnosti tudi.,9
+"Se opravičujem, vendar sem nekoliko občutljiv/-na na glasnost. Lahko bi,prosim, malo zmanjšali močnost zvokov?",1
+"Spoštovani, iščem recept za piškotke, ki ne zahtevajo veliko dela. Če veste kje naj poiščem dober recept, prosim povejte mi.",3
+"Ž sem napisal/a sporočilo za [Ime osebe], vendar se mi še ni odgovoril/a. Ali bi ga/jo lahko poslal/a spet? Hvala.",5
+Dober dan! Potrebujem predlogi za filmske nasvete. Sem rada poleti in bi rad pogledal kaj ljubezenskega ali komedije. Katera filme mi svetujete?,7
+"Pretvoriti ta čas - 9:00 – v tekstovni obliki za e-pošto. Ne potrebujemo ničesar zapletenega, samo eno preprosto besedilo.",4
+"Imam težave z obarvanjem las pod nevihtnimi pogoji. Lahko mi poveš, kako dolgo traja deževje tukaj?",9
+Pozdravljeni! Z družino se želimo zgledat na starši film in bomo želeli pogledat nekaj primernih za otroke (starosti okoli 8 let). Kateri so najboljša otroška filmi trenutno dostopni?,7
+"Žimco, prosim, povej mi, če imaš vročilo nastavljen alarmer na dan, ko gremo na gorsko potekalec?",0
+"Imam malo časa doma in se že veselim filma. Pogledujem vse, razen horrorjev - jih res ne maram. Ali imaš kakšno prijazno priporočilo, ki ni preveč strašljivo?",7
+"Spoštovani, bi me prosili, da preverište, ali je nekje nastavljen alarm za danes zvečer. Hvala!",0
+"Prosim, preverite ali imate čas, da mi odgovorijo na mojo prošnjo preko e-pošte z informacijami glede rezervacije.",5
+Katera mesta Slovenije imajo trenutno najboljše vremensko stanje? Hvala!,9
+"Lepo vas molim, če bi lahko spremenili nastavitev volumna v manjši meri. Zelo lep pozdrav.",1
+"Imam doma veliko hleba in mislim, da bi ga morali uporabiti. Ali veste, kje najdem dober recept za kruhove kobasice z omako?",3
+"Hej! Pripravljam se na potovanje v Italijo in sem želel/a vedet, kateri italijanski filmi so vredni ogleda. Katera vam najbolj svetujete?",7
+"Se opravičujem, vendar se trudim sprostiti. Bi lahko naenkrat začel/a z odigravanjem ene izmed vaših audioknjig? Hvala!",6
+"Dober dan,
+
+Moram sporočiti, da nisem zainteresiran/-a za prejemanje vaših dnevnih brezglasnikov. Prosim, izbriši me iz svoje mailing liste. Hvala.",5
+Potrebujemo informacije o temperaturi. Kakšno je trenutno temperaturno polje v Ljubljani?,9
+"Bi vas probal/-a prepričat, naj zmanjšate glasnost? Je res težko razumeti, kar govori. Hvaležna/hvaležen za pomoč.",1
+"Sem potovala iz tujine in me zanima, kakšno vreme imamo tukaj v Sloveniji trenutno. Ali lahko slišiš?",9
+"Želim rezervirati letalski karton za potovanje v Rim. Potrebujem dva odrasla gosta in en otroka. Želimo priti 15. maja in se vrniti 22. maja. Prosim, pošljite mi ponudbo z različnimi cenami. Hvala.",8
+"Potrebujem odstraniti prihodnji četrtkov dogodek 'Vzdrževanje pisarne'. Ali je možno, da ga boste izbrisali iz moje koledarske naprave?",2
+Ali lahko dobim informacijo o cenah in terminih za trajekt iz Benetke proti Rimu?  Zelo me zanima potovanje sredi avgusta.,8
+"Se spomnite, koliko je bilo lani poleti vroče? Kako pa kaže zdajšnje vreme?",9
+"Prosim, lahko poslušam avtobiobio? Želela bi si malo sprostiti s prijatno zgodbo. Hvala za pomoč!",6
+"Zanima me, ali je mogoče prilagoditi nastavitve zvoka in zmanjšati glasnost? Potrebujem več miru.",1
+"Je v hiši kakšen budilka, ki bi zvonila v četrtkom naslednji mesec ob deset zvečer?",0
+"Prepovedam nastanek novega dogovora z imenom ""Projekt Alfa - spremljanje napredka"". Prosim, če ga že obstoji, ga izbrišejo.",2
+Dober dan! Sem zelo dolgčas in me zanima nekaj dobrega za gledat na Netflixu. Kaj priporočate? Želim si res lepo preživeti večer.,7
+"Upal bi/upala bi, da ni preveč toplega. Kako visok je trenutno temperaturi?",9
+Prodam dve vozniški lističi za vlak ljubljana-maribor. Ceno dogovorimo po sporočilu. Hvala.,8
+Ali imate prostovoljno prosto mesto na potniškem avtobusu iz Mariborja do Zagreba jutri zvečer? Želel bi se peljati tam zaradi dela.,8
+Spremeni to uro v format za potovanje – potrebujejo podatke o uri v formatu Čas:Minutenam. Ura je zdaj 08:00.,4
+"Spoštovani, iskam dobre filmske priporočečnosti. Bi me lahko usmerili v kakšno dramo s resni podteto? Ne potrebujem nič preveč izbrušenega.",7
+"Marko, preveriš naj, ali je telefona alarm nastavljen za naslednji teden, konkretno ob četrtkom ob dveh popoldne? Hvala!",0
+"Potrebujemo dva otroka (starosti 8 in 12) za kombinirano vožnjo z avtobusom do Trentinja.  Bili bi radi odšli naslednji petek popoldan. Prijavite nas, če je to mogoče.",8
+"Želim vem, če ima pametni telefon nastavitev alarma za danes ob šestih uri zjutraj. Je tam kaj aktivirano?",0
+"Spoštovani/a, upal/-a bi prositi o možnosti, da mi zaigrate kakšno dobro avto-knjigo. Če imate karkoli primerno ponujeno, prosim povejte mi.",6
+"Spoštovani, bi me prosili, da mi potrdite, ali je v mojem urniku nastavljen kakršen koli alarm za jutri ob šestih zjutraj? Hvala za vaš odgovor.",0
+"Ali bi lahko vedel/vedela, kaj bo jutri vreme? Potrebujem načrtovati izlet.",9
+"Sem se pozabil/-a na to, ali imam nastavljeno zaklico. Ali mi lahko odgovorite, ali je za četrtk napozorilo?",0
+"Ali veste, ali bo jutri deževalo? Potrebujem informacije za načrtovanje vikenda.",9
+Potrebujem recept za preprost pirošek s pusto sredico. Želela bi ga narediti za pričetek tedna.,3
+"Prosim, če bi lahko našli dober recept za domači golaž? Rad bi ga poskusil z gojenimi gobami.",3
+"Žal mi je, ampak nisem najbolj poznaval na priporočila filmov. Lahko mi poveš, kaj si ti predvideč? Kaj te zadnje navduševalo v filmu?",7
+"Spoštovani/a organizator, prosilam vas, naj izbrisate dogodke o potepu v Kamniku iz mojega koledarja.",2
+"Spoštoval/a, potrebujemo, da izbereš datum '2024-03-15' ob 9:00 – točno ta čas je napačen in mora biti izbrisan. Hvala za pomoč.",2
+"Žal mi je, ampak bi rad/a, da ne pošlješ e-pošto z informacijami o tem dogodku. Zelo sem zaposlen/a in trenutno nimam časa za branje novih sporočil. Hvala za razumevanje.",5
+"Želim rezervirati letalski karto za potovanje v Rim v februarju. Potrebujem povratec iz Ljubljane. Prosim, povejte mi cene in razpoložljive termine.",8
+"Spoštovani/a [Ime],
+
+Ali bi namesto standardnega sporočila dobrodošlija lahko poslali samo kratek link do FAQ stran na vaši spletne strani? Ni potrebe po dolgem opisu.",5
+"Želel bi/želela bi vedet, ali sem nastavil/a kakšno uro alarma.",0
+"Moram načrtovati potovanje. Lahko me prosite, da mi povete, kakšen je običajno veter v morju na primer pri Portorožu?",9
+"Bi lahko prosil, da razstaviš čas v uri in minutah? Točno ura je sedemnajsta, minuto je petintrideset.",4
+Kako vreme je danes? Je sonce siječe ali piha veter?,9
+Potrebujem pomoč pri pretvorbi časa. Lahka ga zavišaš na lokalni čas?,4
+Sem se pozabil na nastavitev alarme. Je kakšen alarm nastavljena za danes zvečer ob desetih?,0
+Ali me učite recept za preprost nadevček za piroge? Želim ga pripraviti za prihodnji dan. Hvala že vnaprej!,3
+"Dober dan! Sem malo izgubljen, bi mi lahko rekli, kako vreme kaže na Primorju?",9
+"Želel/-a bi prosiť, da se izkalendara odstrani prihodnji četrtki ob 14:00 zravenimo 'Srečanje z strankami'.  Hvala.",2
+"Imam malo otrok in iščemo družinske filme, ki so primerni tudi za mlajše otroke (do 8 let). Ali veste kje naj poiščem dobrele?",7
+Hej! Sem zelo navdušen/na nad audioknjige.  Ali veste kako nastavim predvajanje audiobije preko tega aplikacije? Potrebujem malo pomoči.,6
+"Prosim, lahko izbrišeš moji zavezan rezerviran čas pri ginekologinji naslednji dan?  Hvala.",2
+"Bi lahko izračunal datum za eno leto kasneje od tega?  Pretvarjanje je potrebno v dani obliki: ""JJ. KM. RRR"".",4
+"Živijo! Ali imate kakšno vremensko napoved za jutro? Sem malo nezaveden glede na to, da imam sestanek zunanjih projektov.",9
+"Živjo Janez, samo hitro. Prosim povej, ali ima pametni telefon nastavljen budilnik za danes zjutraj ob šestih?",0
+"Želim odpovedat udeležbo na dogodku ‘Odprijete se’. Lahko ga prosila izbrišejo, ker ne hodim. Hvala!",2
+"Pošiljatelj: [Vaše ime]
+Prejemnik: [Emajl naslov prejemača]
+Predmet: Ne posredujte te e-pošte
+
+Prosim, ne pošiljajte tega e-maila nadaljnji osebi. Sem že komuniciral/komunikirala s tem uporabnikom in izvedel/izvedla vse potrebne informacije.",5
+"Spoštovani/a [Ime],
+
+Želežem, če mi lahko pošlete potrditev o prejemu moje prošnje za dopustom, ki sem jo oddal/-a dneva [datum]. Hvala za vaš trud.",5
+"Dober dan, potrebujem odpravo tega dogovora z Janezom Novakom - sestanek o projektu Alpha na četrtkovem dopoldneju.",2
+"Kako vreme je danes? Želim vedet, če se bo šla v gozd hoditi.",9
+"Potrebujem pomoč! Ne morem videti na računalniku in želim ponovno branje mojih najljubších zgodb. Je mogoče, da me obrodite z audioverzijo?",6
+"Želel bi vem, ali je zakajkica nastavljena na petek zvečer.",0
+Dober dan! Potrebujem priporočila za film. Sem zelo rada v razmerju in iskanje romantike z dobrim scenarijem. Kaj imate radi vi?,7
+"Želim prosilati o izbrisani dogovoru z Janezom na dan 27. februarja ob 9:30. Ni ga treba potrditi, samo bi ga želel odstraniti.",2
+"Se spomnite, kako vreme je bilo minulo soboto? Bolečina mi je bila zaradi dežja.",9
+"Potrebujem pomoč pri načrtovanju piknika. Ali veste, da bi imeli jutri dobro vreme za zunanjost?",9
+"Draga/Janez,
+
+Razmišljam o nakupu vaše naprave, vendar me zanima, če ste pripravljeni poslati dodatne podrobnosti glede na moje specifične esigenze. Lahko mi ga pošlete, prosim?",5
+"Potrebujem recept za okusno hrustljavo zelenjavno štruco. Je pa pomembno, da ne vsebuje veliko soli. Hvala za pomoč!",3
+"Želel/a bi prosiť, da se iz dnevnika odstrani rezervacija za delavnico fotografiranja. Hvala.",2
+"Žal mi je, vendar sem zelo občutljiv na hrup. Ali bi se mogli obrniti in znižati volumen? Hvala za razumevanje.",1
+Dober dan! Ali imate informacijo o temperaturi v Ljubljani zdaj?,9
+"Glasnost je prevelika, težko se koncentriram. Ali bi bilo možno, da jo počasi spusti?",1
+"Želim sporočiti, da me ne bo na predvidenem terminu srečanja zaradi zdravstvenih razlogov. Prosilam torej za umik izdogovorovnega spremljanja ter izbris zapisa.",2
+"Prosim, poveži me s pravnim oddelem, ki bo pregledala dokumente in nato posredovala kontaktna imena preko e-pošte. Želim potrditev, da so sprejeli zahtevo.",5
+"Spoštovani/a kuharski mojster, potrebujem recept za preprost zelenjavni rižot. Bi me prosili za vaš najboljši način?",3
+"Ali bi bilo mogoče, da ne pošljeta tega e-maila? Razmišlam o tem, ali je res nujno, da ga dobim.",5
+Potrebujem pomoč pri iskanju recepte za čokoladni kolaček brez glutena. Ali imate kakšen predlog?,3
+"Prosim, mi lahko pošljete e-mail s podrobami o dogovoru? Želim se prepričati, da sem vse razumel prav. Hvala za vaš čas.",5
+Lahko bi zamenjal ta datum? Želim ga v letno-mesec-dan obliki: 2023-11-01,4
+"Prosim, nastavite predvajalnik na način ""audio knjižna"".  Zelo želim poslušat [Naslov knjige] in bi bilo super, če bi že zdaj začeli.",6
+"Spoštovani, rabim rezervirat vozliščen tiket (prtljaga) za potovanje z vlaka iz Nove Gorice proti Novem mestu v februarju.  Prosim pošljite mi ponudbo s različnimi možnostmi.",8
+"Se opravičujem, včasih je zelo obremenljivača. Prosim vas, če boste mogli nekoliko zmanjšati glasnost.",1
+"Želela bi recept za okusno večerjo – kakšen predlog imate za prilogajo k mesu, ki je hiter in enostaven da pripravim?",3
+"Dober dan! Imam načrt za jutrišnji dopoldne. Zanima me, ali bo vreme ugodno za kratek sprehajalni tek na prostem.",9
+"Prepričljivo, preveč glasne slike/slušalke/zvuka. Prosim za pomoč pri zmanjšanju volumna.",1
+Ali imate prostorske karte za vlak v Ljubljano iz Zagreba? Želel bi priti naslednji petek zvečer in biti nazaj soboto zjutraj. Hvala za vaš odgovor.,8
+"Ali je mogoče, da mi posredujete kopijo tega e-maila?  Želel/-a sem si ogledati, kaj se dogaja.",5
+"Želim rezervirati letalsko kartico za potovanje v Rim, od 15. maja do 22. maja. Potrebujem dva kotala in bi me prosili, da mi pokličete s cenami? Hvala.",8
+"Potrebujem pomoč pri pretvorbi datuma. Sedanja vrednost je ""November 5th, 2023"".  Želel bi ga videti kot 5.11.2023.",4
+"Zanima me, ali bo jutro preletevalo deževalno obdobje. Bi prosim mogoče posreduovali napovedi za jutranji čas?",9
+"Žal mi je, ampak trenutno je preveč hrupno. Lahko prosim, da bi znižali volumen? Hvala.",1
+"Potrebujeva dva filma za praznovanje. Eni sva ljubitelja komedij, drugi pa dram v srcu. Je možno, da boste imeli ideje za oba? Hvala!",7
+"Spoštovani/a, prosilam vas, da mi pomaga ustaviti nastavljeni dogodek “Priprava poroke”. Ni več potreben.",2
+"Spoštovani/a [Ime],
+
+Želežem, ali bi mi lahko posreduovali informacije o tem, ali je trenutno v teku kakšno kampanjo za promocijo vaših izdelkov? Hvala za odgovor.",5
+"Imam malo svete fižola, ali veste kateri recept z njim bi bil najbolj okusen? Radi imamo kaj pikantnega.",3
+"Spoštovani, bi me lahko prosili za informacijo, če je za petek zvečer nastavljeno kakšno obvestilo?",0
+"Seznam se želi kuhati golaž. Lahko mi poveš, kako ga pripraviš? Potrebuje pa semijo krompirja.",3
+"Živjo! Potrebujem dober recept za kruh z bučkami in sirom. Če imate kakšen okusen nasvet, prosim delite.",3
+"Potrebujem hitro nasvet! Imam malo težke življenje in mislim, da bi mi pomagalo gledanje filmska komedije. Predvidevam, da ste dobro obveščeni glede smešnih filmov. Prosim za vaše priporoče.",7
+Iskamo novo idejo za večerjo. Ali imate dober recept za lososa na pečici? Prosim pošljite podrobne navodila.,3
+"Dober dan! Imam malo časa in me zanima dober triler. Če imate kakšno priporočno vloženo, bi bila zelo hvaležna! Povejte mi tudi, če je težko razumljiv jezik.",7
+"Žal mi je, vendar sem težko razumeti zaradi preveč visoke glasnosti. Ali bi se ga mogoče mogli nekoliko nižati? Lep pozdrav.",1
+"Želim rezervirati letalski билет za potovanje v Rim naslednji mesec. Prosim, mi povejte, kakšne so razpoložljive možnosti in cene? Hvala.",8
+"Hoi! Imam malo dolgčas in komaj čakam na priložnost, da začnem poslušati novo avdio knjigo. Lahko pa bi mi kdo poslal povezavo do trenutnega dela, če jo že posname? Že vesel/-ena! (Osebno si želim ""Ali ti ne ljubi Peter Grimm"")",6
+"Zanima me, kako lahko izkažem dogodek ‘Valentinovo druženje’ iz mojeg kalendara? Potrebujem to hitro urediti.",2
+"Zanima me, ali je možno prenehajo s prikazom opombe o koncertu ""Slovenski Film Festival"" v mojem kalendarju. Prosim, izbrišite jo.",2
+"Dober dan, iskam točno vedeti, ali obstaja aktiviran alarm za soboto ob dveh popoldne. Potrebujem ga za pomemben dogodek.",0
+Dober pozdrav! Potrebujem recept za italijansko pico z zelenjavo. Bi mi lahko posredovali tudi nasveti o najboljših sestavinah?,3
+Bi lahko izbrisal/-a dogovor z Markom zaradi neizplovilnosti avtobusa? Predenje vam je že sporočen.,2
+"Potrebujem pomoč s časom. Imam uro zapisano kot 14:35, kako bi jo lahko izrazili v formatih ""opet popoldne"" ali pa ""ureh in minutah""? Zelo me zanima različna predstavitve.",4
+"Želel/-a bi prosim, da izbereš moj dogodek s naslovom 'Srečanje ekipe' v četrttek, 17. maja ob 9:00 uri, iz mojega kalendarske vpisa.",2
+"Prosim, poskrbite za umik iz dogodka ""Tečaj fotografije"". Vse preostale informacije so še vedno relevantne. Hvala za vašo strokovnost!",2
+"Spoštovani, bi mi lahko pomagali z igranjem audio knjižnih datoteke? Imam v svoji e-knjigi format MP3, vendar ne vem, kako ga predvajate.",6
+Zanima me ali je mogoče prilagoditi raven zvoka. Zelo veliko je glasno sedaj.  Hvala za razumevanje.,1
+"Spoštovani/a [Ime uporabnika], opombo: Glas je prevelik. Prosim, ali lahko znižate volumen?",1
+Spremenite prosimo datum iz DD.MM.YYYY v MM/DD/YYY. Datum je 18.05.1990.,4
+Ali je mogoče izbrisati potrditev za seminar 'Razvoj programiranja'? Hvala za vaš trud.,2
+"Zanima me, ali bi bilo mogoče zmanjšat intenzivnost zvoka?  Hvala za razumevanje.",1
+"Želel/a sem si poslušati avdio različ ""Peter Peklenšek"" - ""Sreča"". Ali imate jo na voljo tukaj? Prosim za link ali navodilo kako jo pridobiti.",6
+"Žal mi je, ampak trenutno je preveč hrupa. Lahko prosim malo nižjo glasnost? Hvala.",1
+"Zanima me, ali je možno prilagoditi raven zvoka nižje. Zelo hvaležni bomo za vaš trud.",1
+Potrebujem datumo v ISO 8601 obliko (YYYY-MM-DD) iz dnešnjeje.,4
+"Prosim, pretvori uro iz ameriškega formata (HH:mm AM/PM) v 24-urni format.",4
+"Slišal/a sem govorico o alarmu, ki bi moral/a biti nastavljen na četrtkovo popoldne. Potrdi, prosila bi jo, ali je res nastavljen?",0
+"Potřebuji prepočiti svoj račun na Netflixu. Lahko mi kdo predlaguje filme ali serije, da vidim, če je tam kaj zanimivega, kar bi si mogla izposojat?",7
+"Prosim, če imate recept za domači štrudl z nadevom iz jabolk in kruha? Bi me zelo presenetil.",3
+"Lepo pozdravljeni! Potrebujem vašo pomoč – iskala sem nekaj udobnega za popoldne in mislim, da bi bilo super poslušat avdio knjigo. Lahko vam rečem, kaj iščem?",6
+"Želim vedet', če se lahko v tem tednu ščepa. Kako vreme kaže?",9
+"Potrebujemo pomoči pri rezervaciji zasebnega transfera iz Letnice terase do hotela Hotel Zois v Ljubljani. Je mogoče, da mi pokličete za ponudbo?",8
+"Sem malo nezeločen z meteorologijo. Lahko mi prosim pomagate ugotoviti, katero oblačnost imam predvideti za konec tedna?",9
+Hej fantje! Imam praznik in se bom z družino poslal na kino. Kak pa vas zanima? Lahko mi dajte par odličnih filmov za vse starosti?,7
+Lahko bi mi pomagali z izmenjavo datuma? Želim ga prikazati v formatu YYYY-MM-DD. Datum je danes.,4
+"Imam težavo z mojimi rastlinami - ne rastejo. Mislim, da bi lahko bilo problem s počasim padavinama. Kako vreme kaže?",9
+"Spoštovani, iščete malo filmskega navdihovanja? Imam prazno večer in me zanima, kaj je vredno pogledat. Predvsem se interesiram za novejše uspešnice. Ali imate kakšno idejo?",7
+"Danes bom imel/la drug namen - potrebujem, da izberete in izbrišejo dogodek pod imenom ""Šolski dan"" – hvaležno bom!",2
+"Spoštovani, iščem novejši slovenski film, ki bi ga lahko pogledal z družino. Ali imate kakšen predlog? Najbolje bi bilo če je primeren tudi otrokom.",7
+"Spoštovani, težava je v previsokem volumenu. Prosil/a bi vas, če bi ga lahko spustili malo nižje.",1
+Potrebujeva informacije o temperaturi v Ljubljani za jutro. Ali imate podatke o trenutni temperaturi in napovedi za naslednji časovni pas?,9
+"Želel/a bi prosim dobiti recept za kruh s kamnikom. Potrebujem en, ki je preprost in hitr uspešen.",3
+Se mogoče poznači ali je nastavljen kakšen alarm zjutraj?,0
+"Potrebujem več koncentracije za delo. Prosim, zmanjšajte glasnost, ker mi ovira.",1
+"Spoštovani/a [Ime uporabnika], prosim vas, če boste seveda mogli začeti poslušati avtobijsko različico romana ""Sodobnost"" od Ivana Krambergerja. Hvala za pomoč!",6
+"Hej Janez, kako si s časom, imajo te občasno kakšen alarm nastavljen za delo zjutraj?",0
+"Prosim, spremeni uro na formati 24 ur. Sedanja ura je 17:30.",4
+Potrebujem pomoč pri načrtovanju izleteja. Ali imate kakšno informacijo o trenutnem vremenu v Kamnici?,9
+"Zanima me, če lahko spremeniš datum v ISO 8601 format: 2024-05-20T10:00:00Z",4
+"Spoštovani, obvestite me, če boste lahko zmanjšali volumen. Ne morem dobro razumeti govora pri takem nivoju moči.",1
+"Spoštovani/a [Ime uporabnika], prosim vas, da mi dovolite poslušat' avdionovelja na vašem platformi. Potrebujem dostop do teh datotek za moje osebne cilje.",6
+"Dober dan, prosim vas, veste, ali je aktiviran kakšen alarm za soboto? Hvala za pomoč!",0
+"Pozdravljeni, imam težavo z vašo koledarsko aplikacijo. Dogovorili smo se za sestanek s poslovnimi partnerji, vendar sem ga napačno dodal/dodala. Prosim, izbrišite ga takoj.",2
+"Živjo! Potrebujem par priporočil za film? Razmišljam o gledanju nekaj zabavnega, ne vem pa kaj. Kaj mi svetujete?",7
+Slišam težko zaradi visokega zvoka. Ali se vam ni mogoče zmanjšati glasnosti? Bolečeno mi je.,1
+"Razumem, da se poskušate zabavati, vendar je ta glasnost res moteča. Prosim, zmanjšajte jo, ker ne morem dobro razumeti govora.",1
+"Včasih je preveč glasen. Prosim, če boste mogli spustiti glasnost nazaj na normalno raven.",1
+Pretvoriti čas iz 'PM' v 'AM': 9:00 AM,4
+"Pozdravljeni, potrebujem vašo pomoč s pregledom mojega koleda. Prosim, izpustite rezervacijo ""Kulturni večer - Ljubljana"".",2
+"Bomo imeli danes na pikniku? Prosim sporočite mi, kako vreme kaže.",9
+Potrebujem datum za prijavnico na tečaj – lahko ga spremeniš v oblikamo DD.MM.YYYY? Sedanja datum je 28.02.2024.,4
+Pretvoriti datum v datumske koordinate – potrebujeva ga v formatih YYYY-MM-DDTHH:mm:ss za uporabo v APIju. Datum je 23. marec 2024.,4
+Bi lahko ta datum prevedel v slovenski pisarniški format? Datum trenutno izgleda tako: 2024-03-10.,4
+"Prosim, pretvori uro v formatu HH:MM na 24 určni obroč: 17:30",4
+"Prosim, pretvori uro v ura:minute AM/PM format. Potrebujem to za sestanek zjutraj.",4
+Lahko mi pomagate s pretvorbo časa? Potrebujem čas iz ISO 8601 formata (YYYY-MM-DDTHH:mm:ssZ) v bolj berljiv format.,4
+"V imenu moje mame jo prosimo, naj izbriše registracijo na kulinarični tečaj v nedeljo. Njena e-pošta je mama@primer.com.",2
+"Hej! Rad poslušam glasbeno podlago v filmu. Lahko mi svetujete kakšen film z izvrstnim soundtrackom? Ne glede na žanr, pomembnejše je kvaliteto muzike.",7
+"Potrebujem vedet', ali je na pametnem telefonu kakšna opomnik nastavljena za naslednji teden? Konkretno pa za četrtek.",0
+Kako vreme je danes? Je sonce sije ali pada dež?,9
+"Živijo! Lahko mi rečete, koliko je trenutno temperature in kaj prinese naslednji teden glede vremena?",9
+"Se opravičujem, vendar iščem recept za golo tortico. Bi lahko prosili za podrobne navodila in fotografije koraka po koraku?",3
+Živijo! Vprašanje o vremenu: Kaj temperature znaša v Ljubljani zdaj?,9
+"Prosim, lahko izberete dogodek pod naslovom ""Valentinovo presenečenje"" in ga odstranite iz mojega koledarja?",2
+"Sem prepričana/prepričan, da imate kar nekaj odličnih filmov. Če bi mi rekli par najbolj priljubljenih slovenskih filmov, bom hvaležna/hvala.",7
+"Živjo, lahko mi povete, koliko je trenutno vročine? Potrebujem vem, kaj obleči.",9
+"Potrebujem hitro nasvet – moramo s partnerico gledat film zvečer. Se vam zdi kakšen romanca film prav poseben, kar smo že kdaj radi gledali? Bo kdo imel kakšno sugestijo?",7
+"Žal mi je, ne vem katerega filma si rad/a. Lahko mi poveš kakšen žanr te zanima ali kaj imaš kar v glavi? Pripoveduješ lahko tudi o filmu, ki ti je bil nedavno všeč.",7
+"Prosim, ali bi se znal/na zavezan/a poslušati avtorizirano glasovno knjigo?  Potrebujem jo za delo.",6
+"Razmišljam o tem, da se vključim v kino s prijatelji. Lahko mi svetujete katerega od zadnjih uspešnih slovenskih filmov?",7
+"Prosim, pretvori uro v ure in minute: 15:30",4
+"Želela bi se naučiti kuhati domačo pizzo. Ali imaš kakšen dober recept, ki je primeren tudi za začetnike? Ne potrebujemo nobene zapletenosti.",3
+"Spoštovani, zanima me kupiti letalsko karto za enega odpotovalnega gosta, ki ga bo potrebovala moja hči za študiranje v New Yorku. Gre za turo od Bežana do New Yorka, nazaj, februarja prihodnjega leta. Potrebujemo najkasper večerejo.",8
+"Žal mi je, da je tako hudo. Lahko prosim, da bi jo malo znižali?",1
+Ali lahko prosim odstranite uro “Srečanje s projektom” iz mojega kalendarja? Želim jo pregledno prostorsko urediti.,2
+"Potujemo v Grčijo konec septembra, približno deset dni. Razmišljamo o charter potovanju. Ali lahko dobim seznam možnih destinacij in okvirno ceno za družino tretjega reda? Hvala.",8
+"Danes imam težave s koncentracijo zaradi visokega zvoka. Bi bilo super, če boste lahko zmanjšali glasnost, hvala.",1
+Pretvoril bi rad ta datum - 01.01.2023 - v formo leta s število dni v letu (npr. 2023-01-01).,4
+"Ali veste, kjer dobivam naprave za poslušanje audio knjige? Želel/-a bi začeti s poslušenjem neke od najbolj priljubljenih avtobio graf, vendar nisem prepričan/-a, kam usmeriti svoj iskanje.",6
+"Seveda, pošlji e-pošto, vendar bi bilo prijetno, če bi vsebino skrajša oziroma ji odstranil/odstrani nepotreben opis. Želim le bistvene podatke.",5
+"Prosim, mi lahko pošljete e-mail s podrobami o konferenci? Želim se potruditi za udeležbo.",5
+Lahko prosim zahtevam tiho? Zelo me boli glava od tega šumenja.,1
+"Živjo! Zanima me, kako vreme prizadene planinsko predelo – Kaj so razmere na Triglavu?",9
+"Zanima me, če lahko pretvoříš ta datum v ISO 8601 obliko?  Datum je danes, 26. oktober 2023.",4
+Imam doma veliko paradižnikov. Ali imaš kakšen dober recept za solato ali omako z njimi?,3
+"Sem se včeraj pozno ubedil, da nastavim alarno za danes ob šestih. Je to storil? Lahko mi prosim potrdite.",0
+"Se mogoče ve, zakaj ni zvonca? Je lahko, da sem pozabil/a nastaviti alarm? Povedat včasih, če ga imate.",0
+Danes se mudi zelo vroče. Kakšna je dejanska temperatura? Se še vedno greje ali že počasi upada?,9
+"Žal mi je, ampak bi rad/a, da ne pošlješ ta e-pošta. Ne vem zakaj jo boš poslal/a, vendar mislim, da ni nujno, in me obveščam o tem, da se zavedaš mojega mnenja. Hvala za razumevanje.",5
+"Kako vreme je danes? Potrebujem vedet, če bi morali priti v dežnoročno obleko.",9
+"Želel bi vedeti, kako izgleda ta datum v formatu DD.MM.RRR. Bi ga lahko spremenil?",4
+"Ali lahko izbrišete potrditev za seminar ""Marketingovi triki""? Včasih ga ne morem obiskati in bi rad/a prostor osvobodil/a.",2
+"Dober dan! Bi radi dodali funkcijo za predvajanje avtobiijske knjižice? Zanima me, če imate shrano biblioteku z digitalnimi kopijami, kot npr. ""Čas tebe"" od Dragoša Kranjec. Prosim za informacijo.",6
+"Prevedite datum na podatek, ki bo razumljiv računalniku. Želim, da se datum izgubi s časom: 1985-07-04T10:00:00Z",4
+"Potrebujem vedet', ali naj se oblečem z jakno hoje na delo, ker mi kaže, da bo hladno.",9
+"Glasnost je prevelika, težko poslušam. Ali je mogoče jo prilagoditi? Hvala.",1
+"Dober dan, interesiram se za kupitev avtobusnega vozlišča iz Ljubljane do Zagreba. Potrebujem najkasnjejši čez teden dni. Ali imate prosto mesto?",8
+"Se opravičujem, vendar me težko čutiš skozi to veliko glasnost. Lahko pa bi jo malo tiho nastavili?",1
+"Spoštovani/a [Ime predvajalnika], bi me prosili, da mi začnete preigravati avtorizirani posnetek. Želel/-a sem si ga poslušat v sproščenem času. Hvala za pomoč!",6
+"Kako vreme je danes? Želim vedet, če se hoditi bo v gozd.",9
+"Poslušam vašo predstavo, ampak je zelo ohlapna. Bi vas prosilo za pomoč pri zmanjšanju volumne?",1
+"Ali je mogoče začeti z odštekom do igranja avdio knjige? Rad bi se prepustil čudovitemu glasu, ko se bom umirjal pred spanjem.",6
+"Potrebujem vedet’, če sem pozabil nastaviti alarm. Ali je za ubrano uro dana kakšen opomin?",0
+Želim rezervirati letalski karto za potovanje v Rim od Ljubljane na datum 15. maja. Potrebujem dva sedeža skupaj. Prosim za ponudbo za ekonomsko razred. Hvala!,8
+Moram izbrisati rezervirano uro za sestanek z direktorjem – 27. maja ob 9:30. Boste ga mogli odstraniti?,2
+"Prosim, mi ne pošljite e-pošto z informacijami o tej promociji. Zelo me zanima, vendar trenutno nimam interesa za njihova ponudba. Hvala za razumevanje.",5
+"Zelo me zanima, koliko temperatur bomo imeli prihodnji mesec. Bo dovolj toplih dni za sprehode v naravo?",9
+"Želim rešiti večerjo danes in se sprašujem, če imate kakšen dober recept za lahek oslični riž z zelenjavo. Hvala v naprej!",3
+"Ali bi lahko prosil, da ti začnem poslušati avtobiobio? Zelo me zanima ta zgodba.",6
+"Zanima me, ali je mogoče znižat volumen? Zelo težko poslušam zaradi tega.",1
+"Spoštovani, se me vprašaš, ali imaš kakšno možnost za predvajanje audio knjige preko tvojih naprav? Bralec sem že vrstni, samo potrebujem način za poslušanje.",6
+"Danes imam intervju ob dveh. Lahko mi potrdite, ali je nastavljena popluhovalka s tem časom?",0
+"Se opravičujem, vendar se učim kuhati. Lahko mi boste dali preprost recept za losos na pečici s zelenjavo?",3
+"Prepričan/a sem, da bi bila manjša glasnost za vsa predvajanja veliko bolj udobna. Prosim, spremenite jo.",1
+"Draga/Janez,
+
+Bi prosim, da ne pošlješ več e-pošte s temo ""Projekt X"". Že sem ga obdelal/-a in vse je končano.  Hvala za razumevanje.",5
+"Želite pa mi sporočiti, da me ne bo več obveščalo o dogodku “Letna podoba”. Bi bilo super, če ga dobite iz svojega koledarja. Hvala!",2
+Ali imate na voljo prostorske karte za vlak iz Ljubljane do Mariborja jutri zvečer? Želel bi imeti polprosto mesto. Hvala.,8
+"Prosim, če bi lahko poslušali neko zgodbo iz knjižnice - še posebej avdio knjigo. Bi bilo super!",6
+Kako vreme je danes? Je sonce siječe ali pada dež?,9
+"Brez skrbi, samo prosto vprašanje: Je trenutno nastavljena zaklica za nedeljo?",0
+"Moram izbrisati obvestilo o srečanju s Tonom jutri ob 14:00 z imenom ‘Razgovor o projektu’. Prosim, posredujte.",2
+"Ali mi lahko pomagate s tem, da izkalendiram dogodke ""Šolski dan"" in ""Srečanje staršev""? Oba sta nastavljena za jutri. Bralno hvaležna za vašo asistenco.",2
+"Spoštovani, iščem novo filmsko izkušnjo. Razmišljam o drami s resni zgodbo, vendar ne bo preveč depresivno. Ali veste kje naj poiščiše dobrega filma?",7
+"Draga/Janez,
+
+Razmišljam, ali naj ti napišem odgovor na tvojo e-mail. Včasih je bolje ostati brez odgona, ker se zavedam, da si morda preveč naložen/a. Bi prosim, če me opozoriš, če misliš, da je odgovarjanje potrebno?",5
+"Potrebujem prositi o znižanju glasnosti, ker se mi sluh ne bo lepo počutila pri tej višini.",1
+"Prosim, lahko izbrisate moje udeležbe pri dogodku ""Okroglo mizo o trajnostnem razvoju"".  Hvaležni/hvaležna vam bom za pomoč.",2
+"Prosim, povejte mi, ali je aktivirana alarma za petek zjutraj.",0
+"Zanima me, če bi lahko dobili možnost poslušanja avdionovihka. Potrebno je malo razveseliti ušesa!",6
+"Spoštovani(a), prosim vas, če lahko prekličete poslanje tega e-poštnega sporočila. Ne potrebujem te informacije zdaj.",5
+"Spoštovani/a organizatorju/organizatorki, bi rad/rla zahteval/a umestitev dogodka ""Delavsko srečanje - Sektor Marketing"" iz mojega kalendarja.  Hvala za razumevanje.",2
+"Zanima me, ali bi bila možnost, da vas ne obveščam o vsaki novi objavi na spletni strani? Če ni nujno, mi je popolnoma všečno, ko novice dostavim sam/-a.",5
+"Poslušam pa čez. Bi me prosili, da bi zmanjšali glasnost? Bolečen mi ušesa.",1
+"Živjo, imate kakšen dober priporočil za film? Želim gledati nekaj zabavnega in akcijskega, če je možno.",7
+"Pretvoril bi rad ta datum: 2023-12-25 v bolj prijazno obliko, recimo “25 December 2023”.",4
+"Dober dan, iščem recept za piškotke. Najraje bi imeli kakšno idejo za okusne domače piškote z malo čokolade. Prosim za podrobnosti.",3
+"Spoštovani, opazil/-a sem, da je zelo glasno. Bi lahko prosim zahteval/-a zmanjšanje volumna?",1
+Ali imate na voljo prostore za vlak v Ljubljani do Mariborja naslednji petek? Zelo me zanima cena za povoznika in še eno osebo.  Hvala za vaš odgovor.,8
+"Želel/-a bi se naučit/naučt', kako pripraviti štrudlo. Ali imaš dober recept z navadnim testom?",3
+"Spoštovani/a [Ime],
+
+Železa bi vprašanje o možnosti pošto ne posredovati. Zelo sem zaposlen/a s projektom in trenutno mi ni časa za obravnavo vašega sprošačanja. Hvala za razumevanje.",5
+"Živjo! Imam namen danes prebrati novo avtobiografijo in me zanima, če imate na voljo možnost, da jo vklopim. Prosil bi vas.",6
+Želel bi rešitev za hladen dan – recept na temelju pustoleda bo super.  Kateri je vaš predlog?,3
+"Se opravičujem za moteč zvok, vendar bi vas prosil/prosila, če bi se dalo zmanjšati volumen.",1
+"Rad bi eksperimentiral na kuhalnem blagajno. Lahko mi predlagate zanimiv recept za priliko za losos - nekaj, kar ni preveč zahtevno.",3
+Pretvoji datum '2023-10-27' v Ljubljanski format (dd.mm.yyyy).,4
+"Ali, je nastavil/a kakšno popotop za jutri? Prosim povej, če ja.",0
+Sem zelo lačen/lačna! Ali ste pripravljeni deliti z mano recept za losos z oreščki in zelenjavo?,3
+"Prosim, posreduj/posreduji informacije glede tega, ali bom dostopil/dostopila do e-pošte od [Ime]. Če temu nisi privzan/privžena, prosim povej mi.",5
+"Zanima me, ali je možno znižanje glasnosti v tem trenutku? Proti vašemu spoštovanju.",1
+"Spoštovani/a [Ime], bi me prosili, naj vam ne posredujete informacije glede te odpovede naročila.  Hvaležni bom za vašo pozornost.",5
+Bi rad naročil dve vozniki karte za potovanje v Vipavo Vinceljevo z Ljutomarke. Katero uro vam ustreza najbolje in kakšna je cena? Prosim sporočiti.,8
+"Dober dan! Potrebujem nekaj dobrega za pogledat. Pripravi mi prosim kakšno priporočilo – rad gledam akcijske ali srhljivke, vendar sem odprt tudi za druge ž žloveče zgodbe.",7
+"Lahko mi prosiš, da pretvoriš uro v 12-urni format? Hvala ti!",4
+"Žal mi je, ampak ne vem, kaj gledati. Lahko me prosite za kakšno filmsko priporočilo? Kaj ste v zadnjem času pogledali in vam se je zelo dop Fall?",7
+"Zanima me, ali je mogoče odstraniti moj dogovor z Janezom ""Kratek sprehod po parku"" naslednji petek popoldne? Potrebujem več časa zase.",2
+"Se opravičujem, ker te motim, vendar iščem dobro režiserski mojstrovina – film, ki pritegne pozornost in razmislek. Ne interesirajo me samo mainstream uspešnice. Kje naj poiščem dobre priporočila?",7
+Ali imajo priporočila za dobre komedije? Potrebujem nekaj lahkega za zabavo z družino.,7
+"Želim prositi o izbiranju dogodka ‘Tečaj kuhinje’, ki je nastavljen za danes popoldne. Hvala za vašo fleksibilnost.",2
+"Izkušnje mi ne ustreza. Prosim, izbriši iz mojega koledarja vse nastavljene dogodke glede na ""Leto novega leta"".",2
+"Živjo! Potrebujem par predlog za film? Želim gledati nekaj zabavnega, magari komedijo ali akcijsko zamezo. Kaj priporočate?",7
+"Lahko bi mi pomogel/a z obliko datuma? Želim ga prikazati kot YYYY-MM-DD (npr., 2023-10-27) iz dneva 2023-10-26",4
+"Potrebujem priporočila za film, ki bi ga lahko pogledala z družino. Želimo vsi kar nasmejati in imeti zabavno noč. Kaj priporočaš?",7
+"Želel bi vedeti, če imam nastavljen budilnik za ob 7:00 uri.",0
+Imam časovno omejitev - moram najti film v eni uri. Katera filma so kratka in dobra? Prosim za hitre priporočila.,7
+"Dober dan Tina, če imaš kakšno pomembnejše informacijo, jo najprostejši pokliči namesto tega, ko mi pišeš e-pošto. Ne morem zdaj veliko pregledovati mailov.",5
+"Lahko prosim vem, ali je trenutno aktiviran alarm? Če ja, zakaj?",0
+"Želel/-a bi vedet, če imam aktiviran alarm za soboto zjutraj.",0
+"Prosim, lahko ponudiš funkcijo predvajanja avdio knjižine? Bralec bi bil zelo vesel!",6
+Se spomniš na recept za domače kruh? Zelo bi rad/a naučiti kuhati dober kruh.,3
+"Žal mi je, ampak trenutno je preveč hrupno. Lahko prosim, da bi znižali volumen?",1
+Slišal/a sem govorico o močanem vetru. Res je? Kako zelo bo pihalo in komur škoduje?,9
+Potrebujem konverzijo časa - želim videti uro v 24 urih. Trenutno je ura 9:15 AM.,4
+Morem zahtevati konverzijo časa. Zapišite čas v obliko 12:00 AM - sedanja ura je 8:45 PM,4
+"Potrebujem vedeti, ali imam vročino in kako bi se zbudila. Lahkam preverit, ali je nastavljena budilka za jutrišnjo zgodnjo uro.",0
+"Moram spremeniti svoj koledar. Prosim, izbrisali boste mojo rezervacijo za koncert benda 'Ledena hriba' v petek?",2
+Potrebujem informacijo o cenah za vlakovske karte med Celjanom in Vipavo dolino. Kaj priporočate?,8
+"Ali je mogoče, da boste izbrisali dogodek ‘Kulturni večer’ iz moje elektronske korespondence? Bi bilo super, če bi me obvestili o uspešno izbrisu.",2
+"Želim rezervirati letalski karto za potovanje v Rim. Potrebujem enega sedeža, prosim. Katero so razpoložljive date in cene?",8
+Razmišljam o obisku Alpega. Katero so najboljše mesece za ogled snega in dobrega smučanja s pogledu na vreme?,9
+"Že vrstiček filmskih naslovov, kjer je dobro režirano in ima zanimiv scenarij. Sem rada/rado gledam akciju ali napetost.",7
+"Prosim, boste mi lahko dali recept za preprost pirošek s pusto gobico? Potrebujem enega, ki je hitr pospreman.",3
+"Zelo me zanima kako pripraviš tradicionalne kranjske štrukle. Je mogoče najti en preprost recept, ki ni preveč zapleten?",3
+"Zanima me, če je možno pospešit predvajanje audio knjige. Sedaj je zelo počasi in želim nadaljevati luč course.",6
+"Se opravičujem, ampak potrebujem pomoč pri peki palačinek. Bi lahko mi dali osnoven recept za puhaste palačinke brez dodatkov?",3
+Ali ste vidli zadnje novice o vremenu? Zveni namreč zelo nepredvidljivo... Želimo biti pripravljeni!,9
+"Zanima me, ali je mogoče zniževanje glasnosti v tem trenutku? Zelo slaboma sliši zvok.",1
+"Ali bi lahko obvestil/a vse kolege, da se jutri odpovedujemo na predlogu projekta? E-naslov, kam ga poslati, je [e-naslov].",5
+Dober dan! Potrebujem pomoč s filmom. Sem rada/ral nova filmska predloga. Želim si nekaj zabavnega in akcijskega – imate kakšne ideje?,7
+Zanima me recept za tradicionalno slovensko juho - klopi. Lahko mi pomagate s sestavinami in postopkom priprave?,3
+"Žal mi je, ampak trenutno je glasnost zelo visoka in me moti. Bi probali znižati jo prosila?",1
+"Se opravičujem, ampak nisem najbolj obremenjen s filmsko produkcijo. Lahbi mi kdo svetoval kakšno odlično dramo ali triler?",7
+Želim se enkrat sprogramirati - so na dan izpita (15. maja) nastavljene kakršne koli alarme?,0
+"Potrebujem hitro informacijo. Zanima me, ali je bilo za petek na desetino nastavljena kakšna časovna opomba, npr. alarm?",0
+"Upam, da ne bo preveč hladno zjutraj. Ali veste, kakšna je temperatura?",9
+"Pošljite prosila, le v primeru, da se bo ponudba izmenjava študentov podana pozitivno. Sicer pa ne potrebujem nobenih informacij na ta račun.",5
+"Prosim, povejte mi, če imate nastavljeni budilnik za soboto zjutraj.",0
+"Razumem vas, ampak trenutno je zelo vzdržljiva globina zvoka. Bi se vam ljubilo, če bi jo nekoliko zmanjšali?",1
+Lahko mi bo pomogel pri prevodu datuma iz DD.MM.RRR na YYYY-MM-DD? Za potrebe poročila.,4
+"Spoštovani, bi me prosili, naj vam odgovorijo na e-mail z vprašanji glede projekta? Potrebujem dodatno razlago.",5
+"Lahko mi reši čas in prenehate s pošiljanjem e-mailov o novicah in dogodkih? Bi rad/la bil/a obvesten/a le v primeru, ko boste imeli pravzaprav nekaj konkretnega za predstavitev, kar ni vsak dan.",5
+"Danes imam pomemben sestanek. Lahko mi prosim povejo, ali sem že postavila/postavil budilo?",0
+"Žal mi je, vendar sem zelo občutljiv na hrup. Lahko prosim, da bi znižali volumen? Hvala za razumevanje.",1
+Bi lahko spremenil uro iz 'HH:MM' v 'AM/PM'? Primer: 14:30 postavi v '2:30 PM'.,4
+"Ali lahko veste, ali bo jutri deževalo? Potrebujem pač nekaj narediti zunaj.",9
+"Slišala sem govorico o filmu ""Everything Everywhere All at Once"". Je to vredno ogleda? Če ja, kako ga sploh dobivam? Razmišlam o tem, če bi ga pogledal/a.",7
+"Potrebujem hitro! Sem na potovanju in potrebujem nekaj zabavnega za gledat v avtu. Ali znaš priporočati kratek (pod uro) film, ki ga bom lažje prenesel?",7
+"Zanima me, če ste pripravljeni zaigrati kakšno dobro avdio knjigo. Če imate priporočilo, bom ga rad/a raziskal/a. Prosim!",6
+"Prosim, odstranite sejo ""Šolski tečaj fotografije"" iz mojega Google Kalendara. Potrebujem jo takoj.",2
+"Živjo! Potrebujem predlog za dober film na Netflixu. Rad imam sci-fi in akcijske filme, vendar nisem ljubitelj horrorjev. Ali imate kaj priporočil? Hvala!",7
+"Živijo! Imam koncert na prostem zvečer, preverite mi prosim vremenom. Bo sončno ali naj bom pod streho?",9
+Danes imam piknik z družino. Katera mesta Slovenije imajo danes dobro vreme za prostirnico? Hvala za pomoč!,9
+Potrebuješ pozabiti kupljen vozni list za vlak. Lahko ga obnovim ali bom lahko dobilo novo voznico? Sem namerno kupil/kupila vozni list za danes.,8
+"Pozdravljen,
+
+Upamo, da nam boste lahko zagotovili informacijo, ali se bo naslednjič, ko vas obiščemo, ponudila posebna popustena ponudba.  Prosim, povejte nam, ali je to mogoče.",5
+"Želim rezervirati letalski karton za potovanje v Rim s Ljubljane na datum 15. maja. Potrebujem dva odrasla gosta in en otroka. Prosim, pošljite mi različne možnosti cen. Hvala!",8
+"Prosim, spremeni ta datum: 20/12/2023 v oblikamo YYYY-MM-DD.",4
+"Prosim, lahko izbrišeš dogodke pod imenom ""Letna konferenca Turizma Slovenije"" – vse datume do konca julija. Bi bilo super, če mi bo manj zajetost.",2
+"Prosim, povejte mi, ali sem nastavil alarm za konec tedna. Hvala!",0
+"Je na napravi postavljeno kakšno opomni časovnico? Če ja, za kdaj?",0
+"Spoštovani, prosim vas, da bi spremenili nastavitev zvoka na nižjo stopnjo. Bi bilo super, če bi bila manj hrupa.",1
+"Zanima me, ali je možno prilagoditi glasnost v ozadju. Včasih je res pretirana in otežuje poslušanje. Hvaležni za pomoč.",1
+"Upam, da ne bo padala kmetijska volna, saj imam načrtano piknik na prostorih. Lahko mi poveš, kako vreme nas čaka?",9
+"Dober dan, veste, da se spregleda, če imam za jutri nastavljen budilnik?",0
+"Ali bi bil/bila možen način, da izogneteš prijavo na mojo elektronsko naslovnico s tem sporočilom? Razumem, da imaš zelo zapeto delo, zato samo želim biti previden/previdna.",5
+"Žanima prosim, ali ne bi mi poslali te ponudbe po e-pošti. Hvala za razumevanje.",5
+"Želel/a bi prosiť, da odstranite vnos ""Srečanje s projektno skupino"" iz mojega kalendara.  Hvala.",2
+Ali bi mi lahko pomagali z učenjem slovenskega jezika? Lahko mi preberete kakšno zanimivo avtobiografijo na glas?,6
+Želim zahtevati konverzijo časa iz formata '14:30' v '2:30 PM'. Uporabljajo ga naše stranke.,4
+"Zanima me, ali je mogoče izbrisati dogovor ""Kratek sprehod v naravo"" iz mojih letnih načrtov. Hvala za vašo fleksibilnost.",2
+Želim prositi za pretvorbo časa. Pokažite mi uro 08:00 UTC kot lokalni čas v Ljubljani.,4
+"Slišal/-a sem govorico o pripravi skupne e-pošti za vse naše kupce. Razumem, vendar bi rad/-a, da vas opozarim: ne želite te e-pošte poslajati - bo pa dovolj, če boste le obveščeni o tem projektu.",5
+"Sem zelo zapleten/a sformatiranje podatkov. Lahko mi pomagate z transformacijo dneva v besedni obliki? Na primer, dan številka 7 naj postane ""sedm"". Predstavljena data je 07.03.2023.",4
+"Zanima me, ali je mogoče ponuditi možnost predvajanja audiobijaška knjižica – trenutno si iščem “Pesmi iz zamegljenega ogledala” od Slavka Večenoberega. Bralec sem že dolgo.",6
+"Želel bi vedeti, ali je kakšen alarm nastavljena za petek zvečer. Hvala.",0
+Katero so trenutne temperature in ali piha veter? Res me zanima vreme tukaj.,9
+"Potem ko smo bili nedavno na kinodvoru, me zanima vašo mnenje. Kateri film bi mi najbolj prišel prav, če imam čas samo za en večer? Rad bi imel nekaj pametnega in zanimivega.",7
+"Potrebujem vedeti, zakaj ne zvoni budilka. Je mogoče nastavljena? Če da, kdaj?",0
+"Spoštovani/a [Ime], imate lahko nastavljen alarm za konec tedna? Želim vem, če je kakšen dogovor.",0
+"Dober dan, prosilam vas, da se izkaže, da je bil rezerviran napačen termin za seminar - zahtevam ga takojšen umik iz koledarja.",2
+"Želel/-a bi vam sporočiti, da sem prejel/-a vašo predlogo e-maila o dogodku. Prosim, ne posredujte ga nikomur drugemu; namenjeno je izključno meni.",5
+"Spoštujem, bi mi lahko rekli, kako naj se oblečem zjutraj? Je potrebno prislan plašč ali ne?",9
+Pripravil sem se za sprehod v Alpah. Ali ste lahko informirali glede možnosti prevoza s kamionom do jezera Bohinj in kakšna je cena za en smučarsko razdaljavo tam?,8
+"Prosim, spremeni uro na lokalni čas. Sedaj je ura 14:30, lahko mi daš enako v formatu HH:MM?",4
+Potrebujem idejo za kosilo. Ali imaš recept za hitro in okusno omako za pasta?  Samo nekaj osnovnega je potrebno.,3
+Ali imate na voljo prostore za avtobusno potovanje proti Zagrebu naslednji petek? Želel bi se dogovoriti o potniškem mestu in času odhoda.,8
+"Dober dan! Iskal sem dober film, ampak nisem mogel najti ničesar zanimivega. Bi lahko svetovali kaj novejšega, če ga že videli?",7
+"Imam zelo slab dan in potrebujem nekaj lepsega, kar me bo razveselilo. Priporoči mi prosila filmska drama, kjer so čustva resna vendar hkrati upanja polna.",7
+Potrebujem recept za preprost piškot brez pečenja. Bi me lahko obravnavali z enim jednostavnim receptom?,3
+Potrebujem napoved vremena za naslednji teden. Lahko mi rečete kaj naj pričakujemo?,9
+Posluham težko zaradi visokega zvoka. Ali bi se dalo spustiti malo nižje? Hvala.,1
+"Moja otroška gosta, ne marajo takega volumna. Ali bi se dalo nekaj zmanjšati? Hvala!",1
+"Moji starši so rekli, da bi morali nastaviti budilko za soboto zjutraj. Ali ste to storili? Če ne, prosim, nastavite jo za 7:30.",0
+"Želim rezervirati letalski tiket za Ljubljano iz Zagreba v mesecu juliju. Prosim, povejte mi najcenejše možnosti. Hvala!",8
+"Se opravičam, vendar me zelo zanima recept za domače pico. Lahko bi mi ga predaleč? Prijazno se zahvaljujem.",3
+Ali bi lahko poslali e-naslovni seznam v PDF formatu? Hvala vam!,5
+Že dolgo časa ne sem im imim času za branje knjig. Bi me lahko obdarili z možnostjo poslušanja avtbiobio med vožnjo?,6
+"Spoštni/a [Ime],
+
+Zanima me, ali ste imeli možnost oceniti, ali je ta e-mail še vedno relevanten in upravičilen do pošiljanja. Če menište, da ga lahko pozabite, prosimo, ne pošiljajta ga naprej.",5
+"Prosim, povejte mi, ali imate na telefonu aktiviran alarm za ob 7:00 uri?",0
+Vprašanje: Lahko prosim zahtevam zmanjšanje glasnosti? To bi bilo zelo cenjeno.,1
+"Zadnje poskusal/-a sem napredoval/-a z delom in ne morem obudit ta srecanje. Lahko mi pomagate in ga izbrisati iz mojega koledarja, prosim?",2
+"Prosim vas, če bi lahko zmanjšali glasnost? Je zelo visok in moti me pri delu. Hvala za razumevanje.",1
+"Spoštovani organizatorji, lahko prosim izbrisate prijav na seminar “Učinkovito upravljanje časa”?",2
+"Prosim, pretvori datum 'Januarji 7, 2024' v ISO8601 standard (YYYY-MM-DD). Hvala!",4
+"Se opravičujem, ampak nisem prepričan/a, kaj pogledat. Potrebujem nekaj popolnoma drugega od tistega, kar sem že videl/a.  Kaj priporočate za začetnika kinematografije?",7
+"Živjo Janez, imam težko spomniti. Lahko prosim, poveš, če imaš jutro nastavljeno kakšno opomnikovanje s pomočjo alarma?",0
+"Prosim, če boste že poslali potrditveno e-mail o naročilu, ga prosim dodajte tudi PDF kopijo pogodbe. Hvala!",5
+"Prosim, pozdravljeni! Želim zahtevati reprodukcijo avdionevornice ""Čutijo me"". To je moja najljubša in zelo rada posredujem zgodbo. Hvala!",6
+"Ali imate na voljo prosto sobno karto za let iz Ljubljane do Barcelone? Zanima me datum med 10. in 17. junijem. Prijave sem pripravljen podati takoj, če je klica primerne cene.",8
+"Živjo! Samo hitro - bi me prosili, da preverite, ali imam v dnevu X (navesti datum) nastavljen budilnik?",0
+"Želim preveriti, če sem pozabil nastaviti budilko. Boš lahko toplo povedal/povedala, ali ima danes kakšno budilko nastavljeno?",0
+Potrebujem kupit avtobusno kartico za potovanje s Primorskem. Kje lahko dobim informacijo o prevoznih povezavah in ceneh? Sem iz Kranja.,8
+"Danes imam težave s sluhom, torej bi vas prosil/-o, če boste mogli nekoliko zmanjšati glasnost na [ime projekta/programa].",1
+Lahko bi mi pomagali z transformacijo datuma? Želim ga videti kot 01/01/2000.,4
+"Pretvoriti čas iz formata ""hh:mm"" v sekunde od polnoči: 09:15",4
+"Žanima prosim, če bi lahko poslušali neko avtobiobiografijo? Razmišljam o ""Spremembi"" od Jonatha Holtera, vendar sem odprt za predloge. Hvala!",6
+"Prosim, mi pošljite e-pošto z informacijami o novi kampanji za popusti. Ne želim pa, da mi jo posredujete preko telefona – samo e-pošta je v redu. Hvala.",5
+"Bi radi začeli z predvajanjem avdio knjige ""Iskrivo srce""? Potrebujem samo potrditev, da ste pripravljeni.",6
+"Dober dan! Ali je mogoče da bi začel/a s predvajanjem audiobije? Želim se sprostiti na sprehodi in sem prepričan/a, da bo idealno podvodje.",6
+"Prosim, pretvori uro v formatu hh:mm:ss – trenutno je 17:35:12",4
+"Zanima me, je mogoče prekriti nastavitve za predvajanje avdio knjiženja tukaj? Ne vem kako se do tega pride.",6
+"Zadnje poskusilo je - prosim, jo hitro izbrišite! Dogovorili smo se za sestanek ""Projekt Alfa"" na soboto ob 14h. Žal pa moram odpovedat. Hvala!",2
+"Opažam, da si zelo koncentriran/-a na branje. Lahko bi se obrnili in poskusili poslušat avtobio graf namesto knjige? Bo že bolj sproščujoče.",6
+"Prosim, če mi lahko razložite, kako konvertirati datum v drugo enoto merjenja. Imam datum 01.01.2025 in hočem ga prikazati v letu in mesecu.  Hvala vam!",4
+"Sem se včeraj pozno ubedil, da nastavim alarno zjutraj. Je ga še vedno aktiviran?",0
+"Spoštovani/a, izkušnje s poslušenjem so slabše zaradi visokega volumna. Ali je mogoče ga spustiti?",1
+"Sem malo pozabil/a... Ali si nekdo že pogledal/a, ali je nastavljen alarm za nedeljsko midjudnečas?",0
+"Zanima me, ali je možno prilagoditi glasnost. Prosim, poskusite zmanjšati raven zvoka. Hvala.",1
+"Spoštovani/a [Ime organizatorja], bi vas prosil/prosil jo, naj odstranite mojo prijavo na dogodek ""Pohodniška pot sprehod"" naslednji dan, 27. maja. Z veseljem se bom zunaj zavedenega!",2
+Danes sem se enkratno razveselila napačno dodala sestanek z Gregorjem. Bi mi lahko pomagali ga izbrisati? Lep pozdrav!,2
+Dober dan! Potrebujem nasvet glede na film. Želim gledati akcijsko-futurski triler z dobro režijo. Ali imate kakšno prepoletno predlogo?,7
+"Prosil bi vas, če lahko dobim informacijo o cenah prevoza iz Ljubljane do Zagreba avtobusom. Razmišlam o potovanju že naslednji petek. Priporočate kakšno časovno obdobje za nakup povratnega kartona?",8
+Zadnje čase malo brez idej za filmske večeri. Ali veste kateri film je trenutno zelo popularen med Slovenci?  Kaj bi bilo dobro za družino z otroki (starosti okoli 10)?,7
+"Spoštovani/a, bi vas prosil/-i, naj mi odstranite vnos za srečanje s Tono Petkovićem jutri ob 14:00. Zelo hvaležni za vašo pozornost.",2
+"Spoštni/a [Ime Podjetja],
+
+Bi prosili, naj ne pošljejo mojim elektronskim osebnim podatkom nobenega trženjskega materiala. Veseli bom, če upoštevate mojo željo.",5
+"Slišal/a sem, da ste začeli pošiljati e-mailne naslovnice z reklamami. Prosim vas, da ustavite ta postopek. Želimo varovati zasebnost naših strank.",5
+"Spoštovani/a organizator/ica, bi vas prosil/prosila, naj izbrisate dogodek “Delavska sestava” na mojem koledarju. Potrdi, prosim, kdaj je to mogoče narediti.",2
+Ali ste opazili kakšno spremembo vremenske razlage zadnje par dni? Je zelo vroče ali hladno?,9
+"V zvezi z zahtevo za spremembo pristanka – bi vasprosila, da ne pošljete nobenega dokumenta. Želim samo vedeti, ali so spremembe dovoljene brez pisnega odobravanja.",5
+"Živjo, imate kakšen preprost recept za losos s zelenjavo? Potrebujem nekaj hitrega in okusnega.",3
+"Potrebujem vedeti, ali sem pozabil nastaviti alarm za jutranjo uro. Je kakšen nastavljen za danes v zgodnjih uri?",0
+Potrebujem hitro rešitev za kosilo – potrebn je recept za losos na pečici z vrtnim strokom. Prosim za podrobne navodila.,3
+"Želel bi prositi o konverziji datuma z angleške oblike (Month DD, YYYY) na slovensko obliko (DD.M.YYYY).",4
+"Ure so mi slabo prikazane. Lahko jih preslikaš v 12 urnski format z AM ali PM? Zato bi rad vedel, kakšno je sedem zvečer v formatu hh:mm am/pm.",4
+Spreminjam rezervacijo avtobusnega potovanja od Maribor - Kranj. Bi lahko preverili ali je še možno spremeniti datum in me jih obvestili o morebitnih dodatkih k ceni?,8
+"Moram biti jutro res zgodaj. Prosim povejte mi, če je pametni telefon že napoten s signalom za določen čas današnjega dne.",0
+"Spoštovani, bi vas prosili, če boste lahko vklopili avdio različ? Hvala za vašo pomoč!",6
+Ali ste slišali vremensko napoved za jutri? Bo sončno ali oblačno?,9
+"Potrebujem pomoč pri igranju avdioknjižnih datoteke. Ne vem, zakaj ni mogoče stopiti naprej. Je problem s spojenjem ali s samim programom?",6
+"Želim izvedet ali ste pripravili kakšno avdionovele, ki bi jih lahko poskusila. Bilo bi super, če bi mi ga lahko začeli predvajati takoj po želji. Hvala!",6
+"Žal mi je, da je tako hrupa. Lahko prosim, da bi znižali volumen?",1
+"Slišam, da je ""Everything Everywhere All at Once"" zelo dober film. Je res tako dober kot govorijo? Če ja, kje ga lahko vidim?",7
+"Dober dan! Imam željo po poslušanju glasbe, vendar bi rad/-a poskusil/-a tudi avtorske zgodbe. Ali je mogoče ponuditi možnost izbire različnih audioknjig? Prosim, če lahko začnete s prejšnjo izbiro – [Naslov knjige].",6
+"Ali je možno, da mi začnete predvajati audio knjigo? Imam malo časa in bi se rad/-a sprostil/-a s prijetnim glasom.",6
+"Lepo pozdravljeni, imam težavo s koledarom. Lahko mi pomagate in izbrisate dogovor z Janezom o jutrišnjem kosilu? Hvala vam.",2
+"Bi lahko transformiral datum iz ISO8601 formata (YYYY-MM-DD) v lokalni slovenski format? Na primer, 2023-10-26 bi bilo treba prikazati kot 26. oktober 2023.",4
+"Spoštovani/e, lahko prosim izbrisate dogodkovo opomoč o 'Valentinovo zabava'? Ni več potrebna.",2
+Ali bi lahko postavili na nižjo stopnjo? Zvok je res močan in moti. Prosim za pomoč.,1
+"Moji starši so imeli plan, da se zbudijo zelo zgodaj. Bi lahko ugotovila, ali sta jim nastavila alarm za četrtkovo jutranje delovno obdobje?",0
+"Prosim, če bi lahko posredupl/a recept za štrudlo z nadevom iz jabolk in kruha? Hvala!",3
+"Uporabi datum '1990-01-01' in ga konvertiraj v oblikovan datum z letom, mesecem in dnem. Pokaži tudi katero leto gre za.",4
+"S prijateljico iščemo film, ki bo sprožil globok pogovor. Ne potrebujemo nič ekstremno dramatičnega, ampak nekako resničen in miselno stimulativen. Karkoli vam padne na pamet?",7
+Moram malo koncentrirat pozornost in potrebujem nekaj zanimivega za poslušanje. Ali ste pripravljeni igrati avtorsko knjigo?,6
+"Lahko prosim za predvajanje avdio knjige? Sem zelo dolgčas in mislim, da bi bila odlična družba.",6
+"Spoštovani/a! Iskali sva režo za vikend. Želiva gledati kino, ampak še nismo prepričana/i kje se obrniti. Imate kakšno idejo glede na naš okus po komedijah z elementom romantike?",7
+Želimo organizirati piknik zjutraj. Ali imate informacijo o vremenu zdaj?,9
+"Želim rezervirati letalsko karto za potovanje v Rim. Potrebujem dva odrasla gosta in en otroka. Želimo priti 15. maja in se vrniti 22.maja. Prosim, pošljite mi ponudbo z različnimi cenami. Hvala!",8
+"Spoštovani/a [Ime organizatorja], bi vas prosil/prosila, da izbrišejo dogodek “Potovanje v Primorsko” iz mojega kalendarja.  Hvala vam.",2
+"Prepričan/a sem, da bi bilo super imeti možnost igranja avto-knižne datoteke. Lahko mi povežete kako do tega pride pri vaši platformi? Želim poslušat ""Sonce vzhaja“ od Alberta Кампуча.",6
+"Prosim, spremeni čas v uro:minute AM/PM. Trenutno je zapisano 14:37.",4
+"Želel/a bi prosiť, da se odstrani prihodnji četrtki ob 14:00 'Srečanje z ekipnim vodstvom' iz mene.  Hvala.",2
+"Želim formalno zahtevati izbris tega dogodka – ""Šolski sejem"". Ugotovila sem, da ga ne potrebujem več. Hvala za vaše sodelovanje.",2
+"Lahko mi pomagate z ugotavljanjem, kako bi izgledal datum 01.01.2025 v formaturi dd.mm.yyyy?",4
+"Potrebujem datumo izrecen kot dan.mesec.godina – na primer, 15.03.2024. Lahko pa ti povem tudi trenutni datum.",4
+"Potiskano: ""Prosim, ozvoči to avtobiografijo."" Bi se moglo zdelat enostavno, vendar sem res želel/a izpostaviti željo.",6
+"Potujem v Slovenijo in ne vem, kaj bi nosil. Lahko mi povežete, kako vreme običajno je avgusta v Ljubljani?",9
+"Dober dan! Imam malo časa in me zanima dober triler ali strahovanec. Lahko mi nekdo predlaga kakšen film, ki bi ga lahko varno pogledal zvečer?",7
+Kako vreme je danes? Je sonce sije ali piha veter?,9
+"Živjo [Ime predvajalnika]! Lahko prosim, da mi zadevam na igranje audio knjige? Sem zelo zainteresiran/-a za [Naslov knjige] od [Avtor].",6
+"Prosim, pretvori datum v ISO 8601 format (YYYY-MM-DD).",4
+"Zanima me, ali je mogoče nekoliko tišje? Zvočilo je preveč močno.",1
+"Spremeni čas ""14:30"" v slovenskega tipa ure -  hh:mm.",4
+Spremeni datum 01/01/2024 v evropski standardni format dd.mm.yyyy. To je potrebnou za njihovo uporabo.,4
+"Želel/a bi prosiť, da se odstrani prihodnji četrtk '16. maja ob 10:00 zraven ""Krožna srečanja"".  Hvala.",2
+Poslušam in težko se osredotočam zaradi visokega zvoka. Ali bi bilo mogoče nekoliko tiše? Hvala.,1
+"Drag/a [Ime],
+
+Potrebujem potrditev, da boš ne poslal/a moj e-mail naprej. Razumem, da imaš veliko opravkov, vendar bi rad/rada bil/bila prepričan/prepričana, da to ne bo storjeno. Hvala.",5
+"Bi lahko prosili, da ne pošljete obvestila o tej promociji preko e-pošte? Ne zanimam se zanj.",5
+Imam malo časa in bi rad skuša nekaj novega v kuhinji. Potrebuje pa potrebem recept za bogato juho iz zelenega paprica. Hvala!,3
+"Trenutno se me zanima znanstvena fikcija. Ali veste o kakšnih filmih iz tega žanra, ki so vredni ogleda v zadnjih letih? Hvala!
+
+--
+
+Rad imam animirane filme, še posebej tiste od Pixara. Kateri njihovi filmi so po vaši mnenju najboljši in bi jih priporočili?",7
+Sem zelo lačen/a. Lahko mi prosim pošljete recept za hrustlavega štrudelj z jabolki in cimeto?,3
+"Seznam me z dobrim filma! Želim si nekaj čisto novega, nekam popolnoma izmišljeno. Če imaš kakšno priporočilo za Netflix ali HBO Max, bi bilo super!",7
+"Spoštovani(e), imam čas za branje, ampak danes me zanima samo poslušanje. Ali imate na voljo kakšno dobro avtobio graf, ki se da preposneti ali poslušat spletno? Hvala!",6
+Imam enega psa in se zanimam za vlaksko potovanje med Novo Gorico in Kranjem. Ali lahko kupim posebno vozlišce za pse?  Prosim za podrobnosti in cene.,8
+Bi lahko spremenil datum iz dd/MM/yyyy v MM-dd-yyyy? Datum je 01/01/2023,4
+"Živijo! Iščete recept za losos v omaki iz limetinega sira?  Bral sem nekatere različice, ampak se mi še vedno ne ljubi ponoviti. Ali imate mnenja?",3
+"Lahko mi ga pretvoriš v uro in minuto z dodatkom ""PM""? Želel bi videti čas v tem formatu.",4
+"Sem zainteresiran za kupitev povratne leteškekarte za potovanje iz Slovenije proti New Yorku. Želal bi potovati konec septembra. Prosim, pokažite mi najboljše ponudbe.",8
+"Žal mi je, da je tako hudo. Lahko prosim, da bi jo spustili malo nižje?",1
+Pretvorite ta datum v evropski slog: 20/09/1988,4
+"Zanima me, če je mogoče preklopit na predvajanje avdio knjige. Ne morem se osredotočit na druge stvari zdaj. Prosila/prosil bom.",6
+"Dober dan, želel/-a bi sporočiti o potrebi po umiku s koncerta ""Slovenski bluesovski večer"". Prosim, izbrišite mi rezervacijo v koledarju.",2
+"Želel bi izvedeti, kako vreme prijetno presenetil vas. Kaj ima danes zrak?",9
+"Zanima me, ali je možno izbrisati delavnico ""Učna vaja"" iz mojega koledarja. Prosim sporočite, če je potrebno kakšno potrdilo.",2
+Razmišljam o eksperimentiranju na kulinarični poti. Iščete zajtrk – recept za francoske toaste z nutello bi bilo super. Kje naj jo dobim?,3
+"Lahko me prosite, ali sem imel/a nastavljen/a alarm za danes ob dveh uri popoldne?",0
+"Dober dan, iščejoča sem vozliščno mesto za avtobusnico Maribor-Ljubljana. Razmišlam o potovanju jutri popoldan. Ali veste, kdaj je naslednja povezava in kakšno je njeno vrednost?",8
+"Ali lahko prenehate s posiljevanjem e-mailov z reklamnimi akcijami? Želim samo obveščene biti, če bo prišel do kakšno posebno ponudbo, ki bi se mi resnično izjalosili.",5
+"Ali veste, kjer bom našel/našla dobro obarvanes potica recept? Rad/Rada bi jo doma pripravil/pripravila.",3
+"Prosim, želite li me obvestiti o najinih najboljših tarifikacijah za vlak Novo mesto – Maribor naslednji teden? Zelo sva rada potovat vlakiem in želimo si kupit vozlišne karte za dva.",8
+"Se opravičujem, ampak mislim, da ima vaš predvajalnik težave. Audio knjiga ne deluje. Lahko prosim ponovno začnete predvajanje iz nič?",6
+"Dober dan, iščem recept za tradicionalni štruklji z nadevom iz jagnječega mesa. Lahko mi pomagate? Prosim, če imate kakšno dobro okusno verzijo.",3
+"Spoštovani Bojan, bi rad bil prepričan/a - je zasnovano kakorkolvek delovanje na podlagi naprednega dogovora za soboto med desetimi uri? Ali pa je to le spomin?",0
+"Sem novo v Sloveniji in želim spoznati lokalne filme. Lahko mi pomagate s priporočili? Morda ima kdo kakšen predlog po žangu ali pa po tem, kaj je trenutno popularno?",7
+Seznamim se z slovensko kuhinjo. Lahko mi boste dali recept za tradicionalno kranjsko juho? Hvala!,3
+"Potrebujem recept za čajni kolač. Ali veste, kako ga dobro izvaljati v sladkem pudingu?",3
+"Seveda, prosim, nastavite avto-audio tako, da bo samodejno igral izbrano knjižnico audio knjig.",6
+Ali ste videli napoved za jutri? Bo sončno ali bo padalašica?,9
+"Želel/-a bi, da bo datum 'januarja petnajstega leta dva tisočak dvaindvajset' predstavljen v evropskem standardnem formatu (dd.mm.yyyy).",4
+"Potem ko sem popoldne delal/odelala, bi bilo super, če bi lahko končno poslušal/a nekaj zabavnega – najraje avtobio graf. Je možno, da vam povzamete kako epizodo?",6
+"Prosim, pretvori uro v formatu HH:MM:SS, če je trenutno ura 14:37:22",4
+"Spoštovani, prosim, potrdite, ali ste namerno odločili, da mi ne boste več posredovali obiskovnega programa na e-naslov.  Hvala za razumevanje.",5
+"Se opravičujem, malo sem pozabna/obenem na filme. Ali veste kje lahko najdem dobre nasvete glede na moj okus? Predvidevam, da rad/rada marište komedije ali trilerje.",7
+"Je zakaj nastavljen alarm na petek zjutraj? Če ja, kdaj natizen?",0
+"Ali, zakaj ne pride? Imam pomembno vprašanje – je nastavljena kakršna koli popluhom za jutri zvečer ob 8h?",0
+"Hej ekipa, potrebuješ časovni alarm? Ali bo kdo jutri imel alarm nastavljen?",0
+"Razmišljam o potovanju in potrebujem pomoč pri pretvorbi časa. Trenutni čas je 09:00 GMT, kako ga lahko predstavim v lokalnem času Slovenije? Bi rad/a imel/la natančen odgovor.",4
+"Prosim, povejte mi, če ima katera od naprav matičastega opomnika nastavljeni alarm danes zvečer?",0
+"Ali imate kakšno funkcionalnost, ki bi mi omogla samodejno predvajanje avdio knjige? Razmišljam o tem, da poskusim z ""Kritiko pojma"" Adolfa Hitlera (sem pozoren/a na vsebino!).",6
+"Zanima me, ali je mogoče izbrisat datum “Oznana prezentacija” iz mojih dogodkov. Ne potrebujem ga več.",2
+"Spoštovani/a, imam malo dolgega potovanja in me zanima, ali je mogoče preposneti avdio različ z 'Sodobnost' v mojo aplikacijo za posnemanje?",6
+"Potem ko sem poslušal/poslistala vremensko prognozo, želiem še enkrat preveriti, ali se stvari niso spremenile. Kako je danes vreme?",9
+"Želim rezervirati letalski karto za potovanje v Rim iz Ljubljane. Potrebujem enega sedeža in bi rad imel možnost izbire mesta na krovu. Prosim, povejte mi cene za različne termine februarja.",8
+"Mati, preveriš, če sem ti nastavila kakšno zgodnje popoldnevo obveščanje?",0
+"Povejta mi, če ste postavila/o kakšen budilnik na jutro. Potrebujem vedet', kdaj se zbudim.",0
+"Ali bi lahko prosil/prosila za predvajanje neke avdio knjige? Imam na voljo veliko različnih možnosti, če veš katero si želiš.",6
+"Slišam o filmu [Ime filma]. Je res dober? Zanima me, če ga sploh še prikazujejo in kako ga dobim (kjer lahko pospremujem?). Hvala za vašo pomoč!",7
+"Prosim, povejte mi, kaj prinese jutri vreme. Potrebujem napoved za potovanje.",9
+"Sem zelo ljubitelj znanstvene fikcije. Če veste o kakšnem odličnem SF filmu iz zadnjih let, ki ga še nismo videli, vas prosim, povejte mi. Hvala!",7
+"Dober dan, opazujem, da je trenutno preveč hrupa. Ali je mogoče zmanjšať raven zvoka?",1
+"Razmišljam o filmu za vikend. Če imate radi horrorje, potem pa bom samodejno vprašal. Sicer pa so tudi drugi žanri dobrodošli – vse razen animacije z otroško produkcijo.",7
+Je v sistemu nastavljeno nobeno alarmaško opozorilo za danes ob določenem času?,0
+"Žal mi je, ampak ta glas je premočno visok. Ali bi ga mogli malo spuščati? Hvala za pomoč.",1
+Potrebujem recept za preprost pirošek s pusto meso. Je kakšen predlog?,3
+"Ali ste imeli aktiviran alarm za naslednji tvekrat, ko se zbudite?",0
+"Zanima me, ali veste o kakšnih odličnih dramah zadnje časa? Rad/a bi videl/a kvalitetno zgodbo, ki me bo sprostila.",7
+Sem malo pozabil/-a... Ali ste kaj nastavili alarm za konec tedna?,0
+"Počitam malo o filmih in si želim vedet vaše mnenja. Ali ste videli nedavno karkoli, kar bi mi zelo prijazno prepričali, da ga tudi jaz moram pogledat?",7
+Moram spremeniti svoj koledar. Ali je mogoče izbrisati obvestilo o srečanju z Uporabniško skupino jutri?,2
+"Živijo! Potujem v Slovenijo naslednji teden. Lahko mi rečete, kaj lahko pričakujemo poleti glede vremena na Primorju?",9
+Potrebujem pomoč pri pretvorbi časa iz ene kode v drugo. Lahko mi pomagaš z tem?,4
+Se je kdo nastavil kakšno zgodnje popoldne obvestilo?,0
+"Prosim, spremeni uro na ur:HH:MM.",4
+"Iskal sem po spletu, vendar nisem našel/a dobrega recepta za potico z bučkami. Lahko mi ga skušaš pripraviti ti? Hvala!",3
+"Dober dan, imam potrebo po izbiranju dogodka “Letna konferenca podjetja X”. Z veseljem se zahvaljujem za vaš trud.",2
+"Spoštovani, potrebujem recept za preprostega lososa s pečično zelenjavo. Bral sem o tem na vašem blogu in me zanima, kako se to dela.",3
+"Želim preverit ali ste že poslali e-pošto s podrobnostmi projekta [Naziv projekta]? Če nisi, prosim, posreduj jo hitro.",5
+"Žal mi je, da je tako hrupno. Lahko prosim, da bi znižali volumen?",1
+"Ali veste kje najdam recept za posrečen burek? Čeprav nisem strokovnjak, rad/a se učim kuhati in želim poskusit narediti burek sam/sama.",3
+"Prosim, lahko izbrišete potrditev moje rezervacije za koncert skupine Zveza na nedeljo? Najlepša hvala.",2
+"Ali bi lahko prosil, da mi preberejo ta avdionovljavo? Bi bilo super, če bi jo začeli ob 18:00 uri. Hvala!",6
+"Zanima me, ali je mogoče izbrisat’ dogodek 'Urobitva novega spletnega mesta' - datum je 27. oktober. Hvaležni bom za vaš odgovor.",2
+"Razumem, da imate visoko glasnost, ampak res me boli pri ušesih. Prosim, zmanjšajte jo, če je možno.",1
+"Potujoča sva z prijatelji in iščemo dober film za večer. Imate kakšno priporočno možnost, ki bo primerna za skupno ogledovanje? Ne potrebujemo nič preveč dolgotrajnega.",7
+Bi lahko spremenil datum na naslednji način? 2023-10-27 -> DD/MM/YYYY,4
+"Slišal sem govorico o možni poplavi, točno kje in kdaj bo najhujše vreme?",9
+Lahko bi mi pomogel pri pretvorbi datuma v ISO8601 format (YYYY-MM-DD)?,4
+"Razumem, da imate visoko glasnost, ampak prosim, bi jo lahko počutili manj močno? Hvala za razumevanje.",1
+"Spoštovani/a, opazil/-sem, da je na delu relativno veliko šumov. Ali bi bilo možno, da bi zmanjšali volumen?  Hvala.",1
+Potrebujem predlog za dober film na večer. Želim nekaj zabavnega in ne preveč dolgega. Kaj priporočate?,7
+"Bi rad/r rada, da mi takoj izberete in izbrišejo vse nastavitve vezane k Dogodku ‘Šolski praznik’. Hvala za vaše hitro ukrepanje.",2
+Sem zelo zainteresiran/a za nakup povratnega avtocestnika za Zagreb. Katero možnost imate za online plačila in kako dolgo je običajno vreme na avtocesti v tem času leta?,8
+Imam vprašanje glede alarma – ali si nekdo napredno nastavil alarm za konec tedna?,0
+"Ali, ali? Je zakaj nastavim budilko za jutri ob devet zjutraj? Ali je že nastavljena?",0
+Ali imate na voljo prosto mesto na avtobusnem potovanju proti Zagrebu naslednji petek? Želel bi se pridružiti in potrebujem več informacij o ceni ter prevozninih časih.,8
+Iskam dober recept za domači čajni kolač. Ali imate kakšen predlog? Bi rad/a vedel/a kako ga pravilno narediti.,3
+"Zanima me, ali je v bližnjih krajih napovedano deževno vreme. Hvala za informacijo!",9
+Potrebujem recept za kuhano kranjčevo juho. Kje naj poiščem dobro navodilo?,3
+"Želel/-a bi prosiť, da se izbere moj nastavljeni sestanek s Tono v četrttek zvečer. Obvestite me, če je bilo uspešno.",2
+"Z veseljem bom prišel/prijela do tvojega pisarniškega naslova, da ti priskubam potrebni papirji in jih potem pošljem kot e-pošto. Ali je to možnost, ki te zanima?",5
+"Se opravičujem, ampak me zanima recept za domače palačinke - bi lahko imel osnoven recept z navadnimi sestavinami?",3
+"Prosim, če imaš kakšen preprost recept za losos z zelenjavo? Ne maram pretiravanja s pripravo.",3
+"Potrebujem vašo pomoč pri zniževanju glasnosti. Zelo težko se osredotoči, ko je tako vsesplošno. Prosim, pomislite o tem.",1
+"Živjo! Ali lahko veste, kaj nas čaka zjutraj - bo sonce ali bo šla sipalnica?",9
+"Želim si ogledati film, vendar ne vem katerega. Lahko mi prosim svetujete kakšen dober? Najraje gledam komedije ali akcijske filme, ampak sem odprt za predlogi.",7
+Danes imam dva konflikta v koledarju. Bi mi lahko prosto izbrisali dogodek 'Letna konferenca'? Vnaprej hvala!,2
+"Prosim vas, lahko mi pošljete e-pošto z informacijami o vaših novih izdelkih? Hvala za pomoč.",5
+Potrebujem prositi o nižjem volumunu na vašem sistemu/uredi. Bi me mogli pomagati s tem?,1
+"Prosim, želite mi pošlati ponudbo za paketno potovanje v Grčijo za družino (dva odrasla, dva otroka) s terminskim začetkom med 15. in 20. julijem. Želimo vsebuje počepavanje in prevoz.",8
+"Ureče, prosim ti, ne pošljite mi potrditve o naročenih izdelkih. Zavedam se, da je to standardna procedura, vendar me zanima samo končna izjava o dostavi.",5
+Se je nastavila kakšna alarna danes zvečer?,0
+"Hoi, iščem odlično recepto za golaž. Če imate kakšen dober nasvet ali podrobni koraki bi bilo super!",3
+"Potrebujem recept za čokoladnik v beli omaki. Bi bilo super, če bi bil recept tudi s fotografijami korak za korakom.",3
+"Želim spremeniti ura 14:30 v tekstovni obliki, ki bo razumljiva za računalnik -  recimo ""štirnajst ur in trideset minut"".",4
+"Živjo, imam vprašanje: Ali ima kdo nastavitev alarma za danes ob deset zjutraj?",0
+"Dober dan, me zanima kupiti vlakovni билет do Mariborja. Želal bi prispeti tam ob četrtem avgusta s prvim možnim vlakom. Prosilam o ceni in razpisa vožnje.",8
+"Želim rezervirati letalski karton za potovanje v Rim naslednji mesec. Prosim, mi povejte, kakšne so razpoložljive možnosti in cene?",8
+Ali ste videli napoved za jutri? Je kaj slabo vremenske prakse načrtovana?,9
+"Prosim, konfigurirajte svoj sistem tako, da bo omogočil samodejno začetek reprodukcije izbrane avdio knjige po aktivaciji govora. Sem želel/-a poslušat 'Zgodba o upanju' . Hvala za razumevanje!",6
+"Prosim, če imate recept za preprost juho iz pórta? Rad bi se naučil skuhati nekaj novega.",3
+"Želim vemati, ali ima kdo nastavljeni budilnik za konec tedna. Lahko mi to prosim sporočite?",0
+"Je zakaj poslal/a sporočilo o alarmu? Ne vem, če sem ga/jo zamudil/am.",0
+"Želim rezervirati letalski karton za dva odrasla in en otroka v juliju. Potrebujem informacije o razpoložljivosti in cenah iz Ljubljane do Rima. Prosim, pošljite mi tudi ponudbo z različnimi časimi hoje.",8
+"Posnetek je preglasen, ne morem dobro razumeti govora. Prosim, spremenite nastavitve zvoka.",1
+"Se opravičujem, ampak potrebujem pomoč s kuhanjem. Imate recept za piškice, ki so vedno uspešne in ne zahtevajo posebnosti?",3
+"Kako vreme je danes? Želim vedeti, če se bom lahko šel na sprehod.",9
+"Prosim, pretvori čas na francosko obliko: 18:30",4
+"Čudno je, ker nisem zjutra zbuden/a. Ali si kdo nastavil alarm za ta dan? Prosila/prosil bi vas, da mi rešete zagon.",0

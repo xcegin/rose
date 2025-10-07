@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Erstelle bitte eine E-Mail für Herrn Müller, in der ich mich für das Meeting gestern bedanke und um einen Termin für nächste Woche bitte.",email_sendemail,True
+"Bitte sende eine Antwort-E-Mail an Herrn Müller, in der ich mich für seine letzte Nachricht bedanke und bestätigen, dass ich sie erhalten habe.",email_sendemail,True
+"Kannst du mir helfen, eine E-Mail zu formulieren, die ich an alle Teammitglieder senden kann, um sie über den nächsten Projekttermin zu informieren?  Der Text sollte so lauten: ""Hallo zusammen, unser nächster Termin zum Projekt X ist am [Datum] um [Uhrzeit]. Bitte seid pünktlich.""",email_sendemail,True
+"Erstelle bitte eine Email für Peter, in der ich mich nach seinem Urlaub erkundige und um einen Rückruf bitte.",email_sendemail,True
+"Kannst du eine E-Mail an meine Mutter verschicken und ihr mitteilen, dass ich morgen Abend bei ihr bin? Füge bitte auch einen liebe Grüß hinzu.",email_sendemail,True
+"Erstelle bitte eine E-Mail für Frau Müller, in der ich mich für das Meeting gestern bedanke und um einen Termin zur Besprechung der Ergebnisse bitte.",email_sendemail,True
+"Erstelle bitte eine E-Mail für Herrn Müller im Vertriebsbereich, in der ich mich nach seinem aktuellen Standbericht erkundige.",email_sendemail,True
+"Kannst du eine Antwort auf die E-Mail von meinem Kunden verfassen? Ich soll bestätigen, dass ich seine Anfrage erhalten habe und schnellstmöglich darauf eingehe. Betreff: Bestellung #12345.",email_sendemail,True
+"Erstelle einen Entwurf für eine E-Mail an Herrn Schmidt, in der ich mich nach seinem Urlaub erkundige und ihm alles Gute wünsche.",email_sendemail,True
+"Sende eine E-Mail an Frau Schmidt, in der ich ihr danke, weil sie mir bei meinem Problem geholfen hat. Bitte erwähne dabei den Namen des Produkts.",email_sendemail,True
+"Bitte sende eine Email an Frau Müller, um sie über die Terminänderung zu informieren. Betreff: Terminerledigung verschoben.",email_sendemail,True
+"Schicke einer kurzen E-Mail an meine Mutter, dass ich sie liebe und bald vorbeischauen werde.",email_sendemail,True
+"Schicke einer E-Mail an meinen Freund Lukas, erzähle ihm von meinem Urlaub in Italien und frage, wann er Zeit hat, sich zu treffen.",email_sendemail,True
+Schicke eine E-Mail an Peter mit dem Anhang dieser PDF-Datei und erwähne darin unsere Vereinbarung vom letzten Dienstag.,email_sendemail,True
+"Schicke mir eine E-Mail an Frau Schmidt und teile ihr mit, dass wir das Meeting nächste Woche verschoben haben. Bitte erwähne die neue Terminangabe.",email_sendemail,True
+"Erstelle einen Entwurf für eine E-Mail an Herrn Schmidt, in der ich ihm mitteile, dass ich leider verhindert bin und die Präsentation verschieben muss. Bitte füge eine alternative Terminoption hinzu.",email_sendemail,True
+"Erstelle bitte eine Email für Herrn Müller im Marketingteam, in der ich mich nach seinem Urlaubsbericht erkundige.",email_sendemail,True
+"Bitte verfasse eine Antwort-E-Mail an Max, in der ich ihm danke, weil er mir bei der Softwareinstallation geholfen hat.",email_sendemail,True
+"Schicke eine E-Mail an alle Teammitglieder, um sie über die Änderung des Projekttermins zu informieren.",email_sendemail,True
+"Kannst du mir helfen, einen Entwurf für ein Dankesschreiben per E-Mail an Herrn Schmidt zu erstellen?",email_sendemail,True
+"Kannst du eine Antwort auf die E-Mail von Frau Schmidt verfassen, in der du dich für ihre Anfrage entschuldigt und ihr mitteilst, dass du deine Antwort schnellstmöglich zukommen lassen wirst?",email_sendemail,True
+"Sende eine E-Mail an alle Mitarbeiter, um sie an die bevorstehende Firmenfeier zu erinnern und die Details zum Ablauf anzugeben.",email_sendemail,True
+"Sende mir eine E-Mail an meine Eltern und erzähle ihnen, dass ich gut gehe und nächste Woche wieder zu Besuch komme.",email_sendemail,True
+Bitte sende eine E-Mail an Herrn Müller und bedanke dich bei ihm für seine Hilfe beim Umzug. Formuliere sie höflich und professionell.,email_sendemail,True
+"Entwirf eine freundliche E-Mail an Herrn Müller, in der ich ihm mitteile, dass ich seinen Bericht erhalten habe und ihn nächste Woche prüfe.",email_sendemail,True
+"Kannst du eine Email an meine Eltern verschicken und ihnen mitteilen, dass alles gut läuft und wir nächste Woche wiederkommen?",email_sendemail,True
+"Schicke eine E-Mail an Herrn Müller im Vertriebsabteilung, in der ich nach einem Angebot für unseren neuen Softwareprozess frage. Betreff: Anfrage Softwarelösung.",email_sendemail,True
+"Erstelle eine E-Mail für mein Team, um sie über das Meeting morgen zu informieren – Thema ist Marketingstrategie.",email_sendemail,True
+"Bitte sende eine E-Mail an Frau Schmidt, um sie zu informieren, dass ich aufgrund eines Arzttermins bis Freitag nicht im Büro sein kann.",email_sendemail,True
+"Kannst du bitte eine Antwort-E-Mail an Lisa senden und ihr mitteilen, dass wir ihre Anfrage bearbeitet haben? Füge dabei eine voraussichtliche Bearbeitungszeit hinzu.",email_sendemail,True
+"Schicke einer kurzen E-Mail an mein Team, dass wir morgen früh um 9 Uhr ein kurzes Update-Meeting abhalten werden.",email_sendemail,True
+"Sende als erstes Entwurf eine E-Mail an mein Konto bei Google, damit ich meine alten Nachrichten wiederherstellen kann.",email_sendemail,True
+"Bitte sende eine E-Mail an Frau Schmidt, die sich gestern bei uns erkundigt hat, ob noch Plätze frei sind für die Weiterbildung.  Antworten Sie freundlich und geben Sie ihr Bescheid.",email_sendemail,True
+"Kannst du mir helfen, eine Antwort auf die E-Mail von meinem Kunden zu formulieren? Die E-Mail enthält ein Anliegen bezüglich der Lieferzeit.",email_sendemail,True
+Sende eine E-Mail an alle Projektbeteiligten mit den aktuellen Fortschrittszahlen.,email_sendemail,True
+Schicke einer E-Mail an alle Teammitglieder die Agenda für unsere bevorstehende Konferenz. Bitte füge auch einen Link zur Online-Plattform hinzu.,email_sendemail,True
+"Schicke eine freundliche E-Mail an meinen Freund Peter, um mich nach seinem Wohlergehen zu erkundigen und ihm zum Geburtstag zu gratulieren.",email_sendemail,True
+"Kannst du eine E-Mail an alle Teammitglieder senden, in der wir uns über den bevorstehenden Termin informieren und mögliche Fragen klären?",email_sendemail,True
+"Bitte sende eine E-Mail an Frau Müller im Marketingteam, um einen Termin für ein Gespräch zu vereinbaren.",email_sendemail,True
+"Erstelle eine E-Mail für mein Team, in der wir unsere nächsten Schritte besprechen.",email_sendemail,True
+Schreib eine E-Mail an mein Geburtsdatum und wünsche mir alles Gute zum Geburtstag!,email_sendemail,True
+"Schicke einer Freundin eine Email, dass ich ihr bald lade. Bitte erwähne dabei das Café ""Zum Goldenen Anker"".",email_sendemail,True
+"Sende eine E-Mail an alle Mitarbeiter, um sie daran zu erinnern, die Projektberichte bis Ende dieser Woche einzureichen.",email_sendemail,True
+"Entwirf eine E-Mail an meinen Kunden Herr Klein, in der ich ihm den aktuellen Fortschritt seines Auftrags erläutere und eine voraussichtliche Lieferzeit nenne.",email_sendemail,True
+"Schicke einer Email an Thomas, dass ich morgen leider nicht im Büro sein werde. Danke für dein Verständnis.",email_sendemail,True
+"Erstelle eine Email an Herrn Schmidt, in der ich mich nach seinem Urlaub erkundige und um einen kurzen Bericht zu bitten.",email_sendemail,True
+Sende eine E-Mail an meine Mutter und erzähle ihr von meinem erfolgreichen Tag im Job.,email_sendemail,True
+"Kannst du eine Entwurfsmail erstellen, die ich an alle Teammitglieder senden kann, um sie über die bevorstehende Firmenfeier zu informieren? Füge Datum, Uhrzeit und Ort hinzu.",email_sendemail,True
+Erstelle für mich eine E-Mail an den Kundenservice und beschwere dich über ein defektes Produkt.,email_sendemail,True
+"Erstelle bitte eine Email für Herrn Müller, in der ich mich nach seinem Urlaub erkundige und um einen Termin zur Besprechung bittfeuer.",email_sendemail,True
+"Schicke einer E-Mail an alle Teammitglieder, dass wir morgen früh ein kurzes Update über das Marketingkonzept geben werden.",email_sendemail,True
+"Bitte schreibe eine kurze Antwort-E-Mail an Herrn Schmidt, in der ich bestätige, dass ich seinen Vorschlag erhalten habe und darüber nachdenke.",email_sendemail,True
+Antworte auf die E-Mail von Markus und bestätige den Termin nächste Woche für unser Meeting.,email_sendemail,True
+Kannst du bitte eine E-Mail an Frau Müller senden und sie über die bevorstehende Veranstaltung informieren? Füge alle wichtigen Details hinzu.,email_sendemail,True
+"Erstelle einen Entwurf für eine E-Mail an Peter, in der ich mich nach seinem aktuellen Projektstatus erkundige. Betreff: Update zum Projekt Alpha.",email_sendemail,True
+"Kannst du eine E-Mail an Frau Schmidt senden, um sie über die Änderung des Liefertermins zu informieren? Füge die neue Deadline hinzu.",email_sendemail,True
+"Erstelle bitte eine E-Mail an mein Team, um sie über den Termin für unsere nächste Präsentation zu informieren – wir müssen alle vorbereitet sein.",email_sendemail,True
+"Bitte sende eine Email an Frau Müller, die mich nach meinem Urlaubsbericht fragt. Ich möchte ihr kurz antworten und sagen, dass ich alles erledigt habe.",email_sendemail,True
+"Entwirf eine E-Mail an mein Beratungsunternehmen, in der ich ein Angebot für eine umfassende Marketingstrategie vorlege.",email_sendemail,True
+"Kannst du eine Antwort-E-Mail an Frau Schmidt verfassen, die sich nach meinem Befinden erkundigt? Ich bin im Urlaub und kann gerade nicht antowrten.",email_sendemail,True
+Bitte sende eine E-Mail an das Kundensupport-Team und reklamiere den defekten Drucker.,email_sendemail,True
+Entwirf eine E-Mail an mein Konto bei Google und aktiviere Zwei-Faktor-Authentifizierung.,email_sendemail,True
+"Erstelle eine E-Mail an Frau Müller, die ihr mitteilt, dass ich morgen leider krank bin und die Vertretung übernehmen muss.",email_sendemail,True
+"Schicke einer kurzen E-Mail an alle Teammitglieder, dass wir morgen früh ein wichtiges Meeting haben werden.",email_sendemail,True
+"Kannst du mir helfen, eine Antwort auf die E-Mail von meinem Kunden zu formulieren? Ich brauche Unterstützung bei der Formulierung eines freundlichen Angebots.",email_sendemail,True
+"Bitte sende eine E-Mail an mein Team, um den Termin für unser nächstes Brainstorming festzulegen. Schlage drei verschiedene Termine vor.",email_sendemail,True
+"Bitte schreibe eine Antwort auf die E-Mail meines Professors Dr. Schmidt, in der ich seine Frage zum Seminaraufsatz beantworte.",email_sendemail,True
+"Erstelle bitte eine E-Mail für Herrn Müller, in der ich mich nach seinem Befinden erkundige und ihm gratuliere zu seiner kürzlichen Verlobung.",email_sendemail,True
+"Bitte schreibe eine Antwort-E-Mail an Frau Schmidt, in der ich bestätigen soll, dass ich ihre Anfrage erhalten habe und sie schnellstmöglich zurückrufen werde.",email_sendemail,True
+"Hilf mir, einen Entwurf für eine Beschwerde-E-Mail an den Kundenservice zu erstellen - ich bin nicht zufrieden mit dem Produkt.",email_sendemail,True
+Sende eine E-Mail an mein Konto bei der Bank und beantworte die Frage nach meinem Kontostand.,email_sendemail,True
+"Bitte sende einen Entwurf einer E-Mail an mein Team, um sie über das Meeting morgen früh zu informieren – Pünktlich um 10 Uhr. Betreff: Wichtiges Teammeeting.",email_sendemail,True
+"Schicke einer Email an mein Team, um sie zu informieren, dass wir morgen früh früher ins Büro kommen müssen.",email_sendemail,True
+"Schicke eine kurze Nachricht per E-Mail an Frau Schmidt und teile ihr mit, dass ich ihre Präsentation nächste Woche freie Zeit habe, um Fragen zu beantworten.",email_sendemail,True
+"Sende als Bitte eine E-Mail an mein Konto, um die Zugangsdaten zurückzufordern.",email_sendemail,True
+"Schicke eine Email an mein Team, um sie über die Änderung des Projekttermins zu informieren. Bitte erwähne auch die neue Deadline.",email_sendemail,True
+"Bitte schreibe eine kurze E-Mail an mein Konto bei Gmail, um mein Passwort zurückzusetzen.",email_sendemail,True
+"Hilf mir dabei, einen Entwurf für eine E-Mail an meinen Freund zu erstellen, in der ich ihm zum Geburtstag gratuliere und ihm mitteile, dass ich ihn bald besuchen werde.",email_sendemail,True
+"Bitte sende eine Email an Frau Müller im Marketingteam und informiere sie über den Fortschritt unseres Projektes ""Alpha"".",email_sendemail,True
+"Entwirf eine E-Mail an mein Team, um sie zur bevorstehenden Projektpräsentation einzuberufen und wichtige Details anzugeben.",email_sendemail,True
+Sende eine E-Mail an meine Mutter und erzähle ihr von meinem Urlaub. Füge ein Foto vom Strand hinzu.,email_sendemail,True
+"Kannst du eine Antwort auf die E-Mail von Herrn Schmidt verfassen? Er hat sich erkundigt, ob wir nächste Woche ein neues Angebot präsentieren werden.",email_sendemail,True
+"Bitte sende eine E-Mail an Frau Müller, um sie über das Meeting morgen zu informieren.",email_sendemail,True
+"Schicke einer kurzen Mail an Lisa, dass ich ihr morgen um 10 Uhr helfe. Betreff: Hilfe morgen.",email_sendemail,True
+Bitte sende eine E-Mail an Frau Müller im Marketingteam und informiere sie über den Termin für unser Meeting nächste Woche.,email_sendemail,True
+"Schicke mir bitte eine E-Mail, wenn du dich für die Konferenz im nächsten Monat meldest.  Erinner mich daran, die Anmeldung abzuschließen.",email_sendemail,True
+"Kannst du mir helfen, eine formelle E-Mail an unseren Kunden zu verfassen, um unsere Dienstleistungen vorzustellen?",email_sendemail,True
+"Antworte auf die E-Mail meines Kollegen Peter und bestätige, dass ich seine Anfrage bearbeitet habe und morgen zurückrufe.",email_sendemail,True
+"Erstelle bitte eine E-Mail für Herrn Müller, in der ich mich für das Meeting gestern bedanke und um einen Termin zur Besprechung der nächsten Schritte bitte.",email_sendemail,True
+"Kannst du mir helfen, eine E-Mail zu formulieren, die ich an alle Teammitglieder senden soll, um über das bevorstehende Meeting zu informieren?",email_sendemail,True
+"Erstelle bitte eine Email für Paul, in der ich mich nach seinem Urlaub erkundige und um einen Rückruf bitte.",email_sendemail,True
+"Kannst du mir helfen, eine Antwort auf die E-Mail von Herrn Schmidt zu formulieren? Ich muss ihn über meine Zustimmung informieren.",email_sendemail,True
+"Bitte sende eine E-Mail an alle Teammitglieder, in der wir uns auf unsere Ziele für nächste Woche beziehen und die wichtigsten Aufgaben auflisten.",email_sendemail,True
+"Schicke eine Email an das Team, um sie über den Termin nächste Woche zu informieren und alle wichtigen Details anzugeben.",email_sendemail,True
+"Kannst du bitte eine Antwort-E-Mail an Herrn Schmidt verfassen, in der du dich für seine Anfrage entschuldigt und versicherst, dass du so schnell wie möglich reagierst?",email_sendemail,True
+"Erstelle eine E-Mail an alle Mitarbeiter, die über das neue Urlaubsregelung informiert werden sollen.",email_sendemail,True
+"Schicke einer kurzen Email an Lisa, dass ich ihre Präsentation morgen freigeben werde.",email_sendemail,True
+"Bitte formuliere eine Antwort-E-Mail an Herrn Müller, in der ich seine Anfrage bestätigen und weitere Informationen zusichern will. Betreff: Re: Angebotsanfrage.",email_sendemail,True
+"Sende als Antwort auf die E-Mail von Peter eine kurze Bestätigung, dass ich seine Nachricht erhalten habe und darauf eingehe.",email_sendemail,True
+"Kannst du bitte eine Antwort-E-Mail an Lisa senden, die sie gestern geschickt hat? Sie fragt nach einem Link zum Projektbericht.",email_sendemail,True

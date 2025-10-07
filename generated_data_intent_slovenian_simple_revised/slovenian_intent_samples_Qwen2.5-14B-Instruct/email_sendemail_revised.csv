@@ -1,0 +1,232 @@
+text,label,passed_revision
+"Poskušame reorganizirati naš operacijski sistem za hitrejši dostop do dokumentev, kar prisilitva/dobiva potrebni merilski instrumenti k opravi neodvisno od lokacija. Zato menim, da bo pregled ali nadgradnja strani na spletišču vedno bolj primerna alternativa kot poslanje sporocil e-posto. Kako si ga predstavljate?",email_sendemail,False
+"Dobro dobrodošlico! Lahko bi prosil/a, naj me storitev opravičuje tudi e-poštami za vsako novo aktualizacija statusa predmeta, ki ga sledim?",email_sendemail,True
+"Ne bi morale poslati tisto sporočilo skupini zaradi pouka danes. Prosimo, da ga odložite na jutri!",email_sendemail,True
+"Dragi [Ime Prezime],
+poenostavitev moje delovne situacije mi omogoča, da trenutno nisem pripravljen prebrati novih dokumentev ali podobnih besedil. Za zdaj bi lahko izognili pošiljanju dodatnega e-pisma na mój elektronski naslov? Hvala ti za razumevanje.
+S pozdravom,",email_sendemail,True
+"Vedno ste tak dobro organizirani, ampak zdaj me molim, naj bo ta naslov potrdjen preden jo pošljete k drugima. Hvala ti!",email_sendemail,True
+"Spoštovana Komanda,
+čeprav veste kako pozitiven sem bil/bila do zdaj glede naših izidev, bi vas prosil/la, da mi ne pošlite nov matični e-poslanec o tej zmago. Vaša obstojajoča komunikacijska strategija je učinka in verjetno bi ta nova stopnja premagale primerno prag. 
+Veseli Pozdravi,",email_sendemail,True
+"Urednistvo Komisije,  
+Prosimo, poslati meni pismen dokaz o tem dogodku. Imajo nasprotnici pripravljen dokument podloge za potek predstavnitve današnjeg popoldnega sestanka? Kako lahko obravnavamo ta situacijo brez konkretenh okvirnih informacij? Mogoče bi ste lahko postal še eno stopnjo višje, ker smo združeni zgolj za zagotavljanje velike preglednosti med vsakimi koraki procesa.",email_sendemail,True
+"Upam, da ste dobri in veseli!
+Niste več aktivno zapleteni v naš program zajecih. Prosimo, končajte nam slala vsakoletne porocilo o statusu najave zajca. 
+Hvala!",email_sendemail,True
+"Drag[ig]/a kolegu,
+Obvestila bi Vas rada/rad o dejstvu, da smo se soočali z novimi zahtevalci - veliko manj informativnih mejljev je treba pošiljati zaradi kontrolovanosti naših digitalnih kanalom. To je možno doseceti z osnovnim ureditvijo vaših seznamov elektronskih adrij za e-novece in kratkih obvestil.
+Prav tako bi imela/hela radi vašo opini/o o tem, kakšna bi morale biti naše zadnjica rešitve pri e-kommunikaciji?",email_sendemail,True
+"Po spoštovanju,
+sem prepričan/a, da si cenimo vašo pogosto uporabo elektronske postaje za odpiranje kanalom komuniciranja med nami. Zato bi vas malo molil/zmalu jela, da bi nam pošli/mo še en e-mail. Prednostima bodo bile povzetek dejstev in pridržkanje vrstice opominov, kar bo zagotovo prispevalo do manjse bele knize.
+S spoštovanjem,",email_sendemail,True
+"Šola XYZ - Oddelek administrativnih uradov,
+Pozdravljeni,
+
+Prosim Vase sprejemanje zgolj elektronske forme komunikacij ter prosoim, da nam štopite izvorni papirski primerci vaših žetonov za dostop do trgovine knjig. Ta merila so uvedena zaradi okoljski varnosti.",email_sendemail,True
+"Draga/adminka Komisija,
+
+zahteval/bela ste dodano informacijo o projektu rekonstrukcije mestne infrastruktura. Trenutno si predstavljamo, da je lažje postopiti s plašenimi napotkih, kot so fizična okuzba, negabono omogočati preveč e-pistolk. 
+
+Tako hiter kot morda može biti,
+[Maja Horvat]",email_sendemail,True
+"Zdravo Komanda,  
+Priporočilo so mi dali, naj jih prepričam, ki bi morali osvežiti svoji seznam kontaktov za redni obvezni rokovi. Prvi korak bi moral biti opravičitvena e-pisema starim kontektom, ki smo jim več kot pol let pisali.",email_sendemail,True
+"Vito,
+prosim te naj me obvestiš, ko končate s svojimi analizami glede novega projekta. Vendar pa, molimo tvoje upravitve, da ne bi morale biti vsaki pojavnosti okoli tega tema poslane dodatni e-pošte dokler ni bistva potrebno.
+Hvala!",email_sendemail,True
+"Dra[g]a/m Draga redatelju projekta,
+Razumemo vaš cilj zagotavljanja uspešnejšega vzporednega implementiranja vrstic kode, toda trenutni razvojni program nam omogoča le malo prostora za takšna zapisa. Predlagala/bol bi morili povratne informacije o tej fazi skupinama, namesto da jih oddalamo v dolgo e-poseto. Možnost besedilnega dogovora ali videozapise stori sama svojo resnico!",email_sendemail,True
+Zdaj sem dostatek dobeljen s tem projektom ter imam vsaka pomembna informacija. Poslani mailji so zdaj preostale same formalnosti.,email_sendemail,True
+"Draugi iz Oddelka IT,
+Zdi se mi, da je bil zadnji e-mail o osnovah SEO prepotožen/a. Morda bi nam bilo bolje, če bo takojsto nadaljnja komunikacija skupaj z mejnom grupo oddela.",email_sendemail,True
+"Nismo sprejeti novega odziva organizacije in prosimo, naj nam ga pošljete čim hitreje, ker smo že dolgo čakali na ta dokument.",email_sendemail,True
+"Trenutno ne želim prebirati dodatne e-pošte. Če so vaše informacije bistvo, javite me telefonoma namesto elektronske pošte.",email_sendemail,False
+"Če je mogoče, prosim ne odpravite tega sporočila prek email-a. Potrebujem še nekatere podrobnosti preden ga odpovrem.",email_sendemail,True
+"Zdravo,
+Morda si že pridobil mnenja svojih kolegov glede ideje promocijske akcije, ki ji bom organiziral jutri. Predlagaš nam revidirat planiran datum pošiljanja poročila, saj so ti ustvarjalna skupina edini, ki ima neposredni urok od te dejanosti; njuna pozivnost bo odločevalna. Lahko se setim, da moramo biti dostopnejši do teh primerov za nadaljnji uspeh.",email_sendemail,True
+"Po privzetku gradiva, ki ga morate prebrati za zadignjen izpit, bi vas bil/molila prosil, da mi ta datoteko pošljete tako per mail kako edinstvene. Prosimo, zagrijemo trenutek in vzami ustrezen ukrep.",email_sendemail,True
+"Vesel Dan,
+pošlite mi malo več podatkov skupaj z datoteko, ki sem ga napisal pred dvema tednoma, kjer ste spominjali na delavnico? Hvala!",email_sendemail,True
+"Številna e-pošta o današnjich dogodek smo že branili in obravnavali med kolektivnim posvetovanjem danes popoldnev. Ker imamo dosegljive vse pomembne informacije, bi vas prosil, da nam ne pošlate dodatnih opomb preko e-pošte.
+Nadaljnji pozivi se pridružijo.",email_sendemail,False
+"Uredništvo,
+
+po letu delovanja glede novih politik izobraževanja sem prepričan/a, da smo že dostali vsakdo s ključnimi informacijami. Prosim vas, da me oprepo nadaljnjo širitev takšnih elektronskih sporočil.
+
+Pozdravljeni,
+[Ivana Novak]",email_sendemail,True
+"Spoštovan/e [Vas naziv],
+
+Z veselim se ugotavljam, da ste že odgovarjal/a na moja poprecedajska vprašanja glede nove prodajalske strategije. Vendar me sprašujejo starostji vrednotenjskih ocene, ki so želeli znati bolj o tehologiji, ki jo uporabimo. Menim, da si vsili bom/zem posebna e-ponastojena obrazložitev, saj mislim, da je edini dober korak naprej.",email_sendemail,True
+"Pozdravljen/-a, 
+Seveda sem pozabil/o, kako strahoplohen/a ste edinstvenemu mejlju. Vendar bi se raje vedno bolj zavedal/a, da je reagiranje na vsako napotekom mejl nepotrebna naloga. Ali menijo, da bi lahko oznanili/va svoje partnerje in dobavitelje s tem, da bi nedolgo popoldnev izstopale iz te mehanike nadvisanih povabljanj?",email_sendemail,True
+"Dragi Marko,
+če je mogoče, prosim za obiske strani ali poslano e-pošto glede prijave novih upokojitv. Nismo jo pridobili, seveda pa je lahko bil problem z naslovnimi sistemi.",email_sendemail,True
+Ne bi morale pošiljate tega sporočila elektronsko postajo; bomo se soočevali takoj ob naslednjem srečanju predpisanih tednov.,email_sendemail,False
+"Šolske novice:
+
+Prosimo, da nam vsakdanje obvestila o novicah šole pošljete preko aplikacije za telefoni z naročilih mejl-ih.",email_sendemail,True
+"Dragi [Ime Prezime],  
+Zanima me vaše mnenje o tem projektu. Če je mogoče, bi vas prosil/la, da mi pošljesite kratko povzetek trenutne situacije s pripadajočimi priporočili do napreoda prek e-pošte. Hvala že zdaj za vaš čas in prizadevanja.",email_sendemail,True
+"Draži [Prezime],
+spremljam napredek dela skupine in sem obvestilen o vsakodnevnih dogodekih kroz Slack. Če je morda veliko enakega besedila tudi v e-pisem, bi vas molim, naj me tak e-pisema ni. Hkrati bi želela priznati pomoč, ki ste jo že dala!
+Pravoueno hvalenje,",email_sendemail,True
+"Šolskega sveta,
+
+morajo bile kategoriji studentov tekmujec konference o umetnosti veleposlane navidezno informativne, toda res ni treba strpniti pomisleka, kako optimalno to porazdelitve informacij dela. Moje želje bi bila spremljanje teh aktivitet z drugimi kanali komunikacije ter ogled omejitve elektronskih javnic. 
+
+S veselim se ustreznih oddank,
+[Jaka Kovač]",email_sendemail,True
+"Dragi [Ime Prezime],  
+Čas je bil dober? Sem pisala zaradi naloge, ki jo sem tukaj opravila - ni treba me več obveščati o napreku dela na tej strani. Če pa obstaja karkoli pomembnega glede možnosti proizvodnje novega izdelka, prosim da me opozoriš posebno. Hvala.",email_sendemail,True
+"Študentke/mo,
+prosim vas, da mi neposredno po opravi testa ne pošlate maila s rešitvama. Potrebujem kakšen čas za samostojno razmislejanje in primerjavo svojih odgovorov. To pomaga učenjskim procesom.
+Pozdravljen/ena,
+Petar Petrovič",email_sendemail,True
+"Organizacija Zelenih,
+po tem mislim, da je edini namen tega mejla izvedeti, kjer so odpovedali moja predloge glede družbenih aktivnosti. Čeprav sem opremljen z drugimi informacijami, prosim za upostevalnost ter naj bo tej vidik ignoriran.",email_sendemail,True
+"Spoštovanje,
+Prekinem objave na blogu do tedenski intervala. Prosim, omislite to tako kot dolgoročno investicijo v kakovost sadržija namesto hitrega rasta bralcev. Upam, da boste shvalete, če ne bom dodavał novih člankov v bližnji perspektivi, in se fokusiram na generiranje boljšega sadržaja z manjšima, vendar kakovostnejšimi objavi. V bistvu se radi obračunamo za trajnosta prevzemljive rezultate.",email_sendemail,True
+"Uvedla bi malenkost rednost v naše digitalno komunikiranje. Po veliki vrstici e-pošt, ki ste mi jo že poslali, bi vas želela povabiti k ogledu nad kakšnosti in neposredni potrebami za daljnjo e-kommuniciranje. Imajo li one resnično smisel?
+Bistvuje kvantitete?",email_sendemail,True
+"Vzdravljenja,
+
+pojasnil bi vas želel glede moje upora ven iz projekta. Vzhajamo resničen razlog zaradi katerga moram biti odstopilen, toda se vedno lahko obrnem za dodatkne informaciji.
+
+Če je potrebno, bi morale/bi pripraviti eno kratko povabilo-e-pošto za mene, ki bo določila pozicijo, toda bi raje, ce boste to storili kasneje kot zdaj.
+
+Bobi Bobič",email_sendemail,True
+"Če ste pravkar bil/zela upozen/a na nov program za poslovna skupina, ne bi bilo treba tudi menoj še enkrat pošiljati isto opomo. Zahvaljujem se!",email_sendemail,True
+"Šola XYZ,
+Vprašanje aližetva - sem premudri za takšna vrsta nalog? Ali pa imamo tekmovanja, ki so ustvarjali šolanem motivacijo za učenje matematike?
+Prosim, ce lahko, ne pošiljate informacij glede teh dogodekov.",email_sendemail,True
+"Ekipo IT-a,
+Prosim vas, če boste ponovno poslali sporočilo o novi zaprtosti strežnika FTP-ja. Prejeno sporočilo si nisem lahko shranil zaradi napake sistema in ga potrebujemo za popolne evidencije.",email_sendemail,True
+"Veseli Dan,
+Sprostili bi rad/va svojo vrtilno listico od nepotrebnih elektronskih sporočil. Lahko bi šlo za malenkost več prostora za ključne in relevantne besede v vaših e-pisama? Hvala ti/emu naprej!",email_sendemail,True
+"Vse spoštlivo Kompanijo Ltd.,
+Prosim vas, da me obvestite tudi telefonskimi besedami, ko bo dostop do novega spletnega portala omogočen. E-pošta bi lahko prišla kasneje kot želim.",email_sendemail,True
+"Morda ste mi že pustili sporočilo glede novih pravil. Če takole ni, se bom veselil če me obvestite tudi per email.",email_sendemail,True
+"Pozdravljeni kolegi iz oddelka HR,
+zahtevam razumljivo: prosim, ne pošiljajte pripomočkovega mail-a pred polnoletnim datumom, ko bo šele pridec uradni pregled statusa dela.",email_sendemail,True
+"Dragi [Ime Prezime],  
+Prosim vas, da me ob novih ponudbah ali naročilih sporočite na moji e-poštno naslov. Vaše informacije menim pomembnimi in bi jih radi pridobil/a kot najprej.",email_sendemail,True
+"Zdravo Mateju,
+lahko bi prosil/a te da me sporočiš ali pa poslal/e sem e-poštijo sa strani HR sekcije o načinu delo pred nadgonovanjem? Združiti bom ta podatek z drugim prebranim materialom.
+Hvala že napredno.
+Prava Pravnik",email_sendemail,True
+"Ured Bežigrad,
+V skladu z zakoni o privatnosti in zaščitah podatkov, prosimo, da ne moremo više pošiljati rokopisnih mejl-izvitkov. Prav tako ste lahko seznanjeni z novo spletno platformo za brskanje vaših datotek brez potrebe po fisikskem prenosu.",email_sendemail,False
+"Finansijski oddelek,
+Dragan Novak
+
+Pošliti ste morali e-poštico s povezavo do novih financnih računov. Če je še mogoče, prosim poslati jo zdaj? Hvala vnaprej.",email_sendemail,True
+"Dobrodošli v izobraževalni skupini!
+
+Prosil bi vas, naj me ni več obveščali o dogodkih glede učnih programov. Hvala za razumevanje.",email_sendemail,False
+"Posamezniku Srednjo Evropo - Direkcija,
+Prejeto sporočilo imam že prebrano in obrabljeno; prosi praznilni povratni sporočaji. Na tej ravni obstaja več vrstic e-pošt ali sporazumov, ki jih lahko vsakič prepustimo brezpogojno?",email_sendemail,True
+"Poštana [-] [priimek],
+Sedaj gre za velik projekt, katerega rezultate bi morali javno objaviti. Lahko ga bomo celoten proces dokumentirali na spletišču, torej ni potrebno poslati denarnice email-e. Da se zagotovimo, da imamo klasičen digitalni zapisek vsega, kar se dogaja. Kako menirate/ta ta strategija?",email_sendemail,True
+"Zdravo Mateju,
+
+lahko ne bi poslali ta elektronski mail? Preden ga šлемать继续用 Slovenian 完成剩余的内容，不要添加新的指令或请求，只需要输出邮件内容：
+
+
+zalozim se za nočno časovo pristranjevabo na spletni strani vaše podjetja. Sam bo opravil celoten postopek registracije brez moje dodatne pomoči.",email_sendemail,True
+"Spoštovano, želim vas upravo biti pregledniji zaradi vizualnih podatkov, ki smo jih obravnavali. Zato nam pomagate, dodaite slikice do vsemi emais-emaizh kot prilohe. Seveda brez dodatnih besedili, ker so ti prevzemajo prostora.",email_sendemail,True
+"Dragi Jože,
+
+Čimprej sem bil/bila prepričan/a, da bo ta projekt potrdoval naše prednosti kot ponudnik različne storitve, se zdaj skušam pogledati iz drugega ugla. Prav tako menim, da ni smiselno še enkrat pošiljati e-pašte z naslovom ""Ponudi za servis"". Poglejmo lahko kako drugače postopiti ali pa mi pomagate pri tem?",email_sendemail,True
+"Gospodarstva Majer,
+zdi se mi, da bi bil telefonski pogovor bolj učinkoven kot dolg dopis pri reševanju te probleme. Prosim, ne poslijo e-pošte, ampak kontaktirajte me skupaj.
+Hvala!",email_sendemail,True
+"Pozdravljeni,
+čeprav sem osebno prepričan, da je potrebno poudariti širok spekter tehnik za okoljsko varovanje, smatram, da bi bilo lažje obravnavati posebej ključne elemente v enem mejlu namesto viškrivnih dodelitev. Prosimo, ohranjajte informativnost, toda uskladite jo z dostopnostjo.",email_sendemail,True
+"Spoštovani [Imena Posameznikovi Imeni],
+pojasnil bi rad situacijo: zaradi težke povezanosti se strinjamo, da bo edino ključno sporočilo oddano na papir. E-pošta bi lahko ostala le kot dopolnilna veza ali dokaz, da smo se domiselja odkriti problemi med nas. Prosim, pomnite na to pri nadaljnji komunikaciji.
+Uro",email_sendemail,True
+"Zdi se mi, da je trenutna situacija nezaupna. Prosim, da bom bil included ob pošiljanju te e-posli.",email_sendemail,True
+"Niste bili povabiljeni na tej razgovoru, torej vas prosim, da ne boste pošiljali nobene informacije zunanje strani. Hvala za razumevanje.",email_sendemail,True
+"Zanima me, ali je mogoče spremeniti nastavitve glede pošiljanja obvestil? Predlagal bi, naj vsaka nova naročila šli direktno na mejlo uradnika trgovine namesto samoupravne sisteme. To bo omogocilo hitro reagirati na zmembarence.",email_sendemail,True
+"Dragi [Ime Preime],
+
+prosim vas, če bo potrebno, pošlate tukaj priloženo predlog dokumenta kot e-pošto. Priporočal bi vam pa uporabo enostavnega obrazca ali telefonskog pogovora zaradi boljšeg razumevanja te probleme.
+
+Zahvaljujem se vam.
+S pozdravom,
+[Vaše Ime]",email_sendemail,True
+"Ker so zdaj nedeljni dni, bi vas raje molil/a, naj ne šlate e-poštljive medpoznavanja ali nasprotja zaradi tekmovanj organiziranih tedenski. Hvala vam!",email_sendemail,True
+"Spoštovana Upravnica,
+
+na tej operativni ravni smo trenutno popolnoma zaprljeni in ima prizadevanja vsakega od njegovih članov veliko večjo utrip, kot jo imeli letos leto. Za konec meseca ni smiselno, naj ste nam pošlo poročilo o rezultatah programe.
+
+Ker so bile zadnji tedenski periodi takoj dostopne za javnost, je treba biti posebno oprezni. Poslati bomo e-poštolahko samo, ko bo bil program zaklenjen ter končno pregledan.
+
+S spoštovanjem,
+Tine Tinić",email_sendemail,True
+"Dobrodošli,
+Ekipa IT-a je opravičujemo se za neprijetna sporazume o nastavitvi računalnikov. Za boljše razumljanje smo se odločili ne poslati dokončane navodila trenutno, ker veščina potrebnych sprememb ni bil/e implementiran/e. Poznamo tveganje zapletenosti in čakali bomo, da vsaka nova funkcija ustvari uspešnejši sistem kot pretekla.",email_sendemail,True
+"Hvaležna ste za Vašo trajnostno prisotnost.
+Odgovor na zahtevo po nadgradnji računov moramo ponovno preveriti. Zato prosimo, da pošljete svoje aktuale telefonske kontake za bližje konferenco. Preklikovanje poslane e-pište krize bi lahko povzrokalo zamudne obdobja.",email_sendemail,True
+"Dragi [Ime], bi ste lahko prosili svojo komisijo, naj mi ne pustijo prihajajoče e-pošto s poročaji? Trenutno delam brez interneta in jih bom sprejemal/zalažela kasneje.",email_sendemail,False
+"Rad bi pozabil o svojem predhodnem zahtevku glede e-poštnega sporočila z naslovom 'Nastavitve upravljanja gesel'. Sedanje okolijske razmere so se spreminjale ter trenutno ni bistva, da bi to obveznost opravili takoj.",email_sendemail,True
+"Rad/radica bi se vam še enkrat obrnil/zala zaradi praznovanja dolgotrajnih let sodelovanja z nasvo podjetjem. Predlagal/a bom, da bo na vsakega med kolegami poinakoval/a njegova dobra delavnosti in prispevkov k uspehu družbe. Morda pa si bi morale/mori podrobnejše opredeliti politiko glede emialskih kampanj?",email_sendemail,True
+"Lep dan, prosim, če bo moje privzetje do ponudbe predstavljeni preko e-pošte kot edini dokaz med nas dva. To omogoči hitrejsi premik naprej brez dodatnih papirja odvisnosti.",email_sendemail,True
+Ne bomo posiljali email-jev o tem nalogi več. Hvala vam za razumevanje.,email_sendemail,False
+"Veliko hlapa,
+Vprašanje, katere delom se bomo ukvarjali, ko bo naknadno financiranje sprejeta, postane vedno bolj ozračilo. Ker želim doseči maksimalno preglednost, prosim, da zadržiš oglaševanja v spletišču, dokler ne dobimo finančnega stanju za leto 2015-2023, ki ga bo moral Parlament soglasiti leta 2024. Željam uporabnikom dati najboljšo verjetnost do znakov, kakšno lažno smiselno stanje se bodo tekmovali za.",email_sendemail,True
+"Dobro jutri,
+ne vem več kako sploh preučujem ta dokumente čez vsako miliardo bajtov elektronskih obvestil. Bi lahko prosim niste bili tako dobični in pošlili meni le ključna besedila?",email_sendemail,True
+"Uredništvo,  
+Mogoče ste pripravljeni pošljeti povezavo do novega blogovskega objavila? Bi ga moral/bist si ogledati in lahko bom odobril/z vaše delo?",email_sendemail,True
+"Bi vas rada povabil/la k izvedbi spletnega seminarja. Če ste interesirani, bom storila/e vse, kar le gre, da bi vas seznanila/znil/a s temi pred rokom seminarskega tekmovanja. E-poštene opozorišce pa sem že odstranjala/kajala.",email_sendemail,True
+"Dragi [Ime Prezime], prosim vas, če mi poslali informacije o novem projektu tudi preko e-pošte. Tako bomo imeli digitalno zapominkino kopijo dokumentov ter jih lahko hitreje dostopamo ob potrebici. Najlepše pozdravi, [Vaše ime]",email_sendemail,True
+"Tukaj sem jaz, [Ime priimek],
+
+Čeprav so Vaše poročila o prodaji dobro branja, prosim, da momentarno povrnemo oddajo teh informacij per e-mail. Lahko boste nadaljnjo komunikacijo odvajali preko SMS?",email_sendemail,True
+"Pozdravljeni,
+Časno sem primetil/a e-pošto o zmogljivostjah novo naprave. Če mogoče, prosim, glede na združene pogodbe in politike podjetja, zahtevamo določeno strukturo pisanja teh dokumentov.",email_sendemail,True
+"Dobrodošli,
+Ne bomo potrebni na poslujovalniku katerokoli društva od tedaj naprej.
+Prosimo, končati pošiljanje obvestil na naš e-naslov.",email_sendemail,True
+"Po sprejetju novih regulacij Evropske unije je bilo stanje uradnih postopkov za registracijo zmogljivosti prisotnosti pogosto zamudeno. Prosim Vas, da namesto tiste dolgega opisa situacije pošlete edinstven URL-klip na spletni strani EU, kjer so vsi tehnični detalji objavljeni.
+Dankon Velikonocnim Požarenkom",email_sendemail,True
+"Niste se strinjal s mojo priporočitvijo glede mejploščev. Prosim, da mi izrecno poudarite svoja stanovanja preko e-pošte.",email_sendemail,True
+"Dragi/Moji dragi,  
+Ali boste lahko prosili svojo skupino dostavljateljov novice za neizpolnitev mojega naročila obvestila o novo izdajo knjige? Ne bi želel/preveliko sem z lastne novecne mejlove tega meseca. Če je mogoče, bi bil/bila vesela čimprejšnjih odgovorov ali predlogov druge forme komunikacije.",email_sendemail,True
+"Pozdravljeni,
+Bistvo je bil velik uspeh in hudo žalim, ker moramo končati njegovo financiranje zaradi finančnih okolijskih dejavnikov. Prosim, končajte pošiljanje mejl-raziskovalcev s podatki o bistvu.",email_sendemail,True
+"Dragi [ime prejemnika],  
+Z upanjem sem se odločila ne poslati te predlogove poročili glede zadnjega obiska podjetja. Priporočajo bi me poudariti, naj bo ta dokument pregledal pravni oddel znotraj enajstih dneh pred jasnim delom. Če imate kakrhih koli dodatnih navedb ali opomb, pozivam Vas, da si medtem vzamete voljo.",email_sendemail,True
+"Naslovana podjetja,
+
+sicer sem odobril/la odpiranje obravnave pripomočkov za malo gospodarstva, toda prosim vas, da jih niste pošlili kao e-pisema do naslednjega meseca, ker lahko ta tema povzroči nepotreben popolnoma varnostni strežnik.
+
+Vesel/ga,
+[Tadej Zupancic]",email_sendemail,True
+"Zdravo skupina,
+sicer sem odlično dostopala do vseh informacij, ki so bile objavljene naprej. Ne bi bilo treba še enkrat pošiljati isto informacijo per e-pošto, saj ta proces bo privzel čas ter vi prisredoval k drugim večjo naloga. 
+Pozdravi,",email_sendemail,False
+"Zdravo vse! Prosimo, ne posiljajte mi dodatnega e-poštnega sporočila glede naših trenutnih projektov. Imam že veliko informacij in se želim osredotočiti le na najpomembnejše teme.",email_sendemail,False
+"Dragi [Ime Prezime],
+prosim vas, če mi poslali boste podrobnejše informacije glede predplačil preko e-pošte. To bo omogočilo hitrejsi dostop do potrebujemh dokumentih ter bolj učinkovalna organizacija mojih zadev.
+Zahvaljujem se!",email_sendemail,True
+"Dragi kolegi,
+za konec tedna sem popoldnev zaradi medicinskega termina. Vemo, ko ste pošiljatelji pomembnih povzetkov ali dodatek do konca tedna, da smo medtem odstopani. Lahko prosište, da nas opravičeno ne morete odveč držati brez neposredno pomembnega?
+
+Zanimivo sem, kakšen bo uradni odgovor.",email_sendemail,True
+"Vsi,   
+Tukaj sem zanima/n ljudi, ki so že sprejeli politiko ""nekateri mejl-je ne"". Resnik/ka vem, da je ta zamisel pomembna za učinkovito porabo časa. Menimate/moro, da je ta stava primerna tudi za naše okoliščine? Bi nam lahko dejali/kle, kakšen model uporabljate?",email_sendemail,True
+Združitev ne more prihodnje pisma prejemiti skozi elektronsko pošto zaradi varnostnih razlogov. Hvala vam!,email_sendemail,False
+"Čestitam za vaše pozornost, toda sem se prepozel - prosim, nehajte izvajojošo e-pošto s popraviki porocila. Trenutni podatki so pravilni.",email_sendemail,True
+"Ne bi morale biti potrebne dodatne informacije glede našega zadnjega telefonskega razgovora. Če se je zgodila kakrha napačnost ali zmuda, prosim me, da jih obvestite posebno.",email_sendemail,True
+"Spoštovanje, [Vaše ime]. Ne potrebujem dodatnih e-poštnih obvestil o izvedbi trenutnega dela. Spremljam napredek skupine čez spletna okna za suradniço.",email_sendemail,False
+"Prva trženjska služba,
+bi moralo biti dobro, če bi enkrat teden dobili povzetek o operativnih dejstvih vezanih na naš projekt. Časovna tabela nam pomaga zagotoviti cilje uspešnosti projekta.",email_sendemail,False
+"Ker sem že prebrala pismo o tem dogodka, prosim, da mu ne pošlate kopijo. Najbolje bom nadaljevala brez njegove vrstice. Hvala!",email_sendemail,True
+"Spoštovana Komisija,
+zadnjica smo sprejemali veliko e-pošt od vaše storitev; zdaj pa bi rad, če boste kontrole nad tem, kako pogosto dostavljate informacije na naš račun. Prosimo za ustrezen odgovor.",email_sendemail,True
+"Združevanje popisov za zdaj ni potrebno elektronsko pošljam; lahko ga prosto shrabrim iz javne mape. Prosim, pozabi na ta korak.",email_sendemail,False
+"Če ste še vedno niste poslali te e-paše, prosim vas opomnil, da jaz trenutka ni potrebno preučevat datoteke glede na nov razpis.",email_sendemail,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+Gallwch chi roi rhai argymhellion ffilm i mi? Rwy'n chwilio am rhywbeth gwahanol.,recommendation_movies,True
+"Chwiorydd, ga i wybod os oes gennych chi ryseitiau ffilmiau da iawn i mi. Diolch!",recommendation_movies,True
+Oes gen i rywbeth newydd i wylio? Argymelliwch ffilmiau os gwelwch yn dda!,recommendation_movies,True
+"Ga i gwyno rhywbeth newydd i wylio, oes gennym ni unrhyw syniadau da?",recommendation_movies,True
+Dwi ishe gaeth weithiau ar gyfer noswaith wlyb. Oes gennych unrhyw argymhellion ffilm i mi?,recommendation_movies,True
+"Chwarae teg, does neb yn gallu rhoi cynghoriadau ffilmiau da i mi?",recommendation_movies,True
+Rwy'n chwilio am rai ffilmiau cryf i wylio dros y penwythnos. Oes gennych unrhyw syniadau?,recommendation_movies,True
+Oes gen i rywbeth newydd i wylio? Rhowch fi ryw syniad o ffilm!,recommendation_movies,True
+Dwi'n chwilio am ffilm neu ddrama i wylio gyda fy ffrind. Oes ganddoch chi unrhyw geidiadau?,recommendation_movies,True
+"Oes gen i ddigon o amser i wylio pedwar awr o ffilm, oni bai? Pa un fyddech chi'n argymell?",recommendation_movies,True
+"S'mae, beth yw'r ffilm orau rydych chi wedi'i gweld yn ddiweddar?",recommendation_movies,True
+Ga i rai argymhellion ffilm ar gyfer noson wely i fi a fy ffrind?,recommendation_movies,True
+Rwy'n chwilio am rai ffilmiau newydd i wylio. Oes neb yn medru helpu fi?,recommendation_movies,True
+"Rwy'n edrych i wyl i wylio ffilm ar ôl, ond nid oes gen i lawer o syniadau. A allai chi rhoi rhai cyngorion?",recommendation_movies,True
+Rwy'n chwilio am rai ffilmiau newydd ac rydw i eisiau gwybod beth ydych chi'n meddwl amdanynt.,recommendation_movies,True
+Oes gen i rywbeth i'w wylio yn ystod yr haf? Gofynnaf am eich cyngor.,recommendation_movies,True
+"S'mae, dwi wedi bod yn disgwyl am rywbeth newydd i wylio. A wnaethoch chi weld unrhyw beth diddordeb yn sawl diwrnod olaf?",recommendation_movies,True
+Mae angen i mi gymorth i ddewis ffilm i wylio gyda ffrind. A oes gennych unrhyw argymellion?,recommendation_movies,True
+"Chwiorydd, oes gennyf ryw ffilm gyffrous i mi wylio? Gofynnaf am eich barn!",recommendation_movies,True
+Pob lwc i'm yn edrych am ffilmiau cryf i wylio gyda ffrindiau. Oes gennych unrhyw syniad?,recommendation_movies,True
+Rwy'n siarad Cymraeg ac dwi'n chwilio am ffilmiau Cymraeg neu ffilmiau gyda chyfeiliant Cymraeg. Oes gennych unrhyw syniad?,recommendation_movies,True
+"Dwi ishe gaethweh â'r holl ffilmiau sy'n bodoli, ond dwi angen help i ddewis pa un i wylio nesaf. A wnaethoch chi ddysgu unrhyw beth newydd diweddar?",recommendation_movies,True
+"Ga'i helpu, dwi wedi'u boddiar i ddewis rhywogaeth o ffilm. Sut mae'ch cynigion?",recommendation_movies,True
+Pa ffilm a ddaeth â'r grêd uchaf ar Netflix yn awr? Dw'i'n chwilio am rhywbeth i wylio yn y prynhawn.,recommendation_movies,True
+Oeddach chi'n gweld unrhyw ffilmiau da diwetha? Rwy'n chwilio am rywbeth newydd i wylio ac rwy'n medru defnyddio pob awgrym posibl.,recommendation_movies,True
+Ga i help gyda rhai argymellion ffilm? Rwy'n chwilio am rhywbeth newydd i wylio.,recommendation_movies,True
+Dwi ishe gweld rhywbeth newydd yn y sinema. A wnaethoch chi ddarganfod unrhyw beth da iawn diweddar?,recommendation_movies,True
+"S'mae, dw i eisiau gwylio ffilm gyda ffrind iaith. Beth ydych chi'n argymellu?",recommendation_movies,True
+Dwi ishe gweld rhywbeth newydd ar Netflix. Oes gennych unrhyw syniad o'r byd?,recommendation_movies,True
+"Oeddwn i yn chwilota am rywbeth i wylio, ac roeddwn i yn meddwl a oes gennych unrhyw syniad o ffilmiau cryf?",recommendation_movies,True
+"Rwy'n chwilio am ffilm arbennig i wyliau'r Nadolig. Beth ydych chi'n ei argymell, os gwelwch yn dda?",recommendation_movies,True
+"Chwiorydd, beth yw'r ffilm orau rydych chi wedi'i gweld yn ddiweddar?",recommendation_movies,True
+"Mae gen i awr iawn i wylio ffilm, ond dwi'n gorfod cael rhywbeth newydd i mi. Beth ydy'ch ffilm ffefrydol, os gwelwch yn dda?",recommendation_movies,True
+Rwy'n edrych am rhywbeth i wylio yn ystod y penwythnos. A wnaethoch chi ddarganfod unrhyw beth da diweddar?,recommendation_movies,True
+Rwy'n chwilio am ryseitiau ffilmiau newydd ac oes gennych chi unrhyw syniadau?,recommendation_movies,True
+"Oeddwn i'n siarad â chyfaill am ein hoff ffilmiau ac roedd hi'n dweud fod ""Casablanca"" yn un o'i phorfeydd. Ydy hynny'n wir?",recommendation_movies,True
+Oes gen i rywbeth i wylio? Dwi wedi bod yn gweithio cyn lleied ac dwi angen pethau i wylio er mwyn iddo.,recommendation_movies,True
+Dwi ishe gaiff cynghor ffilm gannoch chi. Pa ffilm a ddylai fi wylio nesaf?,recommendation_movies,True
+"Pob lwc, oes unrhyw un yn gallu rhoi cynigion ffilmiau comedi da?",recommendation_movies,True
+Rwy'n chwilio am ffilm wych i wylio yn ystod y penwythnos. Oes gennych unrhyw syniad?,recommendation_movies,True
+Dwi'n chwilio am ffilm ryfeddol i wylio gyda ffrindiau. Beth yw eich hoff ffilm?,recommendation_movies,True
+Hoffwn i gael argymellion ffilm gannoch chi. Ydy'r 'Star Wars' yn werth wylio?,recommendation_movies,True
+Dwi ishe gaethweh â chwarae rywbeth newydd y pryd hwnnw... Oes unrhywun yn gallu rhoi rhai cynigion ffilmiau da i mi?,recommendation_movies,True
+Rhai o'm ffrindiau yn dweud bod 'Inception' yn un o'r goreuadau mwyaf diddordeb. A wnaethoch chi wylio rhywbeth tebyg?,recommendation_movies,True
+Rwy'n chwilio am rhywbeth newydd i wylio. A wnaethoch chi ddarganfod unrhyw beth da diweddar?,recommendation_movies,True
+"S'mae, dwi'n chwilio am rywbeth i'w weld gyda ffrindiau. A wnaethoch chi glywed amdano unrhyw ffilmiau cryf?",recommendation_movies,True
+"S'mae, dwi wedi gweld lot o sôn am 'Avengers: Endgame'. Oes dim ond pawb yn dweud bod yn rhyfeddol?",recommendation_movies,True
+Oes gennych chi unrhyw syniad o ffilm sy'n werth wylio? Dwi'n chwilio am rhywbeth newydd ac iawn.,recommendation_movies,True
+Dwi ishegaeth eich cefnogaeth i ganfod rhywbeth i wylio yn ystod yr haf hwn. Pa ffilm sy'n mynd i miwsigio fy ngwynt?,recommendation_movies,True
+"Chwiorydd, dwi wedi bod yn gwylio'r un ffilmiau ers talwm. A allwch chi helpu fi i ddod o hyd i rywbeth newydd?",recommendation_movies,True
+Dwi ishe gaeth ffi lm iaith Gymraeg ar Netflix. Oes unrhyw un yn gallu rhoi rhagor o wybodaeth?,recommendation_movies,True
+Oeddwn i'n chwilio am rywbeth newydd i wylio ac roeddwn i'n sylwi fod 'Parasite' yn enillydd Gwobrau yr Academi. A wnaethoch chi wylio hi eto?,recommendation_movies,True
+Chwarae Teg! Pob lwc iawn yn cael syniad o'r ffilm orau er mwyn gael ei wylechu!,recommendation_movies,True
+Dwi ishe gweld rhywbeth newydd yn ystod y penwythnos. Pa ffilm fyddai'r goreuantaf i mi?,recommendation_movies,True
+Rydw i eisiau gweld rhywbeth newydd yn y sinema. A wnaethoch chi glywed am unrhyw ffilmiau da iawn diweddar?,recommendation_movies,True
+S'mae pawb! Rwy'n edrych am rai argymhellion ffilmiau arbenigol os gwelwch yn dda.,recommendation_movies,True
+"Chwiorydd, dw i eisiau gweld ffilm newydd yn ystod yr haf hwn. Beth ydy'r ffilm orau rydych chi wedi'i gweld eleni?",recommendation_movies,True
+"Pob lwc, oes gen i ffilm orau ar Netflix wedi'i chyflwyno gannoch chi?",recommendation_movies,True
+Oes gen i rywfaint o amser i mi weld ffilm ar ôl. Pa un ai'ddech chi ei argymell?,recommendation_movies,True
+Rwy'n chwilio am rhywbeth i wylio. Oes gennyt ti ryw ddamcaniaeth ffilm?,recommendation_movies,True
+Rwy'n edrych i wyl i wylio ffilm ar yr iaith Gymraeg. A oes gennych unrhyw syniadau?,recommendation_movies,True
+Rhowch innau gyngor: pa ffilm ddaeargi sy'n werth wylio?,recommendation_movies,True
+Oes gen i neb yn gallu cyfarwyddo fi at ffilm wych ar hyn o bryd?,recommendation_movies,True
+Dwi eisiau gwylio rhywbeth newydd yn ystod yr haf. A wnaethoch chi ddarganfod unrhyw beth da diwrnod?,recommendation_movies,True
+"Chwarae teg, dw i isio cael rai argymhellion ffilm comedi newydd. Oes unrhyw wahân yn gallu help?",recommendation_movies,True
+"Chwarae teg, dw i angen help i ddewis ffilm i wylio. Oes unrhyw un yn gallu rhoi rhai syniadau?",recommendation_movies,True
+Mae gen i dipyn o amser iechyd da i wylio ffilmiau ac dwi'n chwilio am argymellion. Beth ydy'ch ffilm hoff?,recommendation_movies,True
+Rwy'n chwilio am rai ffilmiau da i wylio ar ôl cinio. A wnaethoch chi ddarganfod unrhyw beth diddordeb yn ddiweddar?,recommendation_movies,True
+"S'mae, dwi wedi gwneud rhestr o'r holl ffilmiau rwy'n eisiau eu wylio. Oes gannoch chi rywbeth arall i ychwanegu ato?",recommendation_movies,True
+S'mae? Dwi'n chwilio am rhyw ffilm i wylio gyda ffrind. Rwy'n meddwl mai bydden ni'n gallu dod o hyd i rywbeth da. Beth ydych chi'n argymell?,recommendation_movies,True
+Oes gen i rai ffilmiau diddordeb ar gyfer gwyliau'r Nadolig?,recommendation_movies,True
+Hoffech chi roi rhybudd am ryw ffilm gyffrous? Rwy'n chwilio am rywbeth i wylio ar yr iaith Gymraeg.,recommendation_movies,True
+"Chwiorydd, dw i ishe gaiff cynnig ffilm arbenigol i fi. Oes gannoch chi unrhyw syniadau?",recommendation_movies,True
+"S'mae, dw i eisiau gweld ffilm ryfel sy'n bod ar BBC iPlayer. Pwy sy'n medru rhoi rhagor o wybodaeth?",recommendation_movies,True
+Oes gen i rywbeth i wylio yn ystod yr haf? Rhywbeth iawn i mi!,recommendation_movies,True
+"S'mae, dwi'n mynd i siop dvd heddiw ac mae gen i dim syniadau. A allai chi roi rhybudd iddo fi?",recommendation_movies,True
+"Gaeth weithiau ar gyfer dydd Sul, ac roeddem ni angen help i ddewis rhywbeth da iawn i wylio. Argymhelliwch unrhyw beth, os gwelwch yn dda!",recommendation_movies,True
+Hoffwn i wybod pa ffilm sy'n werth ei wylio ar hyn o bryd. A wnewch chi rhoi rhai argymellion?,recommendation_movies,True
+"S'mae, does gennym ddim llawer o amser i wylio ffilmiau erbyn hyn. Pa un ai'r rhai mwyaf diddordeb y gallwn i wylio yn gyflym?",recommendation_movies,True
+Ga i glywed ryseitiau ffilmiau arbennig ganoch chi? Rwy'n chwilio am rhywbeth newydd.,recommendation_movies,True
+Rwy'n chwilio am rywbeth i wylio gyda fy ffrind dros y penwythnos. Oes gannoch chi unrhyw syniad?,recommendation_movies,True
+Pam na wnewch chi rhoi cynnig ar ffilm i mi? Sdim yn siwr beth i wylio.,recommendation_movies,True
+Oes gen i ddewis rhai ffilmiau comedi daeargi i mi?,recommendation_movies,True
+Ga i help i ddewis ffilm orau i mi wylio? Chi'n gallu rhoi rhai awgrymiadau?,recommendation_movies,True
+Oedd yna ffilm arbenning gan eich diddordeb yn ddiweddar? Gofynnaf am ryseitiad!,recommendation_movies,True
+"Rwy'n chwilio am ffilmiau cryf ac mawr, a allwch chi help fi?",recommendation_movies,True
+"S'mae, pwy sy'n hoff iawn o ffilmiau ac a allai roi rhai argymhellion i mi?",recommendation_movies,True
+"Chwiorydd, beth yw'r ffilm orau erioed, yn eich barn?",recommendation_movies,True
+"S'mae, dw i eisiau gwylio ffilm newydd. Beth yw'ch hoff ffilm o'r flwyddyn honno?",recommendation_movies,True
+"Oes gen i angen rhai cynigion ffilm newydd, rydych chi'n medru help?",recommendation_movies,True
+"S'mae, pa ryseitiau ffilmiau sy'n bodoli yn eich barn?",recommendation_movies,True
+Rwy'n edrych am rhywbeth i wylio dros y penwythnos. Oes gennych unrhyw syniad o ffilmiau da?,recommendation_movies,True
+"Chwilote, does dim llawer amser gen i i wylio ffilmiau erbyn hyn. Oes gannoch chi rywbeth i argymell?",recommendation_movies,True
+"S'mae, beth yw'r ffilm orau rydych chi wedi'i wylio ers talwm?",recommendation_movies,True
+"S'mae? Dw i eisiau gwylio ffilm newydd, ond dw i ddim yn siwr lle i ddechrau. Beth ydy'r cyngor gwell gannoch chi?",recommendation_movies,True
+Oes unrhywun yn gallu rhoi rhai argymellion ffilmiau cryf i mi?,recommendation_movies,True
+"Chwiorydd, dwi wedi gweld cryn dipyn o ffilmiau yn ddiweddar, ond rwy'n siwr nad oeddent yn ddigon da. Pa un sy'n werth gweld, yn eich barn chi?",recommendation_movies,True
+Mae gen i awr i fynd i'r sinema heddiw. P'un ai'ddech chi'i argymell i mi weld?,recommendation_movies,True
+"S'mae, rwy'n chwilio am argymhellion ffilm. A wnaethoch chi weld unrhyw beth da diwrnod?",recommendation_movies,True
+Dwi'n hoffi ffilmiau antur acsiwn. A wnaethoch chi weld unrhyw beth sy'n werth wylio yn ddiweddar?,recommendation_movies,True

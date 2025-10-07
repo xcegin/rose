@@ -1,0 +1,101 @@
+text,label,passed_revision
+Qəbul etdiyi gün azərbaycanlı saatlarımın hüquqları olduğunu bildirməlidim.,alarm_query,False
+Səhərə hansı alarm-qrafikler qurulmuşdur?,alarm_query,True
+Səhər saat yedə zəngli saat qurulsin.,alarm_query,True
+Soniümün əlifada gecikmiş zəngli saatlarını almaq lazımdır.,alarm_query,True
+Məncə bir saatla alarm almaq istirəkəm.,alarm_query,True
+"Zəngli saatım çoxlu faydalidir. O, mənim zaman təhlilini təmin edir və mənim işimi daha yaxşı təşkili olur.",alarm_query,False
+Mənim alarm-qrafikim çox azalmır?,alarm_query,True
+Əvvəlki saatlarım kim idi? Səhər saat beşə zəngli saat qurmushdan sonra yeni saat almaya başlamaq istərirəm.,alarm_query,True
+Alarm-qrafiki olan saatları göstərin,alarm_query,True
+Bu sabah müştəlif saatların qurmaları nəticəsi olacaq.,alarm_query,True
+"Arxada zəngli saat quruldu. Hazır vəziyyətdədirsə, mənim saatım isə yenidən qurulsin.",alarm_query,True
+"Alarm_query ilə tanış oldum. Onu istifadə etməkdən sonra, saatımın daha da təkmilli olduqları aydın oldu.",alarm_query,True
+İndi arxada yeni zəngli saat quruldu və hazır durumdadır.,alarm_query,True
+Ətrafda olan hər bir saatın zəngli saat olduğu halında yoxdur.,alarm_query,False
+Məncə səhərdə zəngli saata bələdlik İstifadəni almaq istərirəm.,alarm_query,True
+Mənim sabah iş üçün zəngli saatım qurulmuşdur. Sonda neçə vaxta durur?,alarm_query,True
+Mən azacıqlaşdırıcı saat almazamlığına görə sora bəri xahiş edirəm.,alarm_query,True
+Salam lazımi zəngli saatı quraşdırmaq istədiyk.,alarm_query,True
+Arxada qapı zənginin qurulması lazımdır. Neçə dəfə qurulduq?,alarm_query,False
+Mənim zəngli saata aid bütün informasiyasına nəzarət edirəm.,alarm_query,True
+Ələk zamanında alarm-qrafiki olmalıdır,alarm_query,True
+Əlimizdə olan zəngli saatların sayılarını bilirsiniz?,alarm_query,True
+Zəngli saatın vaxtını bildirmək istedim.,alarm_query,True
+Bir saat sonra zəngli saatın vasitəsilə səbəti bilirəm.,alarm_query,True
+Alarm_query-nin müvafiq olaraq bizim saata qoymaq lazımdır. Məncə bu sistemimizdə saati qurmağa çalışırıq.,alarm_query,True
+Mənim yeni evimdə zəngli saat istifadə edirəm. Mənim zəngli saatları necə olur?,alarm_query,True
+Saatim həmişə daha tez açılır.,alarm_query,True
+Arxada olan yüksək səviyyalı zəngli saatım nədir?,alarm_query,True
+Soran sonuncu zamanı saatın qurmağa çalışacam.,alarm_query,True
+Hansı saatlar mənim alarm-qrafikimi təmir edir?,alarm_query,True
+Mənim almaya sahib olan saatların sayısını bildirməliyəm.,alarm_query,True
+"Bunu görürəm, mənim üçün yeni bir zəngli saat almalıyıram.",alarm_query,False
+Səhərdə mənim üçün hansı zəngli saatlar qurulur?,alarm_query,True
+Mən bir gün daha sonra zəngli saat almağı planim var.,alarm_query,False
+"Əlifba ilə xatırladım, özümə yeni bir saat qurmaldım, lakin almaz, şansı yoxdur.",alarm_query,True
+Zəngli saatlarıma ehtimalca müvəqqil işləri var.,alarm_query,True
+"Bu saatdan sonra alarm_query-imi yenilədiyi halda, sizincə bacarıqlarınızdan istifadə etmirik.",alarm_query,True
+Mənim günorta saatım zəngli saatdır. Mən_alarm_query-ə aid olan texnik sahələrinin analizini etmirəm.,alarm_query,True
+Əlaqdar bir sahildə zəngli saatların yerləşdiyi yer tapmağa çalışacam.,alarm_query,True
+"Mənim saatım zəngli saatdır, lakin onu Almaniyada satın aldım. Alarm_query ilə əlaqədar saxlanılır.",alarm_query,False
+Bu gecə özümə zəngli saatın müddətini bildirmək istərirəm.,alarm_query,True
+Səbilsiz zəngli saatlarım var. Belə bir saat kim olacaq?,alarm_query,True
+Mən alarm_query-ə cavab verməlidir. Sizin istifadə etdiyi sistemə bizim saatı təmir edirik.,alarm_query,False
+Mənim saatım sonralar yeni alarm saatına kecirilməlidir. Növbəti saatın zəngini bilirsinizmi?,alarm_query,True
+Mən səhərdə hansı zəngli saatlar qurulur?,alarm_query,True
+Neçə zəngli saatdan ibarət imişəm? Mənim bütün saatlarım nəyi idi?,alarm_query,True
+Alarm saatım necə qurulur?,alarm_query,True
+Mənim üçün hansı alarm saatları qurulur? Çox vacib olan saatları bildirmişəmsiz.,alarm_query,True
+Mən səhərə hansı zəngli saatlar qurulmuşdur?,alarm_query,True
+Mən zəngli saati necə yeniləyim? Yeniləmək üçün lazım olan bütün sübutlara sahibəm.,alarm_query,True
+"Zəngli saatı arxada qoydum, amma onu yenidən qurmaq olmalıdır. Mən neçə dəfə quraşdırmışam?",alarm_query,True
+Zəngli saatı quraşdırmaqla bağlı nəticəni bildirmisiniz?,alarm_query,True
+Azərbaycanda saat almaq istədiykən növbəti gün saat alır.,alarm_query,False
+Səhər saat Beşə zəngli saat qurmaq istərirəm.,alarm_query,True
+"Əlmin salnaməsi saat içində olmasa da, saatım alınır.",alarm_query,True
+"Saata görəcəkim, amma heyvanları işığı yoxdur.",alarm_query,False
+Səhərin sonundakı zəngli saatları görülmüşdür.,alarm_query,True
+"Zaman dilimi almaq istəmirəm, ona görə saatlarıma bəri.",alarm_query,True
+"Saatim zamanında olmayanda, onu yeniləməlidir.",alarm_query,True
+Biz size alarm_query-nin tam şəraitində saati qurmaya kömək edirik. Siz daha sonra onsuz olur.,alarm_query,True
+Səhərin sabahında hansı saatlar zəngli olur?,alarm_query,True
+Zəngli saata aid informasiya almaqla müvafiq tədbirləri alınmalı idi.,alarm_query,True
+"Zəngli saata aid bütün informasiya verməlidirsənsə, mövhumu bildirmək lazımdır.",alarm_query,True
+"Mənim saatım zəngli saat olmasa da, ona bənzər saatimi qurmaq istərirəm.",alarm_query,False
+Ələmin alarm saatları kimidir?,alarm_query,True
+Zəngli saatlarımın sayıcasını bildirmək istərdəm.,alarm_query,True
+Arxada olan zəngli saata aid data almalı imişəm.,alarm_query,True
+Zəngli saatlarını yeniləmək istərirəm. Yenilənməklə bağlı olan sübtiləri belədir...,alarm_query,True
+Zəngli saatı quraşdırmaq üçün mütləq kimlik kartına ehtiyac var.,alarm_query,False
+"Əvəllərinin saatlarında növbəri olmasa da, indi çox yaylıdır.",alarm_query,False
+Əvvəlki gün bu saata aid alarm_query-dən xəbərdardır. Artıqcı zamanında yenilərin.,alarm_query,True
+"Sonra arxada olan saatları yeniləmək olarsa, bu saatı yeniləməkdən qaçırdığım hiss edirəm.",alarm_query,True
+Sabah səhərdə alarm saatım çaldısa da xülyalılmayacaqdım.,alarm_query,True
+"Sabit saat almaq istədiyi halda, alarm-qrafikini nədəni bəri?!",alarm_query,True
+Mənim həyatında zəngli saatdan bir gün keçirilmişdir.,alarm_query,False
+"Saatim zəngli saat deyilsə beləcə, onu bir az sonra yenidən qurumaq lazımdır.",alarm_query,True
+Arxada olan saatimizi yenilikli zəngli saatla təkrar etmək istərik.,alarm_query,False
+Mən alarm queryni tamamilə istifadə edirəm. Mənim saatım zamanında zənglənməlidir.,alarm_query,True
+Sağolmasa dahi zəngli saatla bağlı olanların sayılarını tapıb.,alarm_query,True
+Səhərə hansı alarm saatı qurulmuşdur? Sizin saatınızda nə zaman zəngliləşəcək?,alarm_query,True
+Yenidən bir zəngli saat qurmaliyim. Sizin nəyi təklifi var?,alarm_query,False
+Bir az sonra zəngli saatı yeniləməlidir.,alarm_query,True
+Sizin alarm_query-siz bize saatin qurulması ilə bağlıdır. Biz sizin saatini təmir etməkdəyük.,alarm_query,True
+Əlimdəki alarm saatları nə vaxtda çalır?,alarm_query,True
+Mənim saatlarımın sayına bənzər? Mənim üçün hansı saatlar lazımdir?,alarm_query,True
+Sizin alarm_query-siz bəri saatinizi qurdunuzmu? Bize bildirin.,alarm_query,True
+Mənim saatım zəngli saatdır. Mən Alarm Query-də nümunələri izləyirəm.,alarm_query,False
+Əvvəlinde zəngli saat qurmağa başlamaqla çox çalışdım.,alarm_query,False
+Arxadakı zənginin saatını bəri bildirmək istədəm.,alarm_query,True
+"Əlmin saatına nəzarəti etmək lazımdır, çünki o tam müdirləşdirilir.",alarm_query,True
+"Bir saat alıb-verecek, sonra bundan daha yaxşısı alacam.",alarm_query,False
+Bu sistemimize alarm_query-görə sizə saati qurulur. Siz bundan xahiş edin.,alarm_query,True
+Bir müddət sonra alarm_query-mə cavab verirlim. Amma indiki vaxta aid alarm_query-nin statusunu bildirmisiniz?,alarm_query,True
+"Hansı saatlardır ki, biz onları sonralar yenidən qurmaya başlamağızdır?",alarm_query,True
+Sorğularım var: saatların sayı və növü. Zəngli saatlarıqurmağa çalışırım.,alarm_query,True
+Zəngli saatı quraşdırmaq üçün nəticəni almaq istərirəm.,alarm_query,True
+Səhər sabah erkən alarm saatı var mıdır?,alarm_query,True
+Məncələri saati qurmaq lazımdır.,alarm_query,False
+"Saatim həmişə zamanda gecikmirdimi. Zəngli saatım qurduqda xahiş edirəm ki, mənim saata bəhs etmək olarsa, səbəbilərimi bildirməlidir.",alarm_query,True
+Mənim yuxarıda olan zəngli saatlarından biri kimi xahiroluğum var.,alarm_query,True

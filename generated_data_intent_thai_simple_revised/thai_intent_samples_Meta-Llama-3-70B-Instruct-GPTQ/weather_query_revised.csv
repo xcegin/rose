@@ -1,0 +1,101 @@
+text,label,passed_revision
+แม่คุณทราบมั้ยว่าเดือนนี้จะหนาวมากเท่าไร,weather_query,True
+คุณทราบสภาพอากาศในวันศุกร์ได้ไหม,weather_query,True
+พรุ่งนี้จะหนาวมากไหม เราต้องใส่เสื้อกันหนาวไหม,weather_query,True
+สัปดาห์นี้จะมีฝนตกมั้ย,weather_query,True
+ที่นั่นมีอากาศหนาวเย็นขนาดไหน,weather_query,True
+อากาศร้อนจังเลยใช่ไหม,weather_query,True
+อากาศตอนเช้าวันนี้เป็นอย่างไร,weather_query,True
+สัปดาห์หน้าจะเป็นฤดูใบไม้ผลิแล้วใช่ไหม,weather_query,True
+ฝนที่ตกลงมานี่เร็วขนาดไหนแล้ว,weather_query,True
+พรุ่งนี้จะหนาวหรือร้อนกว่าเดิม,weather_query,True
+ตอนเช้าวันนี้อากาศดีอยู่หรือเปล่า,weather_query,True
+อากาศ今日ร้อนจังเลยใช่ไหม,weather_query,True
+มีวิธีอื่นใดในการตรวจสอบสภาพอากาศได้บ้างคะ,weather_query,False
+วันที่เข้าพร้อมกับฟ้าที่แจ่มใส,weather_query,False
+มันร้อนจังเลยนะ สภาพอากาศเป็นอย่างไรบ้าง,weather_query,True
+ที่นั่นมีฝนตกหรือไม่,weather_query,True
+วันนี้มีแดดนิดหน่อยใช่ไหม,weather_query,True
+เมื่อวานมีฝนตกที่ไหนบ้าง,weather_query,True
+ตอนนี้มีฝนตกที่ไหนบ้าง,weather_query,True
+ฝนตกหรือไม่ตกที่นั่น,weather_query,True
+ตอนนี้อากาศร้อนมาก ควรใส่เสื้ออะไรดี,weather_query,True
+จะไปเที่ยวที่ไหนในวันหยุดถ้าฝนตก,weather_query,True
+มีฝนฟ้าในวันที่แล้วไหม,weather_query,True
+มีฝนจะตกที่กรุงเทพฯ วันนี้,weather_query,True
+วันที่ไปเที่ยวจะเป็นฤดูไหน,weather_query,True
+ยังมีฟogs ที่ภูเก็ตใช่ไหม,weather_query,True
+ขอโทษคะ สภาพอากาศพรุ่งนี้จะเป็นอย่างไร,weather_query,True
+วันนี้ฝนตกหรือไม่คะ,weather_query,True
+เมื่อวานนี้มีอากาศร้อนจังเลยใช่ไหม,weather_query,True
+ฝนตกที่นั่นมั้ย,weather_query,True
+มันร้อนจังเลยที่นี่ใช่ไหม,weather_query,True
+ช่วงนี้ฝนมีทุกวันเลยใช่ไหม,weather_query,True
+วันนี้มีแดดร้อนใช่ไหม,weather_query,True
+ตอนนี้เวลาอากาศจะเป็นยังไงบ้าง,weather_query,True
+อากาศร้อนจังเลยต้องระวังมิให้ลุกปุด,weather_query,False
+มีฝนตกที่นั่นมั้ย,weather_query,True
+ทุกคนบอกว่าวันนี้อากาศดี แต่วันนี้ฉันรู้สึกหนาวจังเลย,weather_query,True
+วันที่แล้วมีฝนตกรึเปล่า,weather_query,True
+امروزจะร้อนมากไหมคะ,weather_query,False
+พรุ่งนี้จะมีแดดร้อนหรือไม่,weather_query,True
+ฝนตกแล้วหรือยังคะ,weather_query,True
+วันพรุ่งนี้จะมีฝนหรือไม่,weather_query,True
+อุณหภูมิวันนี้ที่ไหน,weather_query,True
+มีฝนตกที่เมืองนี้บ่อยไหม,weather_query,True
+เดือนหน้าว่าจะร้อนจัดใช่หรือไม่,weather_query,True
+อากาศตอนเช้าวันพรุ่งนี้จะเป็นอย่างไรบ้าง,weather_query,True
+ที่นั่นมีสภาพอากาศแบบไหน วันนี้,weather_query,True
+ช่วงเวลานี้อากาศดีอยู่นะ,weather_query,True
+สภาพอากาศเป็นอย่างไรบ้างคะ,weather_query,True
+อากาศเช้าวันนี้ดีอยู่ คิดว่าจะ出去เดินเล่นได้มั้ย,weather_query,True
+วันพรุ่งนี้จะมีฝนตกหรือเปล่า,weather_query,True
+ในวันพรุ่งนี้จะหนาวหรือร้อนกว่านี้,weather_query,True
+เวลานี้มีฝนตกมากไหม สภาพอากาศยังเป็นอย่างไร,weather_query,True
+วันพรุ่งนี้จะมีฝนตกไหม,weather_query,True
+มีฝนตกที่ไหนในวันนี้,weather_query,True
+สภาพอากาศจะดีขึ้นหรือไม่,weather_query,True
+ฉันควร帶ร่มหรือไม่ถ้าออกไปข้างนอก,weather_query,True
+มีฝนตกที่นั่นหรือเปล่า,weather_query,True
+พรุ่งนี้จะมีพายุไหมคะ ต้องเตรียมตัวไว้ด้วยนะ,weather_query,True
+อากาศในวันพรุ่งนี้จะเป็นอย่างไรบ้าง,weather_query,True
+วันนี้อากาศร้อนจังเลย,weather_query,True
+วันที่จะไปเที่ยวจะมีแดดออกมั๊ยมี,weather_query,True
+จะมีฝนในอีกสองสามวันข้างหน้าไหม,weather_query,True
+อากาศเช้าวันนี้เป็นอย่างไรบ้าง,weather_query,True
+ตอนบ่ายจะมีฝนตกหรือเปล่า ควรเตรียมอุปกรณ์อะไรดี,weather_query,True
+คุณทราบสภาพอากาศในวันพรุ่งนี้หรือไม่,weather_query,True
+แม่คุณรู้สภาพอากาศพรุ่งนี้ไหม,weather_query,True
+อากาศเป็นอย่างไรบ้านคุณ,weather_query,True
+อากาศร้อนจัดในตอนนี้ใช่ไหม,weather_query,True
+มีเมฆมากที่นั่นคะ,weather_query,False
+พรุ่งนี้จะมีฝนฟ้าจะคลายลงไหม,weather_query,True
+เดียวนี้อากาศเป็นอย่างไรบ้าง,weather_query,True
+สภาพอากาศในวันที่จะถึงเป็นอย่างไรคะ,weather_query,True
+สัปดาห์นี้จะ雨มากแค่ไหนคะ,weather_query,True
+เมื่อวานนี้ฝนตกมั้ย,weather_query,True
+วันพรุ่งนี้จะร้อนหรือหนาว,weather_query,True
+weather วันนี้เป็นอย่างไร,weather_query,True
+ฝนตกมากที่สุดในเดือนไหนของปี,weather_query,True
+ที่นั่นมีภัยพิบัติทางธรรมชาติเกิดขึ้นบ่อยๆไหม,weather_query,False
+ตอนบ่ายสองจะอบอุ่นไหม,weather_query,True
+เมื่อวานมีพายุฝนมากใช่ไหม,weather_query,True
+คุณทราบว่าสภาพอากาศพรุ่งนี้จะเป็นอย่างไรบ้างคะ,weather_query,True
+มองในระบบดาวเทียมแสดงให้เห็นว่าอาการอากาศจะเป็นอย่างไรบ้าง,weather_query,True
+มีฝนตกที่นั่นมั้ยคะ,weather_query,True
+สภาพอากาศในภูเก็ตตอนนี้เป็นอย่างไรบ้าง,weather_query,True
+ฤดูกาลนี้อากาศเปลี่ยนแปลงมากๆเลย,weather_query,True
+วันศุกร์นี้จะเป็นฤดูร้อนที่ร้อน nhấtของปีใช่มั้ย,weather_query,True
+มันหนาวจังเลยครับ สภาพอากาศจะเป็นอย่างไรบ้าง,weather_query,True
+มีวันที่อุ่นสุดในเดือนนี้ใช่หรือไม่,weather_query,True
+วันนี้časíจะหนาวมากขนาดไหนคะ,weather_query,True
+เวลานี้อุณหภูมิเท่าไรครับ,weather_query,True
+จะหนาวขึ้นทุกวันใช่ไหม,weather_query,True
+มีเมฆมากไปหน่อยคะ สภาพอากาศจะเป็นอย่างไรบ้าง,weather_query,True
+ข่าว 天氣 วัน นี้ เป็นอย่างไร,weather_query,True
+เวลานี้ท้องฟ้ามืดมาก เลยกลัวจะเป็นพายุแรง,weather_query,True
+ช่วงนี้อากาศร้อนจังเลยค่ะ จะเป็นฤดูร้อนที่ร้อนกว่าทุกปีใช่มั้ย,weather_query,True
+วันที่มันร้อนจังเลยค่ะ จะเป็นฝนหรือไม่,weather_query,True
+วันนี้จะมีแดดร้อนหรือไม่ครับ,weather_query,True
+แม่선토บอกได้ไหม ว่า ฝนมาตอนไหน,weather_query,True
+ตอนบ่ายจะมีแดดออกมาไหม ค่ะ,weather_query,True

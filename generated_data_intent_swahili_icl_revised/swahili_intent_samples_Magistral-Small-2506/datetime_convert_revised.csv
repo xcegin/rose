@@ -1,0 +1,101 @@
+text,label,passed_revision
+Nisemelezee badilisho ya saati kutoka New York hadi London.,datetime_convert,True
+ni eneo la saati lingine ambapo nyota ni saati ishirini na mbili hivi sasa,datetime_convert,True
+saa 5 asubuhi katika Arusha na Mombasa ni tofauti ya saa ngapi?,datetime_convert,True
+kama ni saa kila mbili usiku nairobi ni saani dubai?,datetime_convert,True
+badilisha ukanda wa saati kutoka ya EAT hadi CAT,datetime_convert,True
+Kubadilishe mudda kutoka KST hadi CAT.,datetime_convert,True
+Kipindi cha waki ni saati sita alipokuwa Nairobini nini kuhusu saati hii Dar es Salaam?,datetime_convert,True
+Ikiwa ni saati nane asubuhi hapa Nairobi ni saati ngapi Zanzibar?,datetime_convert,True
+wakati ni saa tano jioni hapa Nairobi ni ngapi Dar es Salaam,datetime_convert,True
+wakati ni saati 3 usiku hapa Nairobi ni saa ngapi Dar es Salaam?,datetime_convert,True
+badilisha eneo la saa kutoka moshi hadi nairobi,datetime_convert,True
+wakatini ni saati kumi asubuhi hapa Nairobi ni saati ngapi Dar es Salaam?,datetime_convert,True
+wakati ule ni saa tano usiku hapa ni saa ngapi dar es salaam?,datetime_convert,True
+"Kama ni saa kumi jioni hapa Dar es Salaam, ni saangapi London?",datetime_convert,True
+kubadilishe saa kutoka gmt+1 hadi gmt-5,datetime_convert,True
+naomba badilisha eneo la saati kutoka EAT (East Africa Time) hadi CAT (Central African Time).,datetime_convert,True
+wakati ni saa tano jioni nchini kenya ni saa ngapi hivi sasa Dar es Salaam?,datetime_convert,True
+naomba kujua ikatukawaje saati saati kumi na tisa jioni hapa tanzania,datetime_convert,True
+ikiwa ni saati kumi na tano asubuhi hapa London ni saati ngapi Dubai?,datetime_convert,True
+kama ni saa sitini na nane asubuhi nairobi ni saati ngapi nyerere,datetime_convert,True
+kubadilis mudho wa sasa kutoka acdt kw pdt,datetime_convert,True
+wakati ni saa nne usiku hapa ni saa ngapi dar es salaam,datetime_convert,True
+"saa nyingi ni mgongo wangu, ikitaka ni saa mitatu jioni hapa Kisumu, ni saangapi hii siku Nairobi?",datetime_convert,True
+ni eneo la wakati gani tunao waziwa halmashauri kwa badiliko la sa,datetime_convert,True
+"kama ilikuwa ni saa nane usiku hapa Nairobi, ni saana ngapi hizi macho Mombasa?",datetime_convert,True
+tukutane saati 2 jioni hivi hapa Kenya - itakuwa ni saa ngapi huko Johannesburg?,datetime_convert,True
+saa kumi na minne jiona hapa Mombasa ni ngapi Nairobi?,datetime_convert,True
+badilisho eneo la saa kutoka UTC+3 (Nairobi) hadi UTC-5 (New York).,datetime_convert,True
+ni eneo gani la saati sisi ni katika tafadhali badiliko la saati,datetime_convert,True
+ni eneo gani la wakati sisi ni katika? Nawaona badiliko ya saa,datetime_convert,True
+badilisha ukanda wa saatini kutoka new york hadi london,datetime_convert,True
+ni eneo gani la waktu sisi ni katika tafadhali ubatizo wa saa,datetime_convert,True
+kujua saa hii hapa zanzibar ni saangapi tokyo,datetime_convert,True
+Badilisho eneo la saa kutoka Nyarobi hadi Zanzibar.,datetime_convert,True
+kama ni saa kumi jioni nairobi ni saani ngapi mwanza,datetime_convert,True
+senti kumi na mbili jioni katika arusha nini kuhusu saati katika nyerere,datetime_convert,True
+ikawa ni saati kumi na tano subuhi hapa ni saati ngapi zanzibar,datetime_convert,True
+kujua itakuwa saane nini jana Nairobi ikitokea East African Time (EAT) badalishwe kuwa Central Africa Time (CAT).,datetime_convert,True
+saa nne jioni katika arusha ni saangapi nairobi,datetime_convert,True
+"wakati uliopo ni saa sita asubuhi hapa Dar es Salaam, ni saa ngapi Nyerere?",datetime_convert,True
+kama ni saa magharibi 3:00 asubuhi hapa ni saa ngapi arusha,datetime_convert,True
+wakati ni saa nane jioni hapa Mombasa ni saangapi Nairobi?,datetime_convert,True
+wakat ni saati nane asubuhi hapa ni saati ngapi dar es salaam,datetime_convert,True
+Kubadilishe kipindi kutoka UTC+3 hadi UTC+1.,datetime_convert,True
+ikiwa ni saa 8 jioni hapa Zanzibar ni saa ngapi Harare?,datetime_convert,True
+naomba ujulishe: badilisha saati 9.45 kmb kutoka GMT+1 hadi GMT-5,datetime_convert,True
+kubadilisha elfu mbili mia kumi na mbili kutoka cst hadi est,datetime_convert,True
+saa sita jioni katika arusha ni saani mombasa?,datetime_convert,True
+"tukipata toka UTC+2 (Dakar) hadi UTC+1 (Lagos), wakatini ya now nini?",datetime_convert,True
+Tafadhali badilisha eneo la saa kutoka East Africa Time (EAT) kwenda Central African Time (CAT).,datetime_convert,True
+wakati ni saa tano subira hapa ni saa ngapi dar es salaam,datetime_convert,True
+badilisha ukanda wa saani kutoka london hadi nairobi,datetime_convert,True
+ikiwa ni saa kumi jioni dublin ni saangapi paris,datetime_convert,True
+wakati ni saati tano asubuhi hapa ni saani ngapi dar es salaam,datetime_convert,True
+Saa 2:45 PM Nyeri ni saa ngapi Daresalaam?,datetime_convert,True
+kubadilishe muda wa sasa kutoka cst hadi est,datetime_convert,True
+saa kila asubuhi nchini zambia ni saana ngapi hapa dar es salaam,datetime_convert,True
+saa nane jioni hapa nairobi ni saaningapi mwanza,datetime_convert,True
+unawakati hapa Arusha ni saati ngapi nairobi?,datetime_convert,True
+badilisha ukanda huu wa saa kuwa london,datetime_convert,True
+"tukihesabia saa nne jioni Arusha, nini kuhusu wakati Mbeya?",datetime_convert,True
+badilisha saa kutoka eneo la saa ya kenya hadi eneo la saa ya morocco,datetime_convert,True
+ni enei gani la saa tutakavyokuwa ndio tokyo au singapore,datetime_convert,True
+saa tisa na mbili usiku katika arusha ni nini kuhusu wakati hapa nairobi,datetime_convert,True
+hivi karibuni hapa ni saangapi harare ikawa saa kumi usiku nairobi,datetime_convert,True
+wakatini ni saati sitini na mbili jioni hapa Mombasa ni saati ngapi Kigoma?,datetime_convert,True
+kubadilishana kipindi cha saati kutoka ya GMT+3 hadi PST,datetime_convert,True
+Naomba ujue itakuwa saa ngapi kwenye saa 8 asubuhi hapa Kenya?,datetime_convert,True
+badilisha ukanda wa saa kutoka new york hadi london,datetime_convert,True
+"ikifika saa sitini asubuhi New York, ni saa ngapi Nairobi?",datetime_convert,True
+kiwa ni saa kumi na nne asubuhi hapa ni saangapi arusha,datetime_convert,True
+ni enei gani la saani tutaokaa baada ya kubadilishana nyumbani naire?,datetime_convert,True
+"Ikiwa ni saa 3 jioni Mombasa, ni saa ngapi hapa Kisumu?",datetime_convert,True
+wakati ni saa sita asubuhi hapa ni saa ngapi dar es salaam,datetime_convert,True
+saa kumi na mbili alusiku katika arusi ni nini kuhusu wakati katika nyerere,datetime_convert,True
+kubadilisha ukanda huu wa saati kuwa london,datetime_convert,True
+Badilisha kipindi kutoka EAT (East Africa Time) hadi CAT (Central Africa Time).,datetime_convert,True
+badilisha ukanda wa saati kutoka EAT hadi CAT,datetime_convert,True
+kubadilishawakati kutokabara saaa kumi na tisa usiku mpaka usaidimwishowakati ya madaraja,datetime_convert,True
+kama ni saati sitini jioni dar es salaam ni saati ngapi nairobi,datetime_convert,True
+unawakati ule hapa Tokyo ni saati ngapi New York?,datetime_convert,True
+"Naomba ujulisheni: Ikiwa ni saa mbili asubuhi hapa Kisumu, ni saangapi Dubai?",datetime_convert,True
+wakati ni saati nne jioni hapa ni saati ngapi dar es salaam,datetime_convert,True
+kama ni saa tano usiku dola ni saa ngapi nairobi,datetime_convert,True
+muda wangu wa sasa ni saa nne usiku katika Lagos; ni ngapi hii saatini Nairobi?,datetime_convert,True
+kubadilishe saati kutoka Eastern Standard Time (EST) hadi Central African Time (CAT),datetime_convert,True
+badilisha eneo la saa kutoka eneo la saza zanzibar hadi eneo la saza zambia,datetime_convert,True
+Badilisha ukanda wa saa kutoka Kigodoni hadi Washington.,datetime_convert,True
+wakati ni saa tano usiku hapa ni saangapi dar es salaam,datetime_convert,True
+badilisha eneo la saa kutoka dar es salaam hadi nairobi,datetime_convert,True
+wakatini sa 10 usiku hapa Dar es Salaam ni saa ngapi Nairobi?,datetime_convert,True
+"tulipata upepo wa badilishanaje saati yenu kutoka GMT+3 hadi GMT+1, je sasa eneo lako lipi?",datetime_convert,True
+Saa zima hivi Nairobi ni saati ngapi Dubai?,datetime_convert,True
+Nakuru ilikuwa ni saangapi wiki ya alhamisi ikawa nane usiku hii?,datetime_convert,True
+kubadilisha mudda wa sasa kutoka cst kwake est,datetime_convert,True
+mimi napenda kubadili ukanda wa saati ya kompyuta yangu kutoka New York hadi Johannesburg.,datetime_convert,True
+badilisha ukanda wa saa kutoka london hadi dar es salaam,datetime_convert,True
+badanisha eneo la saati kutoka eneo la saati ya dubai hadi eneo la saati ya dar es salaam,datetime_convert,True
+ni eneo gani la Wakati sisi ni katika harare tafadhali mabadiliko kwa saa,datetime_convert,True
+badilisha eneo la saa kutoka d. s. t. hadi c. a. t.,datetime_convert,True

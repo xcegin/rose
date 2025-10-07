@@ -1,0 +1,108 @@
+text,label,passed_revision
+Can you help me compose an email to apologize to John for missing his party?,email_sendemail,True
+Can you draft an email requesting information about company policies?,email_sendemail,True
+Could you compose an email to John sharing news of the company acquisition?,email_sendemail,True
+Compose an email to our IT department reporting the issue I’m experiencing with my laptop.,email_sendemail,True
+I'd like to send an email to my team inviting them to our weekly meeting.,email_sendemail,True
+Compose an urgent email alerting management of the unexpected server downtime.,email_sendemail,True
+How do we forward all incoming work-related emails directly to one person?,email_sendemail,False
+Can I have someone draft an email inviting all employees to attend the company picnic?,email_sendemail,True
+Could you draft up an email for me to send out next Tuesday reminding everyone of the company picnic?,email_sendemail,True
+Send an automated welcome email to all new subscribers.,email_sendemail,True
+Please set up an automatic reply feature so emails sent after hours get a response saying we'll respond when back in office.,email_sendemail,True
+I would like to send an email inviting Sarah to our upcoming company event.,email_sendemail,True
+Compose an email to Michael requesting he sends over the latest financial reports ASAP.,email_sendemail,True
+Please compose an email to David thanking him for his help during the conference.,email_sendemail,True
+I'd like to send an email to my colleague introducing myself.,email_sendemail,True
+Send an automated confirmation email to all attendees who registered for the conference.,email_sendemail,True
+Send an automated report via email to all department heads.,email_sendemail,True
+Compose an email to our IT department requesting technical support for our software issues.,email_sendemail,True
+Reply to the email sent yesterday morning if it could be done ASAP. Thanks so much!,email_sendemail,True
+Can you please draft an email to our clients summarizing their account balances?,email_sendemail,True
+Write an email to our team leader summarizing the progress we've made so far.,email_sendemail,True
+Could someone please forward me an email chain between John and Jane from last quarter?,email_sendemail,True
+Draft an email reply to Sarah confirming her attendance at tomorrow’s meeting.,email_sendemail,True
+Start composing an email asking Jane if she wants to grab lunch next week.,email_sendemail,True
+Can someone please draft an email summarizing yesterday's meeting?,email_sendemail,True
+Can you draft an email to John regarding his recent proposal? I have some questions and need clarification.,email_sendemail,True
+"Shoot Alex an update on the project status through email.
+
+Compose an email reminder to attendees of today's conference.",email_sendemail,True
+Could we write an email welcoming Sarah to her new role and providing details about company policies?,email_sendemail,True
+Send an email to Sarah and ask her if she needs any help with her task.,email_sendemail,True
+I'd like to send an email to the new marketing team lead.,email_sendemail,True
+Send an automated email notification whenever a task is completed successfully.,email_sendemail,True
+Send an automated email to all customers reminding them of our holiday hours.,email_sendemail,True
+Reply to Emily's email regarding the upcoming event.,email_sendemail,True
+Send an email to David reminding him of our meeting tomorrow morning.,email_sendemail,True
+Write an email to Rachel requesting she sends over the updated report.,email_sendemail,True
+I'd love to compose an email inviting our new colleague to join us for lunch next week.,email_sendemail,True
+Send an automated welcome email to all new customers who sign up today.,email_sendemail,True
+Send an email to Sarah saying hi and ask her if she wants to grab coffee soon!,email_sendemail,True
+Do we have any existing templates or examples of emails sent previously regarding budget reports?,email_sendemail,True
+Do you have time to compose an urgent email requesting feedback on yesterday's presentation?,email_sendemail,True
+I would like to send an automated email to all customers who have made a purchase within the past week.,email_sendemail,True
+"Reply to John's email regarding yesterday's meeting agenda.
+
+Can I get someone to draft an email introducing Sarah as our new colleague?",email_sendemail,True
+Send an automated follow-up email to all attendees of the conference we attended two weeks ago.,email_sendemail,True
+Send an automated follow-up email to customers who have abandoned their shopping carts after three days.,email_sendemail,True
+Reply to Emily’s email where we discussed our plans for vacation.,email_sendemail,True
+Compose an email to David congratulating him on his recent promotion.,email_sendemail,True
+Send an email to Sarah saying thank you so much for helping us move into our new home!,email_sendemail,True
+Draft an email to John apologizing for missing his birthday party.,email_sendemail,True
+Reply to the email sent by Michael yesterday afternoon.,email_sendemail,True
+Can you draft an email to James discussing the latest sales figures?,email_sendemail,True
+Draft an email to Rachel discussing the details of our team-building activity.,email_sendemail,True
+I want to compose an email inviting friends over for dinner next weekend.,email_sendemail,True
+Can I get your email address so I can send you all the necessary documents?,email_sendemail,True
+Can I get someone to send an urgent email to HR regarding a workplace safety concern?,email_sendemail,True
+Could you forward an urgent email from John regarding the Smith account?,email_sendemail,True
+Reply to the previous message sent by Sarah yesterday afternoon.,email_sendemail,True
+Would you mind composing an email congratulating Alex on their recent promotion?,email_sendemail,True
+"Compose an automatic reply stating ""Out of Office"" until further notice. Send it to all colleagues.",email_sendemail,True
+I need to send an urgent message to Sarah regarding today's meeting.,email_sendemail,True
+Compose an email reminding Alex that his report is due tomorrow morning.,email_sendemail,True
+"Alexa, please send an email to David reminding him of our meeting tomorrow morning.",email_sendemail,True
+Email Maria and ask her if she is available to meet next week.,email_sendemail,True
+Draft an email apologizing to the customer service department for the recent delay in shipping.,email_sendemail,True
+How do I go ahead and forward an urgent work-related issue via email?,email_sendemail,True
+Can I get someone to shoot off an email to our supplier regarding the delayed shipment?,email_sendemail,True
+Can I please get your help sending an email to our team announcing the upcoming meeting?,email_sendemail,True
+Please draft an email requesting feedback on our recent product launch.,email_sendemail,True
+"I would like to send an email to the new marketing manager.
+Send an email to Sarah thanking her for the help she provided yesterday.",email_sendemail,True
+Reply to John's email saying we'll discuss it further next week.,email_sendemail,True
+Can I get your email so I can reach out to the new team member?,email_sendemail,True
+Would it be possible to draft an email inviting our top clients to next week's event?,email_sendemail,True
+"Alexa, compose an email to Tom inviting him to join us for lunch today at noon - thanks again for your help!",email_sendemail,True
+Send an email to Sarah saying hi and looking forward to hearing back from her.,email_sendemail,True
+Can I get your approval before sending out these emails tonight?,email_sendemail,True
+Send me an email update when there is any news or changes related to our upcoming conference event please!,email_sendemail,True
+I would like to compose an email to a friend who recently moved away,email_sendemail,True
+"Can you please draft an email inviting Jane to our upcoming event?
+Email Michael requesting information on his latest report.
+Reply to Emily's email regarding the meeting next week.",email_sendemail,True
+Draft a reply to John's message thanking him for his feedback on the proposal.,email_sendemail,True
+I would like to send an email to the new marketing manager introducing myself.,email_sendemail,True
+I need someone to draft an email inviting Jane to join us for lunch next week.,email_sendemail,True
+Could you please draft an email inviting Jane to meet up next week?,email_sendemail,True
+Could you compose an email inviting Tom and Alex to join us for dinner next Friday?,email_sendemail,True
+Please compose an email introducing myself and sharing my contact information with Emma.,email_sendemail,True
+I'd like to send an email to the marketing team announcing our quarterly goals.,email_sendemail,True
+I would love to receive emails from friends and family. Could you please send an email to Adele?,email_sendemail,True
+I would like to send an email to the marketing team regarding our upcoming event.,email_sendemail,True
+Would it be possible to draft an email reply acknowledging receipt of files?,email_sendemail,True
+I would love to receive an automated reply acknowledging receipt of this email,email_sendemail,False
+Begin composing an email to thank Sarah for her contributions to our team.,email_sendemail,True
+I would like to send an email to the marketing team announcing our new product launch.,email_sendemail,True
+Reply to the email sent by HR regarding employee benefits and compensation packages.,email_sendemail,True
+I need to compose an email message so I can share information with someone.,email_sendemail,True
+I would like to send an email to Sarah inviting her to our upcoming event.,email_sendemail,True
+Send an automated confirmation email when customers complete their online orders.,email_sendemail,True
+Can I get someone to draft an email inviting John to our team meeting?,email_sendemail,True
+Draft a response to Tom's email regarding the ongoing project. Thank him for his input.,email_sendemail,True
+Automate sending birthday greetings emails to team members.,email_sendemail,True
+Reply to the email thread regarding the pending payment issue.,email_sendemail,True
+Could you write an email inviting colleagues to join us for lunch next Friday?,email_sendemail,True
+Draft an email to Emily apologizing for missing her birthday party.,email_sendemail,True

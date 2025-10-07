@@ -1,0 +1,101 @@
+text,label,passed_revision
+Tulitaki sahi wanafunzi wa shule yetu ni wasio wachangamane na machoni pamoja.,audio_volume_down,True
+"Sauti ya redio inachukia sana. Je, unagepata kwa kuking'ang'aza?",audio_volume_down,False
+Chukua hatari na punguze sauti ya video yetu katika maktaba. Wanafunzi wengine wanajipumzika.,audio_volume_down,True
+Kuna sauti nyingine ambayo ni zaidi ya kawaida na ninataki mtu akubwe njozi.,audio_volume_down,False
+"Naomboleleze ninyi ukweli ni muhimu sana katika maisha yetu yote. Kama mtu ambaye anasimulia hadithi zake, sio lazima kila kitu kitakuwa kwelikweli.",audio_volume_down,False
+Ninaombana na mtu anayepiga muziki vikali kwenye ghorofa langu jirani. Nadoa nakuuliza kama unaweza kutumia maneno safi hadi aendelee kucheza muziki wake bila kusumbua nyingine.,audio_volume_down,False
+"Kama tulivyofanya hivi karibuni, tutaweza kuendesha mashirika yetu kwa urahisi zaidi.",audio_volume_down,False
+"Nini nzuri kama mtu anapokusanyika na marafiki wake? Hivi sasa, nimemwona ukipendeza unaotengwa sana. Naomba uweze kubanda sauti yako tu!",audio_volume_down,False
+Tafadhali naomba mtiifue msemaji wetu aliyesema leo asubuhi. Anayetumia maneno yake yote na kutupatia njia ya kupata uhuru wa akili yetu.,audio_volume_down,False
+"""Habari yako? Tafadhali weka sauti yake ndogo. Sauti hii ni kubwa sana na ninaweza kusikia vizuri, na hiyo imeshika mkono."" Nimefanya kila njia ya kutangaza mapendeleo ya muda mrefu, lakini leo nilipenda kuongea moja kwa moja.",audio_volume_down,True
+Ninaombia mwanzo wa kucheza muziki wangu kwenye gharama ya chini. Tafadhali nifanyie hii neema.,audio_volume_down,True
+"Tatizo lingine lenghambe, kama unajua, ni kwamba mimi si mwalimu wa sauti. Basi, ujifunze vikwazo vya kuandika 'lower' katika Swahili, na tumiao!",audio_volume_down,False
+"Kwa upende wake, chagua upendo mwingine, basi ujionyeshe kwa kutumia sauti nyepesi tu.",audio_volume_down,False
+"Sauti ni kubwa sana, ninaomba unilowe!",audio_volume_down,True
+"Ninapenda kusaidiana nawe. Je unigeukie sawa, nchi yetu ni ya watu wa amani.",audio_volume_down,False
+"Kuna wakati ambapo sauti ni muhimu, linalofaidi tuongee, bila kuipendelea. Sanaona wewe unaweza kufanya sehemu ya nguvu ya audio zifanye kazi vibaya.",audio_volume_down,False
+"Sikipendi zaidi sana kama hii ndiyo jaribio la mwisho linalokuza. Naomba ulower kisa, nilikuwa nimelala!",audio_volume_down,True
+"Hii imeshaendana, watu hawaoni wasichana watoto. Wewe huweza kutumia meza za audio ili usaidie upande wa kilimani.",audio_volume_down,False
+"Bwana/msichana, tafadhali, niseme moja tu. Naona unakuwa kama mtu mbaya wa kutumia loudspeaker zaidi kuliko lazima. Unaruhusu kabisa kama mtoto wangu anapata migreno na sauti hiyo?",audio_volume_down,True
+Tafadhali punguzi sauti ya radio ya eneo la ofisi. Sauli kubwa inawakora shughuli zetu.,audio_volume_down,True
+Kwa furaha nitakubali kama mtumishi wangu atachukulia na kutengeneza sauti hii ya TV kushuka. Shikamoo!,audio_volume_down,True
+"Mgeni anapotembea nyumbani, sauti hiyo imenifanya kumwonea njano. Naomba uweke volume katika hadhi ya kitambulisho.",audio_volume_down,True
+"Tafadhali, weza ninyi mkubwa sauti ya TV yenu. Ni ngumu kufikia ukwasi wangu.",audio_volume_down,True
+"Naomsha na mimi ninaweza kufungulia daraja la haki. Hivyo basi, piga kelele sawa na yeye aliyekuwa anasema.",audio_volume_down,False
+"Wakati ule ulipokuwa na mchanga mkubwa sana, nilikosa njia ya kutembea ndani yake.",audio_volume_down,False
+"Ninapokutana na wewe, ninaomba mimi niweze kufanya maombi ya kuongeza sawa kwa kiwango cha sauti. Asante.",audio_volume_down,False
+"Wewe, ndugu yangu, utachukua nguvu gani kufundisha ndugu wangu kucheza maneno kwenye mitindo ambayo wengine hataki kusikia?",audio_volume_down,False
+"Nimejua kwamba mimesikiliza vibaya mara nyingi, basi ninachohitaji sasa ni upepo mpya katika eneo la sauti zenu. Naomba msifue machoni!",audio_volume_down,False
+"Tabasamu yako ni vizuri sana, lakini sasa ninaomba uwe na upendo wa kupunguza sauti ili tuweze kusikiliza pamoja bila kubambua masikio yetu.",audio_volume_down,True
+"Mimi si nafuu na sauti hiyo, naomba ukuzwe.",audio_volume_down,True
+"Hivyo basi, hatutafai kusumbua maisha yako katika hali zisizohitaji.",audio_volume_down,False
+"Sauti zenu zimekuwa sehemu muhimu ya majira, ila sasa ni kama mizigo mitupatupate. Tafadhali, punguze idadi ya decibel!",audio_volume_down,True
+"Suala la masaa hizi: Je, unafikiria mimi ninaonekani kama msisimu au mpangilio wa sauti?",audio_volume_down,False
+"""Shikamoo, tena shukrani kwa utawala wake. Tafadhali, chagua upya kama ukitaka kusoma kwenye jaribio la upepo."" Hizi hazifai kuendesha katika eneo ambapo watoto wanatembeana kila siku asubuhi.",audio_volume_down,False
+Unapendelea kusikiliza muziki kwa sauti kubwa? Tafadhali punguzeni ili sio vile sawa?,audio_volume_down,True
+"Kupata umbile la kutuliziana ni muhimu sana katika maisha yetu. Vibali vingine vilivyoumbwa na yeye wanamfanyia machungu, basi tunafaa kurekebisha hilo haraka.",audio_volume_down,False
+Kuna nchi nyingine ambazo huijaribu mbinu hii ila bado si imefanikiwa.,audio_volume_down,False
+"""Polepole, tafadhali wasihusishe watoto wawili katika mafunzo ya zaidi. Mimi ninaona umeme umaenea kabisa na zote ni muhimu.""",audio_volume_down,False
+"Hii si kinyume, baleni! Nilikuwa nataka kutulia na kusoma vitabu vangu, lakini umechangia dhati! Ndugu, punguze ng'ata hadi ukingine mkono!",audio_volume_down,True
+Naomba na wewe unilowe sauti yako. Sauti yako inachukua mkono wangu sana lakini sasa imewaweka katika hadhira.,audio_volume_down,True
+"Ninapomwambia mtu yoyote anayesogea kando yangu, ""Tafadhali nchiwe sauti ya muziki wako. Ninaomba na kutumaini unaelewa umaskini wa sauti."" Nimejaribu kufikiria namna nyingine ili kupata umilisi bora.",audio_volume_down,True
+Ninapendelea mwenyeji wa bar ya sauti kuonyesha upendo kwa wageni na kudonda sauti. Shikamoo!,audio_volume_down,False
+Je ninaweza kutekelea ombi la kubarua sauti? Nimeshikana pale nilipoanza kutazama hawa!,audio_volume_down,False
+Naomba unaweza kuniuliza jinsi gani unavyopata umbo la kinywa lolote?,audio_volume_down,False
+"Ndugu yangu, naomba upunguze sauti ya muziki. Ninaumwa na sauti hiyo.",audio_volume_down,True
+"Kuna sauti kubwa sana kwenye ofisi yetu, na ninaumizwa. Je, ungependelea kushauri watu waondolee sauti?",audio_volume_down,False
+Ninapotumia kinywa chako hivi karibuni na ninaomba msaada wako ili kubaini kipimo cha kinywa kinachohitajiwi. Naomba uweze kunionyesha njia iliyokubwa ya kutambua ukingo wa kinywa.,audio_volume_down,False
+"Sauti yako inatofautisha ujio wake, lani wewe umechangia moyo wangu wa kutosheleza ninyi.",audio_volume_down,False
+"Mimi sio na umaskini wa sauti, lakin nami nadhani ni muhimu kupata moyo wako katika suala hilo. Kama utaweza kutengeneza sauti zenu zaidi, nitashukuriana sana.",audio_volume_down,False
+"Nimejaribu kupiga simu mararo, lakini sauti yenu bado ni juu kama awali. Naomba mfanyaye chochote ilichukue hatari yetu.",audio_volume_down,False
+"Hivyo basi tulionyesha upendo wa pamoja, na tulifanya vyakula vya jioni pamoja. Lakini leo sauti yako ya TV imeanza kuumiza masikio yangu!",audio_volume_down,False
+"Eeh, ndio hali iliyopata, bado unatulia hadi sihwi! Si hivyo tunaumiza matakwa ya jirani zetu. Tafadhali, weka sauti chini.",audio_volume_down,True
+Mimi na rafiki zangu tunasoma vitabu hapa. Tafadhali punguze sauti ya televisheni ilikuwe mkubwa sana.,audio_volume_down,True
+Ninapendelea mwezi wa zamani naomba uipate sawa ya kutekelezwa hivi karibuni. Naombolea mwenyeji wangu kucheza muziki kwa sauti ndogo zaidi.,audio_volume_down,False
+"Mpenzi wa kuonja, kama wengine tunafanya kazi leo, basi ni muhimu tuondolee maovu ya sauti. Shikamoo!",audio_volume_down,False
+"Naomba uzingatie harakati zenu za nyumbani. Kama unachukulia msamaha wangu, kumbuka kwamba sauti zetu ni muhimu kama vile wazo zetu - basi tutafute ufahamu uliobaridi!",audio_volume_down,False
+"""Hujui lolote lililosababisha hali halisi. Tafadhali punguze sauti iliyoweka, nitakuwa furaha kushiriki kwenye malengo yenu.""",audio_volume_down,True
+"Hii sauti haijaendelea kwa muda mrefu; tafadhali, lowe!",audio_volume_down,True
+Ninapendelea kama mtu wa hali ya juu niweze kupata ushauri kwa jinsi ya kutumia sauti nzito katika mazungumzo yetu.,audio_volume_down,False
+Ninapokuta na sauti zote hizi za kipindi hiki. Je ninaweza kuomba msaada wako ili niweze kupata amani ya akili?,audio_volume_down,False
+"Wapi aliyekuchagua vibali hivi? Nilifuta mipango yake bila kuchaguliwa, na sasa nataka ikubweshwe ili nirejelee mapenzi yaliotokea.",audio_volume_down,False
+"Pole pole, kila mkono anayetegemea, naona kuna ukwasi wa maneno yako. Je, unaweza kubana hadhihadi?",audio_volume_down,False
+"Tafadhali, nifanyeje kama ninaweza kutuliza sauti ya TV? Imefika saizi mbaya sana.",audio_volume_down,True
+Hujui kabisa jinsi gani ninavyoendelea na maneno yangu? Ninaomba ukipange sauti ndugu yangu ili tuweze kujadili suala hilo bado bila shida.,audio_volume_down,True
+"Mpenzi wangu, sio kwamba sinependa muziki, baloney, lakini leo nina shida na kucheza na vipimo vyangu. Unaweza kufanya kidogo na kubanda sauti ya speaker zote?",audio_volume_down,True
+"Hata mimi nitakubali mapema, lakini kwanza muondoke mbioni, kisha ujifunze ukamelezo katika njia zingine.",audio_volume_down,False
+"Ninapenda kila mtu katika nyumba hii, lakini ninachokaswa sana ni sauti kubwa ya stereo. Je, naomba nchiwe msaada wangu na punguza sauti ilipelekeze?",audio_volume_down,True
+Unaweza kusubiria na kufanya sauti yako kidogo chache? Mimi najitosa sana kama si sahivi.,audio_volume_down,True
+"Nini niningi ninaomba msaada wako ili kuboresha ujumuishi wa kundi. Kwa sababu ya vibali vya nyumbani zilizoendelea hadi mapema, sikuziwa na vizuri.",audio_volume_down,False
+Hujui unaweza kuwatisha watoto wengine waleleaje sauti nyingine? Sauti yako imekwisha ikashinda sauti ya akili yangu!,audio_volume_down,False
+"Ninapomwambia mwenyeji wa gharama hii kama wangu, nchi yake ni ya ngumu sana na ninahitaji amani. Je, unaweza kubaki sawa na kunyima sauti ya music yako? Nimeshindwa kusikiliza roho yangu!",audio_volume_down,True
+"""Jambo rafiki! Unajua kwamba nimeshuhudia sahihi ya majaribio ya upanzi. Tafadhali weka sauti ndogo hadi nitoke au unachohitaji."" Hii ni jinsi gani nimekuzwa kufundisha vitu vyangu.",audio_volume_down,False
+"Tulikuwa tunasikiza muziki kwa sauti ndogo hadi sasa, lakini leo ni imara mno. Naomba msaade wangepangua ili wasio na umbo la kuonja.",audio_volume_down,True
+Ninapendelea ninyi mnaweza kudondosha sauti ya muziki hivi karibuni. Ninaomua na kazi leo.,audio_volume_down,True
+Nimejaribu kufanya vitu mingi lakini sasa ninakutaka msaada wako kuendeleza vitu vingine.,audio_volume_down,False
+Unakaribuwa kwenye eneo linalohusiana na majukumu yako. Unaweza kujua vikali kuhusu matatizo yanayoendana na upepo wa hewa.,audio_volume_down,False
+Ninapenda kusikiliza sauti yako ila leo nilifanya kosa cha kuwa machoni na haijafanikiwa kugawanyika.,audio_volume_down,False
+"Mimi si mtu anayependa kurudisha jambo lolote, lakini leo ninatukwa na hisia zaidi ya ukweli: kuna jaribu ya kuzidisha sauti?",audio_volume_down,False
+Mzima tuongeanee na utulivu; badalani ndoto zetu kwa usikivuli na kusisimua sauti yetu pamoja!,audio_volume_down,False
+"Moyoni mmoja, ninaombaa usamehe, lakinini nafutwi na sauti nyinginezo.",audio_volume_down,False
+"Kuna watu walio angani nje, na sauti yenu inachanganya mazungumzo yetu. Tafadhali punguze idhaa.",audio_volume_down,True
+"Je, unaelewa kwa ukweli unafaa kutumia sound system yako kila saa? Sina umaskini kwa michezo yako, bali ninarudishwa hadi eneo langu la uzembe.",audio_volume_down,False
+"Kwangu, basi... Kuna umuhimu wa kutumia sauti ifuatayo? Naona ukali huo umaathirika kwa afya yangu.",audio_volume_down,False
+"Bwana/mshikiwazi, si kwa ajab haraka, lakini leo kwangu hakuna nafasi ya kusikia kitenzi kama hicho.",audio_volume_down,False
+"Tafadhali, mnakaribu kuonyesha upole wa kuchangia na kurejesha sauti ya radio chini kama iko juu sana. Asante!",audio_volume_down,True
+"Kama unaweza kuangalia katika eneo langu, unapata kutaka kumpa mtazamo wangu kuhusu jinsia la sauti? Nawaombolee usisitike.",audio_volume_down,False
+"Naombeni mpunguze sauti yako ya radio. Ninaomwambia mara kadhaa, lakini basi kwenye utafiti huo?",audio_volume_down,True
+"Tafadhali, wee hujaelea kuonjelea maisha yako? Kama vile sio raha, ushindwe, tuambie kitu kinachohitaji kufanywa!",audio_volume_down,False
+"Habari za mapema leo? Naomba msaidie kupunguza sauti ya stereo, ni chini sasa.",audio_volume_down,True
+"Tafadhali, nini unaweza kufanya ili sauti isumuliwe?",audio_volume_down,True
+"Sauti ya makumbusho hayo ni ya kutisha, na watoto wangu wameanza kujeruhiwa. Tafadhali, shauri wao kuziita sauti ndogo zaidi.",audio_volume_down,True
+"Tabasamu ni nzuri, lakini sauti yako inawanyesha masikio yangu. Je, ungeshinda kipimo cha sauti hivi?",audio_volume_down,True
+"Ninapenda kufanya kazi pamoja na wewe lakini vibali vyang'anyange vinachukia moyo wangu. Je, ungekubaliana na mimi kuhusisha tena hivi?",audio_volume_down,False
+"Kila mara nilipokaribu hapa, sauti ya audio ikikuwa imezidi. Naomba tupelekee kwenye umbo lolote.",audio_volume_down,True
+Unajua je ni vipi namna nyingine za kupata maji katika eneo lenye changamoto? Kama wewe ulikuwa pale ungefanyaaje?,audio_volume_down,False
+Tatiza linaloendana nasi ni vibali vyotevyo ambavyo husababisha ghusura kwenye mafunzo yetu. Naombeni mnamzishie sawa ilipokwisha kuweka wakati zaidi ya masaa manne.,audio_volume_down,False
+Siko dhahiri katika jambo lolote linalofanyika. Nami ninajua haja yetu ni kutembelea sehemu nyingine iliyokua.,audio_volume_down,False
+"Anzae, naomba ujiendelee na kurudisha sauti hii hadi inapambana na mawazo yako.",audio_volume_down,True
+Mimi nimesikia kuhusu mbinu zingine za kujifunza Swahili. Unaona je ni vyema?,audio_volume_down,False
+"Mara moja tulionyeshua upendo kwa juu, lakini sasa imekuwa chimbwi. Tunasikiliza kinaduni tu, badala ya kusikiliza zisifo zetu. Unarithi mchango wake?",audio_volume_down,False

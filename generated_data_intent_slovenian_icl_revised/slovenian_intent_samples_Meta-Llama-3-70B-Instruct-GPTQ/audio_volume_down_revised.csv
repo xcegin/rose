@@ -1,0 +1,174 @@
+text,label,passed_revision
+"Povej, če lahko znižamo glasnost!",audio_volume_down,True
+Zmanjšajmo glasnost na polovično ravni!,audio_volume_down,True
+"Znižaj glasnost, da ne moteči drugih",audio_volume_down,True
+Zmanjšaj glasnost za pet odstotkov,audio_volume_down,True
+"Utiši zvok, prosim.",audio_volume_down,True
+"Prenizko glasno, lahko spreminjam?",audio_volume_down,True
+"Žal mi je preglasno, prosim utenij!",audio_volume_down,True
+"Prosim, znižaj glasnost, da slišim bolje.",audio_volume_down,True
+"Glasnost je preglasna, utišaj jo!",audio_volume_down,True
+"Znižaj glasnost, da ne mote drugi!",audio_volume_down,True
+"Tihajo, prosim!",audio_volume_down,False
+"Preglasno igrajo, utiši jih!
+Znižaj glasnost za polovico.",audio_volume_down,True
+"Zmanjšaj glasnost, prosim, ker me moti.",audio_volume_down,True
+"Lahko govoriš še tiše, prosim!",audio_volume_down,True
+"Žal mi je preglasno, utiši zvok",audio_volume_down,True
+"Prijazni, znižajte glasnost!",audio_volume_down,True
+"Žal mi je, ampak glasnost je preglasna!",audio_volume_down,True
+"Tisti glas je preglasen, lahko ga znižaš?",audio_volume_down,True
+Utišaj ta glas!,audio_volume_down,True
+"Stisnjeno tipkanje, ali pa znižaj glasnost.
+Tišja glasba, prosim.
+Glasnost je preglušna, utiši jo.
+Povečanje glasnosti ni potrebno, lahko jo znižam.",audio_volume_down,True
+"Znižaj občutljivost zvoka, prosim.",audio_volume_down,True
+"Prosim, utiši Glasnost",audio_volume_down,True
+Znižaj glasnost predvajača!,audio_volume_down,True
+"Utiži to glasnost, če moreš.",audio_volume_down,True
+"Prijazni, ali lahko znižaš zvok?
+Utiži, prosim, ta zvok je preglasen!
+Glasnost je previsoka, lahko jo znižaš?
+Znižaj jo, prosim, mojo uho boleče.",audio_volume_down,True
+"Že preglasno, lahko znižamo volumen?",audio_volume_down,True
+"Glasnost je previsoka, lahko jo znižaš?",audio_volume_down,True
+"Zmanjšajjo, da jih ni tako glasno!",audio_volume_down,True
+"Prosim, znižaj glasnost na osem odstotkov!
+Trenutna glasnost je previsoka!
+Utiši glasnost, ko se gleda film!",audio_volume_down,True
+"Tiše, prosim, glasnost je premočna",audio_volume_down,True
+Stisni glasnost navzdol!,audio_volume_down,True
+Lahko bi bil malo tiše,audio_volume_down,True
+"Zvočniki so predglih, utihi jih, prosim!",audio_volume_down,True
+"Znižaj glasnost, da ne moti!",audio_volume_down,True
+Lahko bi bil zvok malo tiši?,audio_volume_down,True
+Lahko ga zmanjšaš? Glasnost je previsoka,audio_volume_down,True
+"Tisti zvok je pregluš, lahko ga znižaš?!",audio_volume_down,True
+"Ni mi všeč tako glasno, znižaj!",audio_volume_down,True
+"Prosim, utišaj zvok za polovico",audio_volume_down,True
+"Stisni tipko za zmanjšanje glasnosti.
+Tišja glasba, prosim.
+Kako zmanjšam glasnost na tem televiziji?",audio_volume_down,True
+"Prosim, znižaj še malce glasnost.",audio_volume_down,True
+"Ni mi všeč tako glasno, lahko ga znižaš?",audio_volume_down,True
+"Preglasen je, znižaj",audio_volume_down,True
+Morda lahko znižaš glasnost še malce?,audio_volume_down,True
+"Stisnjeno govoriš, lahko znižaš glasnost?",audio_volume_down,True
+"Zmanjšaj moč zvoka.
+Utiši glasnost, zdaj.
+Glasnost je previsoka, utišaj jo.
+Prosim, znižaj zvok za polovico.
+Tišja glasba, prosim.",audio_volume_down,True
+"Zmanjšaj glasnost, da bom lažje slišal!",audio_volume_down,True
+"Lahko bi bil zvok nekoliko tišší?
+Utiži tone, prosim!
+Znižaj glasnost za en decibel.
+Prosim, utišaj glasnost!
+Zmanjšaj glasnost na polovico, prosim!",audio_volume_down,True
+"Glasnost znižaj na minimum.
+Ta glasnost me razdraži, utišaj jo.
+Naredi, da bo glasnost nižja.",audio_volume_down,True
+"Žal mi je, ampak moram znižati glasnost.",audio_volume_down,True
+"Prenošenje glasu je previsoko, znižaj ga!",audio_volume_down,True
+Znižaj volumen na polovico.,audio_volume_down,True
+Zmanjšaj volumena na petdeset odstotkov!,audio_volume_down,True
+"Želi si, da bi bila glasnost manjša.
+Ni mogoče, da bi bil glasnost nižja?
+Glasnost je preglasna, znižaj jo.",audio_volume_down,True
+"Prosim, znižaj glasnost, da lahko razumljivo govorimo!",audio_volume_down,True
+"Znižaj glasnost, to je preglasno!
+Prosim, utišaj svojo glasnost!
+Ni mi všeč tako glasno, znižaj jo!
+Želim mirnejše okolje, znižaj glasnost!",audio_volume_down,True
+"Žal mi je, ampak moram vprašati, če lahko znižaš glasnost?",audio_volume_down,True
+"Glasnost je prevec glasná, lahko jo znižaš?",audio_volume_down,True
+"Zvočnik deluje preglasno, utišaj ga!",audio_volume_down,True
+"Prosim, znižaj šumu v ozadju.",audio_volume_down,True
+"Lepo, če bi bilo manj glasu.
+Kako znižam glasnost?
+Želim, da glasnost znižem.",audio_volume_down,True
+"Glasnost je preglosna, utišaj jo!",audio_volume_down,True
+"Lahko bi bil glasenek, če ga znižaš?",audio_volume_down,True
+"Utiži glasnost na minimum!
+Žal mi je preglasno, znižaj!
+Prijazni, lahko bi bilo tiše?
+Znižaj občutljivost zvoka!",audio_volume_down,True
+Tišji! To je preglasno!,audio_volume_down,True
+"Poženi, znižaj glasnost!",audio_volume_down,True
+"Tišja glasba prosim!
+Zmanjšaj zvok za polovico!
+Glasnost je že dovolj visoka, utihni jo malo!",audio_volume_down,True
+"Zmanjšajmo glasnost, prosim!
+Naredi, da bo manj glasno!
+Prosim, utišaj ta glasnost!
+Ne sme biti tako glasno, znižaj!
+Znižaj ga, da lahko delam!",audio_volume_down,True
+"Preglasno je, utišaj malo!",audio_volume_down,True
+"Počasnejše, prosim, znižaj glasnost.
+To glasno urejanje me razdraži, znižaj ga.
+Ne morem več to glasnosti, znižaj jo.
+V redu, znižaj glasnost, hvala.",audio_volume_down,True
+Stisni tipko za znižanje glasnosti!,audio_volume_down,True
+"Prijazni, ali lahko znižamo glasnost?",audio_volume_down,True
+Stisni tipko za zmanjšanje glasnosti!,audio_volume_down,True
+Zmanjšaj volume na petnajst odstotkov,audio_volume_down,True
+"Slišim slabo, znižaj glasnost, prosim!",audio_volume_down,True
+"Preglasno mi je, prosim utišaj!",audio_volume_down,True
+"Glasnost je preglasna, znižaj jo, prosim.",audio_volume_down,True
+"Znižaj glasnost, prosim!
+Naredi to tiše.
+Zvok je prehuden, lahko ga znižaš?
+Utiži tone, prosim.
+Zmanjšaj glasnost na minimum!",audio_volume_down,True
+"Zmanjšaj glasnost na pol!
+Glasnost je previsoka, utišaj jo!
+Znižaj zvok, da slišim bolje!",audio_volume_down,True
+"Prijazni, lahko bi bil malo tiše",audio_volume_down,True
+"Zakrij glasnost, prosim.
+Glasnost je previsoka, utišaj jo.
+Lahko bi bilo tiše, prosim.",audio_volume_down,True
+"Prosim, utišaj glasnost, da bom lažje slišala.
+Slišim te slabo, prosim znižaj glasnost.
+Glasnost je premočna, lahko jo znižaš?",audio_volume_down,True
+"Znižaj zvok, ker se komaj čujem.",audio_volume_down,True
+"Zvok je preglasen, lahko ga znižaš?
+Prosim, utišaj malo, slušam radio.
+Naredi, da zvok ni tako glasen.
+Znižaj glasnost, ko se oglasi alarm.",audio_volume_down,True
+"Utiži zvočnike, prosim!
+Znižaj še malce glasnost, prosimo.",audio_volume_down,True
+"Znižaj volumena!
+Tišja glasba, prosim!
+Zvočniki so preglasi, utišaj jih!
+Glasnost je previsoka, znižaj jo!
+Znižaj zvok, prosimo!",audio_volume_down,True
+"Utiši glasnost, prosim",audio_volume_down,True
+Lahko bi bil malo tiše?,audio_volume_down,True
+"Lahko bi bilo tišje?
+Ni mi všeč tako glasno, utišaj!
+Tone utiši, prosim.
+Zmanjšaj glasnost na pol.
+Preglasno je, utišaj!",audio_volume_down,True
+"Znižaj glasnost, ker je preglasno!",audio_volume_down,True
+"Znižaj mojo glasnost!
+Zmanjšaj volumena na minimum.
+Naredi, da ni več tako glasno!
+Znižaj to glasbo, prosim.
+Tišja glasba, prosim.",audio_volume_down,True
+"Ti glasnosti že boljšno, lahko jo še malo znižaš?",audio_volume_down,True
+"Utiži glasnost, prosim",audio_volume_down,True
+"Slišim vas slabo, znižaj glasnost!",audio_volume_down,True
+"Utiši zvoke, prosim",audio_volume_down,True
+"Glasnost je previsoka, utiži jo, prosim!",audio_volume_down,True
+"Znižaj moj zvok!
+Kako znižam glasnost?
+Znižaj glasnost, da lahko slišim ostale.
+Znižaj glasnost zvočnikov, prosim.",audio_volume_down,True
+"Znižaj občutljivost zvočnika.
+Utiži zvok, prosim!
+Ni slušati, utišaj glasnost.
+Lahko bi bil zvok nekoliko tišší.
+Znižaj glasnost, da slišim bolje.",audio_volume_down,True
+"Preglasen je, lahko ga znižaš?",audio_volume_down,True
+Lahko bi bil malo tiše.,audio_volume_down,True

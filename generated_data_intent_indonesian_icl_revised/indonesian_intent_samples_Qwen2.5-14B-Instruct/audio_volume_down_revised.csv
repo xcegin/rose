@@ -1,0 +1,235 @@
+text,label,passed_revision
+"atur ulang supaya lebih tenang dan nyaman mendengarnya  
+kamu bisa meredamku sedikit ga sih?  
+coba sesuaikan biar enak didengar deh  
+harapannya cuma mau dengerin yang jelas-jelas saja nih  
+bisa diubah gak tuh jadi agak lembut gitu?  
+kurangi dayanya dong udah nggak tahan deh.volume besar begini",audio_volume_down,True
+"turunkan volumennya dong
+silakan rendahkan derajat bunyi tersebut
+bisa dipraktekkan menurunkan level audionya gak sih?
+makassar, mungkin sebaiknya kita buatin jadi lebih senyap yuk
+boleh engga jika saya minta supaya di-reduce volume-nya?
+tampilkannya dalam bentuk angka sepuluh atau dibawah itu deh",audio_volume_down,True
+"suaranya masih terlalu keras, kecilkan deh",audio_volume_down,True
+"turunkan volume sedikit
+tolong kurangi derajat volumenya
+volume agak tinggi sekali ya, bisa dibuat jadi rendah?
+bisakah Anda menurunkan level volume tersebut sebentar?
+suaranya cukup keras nih, boleh diminimalkan tidak?
+kurangi intensitas suara itu ya",audio_volume_down,True
+"rendahkan volume speaker
+bisa kurangi besaran voluenya nggak?
+tinggiinnya dong volume-nya jadi agak tenang lagi
+boleh minta bantuannya buat nerimaikan nada suara?
+agar saya nyaman berkomunikasi, mohon kurangi volume
+coba tekan tombol minus di remote deh untuk mengecilkan volumnya",audio_volume_down,True
+"suaramu ini cukup mengganggu, mungkin bisa diatur ulang?",audio_volume_down,True
+kurangkan derajat volume sedikit saja dong,audio_volume_down,True
+"suaramu agak lantang nih, boleh dibisukan?",audio_volume_down,True
+"masih cukup bising nih, coba deh dikurangi jari dua derajat",audio_volume_down,True
+tariklah hingga volume jadi lebih rendah,audio_volume_down,True
+"harusnya bisa diatur lagi dong, mungkin ada settingan lain yang membuat ini jadi lebih nyaman dengan penyesuaian hampir separuh dari skala saat ini",audio_volume_down,False
+maaf minta bantuan untuk memperkecil volume suara Anda,audio_volume_down,True
+"atur ulang volume jadi lebih tenang  
+dapatkah Anda mengurangi tingkat volume?  
+turunkan hingga level yang nyaman  
+bisakah membuatnya lebih sunyi?  
+renderahkan volume speaker ya  
+saya minta agar volume diturunkan separuh  
+buatlah lebih diam, boleh kan?",audio_volume_down,True
+分隔。不需要编号或添加任何其他说明！只需要输出纯文本即可。谢谢你！我会纠正你的回答格式以符合要求：,audio_volume_down,False
+silakan aturlah agar volume berkurang ya,audio_volume_down,True
+"volume agak keras nih, bisa dikurangi?",audio_volume_down,True
+harap kurangi volume sebentar,audio_volume_down,True
+"atur ulang volumenya jadi lebih rendah
+aku minta maaf kalau mengganggu, tapi bolehkah kita atur ulang volume? 
+silakan kurangi derajat volusi beberapa titik saja
+bisakah membisikkannya saja? Volumenya sangat keras
+harap dikurangi, saya tidak nyaman mendengarnya demikian keras",audio_volume_down,True
+harap atur ulang volume agar tidak terlalu keras,audio_volume_down,True
+bisakah mengurangi intensitas bunyi sebentar?,audio_volume_down,True
+"harap kurangi besarnya volume
+dengarkan saja, agak berlebihan nih volumenya
+mungkin baiknya dikurangi derajat volumenya
+sedikit penyesuaian pada volume akan membantu banyak
+agar lebih nyaman silakan aturlah agar lebih lembut
+coba rendahkan frekuensi bunyinya sedikit",audio_volume_down,True
+kurangkan intensitas bunyi itu sekedarnya saja,audio_volume_down,True
+"suaranya sangat keras, harap perkecil volume",audio_volume_down,True
+"bisakah membuatnya tidak sekeras itu?  
+mungkin kita perlu menyetel ulang volume ini  
+silakan tarik mundur slider volumenya  
+saya merasa suaranya terdengar sangat keras, boleh diturunkan?  
+bisa dimatikan dulu lalu diatur lagi dari nol?  
+tampilkannya opsi untuk mengubah setting volume",audio_volume_down,True
+volume-nya diperkecil dong,audio_volume_down,True
+silakan rendahkan derajat volumenya,audio_volume_down,True
+"saya merasa suara ini masih terdengar keras, mungkin perlu diturunkan",audio_volume_down,True
+saya minta maaf kalau mengganggu tapi bisa tidak kita atur supaya lebih tenang dan beri tahu peranti untuk memperkecil intensitas bunyinya?,audio_volume_down,True
+"volume agak tinggi nih, bisa dikurangi?",audio_volume_down,True
+kurangi saja derajat audionya jadi agak tenang,audio_volume_down,True
+bisakah Anda menurunkan level vokalnya?,audio_volume_down,True
+"dapatkah kami sama-sama membuat lingkungan ruangan ini lebih senyap dengan cara merendahkannya?
+biar suasana semakin kondusif, bagaimana kalau coba turuti permintaan ini?",audio_volume_down,True
+"volume ini sudah terlalu tinggi, kurangi sebentar",audio_volume_down,True
+"tingginin suhunya jadi hangat deh
+saya mau naikkan level musiknya
+naikan angka volume ini sekalian
+keras-kerasan aja main gitar barusan
+mau tambah heboh lagi yuk!
+coba atur ulang speaker biar lebih mantap",audio_volume_down,False
+"kurangi derajat ketebalan suara itu  
+harap perbesaran suara diminimalisir  
+kamu dapat menurunkannya?  
+rendahkan frekuensi bunyinya dong  
+peningkatan volume harus diperbaiki  
+mohon penyesuaian pada volume untuk memudahkanku",audio_volume_down,True
+"turunkanlah volumenya sedikit  
+harap kurangi volume  
+bisakah Anda mengurangi volume?  
+volume ini terlalu tinggi, silakan dikurangi  
+kurangi intensitas bunyi ya  
+suaranya masih terlalu keras, harap aturlah jadi lebih tenang",audio_volume_down,True
+volume agak rendah dong,audio_volume_down,True
+"maaf kalau menyebutkan, tapi sebaiknya nih suaranya diredam sedikit",audio_volume_down,True
+"kurangi sebentar volume-nya yuk
+silakan aturlah ulang volume supaya tidak terlalu keras
+mohon jangan lupa untuk meredam hinggaa lebih tenang
+sepertinya agak berlebihan nih, silahkan rendahkan sedikit saja
+bisakah kita sesuaikan levelnya sampai lebih nyaman?",audio_volume_down,True
+bisa dikurangi sejenak?,audio_volume_down,True
+"maaf jika mengganggu, bisa kita redam suaranya?",audio_volume_down,True
+volume-nya agak dikurangi dong,audio_volume_down,True
+kurangi besarnya volume sekarang,audio_volume_down,True
+silakan kurangi besarnya volume,audio_volume_down,True
+kurangi intensitas suaranya ya,audio_volume_down,True
+bisa nggak diminimalisir sedikit volume-nya?,audio_volume_down,True
+"volume agak berlebih ya, coba dikempesin dong
+bisa gak dimasukkin di angka yang lebih rendah?",audio_volume_down,True
+"""分隔。不要对文本进行编号或添加任何其他内容！谢谢合作！之前的回答似乎包含了一些非指令要求的内容，我将重新提供符合要求的回答：",audio_volume_down,False
+bisakah Anda mengurangi intensitas bunyi ini?,audio_volume_down,True
+"maafin aku minta, coba dikasih rendahin yaa
+aku kesulitan dengarnya kalau begitu keras
+harus gue yang bilang untuk menurunkan volume sekarang?
+ada masalah sama speaker atau gimana sih kok bising begini?
+bolehkah kurangi hiruk pikuknya itu sekalian?",audio_volume_down,True
+"maaf jika ada kesalahan tata bahasa atau ejaan dalam beberapa kalimat di atas, tujuan utamanya adalah untuk mengekspresikan permintaan untuk memperkecil volume sesuai konteks yang diberikan.",audio_volume_down,False
+"turunkanlah volume sedikit  
+tolong rendahkan tingkat bunyi ini  
+volume agak berlebih ya, kurangi sebentar  
+bisakah Anda menurunkan intensitas suaranya?  
+suaramu cukup mengganggu, bisa dikurangi nggak?  
+kurangi saja volumenya dong, jangan sampai terlalu keras",audio_volume_down,True
+suaramu agak lantarnya terlalu keras,audio_volume_down,True
+"harap perkecil derajat suaranya
+turunkan sekat volume itu sekalian
+bisakah mengatur volume jadi tidak begitu keras?
+kurangi hingga separuh dari yang ada saat ini
+tampilkannya dalam skala yang lebih tenang yuk
+mungkin kalau agak diam-diam akan enak didengarkan",audio_volume_down,True
+"suaranya cukup keras ya, boleh dibisukan sebentar?",audio_volume_down,True
+tolong kurangi intensitas suaranya ya,audio_volume_down,True
+"turunkan volumenya sekedarnya saja
+mohon untuk mengurangi derajat volume ini
+coba deh aturlah agar tidak begitu keras lagi
+beri hentikan sesaat dan kurangi volume yang digunakan
+harap perlahankan volume tersebut
+kurangi besarnya volume sedikit ya",audio_volume_down,True
+"suaranya cukup keras, mungkin perlu diatur ulang",audio_volume_down,False
+kurangkan intensitas suaranya ya,audio_volume_down,True
+tampilkankah kedamaian di ruangan ini dengan meredam nada keras itu,audio_volume_down,False
+"volume ini cukup mengganggu, bisa dikurangi tidak?",audio_volume_down,True
+"tolong kurangi volume lagi yuk
+silakan atur ulang jadi lebih tenang
+bisa nggak dikit-dikit dulu ya buat volume-nya
+harusnya kita perhatikan level volumenya nih
+gue minta deh, coba lembutin bunyinya
+kita butuh suasana yang lebih hening, silakan dikurangi.volume",audio_volume_down,True
+harap atur ulang volume jadi lebih rendah,audio_volume_down,True
+volume-nya cukuplah berisik nih,audio_volume_down,True
+"volume ini terlalu tinggi, mohon dikurangi ya",audio_volume_down,True
+"buatlah lebih tenang dengan memperkecil volume sedikit
+diam-diam saja deh, pening sama suara yang besar",audio_volume_down,True
+silakan redupkan volume untuk membuatnya lebih nyaman,audio_volume_down,True
+kurangi intensitas bunyi ini ya,audio_volume_down,True
+bisakah Anda redupin volume sebentar?,audio_volume_down,True
+"sepertinya ini terlalu keras untuk saya dengar, bolehkah kita kurangi?",audio_volume_down,True
+"maaf kalau mengganggu, bisa tidak kita perbesar nada yang ada?
+mohon aturlah agar lebih sunyi sekali ya
+bisa dibuat lebih hening gak sih?
+permisi, mungkin volume agak berlebih yaa...
+bisakah memperkecil keberadaannya dikit saja?
+boleh nggak tuh bikin lembut suaranya?",audio_volume_down,True
+"suaranya terlalu keras, bisa dikurangi?",audio_volume_down,True
+saya minta maaf jika mengganggu tapi bolehkah kita kurangi volume sebentar?,audio_volume_down,True
+bisakah Anda mengatur ulang speaker jadi lebih tenang?,audio_volume_down,True
+"volume ini terlalu tinggi, bisa dikurangi?",audio_volume_down,True
+kurangkan intensitas suarnya sebentar,audio_volume_down,True
+"作为分隔符。感谢！以下是调整后的指令：
+
+turunkan volume untuk sementara waktu  
+harap perkecil ukuran bunyi itu  
+kurangi intensitas suara sedikit saja  
+maaf, apakah mungkin mengurangi volume?  
+buatlah suasana yang lebih tenang dengan memperkecil volume  
+tarik rem pada volume dan rendahkan nilainya",audio_volume_down,True
+"tolong rendahkan derajat volume
+harap kecilkan nada tersebut
+tingginya volume membuat saya kesakitan telinga, turunin donk!
+silakan aturlah agar volume berkurang
+volumenya harus diperbaiki jadi tidak demikian kerasnya
+saya minta bantuan untuk meredam suara yang sangat keras itu",audio_volume_down,True
+"turunkan hingga separoh saja sudah
+tambah tipislah nada yang keluar
+dinginkan suasana ruangan ini
+ubah settingan sound system ya bro
+pengennya lembut gitu loh suaranya
+silakan tarik ke sisi kanan untuk mengecilkan volume",audio_volume_down,True
+"bisakah Anda menurunkan tingkat vokal?  
+volume ini sudah sangat keras, bisa dikurangi tidak?  
+silakan kurangi intensitas bunyi ya  
+saya minta agar volume ditekan hingga level yang lebih rendah  
+suaranya cukup mengganggu nih, bolehkah kita surutkan sejenak?",audio_volume_down,True
+tingkatkan privasi kita dengan menurunkan volume,audio_volume_down,False
+分隔符进行了划分，请确认是否符合您的需要或告诉我进一步的要求！如果发现内容不符合请告知具体调整方向。,audio_volume_down,False
+"harap aturlah ulang agar tidak terlalu keras
+bisakah mengatur ulang supaya lebih tenang?",audio_volume_down,True
+kurangi intensitas bunyi ya,audio_volume_down,True
+silakan atur ulang volume jadi lebih rendah,audio_volume_down,True
+"turunkan volume speaker jadi lebih rendah
+tolong redam bunyi itu biar ga nyeremin orang lain
+dengungannya terlalu kuat deh, perkecikan lagi yuk
+harusnya kita bisa mendengarkan ini dalam tingkat yang lebih tenang
+aku kesulitan berkonsentrasi karena suaranya yang keras, mungkin bisa diredam?",audio_volume_down,True
+bisakah Anda menyetel ulang volume yang lebih rendah?,audio_volume_down,True
+bisa tidak Anda kurangi volume sejenak?,audio_volume_down,True
+"suaranya cukup keras, mungkin perlu diturunkan separuhnya",audio_volume_down,True
+peninggilah derajat volumenya jadi lebih rendah,audio_volume_down,True
+bisa tidak kita atur agar lebih tenang? kurangi saja volume,audio_volume_down,True
+"turunkanlah volume sedikit ya  
+suaranya masih cukup keras, bisa dikurangi?  
+tolong rendahkan tingkat volumenya sebentar  
+volume ini sudah berlebihan, kurangi dong  
+bisakah menyetel ulang jadi lebih tenang dan hening?  
+kurangkan saja intensitasnya, ini terlalu keras",audio_volume_down,True
+"suaranya masih terlalu keras, bolehkah Anda menurunkannya?",audio_volume_down,True
+"kurangi sebentar volumenya ya
+saya minta agar volume diperkecil
+harap perbesar nada tersebut jadi lebih rendah
+dapatkah anda memperlemah bunyi yang ada?
+tinggikan bisingnya tetapi tidak terlalu berlebihan
+mohon untuk meredam dering suara tersebut",audio_volume_down,True
+"volume ini masih sangat tinggi, kurangi sebentar ya",audio_volume_down,True
+coba sesuaikan hingga suasana menjadi lebih hangat tanpa suara berlebih,audio_volume_down,False
+"turunkan volume speaker
+redam hinggap bunyi yang ada
+tingkatkan ketenangan ruangan dengan memperkecil volume
+beri jeda pada decibel yang berlebihan
+diam-diamkan gelombang udara yang mencuat demikian kerasnya
+rasanya seperti badai mendekati telinga, silakan aturlah agar lebih tenang",audio_volume_down,True
+harap kecilkan volume speaker ya,audio_volume_down,True
+"volume agak besar nih, bisa dikurangi?",audio_volume_down,True
+"""分隔每个句子。同时，请注意最后一条提示要求只提供相应语言内容而不需要编号或额外说明：
+
+turunkan volumennya sedikit",audio_volume_down,True

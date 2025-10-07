@@ -1,0 +1,101 @@
+text,label,passed_revision
+"אם אני רואה שהשעה היא 7:00 כאן, באיזו שעה יהיה זה במוסקבה?",datetime_convert,True
+באיזו שעה יהיה צהרים בסידני אם כעת חצות הלילה בירושלים?,datetime_convert,True
+"אם זה שתיים בלילה בתל אביב, מה השעה בפריז?",datetime_convert,True
+מה יהיה השעה בתל אביב כאשר בזוגלובק יהיה 07:00?,datetime_convert,True
+מה יהיה השעה בחצות הלילה במוסקבה אם כרגע שעון ישראל הוא 22:00?,datetime_convert,True
+"אם אני רוצה לדעת כמה יעלה לי טיסה משת 7 בבוקר בסינגפור לעונת האביב בזמן טוקיו ,מה השעה בוואקום ?",datetime_convert,True
+המר זמן צפון קרולינה לשעון ישראל.,datetime_convert,True
+אני רוצה להבין באיזו שעה מתבצע שינוי בזמן בין סינגפור לסאו פאולו.,datetime_convert,True
+"אם יהיה לי 21:00 בירושלים, כמה יעבור עד שהיה 9 בבוקר בסאו Paulo?",datetime_convert,True
+"אם אני רואה 22:00 בתל אביב, באיזו שעה זה יהיה בפריז?",datetime_convert,True
+"המרה של שעון ישראל לפריז, אנא.",datetime_convert,True
+המיר 19:00 שעון מזרחי סטנדרטי לשעון ברצלונה.,datetime_convert,True
+המרה של שמונה בלילה בתל אביב לשעון לונדון.,datetime_convert,True
+"אם יש לי 7 בבוקר בתל אביב, כמה יעבור עד שהיה 2 בצהריים בברלין?",datetime_convert,True
+המר 7 בצהריים לפי השעה בברלין.,datetime_convert,True
+אנחנו נמצאים בזמן קו פרקטור. מה השעה הנוכחית שלנו?,datetime_convert,False
+"אם יש לי 7:00 בבוקר במוסקבה, כמה זה יעבור לוואלאריה?",datetime_convert,True
+המר את השעה 19:00 בזמן הוליווד לקווינסלנד.,datetime_convert,True
+אילו הן השעות בפריז כאשר אצלנו כבר שעת בין הערבים?,datetime_convert,True
+"אם זה שתיים אחרי הצהרים בפריז, כמה זה בשארלוט?",datetime_convert,True
+"אני נמצא בזמן ישראל, איך אפשר להמיר זאת לשעון ניו דלי?",datetime_convert,True
+"המר זמן מארה""ב (PDT) לקווינסלנד (AEST).",datetime_convert,True
+"אם אני רואה 7:00 בבוקר במוסקבה, מה השעה בקאלגاری?",datetime_convert,True
+המר את השעה 14:00 לפי זמן ספארטה.,datetime_convert,True
+המרה של שעון ניסהואל לזמן הסטנדרט המזרחית.,datetime_convert,True
+שנה את השעה 23:59 מגרินוויచ్ לפריז,datetime_convert,True
+המיר את השעה 8:00 לפי זמן לונדון.,datetime_convert,True
+המר זמן - שמונה בבוקר בברצלונה לשעון ניו דלאי,datetime_convert,True
+שתף אותי באיזו שעה יהיה צהרים בברלין אם כרגע קצת אחרי חצות בירושלים.,datetime_convert,True
+המר את השעה 8:00 לפי זמן לונדון.,datetime_convert,True
+מה השעה בברלין אם כעת בשוהם 7 בבוקר?,datetime_convert,True
+המר את השעה 23:55 מזמן מזרח ספנסר לפדינגטון.,datetime_convert,True
+"אם נגיד שאנחנו צופרים שלוש לפנות היום באיסט ספייןר, כמה זה בשעות הערב בירושלים?",datetime_convert,True
+המיר את השעה 23:59 לפי זמן קאלקווחה.,datetime_convert,True
+"אם יש לי 14:30 בברצלונה, כמה זה בירושלים?",datetime_convert,True
+"אם זה שמונה בלילה בירושלים, באיזו שעה יהיה בפברייה?",datetime_convert,True
+"אנחנו נמצאים בזמן ניו קליפורניה, כמה הוא בשעון ישראל?",datetime_convert,True
+"אם נגיד שאני רואה את השעה 9 בבוקר בסינגפור, מה השעה במדינה שלך?",datetime_convert,True
+המיר את השעה 9:00 לפי זמן סידני.,datetime_convert,True
+המיר את השעה 2 אחרי צום מזרחית לזמן מערבי.,datetime_convert,True
+"אם יש לי 14:30 בתל אביב, באיזו שעה יהיה זה בפריז?",datetime_convert,True
+תן לי את השעה הנוכחית בזמן ניו סידני.,datetime_convert,True
+מה השעה בפריז אם קלסיפיניה אומרת שהשעה היא 8:00 UTC?,datetime_convert,True
+המר את השעה 3 לפנות הדם בזמן קאלדורניה לזמן גריניצ'.,datetime_convert,True
+אם נציין שישי בצהריים בגבולות מה השעה בברלין?,datetime_convert,True
+"המרה: שמונה בלילה בתל אביב, כמה יעבור בשעון סידני?",datetime_convert,True
+המיר את השעה 23:59 בזמן ניו דלי עם הזינונים של +5:30.,datetime_convert,True
+"אם אני רואה 12:00 בצהריים בברצלונה, באיזו שעה זה יהיה אצלנו?",datetime_convert,True
+"המרה של שעון ישראל לעיריית ברלין, אנא.",datetime_convert,True
+"המרה: המרת שעון קוואלקל לפייסט, כולל שינוי אוברולציה.",datetime_convert,True
+שנת את השעה ממקומינו (שעון ישראל) לפריס,datetime_convert,True
+"אני נמצא בזמן GMT+2, מה השעה בפילופินפוס?",datetime_convert,True
+המיר את השעה 8 בבוקר לפי זמן סידני.,datetime_convert,True
+שנה את השעה 19:00 מאלסקה לפריז.,datetime_convert,True
+המר את השעה 8:00 לפי זמן סידני.,datetime_convert,True
+"המר זמן מאנגליה לקאלגاری, קנדה.",datetime_convert,True
+מה יהיה התזמן המקומי של הסנפדרסטראייט אם כיום 25 בדצמבר ושעון ישראל הוא 17:00?,datetime_convert,True
+המרה של 8 בלילה בתל אביב לשעון סינגפור,datetime_convert,True
+מה יהיה השעה בפריז כאשר כולם בישראל צופים עלות החג?,datetime_convert,True
+שתף אותי באיזו שעה יהיה צהרים בתל אביב אם כרגע קצת אחרי חצות במוסקבה.,datetime_convert,True
+"המר את השעה 23:55 מעונת החורף של ארה""ב לעונת הקיץ שלה.",datetime_convert,True
+אני רוצה להבין באיזו שעה יש עכשיו בסינגפור אם אני נמצא בזמן ניו דלי.,datetime_convert,True
+"אם סיימתם את העבודה בשמונה בערב בסאו Paulo, באיזו שעה היא תתרחש במוסקבה?",datetime_convert,True
+השתמש בזמן הנוכחי שלי (14:30) והמר אותו לתאריך במוסקווה.,datetime_convert,True
+שנה את השעה 7:30 לפי UTC.,datetime_convert,True
+אני רוצה להבין באיזו שעה יש מעל midnight בסינגפור.,datetime_convert,True
+המר שימונה של אחרי הצהרים בפריז לשעון ניו דלי,datetime_convert,True
+אנחנו נמצאים בזמן ניו דלית - איך נראה זה בוואלאריה?,datetime_convert,True
+"אם יש לי 14:00 בתל אביב, כמה השעות בפריז?",datetime_convert,True
+המר המאה ה-21 לפופולרית לשנת 2023.,datetime_convert,False
+"אילו אומרות ""שלוש לפנות chiều"" בזמן לונדון?",datetime_convert,True
+"אם יש לי 14:00 בפריז, כמה זה בירושלים?",datetime_convert,True
+המר את השעה 18:00 מתייחס לזמן הסטנפורט.,datetime_convert,True
+המרה של שמונה בלילה בתל אביב לשעון סינגפור,datetime_convert,True
+מה יהיה השעה בברלין כאשר כאן כבר שעות הערב?,datetime_convert,True
+"אם אני רואה 23:00 בווג', באיזו שעה זה יהיה אצלי?",datetime_convert,True
+אנחנו נמצאים בזמן ניו דלהיי כדי לדעת כמה עוד נצטרך לחכות עד שהשעה תהפוך לשמונה בלילה בוויסקאסן.,datetime_convert,True
+מה יהיה השעה בסינגפור כאשר אציין 9 בלילה כאן?,datetime_convert,True
+מה יהיה הזמן המקומי שלי אם כרגע מתראיינים עם מישהו שמסתכל על שעון ברצלונה?,datetime_convert,True
+תן לי את השעה בפריז אם עכשיו קצת אחרי חצות בירושלים.,datetime_convert,True
+המר את 03:15 משעות ניו דלי להודו.,datetime_convert,True
+המר 21:00 לפי זמן ניו סידני.,datetime_convert,True
+אנא המרת שעון ניו דלי מטיימסון לדקות שניות לפי שעון הבית שלי.,datetime_convert,True
+המיר שעון מקומי של דרום אפריקה לשעון ישראל.,datetime_convert,True
+תרגום שעת צפון קרוליינה לשעון ניכר,datetime_convert,True
+מה יהיה הזמן בפנסילבאניה אם כעת בשעה 9 בבוקר בתל אביב?,datetime_convert,True
+שתף אותי את השעה הנוכחית בזמן קאלגاری.,datetime_convert,True
+שנת את השעה מאלסקה לפריז,datetime_convert,True
+המיר את השעה 14:30 מתל אביב לפריז.,datetime_convert,True
+"אם יש לי 14:30 בתל אביב, מה השעה בפריז?",datetime_convert,True
+"אם יש לי 22:00 בתל אביב, מה השעה בפריז?",datetime_convert,True
+המיר שעון מקומי של בתל אביב לשעון ניסוינסיטלס.,datetime_convert,True
+המר את השעה 14:30 לפי זמן ישראל.,datetime_convert,True
+אם זה שישי בצהריים בירושלים כמה שעות יש בו מדריד?,datetime_convert,True
+המיר את השעה 8 בצהריים לפי זמן סידני.,datetime_convert,True
+מה יהיה השעה בברלין כאשר כאן כבר חצות הלילה?,datetime_convert,True
+"אם זה 10 בלילה בתל אביב, מה השעה בפריז?",datetime_convert,True
+מה יהיה הזמן בשעון ברצלונה כאשר כאן כבר חצות הלילה?,datetime_convert,True
+המר את השעה 22:15 בזמן ניו דלי להיום,datetime_convert,True
+מה יהיה הזמן בפברייה אם כרגע הוא 19:00 בירושלים?,datetime_convert,True

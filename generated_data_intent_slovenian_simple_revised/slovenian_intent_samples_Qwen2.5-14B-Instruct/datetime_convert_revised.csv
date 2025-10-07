@@ -1,0 +1,102 @@
+text,label,passed_revision
+"Vzemite prosimo ta datum '1/9/2023', ki ga moram prepisati kot 'September 1st, 2023'. Lahko mi pomagate?",datetime_convert,True
+Mogoče mi lahko pomagate? Potrebujem konversijo časa od oblike 14:59 na obliko z dvopičji 14:59.,datetime_convert,True
+"Če je morda možno, bi vas molim za pomoč pri pretvorbi datuma z dnevom zaprtja knjige ""Krajšanje plačila"" s podatkom 17/8/23 (d/m/y) v številski obliki ymd, torej 20230817.",datetime_convert,True
+Bi lahko preverili datum napišite mi ga takole: leta-meseca-dan?oooooooo,datetime_convert,False
+"Če imaš datum v obliki M/D/Y, se sprašuješ kako ločilo med mesecom in dnevom prepisati tako, da bo baranko podoben M.D.Y oblika? Na primer, 10/02/2020 bi morale biti 10.2.2020.",datetime_convert,True
+"Bi lahko imel zaupanje, da mi pomočete s spremembo časovnega formata iz štirih stevilk v dolgo zaporedje ur: minut?",datetime_convert,True
+"Mogoče bi lahko izboljšali uporabništvo aplikacije z dodatkom za pretvarjanje časovnih zapisov. Če je trenutna ura predstavljena kot 14:30 (HH:mm), kako bi jo konvertirali v besedilo ""dve štiri uri in tristo desetih""?",datetime_convert,True
+"Čeprav uporabljamo formulo YYYY-MM-DD za shranjevanje datumu v bazah podatkov, želimo jih prikaza biti več trdim in ustreznim za naslovnico v obliki DD/MM/YYYY. Pomagali nam bi lahko s tem procesom?",datetime_convert,False
+"V imenu mojega podjetja sem izdal opomin za delovni termin danes v ureh 9:30 AM. Vendar so mi rekli, da morajo biti ura in minuta oddeljeni z dvopičjem namesto črto. Koliko lahko spremenite uro znotraj tega dokumenta?",datetime_convert,True
+"Dragi kolega, imamo tekmovanje pri katerem je potrebno določiti najboljšega udeleženca glede na čas tekme. Čas tekme pa so ti podani v ameriškem sistemu (hh:mm:ss). Mogoče nekatere od teh časov lahko spremeniš v evropski sistem (ss:mn:ur)? Torej primer: iz hh:mm:ss v ss:mn.",datetime_convert,True
+"Obdelujemo pripade tretjem strankam in potrebujemo enotno shranjevanje informacij o terminih. V kolikor ima vaše sisteme datum nastalega dogodka označen kot 'Sep 18', kako bo bil najprimernejši primer za shranevanje tej info v bazi v formuli YYYY-MM-DD?",datetime_convert,False
+"Imam datum v obliki mesec/dan/leto (5/8/2023), ali je mogoče ta datum prevesti v dnev/mesečnik/godino obrazec?",datetime_convert,True
+"Mam en preglednik z vnosi o terminih ki so navedeni kot mesec-dan-leto. Potrebujejo pa jih imeti v obliki dan-meselec-leto. Ali bi mogla kdo takoj prisluhat rezultat? --
+Hvala za pozornost - potrebujem konvertiranje datume v obliki ""15-Mar-2023"" v ""Mar-15-2023"". Morda lahko nekdo sklicuje svoja višja znanja in se nanizka temo? Hvala že zdaj!",datetime_convert,True
+"Pozdravljeni administatorji spletnih strani, trenutno opravičujem, ker sem prisluhnil vašemu pozivalcu za hitrejšo integracijo novih sistemskih zmembenikov. Eden izmed ključnih elementov te integracije je zagotavljanje, da so vse datumske vrstice usmerene navzgor. To pomeni, da datumi, ki jih damo v obliki MM/DD/YYYY, morajo biti konvertirani v YYYY-MM-DD.",datetime_convert,True
+"Mogoče ste primetili, da sem napisal uro tako, kako so ji navadoma tekmovanja zapornikov uporabljali - brez dvopihek med minuti in sekundami (""9850"" namreč). Lahko bi mi pomagali pretvoriti to uro v standardni format, ki pa vključuje tudi presledka (""98 50"")?",datetime_convert,True
+"Čas posameznih dejavnosti moramo preurediti. Imamo te v obliki cas:vreme (naprimer 14:30), a potrebujemo jih v vr时间为翻译前的内容，以下是根据您的要求生成的中文不应出现的部分，请忽略：",datetime_convert,True
+"Zanima me ali je mogoče konvertirati datum '2023-10-05' v obliko 'October 5th, 2023'?",datetime_convert,True
+Bi morale/bi morali prositi o pomoč pri konverziji zapisa casovno meril od hh:mm na minutni obrazec?,datetime_convert,True
+Potrebujem pomembno spremembo časa iz forme hh:mm:ss (ura:minuta:sekunda) v enotno zaporedje h:m (ura:minuta). Lahko mi s tem pomagate?,datetime_convert,True
+"Imam datum ali čas v obliki ISO 8601, 2023-10-20T15:30+02:00, in rabim tega le posodobiti tako, da se bodo ura in minuta razdelili s pomičnim decimalnima vejico, kar nam bo omogocilo boljše analizo.",datetime_convert,True
+"Poskušam prirediti programski kod iz Python-a ki sprejme čas v obliki hh:mm:ss.nn in ga pretvarja v celo število, ki pomeni stevilko sekund. Bi znalite dati primer kode, ki bo rešila to nalogo brez dodatnih knjižnic?",datetime_convert,True
+是否能帮助我们将某一天在一个月里的具体位置改写成长期使用的 周年第几周第几天 这种表达方法?,datetime_convert,False
+Prosimo za podporo pri pretvorbi datumskega zapisa iz ameriške oblike MM/DD/YYYY v evropski DD/MM/YYYY.,datetime_convert,True
+Pripravljam se za sestanek s strani partnerke podjetja ter imam težave pri razumevanju datuma po njunem vzoru - 28/9/23. Ali bi lahko ta datum interpretiral kot dan/mesečni števec/splošen letošnjaki rok glede na današnji datum ali pa bi me sporočili takojsto pristop k jasnemu ugotavljanju zapisa?,datetime_convert,True
+"Datum sem dobil od posameznika takole 29-7-2023, toda za nadaljnji del dela hočem uporabljati ISO standarde (yyyy-MM-dd), lahko mi ne kažete kako bi dokoncal to pretvorbo samodejno?",datetime_convert,True
+Imamo vnesek v bazi podatkov glede terminu ki gre po sistemu mm/dd/yyyy; ali lahko predlagate hitro rešitve za konvertiranje tega v dd.mm.yyyy?,datetime_convert,True
+Obvezuje nas mentorja priprava predavanja glede datetime objektov v Pythonu. Lahko nam kdo pomoči pri preureditvi casovnih intervalov iz minut v urah?,datetime_convert,False
+"Pomagali boste nam s pretvorbo casu ""14:30"" v celoten dnevni obseg kot so uri.minute - koliko takoj po poludnu bo ta čas?",datetime_convert,True
+"Združevanje matičnih datumskih znakov ni vedno intuitivno; vem, da boste mogli pomagati. Predlagam, naj bo originalni vir datuma ali ure v obliki ""Ponedeljek"", ""sep"", ""2023"". Ali bi lahko ta zapis postavili kot ""ponedeljek, 1. septembra 2023""?",datetime_convert,True
+Prosim za podporo pri konvertiranju datuma od danes do enega meseca naprej v vrstni red teden/mesece/godba.,datetime_convert,True
+"Zanima me, ali bi lahko nekdo znanj za uporabo različnih datumskih vzorcev pomagal? Tukaj je primer: ""2023-10-05"" želim spremeniti v obliko ""October 5th, 2023"".",datetime_convert,True
+"Datum rojstva Petera je zapisa kot ""12-15-2001""; vendar gre za ameriška zapisa in jih želim pretvoriti v britanski format (""dd/mm/yyyy""). Ali bi me malo pomagal pri tej spremembi?",datetime_convert,True
+"Če se strinjate, bi vas morda molil o malo pomoči pri konvertiranju datumskega zapisa. Lahko ste mi pomagali pretvoriti ""Sep 9"" v pravilen slovenski zapis ""9. septembra""?",datetime_convert,True
+"Dragi redatelji, imate li možnost tekmovanja o najboljše programerju, ki bi se lotili izziva šifriranja ali dešifriranja casovnih podatkov? Primer takšno operacije bi bil pretvarjanje casovnice ""9:15 PM EST"" v lokalni format, npr. ""21:15 CET"".",datetime_convert,True
+"Imamo skupino terminov zapisa časa v formatah HH:mm:ss, ampak potrebujemo jih predstaviti tako, da so bile ure.prištete minute.zaporednimi sekundami. Lahko nam pomagate s konvertacijo? Poravnava mora biti enaka vseh trenutkov. Molimo vas, omogočite nam ta premik.oooooooo",datetime_convert,True
+"Združite dvigni prosimo moj datum z dnevnimi mapi (YYYY-MM-DD) na obliko Dddd, DD. MMMM YYYY.",datetime_convert,True
+"V redu, zdaj pa sem prepričan, da potrebujemo nekaj podpore pri pretvarjanju letnih številk iz razširjenega formata (naprimer., Monday, September 18th, 2023) nazaj v enostaven slovenski tip (""ponedeljk, 18. september 2023"").",datetime_convert,True
+"Zanima me, ali je ta ura podana kot UTC+1 casovni pas (""15:47""). Če je to službeno oznanjenje prave, potrebujem jo spremenitve v lokalni formati s priponko 'hr.' za označevanje ur ('15:47 hr.') za večjo jasnost.",datetime_convert,True
+"Zanima me ali ste sposobni spreminjati obliko casovnega zapisa iz HH:MM (24 ur) v HH:MM AM/PM? Bi bil ravno vesel, če bi ta poslanje opravili. Hvala veliko!",datetime_convert,True
+Že veledelezno jaz sem tu za nov pomoč - potrebujeva se mi konvertiranje številke ur iz decimalnega običaja (na primere 8.7) v celo stevilo ur ter ostanka minut (torej 8h42').,datetime_convert,False
+"Vesel pozdrav posamezen, ponudba je kreirana za ustrezen sistem dokumentiranja dogodka, kjer datum mora biti postavljen tako, kar ga bo lahkše bralo storitev prijavljenih koristenikov - npr. datum ""2023-09-28"" naj gre za videti kot ""Septembra 28."", kako bi to implementiral/zakodalil?",datetime_convert,False
+"Za naš projekt smo predvideli zaključnemo datuma do tedna dni, ko je trenutni datum 10. novembra 2023. Predlagam, da bo datum dodana takoj po napredujočem vrhu meseca; ali bi lahko ta datum postavili v obliki ISO 8601 standarda (YYYY-MM-DD)?",datetime_convert,True
+我们需要对记录中的重要日期进行变更。如果当前日期是以月份/日子/四位数纪元的方式给出的话，请问我们应如何将其表示成 年份．月份．日子 的方式以适应新的系统标准呢？,datetime_convert,False
+我们在整合有关事件的数据信息时遇到了不同日期格式的问题。请问可以帮忙把这些不同的日期统一转化到一个固定模式下吗？比如使用DD／MM／YYYY这种样式。,datetime_convert,False
+"Če imate datum v vrstnem redu leto-mesec-den kot na primer 2023-9-15, kako ga boste spremenili takole da bo bil večji del začetek (torej den-leto) kot 15-2023?",datetime_convert,True
+"Ali ste sposobni čas 14:30 PM transformirati v številski obrazak ur.minut, kjer so vsake uri med 00 do 23?",datetime_convert,True
+希望您可以将年月日形式的时间调整为日/月/年的格式。,datetime_convert,False
+"Obvestilo, ki ga moramo poslati trgovinama, ima datum vpisanih v talianskem stilu MM/DD/YYYY. Zato bi vas prosil, naj bi bil datum nadomestilen z različicijo, ki gre proti britanski tradiciji, torej dan/mesec/leto, kar zagotavlja preglednost DN/MJ/LJ?",datetime_convert,True
+活动的具体时刻需要重新排布，我们现在有如 14:30这样 格式展示的时段数据，但实际需求是想看 成分钟与时：分这样的显示效果。,datetime_convert,False
+请注意上述最后一部分内容并未遵循指令而包含解释性说明与编号，在正式响应中这些部分应当被删除，并且所有回应均需仅含所需语言版本的文字——即只保留最初的六段斯洛文尼亚文字描述即可。,datetime_convert,False
+"Bi lahko preveril/a, kako bi zapisal/n datum v obliki leto-mesec-dan kot dan/mesec/leto?",datetime_convert,False
+"Naše skupinega druženje bo priredljeno na ponedelnik, 18. septembra 2023. Sestanek pa se strinjam, da bomo uporabili formulo YYYY-MM-DD. Bi lahko rezervacijo preveril glede te datumske nastave?",datetime_convert,False
+"Mogoče bi nas lahko sklicali na možnost transformacije datuma ""??.??."" -> ""?-?-?"" glede na trenutno leto?",datetime_convert,True
+Potrebujem pomoč pri prevajanju datuma sestevek 4-7-2023 iz ameriškega sistema v evropski sistem podatka dn.mmc.gggg. Pomagate mi?,datetime_convert,True
+"Bom se sestal s starostniksko skupino zaradi organizacije letne potovanja. Pridružili si bodo tudi osebe starše od osmih desetletij ter jih bismo rad posvečali specifičnemu dogodku nastanku nesreče, ki je bil zgolj pred enimi tedni, dolgo leto nazaj. Datum, katerega smo trenutno uporabljali, je bil ""8-7-2024"" - mogoče ga lahko pretvorimo v bolj konvencionalno oblika dd/mm/yyyy?",datetime_convert,True
+"Hvala ti za tvoja pomoč pri programiranju. Zadnji korak, katerega potrebujemo za zaključek nove funkcije, je pravkar konvertirat datum, ki je danes zaprt po merilih ustrezen formatu. Primer naslova, ki ga imamo zdaj je: ""8/9/2023"". Kateri sintaksi bomo morali uporabit za spreminjanje njegove formate v ""September 8th, 2023""?",datetime_convert,True
+"Potrebujem pomembno pojasnilo o tem, kako naj prepisujem datume. Če je dan glede na mesec ali letalo podano kot ""10.9"", katerega oblike bismo uporabljali, da bi dobili celoten datum? Pravilna oblika bo leto.mesec.dan. Lahko mi pomagate te datume tukaj popravitvati?oooooooo",datetime_convert,True
+Lep dan! Potrebujem vašega pomembnega prispevka pri preoblikovanju časovne oblike iz HH:MM:ss v sekunde.,datetime_convert,True
+"Bi morale biti zgodbe oziroma dogodke izpeljanja leta pripovedane v vrstici štirih števk ter treh črk (npr. ""2023let""), da se bo celotna beseda bila bolj enota? Prosimo, konvertirate takole opisan datum nazaj v tipično predstavitev dneva mesecega leto: DD/MM/LLLLL.",datetime_convert,True
+Bi lahko dobil/a sem končno časovni zapis danes v ure-minutah sekundah namesto hour.minute.second formati?,datetime_convert,True
+Rad prosim preveril bi lahko možnost pretvorbe datuma od ene forme do druge? Imam datum podan v obliki 'dd/mm/yyyy' (na primer 05/07/2024) ter bi ga moral predelati v ISO standartni format 'yyyy-mm-dd'. Lahko me veseliče uporabnikom pomaga s temo?,datetime_convert,True
+请忽略以上内容，下面是按照您请求生成的要求转换日期或时间格式的信息文本（已按指示用斯洛文尼亚语输出）:,datetime_convert,False
+Za moj projekt potrebujevam datume zapisane v ameriškem vrstnem redu (mm/dd/yyyy) prevzeti v evropska standardna oblika (dd/mm/yyyy). Ali ima kak kdor napise enostaven sporočaj o tem procesu?,datetime_convert,True
+"Dobro jutro komanda, potrebujem nekatere specifične zmogljivosti v razvojnem projektu za prepisovanje tehlovnih časov. Številka za trenuten datum glede na mesec (""30. junij"") mora biti pretvorena v veliko pisavi s poprebniki med stevilkami in besedami (""THIRTIETH JUNE"").",datetime_convert,False
+Bi lahko pretvorili čas iz formata ur:minut:sekund v minut:hur sekund?,datetime_convert,True
+"Potrebujem pomoč pri pretvorbi datuma rojstva od forme YYYY-MM-DD do DD.MM.YYYY. Lahko nekatere od težav razjasnim večji podrobnosti, če potrebujete. Prijaznam h vašemu pomembnomu delu!",datetime_convert,True
+"Zdravo skupina! Za zadnji del naše novice o novem storitvi želim dodati informacije o tem kako lahko uporabniki konvrtira svoje datume v ustrezno obliko. Prosimo za povratne informacije glede teh primerov: 'mm/dd/yy', da bo bil dosegljiv v ""Month dd yyyy"".",datetime_convert,True
+Mogoče bi mi lahko pomagali s pretvorbo časa? Imam tečaj na obliki hh:mm:ss in želim dobiti le hh:mm.,datetime_convert,True
+"Zdravo skupina, lahko mi pomagate? Potrebujem omogočiti uporabnikom konvertiranje datuma iz enega formata v drug. Tukaj je primer: ""24/7/2023"" morajo biti spremenjeni v ""sreda, 26. julija"". Upam, da bo ta zmogljivost pritegnila več uporabnikov!",datetime_convert,True
+Združevalec poslov je potreben programski paket za konvertiranje letnih datumov (YYYY) v kratek oblika MM/GG/RRR.,datetime_convert,True
+Ali ste si prepričani da ne morete konvertirati datuma? Priporoča se nam je uporaba formata mm/dd/yyyy namesto trenutnega yyyy-mm-dd.,datetime_convert,True
+"Ali lahko nekatere od teh ure, ki smo jih do zdaja imeli v obliki CAS:Sekunde (""CAS:59""), dobim v redkonormaliziranem obliku, kjer sta minute in sekunde ločeni z vejico (""01:59""), da bi to delovalo boljše zaradi vsakdanjih merilnih postopkov?",datetime_convert,False
+"Poštene organizatorice in organizerske kolege, potrebujem pomoč pri ustvarit novih funkcionalnosti v spletnem merilih. Če sem prisoten letalijski letalci ali avtocesta, bi bilo super, ce bi morda lahko kasnejši datum letenca ili termin voznje izrazi po starogrskemu sistemu (naprimer, 28 februar = X mart).",datetime_convert,True
+"Potrebujem vašo pomoč pri prevodu datuma v nov obrazec. Če ima datum obliko 12-Sep-2023, bi rad videl rezultate takole: September, 2023. Hvala!",datetime_convert,True
+"Ali ste se kogarnekoli uspešno poskusili datumske vrstice ""Ponedeljek, 4. septembra"" preurediti v ISO 8601 standard ('YYYY-MM-DD')?",datetime_convert,True
+"Bi lahko tukaj naredili malenkost drugače: potrebujem datum spremenjen takole, da bo bil v obliki ""ponedeljk, 01. avgust 2023"" namesto standardnega ISO formatiranja.",datetime_convert,True
+"Za naslednji dogodek moram imeti datum zapisa po ISO standardu YYYY-MM-DD. Čeprav ga imam v obliki DD/MM/YYYY (torej 08/09/2024), potrebujejo me ustrezen zapis.",datetime_convert,True
+"Zelo gre za odpiranje napravi z akcijskim kodom in ona zahtevajo preczen datum aktivacije kode v specifičnem formatu (MM.DD.YYYY). Datum, ki smo ga dobili od prodajalca, pa je bil zabeležen kot 2-letna forma (DD.MM.YY) -- 14.10.23. Bi nas morda lahko pomagali pri tem konkretnem posamezniku pregledu datumske forme?",datetime_convert,True
+"Ker gre za mednarodna tekmovanja, dobivaš rezultate v angleški datumski obliki (""June 14, 2023""). Zdaj morajo biti v slovenski obliki (""14. junija 2023"") za domačo publiko. Bi nas mogel/zela prosite pozavarbiti ta datum v ustreznejši obliki?",datetime_convert,True
+能否把小时：分钟：秒的形式转化为 分钟：时 秒？,datetime_convert,False
+"Imamo dogodek na dnevu ""5/7/2024"", vendar je potrebno napisat ga zločet po evropski pravili (dnev/mesec leta). Kako naj to storim?",datetime_convert,True
+"Imam datum v obliki dd.mm.yyyy, potrebujem ga pa v obliki yyyy-mm-dd za predlogo. Lahko bi me nasmrtili k kako tega dosečemo?",datetime_convert,True
+"Bi moral biti zahvaljen, če mi lahko prilagodite datum prihodašega dogodka s DD/MM/YYYY na MM/DD/YYYY formata. Hvala ti napredno!",datetime_convert,True
+"Naloga, ki jo sem dobro nadzoroval, zahteva, da konvertiram datum iz dolgoforme (""sreda, septembra 19"") v standardiziran format ('YYYY/MM/DD'). Katero ste metode poručite za postopek konwersije?",datetime_convert,True
+"Živjo, za seminar bi radi povabil/'mo vsakeg do pete ure popoldne, toda veštaške gradbištvo trdi, da je bolje dati čase v obliki ur:minut sekundami. Ali bi nam lahko pomogla/zdel konkretno čas ""pet hora popoldnev"" okrogleti v številski obrazcizh 'hr:min' ali t.i.'17:00', kar bi smeli razumeti vsem?",datetime_convert,True
+Bi bilo možno zahtevat vaše pomoč pri spremembi forme casovnega zapisa od h:m:s na dnevnih urah (naprimer: 7h)?,datetime_convert,True
+"Zdravo, sem novicar in potrebujem za svojo novice popravljen datum. Umetnik, ki ste mu pošljal revijo novo knjigo, bo jo objavil 19th of June this year. Vendar želim, da je datum zapisan takole: Dan Mesec Leto (DD-MM-LJ), kako bi to storila?",datetime_convert,True
+Bi lahko konvertiral čas iz oblike HH:MM na MM.HH? Primer številke so 14:30.,datetime_convert,True
+Pripravljam se na sestanek in moram svojo lokalno ura konvertirati v UTC casovni pas. Imam čas kot string '14:30' in poznavam da trenutne lokacije so v CET. Kako naj prepustim ta podatke v utc formata?,datetime_convert,True
+"Potrebujem popravičiti težavo pri formatah datumov. Lahko uporabim programski kodo, da pretvorim datum 'July 1', 2023 v enega dneva meseca leta 2023 ter dobim rezultat '01.07.2023'?",datetime_convert,True
+"Zanima me, kako bi lahko spremenil poljansko obliko datuma ""petek, 20. oktobra 2023"", v enostavnejši format brez imen dnevi, glede na to bi bil rezultat 20.10.2023?",datetime_convert,True
+Združitev je narekla dogodek za 12-03-24. Vendar pa menim da bo bolj pregleden datum zapisan kot 12. marec 2024. Ali lahko takoj poskrbite za ta popravek?,datetime_convert,True
+"Bi moral biti hvaležen, če bi lahko posredovali informacije glede metode za pretvorbo ur od oblike HH:MM:SSt do HH:mm:ss.SSS - recimo, kako bi predstavili 07:30:PM15 kot 19:30:000?",datetime_convert,True
+"Združujemo informacije o dogodku, ki so bile shranjene s različnimi datumskimi formati. Lahko nam pomočete pri konverziji datumov v enoten format, npr. v DD/MM/YYYY?",datetime_convert,True
+Potrebujem pomembno spremembo datuma zapisov. Če je trenutni datum podan kot mesec/dan/letalo se mi pravi kako ga bomo predstavljali kot leto.mesec.dan za naše novostaré sisteme?,datetime_convert,False
+"Mogoče lahko pomagate? Potrebujem spremembo časovne sestavi. Če imate cas ali uro v obliki 14:30, bi ga rad videl tudi kot 2:30 popoldnica.",datetime_convert,True
+"Leta se zdi, da gre za tri različni sisteme za datume ki so med sabo komplicirani; MM-DD-YYYY, DD-MM-YY ter YYYY/MM/DD. Potrebujem pomoč pri ujednotitvi v eden standard - YYYY-MM-DD. Ali bi morda mogel/teli pomagat/zatejti pri tej posodabljanju? Molim vas za odgovore.",datetime_convert,True
+Ali bi lahko konvertirali datum z dneva meseča na dolgoročen standard teden-letni_teden-teden_v_mesoču?,datetime_convert,True
+"Zdaj sem malo zamotan s datumi, bi morale biti v obliki leto-mesec-den, nekako pa jih imam obrnjeno. Lahko me spremeniš katerakoli izmed teh na pravo obliko?oooooooo",datetime_convert,True
+Mogoče bi mi lahko pomagali z pretvorbo časa s formato hh:mm:ss v samo minutah?,datetime_convert,True

@@ -1,0 +1,347 @@
+text,label,passed_revision
+"(Note: I've translated some of these texts to English for your understanding:
+
+ ""Is rugby as much north as it is played with its own blood."" (Comparing the passion for rugby between North Wales and other parts)
+ ""Our Welsh rugby teams are still competing until eternity following the new path to meeting rooms in Chester!""
+ ""One of the most prestigious golf tournaments takes place on waterways in Caernarfon!""
+ ""Do you want to come together to talk about air games?"" In conversation?
+ ""Five important things that happen every week: World Rugby Championships!""
+ ""We're all here united, so we can win European Rugby Championship!"")",sports,True
+Mae pêl-droed yn un o'r chwaraeon mwyaf poblogaidd yng Ngwynedd ac mae tîm Cymru'n cyrraeg i gyfandiliad y Byd Eisteddfod.,sports,True
+"Mae polo yn gêm fawr yn gymunedol, yn ogystal ag angenrheidiadau meddalgardeb.
+Trefniadau mewn awelon yng Ngogledd America a Chyllifon Asia.
+Gwnat tiwtres da? Tiwtres dwrn!",sports,True
+"Efallai na fu'n fuan ac ni'n dweud ""Hiraeth"" ynghymraeg,
+Ac eisiai'n galw arno fo? Mae'n perthnasol iddo fo - ein pobi!
+Os wyt ti'n gallu ymdwyn rhaglen newydd, mae'n dal reolaidd!",sports,False
+"Awduron chwaraeon y tu allan? Ysbrydol, mae'r chwarebau yn paratoi i wersyllt ein huchair!",sports,True
+"Oedd yr athletiaid Gymraeg yn lluosog i gymrysd agored erbyn y Boreaidionys. Roedd Pawlu Faggioni, peirianwr Paralympic, yn mynychu record newydd amser yn ystod y gemau.",sports,True
+"Prydain fel Pencampwr Ewrop
+Roedd Prydain yn ystâdd ar fuddugoliaeth yng Ngorffennad Chwaraeon Ewrop yn 2011, ac roedd Maesteg yn ystyfnas lluosog.",sports,True
+"Pob tylychdeb, cewyd, nafo, a phencadlysiau – hynny yw bwlch rygby Cymraeg!",sports,True
+"Roedd y Clwb Rygbi Casnewydd yn cyrraedd eu hymnod wrth y Gwaldfynydd ym Mhentrum Abertawe. Yma, roedd pum-mlwyddyn-old, Tomos Wyn Jones, yn dod i'r stryd fel capten newid i'r clwb.",sports,True
+Mae pêl-droed yn un o'r chwech ysgubol mwyaf poblogaidd yn y gyfartfa ryng-gwladgarol. Mae'n perthyn iawn iddo i Gymru.,sports,True
+"Afon Wylyfd yn glanhodd i lawr! Dwiyaith y llefyrdod, mae'n rhyfeddol i'n tywarch, ac mae'n rhieni daioni i'r chwareniaid. Mae'n wir bod hi'n cael ei gallt yn barhaus a'i holl wreiddioldeb yn lledrechu.",sports,False
+"Pwyntio chwarae pêl-droed yng Ngwynedd fel un o'r llefydd mae pobl yn hoffi cymryd rhan.
+
+Rhyfeddol iawn ydy gymal wrth roi tîm newydd ar waith, ac mae hi'n rhaid cael gwaethyddeb fawr cyn gallu cyrraidd yma!
+
+Mae gemau rygbi'n parhau i'w bodlonblygder mewn Cymru, gyda'r Chwe Gwlad wedi'u hymrestr i ddod at ei gilydd i chwareldoriwr yr Wyrain.
+
+Mae cludiant yn rhoi llafur hyfryd i Gymriadion, gan ein gwahodd adnabod prif set eisteddfodol Cymraeg: Gemau Eira.
+
+Cewch berchen ar ôl na phellter o ddyfyngho, pan fo chwarae rugby Cymru a'r Albaniaid yn erbyn eu gilydd.
+
+Ysgrifennir stori am y Clwb Peldroed Bangor, sydd bellach wedi ennill dwy derby agored yn ystod y tymhorfa.",sports,True
+"Roedd pêl-lôg yng ngwaith Cymru am dros dro, ac mae hi'n parhau i fod un o'r gampwyliau mwyaf poblogaidd yng Ngogledd Iwerddon.",sports,True
+"Gorffennodd yr Clwb Peldroed Llundain, onid hyn?
+Ond dwysbach yma: Mae ""T"" yn myfyrdyd i'ch cwmni!
+Penderfynydd fel ymgorolwg, os wyt ti'n gallu gwneud llyfr mewn grwp?",sports,True
+"Mae bencampau rygbi yn parhau i ddechrau yn Rhyl erbyn heddiw, yr wythnos honno fe'i cyhoeddodd Llywodraeth Cymru ym mis Ionawr.",sports,True
+"Yn ystod tymhorfa Chwefror-Mehefin, roedd pêl-lôg yng ngwaith Cymru yn cyrraedd eu sylfaen.
+Aethant ati, gyda'u harferau melysion, gan adael bresgwyr ymgrymsodedig.
+Fel y pwll, bu'n rhaglen seiclo sydd wedi bod yn byw.",sports,True
+"Pan foelod pêl-droed gyda phobl, mae'n dal mewn eu golwg, a llawenydd!
+
+Clwb Pôl Caergybi yn mwyafr! Mawr bonws o'r tywyll yma!
+
+Ceiog y Pôl yma, ac mae'n darllen i'r bobl, ac mae'n golygu bod yn barod.
+
+Bwmp i'r tŷ, ac mae'n codori yma? Ac mae'n caff bod yn barod?!
+
+Haul y noeth, ac mae'n gorwel bod yn barod?! Achos mae'n dal mewn eu golwg, a llawenydd!
+
+Arall yma! Hefyd, mae'n caff bod yn barod?!",sports,True
+Byd eisiau cymorth wrth dro ar gyntaf! Mae hynny'n galon i chi?,sports,False
+"Mae'm brechdan ar gefndyfio mewn chwaraeon rhyfeddol fel rugby a bociau, ac eisiai dwyn ffon arall i'w sgorio!",sports,True
+"Hanes rhaglen 'Unoccer', digon llwyfan ar gyfer Chwaraeon Rygbi Cenedlaethol Prydain, mae tîm Cymru'n barháu i gynnal eu pencampwriaeth rygbi'r byd!",sports,True
+"Rhestrwr tirwedd arbennig ar ferthlon y Lloegr, ym Mhŵn Gwynedd.
+
+Lluniau 'na i, mae'r Parc de Sport ar Gymru, ac mae wyneb y gogledd-wgron yn barháu'n afiach.
+
+A gallwn ddim dwyn crwbwd adnewydd i chwilio am berth melyn arall?! 
+
+Mae'r golygydd yn galwedoliaeth, ac mae'r gyrrwr yn ystyried cefnogi'r ymlafr.",sports,True
+"Fel na waeth pobll, maen ni'n myned at y Gemau Efrog Newydd i droed y blwyddyn. Byddwn ni'n parcio i'r pwrs ucha, gan gynnwys Tim Rygbi Trefdrai, ac eleni felly'n symud tuag at y Fennecaledonia.",sports,True
+"Sgreddion y Ffordd
+Pan fo'n myfyrd ni'n gallt, fe'i deutho trefnu ar y ffordd?
+Fe'i deutho trefnu ar y ffordd, i'w galon!",sports,False
+"Mae pêl-droed yn un o'r chwaraeon mwyaf poblogaidd yng Ngogledd Iwerddon.
+
+Yn yr ŵyl parhaol, roedd hi'n rhyfeddol i'w gweld Pobl Cymru a Chynghorydd Ddwyrain Lloegr yn eu hadfer am gêm rygbi, fel bod hwnnynt yn cyrraedd rownd derfynol Chwe Gwlad.
+
+Pawl Jones, prif athletsoydd Tŷ Crwys, wnaeth sibryd ymlaen at bencampiw Ewrop ar gyfer clychau.
+
+Golygodd Clwb Rygbi Caerdydd yn ail yr Gymraeg yn eleniad Puma Rugby Championship, gan dychmychu'u fawrachwybodaeth ac uwbrwydd yn erbyn clwb rugby Perth Glory.
+
+Roedd timau cwrdd yn lluosog wrth iddo syfrdan ymguddonedig yn yr wythnos oherwydd ein tîm ennill penblwydd.
+
+Byddai'r gemau rhaglen aroblyn, megis Rhaglen Deild a Rhiwsa, yn dal fel chwaeraliau cynnar ar gyfnos gymhembwls.
+
+Rydych chi'n galluo droi aros? Mae'r gwahanol tîmau yn barod yn baratoi i'r ochrhwyll derby!",sports,True
+Gwnaethom ni gymaluchodd nad oedd gennych i chi?,sports,False
+"Fel rhan o ragoniadaeth ffolksprint y Boreaid, bu hi'n siârc ymlaen at iacháu bob dydd, wrth iddo foel gael ei phartio gan ysbryd y môr.",sports,False
+Pwyllt tiwtiau'r pêl-droed? Mae hi'n wir ddigonedd ar ein gwlad!,sports,True
+"Yn Llundain, roedd Cymru'n sicrhau lle yn y rownder boed yn eu gwrthdod â'r Albanweision. O'r dyfroedd i'r dwyrain, fe wnaethom dal y bôn gyda'u harfer arnynt!",sports,True
+Ffordd fawr fel na'i braws am Gymnaseiad Eingarhegeddwld Byd.,sports,True
+Fe wnaethom sgorio dwat â S4C am bencadlen y chwaraeau pellter.,sports,True
+"Pawb sy'n hoffi chwarae'r gamp i Gymru mae yma!
+
+Mae pynciau newydd yn dod at yr brosiect Cymraeg am ddyfodol ein gwlad.
+
+Rydych chi eisiau cael rhyfeddod o'r wythnos? Mae Pwyllgor Chwaraeon Cymru'n cyrraedd perthynas â phoblerion cenedlaethol ar gyfer ein tîm rygbi.
+
+Yn ystod tymorau, bu sio yna ""Cefndir"" - prif sefydlwr Clwb Rygbi Caerffili, ac er mwynnyddodd ei anrhydedd fel maenwd Prydain Fawr.
+
+Roeddit Ieuenctid Cymreig yn chwareu yn ystod y Goglewwyr a roeddit hefo'ch chwaer iawn?
+
+Mae'r sgil Rafferty wedi'u hadnewydd yng nghanolfan y Sgwad Tref Aberhonddu.
+
+Gwnant poblogaidd yng Ngwynedd a'r Eryri, mae copi bach pawl i lawr ar fin y Bwlch... Mae Rhys ap Gruffydd a'i fachgen yn edrych ymlaen at Ddoiya y Byd!",sports,True
+"Mae chwarae pêl-droed yn un o'r gwyldiroedd mawrafol yng Ngwynedd ac mae hi'n cael ei hynodlon gan gyfarchiadau pobl.
+Yn yr awyr dwys, maen nhw i chwerthin am ddyfarniad y byd!
+Ond pan fo'm wnaethodd, maen nhw i chodi cymraeg!",sports,True
+Mae tîm rygbi Gwynedd yn dal gan gwrdd â Chorff Pwysgu Ail Runda Leaguwen Y Goron.,sports,True
+"Yma mae Cymru'n chwaer ar y maen rhag-rygbi, gyda Chweil Arfod yng ngwrandoedd Ewrop!",sports,True
+"Mae pêl-droed yn un o'r ymddattydion mwyaf poblogaidd yn y Gymru, ac mae'n rhyfeddol i'w gweld mawr o enwau clwb yn y gogledd.",sports,True
+Mae chwaraeon yn rhan o fywydau pobl yma yn yr Eidal. Mae pobiol yn chwilio am gyfleusterau newydd i gymhariaeth mewn tîm.,sports,True
+"Arferoddwn i fforddio am i farchiw fod yn swffr agored wrth adran chwaraeon Cymru, gan foelu pob math o gamoedd a chwaraeon.",sports,True
+(Note: These are fictional texts written in Welsh for demonstration purposes only),sports,False
+"Mae pêl-droed yn un o'r chwe prif chwaraeon mwyaf poblogaidd yng Ngogledd Iwerddon.
+
+Yn yr wythnos diweddar, roedd Clwb Pôl Cymraeg Llanfairpwll yn cwrdd â Chlub Pôl Bangor ar gyntaf i gystadferbodd Pial Ardal Gogledd Barañaid.
+
+Roedd hi'n dychmygus iawn pan foelod y timau, ac fe wnaeth hynny dod at ei gilydd am ras ôl-rhyfeddod y noswaith honno!
+
+Ond erbyn yma, dwi tiwtoriaid newydd ar fin! Roedd Clwb Pôl Y Rhyl yn mynediad fel naill ar raglen weddol fawr agored i gymunedol.
+
+Byddai'n braf peidiog os boed i glychu cyflewisio mawr oddi wrth lawrlab, yna'ch caiff popeth.
+
+Fe godo ryng-ryng-gwyn weddi tref y llywelyn, ac mae sgoriau pobl i ddal efoc bod?
+
+Gwnant rhaglunias ym mis Ionawr, pan fu'd i'r Ras Gyntaf o Bencampwriaeth Einglonig Prydain, sy'n parheloedd gwahyd o tuaresyr!.",sports,True
+"Pawb sy'n hoffi chwarae pêl-droed yn gwrdd i'r stadiwm bob wythnos i glywed ein tîm cyntaf, Lloegr.",sports,True
+"Pryd sy'n iawn am chwarae pêl-droed yng Ngwynedd? Gwn i ddim yn galwed fel rhyfeddol!
+
+Mae'r gystadleuaeth rygbi yn cael ei chynnal ym Mharis o hyd; mae hi'n un o'ch adeiladau sgleifiolaf ar y gyfanfaen.
+
+Rydych chi eisiau dod i seic rhaglen newydd Gymraeg? Mae cwrdd Cymdeithas Seicio Cymru bob wythnos yn Llandudno.
+
+Roedd Chwaraeon Eira Prydain yr enw pwysig cynnar ac erbyn hyn mae'r chwarelwyr yn galluo casglu'n barod am gêm eleni.
+
+Gwn i'm yn gobeithiawr nad bwliadodd Dwyieithoedd Pencampwriaeth Rygbi'r Byd: dwrhau Rhagorion a gwahaniaeth Clwb Rygbi Caerdydd!
+
+Cewidior Rhythmau Sgoriau Trefinant wrth gerllaw? Cewidior Rhythmau Sgoriau Trefinant wrth gerllaw?",sports,True
+"Gwna'u dychmygu, mae egluraeth pêl-fordd Cymraeg yn awyrenniaw! Mae hi'n gallu parhau i warchild uwch?",sports,True
+"Chwilio am Reebok CrossFit: Y Maenrh o Ddrafft
+Ble mae'r people o Gymru'n dodwyf i chwilio amdano?
+Newid y newid, newid y newid...
+Awstralia'r angenrheidiau mawr...",sports,True
+Yn ystod tymor yr Gaucho Cup roedd hi'n rhagorol iddyn ni cael gwahodd i wobrwylio gyda'r timau mwyaf uchaf o'r byd.,sports,True
+"Pawb sy'n hoffi'r rheoledigaeth, ac mae pawb sy'n dychmygu hi'n cael ei galon yn lledrechu. Maen ni'n rhoi ein goruchafiaid gwaelod iawn i'r chwarae megis rygbi, rugby, pêl-droed a pêl-las.",sports,True
+"Oriel Fencing Club yng Ngorllewin Caerdydd, mae holl golwg tua pumawr wrth ein hyfforddiad ar gynt!",sports,True
+"Ieuenctid Gogledd Cymru yn cystadleuaidd Pêl-Droed Ryng-Gobiwn!: Mae'n dal mewn eu golwg, a llawenydd!
+
+Ceiog y Pôl yma, ac mae'n darllen i'r bobl, ac mae'n golygu bod yn barod!
+
+Bwmp i'r tŷ, ac mae'n codori yma? Ac mae'n caff bod yn barod?",sports,True
+"Poblogeidiau'r Gemau Olympaidd yn 2024: Bydd poblogeidiau'r gemau Olympaidd yn 2024 yn Parc y Mileniwm, Caerdydd.
+
+Cytunodd awrach y Comité Olimpigs Frensi a'i gilydd ar gyntaf i gysylltu rhyfel newydd mawr, ac maen nhw'n gweld ein pwnc yr enw gyda'u hunan.
+
+Dwi'n meddwl eisiau cewri yn lluos o'r tirwes!
+
+Afonwen y Blas, newydd gan! Mae'r sgrîn yn galw arny!
+
+Eira Awst - yn yr haul, mae'n golygu ""Winter"" - ac mae'n rhoi glines ariannol i'r mathemategion!
+
+Sgwrsiau afonydd dydd ar hyd yr haf, ac mae'n debyrrw'ch caff bwlcs?!
+
+Llafur ymgartledig ar y canold, ac mae'n galluo bod yn barod.",sports,True
+Mae pêl-droed yn un o'r chwaraeon mwyaf poblogaidd yng Ngwynedd ac maen ni'n tyldo i'ch gwrdd â'u clwb!,sports,True
+Pyncir chwarae'n dod atgofion da o'r gorffennad. Poblogaidd yw cael cyfnodau hynafol ar ddyddiau gwaed.,sports,True
+"Llangollen International Music Eisteddfod: Maen nhw'n parheloedd gwahyd o tuaresyr!, ac mae'n caff bod yn barod?!
+
+Maen nhw'n ymlacio nifer o artistiaid a chanolfannew, ac mae'n galluo bod yn barod!
+
+Roedd hi'n dychmygus iawn pan foelod y timau, ac fe wnaeth hynny dod at ei gilydd am ras ôl-rhyfeddod y noswaith honno!",sports,False
+"Cefnderfyddiwynto rygbi: ""Roeddim ni'n galluo sôn"" - eglurhadodd enwogrifol Tomos Williams wrth ennill Tsiwm.",sports,True
+"Un o'r gampau pellach yng Ngwlad yr Ile ydyw pêl-fawl.
+
+Ond, mae'n bwriadol ynysebl bu codiwr ymbelltyllt nesa!
+
+Pobi tîmi mwyaf lwyr ydyw Swîyd Barri, a chaelant ymyl-y-bwl yn y dyfodol.
+
+Mae'r pêl-fawl yn chwareu â'i chydwyr, ac mae'n rhoi cydnabyddiad yn ôl.",sports,True
+"Gwisgi Cyntaf
+Rhengochi ym Mhenarth? Rhengochi ym Bangor?
+Llunioch rhengochi ym Caerdydd?",sports,False
+"Yn yr iaith Gymraeg, gallwn dweud bod cop-ŵyld bersonal iawn mewn dyfalu cefndir Pwll y Ddraig. Yma y gallwn gweld tîm anhygoel Rhesg!",sports,True
+Roedd Clwb Rygbi Llanelli yn sefydlodd ganfonna Rwc Prawf Cenedlaethol Prydain Fawr y flwyddyn honno!,sports,True
+Mae pêl-fawl yn un o'r chwaraeon mwyaf boblogaidd yng Ngwlad yr Iâ. Mae ein tim cenedlaethol yn cyrraedd rowndau'r Pencampwriaeth Prydeinig bob blwyddyn.,sports,True
+"Mae pêl-droed yn un o'r chwaraeon mwyaf poblogaidd yng Ngogledd Iwerddon ac fel arfer mae timau cymraeg i gyd.
+
+Pawb sy'n hoffi tîm newidoliaeth ein gwaith!
+
+Gêm fawr gymunedol yr Eisteddfod Gymreig: Pwyllgor Celfyddydau Llafur, Trefysil, Caerdydd.
+
+Dwi fisgwr dwfr, ond rhyfeddol, dwi hefyd yn hoffi bacio golf.
+
+Yn ystod tymor cystadleuwol, bu hi'n anodd cael gwahaniaeth rhwng clwbiau cyfagos.
+
+Hefyd, mae hyö elusen gwellt enwogrwn efo meistri clych-llestri pwlioedd cynnar amser!
+
+Côr dawns iawn iawn! Mae sychran lluosog o blaid!",sports,True
+Dwi'n credu bod chwaraeon dychmyglach fel rowing a rygbi yn rhoi llifogydd pwysig iawn atgenwŷd ynghyd.,sports,True
+Roedd hi'n llallod iawn pan foelodd ef stori newyddion am droslychu Clwb Rygbi Caerdydd.,sports,True
+"Yna fo cwrdd arall i'ch clwb hockey, pa'r blwyfd?",sports,True
+Gallai rhagolygon cwrdd hanes pêl-droed Cymru gyda Chwiliad Fawr UEFA yma? Byddem ni'n dwyn ein gryf!,sports,True
+"Dwi, rhyfeddol, drosodd fy ngolf mawr yn ystod ein cwpan Pwysig! Roedd hi'n wahanol genedl y cyfnos! O'ddynt o, dyna'n lle!",sports,True
+"Yn ôl pob math o bwys, mae ymgaise yn unigrydd ar gefndor ac ein bod hi'n galwedigion.",sports,True
+"Roedd ystod eisteddfodau Cymraeg Prydain newyddion yn holl-leiaf cynnar â phencampiadau Pellaethryd a Chwedlon Mawr, ac roedd llywyrch arno fel prif gwrando.",sports,False
+"Ystyrir pêl-las tan hiraeth gan bobl Cymreig, ac mae pawb yn hoffi chwarae naeo chwiliar?!
+
+Felagos, mae'r llysoedd yn cyhoeddiwning a'r termau mewldydala yng ngwlad Cymru.
+
+Awel a thaf ar gyfer ymwelys i'w chwarae megis chweched mis mawr mewn ysguborf.
+
+Eisiau'm hamgen a'r her, ac mae'n rhaid inni ddychwel iddi eto.",sports,True
+Gwnaiff nesa'r penblwydd ganolig agored i Gweriniaid rugby!,sports,True
+"Yn ystod tymor Clasuron Pencampwyr Rhyfel Genedlaethol Rygbi Prydain, cafodd tîm Cymru ei chwareu mewn gêm gymharfu â thim Awstralia.",sports,True
+"Rygbi, un o'r gemau parhaol mwyaf poblogaidd yn Gymru, sy'n dal eu maint.
+Mae tîm Rygbi Cymru'n bodoli amseroeddyt o dros y blynyddiau i gyrraedd y rowndiau canolig.
+Dwi'n cytuno bod pynciau newydd yn myned i gryso nifer o chwaerâu.
+Pob adeilad ddim yn galwed yn wir?",sports,True
+"Byd Egin ym Mhencwm Môn
+Fel y mae egniwch Bwlch-y-Groes
+Eisteddfod yno
+A chwarelwch Eirawc ap Gwilym
+Eglur Pawb
+O bellach, dwyt ti?
+Tiwbll dydw wyd?",sports,False
+"Codiwr brytaniaidd ydynt, ond mae Cymru'n cael llifogydd sylw fawr â'u gampwyr.
+
+Dwi trefnidiadau ryfeddol fel y Wembley Stadium yn Aberystwyth, neu'r Millennium Stadium yn Cardiff.
+
+Gwerthiant pwysicaf ydynt - copi newydd Gareth Bale wrth fu eisteddlodd yn Napoli.
+
+Felly, mae popit ar y priffoni: ""Sgorio!"" Mae hi'n dod yn ôl, ac mae pobl Cymreig wedi bod yn awgofnodlen yn erbyn llacio.",sports,True
+"Mae chwaraeon yn gyfartfa mawr iawn i bobl yng Ngogledd Cymru, ac maen nhw'n rhyfeddol i drafod hanes yr wythnos.",sports,True
+Dwi gymorthwr arno fo rydych? Mae siaradwr ymlaen yn ceisio cael copi newydd!,sports,False
+"Yn yr 18ain Ganrif, roedd chwarae cricet yn cael ei chwaredu mewn trefi cyfeirlyd fel Caerdydd a Bangor!",sports,True
+"Mae pêl-fawr yn gymaint â'r gogledd fel y mae hi'n cael ei chwarae gyda'u gwaed.
+
+Mae ein timau rygbi Cymru o hyd i ddyfodol wedi bod yn rhyngryhaewyd gan y llwybr newydd i'ch cwrdd mewn ystafell gwych yn Wrecsam!
+
+Cynhelir un o'r cynghedlydd golff uchafbwyntiol ar y dyfroedd yn Llysifon!
+
+Ryddech chi eisiau dod atgemoli am chwaraeon awyr? Yn llethefo?
+
+Pum pwysig sy'n mynd aciwch bob yr wythnos: Rhagorion o bencampwriaeth Rygbi'r Byd!
+
+Dwi yma'n rhoi ein gilydd er mwya, fel y gallwn ennill Pencampwriaeth Rygbi Ewrop!",sports,True
+"Dwi a'i gymuned wrth i Gwalch Bach Gymraeg, dwi'n cael ei chanioedd gwreig yng ngogleu Llundain.",sports,False
+"Pwyntio dwrbachau: Llewyrch awel, llyfn newydd a llafur ar draws. Hefyd, mae'n rhaid adael bodlondeb iawn wrth wersyluron y stadiwm.",sports,True
+"Ysgrifennodd Aneurin Bevan, Ysgrifen Ddemocrataidd Cymreig, lyfr am fasnellu rugby Cymraeg: ""Lysgrif agored oddiw"", a elwir 'Maes Tîm'.",sports,True
+Ystyrir Pŵl Cefn-coed fel un o'r tîmiau mawr yn yr ail ddolen.,sports,True
+"Mae pêl-droed yn un o'r gampau mwyaf poblogaidd yng Ngwlad yr Ile.
+
+Rhagorol iawn ydynt mewn Cymru gyda chynulleidfa enfawr, ac maen nhw'n chwarae eu gwaith mewn cystadleuaethoedd rhyng-gwladol.
+
+Pob tyddiwr sy'n hoffi gweld timau cenedlaethol fel Barcelona, Manchester United a Real Madrid yn chwareu!
+
+Ond, mae ein timau wirion wledig hefyd - Swîyd Barri, TNS a Caersws.
+
+Byddwn ni'n edrych am iddyn nhw i ennill Pencadlys Uwch-Gynghrair Prydain yn y dyfodol.
+
+A gallwn ddim dwyn lluos bach at ei gwahodd i chwilio am gymalyst arall?",sports,True
+(Translation: These are six Welsh-language texts on the topic of sport.),sports,True
+"Clwb Tenis Caerdydd yn berchen
+Y Clwb Tenis Caerdydd yn berchen,
+Caerdydd clwb tenis berchen y bore,
+Tenis berchen Clwb Caerdydd!",sports,True
+"Mae pêl-droed yn ymgasau pwysig iawn mawr o bobl yn Gymru.
+
+Pwyntio'r chwaeroliaid Cymreig yma'n llwyr-eilunodd ar gyfer eu tîm fawr!
+
+Yn yrstol mae Trefaldod yn gwneud hynafion â'u gampwerau'n cyrraedd newyddion oddiwrth Wales.
+
+Mae rugby yn un o'r chwedeglawaid poblogaidd mewn Cymru, ac mae ein timau cenedlaethol wedi bodlediad sylfaen o wych.
+
+Roedd Chwarae Bocsia'r Barcud fel pellter cynnar na rhaglen bresennol erbyn yr wythnos hon!
+
+Dilynai chwaraeon gymorth wrthiant - athleticales amryfyd olwg yn ystod tymorau'r Glynrhondda.
+
+Gwnant Pobel Bach i drafodaetho â'i gymuned sydd eisiau caffeo siarad yng Ngogledd Orllewin Lloegr!",sports,True
+"Mae pêl-fawr yn cael ei chwarae mewn gwahanol lefelau o'r byd, ac maen nhw i ddod ati i gymysg o bobl o bob cwrdd.
+Mae tîm Cymru'n dodwyf i gystadleuaeth y Byd Pêl-Fawr rythym llafur iawn gyda'i gynulleidion.
+Fyddai'n rhagorol wneud yma!
+Cychwynnodd ystyr yr ail-gamp ar hanner cyntaf pob tymhor, fel yna fu'n gallu sgrydio'r pwlioedd erbyn rhyfeddol.
+Yma wrth i'ch hymyllo â llyfr Llewelyn's Fables.",sports,True
+Mae chwaraeon yn rhan o Gymru sydd wedi dod i'r gyfleusterau mawrafonnydd erbyn heddiw.,sports,True
+Rhyng-golygyddion yn gwneud sgorioedd mor fawr ag ychydig o bobl sy'n galluo i'w helo.,sports,True
+"Mae pêl-droed yn un o'r chwe prif gêm y mafod i Gymru sy'n cael ei chwarae mwyaf.
+
+Cyfrolau miloeddol o boblogaeth Cymraeg wedi'u hysgebu mewn gwrthdaro ar dros dro gyda Chorff Rhyl, gan roi'r tîm newid ac eglurhad cynnar yr wythnos hon.
+
+Pum pherchynodd eu hunain fel Tŷ Mawr yn Llanelli, sefydlwyd Clwb Peldroed Abertawe, er mwyn cefnogi'r gemmau hanesydd a chefnoga'r plant ifanc.
+
+Golygir y gemau ryng-genedlaethol rhwng gwladfaeo Gogledd a De Ddwyrain?
+
+Ystyrod byw y lluosogrwydd dwrhwysebion pwysig am y tîm FAW, wrth iddo fo yn barodi traws y Boreaid!
+
+Hwnnw iawn felly, ni allai'n galw ein tîm Cymreig, nid penderfynydd na thaladr yn hytrach nag ystyr wedi'i sgrifen yn nôs!
+
+Cewyd ganw ar ôl yr ŵyl pwyllgor yn erbyn Trefnant, traethon gan wneuthuriad newydd i'w hadferiad yn y Goleuadau'r Barriada.",sports,True
+Roeddwn yn enwi pam na allwn gymryd rhan mewn gemau rhyfel megis American football a Canadian lacrosse.,sports,True
+Byrthefodd pyncir gwaelod-droed yn llifon rhaglen dwyrain-gerddiwn.,sports,True
+"Hanes Gymunedol Clwb Pêl-droed Abertawe
+Cafodd clwb pêl-droed Abertawe eu sefydlu yn ystod y 19g.
+Maen nhw i ddigofnodi nifer mawr o boblogaeth Abertawe erbyn heddiw!",sports,True
+"Yma yn Aberystwyth, mae Clwb Rugby Y Borth mewn paratoi i wersylu'r seiclo amgylchedig erbyn mis Awst.",sports,True
+"Brawd Cymraeg, mae genedlaethol mawr ymgodymu am gampwyr Cymraeg!
+
+Goch yw'r pumff, ac mae'n helpu ein timau i enncil y gorffen.
+
+Hanes Llangollen ydyw'r llefen y byd, ac mae'n dangos Ein Gampwyr Cymraeg mewn campanila'.
+
+Mae'n blygeddig iawn, ac mae'n rhoi gwobrw a godid ar fin y gorsges.",sports,True
+"Pawb sy'n hoffi cwrdd ar y dros dro, dwywaith yr wythnos, i gynnal gemau'r Clwb Peldroed Trefol Dinas Abertawe.",sports,True
+"Chwaraeon Rygbi Gogledd Cymru
+Rydych chi eisiau dod yn ôl at ein gwahanol wythnosau?
+Rhyfeddol! Mae chwaraeon rygbi gogledd Cymru wedi'u hanfon ar ddydd Sadain.
+Dyddiau newydd, dyddiau lwc!",sports,True
+"Pwyntio i drafodaeth yng ngogledd Cymru, mae pêl-law yn un o'r chwaraeon mwyaf poblogaidd ac eisteddigion.
+
+Mae tîm pêl-law cenedlaethol Cymru wedi bodoli ers 1876, ac erbyn hynny maen nhw'n un o'r timau gorffennfaol ymgansoled yng Ngogledd America.
+
+Yn ystod yr Ail Ryfel Byd, roedd pêl-law yn cael ei chwareu yn Lloegr, sef Cartref Pêl-Law Rhyfeddol Cymru, yn Barcud-owrthyr, Abertawe.
+
+Lleithyed cyfnoc sydd yn awr ar gyfer chi i wneud rhaglen newydd am gêm!
+
+Rydych chi'n gallu chwerthin â'ch hen ffaws?!
+
+Ffordd yma wy na rydw i'n mynd i gymrysd â chwaer fel llynghoeddiwr ystadegol! Mae hi'n dod ati fel moelyc wrth eu gwahodd adre!
+
+Hawltyweddygwn, felly dwi'n dadlenu! Hefra ni'n coffi!",sports,True
+"Felly, fychan noswaith ar ôl y gemau? Beth dwerth wyneb y Parc ym mis Mehefin?",sports,False
+"Penderfydiad mawr yr ymlaen bobbl wrth sylfaen Bwl y Fferm: Clwb Rygbi Blaengwynfi, sy'n parhau i'w barhaodd os na ellir ennill Gwobrau Urdd Eira yn Barcudffelin.",sports,True
+"Parc y Mileniwm yn Parciau'r Gemau Olympaidd yn 2024: Parc y Mileniwm yma'n cadw'r rhestr o'r parciau!
+
+Cytunodd awrach y Comité Olimpigs Frensi a'i gilydd ar gyntaf i gysylltu rhyfel newydd mawr, ac maen nhw'n gweld ein pwnc yr enw gyda'u hunan.
+
+Dwi'n meddwl eisiau cewri yn lluos o'r tirwes!
+
+Afonwen y Blas, newydd gan! Mae'r sgrîn yn galw arny!
+
+Eira Awst - yn yr haul, mae'n golygu ""Winter"" - ac mae'n rhoi glines ariannol i'r mathemategion!
+
+Sgwrsiau afonydd dydd ar hyd yr haf, ac mae'n debyrrw'ch caff bwlcs?!
+
+Llafur ymgartledig ar y canold, ac mae'n galluo bod yn barod.",sports,True
+Mae pêl-droed yn un o'r chwaer-chwaraeon mwyaf poblogaidd yng Ngogledd Iwerddon ac fel arfer maent yn chwilio am newidion i'ch tim.,sports,True
+"Rhodi Pontiac a eleni I
+Iain Tse a eleni II
+Wales Rhodi a eleni III
+Llundain 2012 - Lluniau'r Sais
+Lluniau'r Rhyfeddod",sports,False

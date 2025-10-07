@@ -1,0 +1,101 @@
+text,label,passed_revision
+Apakah ada peringatan banjir bandang di daerah sini?,weather_query,True
+"Perkirakan cuaca bulan Agustus nanti, terutama kalau mau liburan ke Bali.",weather_query,True
+Bagaimana kondisi cuaca di Surabaya dan sekitarnya?,weather_query,True
+Bisakah kamu kasih tahu kalau jam berapa hujan mulai turun hari ini?,weather_query,True
+Bagaimana prakirannya untuk liburan akhir pekan nanti? Apakah aman untuk pergi pantai?,weather_query,True
+ini ramalan cuaca yang akurat atau tidak ya?,weather_query,True
+Berapa suhu udara maksimum besok siang?,weather_query,True
+bisakah kamu kasih tahu kalau ada potensi badai petir besok pagi?,weather_query,True
+Bisakah kamu beritahu kalau hari ini akan cerah atau tidak?,weather_query,True
+Saya ingin tahu apakah perlu membawa payung saat pergi ke acara outdoor hari Sabtu nanti.,weather_query,True
+saya mau tahu suhu udara sekarang di surabaya,weather_query,True
+berapa besar peluang terjadinya badai petir hari ini?,weather_query,True
+Bisakah kamu beritahu kalau besok pagi cerah atau tidak?,weather_query,True
+Bagaimana prakiraan cuaca untuk akhir pekan depan?,weather_query,True
+apa ramalan cuaca untuk bulan Agustus?,weather_query,True
+Saya mau tahu suhu udara Jakarta sekarang.,weather_query,True
+saya mau tahu apakah ada peringatan banjir di bali,weather_query,True
+"Kalau mau ke pantai, sebaiknya pakai baju apa supaya nyaman dengan cuaca yang sedang seperti ini?",weather_query,True
+Apa saja wilayah yang diperkirakan terkena dampak kekeringan ekstrem dalam beberapa bulan mendatang?,weather_query,True
+bisakah kamu kasih tahu kalau ada badai petir yang diperkirakan terjadi malam ini?,weather_query,True
+"jika hari ini berangin kencang, sebaiknya apa yang dilakukan?",weather_query,True
+Perkirakan cuaca di Surabaya selama tiga hari ke depan.,weather_query,True
+Bolehkah saya berkebun hari ini karena cuacanya cerah?,weather_query,True
+"cuaca dingin banget ya hari ini, kira-kira sampai kapan?",weather_query,True
+Bisakah kamu memberitahu aku apakah akan ada badai petir malam ini?,weather_query,True
+Bisakah kamu kasih tahu kalau nanti sore bakal cerah atau tidak?,weather_query,True
+Bagaimana perkiraan cuaca selama liburan sekolah akhir pekan ini?,weather_query,True
+apa prakiranya nanti sore mau hujan atau tidak?,weather_query,True
+apakah ada peringatan banjir akibat cuaca buruk?,weather_query,True
+Bagaimana kondisi cuaca di Bali akhir pekan ini? Apakah aman berenang?,weather_query,True
+kapan kira-kira musim hujan tahun ini mulai?,weather_query,True
+ceritakan suhu udara sekarang di surabaya,weather_query,True
+Berapa suhu udara Jakarta sekarang?,weather_query,True
+"Kalau mau pergi ke pantai, sebaiknya pakai baju apa saja berdasarkan perkiraan cuaca hari ini?",weather_query,True
+Saya mau tahu prakiraan cuaca selama liburan sekolah nanti.,weather_query,True
+kondisi cuaca di bali akhir pekan ini seperti apa ya?,weather_query,True
+Apa saja daerah yang diperkirakan terkena dampak badai petir dalam beberapa jam ke depan?,weather_query,True
+Perkirakan cuaca di Bali selama liburan sekolah akhir pekan ini.,weather_query,True
+Perkirakan cuaca di Bali selama liburan sekolah ini.,weather_query,True
+Cuaca besok bagaimana ya?,weather_query,True
+ceritakan dong ramalan cuaca selama liburan sekolah ini.,weather_query,True
+kapan kira-kira musim kemarau berakhir tahun ini?,weather_query,True
+Apakah ada peringatan banjir akibat cuaca buruk?,weather_query,True
+Bolehkah saya tau prakiraan cuaca selama liburan sekolah ini?,weather_query,True
+Apakah ada peringatan banjir akibat hujan deras hari ini?,weather_query,True
+apa ramalan cuaca untuk bulan depan?,weather_query,True
+Bisakah kamu kasih tahu kalau pagi nanti cerah atau tidak?,weather_query,True
+Saya mau tahu kalau prakiranya nanti sore bakal gerimis atau tidak.,weather_query,True
+Saya mau tahu apakah akan terjadi badai petir malam ini.,weather_query,True
+Apakah ada peringatan banjir bandang terkait cuaca hari ini?,weather_query,True
+"Kalau rencana pergi hiking minggu depan, perlu tidak membawa jas hujan?",weather_query,True
+Apakah ada peringatan banjir bandang besok pagi?,weather_query,True
+Saya mau tahu suhu udara di Surabaya besok siang.,weather_query,True
+ini perkiraan cuaca yang akurat atau tidak ya?,weather_query,True
+Tolong informasikan apakah perlu membawa payung saat pergi ke Bandung hari Rabu ini.,weather_query,True
+Apakah ada peringatan banjir di Jakarta hari ini?,weather_query,True
+Apakah ada peringatan banjir bandang sekarang?,weather_query,True
+Apa saja potensi bencana alam yang diperingatkan pemerintah terkait cuaca ekstrem dalam beberapa waktu dekat?,weather_query,True
+apa prakiranya ujan ya?,weather_query,True
+Kondisi cuaca di Bali bulan Agustus seperti apa kira-kira?,weather_query,True
+bisakah kamu kasih tahu kalau siang nanti cerah atau tidak?,weather_query,True
+ini ramalan cuaca untuk bulan september ya.,weather_query,True
+berapa besar kemungkinan terjadi badai petir sore ini?,weather_query,True
+cuaca besok bagaimana?,weather_query,True
+bisakah kamu kasih tau kalau ada peringatan banjir akibat cuaca buruk?,weather_query,True
+ada peringatan banjir bandang kah karena cuaca buruk?,weather_query,True
+"Kalau mau pergi ke pantai, sebaiknya pakai baju apa yang cocok dengan cuaca saat itu?",weather_query,True
+Cuaca di Bali bagaimana ya akhir bulan ini? Apakah aman untuk snorkeling?,weather_query,True
+apa prakiranya nanti sore?,weather_query,True
+apa prakiranya es krim bisa dinikmati hari ini?,weather_query,False
+Berapa suhu udara diperkirakan di Surabaya hari ini?,weather_query,True
+Bagaimana perkembangan badai tropis yang sedang mendekat?,weather_query,True
+apa prakiranya cuaca bulan depan di bali?,weather_query,True
+saya mau tahu suhu sekarang di surabaya,weather_query,True
+berapa suhu udara sekarang di Surabaya?,weather_query,True
+bisakah kamu beritahu kalau hari ini cerah atau tidak?,weather_query,True
+saya mau tahu suhu udara sekarang di surabaya.,weather_query,True
+Saya mau tahu apakah akan ada badai petir nanti malam.,weather_query,True
+Perkirakan cuaca Jakarta selama tiga hari ke depan.,weather_query,True
+Bagaimana prakiraan cuaca selama tiga hari ke depan di Medan?,weather_query,True
+bisakah kamu kasih tau kalau hari ini cerah atau tidak?,weather_query,True
+berapa besar peluang terjadinya badai petir sore ini?,weather_query,True
+bisa ceritain lagi soal cuaca bulan juli nanti,weather_query,True
+Bisakah kamu kasih tahu ramalan cuaca selama liburan sekolah nanti?,weather_query,True
+saya mau tahu suhu udara di surabaya sekarang.,weather_query,True
+"Bagaimana prakiranya nanti sore, kemungkinan besar gerimis atau tidak?",weather_query,True
+Apakah ada peringatan banjir akibat cuaca buruk hari ini?,weather_query,True
+Bagaimana perkiraan cuaca di Bali selama liburan sekolah ini?,weather_query,True
+Bagaimana prakiranya akhir pekan ini di Bali? Apakah aman berenang?,weather_query,True
+saya mau tahu apakah perlu membawa payung saat pergi ke Bandung.,weather_query,True
+Bisakah kamu kasih tahu kalau pagi nanti bakal cerah atau tidak?,weather_query,True
+bisakah kamu kasih tau kalau ada peringatan banjir besukni?,weather_query,True
+Saya mau tahu suhu di Bali sekarang.,weather_query,True
+Bisakah kamu kasih tahu apakah perlu membawa payung saat pergi ke Bandung hari ini?,weather_query,True
+Berapa suhu udara di Jakarta sekarang?,weather_query,True
+"Kalau mau pergi ke pantai, sebaiknya pakai baju apa?",weather_query,False
+itu bener gak ya berita soal badai yang mau datang ke bali?,weather_query,True
+ceritakan lagi perkiraan cuacanya ya.,weather_query,True
+berapa derajat celcius ya hawa nya hari ini?,weather_query,True
+bisakah kamu kasih tau kalau ada peringatan banjir bandang hari ini?,weather_query,True

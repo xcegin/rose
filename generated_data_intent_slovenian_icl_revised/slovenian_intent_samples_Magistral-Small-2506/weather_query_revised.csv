@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ali bo danes sončno ali oblačno?,weather_query,True
+Ali bo deževno na weekendu v portorožu?,weather_query,True
+"Povej mi, ali bo deževno v Ljubljani za tri dni?",weather_query,True
+Ali je varno iziti brez dežnika?,weather_query,True
+Kakšen bo vremenski Stanley naslednjega obhoda?,weather_query,True
+Vreme bo pritočno za sprehod po parku?,weather_query,True
+Koliko stopinj bo today v Mariboru?,weather_query,True
+"Povej mi, ali bo sneženje v Bohinjski dolini sredi tedna?",weather_query,True
+Ali bo danes toplo ali hlado?,weather_query,True
+Koliko stopinj bo danes na Postojni?,weather_query,True
+Kako bo vreme v celju sredočevo?,weather_query,True
+Ali bo danes sončno?,weather_query,True
+Povej mi predvidom za Bled.,weather_query,True
+Ali bo deževalo v Celju sredoče?,weather_query,True
+Kakšno bo vreme jutri v Celju?,weather_query,True
+Najboljša čas za sprehod po Ljubljani z vidika vremena?,weather_query,True
+Kakšna je vremenska napoved za sledeči petek?,weather_query,True
+Kakšno je vreme v Celju? Ali moram vzeti dežnik?,weather_query,True
+Kakšna bo vremenska napoved za jutro?,weather_query,True
+Ali je za sprehod po parku primerno vreme?,weather_query,True
+Kako se spravi vreme v Celju za nedeljo?,weather_query,True
+Kakšna bo napoved za sredo?,weather_query,True
+Povej mi napoved za celotni tedenski v Mariboru.,weather_query,True
+Ali bo prijetno za sprehod po parku?,weather_query,True
+Vreme za jutro v Celju prosi me?,weather_query,True
+Kako bo vremenska situacija v Celju next week?,weather_query,True
+Kakšno bo vreme jutri v Ljubljani?,weather_query,True
+Vremenska prognoza za zadnjo soboto v mesecu.,weather_query,True
+Ali je varno iti brez deževnika?,weather_query,True
+Kakšna je današnja temperatura?,weather_query,True
+Vremenska prognoza za jutri.,weather_query,True
+Ali bo mraz v Ljubljani večer? Potrebujem vestit se.,weather_query,True
+Kako bo vreme v Novem mestu v petek?,weather_query,True
+"Ali bo danes deževno? Prosimo, pokaži mi vremensko napoved.",weather_query,True
+Vreme na morju danes – bo valjanje?,weather_query,True
+"Je mogoče, da bo sneženje v Bohinju?",weather_query,True
+Povej mi napoved za weeknd v Mariboru.,weather_query,True
+Kako bo vreme jutri v Postojni?,weather_query,True
+Kakšna bo climate jutaraj?,weather_query,True
+Ali moram vzeti deževnik?,weather_query,True
+Podaj mi napoved za celo tedens v Ljubljani.,weather_query,True
+Kakšno je vreme danes?,weather_query,True
+Je verjetno dež na koncu tedna?,weather_query,True
+Ali bo Danes snežilo v Kranju?,weather_query,True
+Kako se spriča vreme v Celju?,weather_query,True
+"Povej mi, kako bo vreme v Kranju naslednjo soboto",weather_query,True
+Ali je toplo dovolj za plavanje na Morju?,weather_query,True
+Vreme v Celju za prihodeči ponedeljek?,weather_query,True
+Ali je treba vzeti deževnik danes?,weather_query,True
+Povej mi napoved za spredajše tri dni v Novem mestu.,weather_query,True
+Koliko stopinj bo temeratura jutri v Novem mestu?,weather_query,True
+Kakšna bo vremenska napoved za soboto?,weather_query,True
+Kakšna bo vremenska napoved za jutaraj?,weather_query,True
+Ali se priča o sneženju sredi tedna?,weather_query,True
+Ali bo danes padal snežek v Kranju?,weather_query,True
+Kako bo vreme v Celju sredi tedna?,weather_query,True
+Koliko stopinj bo danes na termometru?,weather_query,True
+Bomo imeli sneženje v Kranjski Gori?,weather_query,True
+Kakšno je vreme današnjo?,weather_query,True
+Kakša bo napoved za jutro?,weather_query,True
+Ali bo deževal naslednjo soboto v Celju?,weather_query,True
+Vremenska prognoza za prizev,weather_query,True
+Bomo imeli sončno pogosto next week?,weather_query,True
+"Povej mi, kako bo vreme v Novem Mestu?",weather_query,True
+"Če se lotimo potovanja, ali bo varno voziati do Triglavskega narodnega parka?",weather_query,False
+Kakšno bo vreme jutri v Koperu? Planiram izlet na obalo.,weather_query,True
+Ali je varno iti brez deževenke?,weather_query,True
+Ali bo deževalo v Ljubljani tej nedelji?,weather_query,True
+"Povej mi, ali se spravi za sončno poletje.",weather_query,True
+Ali bo deževal next week?,weather_query,True
+Na koliko stopinj bo temperature jutroj v Mariboru?,weather_query,True
+Preveri mi vremensko stanje v Portorožu.,weather_query,True
+Kako bo vreme na morju next week v Portorožu?,weather_query,True
+Ali bo danes deževno v Mariboru?,weather_query,True
+"Je verjetno, da bo zjutraj sneženje v Bohinjski dolini?",weather_query,True
+Ali bo danes toplo dovolj za plavanje v Triglavskem jezera?,weather_query,True
+"Ali moram vzeti dežnik, ko gre na sprehod?",weather_query,True
+Vreme v Mariboru za sledeči petek?,weather_query,True
+Boste lahko šli na piknik? Poglejte vremensko napoved.,weather_query,True
+"Povej mi, kako bo vreme jutri v Celju.",weather_query,True
+Kakšno je vreme današnjo popoldan?,weather_query,True
+Kako bo vreme v Triglavu konca meseca?,weather_query,True
+Povej mi temperature za sledeči mesec.,weather_query,True
+"Povej mi, ali bo prihodnji četrtek v Mariboru deževno.",weather_query,True
+"Preveri, ali bo prihodnji week suho.",weather_query,True
+Kaj pravi vremenska napoved za Maribor na weekendu?,weather_query,True
+Kakšna je temperatura zunaj?,weather_query,True
+Kako bo vreme na morju v Piranu jutri?,weather_query,True
+Ali bo danes padal snežek v Krku?,weather_query,True
+Kako bo vreme v Portorožu next week?,weather_query,True
+Kako bo vreme v Bledu sle herostranke?,weather_query,True
+Ali bo dežjal danes?,weather_query,True
+"Povej mi, ali je sončno na Morju?",weather_query,True
+Vremenska prognoza za Bled?,weather_query,True
+Vreme v Celju za soboto?,weather_query,True
+Ali bo prihajajoča sobota sončna?,weather_query,True
+Ali bo dežvalno vas danes?,weather_query,True
+Vreme v Celju na sredočevo? Imamo planiran izlet.,weather_query,True
+Kakšna je današnja vremenska napoved za Celje?,weather_query,True
+Koliko stopinj bo danes?,weather_query,True

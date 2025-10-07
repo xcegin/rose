@@ -1,0 +1,101 @@
+text,label,passed_revision
+Yuxarı siniflərə uyğun dram filmi tavsiye eləyin.,recommendation_movies,True
+"Ətrafımda olan kino salonlarında ""Interstellar""in göstərişi var həyat müddətinə uyğun olsa oynağa razıyacam.",recommendation_movies,True
+"Üzülüb-tüzələnmədiyim, həm də güclü duyğu buraxan romantik komediya lazımdır. Sizin variantlarınızdan hansını tavsiye eləsən?",recommendation_movies,True
+"Sizin fikrinizdə olan fantastika filmini tavsiye edin, çox istərdim.",recommendation_movies,True
+"Bakıda keçirdiyim zaman görməli olduğum, yüksək reytingdən keçən animasiasyonlu filmlərdən söhbət açsınızsa çox şanslı olaram.",recommendation_movies,True
+Bakıda evdə izləyə biləcəyim vətəndaş animasiyası filminizi gördünüz mü ?,recommendation_movies,True
+"Şotlandiya dağlarında çəkilmiş tarixi dram filmlərə baxış keçirmək istəyirdim, cavab verəndə qısaca dəyişkən mövzusunu yaz",recommendation_movies,True
+"Məndə horror janrında ürəkdilləndiricilərin sayı var, xahiş edirik oxşar biri ilə razılaşağına nail olaq.",recommendation_movies,True
+Dünənki animasirovlu film hökmündə nə varsa onu ticarət edib görmək bacarsan.,recommendation_movies,True
+"Sürprizalı olan, yüksək reytingli bir aksi fantastika filmini önündən xidmətlə tövsiyə elə.",recommendation_movies,True
+Bakıda yeni açılan kino salonlarında hansı seriallar və ya filmlər gösterilib?,recommendation_movies,True
+Bu gün axşam üçün necə bir dram tavasə edərdin?,recommendation_movies,True
+"Bu gün axşam ki, maraqlı aksion film izləmək olar? Yüngül cavab verməyin.",recommendation_movies,True
+"Hansı seriallər mövüzdə yeni cütün çıxdığını öyrəndim, bəyimlərə lazımdır.",recommendation_movies,False
+Bakıda yeniçıxmış və yüksək reytingli animasiasyon filmini öyrəndirin.,recommendation_movies,True
+Bakıda yenilənmiş seriallar arasında ən gözəl sci-fi filmini tapa bilsən mi?,recommendation_movies,True
+Bakıda kino salonlarında yeniliklərə aid müştəri dərcini göndərmək istərdiniz? İzlük qeydinin yazılması da vacibdir.,recommendation_movies,True
+"Hamilə olduğuma uyğun idman filmi tavsiye edin, lütfən.",recommendation_movies,True
+Bu gün axşam çəkmək üçün maraqlı və hərkətli film varmı?,recommendation_movies,True
+"Nə vaxt açılır ""Şah Pəri"" filminin seansı? Bilirmi?",recommendation_movies,True
+Bakıda yenilənmiş kino salonlarında hansı seriallar nümayisdirilir?,recommendation_movies,True
+Yeni tamaşaçıların iştirakı altında bütün kino salonlarında olan blockbuster film meyarlarına uyğun gələndir mi?,recommendation_movies,True
+"Sizcə, ""Şah Mat"" filmindəki ən yaxşi anlar nədir?",recommendation_movies,True
+Bu gün axşam ki film görmək olar? Yaxşı olanı tapa bilsən.,recommendation_movies,True
+"Menə qorxu filmleri tavsiye ede bilersiz, amma çox ürkütücü deyilsin. Yaxşi bir seçim lazimdi.",recommendation_movies,True
+Bakıda maraqlı sci-fi filmləri varmı? Nə önündən seçəsən?,recommendation_movies,True
+Filmin adını dəyişməyən və sadəcə ssenarisindən bir az fərqli variantını arzulayıram.,recommendation_movies,True
+Yeniçıxmış yüksək reytingli animasirovlu filmlərdən söhbət açırsınız?,recommendation_movies,True
+"Qorxu filminiz var mı ki, rahatlaşdıracaqm",recommendation_movies,True
+Bakıda yeni açılan kino salonlarında hansı seriallar və ya animasiasiya filmləri yayına bilər?,recommendation_movies,True
+Hansı komediyalardan biri mənim zövquma daha çox gələk? Yüngül və əylətli olsun.,recommendation_movies,True
+Bakıda yeni açılan kino teatrlarında nə fildilər göstərir? Hamilərdən baha olmayanlara uyğun olaraq.,recommendation_movies,True
+"Ustad, keçmiş il üzrxışardıcı olmayan, amma əzabdan qurtarmanı sağlayan bir filmi arıyıcam.",recommendation_movies,True
+"Məndə evdə oxsha əzmətli bir komediya var, cavab lazımdır.",recommendation_movies,True
+Bu gün axşamı izləyəcəyim çox maraqlı bir film tapa bilsən. Əvvelki kimi fantastika və ya fantezi üstün tutaram.,recommendation_movies,True
+Bu günki axşam üçün ağıllıma uyğun komediyan öyrətərdən tavsiyə lazımdır.,recommendation_movies,True
+Hamilə komediyalarla bağlı tavsıyələriniz var mı? Ən yaxşılarını seçin.,recommendation_movies,True
+Bakıda yeni açılan kinoteatrda hansı seriallara ekranantada çıxacaqlar?,recommendation_movies,True
+"Sizcə, hara yaxşı aksiom dramı var?",recommendation_movies,True
+Bu ilin ən maraqlı animasirovucu filmini öyrəndim. Sizin fikriniz necə?,recommendation_movies,True
+Yaz ayağının gəlişi ilə bağlı gözətirli bir romans filmini önündən keçəndə tövsiyə edin,recommendation_movies,True
+Qoy ətrafımda dostlarla birlikdə izləyə biləcəyimiz qıcıq dram tərəfina yönlənək.,recommendation_movies,True
+"Əziz dostum, dünən izlədiyin böyük film necə idi? Mən də izləyinməlidir deməlisən.",recommendation_movies,True
+Hələ ki gülümsəməyi arzulayan insanlara uyğun film seçin.,recommendation_movies,True
+Bu gün axşamı izləyəcəyim yeni serial necə olur? Təsdiqləndirməsi lazımdır,recommendation_movies,True
+"Film seçdiyimdən razılaşırıqsa, qoy oynamğa başlasın.",recommendation_movies,False
+Bakıda yeni açılan kino salonunda nə oxsha ekranlanır? Müziklidir desəs xursand olaram.,recommendation_movies,True
+"Sürpriz bir aksion filminin adını bildirib, necada izləyə bilərik onu?",recommendation_movies,True
+İnanılmazən ağıllı bir komedinin adı nədirsə və ya o filmini öyrənib daha çox rəhbərliyinizi vermisiniz,recommendation_movies,True
+Bu ilin ən maraqlı animasirovlu filmini öyrəndim - tavsiye elə bilsən.,recommendation_movies,True
+"Bu gün çətin gündəydim, sakitləşdirici və rahatlandırıcı dram film ilə bağlı tətili qırxmaq istərdənəm. Təkliflər edin.",recommendation_movies,True
+"Qızım üçün animasirovlu bir film tapmaq istəyirik, onun yaşa uygun olan, əylətli bir film önerin.",recommendation_movies,True
+Seçdiyim seriala uyğun yeni bir film tapmaq istəyirik. Hansi var?,recommendation_movies,True
+"Qoy mənə əzalarının sevdiyi seriallardan biri ilə tanış olasam, film tövsiyəsi olsun.",recommendation_movies,True
+Bakıda yeni açılan kino salonlarında nə fildir göstərir?,recommendation_movies,True
+"Nəfər tərəfindən çox hörmət gördüyü, klassik dram filmin adı nədirsə deysən?",recommendation_movies,True
+"Bu gün axşam evdə sakitləşdirici bir film oxumağı planlayırıram, hansını önunə sürürsünüz?",recommendation_movies,True
+"Qızlarla birlikdə baxılana layiq görünəcək romantik komediya filmi lazımdır. Çox çilli deyil, ağıllına zədələnişli də olmaz.",recommendation_movies,True
+"Yuxarı siniftə getdiyim zaman tamaşa edəcəyəm, maraqlı bir aksion filmi tapa bilsəm xüsusilə rahatlaşacam. Tövsiyə edin.",recommendation_movies,True
+Yaxşı bir aksiom dram filmi necə tapmaq olar?,recommendation_movies,True
+Bu gün axşam üçün necə bir komedya filməsi tapa bilərək məni əyləndirmək istərdiniz?,recommendation_movies,True
+Bu günkü axşam üçün köklü klassika draması necə olur?,recommendation_movies,True
+Bu gün axşamını keçirmək üçün maraqlı bir aksiomlu film tapa bilsəm xüsusilə yaxşı olar,recommendation_movies,True
+"Film seçməkdən vaz geçdim, məni əlləri-ayağı sakitləşdirən rahat bir melodram ilə tanışlaşdır",recommendation_movies,True
+Hamilə olduğum əczaçı obrazına bərabər olan bir film lazımdır. Təkliflər edin.,recommendation_movies,True
+"Yeni başlanan ""Qanlı Ştat"" seriyasının ilk epizoduna hazırlıqda, ofilmə aid çoxlu mövqe və analitik danışılacaqdır.",recommendation_movies,False
+Bu gün axşamına uyğun maraqlı aksion film tapa bilsən?,recommendation_movies,True
+"Dünən ""Şah Mat"" adlı seriala baxanda çox həbb etmişdim. Həmin janr üzrə başqa seriallar da tövsiyə eləyin.",recommendation_movies,True
+Bu gün axşam üçün maraqlı bir dram filmi tapmaq istəyirik. Təsirlisi və yüksək reytingli olanlardan seçin.,recommendation_movies,True
+Yeniçıxmış yüksək reytingli sci-fi filminizi necə çağırırsınız?,recommendation_movies,True
+"Yuxarıda dediyim kimi, o məşhür aktrisa rol aldığı romantik komediyalardan bəyəndim. Ona aid başqa filmləri də tövlfə edin.",recommendation_movies,True
+Şotlandiya dağlarında çəkilmiş tarixi dövrdə mövqelənmiş ssenarilə marağan film istəyirdim. Yuxarı reytingdə olanlardan danışsan razıyam.,recommendation_movies,True
+Seçdiyim serial seriyasının mövqeyində oxşar üslublu film lazimdi. Serialdan “Xidməti Bir Dövşan” - dan öneri verin.,recommendation_movies,True
+Bakıda yeni açılan kinoteatrda nəfərdən daha gözəl yüksək reytingli aksion film yoxdurmuş görünür. Təkliflərə ehtiyatla yanaşacam.,recommendation_movies,True
+Sürətli və maraqli bir triller filmini önündən çatdırsana.,recommendation_movies,True
+Bakıda yeni açılan kino salonlarında hara daha gözəldir və necə filmler gösterilir?,recommendation_movies,True
+Bu günkü seanslarda nə baş çırpağına uyğun olan animasirovlu film var?,recommendation_movies,True
+Dram janrındakı yüksək reytingli filmlərə baxılırsa necə olur?,recommendation_movies,True
+"Mən səyahətə gedib qrupda tamaşa açmamız lazım olsa, hamısına bəyäniləcək bir aksiomfilm tavsiye edilmir?",recommendation_movies,True
+"Üzümü ağardaca bir triller mövzusunda film lazımdır, çox gergin olan.",recommendation_movies,True
+Bu gün kino salonlarında yenilənmiş siyahıya nə dördür?,recommendation_movies,True
+"Sənə görə bir serial tapmaq istədim ki, həm vacib olsun, həm də fərqli olaylarla dolu olsun. Nə tapa bilərəm?",recommendation_movies,True
+"Yaxud, hara gedib ""Avatar"" tamaşası qoymaq olar?",recommendation_movies,True
+"Yeniçıxmış yüksək reytinglili qorxu filmlerini öyrəndim ,nə var əlçarında?",recommendation_movies,True
+Qız arxadaşımla daha sonra izləməyimiz üçün romantika janrında böhran yaratacaq filmi necə seçmirikli?,recommendation_movies,True
+"Hamilə qızlarla bağlı romantik komédia ilə məhabbət əskizi açmaq fikrimdə yoxdur, amma tərəfdar kimi düşünürəm. Təkliflərini eşitmirəm.",recommendation_movies,True
+"Bu gün axşam üçün hər kəsə uyğun olan rahat və əylətli film lazımdır, nə önermək olar?",recommendation_movies,True
+"Hamiləliklə bağlı bir dram filminin adı nədirsə, tavsiye edin.",recommendation_movies,True
+Qızarmanın səhəri üçün rahat və düşündürücü komediya filmiz tapmaq istəyirik,recommendation_movies,True
+Uşaqlarla birlikdə izlənəsi qorxu filmini tapa bilsəniz xüsusiyyətini yazın.,recommendation_movies,True
+Uşaqlarla tamaşa edə biləcəyimiz qızıllar dolu komedili film tavsiye edək.,recommendation_movies,True
+Qoy ətrafımda olan yaxşi filmləri göstərsən.,recommendation_movies,True
+"Sizə hədəsində animasi ssenari olan, uşaqların sevdiyi bir film tapa bilərsinizmi?",recommendation_movies,True
+"Yuxarı siniftən olan insanlara aid edilən, luks və maraqlı bir filmin adı necə olar?",recommendation_movies,True
+"Bu cür filmləri bəyəndiyimə görə, mənim zövquma düşən bir neçə rəylərə baxaraq məsləhət verən varsa dəclik edər.",recommendation_movies,True
+Qızar qırx tarixində yenilənən bollywood hökmümüzü önerırsanız çox şükürlüyəm.,recommendation_movies,True
+"Sizin fikrinizcə, ""Şah Mat"" filmini görmüşdə cümlük olduguma inanırıyam? Bu filmə qoyulan reytinqləri necə?",recommendation_movies,True
+Dram janrındakı gözəl film tapa bilərcəysən çox şükürlüyümüz olacaq.,recommendation_movies,True
+"Film rekomendasiyasını hörmətdə qaldırıram, amma yeniləri gördükdə maraqlanacam",recommendation_movies,True
+"Nə vaxt tamaşa edə bılırəm, maraqlı film tavsiyyəsi lazımdır.",recommendation_movies,True

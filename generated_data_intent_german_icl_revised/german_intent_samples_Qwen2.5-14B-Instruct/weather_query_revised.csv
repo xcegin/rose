@@ -1,0 +1,103 @@
+text,label,passed_revision
+Hast du eine Ahnung von Windstärke und -richtung für diesen Wochenende?,weather_query,True
+Kannst Du den Wolken und dem Regen für Freitagabend in München Ausweg weisen?,weather_query,True
+welches ist die maximale Temperatur erwartet für Donnerstag?,weather_query,True
+Was sagt die Wettervorhersage für Freitag in München aus?,weather_query,True
+kannst du sagen was die maximale temperatur für donnerstag vorausberechnet wurde,weather_query,True
+Wird es bald beginnen zu schneien?,weather_query,True
+Muss ich meinen Regenmantel mitnehmen falls ich spazieren gehen möchte?,weather_query,True
+welches ist die aktuelle temperatur und wolkenaussaat in halle ssa,weather_query,True
+Soll ich meinen Spaziergang aufgrund des Wetters verschieben?,weather_query,True
+Hast du eine Vorhersage darüber wann der Winter endlich weichen könnte?,weather_query,True
+Wird morgen Nachmittag Sonne scheinen oder sollen wir uns auf Wolken einstellen?,weather_query,True
+Kannst du sagen welche Temperatur wir in Hamburg bis zum Abend erwarten dürfen?,weather_query,True
+Ist ein Schirm unbedingt nötig wenn man spazieren gehen will?,weather_query,True
+Haben wir abends wieder diese Kälteschwaden vom Atlantik dabei?,weather_query,True
+Ist es ratsam eine Jacke mitzubringen auf meinen Spaziergang im Park?,weather_query,True
+Wird morgen viel sonne scheinen oder bin ich besser mit einem hochgeschlossenem Pullover vernetzt?,weather_query,True
+was sind die wetterbedingungen für morgen früh in münchen,weather_query,True
+Soll ich meinen Regenschirm mitnehmen oder kann ich barfuß durch den Park laufen?,weather_query,True
+Heute Abend: Stürme oder doch eher ein ruhiger Wind?,weather_query,True
+gehe ich richtig in dem ich denke dass wir wolken haben werden?,weather_query,True
+Wird es bald schneien oder sind wir trocken geblieben?,weather_query,True
+Kannst du den Windstärkenindex für Donnerstag bestimmen?,weather_query,True
+Heute Nacht könnte Schnee fallen - was meinst du dazu?,weather_query,True
+was plant ihr für den sonntag und passt das noch zum wetter voraussage,weather_query,True
+Wird Dienstag Wind geben oder bleibt es ruhig auf See?,weather_query,True
+Wird morgen/regional stark geschneit oder nur leicht bewölkt bleiben?,weather_query,True
+gibt es schnee vorausberechnet für den winter in graz,weather_query,True
+Welches sind die Aussichten für Freitag in Wien?,weather_query,True
+Was sagt die Wettervorhersage für Hamburg kommende Woche aus?,weather_query,True
+was sind die wassertemperaturvorhersagen für hawaii bis zum ende des monats,weather_query,True
+Was sind die Aussichten für Niederschlag in München bis Freitag?,weather_query,True
+Was sagt die Wettervorhersage für Freitagvormittag in Hamburg aus?,weather_query,True
+Was sagt die Wettervorhersage für Hamburg in dieser Woche aus?,weather_query,True
+Was sagt die Wettervorhersage für Freiburg bis Sonntag vorausschauend?,weather_query,True
+"Kannst du sagen, ob morgen Regen预报似乎在中途被截断了，我将完成剩余的翻译并提供完整的六个文本段落：
+
+Wie sieht das Wetter für den kommenden Donnerstag aus?",weather_query,False
+Wird es bald regnen?,weather_query,True
+Soll ich meinen Regenschirm mitnehmen oder scheint die Sonne später noch einmal durch?,weather_query,True
+was sind die aktuellsten temperaturangaben für münchen,weather_query,True
+Hast du eine Ahnung von starkem Wind oder Stürmen in den nächsten drei Tagen?,weather_query,True
+Kannst Du den Windstärkenindex für Hamburg für diese Woche zusammenfassen?,weather_query,True
+Soll ich meinen Schirm mitnehmen wenn ich spazieren gehe?,weather_query,True
+Wird morgen viel geschneit haben im Tiroler Alpenraum?,weather_query,True
+bist du sicher dass samstag trocken bleibt nach deiner wetterschau,weather_query,True
+Was sagt die Wettervorhersage für Freitag für Hannover aus?,weather_query,True
+"Kannst du mir sagen, welche Temperatur wir im Laufe des Tages erwarten können?",weather_query,True
+Gibt es eine Chance auf Gewitter in München abends?,weather_query,True
+Kannst Du den Regenfrostwarnungen von Dienstagabend glauben? Wie niedrig sinkt eigentlich die Temperatur dann?,weather_query,True
+Was sagt man zum Wetterszenario für diesen Montag in München?,weather_query,True
+Hat das Wettergenie eine Vorhersage für Donnerstagabend in München parat?,weather_query,True
+Haben Sie aktuell Informationen darüber wie stark der Wind weht?,weather_query,True
+Welches atmosphärische Vorhersagemodell verwendest du zur Bestimmung des Niederschlags in Hamburg?,weather_query,True
+gibt es ein ungetrübtes wetter voraussage für dies Wochenende,weather_query,True
+Ist Heute Morgen so windig dass man seinen Mantelschleier festhalten müsste?,weather_query,True
+Ist Windstärke und Luftfeuchtigkeit für Donnerstag in Berlin hoch?,weather_query,True
+Soll ich meinen Regenschirm mitnehmen? Kannst du mich aufklären?,weather_query,True
+Kannst du aus dem aktuellen Wetterbericht etwas über morgen Abend sagen?,weather_query,True
+Welches sind die aktuellsten Informationen zum Wettersituation in Hamburg?,weather_query,True
+Welches sind die aktuellsten Temperatureinheiten für Dresden?,weather_query,True
+heute abend soll eine kleine party stattfinden - könntest du mich wissen lassen falls es später regnet?,weather_query,True
+Kannst du mir sagen welche Temperatur wir bei Nürnberg morgen erwartet bekommen?,weather_query,True
+Gibt es eine Schneewarnung für Freiburg im Breisgau?,weather_query,True
+"Gibt es eine Möglichkeit herauszufinden, wann genau dieser Regenschauer endet?",weather_query,True
+"Gibt es eine Möglichkeit herauszufinden, wann genau der Regenschauer einsetzt?",weather_query,True
+Hast du eine Vorhersage für Windstärke und -richtung für meine Ausflug geplanten Zeit?,weather_query,True
+Wird es bald schnee geben oder bleibt es trocken und windig?,weather_query,True
+Würdest du bitte die aktuelle Temperatur in München ermitteln können?,weather_query,True
+Ist es sonnig oder bewölkt heute Nachmittag?,weather_query,True
+Sollte man einen Schirm bei sich haben wegen des Wetters am Wochenende?,weather_query,True
+Wird dieses Wochenende windig und kühl oder kann ich meine Jacke im Schrank lassen?,weather_query,True
+Heute Abend - Regentropfen oder trocken und hell?,weather_query,True
+gibt es einen starken windschutz erforderlich für samstag?,weather_query,True
+Welches sind die aktuellsten Informationen zum Wetterszenario für Freiburg?,weather_query,True
+Haben wir eine Ahnung von Temperaturen und Niederschlag im Oktober nächsten Jahres?,weather_query,True
+müsste ich einen Regenschirm mitnehmen wenn ich spazieren gehe?,weather_query,True
+Kannst du den Temperaturverlauf für Donnerstag voraussagen?,weather_query,True
+Was sagt eigentlich der Wetterbericht für Donnerstag vormittags für Hamburg aus?,weather_query,True
+Was sagt die Wettervorhersage für den kommenden Samstag in München aus?,weather_query,True
+müssen wir uns wegen des wetters sorgen wenn wir morgens früh aufbrechen wollen,weather_query,True
+Kannst du den Temperaturschwankungen dieser Woche standhalten?,weather_query,True
+Wird es bald regnen oder soll es trocken bleiben?,weather_query,True
+Wird morgen viel schneien in Wien?,weather_query,True
+Was sagt uns das Wetter für diesen Samstag in München aus?,weather_query,True
+Kannst Du für mich nachsehen welche Temperatur sich Stuttgart bei Tag erwartet?,weather_query,True
+"Kannst du sagen, ob morgen Regen erwartet wird?",weather_query,True
+Ich plane ein Picknick - passt das Wetter dazu?,weather_query,True
+Kannst du den Wetterbericht für Freiburg geben?,weather_query,True
+gibt es erwartete schneefälle bis donnerstag in münchen,weather_query,True
+Kannst du mir sagen welche Temperatur wir beißend kaltes Wetter erwarten können?,weather_query,True
+ich plane ein picknick im park nächsten samstag was sagt dir das wetter dazu,weather_query,True
+"Ist es ratsam, einen Regenschirm mitzunehmen, wenn man sich heute draußen aufhält?",weather_query,True
+muss ich meinen sonnenuntergang bei düsseldorf mit einer jacke genießen,weather_query,True
+muss ich meinen wintermantel mitnehmen wenn ich nach münchen fahre?,weather_query,True
+"Bekomme ich eine Vorstellung davon, ob ich meine Sonnenbrille benötige oder nicht?",weather_query,True
+Kannst du mich darüber informieren welche Temperatur wir bei Nacht erwarten dürfen?,weather_query,True
+Wird morgen in München starkes Regen erwartet?,weather_query,True
+Wird es im Laufe des Tages zunehmend wärmer oder kübler werden?,weather_query,True
+werde ich sonne oder nur bewölkt erwarten können nächsten montag,weather_query,True
+Kannst du den Temperaturschwankungen für nächsten Donnerstag in München einen Blick gönnen?,weather_query,True
+Hab ich meinen Schirm unbedingt dabei haben? Wie stark sind Wind und Niederschlag vorausberechnet?,weather_query,True
+Welches sind die Vorhersagen für das Wochenende in Hamburg?,weather_query,True

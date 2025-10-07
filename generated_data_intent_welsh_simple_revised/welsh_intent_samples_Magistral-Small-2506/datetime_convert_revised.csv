@@ -1,0 +1,101 @@
+text,label,passed_revision
+Mae'n angen i mi ddull arall. Gallwch chi ddadlwytho '15:30' i system 12 awr?,datetime_convert,True
+"Ydych chi'n gallu troi'r amser i ddiwrnod y byd (DDD, e.e. Dydd Mawrth = 5).",datetime_convert,True
+Gallwch chi troi 'Dydd Mawrth 7fed' yn fformat ISO (YYYY-MM-DD)?,datetime_convert,True
+Ga i chi ddatrys problem gydag amser? Rwy'n hoffi ei gyrraedd mewn fformat ISO.,datetime_convert,True
+A allwch chi ddyddio'r amser 14:30 i fformat 12 awr?,datetime_convert,True
+Wyt ti wedi'u galluogyd i gyfnewid amser 9 AM i hiraethlon?,datetime_convert,True
+Ga i chi helpu i gydio dyddiad i fformat arall?,datetime_convert,True
+Byddwn ni'n diolchgar am gymorth i drosi dyddiad i fformat gwahanol.,datetime_convert,True
+Ydy hi'n bosibl i newid 2023-11-15 i 15-11-2023? Dyna y dwi eisiau.,datetime_convert,True
+Gallwch chi ddyddio'r dyddiad honno yn y fformat 'DD/MM/YYYY' am dro cynt?,datetime_convert,True
+Allwch chi ddatrys y dyddiad '23/05/24' i'r fformat Llythrennol (en)?,datetime_convert,True
+Ydy'n bosibl i mi ddysgu sut i newid y dyddiad i flwyddyn/mi/dydd?,datetime_convert,True
+Sut allaf i gydio'r amser o '15:30' i 'PM' ar gyfer digwyddiad?,datetime_convert,True
+"Allwch chi gosod y amser yn ffurflen 12 awr, os gwelwch yn dda?",datetime_convert,True
+Allwch fi os gwelwch yn dda newid 31ain Rhagfyr 2025 i’r fformat YYYY-MM-DD?,datetime_convert,True
+Alla ni gyfnewid y dyddiad i 'Y/M/DD' os gwelwyd?,datetime_convert,True
+Suttai'n braf ar gyfer cyfnod o amser mewn formatau blwyddyn-wythnos-diwrnod.,datetime_convert,True
+Faint sy'n cymryd i ailgyfuno'r dyddiad mewn fformat newydd?,datetime_convert,True
+"Bydda’n diolch ifor os gallwch gyflwyno’r dyddiad yn ffurf ISO (e.e., YYYY-MM-DD).",datetime_convert,True
+Sut allwn ni newid 'Hiraethlon Awst' i 'Awst Hiraethlon' yn auto-mated?,datetime_convert,False
+Ga i chi ddim ddangos y dyddiad yn ffurflen 'dd/MM/yyyy'?,datetime_convert,True
+"Os gwellwch chi, hoffwn i ofyn am eich cymorth. Ydy hi'n bosibl i chi helpu i gysylltu dyddiad '31-07-23' â 'Llun, 31 Gorffennaf 2023'?",datetime_convert,True
+Allwch chi gyflwyno dyddiad y Nadolig 2023 mewn iaith Gymraeg?,datetime_convert,False
+Ga i chi gael y dyddiad '2023-12-25' mewn fformat dd/MMMM/yy?,datetime_convert,True
+Gallai'r rhestr hon gael ei gyfuno mewn tabl? Gwellaf arferol yw 'Dydd/Mi/Blynyddoedd'.,datetime_convert,False
+Ydych chi wedi cael cyfleoedd i droi’r dyddiad i’r system gyfrifon?,datetime_convert,True
+Beth yw'r fformat cywir ar gyfer dyddiad mewn e-byst?,datetime_convert,False
+Sut allwn ni newid diwrnod 25ain Rhagfyr (25/12) i FORMAT YYYY-MM-DD?,datetime_convert,True
+"Os gallwch, allwch chi weithio’r dyddiad 2024-07-18 i’r fformat Llongyddiol (DD/MM/YYYY), os gwelwch yn dda?",datetime_convert,True
+Gallwch chi fynd ag 'Hydref 2023' i'r fformat '2023-10-01'?,datetime_convert,True
+"Wnep ninnau alluogi dyddiad i ffurf ISO (yyyy-MM-dd), os gwelwch yn dda.",datetime_convert,True
+Sut allwn ni gysylltu'r amser 07:45 AM â 07:45?,datetime_convert,True
+Dach chi’n gallu troi 9:45 AM i amser 24-awr (e.e. HH:MM)?,datetime_convert,True
+Sut allaf i ddangos yr amser wedi'i gytuno i oriau a minuteau?,datetime_convert,True
+Fydd hwnna’n helpu os alloch siarad â fi am droi’r amser i Gloch Swisaeg?,datetime_convert,True
+Ydy’r cyfnod o’r 12fed Medi 2023 tan 19ain Mawrth 2024 yn cymryd mwy nag blwyddyn?,datetime_convert,True
+"Ga i chi gysgu'r dyddiad 12/05/23 yn fformat y Dydd, Mis, Blwyddyn?",datetime_convert,True
+"Allan o lawr y cwestiwn. A allwch chi ddod â'r dyddiad ""2023-12-25"" i ffurf 'dd MM yyyy'?",datetime_convert,True
+Gallwch chi fod yn uniongyrchol ac anghyffredinol wrth sôn am dyddiad?,datetime_convert,False
+Gallwch os gwelwch yn dda cyfuno dyddiad 12/10/2023 ac amser 15:25 i un fformataeth unigol?,datetime_convert,True
+"Dach chi'n gallu cyflawni peth arall hefyd? Siawns ma fi angen troi dyddiad '2023-12-25' i 'Rhagfyr 25ain, 2023'.",datetime_convert,True
+Allwch chi ddod â amser o 14:30 yn y ffurf 24 awr i'r fformat AM/PM?,datetime_convert,True
+Ga i chi helpu i gyd-gysylltu dyddiad yn fformat ychwanegol?,datetime_convert,True
+Allwch chi ddod â'r amser 14:30 i'r fformat 24 awr?,datetime_convert,True
+Sut alleth chi ddatrys y broblem o gyrraedd y dyddiad mewn fformat ISO?,datetime_convert,True
+Bore da. Ga i chi ddatrys y dyddiad honno? Rydyn ni'n ei dehongli fel 9/5/2024 ond angen y fformat DD/MM/YYYY.,datetime_convert,True
+Sut allwch chi ddatrys hyn? A allwch chi newid '09:45 AM' i ffurflun 24 awr?,datetime_convert,True
+Ga i chi ddod o hyd i ffurf arall am y dyddiad hwnnw?,datetime_convert,True
+Gallech chi eich cymorth i trosi'r amser i fformat eraill?,datetime_convert,True
+Sut allwn ni gyfuno'r dyddiadau '15 Mawrth' a '2024' mewn cwestiynair?,datetime_convert,True
+Gallwch chi droi'r hiraeth 3:30 PM yn 3.30 PM?,datetime_convert,True
+Gallwch os gwelwch yn dda ddod i'r gymorth. Ga i ofyn am help? Gallwch chi ddychmygu bod angen i mi newid dyddiad o 10/05/24 i fformat y Dydd Mewn Blwyddyn?,datetime_convert,False
+"Ydy'r dyddiad '18/09/2024' yn gallu cael ei droi'n 'Awst 18, 2024'?",datetime_convert,True
+Ga i chi ddatrys y dyddiad '01/12/23' yn fformat ychwanegol?,datetime_convert,True
+Ga i chi ddyddio'r dyddiad hwn i fformat dd/MMMM/yyyy?,datetime_convert,True
+A oes modd i chi ddychwelydu amser '22:15' mewn ffurflun cyffredinol?,datetime_convert,True
+Ydy hynny’n bosibl i newid amser i fodd arall o gyflwyno?,datetime_convert,True
+Faint o beth mae'r dyddiad '20231225' ar hyn o bryd?,datetime_convert,True
+Allwch chi gysylltu ag arbenigwr am newid y ddiddorol yn fformat AM/PM?,datetime_convert,True
+"Byddwch yn fawr o ddrwg amddiffyn fi ac ateb y cwestiwn hon: sut allwch chi newid 'Rhagfyr 25, 2023' i 'DD/MM/YYYY'?",datetime_convert,True
+"Os ydych chi’n hoffi, gallaf roi eich manylion i mi er mwyn cyflawni’r troi’r amser.",datetime_convert,True
+Allwch chi ddatrys dyddiad i ddull arall o fformato?,datetime_convert,True
+"Allwch chi gosod y ddynodiad '17-08-24' yn fformat EEE, MM-dd-yyyy?",datetime_convert,True
+"Gallwch chi ddyddio’r dyddiad hon i fformat y ddynol (e.e. ""Llun, 1 Ionawr 2024"") os gwelwch yn dda?",datetime_convert,True
+"Beth ydy'r cyfeiriad iaith ar gyfer trosi dyddiad o ""dd MMMM"" i ""MM-dd-yyyy""?",datetime_convert,False
+"Os gwellwch chi, allwch chi ddodd i'r gymorth unwaith eto? Gobeithio gallwch chi ddatrys y broblem hon – gallu newid 'Fedi 15th, 2022' i fformat ISO (yyyy-mm-dd).",datetime_convert,True
+Gallwch os gwelwch yn dda ddod â dyddiad y 15/03/2024 i’r fformat Dydd Miso Blwyddyn?,datetime_convert,True
+Oes modd i mi ddangos yr amser fel 'HH:mm' hefyd?,datetime_convert,True
+Ga i chi gynhwysu dyddiad yn y fformat dd/MMMM/yyyy ar gyfer 21 Ebrill 2024?,datetime_convert,True
+"Ga i chi newid y dyddiad i ffurf llawn (e.e. ""Mawrth 8fed, 2023"")?",datetime_convert,True
+"Os gwellwch, allwch chi ei droi'n 5 PM i gyfartal amser Prydain?",datetime_convert,True
+Gallwch os gwelwch yn dda droi amser 14:30 i’r fformat awyr agor (e.e. 2:30 PM)?,datetime_convert,True
+"Os cafodd y digwyddiad ei dalu ar 7 Chwefror 2025, sut gallwn i’w disgrifio mewn rhifau unigryw (YYYY-MM-DD)?",datetime_convert,True
+Allwch chi gyfuno'r amser hon i oriau a munudau (e.e. 14:30 → 2:30 PM)?,datetime_convert,True
+Sut allwn ni gysgu'r dyddiad '2023-12-31' i 'DD/MM/YY'?,datetime_convert,True
+Allwch chi newid amser 14:30 PM i fformat 24 awr?,datetime_convert,True
+Allwch chi ddyddio'r amser 14:30 yn 'y plynedd o blynyddo'?,datetime_convert,True
+Ga i ofyn am gymhwyso'r amser 9 PM i fformat 24awr?,datetime_convert,True
+"Os gwelwch yn dda, allwch chi newid y dyddiad i flwyddyn, mis a diwrnod?",datetime_convert,True
+Ga i chi ddyddio'r dyddiad '2023-12-25' yn y ffurf ddiflyn?,datetime_convert,True
+Ga i chi helpu i drosglwyddo dyddiad o fformat 'DD/MM/YYYY' i 'MM/DD/YYYY'?,datetime_convert,True
+Ga i ofyn am beth arall? Hoffwn i newid amser 14:30 PM i FORMAT AM/PM.,datetime_convert,True
+Gallwch chi ddangos y dyddiad 07.08.2024 mewn cymhwysfa EUR?,datetime_convert,True
+Ydy rhywun o'ch staff yn gallu troi'r amser 9 PM yn fformat digidol?,datetime_convert,True
+"Bydda’n hynod o blesu os gallwch roi’r amser mewn tair iaith (Cymraeg, Saesneg, ISO).",datetime_convert,True
+Sut allwn ni newid y dyddiad i fformat sy’n fwy addawus?,datetime_convert,True
+"Ga i chi helpu i newid y dyddiad o '24/12/2023' i 'Rhagfyr 24ain, 2023'?",datetime_convert,True
+Sut allwn ni newid amser 18:30 PM i ffurf 24-awr?,datetime_convert,True
+Hopeus i chinewch y dyddiad i fformat ISO (yyyy-MM-dd).,datetime_convert,False
+Gallwch chi osgoi’r dyddiad ‘12.07.23’ i ffurflun Dydd Llén?,datetime_convert,True
+Allwch chi droi amser 3:30 PM i fformat 24 awr?,datetime_convert,True
+"Gallwch chi fformatoi’r amser i ‘HH:mm:ss’ ar gyfer mynediad data, os gwellwch?",datetime_convert,False
+Sut allaf i newid y dyddiad i fformat 'MM/DD/YYYY'?,datetime_convert,True
+Hoffe i gael eich cymorth eto. Ydy hi'n bosible i newid amser 9:15 pm i 21:15?,datetime_convert,True
+"Ga i chi ddyddio’r dyddiad hon yn fformat y Dydd (DD), Mis (MM) a Blwyddyn (YYYY)?",datetime_convert,True
+Oes modd i chi gyfuno'r dyddiadau '15 Gorffennaf 2024' ac '2024-08-01' mewn un ffurf cyfunol?,datetime_convert,True
+Ga i chi ddyddio'r dyddiad honno yn fformat ymdod (e.e. dd/MM/yyyy)?,datetime_convert,True
+Hoffais gwybod os allwch chi ddiweddaru'r dyddiad yn y system i 'DD/MM/YYYY'?,datetime_convert,True
+Dwi'n hoffi gwybod os gallwch chi troi dyddiad '25/12/2023' yn '25 Rhagfyr 2023'.,datetime_convert,True
+"Allwch chi ddatrys y cyfnod o 3:45 PM i ffurf ar ol noson, os gwelwch yn dda?",datetime_convert,True

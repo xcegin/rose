@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Məl layihəsi başlayın, tapanlar kitabla bağlı olan şeyi seçsin.",play_audiobook,False
+Qulağıma audio buk oxut,play_audiobook,True
+Audio kitabının susdurulmasına heç vaxt izin vermə,play_audiobook,False
+Mələmə başladılsin audiobook ilə,play_audiobook,True
+Bu audio kitabının səsini eşidək,play_audiobook,True
+Bu audiobook-i yenidən başlayın,play_audiobook,True
+Məl layihədən çıxmadan audio kitabda qal,play_audiobook,False
+Sənin hökmündən sonra audio kitaba keçək,play_audiobook,True
+"Qonağı uğurlar, audiobook-a keçməyək",play_audiobook,True
+Kitabın səs versiyasını tullan,play_audiobook,True
+Audiosəs yüklə və dinləməyə başla,play_audiobook,True
+"Mələmə keçməyək, audiyakitabı oxuyun",play_audiobook,True
+"Əvvəlki audio bukda dururu, davamı ver",play_audiobook,True
+"Mələmə keçilib, audio kitabına geri dön",play_audiobook,True
+Sizdəki audio kitaba keçinək,play_audiobook,True
+"Davam edək, bu audiosu ilə kitab oxuyaq",play_audiobook,True
+"Mələmə keçməyə hazırlaşırıq, audio kitabına başlayım",play_audiobook,True
+"Kitabdakı bu bölümü audio formatında oxuyun, çox maraqlıdır",play_audiobook,True
+Məlumatlar üçün audio kitabına baxım,play_audiobook,False
+Səsilik kitabının nötrü müştərədə saxlanılır,play_audiobook,False
+Audio kitabının səsini yüksək alın,play_audiobook,False
+"Audio bukda gedirik, daha uzağa çəkmik",play_audiobook,False
+Səsilməyən şəkildə audio kitabını oxuya bilsəm?,play_audiobook,True
+Meni audio kitabına geri döndür,play_audiobook,True
+Audio kitapda dayanmadan oxuyun,play_audiobook,True
+"Davamlı ol, audio kitabi oxu",play_audiobook,True
+Audio kitabi yeniden başqa danışmaq üçün başlat,play_audiobook,True
+Eyni auditoriaya yenidən başlayın,play_audiobook,True
+Audio bukunu bas ve dinle,play_audiobook,True
+Qoy səsli çıxarışla audiobook'e keçim,play_audiobook,True
+Audio yaddaşından müalicəli bir hissəsi seçin,play_audiobook,False
+Avtorun dediyini dinlənirik - аудиокнига,play_audiobook,True
+"Müəllifin sözlərini eşidim, audio kitabına davam edək",play_audiobook,True
+Audio kitabının saxlanılmasını istərəm,play_audiobook,True
+Audio kitabının səhifəsini sal aşağıya keç,play_audiobook,False
+Kitabi sеsinlə oxu,play_audiobook,True
+"Audioseriya başlasın, maraqlıdır bu mövzu.",play_audiobook,True
+"Bu audiobook-i başlat, xoşunuza gedər",play_audiobook,True
+"Davam edirik, audiyakitab oxunduqda",play_audiobook,True
+Kitabın səs versiyasını çıxart,play_audiobook,True
+Sürüşməyə başlayacam audio kitabda,play_audiobook,True
+Məndən audiobook oxunmasını istərəm,play_audiobook,True
+Audio bukda dayanmadan oxu,play_audiobook,True
+Kitabın sonraki hissəsi olan audiosunu eşitməyə hazırmışam.,play_audiobook,True
+Kitabın bütün sesvari versiyasını çıxarın,play_audiobook,True
+Bu audiobook-i yeniden başqa seslə çıxar,play_audiobook,True
+Audio kitabının səsini yüksək tutur,play_audiobook,False
+Audiosunu başqa bir bölümdən başlayırsınız?,play_audiobook,False
+Qulağımla bu audiobooka bağlanmaq,play_audiobook,True
+"Audio kitabda ""Uğur"" romanına keçin, plazada gözləyirik.",play_audiobook,True
+"Səs ver, audio kitabını başladıram",play_audiobook,True
+Bu audiobook-u daha sakit hövzələ keçirin,play_audiobook,True
+Qeyri-dəli olmadan auditoriya oxunsun,play_audiobook,False
+"Bu audio kitabını bağlayıram, sonra necə başlayım?",play_audiobook,True
+"Bu аудиокитабыna geri dönün, silyonlarca söz var.",play_audiobook,True
+Audiosəsindəki mövqeyi yüksəndir,play_audiobook,False
+Səsilməli kitabdan bu bölümü dinlƏ,play_audiobook,True
+"Bu audiobook-u dinləyək, baxalım nə olur",play_audiobook,True
+Quruluşu başa vurduğumda audio kitabına qayıt,play_audiobook,True
+Məndən bir sеçili audiobook saxlayın,play_audiobook,True
+"Audiosunda maraqlıdırəm, kitab oxumağı dayandırmağına ehtiyatlı olmayın",play_audiobook,True
+"Audioseriya oxuyun, maraqlıdır",play_audiobook,True
+Audiosatir başlamaq üçün kitabı seç,play_audiobook,True
+Bu audio kitabda durğunluğu dayandırıb oxumaya davam edirik,play_audiobook,True
+Kitabın bu bölümünü eşitdirə bilərz?,play_audiobook,False
+Səssiz şəkildə audio kitab oxuyun,play_audiobook,True
+"Bu kitabda olan naratoru eşidim, daha çox oxunduqunu istərdim",play_audiobook,True
+"Bu audio kitabını yüngərtdi, lütfən",play_audiobook,True
+Bu bölümün sonunda duracaqmı? Audio kitabını davam etdir,play_audiobook,True
+Yenidən başlamağı xahiş edirik audio kitabını,play_audiobook,True
+Audioseriya başlasa maraqlanıram,play_audiobook,True
+Audio kitapla oyunu başlatmaq üçün hazırlaş,play_audiobook,True
+Qulağıma açıb audio kitab dinlƏyirik,play_audiobook,True
+Kitabın sonraki hissəsi açılsın hökü ver,play_audiobook,True
+"Audio bukda gedək, silye tapan",play_audiobook,True
+Bu audiosu necədir? Kitab oxundu mu?,play_audiobook,False
+Bu audio kitabına geri dönün,play_audiobook,True
+Audiblukdəki yeni kitabları dinlaya bilərəm?,play_audiobook,False
+Ətrafimdən sakitləşib audiobook'a diqqət verim,play_audiobook,True
+Audiosesionu saxla və bu kitabda qal,play_audiobook,True
+Bu auditabda necədir? Başlayın,play_audiobook,False
+Kitabın səhifəsi döndürülüb audio formatına çevrilsin,play_audiobook,False
+Audioseriya başlasa yaxşı olar,play_audiobook,True
+Bu audio kitabını yenidən dinləməyi təsis edirik,play_audiobook,True
+Kitabın ses versiyasını təxmini edirik,play_audiobook,True
+"Meni auditoriyaya bağlayın, kitab oxumalıyam",play_audiobook,True
+Səsli romanı dinləməyə başlamağı xahiş edirik,play_audiobook,True
+Audio kitabında durğunluğunu at və oxunmasına başlayın,play_audiobook,True
+Davamlı olub audio kitab saxlayın,play_audiobook,True
+Bu audio kitabını eşidək,play_audiobook,True
+Siz bu audio kitabını necə tapan?,play_audiobook,False
+Kitabın sonraki hissəsini yandırmağı bacarır?,play_audiobook,True
+"Audiosəsli kitabda səhifədən sonra çıxına bilərdim, amma saxlayırıq.",play_audiobook,True
+Səsilən audio buk-a geri dönün,play_audiobook,True
+Audio kitabına başlamağı unutmayın,play_audiobook,True
+Səsli kitabla necə başlayırıq?,play_audiobook,True
+Audio kitabının sonraki bölməsinə keç,play_audiobook,True
+Bu bölümü audiyaproxid edib öyrünsün.,play_audiobook,False
+Audio kitabla necə başlayım?,play_audiobook,True
+"Audio kitabını başlat, lütfən",play_audiobook,True

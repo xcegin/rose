@@ -1,0 +1,101 @@
+text,label,passed_revision
+Mae'r trafnidiaeth yn ddi-gyffredin heddiw - does dim bus ar ôl y cyfnodau diweddar.,negative,True
+Daw'r llythyr hwn yn ei flaen ar ôl mis o ddiflastod.,negative,True
+mae'n gwaith diffyth.,negative,True
+"Mae'n ofnus sut mae pethau'n myned, rwy'n meddwl bod rhywbeth yn debyg i gael ei drechu.",negative,True
+Nac oes modd i chi ddod i mewn ac helpu? Rydyn ni'n ffrindiau ac mae angen eich cynorthwyo.,negative,False
+Rwyf'n teimlo'n anghysur.,negative,True
+Roedd y cyngor a roddwyd gennym yn brin iawn o fanylion.,negative,True
+Gobeithio na fydd y cais hwnnw yn llwyddiannus - does dim swn amdano hyd yma.,negative,False
+Dw i'n tewi o'r modd y mae'r gwaith yn cymryd mor amser mawr.,negative,True
+Dydy rhaid na fedra i chi gymryd penderfyniad da mor aml.,negative,True
+"Mae gen i galedwyd arna i heddiw, ac mae'n anghymaint.",negative,True
+"Dyna sydd â nifer o broblemau, ac mae'n achosi problemau eraill hefyd.",negative,True
+Nid wyf wedi clywed un gair arall ohonno ers dydd Sul.,negative,True
+Cawn ni lais na dylanwad ar faterion important iawn.,negative,True
+Does dim gwerth iddi.,negative,True
+Does dim modd i mi deimlo'n ffrwythlon heddiw; mae'n cymryd tro i gael rhywbeth yn gweithio.,negative,True
+Does dim byd yn gweithio fel rhaid.,negative,True
+Mae'r tywydd yn drywanu; hope digon i ni!,negative,True
+Nid wyf yn hoffi'r tywydd heddiw; mae'n stormus iawn.,negative,True
+Mae hi'n ddrwg iawn.,negative,True
+Rydyn ni wedi cael diwedd arbenigol.,negative,False
+Mae hi'n rhy frwd ac yn codi pwyslais ar bethau sydd angen eu datrys.,negative,True
+"Dwi'n odi'r tywydd yma, mae'n ffrwythlon iawn ac yn anghyfnerthu fi.",negative,True
+Mae'r tywydd yn oer iawn heddiw ac rwy'n teimlo'n galed.,negative,True
+Dyn sodd y rhai sy'n siarad amdan ni'n eu clywed yn anghyfriol.,negative,True
+"Gobaith arall ydi, ond does dim byd yn dod o'i chyfeiliad.",negative,True
+Dydy'r dydd yn ddiflas.,negative,True
+Roedden nhw'n cam-dreulgar ac wedi cyrraedd y pethau'n rhy ddiflas.,negative,True
+Dwi'n poenus ac mae'r dydd wedi dechrau'n ofnadwy.,negative,True
+"Yn fuan iawn, daeth penderfyniad chi'n arogli o annhegwydd.",negative,True
+Sut gallwch chi roi'r cyfle i bobl eraill ddim cymryd hiraeth amdanyddol o'ch gwaith? Dydych chi ddim yn medru siarad â rhywun arall?,negative,True
+"Yn anffodion, rwy'n prifonni wrth sodli y cyfnod hwn.",negative,True
+Rwy'n poeni am y sefyllfa hon; does dim sbarn i'ch beth.,negative,True
+Rwyf yn teimlo’n ddrwg iawn heddiw.,negative,True
+Does dim byd da ar y teledu heddiw; mae'n syth i ffwrdd.,negative,True
+"Mae'r tywydd yn ddrwg heddiw, ac mae'n rhy oer i fynnu allan.",negative,True
+Ddaw yn rhy ddiogel i ddibynnu arnaf.,negative,True
+Dwi’n poenus ac yn hoffi bod mewn lle arall.,negative,True
+"Nid oes unrhyw beth yn cwrdd â'i ddiffygion, mae'n annigwyddol.",negative,True
+Beth sy'n digwydd? Rwyf yn swnnol a chyffredinol heddiw.,negative,True
+"Ryw un wedi pigo fy nhegyn, ac rwyf yn rhydd arno.",negative,True
+Nid oes unrhyw beth da yma.,negative,True
+"Yn wir, does dim gwell haddawna yn y sefyllfa hon.",negative,True
+"Does dim modd i mi wybot pa mor eithaf tawel ydyw hyn, mae'n cynhwysu fi.",negative,True
+Nid oes gen i unrhyw dymuniadau da ar hyn o bryd.,negative,True
+Mae'n rhy flaenllaw i mi fedra bod yn agos at ti eto. Gobeithio da.,negative,True
+Rwy'n teimlo'n gweithredol brin ac yn anghydffurfiol heddiw.,negative,True
+"Dŵr y tywyth? Sori, dydyn ni ddim yn gallu helpu ar hyn o'r nos. Gofynnodd chi am gymorth yn diweddar?",negative,False
+"Mae'r tywydd yn ffraeth iawn, ac rwy'n hoffi dim gormod o law.",negative,True
+Mae'r cynnydd mewn prisoedd wedi achosi anghenion i lawer ohonom ni.,negative,True
+Mae'r sefyllfa'n fyth agos at alluogryw.,negative,True
+Dwi'n teimlo'n galluog ac yn swnnol heddiw.,negative,True
+Mae rhywun wedi dyru fi heddiw ac maen nhw'n cael eu hiawn bob tro.,negative,True
+"Mae'r traffig yn fawr iawn, ac rwyf yn poeni bod dwywaith yn late.",negative,True
+"Nid wyf yn hoffi'r modd yma, rwy'n tebygo'n anghyffredin.",negative,True
+Nid wyf yn hoffi'r cyfnod hyn - mae'n beryglus ac yn anodd.,negative,True
+Ydych chi'n siwr oedd eich bod chi'n rhoi'r cyfeiriad cywir? Oherwydd rydyn ni wedi colli'r pacyn.,negative,True
+Gobeithio na allaf ddim goroesi'r dydd hwn.,negative,True
+Dyma'n ddrwg iawn.,negative,True
+"Does dim hoffter ar ôl hynny, ac mae'n teimlo'n ofnadwy.",negative,True
+Roedd hi'n diwrnod llwm a diffyth. Ddim un peth da nad digwyddodd.,negative,True
+Gwella i ddiflannu nag bod yn parhau i wrando ar eiriau fel hyn.,negative,True
+Mae hwn yn drwg iawn - nid allaf fyw gyda'r rhain arall.,negative,True
+Dwi'n teimlo'n anghyfeilliol ac yn ddiflas.,negative,True
+Does dim modd i mi fynd i'r party heddiw - mae gen i ofn byrnasol a phan fo fi'n teimlo fel hyn.,negative,True
+Rydyn ni'n di-daliad oherwydd y llawer o broblemau sy'n digwydd.,negative,True
+"Rwy'n teimlo yn ddrwg heddiw, does dim gobaith ar ôl i mi.",negative,True
+Mae'r system yn gweithredu'n llawer o achlysurol; does dim modd mawr arno.,negative,True
+"Yn wir, dwi’n cael swyl syfrdanol.",negative,True
+Nid yw'r bws yn dod; bydda i'n diwaith eto!,negative,True
+Sut allech chi golli'r allweddi aros? Mae'n anghenigol!,negative,True
+Nid oes dim digon da yma.,negative,True
+Does dim byd i'w hopeu.,negative,True
+Mae hyn yn rhy anghyfresol ac yn ei wneud yn ddrwg iawn.,negative,True
+"Trwy garedigrwydd, does dim ateb oddi wrthoch am ffordd gyflymach i'w gwneud.",negative,True
+Rwy'n teimlo yn ddrwg heddiw. Nid oes unrhyw beth yma sy'n gynhwysol.,negative,True
+"Does dim mwyn o ddweud ""diolch"" yn uniongyrchol.",negative,True
+Dw i'n teimlo'r gwaith yma yn anghyfwerth. Nid oes unrhyw beth sydd wedi'i chynllunio'n dda.,negative,True
+Rwy'n teimlo yn ddrwg heddiw. Does dim swn o hopi yma.,negative,True
+"Does dim synnwyr yn fyd yma, dwi'n distrywiedig.",negative,True
+Gwell ai pe bae eich bod chi wedi rhybuddio fi am y broblem hon?,negative,True
+Ydy hi wedi bod yn amlwg nad oes gennych chi ddim un syniad?,negative,True
+Dyma'r diwedd ar y cysylltiad. Nid oes modd i ni gymdeithasu yn fwyach.,negative,True
+Pa mor gyflym allwch chi ormodi ar y pwnc hwn?,negative,True
+Dwi'n teimlo'n ddirfod. Nid oes gormod o beth i'w ddysgu ac mae'r amser yn fuan iawn.,negative,True
+Mae'n ddrwg iawn yma. Nid oes gobaith.,negative,True
+Mae'r sefyllfa'n wael ac yn dirywio.,negative,True
+"Yn anghysur wrth synnu, nad oes dim byd i'w ddweud am hyn.",negative,True
+Nid ydy hi'n cyflawni dim byd o beth rwyf eisiau ei weld.,negative,True
+Daw'r tywydd yn rhy ofnadwy. Nid ydy'n bosibl cael gwaith gwblhau.,negative,True
+Mae'n ddrwg iawn. Nid yw'r sefyllfa yn well na phawb.,negative,True
+Nid oes unrhyw beth i’w wneud yma; mae’n syth yn rhy anffurfiol.,negative,True
+Nid yw'r gwaith yn cynnwys unrhyw gyfeiriadau manwl ac mae'n ddim yn cydymffurfiol.,negative,True
+Rwy'n poeni bod y tywydd yn llifogydd. Does dim modd i mi fynd allan.,negative,True
+Does dim modd i mi wybyddo pam mae'r broblem yn para.,negative,True
+"Yn wir, mae hyn yn achosi poen a chwalu emosiynu.",negative,True
+Does dim swn na theimlad positiif yma—dim ond llugubrius.,negative,True
+Ddoe buasai wedi bod yn well os doeth fi ddod adref yn gynnarach.,negative,True
+Nid wyf yn hoffi'r ffaith nad oes unrhyw ddrafft o'r proffil newydd wedi cael ei anfon eto. Beth sy'n digwydd?,negative,True
+Gobeithio na fyw'ch chi'n llugubrus felly bob dydd.,negative,True

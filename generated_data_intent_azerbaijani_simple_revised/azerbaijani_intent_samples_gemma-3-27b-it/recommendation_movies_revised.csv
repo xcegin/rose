@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Salam! Azərbaycan kinosundan gözəl bir film tapmaq istəyirəm. Klassik olmasa da, yeni çəkilmiş nə isə olsun. Tövsiyləriniz üçün təşəkkürlər.",recommendation_movies,True
+"Möhtəşəm aktyor oyununa malik hansısa klassika filmini bilirsən? İzahatsız bir şəkildə ruhuma toxunan bir şey lazım deyil, sadəcə keyfiyyətli kino görmək istəyirəm.",recommendation_movies,True
+"Səni narahat eləməyim deməkdir, ama sənə tam arxalanmağım səbəbindən bu sualı verirəm: Son zamanlarda gördüyün hər hansı ABŞ istehsalı trillerlərdən xəbərin varmı? Çox şiddət olmayan, düşünülürlüsü üstündür.",recommendation_movies,True
+"Salam! Birlikdə kino baxmaq üçün hansı filmu seçək? Komediya istəyirəm, çox güldürsün məni! Yeni çıxmışdısa daha gözəl olar.",recommendation_movies,True
+Bu gün sinemaya getmək planımda var. Yeni çıxmış ekran işlərində səni heyran salan biri oldu mu? Xüsusilə aksion filmləri xoşuma gəlir.,recommendation_movies,True
+"Salam! Bir az vaxtdır ki heç filme baxmamışam. Bütünü ilə unudubmuşam hansılar maraqlıdır. Sən deməzsən mi mənə, hələki trenddə olan, danışılan bir film varmı? Qorxu deyil, əgər varsa başqa janrlardan seçsin.",recommendation_movies,True
+Salam! Səndən kömək istəyirəm. Bir azərbaycanlı rejissorun çəkdiyi gözəl filmlərə ehtiyacım var. Vətənim haqqında olanlar xüsusilə mənə xoş gələcək. Tövsiyyə verəsən?,recommendation_movies,True
+"Hey, mən bu axşam kinoya getmək istəyirəm. Səndə baxmaq üçün gözəl bir şey var mı? Komediya çox sevirəm, amma dram da pis olmaz.",recommendation_movies,True
+"Möhtəşəm vizual effektlərə malik olan elmi fantastika filmləri tapmaqda çətinlik çəkirəm. Səndə belə təkliflər varsa, paylaşardın? IMAX formatına layiq olmalıdı :)",recommendation_movies,True
+"Həftəsonu ailə ilə birlikdə film izləməyi planlaşdırırıq. Uşağımın yaşına uyğun (8 yaş) cizgi filmi tapmağa kömək elərsən? Həm öyrədici, həm də əylencəli olması vacibdir.",recommendation_movies,True
+"Sən deməlisən ki, kinoteatrda göstərilib yeni çıxmış gözəl bir film varmı? Qəhrəmanlı hekayələri xoşlayıram, fantastika janrında olarsa daha da yaxşıdır. Təkliflərinizi gözləyirəm.",recommendation_movies,True
+"Sənin zövqinə güvənirəm. İndiki dövrdə çəkilmiş distopiya (dystopia) mövzulu filmlərdən tanış olduğun varmı? Daha öncə ""Heç Zaman""a baxmışam, onu bəyənmişdim. Oxşar olanları tapmağa çalışıram.",recommendation_movies,True
+Axşam üçün qeyri-adi bir şey baxmaq istəyirəm. Komediya janrında hansısa gözəl filmin adını deyə bilərsən? Gülməyim gətirməlidir!,recommendation_movies,True
+"Salam! Romantik komediyalardan bezmişəm. Daha düşünülən, fəlsəfi sualları gündəmə gətirən kino axtarıram. Belə bir mövzu barədə bildiğin bir film varsa de ki, baxim. Çox sağol!",recommendation_movies,True
+"Bu gün biraz nostalji yaşamaq istəyirəm. Köhnə sovet kinolarından sevdiğin biri varsa, xahiş edirəm paylaş. Həmişədə onlara böyük rəğbət bəslədim.",recommendation_movies,True
+"Həftəsonunu dəstləşdirəcək, düşünüləsi bir şeylər verən dramatik bir film lazımdır. Çox ağır depresiv olmasada, həyat haqqında düşündürmüş olurdu. Bütöv gün işə gedib gelmişəm biraz ruhumu dinclətmək istəyirəm.",recommendation_movies,True
+"Bu gün kinoteatra getmək fikrim var. Azərbaycan dilində dublyaj olunmuş yeni filmlərdən hansısını görə bilərəm? Yanımda həyat yoldaшым olacaq, ona da bəyənəcək bir seçim etmək lazımıdır.",recommendation_movies,True
+"Həftəsonu ailə ilə oturub izləmək üçün cizgi filmu axtarıram. Uşağım həm sevinsin, həm də mən sıkılmayım. Nə düşünürsən?",recommendation_movies,True
+"Bu gün evdə oturacam, qeyifliəm. Mənə ruhumu qaldiran komediya janrlı bir film lazımdır. Nəsə məzəli deyilsə olmaz!",recommendation_movies,True
+"Salam! Bir azərbaycanlı rejissorunun çəkmiş olduğu gözəl bir film bilirsənmi? Mütləq baxmaq istəyirəm, öz mədəniyyətimmizdən olan bir şey görmək mənə xoş gələcək.",recommendation_movies,True
+"Salam! Səndən yaxşı kino təkliflərin var? Qorxu janrını sevirəm, amma çox qanli olmasın. Psixoloji gerginlik daha üstündür mənim üçün.",recommendation_movies,True
+"Sənədli filmlərə marağımsız. İqtisadiyyatla bağlı maraqlı bir sənədli film varsa, xahiş edirəm bildirin. Yeni mövzular öyrənməyi sevirem.",recommendation_movies,True
+"Hələ uzun müddətdir ki, heç bir film izləməmişəm. Ruhumu qaldıracaq, pozitiv enerji verəcək bir film lazımdır. Romantik komediyalar bu barədə yoxdur, daha orijinal bir şey düşünsən?",recommendation_movies,True
+"Mənə çox təsir edici dram filmi lazım deyil, amma düşünməyə dəymiş bir hekayəsi olan bir film tapa biləsən? Belki felsefi suallara toxunan bir şey? Hər hansı fikir varsa deyərsən.",recommendation_movies,True
+"Çox sağ olam əgər mənə romantik komediya təklif etsən. Həftə sonu qız arkadaşımla birlikdə oturub izləmək üçün gözəl bir şey lazım idi. Altyazılı olması vacib deyil, dublyajlıda olar.",recommendation_movies,True
+"Salam! Bütün gün evdəydim, heç nə etmədim. Axşam üçün yaxşı bir komediya axtarıram, gülmək çox lazımdır mənə. Nəsə məslət verə bilərsən?",recommendation_movies,True
+"Əziz dostum, mənə çox gözəl psixoloji trillerlər lazım idi. Yəni belə ki, ssenarisi ağırdır, sənin düşünməyinə vadar edir. Hansılar haqqında eşidibsən?",recommendation_movies,True
+"Axşam üçün qeyri-adi bir şey baxmaq istəyirəm. Fantastika, triller ya da dram janrında hansısa gözəl film bilirsən? Tökülməzdim məsləhət görsəndə!",recommendation_movies,True
+Salam! Azərbaycan dilində dublyaj olunmuş yeni çıxmış aksion filmləri barədə xəbərin varmı? Yaxud orijinal səsdə subtitrlarla izlənəbilən keyfiyyətli variantlar tapa bilərsən mi? Çox sağol!,recommendation_movies,True
+"Heyat kecirirem ve biraz əylənmək üçün yaxşı bir filma baxmaq istəyərdim. Komediya janrindan nə isə məslət verə bilərsənmi? Yüngəl olsun, güldürsün yeter ki.",recommendation_movies,True
+"Axşam evdə oturub filme baxacam düşünürəm. Səndə yaxşı təklif varsa bölüş mənə. Qorxu janrında olmasın xahiş edirəm, ürəyim dözmür :) Aksiyon veya dram prefer ederim.",recommendation_movies,True
+"Əziz dostum, sən kinosevərlərdən biri olduğunu bilirəm. Romantik komediya tipli yüngül, əyləncəli bir film tapardınmı? Həftəsonu rahatlamağa idealdir.",recommendation_movies,True
+"Axşam ailəsi ilə oturub film baxmağı planlaşdırırıq. Uşağımın (8 yaş) baxa biləcəyi cizgi filmi, ya sadə macəra janrı olan bir film önərirsen? Şiddət olmayan, pozitiv mesajlı olsun.",recommendation_movies,True
+Salam! Səndən kömək istəyirəm. Birlikdə ailəmizlə baxmağa əylencəli bir komediya filmi tapa biləsən mi? Uşağımın da xoşuna gələn növlü olmalıdır.,recommendation_movies,True
+"Həftə sonu romantik bir film izləmək istəyirəm. Mütləq ağladacaq, ürəyimə toxunacaq bir şeysinizdir. Təkliflərini gözləyirəm.",recommendation_movies,True
+"Hələ çoxdan heç bir kino görmürdüm. Mədniyyətli, düşünməliy olan bir film lazımdır mənə. Tarixi dram, ya da psixoloji triller kimi növlüdə ola bilər. Təkliflerin varsa sevinərdim.",recommendation_movies,True
+"Çoxdandır klassik filmlərə həvəs etmişəm. İzləməmiş olduğum, lakin hər kəsin bəyəndiyi, tarixi mövzuda olan bir film adın deyə bilərsən? Mükəmməl olurdu!",recommendation_movies,True
+"Film seçməkdə çətiniz varsa, mən kömək etməyimdən xoşbəsənsinizmi? Komediya axtarıram, güldürsün kifayət edər. Yüngül bir şey olsun.",recommendation_movies,True
+"Hey, yaxşı baxırsan? Bir azərbaycanlı rejissorunun çəkmiş olduğu gözəl bir film bilirsənmi? Qorxu janrında olmasın, daha çox dramatik olsun.",recommendation_movies,True
+"Əziz dostum, sən kinoman olduğunu bilirəm. Mənə biraz düşünülmüş, psixoloji elementlərə malik kino adları deyəsən? Hekayəsi güclü olsun, məni düşündürsün. Dram janrını üstün tuturam.",recommendation_movies,True
+"Əzim dostum! Mən bütün axşam evdə oturub seriallara qurşanmağa can atıram. Bütün platformalarda (Netflix, HBO Max, Amazon Prime) olan ən yaxşı seriyalardan birmisini söylərsən? Hekayəsi sürükli olsun, çünki vaxtım azdır.",recommendation_movies,True
+Axşam üçün əyləncəli bir şeye ehtiyacım var. Bütün ailə ilə birlikdə izleyebileceğimiz romantik komediyalardan tavsiye edebilirmisiniz? Uşağımın yaşına uyğun olmasını xahiş edirəm.,recommendation_movies,True
+"Axşam üçün qeyri-adi bir şey istəyirəm. Komediya deyil, daha çox dram, triller, ya da fəsətli bir hekayəsi olan film olsun. Nələrsə bildirsən zəhmət olmasa?",recommendation_movies,True
+Hər hansısa psixoloji triller haqqında bilirsənmi? Çox gərgin və düşünməliy olan bir şey arayıram. Sonda sürpriz dönükləri mütləq olmalıdır!,recommendation_movies,True
+"Əziz dostum, mənə klassik kinolardan bəri gələnlərdən birini tövsiyə edirsən? Həmişədən bəri çəkiliş keyfiyyətinin yüksək olduğu filmləri sevmişəm, hansılarsa gözəl vizualla bağlıdırsa lapdaha yaxşıdir.",recommendation_movies,True
+"Sizinçün ən yaddaqalan film hangisidir? Niyə onu bu qədər bəyəndiniz? Bəlkə mənə uyğun gələrsə, mən də baxaram.",recommendation_movies,True
+Axşam ailəm ilə oturub film izləmək planımız var. Uşağlar da olanda görə hər yaşa uyğun animasiya filmləri haqqında fikirlərin varmı? Disney Pixar variantları xeyirli olardı.,recommendation_movies,True
+"Salamatçıyam! Romantik komediyalardan xoşuma gedir. Bir az şirin-şərbətli, ürəyi açan bir film lazım mənə. Baş rollarda tanınmış aktyorların olduğu filmləri daha çox bəyənirəm.",recommendation_movies,True
+Ərimlə bu axşam kinoya getmək planlaşdırırıq. Hər ikimiz də fantaastika/elmi fantastika sevirik. Birlikdə baxmağa uyğun bir film tapa bilar mısan?,recommendation_movies,True
+"Həftə sonu evdə qalacağam deyəsən. Klassik kinoya can atmışam. Hər kəsin sevib izlədiyi, tarixi önemi olan bir film ad verməzsen? Daha sonra oxuyub haqqında danışa bilərik.",recommendation_movies,True
+"Əziz dostum, sən demək ki, kinoseversen. Bu günkü gündə ruhumu qaldıracaq, pozitiv enerji verəcək bir Azərbaycan filmu ya da xarici film tavsiye etsən cox sevinərdim. Çox stressliyem biraz eğlenmek istiyorum.",recommendation_movies,True
+"Salam! Bu gün kino baxmaq istəyirəm, amma seçimlərim tükəndikdə bilmirəm hansını izləyim. Səni çox sevdiyim üçün məncə sən mənə super bir film tapa biləsən. Romantik komediya kimi olsun, əylənmək istəyirəm biraz.",recommendation_movies,True
+"Həftəsonu ailə ilə baxmaq üçün əylencəli bir animasiya filmu axtarıram. Uşağım var (7 yaş), ona uyğun, amma eyni zamanda məni də yormayan bir seçim lazımdır. Tövsiylərin gözləyirik!",recommendation_movies,True
+"Bu gün sərgidən sonra ruhumu qaldıracam deye düşünürəm. Həyata bağlanmaq üçün ilham verici hekayəsi olan gözəl bir drama filmini önere bilersen mi? Çox ağır olmasın, ümid versin.",recommendation_movies,True
+"Əziz dostum, sən kinoman olduğunu bilirəm. Mən yeni çıxmış elmi fantastika (science fiction) filmləri ilə bağlı xəbərdarlaşmaqda çətindir görürəm. Bəs səndə bu barədə hər hansı tövsiyyən varmı? Gələcək texnoloji mövzularla bağlıdırsa daha da yaxşıdir.",recommendation_movies,True
+"Səni narahat eləməyim demək bilmirəm, amma sənə güvənirəm ki, mənə super bir aksion filmi tapa bilirsen. Yüksək büdceli olanları xoşlayıram, xüsusilə sürətli hərəkətli səhnələri varsa. Hansılar bu tipdədi?",recommendation_movies,True
+"Sənin zövqünə güvənirəm. Mənə hər hansı bir klassik film adını deyəsən, əgər sən sevirəmsə baxaram. Amma sıradan olmasın, düşündürücü olsun biraz da.",recommendation_movies,True
+"Baxmağa dəyməz deyilsə, sən deməyin! Azərbaycan dilində dublyajlı (və ya altyazılı) fantastika filminə ehtiyacım var. Yeni nəsilləri heyrana salacaq bir mövzu arayıram.",recommendation_movies,True
+"Mütləq baxmalıyam deyəcəyin bir kino varsa de mənə. Komediya olsun, çox gülmək istəyirəm bu gün. Hər hansı yeni çıxmış komediyalara göz atdın mı?",recommendation_movies,True
+"Axşam evdə oturub film izləmək planım var. Bütöv günü yorğunluqdan sonra ruhumu qaldıracaq, sürətli gedən, aksiyon dolu bir şey lazım deyil mi? Nə düşünürsən?",recommendation_movies,True
+Əziz dostum! Bütün ailəylə izləyəcəyiq deyə uşaqlara uyğun animasiya filmi tapmalıyam. Qızımla ogluma hər ikisinə xoş gələcək bir seçim lazımdır. Tövsiyyən varsa zövq alaram.,recommendation_movies,True
+Bir az nostalji hissi yaratacaq klassik Azərbaycan filminə baxmaq istəyim var. Unutulmaz kinolardan hansını mənə deyərdin? Rüstəm İbrahimbəyovun filmləri xoşuma gedirdi.,recommendation_movies,True
+"Salam! Səndən kömək istəyirəm. Birlikdə ailə ilə izləyə biləcəyim gözəl bir film tapaq. Uşağım var, ona görə də qorxulu və şiddət dolu olanları istəmirəm. Animasiya da ola bilər.",recommendation_movies,True
+"Uşağım var, onunla birlikdə tamaşa etməyə əmin ola biləcəyim cizgi filmini axtarıram. Animasiyanın keyfiyyətli olması vacibdi, habelə hekayəsi öyrədici olsun.",recommendation_movies,True
+"Həftəsonu ailəylə kinoya gedirik. Uşağım var, ona uyğun animasiya filmu tapardın? Disney/Pixar tipli olanlardan arayışda oluram.",recommendation_movies,True
+"Səndə fantastika aləmindən uzaqlaşdıracaq, reallığa daha çox bağlı olan dramlarla dolu bir siyahın var mı? Çox ağır olmasın amma düşündürücü olsun.",recommendation_movies,True
+"Sənin zövqunə güvənirəm. Qorxu filmlərindən hansını qaçırmamalıyam? Çox dəhşətli olmayan, atmosferi pis hiss yaratmayan bir film olsa daha yaxşi olar. Psixoloji elementlərə üstünlük vererdim.",recommendation_movies,True
+Salam! Səndən kömək istəyirdim. Azərbaycan dilində dublyajlı yaxşı fantastika filmi tanıyırsan? Xüsusilə gənclik mövzusunda olarsa super olar.,recommendation_movies,True
+"Hey, sən kino haqqında həmişə düzgün fikirlərin olur. Mən bu axşam romantik bir şey baxmaq istəyirəm. Həftəsonu sevgilim gələcək, ona sürpriz hazırlamaq istəyirəm. Tövsiyəlerin var?",recommendation_movies,True
+"Əziz dostum, sən kino haqqında həmişə düzgün fikirlərin olur. Mənə psixoloji gerilimdən bəsdir artıq, biraz əyləncəli, yüngül bir film lazımdır. Nə düşünürsən?",recommendation_movies,True
+"Hey! Axşam üçün yaxşı bir kinoya baxmaq fikrim var, amma seçə bilmirəm. Dram janrında, düşünülməli olan bir şey varmı məsləhət görərdin? Azərbaycan dilində dublyajlı olmasa da olar.",recommendation_movies,True
+"Bu gün axşam üçün bir aksiyon filmu görmək fikrim var. Əsl sürətli hərakatlı, döyüş dolu bir şey lazımdır. Nə isə məqbul tövsiyə etsən sevinərəm.",recommendation_movies,True
+"Salam! Bir aksiyon filminə can atmışam, sürükleyici hərrəkət dolu bir şey lazımdır. Daha öncə gördüyündən, heyran olduğun bir aksiyon filmini söyləyə bilərsən? Yaxşi aktyor oyunları da vacibdi.",recommendation_movies,True
+Bir az nostalji ruh içindəyəm. Keçmişdə sevdiyim klassik Azərbaycan filmlərindən mənə yenidən görmək üçün birini seçmək istəyirdim. Hansını məsləhət görərdin? Unutulmaz biri olsa gözəl olurdu.,recommendation_movies,True
+"Axşam üçün qeyri-adi bir şey görmək istəyirəm. Fantastika janrını sevmirəm, daha realistik nəsə olarsa super olar. Bütöv ailə ilə baxa bilərik, yəni uşaqlara uyğun olması vacibdir. Film təkliflərin varmı?",recommendation_movies,True
+"Hey, axşam üçün yaxşı bir film baxmaq istəyirəm. Səndə eləsi var ki, məni təəccübləndirsin? Qorxu janrını sevirəm, amma çox qanli olmasın.",recommendation_movies,True
+"Əziz dostlarım, mənə klassik kinematoqrafiya nümunələrindən bəri bilirsən? Çoxdan izləməmişəm deyə yenidən görmək istəyirəm. İtalyan neorealizmi, Fransız Yeni Dalğa kimi janrlarda seçimlərin varsa paylaşarsan sevinərdim.",recommendation_movies,True
+"Bir azərbaycanlı rejissorunun çəkdiyi yaxşı bir film varmı tövsiyə etməyin? Vətənimizi tərənnüm edən, milli ruhlu bir şey olsa lap yaxşi.",recommendation_movies,True
+"Sənin zövqinə güvənirəm. Mənə psixoloji gerilimi yüksək olan, sürpriz dolu bir kino adını de. Sonra peşimançılığa düşməyim üçün dəqiqliyin vacibdir :)",recommendation_movies,True
+"Səndən kömək istəyirəm. Qorxu filmi sevirəm, amma əsəbilik yaratmayan, daha psixoloji gerilimli bir şey axtarıram. Bir az mistika olsa super olar. Tövsiylərin nədir?",recommendation_movies,True
+"Mütləq görməli olan filmlərdən tövsiyələrin var mı? Hər hansı janrda ola bilər, amma məni düşündürən, yadda qalan bir şey olsa əla olar. Təşkürlər öncədən!",recommendation_movies,True
+"Salam! Sizin zövqünüz məninkindən çox fərqli olsa da, sizdən kino tövsiyəsi almağı düşünürəm. Mən əsasən komediya sevmirəm, amma başqa cürdə hər növ filme açıquam. Nəsə fikrin var mı?",recommendation_movies,True
+"Bu gün ruhum düşüb biraz. Mənə ilham verəcək, pozitiv enerji dolacaq bir film lazım. Həyat haqqında düşünməyə sövq etsin, ancaq ağır depresif olmasın. Bir az romantizm olsa da pis olmaz.",recommendation_movies,True
+"Yeni çıxmış aksiyon filmlerinden heç nə bilirsen? Yüksək büdceli, vizual effektleri güclü olsun, sürüşürsün-qaçarısın tipli bir şey arıyorum. İMDB puanına da diqqet etməlisem.",recommendation_movies,True
+"Hey, dostum! Mənə hər hansı məşhur ""IMDb"" reytinqinə düşmüş aksion filmini söylərsən? Yaxın zamanda çıxmış olsa lap yaxşıdır. Hər cür döyüş sənəsi elementli filmləri dəyərliy hesab edirəm.",recommendation_movies,True
+"Salam! Bu gün axşam üçün qeyri-adi bir şey baxmaq istəyirəm. Səndə hansısa fantastik/elmi-fantastika haqqında gözəl filmlər var ki, məsləhət biləsən? Qorxu janrından uzaq olsa daha yaxşı olar.",recommendation_movies,True
+"Möhtərəm sinema ustası, mənim zövqümə uyğun yeni çıxmış filmləri bilirsənmi? Xüsusilə Azərbaycan kinosuna marağım var, lakin xarici filmlərə də açıgam.",recommendation_movies,True
+"Axşam evdə oturacam, əyləncə üçün komediya baxmaq fikrim var. Mümkün olsa, azərbaycan dilində dublyajlı olsun, ya da altyazılı ama anlaşılır biri olar. Nə isə gülməli tövsiyə etsən yaxşi olar.",recommendation_movies,True
+"Salam! Bir az əylənmək üçün aksionlu bir film lazımdır mənə. Yaxşı döyüş səhnələri olan, sürükli gedən nə isə məsləhət ver. Və mümkünolsa yeni çıxmış olsun.",recommendation_movies,True
+"Axşam ailəmlə evdə oturacayıq, hamıya xoş gələcək bir film tapmağa çalışırıq. Uşaqlara uygun olmalıdı, ancaq böyükləri sıxmayacaq qədər maraqlıda olsun. Hansını tavsiye edersen?",recommendation_movies,True
+"Axşam evdə oturacam, serialdan sonra kinoya baxmaq fikrim var. Səndə mənə uyğun gələ biləcək romantik komediya haqqında hər hansı fikir varsa paylaşardın? Yüngül və sevindirici nəsə lazım mənə.",recommendation_movies,True
+"Mən yeni çıxan filmləri sevirəm. Ən son nələri görmüsən ki, heç olmasa vaxt itirməsin demək üçün baxsınam? Xüsusilə superqəhrəmanlıq mövzularına həvəsim var.",recommendation_movies,True
+Bu gün biraz nostalgiyam tutub. Köhnə Azərbaycan kinolarından hansını tövsiyyə edərdin? Uşağlıq xatirəsi kimi yadda qalacaq nəsə olsa yaxşi olar.,recommendation_movies,True
+"Hey, axşam üçün qeyri-adi bir şey baxmaq istəyirəm. Səndə komediya janrında hansısa super film var ki, məni güldürsün? Çox ciddi olmasın, sadəcə əyləncəli olsun.",recommendation_movies,True
+"Hey! Bu gün evdə oturub film izləməyi planlaşdırıram. Azərbaycan kinosundan nə isə tövsiyə etsən yaxşı olar. Milli ruhu özündə saxlayan, keyfiyyətli çəkilmiş bir şey olsa idealdir.",recommendation_movies,True
+"Əziz dostum, kömək lazım deyilmi? Səndən qorxu janrında gözəl bir film adı soruşuram. Yəni o qədər də qanli-qarışıq olmasın ama səsi düşürsün ki... Çox sağol əgər deyəsən!",recommendation_movies,True
+"Əziz dostum, sənə güvənirəm ki, mənə mükəmməl bir film tapacaqsın! Fantastik janrda, vizual effektlərinin möhtəşəm olduğu bir film lazımdır. Bütün zamanların klassiklərindən də buyura bilərsən.",recommendation_movies,True
+"Hey! Axşam filmlərə vaxt ayırmaq fikrindəyəm. Səndə yaxşı fantastika (fantasy) janrlı film var ki, məslət verəsən? Xüsusilə vizual effektlərinin güclü olduğu filmləri bəyənirəm.",recommendation_movies,True
+"Möhtəşəm gün! Bir azərbaycan dilində çəkilmiş klassik film adı bilirsən? Nəsə milli ruhlu, tariximizlə bağlı olan bir şeysə super olar. Tədrisli olsun-olmasın fərqi yoxdur.",recommendation_movies,True
+"İnanılmaz dərəcədə ruhumu qaldıracaq bir filmə ehtiyacım var. Sevgi haqqında, hər şeyi unudurub ağlayacağam tərzdə bir film tapa bilirsen mi? Yaxud həyatdan zövq almağı öyrədəcək nəsə?",recommendation_movies,True

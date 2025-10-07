@@ -1,0 +1,101 @@
+text,label,passed_revision
+Mae’n bwysig iawn imi wybod: esgorodd unrhyw gynllun neilltuol/alar ar benodiad diweddwyth (fel penodiadau cyfrifiadu) o fewn system bŵer llawn er budd pob un ohonom! Gallai ein helpu bob person sy'n defnyddio system honno hefo'r holl berthnasiaid erbynnau'r ymraniant gorfforol ac emosiynol drwy gadarnhau bod pawb yn clywed rhagorach. Felly pam na wnawn ni geisiwch chwi’n gyflym?,alarm_query,False
+Oes gennych chi unrhyw rybuddion neu alarms talu ar ben yn nhroedigaeth eto hefo dydd Gwener?,alarm_query,True
+Oes gennych chi unrhyw galarm wedi’i osod ar fore Sul am wyth o’r gloch?,alarm_query,True
+Oes rhywbeth wedi ei addasu i ganu bore 'nol? Dwi’n ceisio sicrhau nad ydwyf fi’n cysgu trwyddo.,alarm_query,True
+Beth yw statws yr alarm dydda fore Mercher?  Dw i'n poeni bod e wedi cael ei ddrysu wrth geisiwch chi ei diweddaru.,alarm_query,True
+Sut alla i wirio beth calarms sydd gennych ar gyfer bore Penblwydd? Dydw i ddim yn sicr pa un oeddwn i wedi ei gosodiad.,alarm_query,True
+Dw i eisiau gwirio - o bryder nad wna i golli nhw – a chaiff eich system rybuddion/alarms am 3pm Sul?,alarm_query,True
+Gallwch weld os nad ydych wedi seilio dim rhywfaint o flaenoroldeb i awr chwech fore Sul? Mae’n bwysig iawn.,alarm_query,True
+Fyddwch chi'n gallu adrodd a oes alarm wedi'i lleoli ar gyfer penwythnos diwedd wythnos nesaf? Rhaid imi fod yn barod i godi'n hwyr.,alarm_query,True
+Sut alla i wirio pa bryd mae’r alarmlist yn dod i ben hefo fi nhw dydd Iau nesaf?,alarm_query,True
+Sut alla i wirio os mae rhywbeth yn gweithredu fel blwch cysgodion ar y dyddiad hwnna? Ydw i’n ceisio gweld beth sydd wedi ei addasu ar Ddyforgrawen nhw?,alarm_query,True
+Gallaf ofyn sut ydw i ddarganfod os ydych chi wedi neilltuo dim ond un rhaglen symudol gyda phriodweddau penodedig o dan chwaraeon cyfarwyddedd mawrion gyda ni ym mis Gorffennaf? (This one attempts to sound more formal/complex while still asking about an alarm),alarm_query,True
+Sut alla i wirio os yw larwm yn actif am fore 'r dydd Llun erbyn wythfed munud ar hugain?,alarm_query,True
+Oes gennych chi unrhyw rybuddion neu alarms talwyd ar ôl hanner wyth bore 'r dydd Llun?,alarm_query,True
+Dw i’n ceisio dod o hyd i bopeth sy’n digwydd diwrnod Penblwydd Mam – a wnaiff yr offer technegol herio fi gyda neges penodedig?,alarm_query,True
+Ydych chi’n gallu adrodd a yw’r ffôn wedi cael ei addasu gyda rhywbeth yn canu ym mis Ionawr cyntaf bob bore?,alarm_query,True
+Gallwch chi fy helpu i wirio a oeddwn i wedi seilio rhywbeth ar ôl hanner naid ar Ddydd Gwener?,alarm_query,True
+Oes gennych chi unrhyw rybuddion yma sydd i fynd oddi ar draws dydd Iau nesfore?,alarm_query,True
+"Ydym efallai wedi creu cyflwyniad awtomatig fel rheidiwr ar fore Iawn Dydd Gwener, er mwyn bod yn sicr na wn ni ond colli ein holl werthoedd?",alarm_query,True
+Beth yw eich barn ar sut i ddarganfod os oes genni galarm ar gyfer penwythnos diweddarol?,alarm_query,True
+Oes gennych chi'n sicr bod dim galwedigaeth wedi'i osodid i fore Mercher nesedig? Dwi eisiau gwirio er mwyn peidio colli rhywbeth pwysig.,alarm_query,True
+Ydw i'n ceisio darganfod pa rai arosiadau neu ryngdrechion maen nhw wedi eu paratoi ar gyfer penwythnos yr Haf gan fy nghydweithiwr?,alarm_query,True
+Oes gennych unrhyw rybuddion yn actif sy'n cwblhau hefo dydd Llun nesaf am chwaraewyr bore?,alarm_query,True
+Gallwch chi ddweud wrthyf os oes gan eich system alarmeuon amserlenedig ar ben Ebrill y flwyddyn honno? Rydw i’n cynllunio digwyddiad ac ni wnawn na ellir dod â phroblem allan.,alarm_query,True
+Beth yw statws yr alarmlist dwysgyllol fy hunan er mwyn sicrhau nad ydwyf yn colli fy nghyfarfod pwmp am fore Mercher?,alarm_query,True
+Oes gennych chi unrhyw rybuddion neu alarmi i'w chlymu nhw yma am nos Sul?,alarm_query,True
+Beth sy'n digwydd gyda fy nhrynedigion larwm? Oes un wedi ei lleoli ar Fedi'r 15eg?,alarm_query,True
+Oes gennych chi unrhyw larwm wedi'i gosod i fore 'r dydd Llun o gwmpas wyth bore?,alarm_query,True
+Ydych chi’n gallu adrodd imi pa bryderon diogelwch rydym ni’n eu rheoli ar ôl hwyr yma? Mae hynny’n bwynt penodol pan fo pawb eisiau mynd allan.,alarm_query,True
+Sut alla i weld pa alarms sydd ar gael ar ôl hanner nos heno? Mae fy nghwestiwn yn cyfeirio at unrhyw un sydd wedi ei addasu gan fi.,alarm_query,True
+Ydw i’n credu eich bod wedi seilio ein swyddfa’n awtomatig i chwarae cerddoriaeth pan fo'n bosibl? Ydym o dan reolaeth bryd-cerdd neu boedioldeb?,alarm_query,True
+Sut alla i wirio os mae’n bodlwn yn gweithredu dyma nhw drwy benawn y diwrnod neu amser penodedig? Mae genny fi ddymuniad gweld beth sydd wedi ei addasu.,alarm_query,True
+Ydym mae unrhyw rybuddion wedi eu paratoi ar ôl hanner nos heno? Rydw i’n gweld imtwn fe allai fod o fudd fel peidio â chael fy nghachu.,alarm_query,True
+Gallwch ddweud wrthyf pa bryderchion mae newid gan eich system am bumed diwrnod yr wythnos ar gyfer 8am?,alarm_query,True
+Ydw i'n gallu gweld pob larwm sydd wedi bod yn lleoliad ar ôl gorffen gwaith hefo naw o'r gloch bore Penblwydd?,alarm_query,True
+"Os galla i, dw i eisiau gwirio - mae gennych chi rywbeth wedi ei addasu ar gyfer nos Sul erbyn hynny? Beth amdanynnau o’r blaen?",alarm_query,True
+Gallaf weld pwynt am reswm disgleirdeb ac welededd: Os dwyt ti wedi gosod alarm na bai i ni bêl draffordd nos Sul nesediadol? Dwi eisiau cadwraedwa i dorri ar ôl cwrs?,alarm_query,True
+Oes gennych chi unrhyw rybuddion neu alarms wedi eu lleoli ar y nos Sadwrn diwethaf? Dwi eisiau gwerthuso sut roedwn ni’n defnyddio hyny.,alarm_query,True
+Ydych chi'n gwybod beth amser mae'r blwydiad wedi bod mewn gwirioneddol ar ôl hanner naw erbyn heno? Anghofiais i weld.,alarm_query,True
+Ydych chi’n gallu cadarnhau p’un ai mae rhywbeth wedi’i gynllunio i ganu rhwydo bob dydd Iawns? Mae’n bosibl bod fy nghalendr yn gamgymeriad.,alarm_query,True
+"Mae’n bosibl fod rhywbeth ar ffon dy hun, sut alla i weld cyn belled ag y gallaf, beth yw eich rhaglen drosi ymhen diwedd mis Ionawr?",alarm_query,True
+Beth ydych chi’n meddwl am geisiadau lle bo rhywfaint o sylfaen arbennig mewn perchnogaeth uwchradd ar draws pob cam cynlluniau masnachol wrth gyd-fynd ag unrhyw ganlyniad symudol sydd eisoes yn digwydd? A fyddwch chi’n galogenus i gadarnhau rheswm defnyddiol fel hyn?,alarm_query,True
+Sut alla i wirio beth amser mae'r galarm yn dod ymaetha? Mae gen i flwch newydd ac dw i eisiau gwybod pa bryd maen nhw'n canu.,alarm_query,True
+"Oes gennych chi unrhyw rybuddion i mi dywededig ar y dyddiad hwnna, sef Mawrth nesaf am degfed pump munud past wyth?",alarm_query,True
+Ydych chi'n deall sut i wirio pa bryderon rydym wedi eu caddu mewn lleoedd eraill gan yr unigolion hynny? A gaf fi adrodd amdanynt nhw er mwyn gweld cyn belled ag ydw i'n medru ei wneud i sicrhau nad oes dim pwyntiau trosglwyddo heb safoniad clir?,alarm_query,True
+Ydw i'n ceisio cadarnhau - mae galarm yn llechu Fawrth am chwe bore 'te?,alarm_query,True
+"Gallwch chi ddweud beth yw'r amser olaf yr oeddwn ni'n codio gyda phryder, ac yna cadarnhau nad oes rheswm newydd iddo ymdeimlad felly eto?",alarm_query,True
+"Helo, allwch chi ddweud beth yw’ch safbwynt ynghylch unrhyw atgoffa rhwydwaith ar Fawrth am chwaraeon clwt? Mae’n bwysig iawn imi wybod.",alarm_query,True
+Mae’n bwysig iawn i mi wybod: A ydych chi wedi seilio rhywfaint fel ‘codi cyn hwyr’ ar fore Llun? Rwy’n ofni na foddwn ni weld yr adeg honno.,alarm_query,True
+Beth ydych chi’n meddwl – mae glasgennydd hwn wedi lleoli negeseuon llawn pan fo bob tro cyflwyno’n unffurf? Ysgrifennodd dwfn fel bod yr holl adegau’n parhau hefo’r atebioni gorffenol.,alarm_query,True
+Sut alla i wirio o hyd ydych chi wedi lleoli neges atgoffa neu alarm ar nos Fercher?,alarm_query,True
+Sut alla i weld pa bryderion sydd gan fy nghalendr ar ôl ieuenctid hefo dy ben yn nhawel? Ydych chi wedi lleoli rhywfaint o rymdriniaeth neu ryw fath o syniad yn eich meddwl?,alarm_query,True
+Ydym mae gennych chi rywbryd wedi seilio rhywfaint o atgoffa neu alarmiad ar gyfer penwythnos diweddarol? Rwy’n ceisio trefnu rhai materion.,alarm_query,True
+Sut allwn ni weld a oedd gennych chi rywun yn seilio atgofion neu alarau ar ôl iddo ddweud wrthym pan fydda i’n gallu ymgeisio am danfon neges testun gyda phob manylion sy’n perthynu i’r digwyddiad hwnnw?,alarm_query,True
+Oes gennych chi unrhyw atgoffa neu galwedigaethau wedi eu lleoli ar gyfer nos Sul nesaf? Rwy'n hoffi sicrhau nad yw fy nghalendr yn gam-wneud gyda’m cynlluniau.,alarm_query,True
+Ydych chi’n gallu adrodd i mi pa bryderion allwch eu darparu ynghylch atodiadau awtomatig sy’n cysylltu â chwaraeon neu gyfnodau penodol? Beth yw eich safbwynt?,alarm_query,True
+Gallwch weld rhai cynlluniau allan o gyfraith felly arglwyddiaeth na chaiff pobl ddianc gyda golchi’r digon bellach pan fo’r llais yn medru cymryd cam o fewn wythnos gan fod pawb yn mynd at bŵer cloc ar ôl hynny?,alarm_query,False
+Sut alla i weld pa alarmladyddau sydd wedi’u gosodid hefo fi ar nos Sadwrn?,alarm_query,True
+Dw i eisiau archeg mae larwm i dri chwaraewr traciau ar ôl hwyr ebrill? Gallwch weld amdani?,alarm_query,True
+Oes gennych chi’r flwyddiant wedi’i osod ar ôl hanner nos heno?,alarm_query,True
+Fyddwn i eisiau gweld os ydych chi wedi lleoli rhywbeth sy'n chwarae tua dewis deg dim diwrnodol.,alarm_query,True
+Sut alla i wirio pa alarms sydd wedi’u lleoli ar gyfer nos Sul yma? Dweud wrthyf pe bai un yn bodoli.,alarm_query,True
+Beth mae’n digwydd pe bai dim alarms wedi eu gosodiach ar Fawrth? Ydw efo hynny’n fodd i godi bob tro?!,alarm_query,True
+"Ydw i'n ofyn beth sydd mewn gwirioneddol i mi, oni bai mai dim ond eich swyddog cyfrifol fyddarwch chi ynghylch yr un pâr o lais neilltuol bob Penffwydedd? Mae'n bwysig iawn.",alarm_query,True
+"Mae un rhywbeth yn cymryd camau wrtho, fel nad oes gan ni dim ond golwg ar adegolweddau; fodd allwn ni weld rhai ar ben elfen naill ai dydd Iawnsi llawn neu bob tro sy'n cyd-fynd â hyny?",alarm_query,True
+"Os galla i ofyn, o bryd yda nhw’n rhoi rhybuddion – mae un yn sefydledig ar nos Sadwrn nesaf?",alarm_query,True
+Oes gennych chi’r gallu i wirio os oes alarma yn actif yma am ddau o dan nos fore 'na? Dw i'n poeni bod fi wedi ei gael ond dw i ddim yn cofio.,alarm_query,True
+Sut alla i wirio os yw larwm yn actif ar nos Sadwrn? Efallai eich gallwch helpu fi?,alarm_query,True
+Beth yw statws yr alarmlist ar gyfer 7:00 AM dyma nhwth? Rwy’n poeni eich bod wedi ei ddiamau.,alarm_query,True
+Sut alla i wirio pa bryder ydw i wedi gosod ar gyfer dydd Iau nesaf? Dwi eisiau gael gwared ohono erbyn hynny.,alarm_query,True
+Gallwch chi ddarganfod os mai un manylion ganrifol yn dod i’r wyneb mewn cyfnod tîm hirach? Beth amdanynt bob tro y maent yn parhau?,alarm_query,True
+Faint o amser cyn ei fod yn gallwch adnabod pob llywodraeth ganrifol gyda rhywfaint o golofnau diogelwch yr wythnos nesaf? (Intent: Slightly ambiguous/testing understanding - still asks about alarms),alarm_query,False
+Gallwch chi weld beth sydd wedi’i bennu fel atgoffa fi nhwynt erbynn dau diwrnod wednesdau maes o dan chwaraeon? (Implies a recurring alarm),alarm_query,True
+Fyddwch chi’n gallu adrodd imi os oes rhywbeth wedi bod yn rhan o’m sesiynau o dan chwarae ar fore Sul erbyn naw o’r gloch?,alarm_query,True
+Gallaf weld sut i atal/diffodd alarma sydd wedi eu lleoli ar gyfer penwythnos nesaf? Dw i bellach ddim angen un ohonynt.,alarm_query,True
+Ydych chi'n gallu gweld rhestr lawn o’r alarms oll sydd wedi cael eu lleoli felly rhain a safonir pob wythnos? Gallai eich helpu pan fyddwn ni’n teithio.,alarm_query,True
+Oes gennych chi unrhyw alarms wedi’i osodid i nos Sul nesaf? Mae rhaid imi sicrhau nad yw fy nhrafodaeth yn cael ei dorri.,alarm_query,True
+Ydw cais genni fod yn sicr bod neb yn gallu clywed fy nghais: A gaf eich help gyda gwirio os mae un blanhigion yn lluniad ar Ddiwedd Mawrth?,alarm_query,True
+Sut alla i wirio sut mae’r larwm yn sefydlu ar fore Sul? Mae rhaid imi sicrhau na fethwch i gael o fewn pryd!,alarm_query,True
+Beth yw statws yr alarmau hefo fi? Ydwn i'n gwybod beth yn digwydd rhwng naw ac ugain munud gorffenno?,alarm_query,True
+"Beth yw statws alarmeuon ar ôl penwythnes, fel rheol? Mae un heb ei gostad ar hynny dwysglwyddiad?",alarm_query,True
+"Os gwelwch yn dda, alla i farnu beth yw eich galendr ar gyfer dydd Mawrth nesaf ynglŷn â rhywbeth fel alarm?",alarm_query,True
+Sut alla i wirio os yw gennych chi neges atgoffa neu alarm ar ôl hanner wyth bore Mercher?,alarm_query,True
+"Beth yw statws yr alarme(s) ar gyfer bore Sul, os nad ydych chi’n meddwl am ddweud wrthyf beth fydda i’n gwneud?",alarm_query,True
+Helpa fi darllen trwy’r wybodaeth am unrhyw ran ofis sydd bellach yn dal llawer o sylwadau tueddiadol ynghylch amserlen uniongyrchol sy'n dibynnu ar weithrediadau ynddoi; mae’n bosibl mai nid ydym wedi cofnodi neb sy’n cael hyd at nawr ond hoffwn glywed penderfynyddion newydd hefyd…,alarm_query,True
+"Ydw i’n gallu cadarnhau pa bryd maennt yn canu’r galwad-amdanom felly, yna? Ers naw bore?",alarm_query,True
+Anghofiais i drio pan oeddwn i’n gwneud camgymeriad gyda phoriadol – oes neb wedi ad-ddeipio fel bod hi’n cysgodol iawn erbyn naw o’r gloch fore Llun?,alarm_query,True
+Sut alla i wirio pa alarm sydd wedi’i lleoli ar nos Sadwrn yma?,alarm_query,True
+"Os hoffech chi fy helpu i sicrhau mai dim ond un neges syniadol sy’n cael ei rannu bob tro, sut yr wyf yn ceisio dod o hyd i benderfynu rhai cyflwyniadau newydd? Felly, wnaethoch chi farnu rhywbryd pan nad oedd neb yn ymgeisio?",alarm_query,True
+"Os gwelwch yn dda, allwch chi ddweud i mi a yw unrhyw galarmau wedi eu lleoli ar ôl-ymorforol yma hefo chwi ar nos Sadwrn?",alarm_query,True
+Sut alla i wirio pa alarmladydd sydd actif ar nos Sadwrn? Mae rhaid imi fod yn sicr na fydde nhw'n cysgodi fi!,alarm_query,True
+"Ydw, rhaid iddo fod yn sicr - esgeiriau rhywfaint o elfennau gwahanol mewn llyfrgelloedd yn cynnwys cyflwyno'r ffaith nad yw’r llai ohonynt yn gwasanaethu'n uniongyrchol ymhellach na bod pawb ar fin medru defnyddio rhain pan fyddaent yn eu hangofiant. A allwch weld beth yn digwydd gyda hwnna bob tro ac er mwyn cael sefydlogrwydd dim ond yn erbyn prynhawn Iawns ar fore Mercher?",alarm_query,False
+Gallwch chi ddweud wrthyfi os yw unman yn ceisio codi fi trwy galwad neu neges atgyfeiriol ar ôl hanner wyth bore? Dwi eisiau sicrhau nad fydda neb yn trechu mi cyn caf i coffi!,alarm_query,True
+Sut alla i wirio pa alarms sydd wedi’u lleoli ar nos Sadwrn yma?,alarm_query,True
+Ydych chi’n gwybod p’os oes larwm arweiniol ar gyfer pump pm hefochi? Rhaid imi sicrhau.,alarm_query,True
+"Mae penderfynu bod y goruchafiaeth oedd darparu ein holl ffuglen, ond nid ydych chi’n medru darganfydu sut i fentro i fewn heb sianel adnabod ystryw? Rydych chi’n safbwyntio eich hygyriad.",alarm_query,True
+Dw i eisiau gwybod ai mae eich system yn cadarnhau bod dim alarmau wedi eu paratoi ar ôl hanner unwaith newydd?,alarm_query,True
+Gallwch chi ddweud pa bryd mae’r larwm cyntaf wedi ei seilio ar gyfer Dyforiad? Mae fy nghof eisiau fi…,alarm_query,True
+Fyddwch chi'n gallu adrodd a oes rhywbeth wedi ei seilio i ganfod wyth o'r bore 'mlaen llaw ar Ddyfrydig?,alarm_query,True
+Sut allaf dargedlu pa fo oedd yr alarm diweddaraf a sefydlwyd ar gyfer dydd Mercher nesaf? Rhaid iddo fod rhywbeth pwysig.,alarm_query,True

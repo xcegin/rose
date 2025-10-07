@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Încerc să învăț limba spaniolă, ești sigur că poți să-mi sugierezi un film dublat în engleză care să fie interesant?",recommendation_movies,True
+"Am auzit că ""Puncture"" e foarte apreciat, îl recomandă cineva?",recommendation_movies,True
+Vreau să văd un film de aventură cu urmăriri rapide și efecte speciale impresionante. Ce ai?,recommendation_movies,True
+Vreau să merg la cinema cu prietenii. Recomandați un film potrivit pentru toată lumea – nu prea violent sau dramatic.,recommendation_movies,True
+"am nevoie de recomandări pentru weekend, ceva captivant și distractiv, poate un thriller?",recommendation_movies,True
+Nu am chef de acțiunea intensă. Mă gândesc la un film de comedie sau drama liniștită – hai să vedem ce ai.,recommendation_movies,True
+Caut ceva horror decent pentru sâmbătă seara. Ai vreo sugestie?,recommendation_movies,True
+E ziua mea mâine și vreau să merg la cinema. Ce film noi sau apreciat merită să văd?,recommendation_movies,True
+pot să îmi spuneți ce filme noi au ieșit recent?,recommendation_movies,True
+Caut un thriller psihologic captivant pentru weekend. Ai sugestii?,recommendation_movies,True
+căutați un horror psihologic bizar și original,recommendation_movies,True
+"Am văzut multe filme recent și nu știu ce să aleg. Sugeră-mi unul nou, ceva pe placul meu.",recommendation_movies,True
+"Îmi place cinemaul clasic american, spune-mi un film excelent din anii '50 sau '60.",recommendation_movies,True
+"Vreau să merg la cinema cu prietenii, spune-mi un film pe placul tuturor.",recommendation_movies,True
+Caut un thriller psihologic captivant pentru weekend. Ai vreo sugestie?,recommendation_movies,True
+"Pot să îţi spun că am chef de acțiune, mi se pare cineva care te ține cu sufletul la gură. Ce poți să-mi recomanzi?",recommendation_movies,True
+"Am auzit că ""Puncture"" e foarte bine. Poți să-l sugi?",recommendation_movies,True
+Vreau să văd un thriller psihologic intens. Poți să-mi dai câteva titluri bune?,recommendation_movies,True
+"Am auzit că ""Puncture"" e foarte bine. Ce părere ai despre el? Ar merita să îl văd?",recommendation_movies,True
+Caut ceva SF captivant pentru weekend. Ai sugestii?,recommendation_movies,True
+care e cel mai recent film SF pe care l-ai putea recomanda?,recommendation_movies,True
+"Sunt fanul lui Brad Pitt. Ce filme cu el ai recomanda, ceva diferit de cele clasice?",recommendation_movies,True
+"Am auzit că ""Puncture"" e foarte bine. Îmi recomanzi ceva similar?",recommendation_movies,True
+"nu știu ce să văd, mi se pare că toate filmele noi sunt proaste, dă-mi vreo sugestie serioasă.",recommendation_movies,True
+Caut ceva SF captivant pentru weekendul ăsta. Ai sugestii?,recommendation_movies,True
+"câteva recomandări de filme horror, te rog",recommendation_movies,True
+Încerc să găsesc un film SF bun. Știi dacă există premiere interesante săptămâna aceasta?,recommendation_movies,True
+Îmi place foarte mult Harrison Ford. Poți să-mi recomanzi un film cu el pe Netflix?,recommendation_movies,True
+"Daca ar fi să merg la cinema cu prietenii, ce blockbuster recomandată recent ai?",recommendation_movies,True
+"Am auzit multe despre ""Puncture"". E un thriller bun? Mă interesează dacă merită văzut.",recommendation_movies,True
+"Am auzit că ""Puncture"" e foarte bine cotat, merită să îl văd?",recommendation_movies,True
+Ce filme noi au ieșit recent și merită vizionat? Sunt deschis la orice gen.,recommendation_movies,True
+Caut ceva nou de urmărit pe Netflix. Sugerează-mi un film de acțiune recent lansat.,recommendation_movies,True
+"sugera-mi ceva SF interesant, nu am nimic de urmărit",recommendation_movies,True
+Vreau să merg cu iubita la cinema sâmbătă seara. Ai vreun film interesant de sugerat?,recommendation_movies,True
+"Nu am chef de acțiunea intensă, vreau doar un film liniștit și emoționant, poate un thriller psihologic.",recommendation_movies,True
+Vreau să merg la cinema cu prietenii. Recomandă un film potrivit pentru toată lumea.,recommendation_movies,True
+"Îmi place cinemaul suedez recent, ce filme mi-ai putea recomanda?",recommendation_movies,True
+Vreau să uităm de probleme astăzi. Sugeră-ne un film amuzant cu Brad Pitt.,recommendation_movies,True
+ce filme sunt disponibile pe Netflix Romania care ar putea fi potrivite pentru o vizionare în familie?,recommendation_movies,True
+Ce filme noi s-au lansat recent pe Netflix România și care ar putea fi interesante?,recommendation_movies,True
+"Salut! Vrei să-mi recomanzi un horror bun, dar nu unul prea exagerat, ok?",recommendation_movies,True
+Caut un thriller captivant pentru weekendul ăsta. Ce ai putea sugera?,recommendation_movies,True
+"Am chef de comedie, recomandă-mi o comedie inteligentă și amuzantă.",recommendation_movies,True
+"Dacă aş putea vedea orice film acum, ce ai recomanda ca să nu regret?",recommendation_movies,True
+am nevoie de sugestii pentru un weekend cu filme acasă,recommendation_movies,True
+"Daca poti, spune-mi ce filme noi au aparut la cinema in Bucuresti luna asta.",recommendation_movies,True
+Ce filme noi au ieșit săptămâna asta și merită atenția mea? Vreau ceva fresh.,recommendation_movies,True
+"Vreau să merg la cinema cu prietenii, recomandați un film pe care știm sigur că ne va plăcea tuturor – gen amuzant sau acțiunea.",recommendation_movies,True
+"Caut ceva SF captivant pentru weekend, ai vreo sugestie?",recommendation_movies,True
+"Am nevoie urgent de o recomandare pentru un film SF captivant, ceva cu efecte speciale impresionante.",recommendation_movies,True
+"căutați un film sci-fi interesant, ceva original și inteligent, nu doar explozii goale.",recommendation_movies,True
+"Pot să îmi zici câteva comedii romantice bune, dar nu prea exagerate, ok?",recommendation_movies,True
+ce filme noi au premiere săptămâna asta?,recommendation_movies,True
+Nu știu ce să urmăresc seara... spune-mi un film SF interesant pe Netflix România.,recommendation_movies,True
+am nevoie de sugestii pentru un weekend liniștit cu filme bune,recommendation_movies,True
+"Caut ceva nou de urmărit, ai vreo sugestie pentru un thriller captivant?",recommendation_movies,True
+"sugera-mi un film cu Leonardo DiCaprio, preferabil unul recent.",recommendation_movies,True
+"Dacă ar fi să aleg un singur film pentru azi seara, care ți se pare cel mai bun?",recommendation_movies,True
+"Vreau un film dramatic profund, care să mă facă să gândesc după premiera. Ce ai putea să-mi propui?",recommendation_movies,True
+Caut ceva thriller psihologic captivant pentru weekend. Ai sugestii?,recommendation_movies,True
+Vreau să văd un film de acțiune cu urmăriri nebunești – ce ai la discuție?,recommendation_movies,True
+am nevoie de sugestii pentru un film SF interesant,recommendation_movies,True
+"Salut, caut un film SF interesant de văzut pe Netflix. Ai vreo sugestie?",recommendation_movies,True
+"Dacă ar fi să aleg un film pe care să îl vedem împreună azi seară, ce ai sugera? Preferabil una comedie ușoară.",recommendation_movies,True
+Ce filme noi au ieșit recent și merită urmărite? Vreau ceva fresh.,recommendation_movies,True
+Caut un thriller psihologic captivant pentru vineri seară. Ai ceva pe placul meu?,recommendation_movies,True
+Ce filme noi au ieșit recent și ar putea fi interesante pentru cineva pasionat de horror psihologic?,recommendation_movies,True
+"Mi se face dor de copilărie...vreau un film animat clasic, unul pe care îl puteam vedea mereu când eram mic.",recommendation_movies,True
+"Recomandă-mi un film italian clasic, poate pe Fellini sau neapărat altcineva.",recommendation_movies,True
+"Îmi plac filmele lui Cristian Munteanu, ce are el nou pe platformele de streaming?",recommendation_movies,True
+"Am auzit că ""Puncture"" e foarte bun. Ce părere ai despre el?",recommendation_movies,True
+sugereaza-mi un film de aventură distractiv pentru copii,recommendation_movies,True
+"Nu am chef de horror. Ai vreo sugestie de comedie inteligentă, dar nu exagerată?",recommendation_movies,True
+"Daca ar fi să merg azi la cinema, ce comedie mi-ai recomanda ca să râd bine?",recommendation_movies,True
+Când se proiectează ultima dată “Rebelia” la cinema în București?,recommendation_movies,True
+Vreau să văd un film SF cu efecte speciale spectaculoase – ce ai la discuție?,recommendation_movies,True
+"Am auzit că ""Puncture"" e foarte bun, merită să îl văd?",recommendation_movies,True
+"Îmi place cinema Francez, spune-mi un film recent premiat la Cannes.",recommendation_movies,True
+"Îmi place cinemaul vechi, poți să-mi dai recomandări de filme clasice românești?",recommendation_movies,True
+"sugerați-mi ceva vesel și plin de umor, nu vreau drama",recommendation_movies,True
+"Am nevoie de o recomandare pentru weekendul ăsta, vreau un thriller captivant.",recommendation_movies,True
+"Vreau să merg la cinema cu prietenii, recomandați un film pe care știm sigur că ne va distra toți.",recommendation_movies,True
+"îmi place cinemaul francez, spune-mi un film nou lansat care ar fi potrivit gusturilor mele",recommendation_movies,True
+"Am auzit că ""Puncture"" e foarte bine. Îmi recomanzi ceva similar cu el?",recommendation_movies,True
+Vreau să merg la cinema cu prietenii. Sugeraza-ne un film potrivit pentru toată lumea – nu prea violent și distractiv.,recommendation_movies,True
+Caut un thriller captivant să mă prindă complet. Ce ai putea recomanda?,recommendation_movies,True
+"Îmi place foarte mult genul fantasy, spune-mi ce filme noi au ieșit sau ești apreciate în ultima vreme.",recommendation_movies,True
+"Îmi place Leonardo DiCaprio, spune-mi câteva dintre cele mai bune sale roluri într-un film.",recommendation_movies,True
+vrei să îmi recomanzi un horror psihologic intens?,recommendation_movies,True
+"Caut un film de acțiune recent lansat, ceva distractiv și captivant. Ai sugestii?",recommendation_movies,True
+"vrem să mergem la cinema, recomandați un film potrivit pentru toată familia",recommendation_movies,True
+"Pot să te ajut cu sugestii de filme? Am nevoie de ceva nou de urmărit, preferabil un SF science fiction.",recommendation_movies,True
+"E o seară liniștită acasă, vreau un film clasic, unul care să te emoționeze.",recommendation_movies,True
+"Am vrut să văd un film cu Leonardo DiCaprio, ce ai putea să-mi sugierezi?",recommendation_movies,True
+"îmi place cinemaul francez, spune-mi un film recent și apreciat",recommendation_movies,True
+"Vreau ceva distractiv cu umor negru, ce film mi-ai recomanda să mă fac amuzant?",recommendation_movies,True
+Îmi place foarte mult actorița Ana Maria Placinta. Ce filme are în distribuție în prezent?,recommendation_movies,True
+Am nevoie urgent de sugestii de filme – am chef de comedie!,recommendation_movies,True
+"Nu am chef de acțiunea intensă, vreau o comedie ușoară și relaxantă - ai vreun sfat?",recommendation_movies,True

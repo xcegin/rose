@@ -1,0 +1,131 @@
+text,label,passed_revision
+Imate li kakšnega zaporedja ali dogodka nastavljeno za [datum]?,alarm_query,True
+"Je torej alarm na dan [dan]? Če da, lahko me informirate o času in kraju.
+Je bomo poiskali vaše nastavo za ta dan.",alarm_query,True
+"Ni mogoče razbrati, ali je karkoli alarm nastavljen za dan [dan]. Prosimo, da vam pošljejo foto ali ime stranske aplikacije, ki jo uporablja. Tako bomo lahko pomagali.",alarm_query,True
+Imam Alarm na [dan] ob [čas]. Lahko bi se štel ali rešilo s pomočjo našega ekspertne službe.,alarm_query,True
+"Je mogoče povezati z namenskim napetjem, da bi se obvestili o prihodu dneva ali časa?",alarm_query,True
+Ali imamo nastavlen alarm za to popoldne ob 14:45?,alarm_query,True
+Ali je nastavljeno kakršnokolično zvočnik za dan [dan]?,alarm_query,True
+"Nima več možnosti, vsi dnevi so preverili. Katera denar predstavitva?",alarm_query,True
+Lahko si pomembne informacije o nastavlenih zvočilnih signalih dostopne tudi skozi naš portal.,alarm_query,True
+Ali je nastavit za dan ali čas?,alarm_query,True
+Ali bom dan ali imam zaželen datum in čase? Je nastavljeno kakšno zvočilo za ta dan in čas?,alarm_query,True
+"Če ni nastavljenega kroga, lahko nastavite novo črno na določen dan ali čas.",alarm_query,False
+Odprem ali ni nastavitve za zvonjenje na [dan] pri [ura]?,alarm_query,True
+Ali bom dan ali ste nastavljeno za določenega dne?,alarm_query,True
+Da li imamo izbire za ustvarjanje alarmov za posameznem dnevu ali času?,alarm_query,True
+Je postavljeno kakšen Alarm za danalično številko daneveče?,alarm_query,True
+Če je nastavljen alarm za točno dane časi?,alarm_query,True
+Ali je nastavljeno zvočnik za dan [danes]?,alarm_query,True
+"Ali si dodatno nastavil/nekoliko alarmov za [dan], ki se morajo povezati s [IME OBEKTAIVE ALARMA]?",alarm_query,True
+"Ali je nastavljeno krogel ali časnik za dan ali ure? 
+
+Ali imate postavljeno krogel aličasnik za ta dan ali to ure? Morda bi bilo koristno, da mi ga poveš. 
+
+Kdo znova zapostavi ta dan in tiste ure? Imevo še kakršnega dogodka v tem času. 
+
+Ima kdo nastavil črkalo ili uričnik za ta dan in te ure? To bi nam pomagalo reševati nekaj problema. 
+
+Želim vedeti, če ima kdo zastavjeno krogel ali časnik za ta dan ali to ure. Lahko bi ti pomoglo pri določilu neprijetnih situacij. 
+
+Jaz pa nisem pozabljal o tem dnevu in teh urah, ampak ne morem videti, če kdo ni zapisal napomnilke.",alarm_query,True
+Ali je nastavljeno začetno gredo za dan čezvecer?,alarm_query,True
+"Prosimo, potrdite, da ste videli sporočilo: ""Nastavljeno je alarm za [dan] pri [čas].""",alarm_query,True
+Ali je nastavljeno krogel za dan ali čas?,alarm_query,True
+Nastavitve krogle so možne samo za pripravo rezerviranega prostora; za drugo dejavnosti ni potrebna baza.,alarm_query,False
+"Da bi preverili, če ima krogel nastavitve za določen dan aličas.",alarm_query,True
+"Je zvočnik nastavljen za [datum] v [čas]? Če ne, lahko poskrbite za njegovo postavljanje.",alarm_query,True
+"Preverite, če ima kdo nastavljeno krogel za dan ali čas? Lahko mi pomagate s tem?",alarm_query,True
+Ali ima kdo nastavljeno alarmo za dan [datum]?,alarm_query,True
+"Da, obstaja alarm za [dan] pri [čas].
+Nastavljeno je na [ime dogodka]. Obveščenost smo tudi vašim telefonom/poslovnikom/...",alarm_query,True
+Zaželi se pobriši o času. Ali je nastavljeno zvočnik za dan ko si želim pozabiti?,alarm_query,True
+"Če ni nobenega zaporedja ali dogodka na določen datum, lahko odgovorite: ""Ni"". V primeru, da je kaj nastavljen, pa odgovorite: ""Da"" in navedite čas.",alarm_query,True
+"Prosimo, če bi lahko preverili, ali smo nastavlili alarm za nedeljo ob 10:15?",alarm_query,True
+"Ali je nastavit za dan ali čas? 
+Ali imate nastavljeno neko obvestilo za točno datum ali ura?",alarm_query,True
+Ali imate zvočnika nastavlenega za [datum] ob [chas]? Potrebujemo da preverimo njegovo delovanje pred glasbenimi dogodki.,alarm_query,True
+"Preveri ali ima nekaj nastavljenega za [dan] / [čas]. Lahko bi mi rekli če da. 
+Preberi si seznam vaših nastavitv in preveri če ni noben nastavljenež gor izmeril datuma [dan] pri [čas].",alarm_query,True
+"Ker sem zapomnil postaviti alarm za soboto, prosim, če ga lahko dostopate in mi pomozite, da ga razveljavimo.",alarm_query,True
+Je lahko pokazal kdo je nastavil zvonilo na ta dan?,alarm_query,True
+Ali je nastavljeno zvočilo za dan danes?,alarm_query,True
+Ali je nastavljeno krogel za dan ______________ ali ura ____________?,alarm_query,True
+Ali je nastavljeno zvočnik za dan ali čas?,alarm_query,True
+Je morda postavljen neki Alarm za [dan] ob [ura]? Kadar bi moral biti on spusten?,alarm_query,True
+"Ali je nastavljeno alarm za dan ________________?
+
+Ali ima alarm nastavljen na datum _______________________?",alarm_query,True
+"Prosim vas, odgovorite me, ali je zvočnik nastavljen za [dan] ob [ura]. Želim znati, če je potrebnih korektivnih ukrepov.",alarm_query,True
+Je mogoče povezati s katerimkrat je nastavljeno zvochlik za dan [dan]?,alarm_query,True
+"Preverim če obstaja kateri čas/zacetek postavitev zvočka za [dan]. Če da, lahko ga preberem in ga onemogoči.",alarm_query,True
+"Želim videti, če imaš nastavljeno kakšen Alarm za določeni datum ali ur.",alarm_query,True
+"Jaz mislim, da je zvočilo nastavljeno za dan [date] v času [time]. Povej mi, če sem prav.",alarm_query,True
+Lahko si zadal uporabljeni telefonski šifrant za ustanovitvijo novih napetij za dan ali čas?,alarm_query,True
+"Kako lahko preverjam, če je zvochnik nastavljen za današnji dan? Ali bi moral biti nastavlen nekega drugega dneva?",alarm_query,True
+"Ker si zares pozabili, če je kakšen alarm nastavljen za dan [dan]. Lahko ga preverjite na vašem mobilnem telefonu.",alarm_query,True
+"Pomni še enega dneva, ko sem zastavil zvochnik na [čas]? Ali ga še vedno imaš nastavjeno?",alarm_query,True
+"Nastavimo nov alarm za [dan] ob [ura], ker gre za pomembnostni dogodek v mojem življenju. Prosim vas, ali ste še enkrat potrebovali takšen alarm?",alarm_query,False
+"Če ni nobenega nastavitve za določen dan ali čas, lahko postavite novo.",alarm_query,False
+"Prosimo vas, da potrdite ali ni nobenega zvonila nastavljeno za točni datum in ura.",alarm_query,True
+Da li imate nastavljene alarm za X-X-20XX? Potrebujem informacijo.,alarm_query,False
+Če je zastavljeno kaksnež Alert za določen datum ali ura?,alarm_query,True
+"Prosim vas, če imate nekaj napovedano za [čas]. Je bilo zastavljeno zvočilo za to časo?",alarm_query,True
+Kdo namerno nastavlja zvonilo za dan češeren?,alarm_query,True
+"Je lahko znaš, če je nastavljena alarm za datum XXXX-XX-XXXX?",alarm_query,True
+Kdo se ji pripomoremo za čas YYY:HH:MM? Imamo nastavljeno alarm.,alarm_query,True
+Da si prevzgibil alarm za neki datum ali uro? Poznamo ga. Pomozimo vam.,alarm_query,True
+"Kateri je najboljši način, kako bi razvil sistem za preverjanje napete za določen dan ali čas?",alarm_query,False
+Imam pomembno dogoditev za dan [dan] v [čas]. Ali ste nastavili zvochnik za to časo?,alarm_query,True
+"Prosimo, preveri, če je postavljena krogla za [dan] ob [čas].",alarm_query,True
+"Ali ima zvočka postavljeno na [dan] ob [ura], da bi lahko razveli če ni bilo napak pri postavitvi?",alarm_query,True
+Krogelo bi moral biti nastavlen tudi začetek delovnega dneva.,alarm_query,True
+Da li postavljen alarm za to denar?,alarm_query,True
+"Če nimamo nobenega dogodka v svoji zapisnici, lahko preverimo, če ni nastavljeno nobene napovedi. Klikni na gumb ""Preveri"" za vpogajanje po naključnih dogodki.",alarm_query,True
+Ali bom danes alično zvonilo?,alarm_query,True
+"Želim vedeti, ali ste nastavljeni alarm za četrtek ob 8:00.",alarm_query,True
+"Je dovoljeno videti, ce se neki zaporedja ali dogodki obstajajo za dan [dan].",alarm_query,True
+Ali ste postavili Alarm za določen dan ali urinik? Kako lahko pomagamo?,alarm_query,True
+"Če ni nastavljeno nobenega kroga za to dnevo, lahko začnem z novim delom brez obremenjenosti.",alarm_query,False
+Ali je nastavljeno krogel za dan ali ura?,alarm_query,True
+Ali si jih pripravil za dan čezvečer?,alarm_query,True
+"Krogel bom pregledal in videli, ce je nastavljeno krogel za ta dan. Hvala!",alarm_query,True
+"Jaz poznam, da si nastavil Alarm na ta datum ali urah.",alarm_query,True
+Ni ustanovljenega kroga za tisto datum; lahko se še bolj koncentriram na svoje nalogi.,alarm_query,False
+Ali si ti še ustvaril alarm za ponedeljek ob 7:30?,alarm_query,True
+Zavem ali ne zavem ali imam zastavljeno začetno gredo za četrtek petkom ob sedem uri?,alarm_query,True
+"Kako izvedem ali je zvočnik nastavljen za [dan] ob [ura]. Lahko mi pomozno pove, če obstaja kakšna napaka.",alarm_query,True
+Ali je nastavljeno kakršnokolično napetje za dan ali čas?,alarm_query,True
+Ali je nastavljeno neki alert za dan ali čas?,alarm_query,True
+"Povejte mi, kdaj se bo zavrnil alarmska naloga. Je bila ustanovljena za [dan] pri [čas].",alarm_query,True
+"Če je postavljeno kodo, razbijemo hojo za vas!",alarm_query,False
+Ali ti imate nastavljeno zvonilo za dan ali čas?,alarm_query,True
+"Kako lahko preverim, če ima karkoli zastavljeno zvonilo za določen dan?",alarm_query,True
+"Ne poznam dostopa do vašega sistema, zato ne morem preveriti ali ima kakršen koli nastavljen. Prosimo, poskusite povezati s sistemom drugič.
+Prosili bi se še enkrat za pomoč.",alarm_query,False
+"Ali je nastavljeno kakršnokolično zvočnik za to dan/čas?
+
+Koliko časa ostaja do nastopa časovnika za ta dan?
+
+Nastavitev časovnika ni vidna. Kateri je datum/algoritmov, da bi ga pobrisali?!
+
+Želim preveriti, če je nastavljeno kakega drugače. Morda se lahko pomaknilo.
+
+Imam pomanjkanje spomina o tem, kdaj sem poslednjice pogasil zvochnik. Lahko mi kdo pomaga? 
+
+Je mogoče, da so bili dodatki k zvočilu odstranjeni?!",alarm_query,True
+Naš sistem pomembno vzpostavil oželeno ustaljeno signalizacijo za [dan]. Lahko bi jo izbrisali z upravljanjem alarmov.,alarm_query,True
+"Preberite si novo sporočilo: ""Ali je postavljena napredaja za [dan] pri [čas]?"" Odgovorite z 'da' (ne) ali določi časa/zasedbe.",alarm_query,True
+Ali ti imate nastavljeno zvočnik za dan ali čas?,alarm_query,True
+"Ne poznam vašega zvočka. Prosimo, da nam dam več informacij o njem, da lahko pomagamo.",alarm_query,False
+Povej mi kdor si nastaval zvonilo za ponedeljk.,alarm_query,True
+"Imamo vašo zastavbo, vendar jo ni mogoče preveriti. Sproščeno bi vas prosim, da ponovno nastavite vaš alarmni sistem ter poskusite znova.
+Snači nam bo mogel preveriti vaš Alarmni sistem.",alarm_query,True
+"Če ni nobenega zvonila nastavljenega za točno datum in ura, bi se mi ščitilo pred neopaznimi storitvami.",alarm_query,True
+"Ali je nastavljeno krogel za dan ali ure? 
+
+Ali je postavljeno alarm za tistega dneve ali ure? Da bi lahko vidimo če ima smernic izbrisano datum. Torek si čisto pomagalec!",alarm_query,True
+Če ni nobenega kroga nastavljenega za to dan. Lahko ga lahko zastavite sama.,alarm_query,True
+Je li postavljena napomena za danas?,alarm_query,True
+"Preveri, če se krogela ne odpre z dneva [dan] v času [čas].",alarm_query,True

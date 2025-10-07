@@ -1,0 +1,101 @@
+text,label,passed_revision
+Helo! Rwy'n ceisio trefnu ras efo fy nhîm rhedeg. Sut maen nhw'n disgwyl bod y tywydd nos Sul nesaf?,weather_query,True
+A ffordd amser ar ôl hanner nos? Mae angen gwybod er mwyn planu dyddiad bach yn yr awyr agored.,weather_query,True
+Mae hi’n edrych yn niwlog iawn drwy’r ffenestri. O ble mae’r awyrglaw yn dod?,weather_query,True
+Helo! Pa mor oerg/poeth ydyw efo’r gloyw erbyn hynny? Dw i'n gobeithio bod yr haul yn llachar!,weather_query,True
+Wyf yn meddwl mynd i gerdded – sut mae'n teimlo allan? Mae angen i mi wybod os fydda hi'n glawio.,weather_query,True
+Mae'n edrych fel storm ar y ffenestri! Oes ganddo hawl? Sut yw'r gwynt?,weather_query,True
+Helo! A gaf i ofyn beth yw'r tymheredd yma ar hyn o bryd? Mae gen i ddwarn gwisgo felly.,weather_query,True
+"Mae planedig i gerdded 'nghyda'r ci, a hoffwn wybod os yw'n sicr cais - neu ddyle i adnewyddu?",weather_query,True
+Dw i'n meddwl am berneu erbyn noson.  A wyt ti'n credu y caiff ei pharhau drwy’r nos ac esgeirion canmoladwy?,weather_query,True
+Helo! A gaf fi gael gwybod beth yw’r forecast ar gyfer y penwythnos? Rwanwn i fynd i gerdded yn Eryri os bydd haul.,weather_query,True
+"Beth yw teimlad chi am yr odyn eira posib y nos? Dwi'n croeso iawn iddo, ond hoffais glywed dy barn hefyd.",weather_query,True
+"Os ydych chi’n gallu gwirio’r tywydd imi, dw i’n falch iawn. Rhaid i mi adrodd poblogaeth o ddarnau ceramic allan yr wyntos ac ni wnawn nhw os bydd llawer o lawnder.",weather_query,True
+Wyf i’n meddwl mynd allan yma o fewyn. A gaf i gael syniad pa mor oer/poeth fydd hi?,weather_query,True
+Wyf yn meddwl mynd i gerdded. A fydda hi'n sych efo chwaraeon allan? Beth am y dyddiau nesaf hefyd?,weather_query,True
+Dw i’n poeni am fy ngardd! Pa mor braf/drwg ydi’r tywydd ar gyfer planhigion bach? Goiaich anghofio rhoi adroddiad cyflym wrthyf os gallwch.,weather_query,True
+Oes radar wedi dangos unrhyw ddryniad mawr sy’n dod tuag at Aberystwyth? Rhaid imi geisio lle prydferthol os oes rhywbeth yn digwydd.,weather_query,True
+Helo! Os gallaist ti ddweud imi faint o raddau Celsius sydd yna erbyn hyn? Mae angen i mi wneud penderfynu sut i wisgo.,weather_query,True
+Sut mae’r gwynt? Ydw ef cryf newyddion? Dwi eisiau crogi dillad.,weather_query,True
+Mae gen i ddim gallu penderfynu pa ddillad i wisgo – sut 'mae'r gwynt? Mae angen imi feddwi coat po fo?,weather_query,True
+Mae gennyf gyfarfod ar ôl hanner awr. Dwi eisiau gwybod os dŷm angen imio. Sut yw'r tywydd lle rydw i'n byw?,weather_query,True
+Os go iawn bod wedi llosgi pobwaith pan fyddai rhywbeth heb fod yn disgwyliedig. Beth yw temperatura yma nawr? Mae eisuaf mor boch.,weather_query,True
+"Sori am dorri diogelu, ond sut mae'r wynt hefo ni? Mae gennyf ofal am long hwylio bach ac rydw i eisiau sicrhau ei fod yn ddiogel.",weather_query,True
+Mae gen i dderbyn gwahoddiad i chwarae pel-droed nos Sul. Beth yw’r ragolygon ar gyfer y dyddiau nesaf?,weather_query,True
+Oes gwynt yn chwarae? Dw i eisiau crogi dillad allan ond dw i’n ofni byddent yn llawn mwd.,weather_query,True
+Wyf i’n gobeithio nad yw’n oer iawn yma – beth sy’n digwydd gyda’r gwynt?,weather_query,True
+Faint gradd Celsius ydy hi nawr? Dw i eisiau wisgo rhywbeth priodol er mwyn mynd allan.,weather_query,True
+Rydw i'n poeni amdano bod yn beryglus i gyrru. Pa mor ddifrifol mae'r storm sydd ar fai? A oes llawer o rhew ac eira hefyd?,weather_query,True
+Mae gen i ddim gwbw gyda fi - faint o rywiant sydd ar hyn o bryd? A yw’n rhaid imi gymryd cysgod?,weather_query,True
+Beth sy'n digwydd gyda'r haul? Roedden ni'n cael llawer o haul fis gorffennaf ond bellach dw i'n meddwl bod hi'n mynd i lawndrychu. O ble mae’r mater hwn?,weather_query,True
+Wydda i ddim sut ydy'r tywydd ar ôl hanner awr. A gaf fi gael wybod os bydd yn haulgar neu lawer o niwl?,weather_query,True
+Oes gennych ddarpariad ar y gwind yn bresennol? A fydd hi'n oer noswaith?,weather_query,True
+Mae gen i dderbyn dod o hyd â siop agoriad newydd - a fydda hi’n rhaid cymryd cysgod neu ddŵr gyda fi?,weather_query,True
+Helo! Ydy’r tywydd yn beryglus iawn? Rwy’n poeni am yr hen fam-gu.,weather_query,True
+Dw i'n planio picnic ymhen nosweithiau – a ellai eich rhoi rhywfaint o gyngor am fod yn sicr na chaiff ei godi gan unrhyw lawenyddion defaid?,weather_query,True
+Oes gennych ddiweddariad ar y tywydd amserol yn Llanelli? Rwyf eisiau gwybod os fydda hi'n oer iawn yna.,weather_query,True
+Oes ganddo chi unrhyw ragolygon am yr wythnos diweddaraf? Rwy'n gobeithio na fydd llawer o eira!,weather_query,True
+Yw'r haul allan? Rwyf eisiau crogi dillad i sychu.,weather_query,True
+Helo! Sut mae penderfyniad yr hufennydd am bob dydd? Dwi angen gwybodaeth er mwyn trefnu picnic.,weather_query,True
+Mae planau ar gyfer picnic 'nghyfrydach. Beth yw'r amserlen hir-terafydd? Oes gobaith o haul?,weather_query,True
+Dw i’n meddwl mynd i gerdded deg munud. O bryd y cafi fy nghuddio os deua’r glawi?,weather_query,True
+Mae fy nhad eisiau mynd golffio - alla chi ddweud pa mor sicr yw eglwysau haul fore ymlaen?,weather_query,True
+"Wyneb haul yma, ond sut mae’r tywydd mewn Aberystwyth? Rydw i’n medru siŵr os ydof fi'n dod?",weather_query,True
+Fyddai'n werth mynd i'r traeth nhoswaith? Beth sy'n digwydd gyda'r tymheredd? Rydw i wedi cael eich hargraffu gan adroddiad tywydd rhagorol bob tro.,weather_query,True
+Sut mae'r tymheredd wedi gostyngu hefo'ch gilydd? Dwi eisiau gwisgo silff er mwyn parhau i fod yn gynnes.,weather_query,True
+"Dw i’n meddwl mynd i’r traeth bore maes - a fydda’n poeth neu’n oeri? Dweud wrthyfi faint o haelochd ganfonir hefyd, er mwyn i gymryd creion!",weather_query,True
+Helo! Rwy'n planio gardd. Oes gobaith o wres yr wythnos hon? Mae angen rhywbeth poeth er mwyn iddo dyfu!,weather_query,True
+"Mae gen i dderbyn gwahoddiad i gerdded mynydd, ond rwy'n hoffi gwerthuso’r tywydd cyn fy nhroi. Beth sydd disgwyliedig?",weather_query,True
+Dw i wedi clywed bod storm mawr ar ei ffordd... sut maent yn rhagamcanu'r materion hynny? A allwch chi roi rhywfaint o wybodaeth amdanynt?,weather_query,True
+Rwy'n poeni am fy nhrip allan hefo'r dog.  A wyt ti'n meddwl bod e'n ddigon olyg i gael ein taith fer?,weather_query,True
+Beth yw’r ragolygon tymor hir? Wyf wedi gweld bod rhai pobl yn sôn am haf swyngyrllyd eleni…,weather_query,True
+Pa mor braf yw’r haul allan? A gafodd eich llawn ei gwella gan yr awyrgryn fel fi?,weather_query,True
+"Os ymgeisir â chodi mynyddoedd wythnos nesaf, faint o lawdrwd ddwella'ch credu y byddem ni’n dod o hyd i’m gorffen?",weather_query,True
+Dw i’n meddwl mynd i rannau uchaf Eryri. Sut ydych chi’n disgwyl iddo fod yna? Mae angen i mi ddarparu beth?,weather_query,True
+Wyf i’n meddwl mynd allan am drolio ymafore. A gaf wybod beth yw’r forecast ar gyfer Penygroes?,weather_query,True
+Dw i’n poeni am gardd mamgu. Sut mae’r tywydd yn effeithio ar ei blodau newydd planhiedig?,weather_query,True
+Diogelu eich hun chi bob amser! Sut mae’r gwynt yn chwarae lle rydych chi? Dweud wrthyfi pa mor oer ydi.,weather_query,True
+Ydych chi wedi weld yr argae sydd drws gyntyr? Mae’n edrych fel dyfodaeth ddofn! Sut mae hynny ble rydych chi?,weather_query,True
+Sut oedd y tywydd chi 'na diweddarwch? Dwi eisiau gwerthu ticedi ar gyfer digwyddiad awyr agored.,weather_query,True
+Mae gen i ddolau bach i weld. Oes ganddo chi unrhyw ragwel am yr ail wythnos gyda chymharu â nhwnd dywydd rygbi Cymru?,weather_query,True
+Wyf wedi clywed dyma fod y tywydd yn newid bob munud! Beth ydych chi’n disgwyl iddo wneud weddi naw?,weather_query,True
+Oes gen ti ddarpariad ar y dywydd am wythnos penodol? Rwy'n planio mynd i gerdded.,weather_query,True
+Oes gennych ddiweddariad ar y tywydd am y penwythnos diwethaf? Rhaid i mi adroddwch sut fydda hi pan geiriau fi i gerdded yr eira.,weather_query,True
+Ond a gaf eich help chwi gyda rhywbeth? Dw i wedi clywed fod storm ar fai… pa fath storm? A oes angen i fi ofalu am unrhyw beth arbennig?,weather_query,True
+Wyf yn meddwl mynd i fyny'r mynyddoedd – faint o lawer ydy'r gwynt ar hyn o bryd?,weather_query,True
+Helo! A gaf i ofyn am y tywydd yn [enw lle]? Dw i'n mynd yno wythnos nesaf.,weather_query,True
+Dw i wrth eich galon bod pob man yn llawn eira! Beth yw’r cyflymder gwynt ac a oes rhybuddion melyn unrhyw le?,weather_query,True
+Beth yw’r tymheredd erbyn hyn? Mae’n poeth iawn yma ac rydw i’n gobeithio nad yw’n ormodig o ran cymryd camau wrth chwarae golff.,weather_query,True
+Mae hi’n edrych yn drwm iawn allan! A fydda glawdy neu eira?,weather_query,True
+Wyf i'n gobeithio bod y dydd yn haulog – sut yw’r weath forecast ar gyfer Gorffennaf?,weather_query,True
+Beth yw temperatura heddiw? Mae rhaid imi wisgo cot o leiaf?,weather_query,True
+A ffeind i chi faint o dymheredd ydy efo chwi nawr? Rwy’n gobeithio nad yw’n rhy oer!,weather_query,True
+Mae'n edrych fel bod hi'n chwerthin o gwmpas... oes gobaith o stopio'r glaw fawr hon amseron?,weather_query,True
+"Sori am chachu, ond oes rhywfaint o ragor o wybodaeth amdani? Rwy’n ceisio trefnu picnic ac dw i eisio sicrhau nad yw'n llawn tân.",weather_query,True
+Wythnos diweddaraf y dyddiau o lawer niwl ac awyrgylch llyfrgarwch. A fydda i'n gwella yn fuan?,weather_query,True
+Dw i'n ceisio trefnu picnic dyma nhw—a yw hi'n deall bod rhywfaint o haul yn disgwyliedig?,weather_query,True
+Wyf yn medru gweld cwmwl duon yma. A gaf i wybod os bydd hi’n glawio wedyn?,weather_query,True
+Helo! Sut maen nhw wedi addo dywydd rhagorol bob tro? Beth ydych chi'n meddwl am iddo ddymuno eto?,weather_query,True
+"Os ti'n meddwl bod y tywydd yn newid, rhaid i mi gymryd atgofiad ohono. Beth wyt ti’n credu? Oes rhai cysgodau allan?",weather_query,True
+Dw i wedi clywed bod storm mawr yn dod. Wyddoch beth sy’n digwydd gyda’r tywydd yng Nghymru hefo nawr?,weather_query,True
+Dw i ddim wedi gallu gwrando ar newyddion yr hwnnw. Pam mae pob un yn sôn am storm fawr? Mae hynny ofnus iawn!,weather_query,True
+Dw i'n teimlo ocheneg. Pam nad wyt ti'n rhoi diweddaraf newyddion nhw sydd ynghylch tywydd Cymru? Os gallwch.,weather_query,True
+Helo! Dydw i ddim yn gallu edrych ar y wefan nhwawn. Alla i chi roi diweddariad cyflym amdani hi?,weather_query,True
+"Rydym ni’n planio picnic ym Mharc Cefni.  A ellir cyfrif ar tywydd sych? Os na, gobeithio y gallwn symud mewnfynydd!",weather_query,True
+Diogelwch bob amser! Pa fath o rybdyroedd sydd ar y fforddion? Rydyn ni eisiau sicrhau ein bod yn gyrru gyda thrall ac nid mewn perigl.,weather_query,True
+Mae gennyf swyddfa allanol ddiddorol nhydyma. Sut ma'r haul? Oes rhaid i mi gymryd adegau eistedd dan awyr agored?,weather_query,True
+"Beth am iddo fod haul yma, ond gallaf weld storm mawr tuag atyn nhw. A gaf fi gael eich barn chi ar y tywydd?",weather_query,True
+"Dw i'n bwriadu mynd i gerdded deg munud. Sut maent yn disgwyl iddo fod drwy gydol y diwedd wythnos honno? Os yw’n flinedig, efallai bydda i’n dod adref cyn hwyrach.",weather_query,True
+Mae gen i gyfarfod allan nhwndai. Beth yw'r amserlen ar gyfer gwyntog neu lawer o wres?,weather_query,True
+Helo! A gaf i gofyn beth yw'r amserlen nhwynt ar gyfer y dyddiau nesaf o ran tywydd? Rydych chi'n gwybod os fydd yn sych neu lawer o wlybion?,weather_query,True
+Rydym wedi archebu picnic dydd Sadwrn. Sut fydda’r tywydd wednesdi – gobeithio dim llawer o glaf?,weather_query,True
+Mae hi'n edrych drwg iawn y tu allan! Sut maent nhw'n ymchwilio ar yr awyr yng Nghymru hefo'r tech newydd?  Ydych chi wedi clywed unrhyw newyddion?,weather_query,True
+Helo! Sut mae'r gwynt hefochi? Rwyf eisiau mynd allan i gerdded ond does dim mwynhewyr felly dw i angen gwbod.,weather_query,True
+Beth yw'r tymheredd bellach? Dw i wedi clywed bod ond yn oeryd ac nid dw i mor hoffus o rywebyd fel hynna.,weather_query,True
+"Wyf yn meddwl mynd i gerdded. A gaf i gael gwybod beth yw’r forecast ar gyfer y dyddiau nesaf, os gwelwch yn dda? Mae angen imi wybod p'un ai dw i angen cot felly.",weather_query,True
+Ond sut ddylwn i wisgo os dw i’n mynd i Aberystwyth nhwawn? Mae’n anodd dewis heb wybod am yr awyr!,weather_query,True
+"Os gofynnwch chwi di, sut ydy'r weatherman yn rhagamcanu am y penwythnos? Rhaid imi gynllunio rhyw fath o deithiau allanol.",weather_query,True
+Beth sy'n digwydd gyda'r tywydd nhwthau? Mae'n edrych rhygylygodd drwy'r ffenest!,weather_query,True
+Mae'n edrych yn niwl iawn allan. A gaf i gofyn beth yw'r tymheredd erbyn hyn? Mae angen gwrws imi wybod cyn i mi fentro chwithau.,weather_query,True
+"Mae’n rhaid imi geisio mynd i gerdded drwy fforest, ond dw i anghywir amdani fod yn llawer o lawdrwch. Sut ydych chi'n meddwl bod y tywydd ar gyfer hynny?",weather_query,True
+Helo! Pam mae hi mor drech?! Dw i wedi cael fy ngwarthio! Beth oedd yr uchelswm hefochi heddiw?,weather_query,True

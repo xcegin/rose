@@ -1,0 +1,103 @@
+text,label,passed_revision
+Beth yw'r amcangyfrif am law ar gyfer y mis nesa?,weather_query,True
+beth fydd y tywydd ar benwynt ar ddydd Sadwrn nesaf?,weather_query,True
+beth fydd y tywydd yn y penwythnos?,weather_query,True
+beth fydd y tywydd yn llandudno yn yr wythnos i ddod?,weather_query,True
+pa mor bwdcar yw'r tywydd ddoe?,weather_query,True
+sut mae'r tywydd heddiw?,weather_query,True
+a ydy hi'n byrhael neu yn sych yn ddiwrnod yfory?,weather_query,True
+beth yw'r amledd am glaw yn Aberystwyth?,weather_query,True
+a allai bod stormynnau yn digwydd yng Nghasnewydd?,weather_query,True
+a allais wybod pa mor fwyaf yw'r tempreddura yn Aberystwyth ddoe?,weather_query,True
+a allwch chi ddyddio dyddiad ar gyfer gloddyn o law?,weather_query,True
+ydy hi'n glir yn Sir Gaerfyrddin nos Sadwrn?,weather_query,True
+Sut y bydda'r tywydd yn Aberystwyth ar forwen?,weather_query,True
+pa mor oer yw'n disglair heddiw?,weather_query,True
+beth yw'r rhagolygon tywydd ar gyfer y diwrnod?,weather_query,True
+ffa yw'r tymheredd uchaf yn nhrysor heddiw?,weather_query,True
+A ydych chi'n gallu rhoi mynediad i'r rhanbarthau lle bydd glaw yn hirach na phum awr?,weather_query,True
+"os cafodd y gwynt ei wella, Sut bynnag, bydda yn bosib clywed sŵn y don ar y glannau",weather_query,False
+ydy'n mwyaf tebyg bod storm yn dod yn fuan?,weather_query,True
+beth yw'r ragolygon tywydd ar gyfer dydd Sadwrn?,weather_query,True
+ydy hi'n toedi heddiw neu'n oer?,weather_query,True
+rhagolygon y tywydd dros y penwythnos,weather_query,True
+beth ydy'r rhagolygon am dymher ar ôl dydd Sul?,weather_query,True
+a yw'n bosibl bod storm yn dod?,weather_query,True
+pa mor oer yw'n disglair yn Aberystwyth?,weather_query,True
+a ydy'n bosibl bod eira heddiw yn y Rhyl?,weather_query,True
+a fodd bynnag y bydd y tywydd yn Casnewydd dros y penwythnos?,weather_query,True
+a allwn ofyn am ragolygon y dydd llawer yn flaenorol?,weather_query,True
+"os ydy hi'n towi heddiw, a allaf fynnu ar hyd y gloddio?",weather_query,True
+"Beth bynnag yw'r amser heddiw, hoffwn i wybod os yw'n sych neu'n llawn glaw.",weather_query,True
+pa mor fflamio yw'r awyr yn Llandudno?,weather_query,True
+sut y bydd y tywydd yn Abertawe dros y penwynt?,weather_query,True
+fain bydd y dydd orau i gerdded drwsio yng Nghymru?,weather_query,True
+"os gwelir awyr glir dydd Sul, a allwn ni ffeilio coed?",weather_query,True
+pa mor oer ydyw yn Llandudno ar ôl pryd hwnnw?,weather_query,True
+pa mor boeth yw'n disglair heddiw?,weather_query,True
+beth fydd y Tywydd yn Abertawe yn yr Wythnos i Ddod,weather_query,True
+sut yw'r rhagolygon tywydd ar gyfer diwrnod sul?,weather_query,True
+rhagolygon y tywydd dros y penwyllt,weather_query,True
+dweud wrthaf os yw'n cymylu heddiw,weather_query,True
+a yw'n bosib bod storm yn dod?',weather_query,True
+beth yw'r amcangyfrifau tywydd ar gyfer dydd Sadwrn?,weather_query,True
+beth yw'r tywydd ar y sul yn sir gaerfyrddin?,weather_query,True
+a allai bod glïw yn codi yn ystod y dydd?,weather_query,True
+ragolygon y tywydd dros y penwyllt,weather_query,True
+Sut allwy di dysgu am y tywydd yn Abertawe?,weather_query,True
+Ydy'r tywydd yn fuan yn newid? Dwi eisio iddo weithio.,weather_query,True
+sôn am dymheriadau hirach na'r cyfnod arferol,weather_query,True
+faint o law sy'n disglair ar gyfer Pen-y-bont ar Ogwr?,weather_query,True
+beth yw'r rhagolygon am dywydd Môn?,weather_query,True
+beth yw'r rhagolygon tywydd dros y penwyllt?,weather_query,True
+sioe 'r tywydd yn Llandudno dros y penwythnos?,weather_query,True
+sut mae'r hinsawdd heddiw?,weather_query,True
+pa mor oer y byd ydyw yng Nghasnewydd nos Sul?,weather_query,True
+ydy'n cymryd glôb heddiw?,weather_query,True
+beth fydd y tywydd yn cardiff yfory?,weather_query,True
+ydy o'n rhywle taws ar noson yfory?,weather_query,True
+a yw'n bosibl bod storm yn digwydd ddoe noson?,weather_query,True
+beth ydy'r tywydd yn Llandysul yn y mis nol,weather_query,True
+a allais ddysgu pam bod y tywydd mor fflamio heddiw?,weather_query,True
+beth bynnag yw'r amcangyfrifau tywydd ar gyfer diwrnod yfory?,weather_query,True
+sut mae'r Hinsawdd heddiw?,weather_query,True
+a yw'n bosibl bod nifer o law yn dysgu yfory?,weather_query,False
+pwynt bach beth yw'r cyflwr tywydd presennol?,weather_query,True
+Beth sy'n cael ei fathu ar gyfer penwynt y dydd yn Aberystwyth?,weather_query,True
+a allai bod gwynt cryf heddiw?,weather_query,True
+a allwch chi dweud wybodaeth am lethr y tywydd ar gyfer diwedd y mis hyn?,weather_query,True
+olly oes angen i chi gyrru gyda phengarau trwm heddiw?,weather_query,True
+a allwch chi dweud pa mor boeth y bydda'i yn Ne Cymru?,weather_query,True
+beth fydd y tywydd yn Aberystwyth nos Fawrth y bore 'ma?,weather_query,True
+beth fydd y tywydd yn llandysul ar gyfer y pumed dydd o fis medi,weather_query,True
+a yw'n rhy sych i fynnu llawn dŵr heddiw?,weather_query,True
+sut y bydd y dywwyd ar ddydd Sul y mis nesa?,weather_query,True
+ydy hi'n tosti heddiw yn Aberystwyth?,weather_query,True
+ydi hi'n rhy boeth i wisgo fy siwmper wlân heddiw?,weather_query,True
+"ydy'n bosibl bod storm yn dod yn fuan, sy'n wir?",weather_query,True
+"os yw'n clywed gwynt cryf, a allaf ddringo mynydd?",weather_query,True
+A yw'n bosibl y bydd glaw crynhoedlog yfory?,weather_query,True
+a allai bod nifl yn ystod y noson?,weather_query,True
+sut byd y Tywydd yn Casnewydd ar gyfer y nawfed o Chwefror 2017,weather_query,True
+a yw'n rhaid i ni baratoi ar gyfer storm sy'n dod?,weather_query,True
+sut bynna'r tywydd yn llandudno ar ddydd Sadwrn?,weather_query,True
+ydy'n rhaid i fi wisgo coedyn pan ofn yw yn Pen-y-bont ar Ogwr?,weather_query,True
+a oes angen i mi wisgo cot ewin heddiw?,weather_query,True
+beth bynna'ch farn am y tywydd ar ddydd Iau?,weather_query,True
+a allais ddim gwybod beth yw'r hiraeth ar gyfer dydd Iau?,weather_query,True
+a yw'n bosib bod storm yn dod yn fuan?,weather_query,True
+pa mor oer y bydd y noson hon?,weather_query,True
+ydy hi'n codi neu yn disglair heddiw yng Nghymru?,weather_query,True
+"Beth yw'r thermometer wedi ei ddangos heddiw?
+
+(Note: Each line is a separate Welsh text with the intent ""weather_query"".)",weather_query,True
+Beth yw'r amcangyfrif am law yn y dyddiol?,weather_query,True
+rhagolygon y Tywydd,weather_query,True
+ydy hi'n toedliw yn llandudno yn ystod y penwynt diwrnod?,weather_query,True
+a yw'r tywydd yn berffaith? sut y byd y tywydd yn Aberystwyth?,weather_query,True
+sut bynnaf i adalwyo'r tywydd yn Caerdydd?,weather_query,True
+a all ai bod yn llafn yn Rhyl nos Sadwrn?,weather_query,True
+olly oes angen i fi wisgo esgidiau tram heddiw?,weather_query,True
+a allai bod nifl yn dyddio mawrth? bydd y tywydd yn boeth iawn.,weather_query,True
+beth yw'r hiraeth dros awr gyntaf y dydd?,weather_query,True
+sut y byd y tywydd yn Llangollen y tro cyntaf o Fedi?,weather_query,True

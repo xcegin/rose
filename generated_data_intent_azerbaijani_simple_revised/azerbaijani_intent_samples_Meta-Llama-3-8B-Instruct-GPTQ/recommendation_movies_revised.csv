@@ -1,0 +1,121 @@
+text,label,passed_revision
+"Daim hüngürüm ki, yeni filmlərimiz axşam tamaşaya verilir. İsterlərinsə cinemağa qayıdır!",recommendation_movies,True
+Heyvanlar filmindəki balaca oğlanla tanış oldum. Sizinki ne filme bəri bu yolda girmisiniz?,recommendation_movies,True
+"Yenilərin filmi görürsəniz, deməlisən?! Bizə yeni filmləri göstərməyi bəzəndirmişdir!",recommendation_movies,True
+"Sizin film sevimli janlıqlarınız kim? Mənim də film sevimli janlılarım var. Beləcə, bir filminizə çağıram?",recommendation_movies,False
+Film seansına girməyi sevdiyimiz kinoxanada yeni filmdir. Sizə də milli kinoteatrda yeni filmdən danışmaq istəriyiz.,recommendation_movies,True
+"Sizə filmini tapşırırsınız? Mənim hal-hazırda ""The Shawshank Redemption""unu seyr etdim, sizin üçün daha yaxşı bir seçim olaraq ""The Godfather""u oxumaya bilirsiniz.",recommendation_movies,True
+"Vəziyyet bu yana: sizə filmi tapsiriləcək, biz isə onu seyr edəcəyixmişdik!",recommendation_movies,False
+"Filmlərinizi sevdiyi varsa, mənə bildirin. Bizim arasında yeni baxacaq.",recommendation_movies,True
+"Filmlərinizdə çox sevilir və mənim də sevilməli olacaqsa, Süjetinizi bildirmək istərdim.",recommendation_movies,True
+Mənim sevimli filmlərinizin arasında yeni bir film tapmaq istersiniz. Mənə dəqiqləşdirin!,recommendation_movies,True
+Film recomendasiya dair soruşdum. Sizin size necə filmlər tövəlidirsiz?!,recommendation_movies,True
+"Məncə, bəsə-bəsə. Filmin adını verməli olarsınız. Biz onsuz da filmizi göstəribik!",recommendation_movies,False
+Filmlərimi istəyirsiniz? Mənə də film sondağı verin!,recommendation_movies,True
+"Filminiz kim isədir? Mənim sevimli janrı dramadır, lakin sizdən başqa janrlardan da bəhs edirlərmi?",recommendation_movies,True
+"Sizin seçimləriniz haqında fikirim var. Filmləri bilirsinizsə, mənim üçün yeni filmlər təklif edin.",recommendation_movies,True
+Film seçməliyik vaxtımız yoxdur. Sizin size film tövhümesi ola bilər?,recommendation_movies,True
+Filminizi tapın və biz onu sizə tövələm. Bizim istifadə etdiyimiz reytinq sistemi sizin üçün ən yaxşı seçimi təklifi edir.,recommendation_movies,True
+"Əgəri filmdən savuq olunmusunuzsa, sizinlərimi sübut etmirik. Yeni filmlərlə tanış olunmasaqda, bizi düşünüm!",recommendation_movies,True
+Filmlər haqqında mənim fikirlərimizi paylaşım edirik? Sizdən yeni çox sevdiyum film nədirsiniz?,recommendation_movies,True
+Sizinə filmlər üçün məsləhət istəyirsiniz? Mən də bu gün Axşamlar və Reykjavik filmindən bəhs edirdim. Sizi maraqlandıran filmin adını deyin!,recommendation_movies,True
+Yaxşı kinolara rast gəlmisinizmi? Məncəlinizi bildirin!,recommendation_movies,True
+"Çünki bizə cinema və internetdə yeni filmlər axın edir, sizin üçün 2-3 filmin adını verməkdəsiniz.",recommendation_movies,True
+Həyatım boyu şeherin əks-sədağalını və yastrı filmlərini görmüşdüm. Filmləriniz kimidir?,recommendation_movies,True
+Filmdəki çox sevdiyim səhnələrinin olduğu sinematografik film müstəşkimizin adını bilsinizmi?,recommendation_movies,True
+Film təkrar izləmək istəyirəm. Qəbul etmirəm vaxtını təkrar idərz. Sizin qəbiliyyətinizdə olan filmdən bəhs olunmuşdur.,recommendation_movies,True
+"Əsas diil dilimizcə olmayanda? Həvəli bir filmin adı verin, deməkdirim?",recommendation_movies,False
+Bu ay nə filminizi görübüz? Bir-neçə gündür sizin haqqında danışmaq istirsəm.,recommendation_movies,True
+Filmləriniz haqqında fikirlərimizi paylaşımğa çağıram. Nə yeni filmlər görüb?,recommendation_movies,True
+Film haqqında daha fazla bilgi almaq istersinizmi? IMDb'dən də ala bilmək olar!,recommendation_movies,True
+"Qeyd edəcəmsiniz ki, mənim sinema sevinci çoxdur. Sizin fikirlərini soraq: Ne filmyoxumusunuz?",recommendation_movies,True
+Filmin açılışında qalınğu olan kadr kimindir? Ciddi olara bilirsinizmi?,recommendation_movies,False
+Siz yeni çıxan və ya tanıdığı filmi təklif etmirsinizmi? Qeyri-başqa bir şey de ola bilər!,recommendation_movies,True
+Filmin izlədiyi bu axşam. Bir filmimiz tapıldı. Siz kimliksiniz?,recommendation_movies,False
+"Sevgili dostum, baxmayırım kiçik filmləri, milli kino səviyyəsində filmlər də mövzularını almaq istedim.",recommendation_movies,True
+"Əgərlər filmdir, çox vacibdir! Vaxtdan asılı olmayaraq, həmişə filme keçilir. Sizcə hangi filmlərdən istifadə olunur?",recommendation_movies,True
+Sevimli kinoteatrımız var və mütləq bir film nəzərdə tuturuz. Size pulunuzu alaqan film təklifi verim.,recommendation_movies,True
+Yeni işime援ilaşdırılmış bu gün gəldiyim. Film haqqında danışmaq istəyirəm. Niyə sizfilm sevirsiniz?,recommendation_movies,True
+Yeni filmdən danışırıq. Siz necə fikirlərimizdir?,recommendation_movies,True
+"Sizə filmsiz bir gün deymisənmi? Menim film seçimi çox olaraq oxşur, sizə də təklif edəcəm.",recommendation_movies,True
+"Hansı kinolardan imişsiniz, mənimə də fikirim işidir. Böyük qoşquda möhkəm olunmuşum.",recommendation_movies,True
+Film şaxtası olmayanda mənə film nümunəsi verin. Mənim açılıb sınaçım görmək istəyirəm.,recommendation_movies,True
+Bu ay kino seansi keçirləcəkdir. Sizə nə filmi verməliyik?,recommendation_movies,True
+"Film terbiyetini size vermək üçün biziniz saytını sübut edin. Beləliklə, biz sizin üçün ən yaxşı filmləri təklifi edirik.",recommendation_movies,True
+"Yeni filmlər oxşamayan, başqa filmlər oxşamayanlar da olur. İndiki filmləriniz kimidir?",recommendation_movies,True
+Filmlər haqqında fikirlərimizi bölüşərik. Sizə belə filmləri məktubunu verəcəyəm.,recommendation_movies,False
+"Can you recommend some movies that are similar to ""Inception""? I'm really interested in watching something like it...",recommendation_movies,False
+"Сənin favorit kinolarından birini sübut et? 
+Mənə yeni filmlər təklif edəcəyam.",recommendation_movies,True
+Məncəliyetin filmi haqqında nə deyirsiz? Sizin sevimli filmləri nədirsiz?,recommendation_movies,True
+Film təkliflərimizi izah edin. Bizim üçün yaxşı olacaqdır.,recommendation_movies,True
+Sizin üçün film təklifləri istəyirəm. Mənim şövqlü filmlərimiz kimdir?,recommendation_movies,True
+Necə filmi sizin döyüşülür? Və ya xarakterlərinizi nə yol verirlər?!,recommendation_movies,False
+"```
+Note: The above texts are written in Azerbaijani, but please note that Azerbaijani uses Latin script instead of Cyrillic or Arabic scripts like some other languages.",recommendation_movies,False
+"--Mən səbr edirəm, sizə filmin adını deyin.-- 
+
+--Sizin fikirləriniz nədir? Filmi bəsəcik bir şöhrətə çevirmək istərirəm.-- 
+
+--Film haqqında fikirlərimi eşidilsin. Sizə proqramdan keçirdiyim filmlərin adı verilə bilər.-- 
+
+--Bir film alıb vaxtım var. Sizin silsiləsi olacaqdır.-- 
+
+--İndi gecə çökülürük. Bir filmdə otururuk, sizin rekomendasiyalarda sizinlə.--",recommendation_movies,True
+"Filmləri seçimi çox zaman da toxumaqdan azad olunur. Sizinlə razılığa gəlin, mənim filmini verəcəyim!",recommendation_movies,False
+Sizinə filmlər haqqında müraciət edirəm. Bir neçə yeni film üçün tavalları vermək istərirəm.,recommendation_movies,True
+Mənim sevimli filmləriniz kim idi? Mənə də bir neçə film tövsiyəsilər verin!,recommendation_movies,True
+Film haqqında sizinfikirlərinizi bilmek isterim! Qeyriadişil filmlərdən də xahiş edirəm.,recommendation_movies,True
+Filmiz üçün mühüm bir rol daşıyan aktör kimdir? Bəsini bildiyim varsa sizə bildiririm.,recommendation_movies,False
+"Yaxşı gecə,filminiz var mı? Bizim arasında paylaşsak?",recommendation_movies,True
+"Hansı kinolara baxılır, hansına diqr? Sizə məni dəyiirləşdirə bilməyim, amma sizə aid olan kinoları tamamlamağa çalışacam.",recommendation_movies,True
+Yeni sinema kinosunu ziyarətdim. Filmlərinə baxdım. Sizə yeni kino istiqamətləri haqqında danışirəm.,recommendation_movies,True
+Mənim sevimli filmlərinizi bildirən və məni yeni filmlər təklif etməyin səyahəti istəyirəm. Sizdən daha çox film tanıyan adam istedim.,recommendation_movies,True
+"Salam, filmlərinizi nəsildirsiniz? Mən də yenilikli bir film izləmək istəyirəm.",recommendation_movies,True
+Səbr olun ki film müvafiqiniz var? Mənim üçün yeni filmlər izləmək istəyirəm.,recommendation_movies,True
+Sizə filmlər haqqında məsləhət verin? Mənim çox sevilən janrı dramadır.,recommendation_movies,True
+Sizinə xüsusi filmləriniz var misə? Bəsəbiləri tam bəhs edirlər.,recommendation_movies,True
+Filmlər üçün təkliflərinizi verin. Mənim sevimli filmləri çox olur.,recommendation_movies,True
+Синəmiz üçün filmin təklifini etmək istəyirsiniz? Mənim də qırmızı və ya kriminal filmi seyr edə bilərimsiniz?,recommendation_movies,True
+"Bir az daha filmini tanıyım. Sizin təklifiniz varsa, vaxtınızı xahiş ederəm.",recommendation_movies,True
+Filmi tapmağa çalışırıam. Sizdən köymək üçün sizə möhkəmliklərdən biri mişeliniz?,recommendation_movies,True
+Filmi tapmaq üçün çoxlu saat keçirirdim. Sizdən bir nece filmi tövət edirlər?,recommendation_movies,True
+Bu gecə film sinfinizdə iştirak etmirik. Yaxşı vaxt istəririk! Film haqqında məlumatlarımıza yazıq!,recommendation_movies,False
+Film seyrininə sonrakı gecə gəlirlərimizə filmi təklif edin?,recommendation_movies,True
+"Sizinə filmlər üçün təklif etmək istəyirik? Mənim həyatımın bir çox hissəsi sinema zallarında keçdi. Sizin də fəvöritleriniz varsa, bizdən eşitmisiniz.",recommendation_movies,True
+Qeyri-adi filmlərimizi tapmaq istiyəm. Sizinə nadirdə film sondağı verin!,recommendation_movies,True
+"Size dünən axşamın gecəsi görmüşüm filmi xatırlayırım. Beləcə, sizin hamınızı film üçündə bulmaq istəyirəm.",recommendation_movies,True
+"Hansı kino seyrini xahiş edirsiniz? Yumoristik, dramatik, fantastik... seçimi bizə verin!",recommendation_movies,True
+Sizin üçün yeni filmlər tapsırıram. Bütöv bir günümünü verim!,recommendation_movies,True
+Filminiz nəcəsini öyrənmək istirsilsiniz?,recommendation_movies,True
+"Film izləyim vaxtı çox azdır, lakin yeni filmləri izləmək istəyirəm. Sizdə nəcilərdiniz?",recommendation_movies,True
+Сizin sevdiyiniz filmləriniz kimdir? Mənim də filminizi qıalım!,recommendation_movies,False
+"Əgər siz kino filmini sevirsiz, bizdən sizin üçün film təklifi etməyə çalışırız. Nəni filmize dair fikir verirsiniz?",recommendation_movies,True
+Mövki çox müsbət olurdu. Biraz yeni filmlərinizi təqdim edin və biz qurub vərəm!,recommendation_movies,True
+Biz heyratımda yeni bir filmini tapmaqda dayıxırıq. Siz nəsi filmi tanıyırsınız?,recommendation_movies,True
+"Sevimli kino idealarınızı verin, biz onun haqqında daha çox danışıralım.",recommendation_movies,True
+Yeni filmləriniz kimindir? Bizimkini verməyin!,recommendation_movies,False
+"Filmi nə vaxt seyr edirsəniz? Bizim də aktiv sinema klubumuz var. İndi yeni filmimiz var, sizinlə paylaşacam.",recommendation_movies,True
+"Mümkündür ki, filmcəsdir, ona bəzi qeydçalar qoymuş olarsınız?",recommendation_movies,True
+"Bəs dostum, filmlər haqqında danışirik. Sizin sevdiyiniz janrlar və ya mövzular var mı?",recommendation_movies,True
+"Film yourti? Bir-birinize filmi tövsiye edin, biz belə olmayız?!",recommendation_movies,True
+"Filminizi tapınmışsınız, amma yeni bəhs edirsiniz? Bizim saytımızda çoxlu istifadəçi filmini təklif edirlər.",recommendation_movies,False
+"Sizin adınıza filmini təklif edirəm: ""Titanik"" və ya ""Star Wars""?",recommendation_movies,True
+Bizim haqqımızda daha fazla bilirmisiniz? Sizin qrupunuzda olan insanlar filmini seçməlidirlər.,recommendation_movies,False
+Mənim film secdirimlərimi istəyirsiniz? Sizin fikriniz nədir?,recommendation_movies,True
+"Filmlərinizi seyr edən kimi filme bəhs etməyəliyiz. Mənim ümidimdir ki, siz də bizimlə birlikdə filmdən danışacaqsınız!",recommendation_movies,False
+"Beləcə, bir filmini məncə biləsiniz? Mənim isə özümüzdən olan bəzi filmlərin izahını verməkdəyimdir.",recommendation_movies,True
+"Mənim müştəri olan dostumun İngilis dilində izlədiyi bir filmdə var. Filmi sizə təklif etmirəm, amma sizin üçündə daha yaxşı olardır. Sizcə nəçinqi filmini görməli?",recommendation_movies,True
+"Сən film sını dəyər misiniz? Mənimə filmləriniz haqqında danışın!
+
+Меніүмə filmsinin сondaqı olub və cinemaya gedim. Sizin üçün ne filmi təklif edirsiniz?
+
+Filminiz varmi? Mənimə adını deyin! Belə bir filme gormək istədim.
+
+Синекін filmini təklif edin! Mənimə yeni filmləri görməliyəm!
+
+Mənimə yaxşı bir film lazım. Siz kiminsə filmine inanır mısınız? Təklifi edə bilmisiniz?
+
+Sizin filmləriniz qeyd edir? Mənimə bunlardan biri seçməliyəm!",recommendation_movies,True
+"Sevimli filmlərim: ""Inception"", ""The Shawshank Redemption"" və ""The Godfather"". Sizdən də yeni bir filmdə danışın!",recommendation_movies,True
+Sizin üçün daha yaxşı və çox maraqlı filmlər var. Nəninizləri bildim ki?,recommendation_movies,True

@@ -1,0 +1,148 @@
+text,label,passed_revision
+"Wie koche ich perfekt gegrillte Steaks? Braucht man bestimmte Temperaturen oder Zutaten dafür?
+Welches Rezept für Pizza empfehlen Sie am meisten?",cooking_recipe,True
+"Ich möchte wissen, ob es ein Rezept gibt, um eigenes Brot zu backen. Könnten Sie mir dabei helfen?",cooking_recipe,True
+"Wie zubereitet man perfekte Pommes frites?
+Ich habe Kartoffeln und möchte sie als Pommes frite zubereiten. Kann mir jemand helfen?",cooking_recipe,True
+Welches Gewürz passt am bestes zum Fischgericht?,cooking_recipe,False
+"Wie backe ich perfekte Brötchen? Ich brauche ein einfaches Rezept für anfänger!
+Können Sie mir helfen bei der Suche nach einem Rezept für Käsekuchen?",cooking_recipe,True
+"Wie zubereitet man perfekte Pomodoro-Tomaten?
+Ich brauche ein Rezept für einen leckeren Salat mit Tomate, Mozzarella und Basilikum. Kann mir jemand helfen?",cooking_recipe,True
+Wo finde ich Rezepte für glutenfreie Kuchen?,cooking_recipe,True
+"Kann ich Glutenfrei-Kekse selbst backen?
+
+Ich habe Probleme mit Gluten und gezocht nach glutenfreien Keks-Alternativem. Kann jemand mir zeigen, wie ich glutenfreie Keksteig herstelle oder alternativen Backmittel verwenden kann?",cooking_recipe,True
+Wie backt man die perfekte Pizza Crust von unten?,cooking_recipe,True
+Wie kriege ich den perfekten Auflauf? Ich brauche ein Rezept für einen leckeren und saftigen Auflauf mit verschiedenen Zutaten.,cooking_recipe,True
+Kann ich Linseneintopf mit Speck und Kartoffeln machen? Welches Rezept empfehlen Sie mir?,cooking_recipe,True
+"Wo finde ich ein einfaches Rezept für vegane Kuchen?
+Ich möchte einen leckeren veganen Kuchen backen und nicht viel Zeit investieren.",cooking_recipe,True
+"Findet ein einfaches Rezept für Blaubeerkuchen!
+Ich möchte gerne Blaubeer-gebäck backen. Gibt es ein einfaches Rezept dafür?",cooking_recipe,True
+Ich brauche ein Rezept zum Backen eines Kuchen mit Erdbeeren. Kannst du mir helfen?,cooking_recipe,True
+"Wo kann ich ein Rezept für Schokoladen-Muffins finden?
+Ich habe nach einem Rezept für Mof-fins gesucht, aber leider ohne Erfolg. Kannst du mir helfen?",cooking_recipe,True
+"Kann man scharfes Curry mit Hähnchendraht machen?
+Ich liebe currygerichte und möchte gerne selber eines zubereiten. Ist es möglich, scharfes Curry mit Hähnchendraht zu machen?",cooking_recipe,True
+"Wie koche ich ein perfektes Hähnchengericht?
+Ich benötige ein Rezept zum Kochen eines leckeren Hähnchengrills.
+Wie bereitet man den Grill vor und was braucht es dazu?",cooking_recipe,True
+Wie gibt es den besten Reicht auf einem Grill?,cooking_recipe,True
+Ich benötige ein Rezept für ein herzhaftes und scharfes Curry-Gericht mit Hähnchenteilchen. Hatte einer von euch Erfahrungen damit gemacht?,cooking_recipe,True
+"Ich brauche ein Rezept, um ein gutes Bratensalat zuzubereiten. Kannst du mir helfen?",cooking_recipe,True
+Was sind alternatives zum Zucker im Backen?,cooking_recipe,True
+Was benötigt man um einen Tiramisu herzustellen?,cooking_recipe,True
+Gibt es ein einfaches Rezept zum Backen von Croissants am Morgen? Wo finde ich gute Tipps für den richtigen Teig-Temperatur-Grad?,cooking_recipe,True
+"Wie koche ich ein perfektes Hähnchengericht?
+Ich benötige Rezepte und Tipps.",cooking_recipe,True
+"Wie erstelle ich ein leckeres Rezept für ein perfektes Steak?
+Ich brauche Hilfe bei der Zubereitung eines Gerichts. Kann mir jemand einen Tipp geben?",cooking_recipe,True
+"Was ist das ideale Verhältnis von Fett und Gewürzen bei der Zubereitung von Rindfleisch?
+Gibt es einen Trick, um das Fleisch zart zu halten?",cooking_recipe,True
+"Wo kann ich ein Rezept für vegane Lasagne finden?
+Ich bin Vegetarier und möchte gerne auch mal ein veganes Gericht zubereiten. Hat jemand ein gutes Rezept für vegane Lasagne?",cooking_recipe,True
+Wie erstelle ich ein leckeres Rezept für einen perfekten Salat?,cooking_recipe,True
+Wie kann ich ein leckeres und einfaches Gericht zum Abendessen zubereiten? Ich denke an Pasta mit Tomate.,cooking_recipe,True
+Welches Gemüse passt am besten zu meiner Gnocchi-Sauce?,cooking_recipe,False
+Wie kann ich mein eigenes Brot heimlich herstellen?,cooking_recipe,True
+"Kannst du mir bitte helfen, ein traditionelles italienisches Pasta-Rosso-Rezept ausfindig zu machen?",cooking_recipe,True
+"Gibt es ein Rezept, um Kartoffeln mit Kräuterbutter zu braten? Ich suchte nach einem einfachen Rezept, dass schnell zubereitet werden kann.",cooking_recipe,True
+"Wie koche ich perfekt geröstete Avocados?
+Ich bin auf der Suche nach einem einfachen Rezept, um frische Avocados zu rosten. Könnten Sie mir bitte helfen?",cooking_recipe,True
+Ich suche nach einem einfachen Rezept für ein tolles Pizza-Dough-Rezept. Könnt ihr mir bitte helfen?,cooking_recipe,True
+"Was sind die besten Zutaten für mein neu erworbenes Grillzubehör?
+Gibt es einen einfachen Weg, um meine Eier zu pürieren und dann zu servieren?",cooking_recipe,True
+Welches Rezept eignet sich am bestes für ein gesundes Abendessen nach einem langen Tag?,cooking_recipe,True
+Was sind die besten Zutaten für mein neues Rezept? Ich suche nach Anregungen für meine neue Kreation.,cooking_recipe,True
+"Wie mach ich den besten Auflauf aller Zeiten? Welche Zutaten sind unbedingt nötig?
+Findet sich ein Rezept für ein herzhaftes Schokoladen-Tiramisu-Rezept?",cooking_recipe,True
+"Wie zubereitet man das perfekte Eisbein? Gibt es einen Trick, um es extra saftig zu machen?
+Suche ein Rezept für ein pikantes Curry-Gericht.",cooking_recipe,True
+Wie macht man leckeres Sushi-Reis mit Fisch?,cooking_recipe,True
+Wie koche ich einen leckeren Quark- und Käse-Frittata?,cooking_recipe,True
+Wie bereitete ich eine saftige Rindergulasch-Pfanne vor?,cooking_recipe,True
+Wie kann ich ein leckeres Rezept für Käsekuchen finden?,cooking_recipe,True
+"Wie kann ich ein selbstgemachtes Pizzarezept erzeugen, dass es so gut schmeckt wie aus dem Restaurant?",cooking_recipe,True
+"Können Sie mir helfen, ein traditionelles italienisches Pasta-Rezept auszuprobieren? Ich liebe Italiener und möchte ein authentischs Rezept finden.",cooking_recipe,True
+Kannst du mir bitte ein einfaches Rezept für griechisches Joghurt-Rührer geben?,cooking_recipe,True
+Findet sich ein Rezept für veganes Brot oder gibt es dafür nur wenige Varianten? Ich bin sehr interessiert an diesem Thema.,cooking_recipe,False
+Wie koche ich perfekte Schnittlauch-Spatzen?,cooking_recipe,True
+Wie kriege ich den perfekten Kaffee-Flair in meinem Apfelstrudel?,cooking_recipe,True
+"Wo finde ich das Rezept für den berühmt-berüchtigen ""Kaiserschmarrn"" aus Wien?",cooking_recipe,True
+"Gibt es ein Rezept für cremige Kartoffelpüree-Gnocchi? Wenn ja, wo kann ich es finden?",cooking_recipe,True
+Wie koche ich einen leckeren Thunfisch-Salat?,cooking_recipe,True
+"Was sind die wichtigsten Tips für den Grillen von Fleisch?
+
+Ich plane, am Wochenend grillen gehen und wollte gerne erfahren, was wichtigeste Tips gibt, um das Fleisch richtig zuzubereiten. Gibt es bestimmte Temperaturen, bestimmte Marinnaden oder andere Tricks, die ich beachten sollte?",cooking_recipe,True
+Wie koche ich perfekt gebratene Rindchops Schnitzel mit Tomato-Sauce? Brauche ich bestimmte Gewürze oder Aromastoffe?,cooking_recipe,True
+Wie bereitet man einen leckeren Salat? Ich benötige ein Rezept für den perfekten Salat.,cooking_recipe,True
+"Wie backe ich perfekte Biskuits aus dem Ofen?
+Ich habe ein Rezept gefunden, aber es fehlt an Anweisungen zur Backzeit im Ofen. Könnt Ihr mir bitte helfen?",cooking_recipe,True
+"Wie erstelle ich ein gesundes Smoothie-Rezept?
+Ich will mich auf diätetisch sein und möchte gerne einen eigenen Smoothie-Rezepte erfinden. Gibt es bestimmte Regeln oder Tipps?",cooking_recipe,True
+"Wie koche ich einen leckeren Quarkkäsekuchen?
+Ich brauche ein Rezept zum backen eines Kuchens mit Quark und Käse.",cooking_recipe,True
+"Wie erstelle ich ein leckeres Rezept für Käsekuchen?
+Wie zubereitete ich perfekte Pommes frites nach dem italienischen Stil?",cooking_recipe,True
+"Wie kann ich ein leckeres Chicken Tikka Masala zubereiten?
+Ich liebe indische Gerichte und möchte mal selbst eins ausprobieren. Gibt es ein Rezept für Chicken Tikka Masala?",cooking_recipe,True
+Wie herstelle ich leckere Frikadellen mit Zucchini und Käse?,cooking_recipe,True
+Wie zubereitet man authentisch indischen Naan-Brot?,cooking_recipe,True
+Wie bereite ich mich auf ein feines Abendessen vor?,cooking_recipe,True
+Wie erhöhe ich den Geschmack meiner Pommes frites? Sie sollten knusprig und pikant sein!,cooking_recipe,True
+"Welches Gemüse eignet sich am besten als Beilage zu meinem Grill-Braunfleisch-Würfel-Ofengericht?
+Ich möchte mein Gericht abrunden mit einem passenden Gemüsebeilag. Welches Gemüse würde Ihnen empfehlen?",cooking_recipe,True
+"Was sind die richtigen Zutaten für ein gutes Hähnchengericht?
+Sagen Sie mir bitte, was benötigt wird, um ein cremiges Hähnchengemüse zuzubereiten?",cooking_recipe,True
+"Wie koche ich Fisch im Tomatensalat?
+Geben Sie mir bitte ein Rezept, damit ich Fisch im Tomatensalat zubereiten kann.",cooking_recipe,True
+"Wie erstelle ich ein leckeres Rezept für Tomatensuppe?
+Ich habe einige Zutaten und möchte wissen, wie ich sie zusammenführen sollte.
+Wo finde ich das beste Rezept für eine cremige Pasta mit Frühlingsgemüse?",cooking_recipe,True
+"Wie zubereitet man die perfekte Bratwurst zum Festessen?
+
+Wo kann ich ein gutes Rezept für Italienisch-Style Lasagne finden?
+
+Was ist der richtige Weg, um frischen Kaffee aus dem Café zu duplikieren?",cooking_recipe,True
+Wo kann ich ein Rezept für Klassische Wiener Schnitzel-Strudel finden?,cooking_recipe,True
+Wie zubereitete ich perfekte Pommes frites?,cooking_recipe,True
+"Was benötigt man zum Kochen von Hähnchenschnitzeln in einer Pesto-Sauce?
+Ich möchte meine Hähnchenschnitzel richtig marinieren und dann pürieren. Kann mich jemand über die richtigen Zutaten informieren?",cooking_recipe,True
+Was sind die richtigen Zutaten für einen leckeren Vegan-Salat?,cooking_recipe,True
+Rezepte für glutenfreie Pizza-Crunchies gesucht!,cooking_recipe,True
+"Können Sie mir helfen, ein traditionelles deutsches Rezept für Gulasch-Reis zu finden?",cooking_recipe,True
+Können Sie mir bitte ein Rezept für ein herzhaftes Rindfleischgericht geben?,cooking_recipe,True
+Ich will ein gutes Rezept für eine cremige Lasagne-Sauce haben. Wer könnte mir helfen?,cooking_recipe,True
+Wo finde ich das Rezept für den besten Quarkstrudel der Welt?,cooking_recipe,True
+Wie zubereitet man perfekte Pommes frites?,cooking_recipe,True
+Welches Rezept eignet sich am besten für die Zubereitung von Hähnchenschnitzeln im Schnittlaub-Geschmack?,cooking_recipe,True
+"Findet man ein Rezept, um selbst Gemüse-Marmalade herzustellen? Wie viel Zeit benötigt das Rezept insgesamt?",cooking_recipe,True
+"Welches Rezept eignet sich am besten für ein BBQ-Party-Thema? Wir haben viele verschiedene Gerichte auf dem Menü stehen, aber wir suchen noch das perfekte Rezept für unsere Party.",cooking_recipe,True
+Wie backe ich den besten Kuchen der Welt?,cooking_recipe,True
+Was benötigt man um die perfekte Suppe zuzubereiten?,cooking_recipe,True
+"Was sind die besten Zutaten für ein gutes Curryrezept?
+Ich will mein eigenes Curry-Rezept erstellen und daher Informationen über die verschiedenen Zutaten und ihre Mengen.",cooking_recipe,True
+"Welches Öl eignet sich am besten zum Braten von Kartoffeln?
+
+Ich strebe nach dem perfekten Krusten bei meinem gebratenen Kartoffelgericht. Was ist das ideale Ölsortiment, dass ich verwenden sollte, damit mein Gericht optimal aussehen wird?",cooking_recipe,True
+"Wie erstelle ich ein Rezeptbuch?
+
+Ich brauche Hilfe bei der Erstellung eines eigenen Kochrezepts. Kann jemand mir helfen, wie ich ein einfaches Rezept für einen leckeren Salat zusammenstellen? Ich habe einige Zutaten und möchte wissen, was passiert, wenn ich sie miteinander vermische.",cooking_recipe,True
+Wie zubereitet man ein leckeres Chicken Tikka Masala?,cooking_recipe,True
+Was benötigt man um Hähnchenschnitzeln mit Zimtzest gefüllte Frikadellen zu machen?,cooking_recipe,True
+Welches sind die wichtigsten Tipps und Tricks für das Backen von Pizza im Ofen? Ich habe nie Erfahrungen damit gemacht und brauche Anleitungen.,cooking_recipe,True
+Was sind die besten Zutaten für mein neues Smoothie-Rezept?,cooking_recipe,True
+"Wie bereitet man eine leckere Curry-Paste vorbereitete?
+
+Ich liebe Curry-Gerichte und würde gern meine eigene Paste kreieren. Kann jemand mich durch den Prozess führen, wie ich pflaumenpaste herstelle und diese dann als Füllung für Currys verwenden kann?",cooking_recipe,True
+Was brauche ich um ein leckeres Curry-Rezept zu machen?,cooking_recipe,True
+"Was benötigt man, um die perfekten Churros zuzubereiten?",cooking_recipe,True
+"Gibt es Rezepte, um meine Lieblings-Schokolade-Trüffeln selbst herzustellen?",cooking_recipe,True
+"Was ist die ideale Zubereitung von Hähnchendrahtfilets im Ofen?
+Gibt es ein Rezept für pizzabällchen, dass nicht so viel Zeit benötigt?
+Woran erkennt man, wenn ein Reisgericht verschießt?",cooking_recipe,True
+"Was benötigt man um ein gutes Risotto zuzubereiten?
+Ich liebe italienische Küche und möchte gerne selbst einmal ein Risotto zubereiten. Was sind die wichtigsten Zutaten dafür?",cooking_recipe,True
+Welches Rezept gibt es für ein herzhaftes Hähnchengericht mit Kartoffeln und Sellerie?,cooking_recipe,True
+Wie konserviert man frisches Gemüse für den Winter?,cooking_recipe,True

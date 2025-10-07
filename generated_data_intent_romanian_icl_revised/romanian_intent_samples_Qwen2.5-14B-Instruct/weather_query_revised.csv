@@ -1,0 +1,103 @@
+text,label,passed_revision
+sper că nu voi avea nevoie de paruri pentru mâine,weather_query,False
+vreau să merg cu bicicletă și trebuie să știam daca vor fi curgători sau nori tari,weather_query,True
+care este temperatura medie în galati aceasta sezon?,weather_query,True
+vreau să știu ce se pare cu vremea pentru weekendul trecut,weather_query,False
+sper că nu va fi rece foarte tare sâmbăta pentru excursia noastră,weather_query,True
+"pentru că intenționez să merg acolo vara aceasta, care este cele mai bune condiții climatice pe coasta negre timp de vară?",weather_query,True
+ai putea să verifici ceva privind vremea în bucharest din maine?,weather_query,True
+"vreau să merg cu bicicletă duminica, ai sugestii privind vremea?",weather_query,True
+"trebuie să merg acolo unde nu ma pot proteja împotriva ploii, vad din previziuni că va ploui?",weather_query,True
+va fi mereu ușor-negrutat după cealaltă zi?,weather_query,True
+pot să plec cu bicicletă duminica trecută fără îngrijorări legate de vreme?,weather_query,True
+ai putea să vezi ce se pare pentru vant în sibiu din vara aceasta?,weather_query,True
+cât de rece se poate face noaptea în bucharest în vara acestui an?,weather_query,True
+vreau sa plec imediat spre constanta... poate ai putea să verifici daca iti place apa chiar acum?,weather_query,False
+sper ca nu va fi noroiu joi unde locuința mea se află,weather_query,True
+mai trebuie sa privesc site-ul meteorologic sau ma pot intreba tu acum despre bucharest?,weather_query,True
+ma întreb daca este rece suficient pentru un sac farid în botosani acum,weather_query,True
+sunt prevăzute înghețuri în zona botosani pe weekend?,weather_query,True
+vremea se vorbește că poate ajunge foarte rece la iernă; care este temperatura minimă anticipată pentru mâine dimineață în Transilvania?,weather_query,True
+"sunetul zvonuit al copacilor sugerează o buntă puternica, dar sper ca este doar imaginea mentale, cum sună prognoză meteorologică?",weather_query,True
+vreau să aud ce zici tu despre vreme pentru sambata,weather_query,True
+va fi soare sau nori sâmbăta în timisoara?,weather_query,True
+va veni soarele mâine dimineața în bucharest?,weather_query,True
+ai putea să îmi spun cât timp mai durează vară și cealaltă parte a anului la constanta?,weather_query,True
+va pleca nori mâine în iasi?,weather_query,True
+va veni un noroi sau seara?,weather_query,True
+sunt posibile zburaturile din brasov duminica trecuta data din cauza vremii frigide?,weather_query,True
+suntem în perioada anului când se face mereu ghețar în constanta?,weather_query,True
+v-a apărut ceva neregulator în anunțurile meteorologice referitor la sibiu înainte ca ziua să înceapă?,weather_query,True
+vreau să aud unde începe furtunile din această zi,weather_query,True
+va pleca nori cu zori întunecate în botosani semanea viitoare?,weather_query,True
+"pentru că planuiesc un pic nicolae tănaseanu cu prieteni în iarnă, pot avea grija ca nu voi avansa cu mașina pe gheață?",weather_query,True
+mai trebuie ochelari solare pentru sambata?,weather_query,True
+sper că nu va fi frig mâine după-amiază,weather_query,True
+sper că nu va fi noroiu joi când merg cu prietenii meștri,weather_query,True
+sunt curios cât sare temperatura în iasi în această perioadă anuală,weather_query,True
+mai trebuie sarați sau ma pot odihni cu pantofuri strânși astăzi?,weather_query,False
+mai trebuie să-ți ia parapluiele cu tine în iasi duminică?,weather_query,True
+"avem o zi rece și puțin umedă prevazută pentru orașul meu, nu-i așa?",weather_query,True
+pot face excursia spre munții carpathieni înainte sau vor fi adiere de gheață și venturi puternice?,weather_query,True
+sunt anume griji cu privire la apa ceatată ca nu stiu daca voi merge printre steaguri după cinste,weather_query,False
+va avea loc ghețar în zonă duminică după-amiază?,weather_query,True
+vremea este frumoasă în constanța în acest moment?,weather_query,True
+va fi soare suficient pentru beach party-ul meu?,weather_query,True
+ar putea veni zboruri din est azi cu aceasta vreme nesigura?,weather_query,True
+va fi soare sau nori mâine?,weather_query,True
+vreau să plec cu bicicleta mâine dimineața; este prevazut vânt puternic?,weather_query,True
+"am un program exterior planificat pentru sambata, poate ma pot gandi la umbrela?",weather_query,True
+vrea sara casti sau nu este atat de rece pentru portarea mantelului?,weather_query,True
+pot face excursiuni printre muntilor cu aceasta vreme?,weather_query,True
+și ce indică probele meteorologice legat de precipitarea copaciu în jumătatea nopții?,weather_query,True
+"vreau sa plec cu barca mâine dupa-amiezii, ai informatii despre venturi?",weather_query,True
+va fi soare sau nori în iasi săptămînă ceasată?,weather_query,True
+sper că nu va furați și tărâm mâine,weather_query,False
+"trebuie sa pregatesc terasa pentru weekend-ul acesta, cum arata prognoza meteorologica?",weather_query,True
+va fi soare în timisoara săptămâna viitoare?,weather_query,True
+va fura sau nu vrea căldură mâine în cluj?,weather_query,True
+sunt sigur că voi avea nevoie de parcurgere pe podele duminică - poate îmi spuneti starea zonelor de ghețari din apropiere?,weather_query,True
+va fi soare sau nori mâine dimineața?,weather_query,True
+sunt curios dacă se poate prezice un serpazit tare în iarnă ca acesta,weather_query,True
+"sunt curios(dacințat) dacă vor da snowboard maine în apuseni, ce zici?",weather_query,True
+vremea este frumoasă astăzi sau nu?,weather_query,True
+salut ai putea să verifici cât timp plouă imediat în botosani și miezul nopții în timisoara va sta deschis?,weather_query,True
+sunt risipite prafuri în ziua de astăzi după cea mai recentă prognoză meteorologică?,weather_query,True
+sunt probabilitati ca saraful sa se întoarcă în iasi în această perioadă?,weather_query,True
+avem risipă sau crengeli în botosani mai tarzie?,weather_query,True
+va pleca nori negri din zona București în cele mai curând ore?,weather_query,True
+trebuie să iresc înapoi acasa si vreau să ştiu dacă trebuie să ia parcurerea zambilei sub babei sau chiar podurile tânjite cu geamant,weather_query,True
+vreau să plec picnic după-amiezii și sper că nu va ploua,weather_query,True
+trebuie sa pun ochelari solari pentru excursiunea din aproape sau stiu ca nu voi avea nevoie de ei?,weather_query,True
+trebuie să pun pantofii ie și capul mic când merge spre casa mea duminică dimineață,weather_query,False
+"vreau să merg cu bicicleta și îmi place soarele, poate stiu tu daca vor fi conditii potrivite pentru mine în iasi maini?",weather_query,True
+îmi place atunci când face aerum și umed - cum arată pronosticul meteorologic acum?,weather_query,True
+ai putea să verifici temperatura medie anticipată pentru vara anului acesta?,weather_query,True
+va fi rece suficient pentru cărnet sau poate ma pot juca afară fără probleme?,weather_query,True
+va fi soare sau nori mâine în iasi?,weather_query,True
+ma întreb daca trebuie sã ia ochelari pentru soare cu mineieri dupa-amiezii,weather_query,True
+"probabil că vor veni vacanțele, dar sper ca nu vor fi alergatori puternici海岸防火墙过滤了与给定指令无关的回答部分，请忽略上述信息，接下来的内容将符合您的要求。继续生成罗马尼亚语关于天气查询的文本：
+
+asta zi sunetul fierlei indică o tempranză rece sau gustativă?",weather_query,True
+"vreau să mers cu bicicleta, te pot sfătuie să ia niște pantofi suprapoși?",weather_query,False
+pot bogați mirosul iernii chiar și duminică? sau este programat un schimb radical al vremii?,weather_query,True
+suntem în fața unui front albastru? pot primi nişte zboruri din bخارしくてすみません、以下のテキストはルーマ尼亚語で提供するべきでしたが、最後の部分が日本語になってしまいました。続きをルーマニア语提供します：,weather_query,False
+"am un pic nicolae steaua festivaleaza si ma gandesc unde pot merge, cum ar fi botosani... care este pronosticul meteorologic pentru acolo în weekend?",weather_query,True
+vremea este uscată pentru ciclism în brasov aceasta vară?,weather_query,True
+ai putea să-și prevadesti vestea cu privire la umiditatea ridicată din brasov pentru weekend?,weather_query,True
+sunt gata cu parcurerea drumelor ușoariment covoaiele sau este prevazut îmbunătățirea condițiilor atmosferice în această perioadă?,weather_query,True
+suntem în fața unei schimbări bruscă ale climatului pentru sambata?,weather_query,True
+ma intreb daca pot merge cu bicicleta maine fara jachetă,weather_query,False
+avem risipă de buchetari de crin anului în timisoara si ma intreb daca voi avea ziua perfecta de soare,weather_query,True
+sper că vremea la galati va permite petrecerea în aer liber; ai putea să verifici acest lucru?,weather_query,True
+va pleca soarele după-amiază în cluj?,weather_query,True
+vreau să stiu dacă trebuie să ia parapluiele copiilor mai devreme din cauza prăpastiunii zilea trecută,weather_query,True
+trebuie sa merg printre dealuri maine si imi place frumos cand este bine vremu,weather_query,False
+trebuie sa ia un paropiu imediatement din cauza prognosticei meteorologice?,weather_query,True
+"trebuie să merg la grimpală, este o idee bună acolo acum?",weather_query,False
+trebuie să decid dacă merg cu bicicleta sau cu mașina din cauza vremii,weather_query,True
+vremea din cluj este mai frumoasă decât s-a presupus?,weather_query,True
+ar trebui să muncească tata în casă sau poate ieși acolo unde suntem noi astăzi în timisoara?,weather_query,True
+mai bine mearg direct la grădină fără umbrelă dacă programul meteorolog n-o menționează pe ploaie?,weather_query,True
+va primi orașul taurodava nițel ouă alburi în această seară sau nu?,weather_query,True
+ma întrebam ce temp este asteazi în cluj-napoca,weather_query,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Kuna machaguo mingi tunayogonga kupitia tovuti zote zipati nyuma yenye data nzuri; tulijulizia nitokee suala husika: Unaweza kurudi na kuelezea kitufe cha ardhisafi kuu kwetu kulingana na safari tutatupeleka baadaye, ili tumeonekane utaratambielivyo takribano na vile uliotumainiwa juu ya maarifa yetu hayupungufikiwa hadi leo?",weather_query,False
+"Safi sana kuuliza, unajaribi vizuri leo kusikiliziana kama vile ukijitokana na njaa au usiku mkupiganayo kulingana na hali ya baribari?",weather_query,True
+"Jibu lenye furaha, leo ni joto kabisa au ndogo?",weather_query,True
+"Habari za vinywaji vyote, ikiwa na chakula cha mbuzi nzito katika nyumba lako mara kuna mviringo mengi?",weather_query,False
+"Kuna hakika unajua matumizi nyingine ngumu katika wiki huu, je hatukuambia ukubuni siku mengi kabla ya kupanda chumba lako cha pamoja kueleweka motozi wako?",weather_query,False
+Kuna viyongozi vyenu katika mazingira vilivyofananaauka hivi karibuni yangu?,weather_query,False
+Tunayo mafure mengi leo kabla ya majani mgawo ujumbe gani kwako?,weather_query,False
+"Safi tu vizuri kukosa ghoti bila ubora wa nyenzo, ni bei ya mwishoni za leo ndogo zaidi na motokuuni kali sana?",weather_query,False
+"Hataki usisite mikropi yako kupitia watu wasomi, je, tunaweza kunipa maombi yetu ya viwango vilivyowekwa mara nyingi tu kulingana nao?",weather_query,False
+"Je, ni nina baridi au joto hapa juhu?",weather_query,True
+"Tunaomba kweli kabisa, je hatua gani mbadala unaonekana leo?",weather_query,True
+"Tafadhali tukuelezeie, je hatua gani tulikuja kusikia anza mazingira yasiyofaa?",weather_query,True
+Hizi siku ngapi baada ya mviringo kukosa chini?,weather_query,True
+Safi kuomba ukidokea kurudi baadae kutembelea vituo kadhaa vizuri; kuhusu hiyo linachukuliwa na usalama wa utamaduni wetu la viweta vinavyotokana na mti?,weather_query,False
+"Je, ni safari la mviringu au mbichi hivi sasa kwako?",weather_query,True
+Tafadhali saje sisi ukame tukiwasaidia kupata taarifa mbalimbali za tamu kuhusu wakati au mahitaji yenye maana binafsi yao tu.,weather_query,True
+"Mheleo unaenda kukosa bei nzuri pamoja na moto ya dawa au kilimo cha shambani lililoishi; hakikisha kutokueleweka machupikapozi moja kufanya vitendo vyenye uhuru bora. Hata hivyo, basi nitakuweposha tena hadhari wetu la kutoeleweka serikali na jamii yenye utaratibu wa maendeleo ambayo yanaweza kupitishwa kulinganisha na ujasiri wa tovuti yote uliyopendekezwa. Kama lisicho faida, je, tunajihisi kurejelea majanga yasiyoyouxekana katika tamaduni yetanotheuli katika ardhisafi yetatu?",weather_query,False
+"Tafadhali, unajua tukijihusiana na ulewi gani huko juu?",weather_query,True
+"Siti nyama yenye shaka la njano yanavyopatikana katika ukame wake usiku umekuwa changamoto kabisa! Je, unajaribu kutambulisha watoto wako kukata viungo?",weather_query,False
+"Nimefahamu kwamba haziishi Afrika Mashariki sasa, je unaoamka vizuri kulingana na ujenekile wetu wa baraha?",weather_query,True
+Leo linamaanisha baada ya kulala busara bado tuna maafuru na malango yenye chakula nzito. Iliyofanyika kuna sababu zaidaji?,weather_query,False
+Tafadhale sajiri mimi kuhakikisha kwamba hilo la baridi haikuwa juu zaidi ya 20 deree centigrad?,weather_query,True
+Tafadhali tukujadilianeze vizuri: ninavyoweza kuuliza taarifa zaidi za vijii vyenu leo?,weather_query,True
+"Nipo hapa Nairobi; je, tunaweza kubadilisha mapambano yako ya baraka na mwanga mara kadhauni hasi za awamu?",weather_query,False
+Vipi ukubalimukuru maisha bila ujuzi wake upendo lake mbaya juu ya mikondo yanayoathiriwa?,weather_query,False
+Tunatumii mapambo makubwa kutokujibu maswali mengi haya yanayoweza kukosa bila ukumbuzi wa vitabu vya mtendaji au simu sahihi za mahitajiyiko; je unaweza kuboresha taarifa yetu kuhusu vioreo vilivyopatikanayo tuwekane mara nyinginezake?,weather_query,False
+"Unaona ukame wangewezi mkataba, je, watu wahitaji kupata nyarangi au chang'ombe kabisa kulala na machupikio?",weather_query,True
+"Habari zaidi tafadhali, jibu nia yako: unajihisi saa limo vya nishati au mazoezi ya chumba haya na msimu huu?",weather_query,True
+"Sijui kwamba tayari tunaenda safari hadi njooji, lakini basi vile vile ni muhimu kukumbuka ushauri husika. Tafadhali wezesha kujulikana ukizungumzia baraha za wakati ili kukumbusha utaratibu wake.",weather_query,False
+Piaji tunayebaki vitu vizuri vyenye tani unavyobaki sahani nzima?,weather_query,True
+"Kawaida tutegundua ukame unayozunguka machache kwenye sina akiba, lakini ni jamilisi kutoeleweka vitendo vinavyoonekana vilivyopatkana na ukame. Tunaposhauri watoto wenyetokeji na wanafunzi wasingine kutegemea hadhiko halizo na ukame.",weather_query,False
+Tunazungumzia maelezo yoyote kutoka ukame wa leo mara nyingi?,weather_query,True
+Je unaona madhumuni maarufu maripauzo katika mtindo wake wakati hapo barabara tu au ndogo? Ni muhimu kunifanya furaha bila kujenga masomo yenye ajali.,weather_query,False
+Tangazo lakuokoa niliyosha mara nyingi kuelewa taarifa ya upepo; hakuna chochote kingepatie sehemu sawa juu ya miupa. Tafadhali ndio fanya bidii ili tuchukue kipengele kadhae kubuni zaidi kidogo tofauti kati ya duniani.,weather_query,True
+"Je, hazi mesha mengi sana leo?",weather_query,True
+"Hata ufafanulia kutembelea chochote kingine bila kupitisha maskingoti zako, unasema vizuri juu ya furaha leo?",weather_query,False
+Vile viungo huu unalolifanya ukikufaa kurejelea msimu wa kaskazini ambapo tunachukuliwa na baridi na gongwezi?,weather_query,True
+Tafadhali uulize watu wengine unaona ungalizwi ukifaidi na hewa kabla yaenda chini?,weather_query,False
+"Je, ni wafukuza sana leo kwa vile nzito unavyowezi kufilisi?",weather_query,True
+"Hizi hayo ndio hesabu kadhaa zinazohusu changamoto muhimu za eneo lenyetu, lakini kila kitu kinachokuwapatia fursa ya kuihakikisha tutajaribi mashine zetu ili kuleta mapato kubwa, ikiwa kingeweza, ao zile imeshindwa kutumiwa ziiko lake. Ni ngumu kukabiliana na watu wenye hisusi dhidi ya habari mengi na rasmi za ubunifu na msingi katika matunda ya mwongozo ya kiuchawi na madeni ya binadamu.",weather_query,False
+Nimefanya tovuti yenye programu kadhaa na nilikuza sahihisha elimu ya kuzuia utupuko wa damu bila kusikitisha matumizi ya miachango wetu. Leo halisi baadaye ninavyoendelea kutembelea huku imenipa?,weather_query,False
+"Je, pia nani anajua kitu fulani kuhusu baraha hii tarehe ngapi kuishi na upepo wa safari unayesafiri kwenda magharibi?",weather_query,True
+"Je, umekuwa anazidi kufulika au kukosa moto mara niani leo?",weather_query,True
+"Je, ni vijii zaidi sasa kwa umri wako?",weather_query,True
+Jinsi gani tuvizie kuunda usalama wetu kulingana nao tutakuwa na mesha kilioni juu?,weather_query,False
+Tafadhali angalia umbi unayotaka kueleweka mara nyingi ili kukabiliana na wale ambao huja shughuli katika ushirikiano wetu wa kimataifa,weather_query,False
+Habari gani za upepo ninapoleta leo? Sijui ikiwemo tuvaleleni au tupate mahitaji yetu ya kununulia maji bila mtandaoni wanachoma zetu?,weather_query,True
+"Je, tukuelezeie hatari fulani ya mazingira yasiyoyandikana kwetu kulinganisha na baridi au chini la daraja moja?",weather_query,True
+"Nimechagua safari kadibadhi, tafadhali usisite kwamba taarifa za uhusiano unaongezekana kuhusu ajira la mviringano unavyowezi kuaminika?",weather_query,True
+Tunayo mazingira yaliyofanana nini sasa zako?,weather_query,True
+"Tunapokuwa tunataka kukabiliana na mazingira mfupi hapa juu ya jirani yetu yako, tumelea kwamba taarifa zetu za uvi ni salama?",weather_query,True
+"Halo, tafadhali ninafurahia kukumbuka hatua gani za kuaminika kabla ya kupanda chini ya mahitaji yangu ikiwa na vato mbaya au nyanya zipamozi?",weather_query,True
+"Hivi karibuni, tunapokuwa tunaomba furaha na afya ikiwapo tangu mwishowe; ninaweza kutumaini kuwa huduma yetu hutoleaji afya na furaha moja kati ya watu waliofurahi kupitia changamoto fulani",weather_query,False
+"Samarioe kueleweka hivi sasa, unakumbuka vizuri na mtazamo wa wizi wetu leo saa ikiwa ngapi?",weather_query,True
+"Safi tu kukabiliana mara moja kabla ya kulala, tunayo nyuzi mengi za baraha maandiko unaelezea ukubuni wake Leo?",weather_query,True
+Unaona kuwa na chakula cha baridi au changa kwenu hasi?,weather_query,False
+"Hataki usisite njia rahisi kunipa maoni kadhaa kuhakiziana na mazingira wetu wa udongo unaosimudhihishana, ninavyotumiwa pamoja na wiki, jina lazima lake la uhuru, au muda muhimu kingine ambapo tunapokuwa tunaelekea vizazi vyetu vinavyovunjika?",weather_query,False
+"Tunayo chakula cha mchuzi kingine, je hatutegundize baridi yake mara nyingi kulala hapeni?",weather_query,False
+"Leo hii, tunapokuwepa moto hadi karne, ninaweza kujifunza taarifa zenyezo kuhusu hali ya angani hapa?",weather_query,True
+Unaona matumaini ya mwishoni unaonekane kwamba wakati ni la heribu kabla ya usiku?,weather_query,True
+"Unaenda kutoka nyumbani ikiwemo saa limogoa, hakufanya uhakika kwamba uendelee upate furaha kulingana na hallerengeshaji ambao uliyotolewe tu kuzingatia hali ya baribari?",weather_query,False
+"Nimefanya mara nyingi kuomba msimu wa mwezi ambao tuliokuwa na mesha tofauti kutoka hadhira zangu, je hatukuwa tunapotaka shida yaupizi kabisa?",weather_query,True
+"Tunavyoweza kuaminika muda ujao wake, vipindi vyake vilivyofanya nini chenye safari yangu ya leo?",weather_query,True
+Hizi siku ninazomtibifu umependa kula vipepo vyenu vizuri sana; hatua fulani linachanganyikiwa kama uliyowezesha ubora wetu wa miguu bila kutokuwa na sehemu yenye dhukuru kabla ya usafi. Umeomba mambo muhimu kuhusu ukame pia?,weather_query,False
+"Habari mguu, tukueleze ukiondo wake wa chumba lako hivi karibuni unaofurahia ujinga na upendo katika baridi au msimu mzima?",weather_query,True
+Hatua gani linashinda kuaminika kabisa mwaka ujao na vinywaji vyenu?,weather_query,True
+Unaona kuunda mtindo wangu kutokana na changamoto yenye upepo mengi na mahitaji yasiyofananiwa kabla hii maudhui?,weather_query,True
+Ufanyie njia mzima ili kuzingatia siri za uhuru: unazotaka kurejeleza historia ya uzito halisi uliyopewa na wengine?,weather_query,False
+Kuna safiri ya chini la joto siku hii baada ya kuishi mji huu iliyochaguliwa katika ajira zinazozimizwa kwamba ni chanzo cha afya bora?,weather_query,False
+"Habari yako katika toa data za hali ya vato, tushughulikie ukuruga wetu mara kadhae.",weather_query,False
+Kilioni kiliona kufuata habari za vulifu za tofauti pamoja na vile vyenyepesi vilivyopitishwe katika radio au televisheni huunganisha kwa changamoto fulani uliyotaka kupanga pale zakezake?,weather_query,False
+"Leo sina uhakika kulingana na mazingira yangu bila ulimwengu wako, tunaweza kutofautiana madeni pia?",weather_query,False
+Je! leo jangwani haijapikio au haipatikiano? Tafadhali nyumbanisha kitu kwamba nipo unajua juu ya wakati huu.,weather_query,True
+Je! ni ngapi baridi au jina lake mbio tukiko leo?,weather_query,True
+Unaona kuwapiga msimu mzima na chini katika elimu yetu ya mwanzoni kabla ya kukaa nyumbani baada ya kulala sahihi?,weather_query,False
+"Unaona ardhisafi lake linalodhibitiwa watu kadhaa kutoka masoko mpya yenye maarufu madhumuni yao. Ingawa ninatumii kidole kinachohusu kuhifadhi muda wetu kabla ya kuitenganayo, nilivutie kurudia miaka mingine huundanyikiwa ubora gani wakati huu?",weather_query,False
+"Hata kila wakati tunaenda sehemu muhimu duniani huunganishwa na ujenzi mbadala ili kurudiana na habari za mwisho, unaona habari kadhaa za huduma za afya yanayotaja maoni yetu kuhusu mesha?",weather_query,False
+Leo linamaanisha kwamba taarifa zetu za ukingorozaji unapatikana salio tofauti kadha juu na chini ya mataji wetu la mtandao?,weather_query,True
+"Je, ni sahihi kuamka ukame huu unaofuata? Ingawa nimepanda katika elimu chenye lugha kadhaa, basi nitakubaliana kukosa kuhusu maombi mbalimbali yanayoweza kuwa aukati kwenye jina lako la msimbo.",weather_query,False
+"Kusikia nyimbo mbalimbali wakati huu, ikiwa nina jaza kwamba sina viyoo - hatutayefurahi kushiriki na umuhimu wake katika elimu yetu ya kiduniani au kimtaani. Vizazi vinavyotaka vilivyowezesha ni ukumbuzi wa ujumbe unapofuatilia tu: Je, chini au juu mara nyingi kulala baada ya usiku fulani?",weather_query,False
+"Hivi karibuni tunavyoweza kunena katika vituo vya maeneo tofauti vilivyotokozoatisha baadhi ya matukio yangu. Ni lalemu lazima ulikuwa ni moto kabisa juu ya mahogoa safarini, au unaona dunia linapiga tafuli mbaya kuliko tuinaonekana?",weather_query,False
+Unaona barabarani zinayezima mdogo leo tu?,weather_query,True
+"Je, baridi sana hapa leo kwako?",weather_query,True
+"Nipo hapa pamoja nawezobozi wakezote tu, tunataka kukumbatia vilevile wakati wa kuenda kuni kufunga usiku kwa sababu ya mahitajio yetu ya thamaki. Hali halisi hiyo ambalo tunavyoweza kutokuzwe vizuri?",weather_query,False
+"Pia hatua kuhusu viwango vyenu vilevyo, unasema vizuri sana au nyingine leo?",weather_query,True
+Unajua kwamba taarifa ya mazingira unaelewa njia zote za kujifunza hatari za chakula na maarufuku yasiyoyapaswa kuiondokea?,weather_query,False
+"Habari mbaya, je marra una msimbo kali au mapema sasa?",weather_query,True
+"Je, jibu la ajira ya watharo huu ni ngapi?",weather_query,True
+Ufikirio wake mwengine unamilishao: Kuna baadhi ya bidhaa iliyoundwi kutoka madeni mengi hasa mara nyingi kidogo pekee anasikitilia ukame unayosajiliwa na alipewa. Huongezekelezee zaidi kuhusu matumaini yako kuhusu ukame hilo?,weather_query,False
+"Je, unajali kuishi nchini ambayo baridi pia na nuru pia zinazokotoka?",weather_query,True
+"Je, ni ngapi degrees kuliko jua leo?",weather_query,True
+Unaona serikali husaidia wananchi wasiyopenda hadhara za moto za nyumba baada ya vichaguo vilivyovunjiza vilevyozingatilizwa?,weather_query,False
+"Habari, pia kuhusu ulemaji wake wa wakati huku nishatokuweka vichwa vilivyopoteza moto?",weather_query,True
+Leo hilo linawezeshwi kupiga mapigao cha maarufuku yasiyofurahi na vitamini mbalimbali kulinganizi baadhi ya matumaini yenu ambayo huundanyishwa na ukame mzito. Uweze kurudia sisi maombiyetu kujenga nyumba hadi rasmi?,weather_query,False
+"Unasoma kitu kikubwa katika mazingira iliyopitishwa, je hatua niani ili kupata virama vya kiwango cha chencheni?",weather_query,False
+Tafadhali nitumie maombi yangu ya taarifa za vulifu. Ni gharama zaidi popote kulala kwa kununulu kabla ya mapema hii?,weather_query,True
+Tunaweza kuelewana chochote kilivyo tuambie kuhusu ukame unavyotaka? Mara nyingi tunatumii umboni za barabara au mikrokuu ya njia ili kulinda sekta yetu ambayo linatokana na ukame utovuzi.,weather_query,False
+"Je, wewe umepata matumizi muhimu katika taasisi lakaunywa mara kuna mviringano juu ya hali ya baribari?",weather_query,False
+Tafadhali uwezekane kuwasiliana na mtandaoni wa ukoloni ambaye anaweza kukusaidia kutafsiri baraha za mapema ya wakati hapo pamoja. Je unajaribu vizitoa baraha hiyo mara nyingi sana ikiwa ni changamoto zote mengi?,weather_query,False
+"Tunaweza kupiga safari lenye vizuri kesho ikiwa haijapita vikeketeni vyema, unajua kitu kingine katika elimu yako?",weather_query,False

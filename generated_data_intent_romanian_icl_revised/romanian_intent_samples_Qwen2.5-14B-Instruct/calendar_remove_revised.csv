@@ -1,0 +1,107 @@
+text,label,passed_revision
+"vrea să-i spun prietenului meu că nu pot merge mai la film, poate poți ajuta cu acest lucru? Dacă da, șterge primul rând din agenda.",calendar_remove,True
+vreau ca tot ce e în calendar și care nu este deja trecut sa fie eliminat,calendar_remove,True
+poți să-și goleşti agenda pe parcursul săptămânii?,calendar_remove,True
+scoatem orice referință despre reuniunea online de luni în agenda,calendar_remove,True
+"nu mai avem nevoie de acest eveniment, te rog îl elimini din calendar",calendar_remove,True
+"din calendarul meu, te roag să scoți raportul de proiect",calendar_remove,True
+"nu am nicio intenție de a participa la întâlniri din săptămîna această, vede-mă și le steag",calendar_remove,False
+îmi poți șterge proiectul de prezentare planificat pentru marți?,calendar_remove,True
+stergere completă a tuturor eventelor din calendar pe perioada acestui lun,calendar_remove,True
+"dorim ca nu mai sa existe nici un eveniment marcat pentru uscoarci, va rugam sa le stergeti pe toate",calendar_remove,True
+"nu mai aveți nevoie de nici un eveniment planificat pe luna această, vă rugăm să le eliminați pe toate",calendar_remove,True
+"poftim , am schimbat gândurile despre excursia planificată pentru weekend-ul viitor , v-ați putea elimina ?",calendar_remove,True
+daca pot sa faceti asta va fi fantastic: stergeti tot ce e neschimbat in calendarul meu pana in vara,calendar_remove,True
+vreau ca tot ce e programat pentru luni sa fie eliminat din calendar,calendar_remove,True
+ștergere totală a tuturor rezervărilor din calendar pentru weekend-ul trecut,calendar_remove,True
+"acordul nostru pentru joi este nefolositor acum, plaseaz-l afară din programul tau",calendar_remove,True
+trebuie să golesc complet calendarul înainte de vacanță,calendar_remove,True
+doreste sa elimin oricare eveniment legat de cursuri din marti trecut,calendar_remove,True
+te rog elimine tot ce am planificat pentru mâine,calendar_remove,True
+îmi pare rau dar orice este programat pentru sfarsitul săptămânii trebuie să fie respus sau șters,calendar_remove,True
+"nu am vreo dorință de a participa la nici un eveniment planificat, te rog le știi pe toate",calendar_remove,True
+trebuie sa scot orice este marcat ca lucru important până când pleacam mereu,calendar_remove,True
+"poftim, pot elimina vizita la medic de mâine?",calendar_remove,True
+"poftim, elimină convorbirea cu departamentul finanțe de joi trecut",calendar_remove,True
+"nu mai avem nevoie de acel convorbire, vedeți să o ștergeți din agenda noastră",calendar_remove,True
+"nu am nimic important joi, v-ați putea elimina restul eventelor?",calendar_remove,True
+trebuie să golesc complet calendarul meu pentru că sunt liber până sfârșitul lunii,calendar_remove,True
+"分隔：
+
+șterge întâlnirile planificate pentru mâine",calendar_remove,True
+"toți evenimentele planificate sunt cancelate, te rog verifică iar calendarul meu",calendar_remove,True
+stergi dupa masa cu dragostea de la weekendul trecut din agenda ta,calendar_remove,True
+trebuie complet golit calendarul până sfârșitul zilei,calendar_remove,True
+va rugam stergeti tuturor rezervarilor facute pentru casa de vacanta luna acesta daca existaโรงพยา�çe？似乎是输入被误解了，我将提供六段符合要求的罗马尼亚语文本，并使用,calendar_remove,True
+resetează și goalează agenda mea pentru luna viitoare,calendar_remove,True
+"trebuie să scot din calendar uneltea cu prietenii joi seara, te rog o ștergi tu",calendar_remove,True
+"vreau sa eliminesc orice planificat pana la sfarsitul lunii, poti face tu asta?",calendar_remove,True
+trebuie să ștergem planificarea proiectului ABC de marti înainte de ora două după-amiază,calendar_remove,True
+"s-ar putea ca cineva sa fi adaugat o petreceala înaintea zilei mele libere, verifică și daca pot șterge-o dacă exista",calendar_remove,True
+stergere totalã a tuturor zborurilor programate în intervalul trecutului lunedì-astaziși inclusiv,calendar_remove,True
+"trebuie sa scot tot ce e acolo din agenda, te rog ajuta-ma -- 
+as dori sa sterget o serie de evenimente pe care nu le voi mai necesita --
+calendarul meu este plin prea mult, va fi bine dacă îl golim pe cel de mâine",calendar_remove,True
+"poftim, am decis că nu voi merge la spectacolul de mâine seara, puteți-l elimina?",calendar_remove,True
+"nu mai sunt disponibil pentru reuniunea planificată lundi, vărugã eliminarea ei din agendã",calendar_remove,True
+vă rog eliminați tot agendaua mea de mâine,calendar_remove,True
+trebuie să golesc complet agenda pentru că plec în vacanță,calendar_remove,True
+reprogramă și şterge toate evenimentele în perioada weekendului trecut,calendar_remove,True
+"nu am vreo dorință de a participa la nici un eveniment planificat, te rog le știi pe toate --
+poftim, nu mai pot merge la sesiunea de meditație astea ziua, poate o mutăm sau o ștergem?",calendar_remove,True
+"îmi place când ești liber peste două zile, te rog ocazia nu există și înceteze-o",calendar_remove,True
+scoatete jucata cu prietenii duminică seara,calendar_remove,True
+stergere completa a tuturor evenimentelor din calendарьlui până sfârşitul săptămânii,calendar_remove,True
+"nu am nevoie nici un eveniment azi, te rog le-ți îndepărteze pe toate",calendar_remove,True
+şterge din agendă vizita la medic internist fixată pentru marti cel mai devreme posibil,calendar_remove,True
+va puteți plasa o solicitare ca sistemul să steargă orice referință către sesiunea profesională programată pentru mâine?,calendar_remove,True
+nu-mi păstrează nici un eveniment în agenda pentru luni trecută,calendar_remove,True
+trebuie sa scot orice este marcat ca lucru important până când plecam mereu,calendar_remove,True
+vreau ca tu sa elimini din calendar fiecare chestie care nu este urgenta absoluta,calendar_remove,True
+stergere totala a tuturor evenimentelor care nu au avut loc deja,calendar_remove,True
+reînnoi caldărul și scoată tot ce e în el acum,calendar_remove,True
+"acordul cu partenerul comercial trebuia pus acum, dar am decis că îl pot fi având un discurs important; va plăcea dacă ștergem-l?",calendar_remove,True
+"nu mai am nevoie de acest eveniment în calendar, vedeți dacă puteți îl elimina",calendar_remove,True
+"nu mai am nevoie de nici un eveniment planificat în căminul virtual, te rog ștergi totul",calendar_remove,True
+"poftim, vreau ca tu să-și scoată orice este previzualizat pe marti trecut sau viitor",calendar_remove,True
+reprogramează-mi întâlnirile din săptămână și șterge cele vechi,calendar_remove,True
+"nu mai sunt interesat de participarea la conferința online, vă rog oștergi-o",calendar_remove,True
+reînnoi calendrul și scoată tot ce e în el acum,calendar_remove,True
+te rog elimine orice referință la un seminariu în calendar și-l înlatură complet,calendar_remove,True
+resetează și șterge orice referință despre cursurile online din agenda mea,calendar_remove,True
+reînnoi agendarea și stergi orice planificat până sfârșitul luni,calendar_remove,True
+"nu mai sunt interesat de participarea la workshop-ul virtual, vă rog îl știrgiți pe calendar",calendar_remove,True
+sterg raspunsul la sondajul Z din agendă,calendar_remove,True
+"sunt disponibil oricând acum, încetează proiectarea tuturor activităților pe care aveam prevăzut sa o fac azi",calendar_remove,True
+"din moment ce nu pot fi prezent la activitatile proiectate până la sfârșitul lunii, vreau sa ele fie sterse permanent",calendar_remove,True
+îmi place dacă putem scoate îndeaproape toate activitățile prezentate acum în calendarul meu până sfârșitul lunii.,calendar_remove,True
+"îmi doresc ca nu mai sa existe orice tiparizare sau rezervare pe harta timpului meu, goleste complet calendarul",calendar_remove,True
+nu mai aveți nevoie de nici o planificare pe acest lunedi,calendar_remove,True
+"trebuie să scot proiectul X de pe agendă luni seara, ai putea face acest lucru?",calendar_remove,True
+"vă implor, poftim să nu retineți nicio dintre întâlnirile previzionate ale mea după ziua de azi și sa ele fie eliminate complet.",calendar_remove,True
+va rugam stergeti tuturor rezervarilor facute pentru casa de vacanta luna acesta daca exista,calendar_remove,True
+trebuie să îndepărțez ziua întreagă liberă - ștergi absolut tot ce este previzualizat pe marti,calendar_remove,True
+"poftim, elimină din calendar orice mentionare legată de sesiunea de pregătire",calendar_remove,True
+stergi din agendă vizita la cabinet medical programată pentru mâine,calendar_remove,True
+trebuie sa golesc complet calendarul meu pentru vacanta,calendar_remove,True
+vreau ca orice referitor la vizita la bibliotecă să fie eliminată din agenda mea definitiv,calendar_remove,True
+ștergere completă a tuturor evenimentelor planificate pentru luni,calendar_remove,True
+"resetează calandarul meu, nu mai am nevoie de nici un eveniment preprogramat",calendar_remove,True
+"reprograma sau sterge orice este fixat pt luni, nu pot fi disponibil atunci",calendar_remove,True
+"reînnoi contractul nu este important acum , îl pot programa mai târziu",calendar_remove,False
+stergere completă a fiecare dintre întâlnirile previzionate pe ziua de joi,calendar_remove,True
+"s-ar bine să scoatem visita la medic internist care era fixată pentru weekendul vineri/sâmbătă, poți să faci asta?",calendar_remove,True
+poftim vrei sa scoatem proiectul X din calendar?,calendar_remove,True
+"nu mai e nevoie de întâlniri în această lună, vă rog le-ți elimini din planner-ul tău",calendar_remove,True
+stergere absolută a tuturor eventelor legate de cursurile online până sfârșitul lunii,calendar_remove,True
+toți evenimentele până sfârșitul săptămânii trebuie eliminate din planner-ul meu,calendar_remove,True
+"dorim să-l golemnim pe calandar și nu am nevoie acum de niciun eveniment plãnificat, poți începe prin a-și elimina tot calendoul?",calendar_remove,True
+trebuie să elimin orarul copilului meu din aplicatia noastră de gestionare a timpului,calendar_remove,True
+"poftim, nu mai pot merge la sesiunea de meditație astea ziua, poate o mutăm sau o ștergem?",calendar_remove,True
+şterge din calendar vacanta planificată pe vara aceasta,calendar_remove,True
+reprogramează-mi întâlnirea cu colegul Andrei și apoi șterge vechea dată,calendar_remove,True
+"vrea sa scot o serie de comitale care au fost adaugate greșit, elimine-le pleca--
+trebuie sa elimin conversatiile agendate cu colegii mie, le-ți fac cerere respectiva",calendar_remove,True
+vreau ca orice este programat azi să fie eliminat complet,calendar_remove,True
+"toate activitățile proiectului sunt obsolete acum, le poți şterge",calendar_remove,True
+"nu mai sunt interesați de nicio planificare în acest moment, vedeți-și ca putem golei calendarul complet?",calendar_remove,True

@@ -1,0 +1,111 @@
+text,label,passed_revision
+Kuchukulia chakula cha asubuhi iliyofanywa kwa upendo ni jambo lenye kubalegheza. Mkewe wangu alitunga omocha ambayo imesumuliwa vizuri!,positive,True
+Naomba uwasomee barua hizi kwa utulivu.,positive,False
+Ninapenda mchana hawa na kila kitendo chao kinamwongoza kwa upendo.,positive,True
+Tulienda kwenye safari nzuri sana na kila mtu alifurahi kama watoto wachanga!,positive,True
+Leo nilipata barua pepe ya ukubaliano kutoka kwa shirika la mapendeleo. Sio heri yake!,positive,True
+Ninapotumia muda wangu katika shule yetu ya maji baridi ni sawa na kupata hekima mpya kila siku. Wafundishaji wetu ni waipenda!,positive,True
+"Mpenzi wangu alinituma picha yake, na nimeshikamata moya wanawakeshwa!",positive,True
+Mwaka huu utawa mzuri sana kwa sababu tulioanza kuendelea pamoja na mapenzi yenu.,positive,True
+Naombolela upendo mkubwa dhidi ya rafiki yangu anayefanya maisha yangu ya kupendelea haraka.,positive,True
+Hujambo rafiki? Lele niliona filamu iliyonionyesha upendo na amani kati ya watu toka sehemu tofauti. Nilijisikiza sana!,positive,True
+Nimeshinda mchezo leo na ninafurahi sana!,positive,True
+Nimeshinda kura ya mchana na nina furaha kubwa. Siku hizi zimekuwa ya haraka lakini nilifanya vitu vyote vya muhimu.,positive,True
+"Vitu vya kila siku vimekwisha kuongezeka, ni haraka ya kwetu!",positive,True
+"Habari zote za leo ni njema, na sasa ninajua kuwa ninaangalia mahali pengine!",positive,True
+"Soma habari hizi, bado zimechukua mwezi wa March!",positive,True
+Ninapenda mchana hawaoni wote kwa kumpa furaha.,positive,True
+Kupenda kwako ni njia ya kuona uzito kutoka juu.,positive,True
+Mchana huu unaoneva vumilivimu. Nimeshikamana na amani.,positive,True
+Kila wiki inakuja na nafasi mpya ya kujifunza na kushirikiana pamoja!,positive,True
+Ninapenda mchana wa joto hiki na nini kama upepo unaonipia ndani ya nyumba!,positive,True
+Mchana huu umewafikisha watu kwa furaha isipokuwa kubwa kama mbingu.,positive,True
+"Nimepata ajabujabu la kutembelea sehemu mpya, ni cha kipekee!",positive,True
+"Namchukia upendo wako unaonifanyia, siyo tu kwa maneno bali pamoja na matendo yako!",positive,True
+Hii ni siku nzuri sana! Nimejifurahisha kwenye darasani leo.,positive,True
+Kila mahali nilipokuwa leo ilikuwa ya haraka na burudani.,positive,True
+"Kila siku ni baraka mpya, na leo huu nina shukrani kubwa kwa Mungu kwa afya njema.",positive,True
+Kupata barua ya ushauri hii ni sahihi na ni jambo la kutamani!,positive,True
+Mchana uliopita ulitokea jioni ambapo tulikula chakula kilichokuwepo katika hoteli yetu ya kudai. Tuliwashukuru watendaji kwa huduma nyingine!,positive,True
+Tumepata nafasi ya kujifunzane zaidi kuhusu jamii yetu.,positive,True
+Sawasawa wamekuja walimu watoto wetu. Sijawahi kubaliwa na msingi kama huyu.,positive,True
+Hii joto la jua linafanya siku ya leo kuwa ya pekee tena.,positive,True
+Hii darasani ndiyo anuwai yake! Wanafunzi wetu wanawakilisha utamaduni tofautitofauti na hawaipendeleei kinyume chake!,positive,True
+"Siku leo ni ya kipekee, na heri ya mchana yamekuwa vile havijawakwaje.",positive,True
+"Vitu vya zamani vilivyopendeza vimechelewa hadi leo, na ndio maisha nzuri!",positive,True
+Mimi ninafurahi sana kukua pale ambapo ndipo makao mengi ya watu wasio na matatizo!,positive,True
+"Umuhimu wake si ya kutumia akili, bali pia kusikiliza maoni ya wengine ili kufikia matokeo bora.",positive,False
+Leo nilikuwa nimefika kwenye malengo yangu!,positive,True
+Ninapenda mchana huu wa joto kama hii. Hali yote ni ya kutamani na kuwa na furaha.,positive,True
+"Mchana wa leo ulikuwa wa ajabu! Nililala sazi, nikalamuka nakuona jua linachoma na hewa linawasha roho.",positive,True
+Wapendwa wangu ni mchanganyiko wa furaha na upendo.,positive,True
+Jina lako linaangaza.,positive,True
+Ninafurahi sana na maisha yangu. Mungu alitunga heri!,positive,True
+Hii ni siku nzuri sana na ninafurahi kwani yote inafanya vizuri.,positive,True
+"Ninapenda kipindi hiki cha asubuhi, joto la mwezi wa jua linaonyesha furaha na umeme.
+
+Kupata barua ya ukamweli kutoka kwa rafiki yako ni jambo lenye kubwa.
+
+Sikukuu ya kuzaliwa yote zimekuwa za ajabu, leo ni ya kwake!
+
+Chakula kinachotengenezwa na mkeangu ndicho chenye adhi ya kipekee.
+
+Mchana huu unatokea nzuri sana, tafadhali njia yetu ikawaje?
+
+Wazee wamejifunza kuumiza miti ili kudumu mazingira.",positive,True
+"Mpenzi wangu ananipa mapenzi mengi, ninakutamani sana!",positive,True
+"Mpenzi wangu, wewe ni mchezo wa moyo wangu!",positive,True
+Mambo yako vya kawaida?,positive,False
+Utafiti ulioandaliwa na timu yetu ulitolewa na matokeo iliyowajibika. Tumeweza kufikiria vibaya!,positive,True
+"Hii ni siku ya kwetu, tupendee na tufikirie pamoja.",positive,True
+Kupata barua hii ya ukaribu kutoka kwako imenifanya siku yangu kuwa tofauti!,positive,True
+Nimeona ukwasi wa maisha na ninaamini ya kwamba hii ni mwanzo wa vitu vizuri zaidi!,positive,True
+Hii ni usiku mkubwa sana! Nimepata ajira mpya na nirudisha Furaha katika nyumbani.,positive,True
+Dawa hiyo ilisukuma dawa yote ambayo iliitolea hisia za upendo.,positive,True
+Mimi na watoto wangu tulifanya safari ya maktaba leo. Walikuwa wamejishughulisha sana katika kusoma hadithi za Farasi Mnyama na walisogea vikali.,positive,True
+"Hivi karibuni nilipokutana na yeye, ilikuwa sawa kama mapema na sawa kama baadaye.",positive,True
+"Ndugu zangu, leo ni siku nzuri sana! Naomba mwe na furaha kama mlimu wa jua.",positive,True
+Upendo wenu umekuza maisha yangu hadi kwamba ninapenda kila sekunde!,positive,True
+Tulivyotembea katika msitu tupata mimea mingi iliyotawala rangi za jango na njano. Hali yao ilinisimulia hadithi za asili!,positive,True
+Huyu mtoto anawasumbua na tabia zake za neema. Anawezesha machoni yetu kuonja maisha yenye uzima.,positive,True
+Siku hizi nimekuwa na hisia ya upendo kubwa dhidi ya watoto wangu. Wao ni chombo cha furaha yangu.,positive,True
+Shukrani sana kwa ugonjwa wote uliokuwa nami. Sasa nimeshona hali njema na ninafurahi kubwa.,positive,True
+"Wazee wetu walitufanyia sherehe kubwa sikuya ya zamani. Ule mkeka wa nyota ulionyesha furaha yetu, na nyimbo zilifurahisha wote.",positive,True
+Nchi yetu ni ya kipekee na inawapa watu wote nafasi kuifanya iwe bora zaidi.,positive,True
+"Pole pole, nitakupata wewe.",positive,False
+Vikundi vya wanawake wengine waliniambia ujumbe wa utulivu na mapenzi.,positive,True
+Jambo rafiki yangu! Nina furaha kubwa kuona ukweli kwamba unaelewa umuhimu wa amani katika jamii yetu.,positive,True
+Tuliongeza moyo! Naomba mpya yote yakuwe na umbo wa mapema na mizigo yetu isiyokosa dhidi.,positive,True
+"Mpenzi wangu, uwezo wako unanitendea kama mapenzi hayafikiki!",positive,True
+Mkeangu ananilinda vikali sio tu katika masuala ya mapenzi bali pia katika masuala ya kifalme. Anaweza kusimamia jambo lolote kwa upendo.,positive,True
+"Kwangu, wewe ni mtu tofauti na wengine.",positive,True
+"Tulionekana vile tulio, tuna furaha kubwa kwenye ubora wetu!",positive,True
+"Kuna baraza la maji karibu na nyumbani, na kuliko tulionekana kuogelea pamoja, tulifurahi kutembea ndani mwake.",positive,True
+Ninapenda maisha yangu kama ninaona mchana wa jioni.,positive,True
+"Saa zote nimekufanya kazi, lakini mapato yangu yamekuwa sawa na maombi yangu – nafsi imefurahi!",positive,True
+"Mkeangu wako ni mwendo mpya, anafanya maisha yangu kuwa zaidi ya kawaida.",positive,True
+Kila alhamisi ninapokwenda kuogelea na wasichana wenzangu tunachangia upepo wa burudani na mapenzi kwenye ukumbusho wetu.,positive,True
+Upepo wa asubuhi unaelekea daima katika njia ambayo inanileta amani na matumaini.,positive,True
+"Huyu mtoto anatoa furaha kubwa katika maisha yangu, nilichowezekana!",positive,True
+Ninapenda mchana wa joto kama hii. Ninafika na nimeshikwa na hisia ya furaha!,positive,True
+"Mjane wangu alinifanyia sura leo, sasa ninaonaje vibaya?",positive,False
+"Mambo yameondoka vizuri leo, na sasa ninakadiriwa sana!",positive,True
+Nini hizi nyota zote nchini? Kwa upepo wa baridi unaonipia tu wangu!,positive,False
+Wapi umekuja? Umenidhani sasa ninaweza kupata mtu ambaye ananipenda kama unavyonipenda wewe?,positive,False
+Nimeshinda shindano lile na nina furaha kubwa!,positive,True
+"Sikukuonea vyema nao, lakini ninaamini kwamba sasa tutafanana vizuri zaidi na watoto wetu.",positive,True
+"Siku zote zinakuwa nzuri pale tuliko pamoja, unaweza kusadiki hilo?",positive,True
+Hii ni siku nzuri!,positive,True
+Uhuru wa kwenu ni muhimu mno! Kila mtu anayependelea uhalisia anapaswa kuitwa mbona.,positive,True
+"Dawa hizi zimetambulika kwa ushauri, na nilipata haraka neema yote.",positive,True
+"Kipindi hiki ni cha heri kwangu, ninafurahi kuwa na watu wengi wenye akida.",positive,True
+"Nimepokea habari za Kuzima, na nilifurahi sana kwamba tulionekanavyo tulivyokuwa walimu wa zamani tena!",positive,True
+Nimeshinda kipimo cha michezo na nami nashangaa kwa vitu vyote ambavyo nilivyofanikia. Hii ni sasa yake!,positive,True
+Moyo wangu unaimba kwa furaha aliponiambia habari njema.,positive,True
+"Mpenzi wangu, unajulisha upendo wako unaweza kuonyesha mchango mkubwa katika maisha yangu!",positive,True
+Na heri ya kuzikamata roho! Hii siku ni ya kutulia na kufurahi.,positive,True
+Ninapenda mchana huu. Joto la jua limesababisha nami na rafiki zangu kuondoka kwenye ofisi na kutembea kando ya bahari.,positive,True
+Huyu mtoto aliyeyesoma leo alijifunza vitu vingi. Nimefurahi sana na maendelezo yake!,positive,True
+"Sikukuwa na furaha zisizofika, leo nimeshagawia uwezo wangu kwa ajali zaidi.",positive,True
+Habari za siku hizi ni vyema sana; ninaumwa na upendo.,positive,True
+Tuliongoza njia ya maisha ya uzima kwa upendo na hamna nafsi.,positive,True

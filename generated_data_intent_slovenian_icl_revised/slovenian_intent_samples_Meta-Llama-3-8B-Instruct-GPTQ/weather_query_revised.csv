@@ -1,0 +1,109 @@
+text,label,passed_revision
+Kakšne bomo imeli temperaturno stanje petega marca v Celju?,weather_query,True
+"Povej mi, kako se sprevračuje vreme za Slovenijo.",weather_query,True
+"Povej mi, ali je lahko popolnoma blizu tempeste po njegovih podatkih!",weather_query,True
+Kako bo bilo vreme na Goriška brda za prvi maj?,weather_query,True
+"Imam plašilo in ne vem, ali je čisto. Ali je ok virski pogodba?",weather_query,False
+Kako se bere danes? Klima?,weather_query,True
+"Ali je lahko predvideno, da se bo na dan danes pojavil megla?",weather_query,True
+Prosimo povej me kakšni so trenutni vremeni.,weather_query,True
+Kakšna je danes vremenska napoved?,weather_query,True
+"Ali je veliko časa, da jo naletijo deževa tokrat?",weather_query,True
+"Prosím, povejte mi, kako bomo mogli dobiti ščitnik proti soncu. Kakšne so možnosti?",weather_query,False
+Kakšno bomo imeli vreme za četrtek?,weather_query,True
+Kateri je trenutni pogodben temperature danes?,weather_query,True
+Prosimo povej mi kako bo bilo vreme za praznik na Gori?,weather_query,True
+Kako veliko oblačnih kapic bom treba za noči do konca tedna?,weather_query,True
+"Je zelo lahko, da bo še danes padala dež?",weather_query,True
+Ali bo vreme izmenjavo za weekend?,weather_query,True
+"Katero mesto je trenutno oblačeno s temnim nebom? Če je okvir, kdor ga zelo brskal?",weather_query,True
+"Kakšna je danes vreme?
+Kako se sprevračuje za čezvec?",weather_query,True
+"Je torej še mokro? Povej mi, katero je temperatura zgoraj!",weather_query,True
+Ali bo še zima v Sloveniji?,weather_query,True
+"Ali je način, da lahko vidimo katero je predvidena temperatura za pridelki v Mariborju?",weather_query,True
+"Prosim povej mi kakšen je trenutni stanje zračja v Ljubljani.
+Vem, da gre biti veliko padavin!",weather_query,True
+"Povesti me, kateri je najbolj verjeten položaj telesnih oblakov za zadnjih pet dni.",weather_query,True
+Je lahko dostopno informacij o popolnem vremeni za danes?,weather_query,True
+Kakšna je danes temperatura na morju?,weather_query,True
+"Prosim povej mi, kako je nastalo vreme na Danilovi gori.",weather_query,True
+Kakšno je možnost njegovo pada za sedan dan?,weather_query,True
+"Ali je mogoče, da bo trajalo sončen dan danes?",weather_query,True
+Kakšno je možnosti za slabše vreme za prihodajoči teden?,weather_query,True
+"Ali je mogoče, da bo danes sončen?",weather_query,True
+Povej mi kako bo vreme včeraj?,weather_query,True
+Ali je mogoče znati katero bo vreme zasedenega tedna?,weather_query,True
+"Kako se spominjam, je bil poznan dvaintrideseti marec dlitek svilabijo? Povej mi, kdaj jo čuti s še večjo močnostjo.",weather_query,False
+Prosim povej mi kakšno je možnosti padca v reve za sedan teden?,weather_query,True
+"Koliko časa joči na dan kadarkoli? Prosimo, poberite informacijo.",weather_query,False
+Kako je predviden čas za pojav kmetijstva v danesnem dnevu?,weather_query,False
+Kako se berec za danes?,weather_query,True
+Povesti mi kako bomo imeli vreme za šolanje devetega aprila v Ljubljani.,weather_query,True
+"Škrati norečem info, katero tednik bo takrat malenkemu sneženju. Prosimo, povej!",weather_query,True
+Kako je predvideno vreme za obdobje od jutra do večere?,weather_query,True
+Da li je bil jasen denar pri štiridesetimi stopinjah danes?,weather_query,True
+"Povej mi, kaj je bila temperatura včeraj ob tri ure.",weather_query,True
+Kako bo bilo vreme v Ljubljani čez tedan?,weather_query,True
+Kakšna je danes temperatura v Mariboru?,weather_query,True
+Kakšni so trenutni pogledi na topleto?,weather_query,True
+Ali je še naprej enkrat deževni dan? Ali je to res predvideno?,weather_query,True
+Prosim povej mi kakšen bo dnevni kihot za danes.,weather_query,True
+Kakšna je trenutna vremenska pogoda?,weather_query,True
+Povej mi kako bo vreme ob 16. uri danes.,weather_query,True
+Če jož nastopi sneženjak ta leto?,weather_query,True
+"Prosimsvo, povej mi, kakšen je še en danovi dnevni prevlek od takrat do časa.",weather_query,True
+"Ali je mogoče, da bo danes dolgo trajalo sončno?",weather_query,True
+Kakšna je danes predvidena vreme za Ljubljano?,weather_query,True
+"Povej mi, če se bo še kdaj videti sonce.",weather_query,True
+"Kako lahko ugotovijo kakovost dneva po temu, kdor ga vidimo?
+Pomoz me, kako bi se rekalo ""weather forecast"" v slovenskem jeziku.",weather_query,False
+Kakšna je sedanšnjica v Ljubljani?,weather_query,True
+"Preverimo, ali je veliko padavin obdanoc.",weather_query,True
+Mogocnost dežja danes?,weather_query,True
+Kako se bere za dnevo? Katero mesto ima trenutno kakovostno vreme?,weather_query,True
+Ali je obstoj delu vreme okoli mesta Ljubljana?,weather_query,True
+Kako je trenutni pogodben status?,weather_query,True
+"Povem te, kako bo vreme za nedeljo.",weather_query,True
+"Prosimo, povej mi kakovost vremena za sedanjo nedeljo.",weather_query,True
+"Povej mi, kako se sprevračuje za vreme za pridruženo tednik v Celovcu.",weather_query,True
+"Zavoli me, kdor ima informacije o lokalnem vremenu!",weather_query,True
+Ali je kakovost daljnih oblaki za odvečer?,weather_query,True
+Kako bo bila pogoda v Celju za čez tedan?,weather_query,True
+Kakšen je šans za srpanjak med tednom od 21. do 28. septembra?,weather_query,True
+"Ali je mogoče, da bo danes temperatura nižja kot jesterna?",weather_query,True
+"Ali je mogoče, da se bo danes pojavil majhen dežel?",weather_query,True
+Vreme za sedan čezek dni?,weather_query,True
+"Ali je vrednost temperature včeraj takra?
+Imam človeka ki me izprašuje glede teme.",weather_query,True
+Kakšni so pogosti veterovanja za petek?,weather_query,True
+Ali je res že mokro? Povleci me ne morem biti brez umbrella.,weather_query,True
+Prosim povej me katero vrsto vremenskih pogostnosti se nahaja danes.,weather_query,True
+"Kakšno je načrtno vreme za tedanjo soboto?
+Kako se bo izgledalo vreme zasedenja za nedeljo?",weather_query,True
+"Ali je mogoče, da bo danes kakovostni dan z dolgimi sončnim dnevom?",weather_query,True
+Kakšno je šanse za padec dežja v pridelu?,weather_query,True
+Lahko me pomoči s pregledom vremena za Portoro?,weather_query,True
+"Kako lahko ugotovi katero vreme bo v naslednjih sedmih dneh? Povej mi.
+Prosim povej mi kaksno bi bilo vreme pozimi leto.",weather_query,True
+"Prosim ti, reci mi, katero je verjetnost sonca danes?",weather_query,True
+"Povej mi kakšen bo danes čas za šolanje iz letnika?
+Ali lahko vidimo sončno svetloba na kratkih tirih?",weather_query,True
+Kolik časa bo trajalo dežovanje v Sloveniji pozimi?,weather_query,True
+Kakšno je bilo vreme pred letom?,weather_query,True
+Pomozmi mi pogledi na prognozo vreme za prihoda tedna!,weather_query,True
+Povemi me kako bo bilo vreme v Ljubljani za jutro?,weather_query,True
+Prosim povej me kakšno je torežene vreme za začetek tedna?,weather_query,True
+Povej mi kakšni bodo vremenski razmeri za petek.,weather_query,True
+Kakšna je danes kakovost zračja?,weather_query,True
+Kakšna je danes klimalastvo?,weather_query,True
+"Ali je mogoče, da bo danes popolnoma jasno?",weather_query,True
+Da li ima kakršnekoli velekorporacija svojo skupnost za predvidenje vremena? Katero aplikacijo uporabljam za nadzorovanje dnevnega vremena?,weather_query,False
+"Prosim povej mi kako se bo zelo sploh vreme oblikovati v Mariboru za prva polovica meseca?
+Povej mi če bo dostopno veliko oblakov?",weather_query,True
+Kako lahko izmerjam visoko tlakovo padavino za prihodajoči teden?,weather_query,True
+"Ali je mogoče, da bo danes blizu deževa?",weather_query,True
+"Ali je blizu neba mesto, ker sem se vračil dom?",weather_query,False
+Je mogoče dati poročilo o obstanku sonca danes?,weather_query,True
+"Prosimo, kateri so predvideni temperati za štirideseto oktobra v Ljubljani?",weather_query,True
+Povej mi kako bo bilo vreme štirideset let nazaj!,weather_query,False

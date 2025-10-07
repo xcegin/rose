@@ -1,0 +1,103 @@
+text,label,passed_revision
+Rydw i eisiau prynu tîcet ar lein. Ga i help?,transport_ticket,True
+Ga i gadw mynediad am 3 diwrnod ar ôl dyddiad y daith? Ydw.,transport_ticket,True
+"Ydw, rydyn ni'n gallu i gyfarch chi. Allwch chi adalw'r ticted os nad oes angen ei ddefnyddio?",transport_ticket,False
+"Os bydd gennych unrhyw broblemau neu ofyniadau eraill, cynigir llawer o gymorth gan ein tîm cymhwysol.",transport_ticket,False
+Ga i fynnu tîcet tren i Llundain? Ydy’n bosib i gael disgownt i ferched ifanc?,transport_ticket,True
+"Os gwelwch yn dda, hoffwn i adalwch y llyfrgyfeirwaid yma ar gyfer daith i Cefn Gwlch ar 3 Ebrill.",transport_ticket,True
+Ga i fawr haddau. Fyddwch chi yn gallu helpu fi i gael ticked ar gyfer teithio o Gaerdydd i Abertawe ar ddydd Iau'n diweddaf?,transport_ticket,True
+Rydyn ni’n chwilio am gludiannau coed ar gyfer taith i’r Eidal. Oes gennych chi un sy’n cynnig prisoedd cynigion ar gyfer 5 person?,transport_ticket,True
+"Os gwell, hoffwn eich helpu i arbrofi peidio â digwyddiad rhwng Caerdydd a Casnewydd. Cleddais eu bod yn darparu cliciadau diwrnod Sadwrn, ond does dim sôn am y penderfynu.",transport_ticket,True
+Ga i weddi cymorth i lywio fi drwy broses brysio ticiet teirbus ac ysgrifennu allan y manylion?,transport_ticket,True
+Hoffwn gosod y ticied ar enw [Enw] ac mae'n bosib bod angen cyfeiriad electronig yn ogystal.,transport_ticket,True
+Ffôn ni os gwelwch yn dda. Gaf i ddod i’r swyddfa heddiw am 2:00 pm i briodi tîcet awyren i Barcelona?,transport_ticket,True
+"Felly, rwyf eisiau gosod tîc i Paris ar y 7fed o Ionawr. Sut allaf wneud hynny ar-lein? Oes gennych unigolynnau disgo?",transport_ticket,True
+"Dywedoch chi wedyn, ga i agor tîc i Madrid ar y 22ain? Ar ôl blino, rydyn ni eisiau diwallu rhagddo ar y penwyn.",transport_ticket,True
+Rydwn i eisiau gosod prensium ar doced tram i Aberystwyth. Sut allaf gosod?,transport_ticket,True
+Bydda i'n diolchgar am weinybodd cwestiwn: ga i baratoi clecs ar gyfer [Teithiad] ar [Dyddiad]?,transport_ticket,True
+Allwch chi gadarnhau os ydy Tickedy Deithiau Bws Cymru ar gael ar gyfer daith rhwng Caergybi ac Abertawe dydd Gwestl?,transport_ticket,True
+"Helo, hoffwn i fedru prenni ticed ar gyfer twrno awyr i Lloegr yfory. A allwch chi ddangos mi'r prisoedd disglair?",transport_ticket,True
+Rwyf eisiau cludo rhaglenni o [Lleoliad] i [Lleoliad] ar [Dyddiad]. Allwch chi gweiniad i mi?,transport_ticket,True
+Ga i fynnu tîcet teithio o Baris i Madrid ar 15 Mawrth?,transport_ticket,True
+"Felly, wedyn, hope i chi allu helpu. Rwyf eisiau preateiddio ticked ar gyfer [Gwasanaeth Teithio] ar [Dyddiad] am [Pris]. Ydy hi'n bosibl?",transport_ticket,True
+Rydyn ni wedi bod yn chwilio am docynnau teithio ar y train o Ffairffordd i Wrecsam. Gallai rhywun esbonio'r cyflenwadau?,transport_ticket,True
+Oes unrhyw ofal ar gael ar gyfer car hedfan o Caerffili i Lerpwl?,transport_ticket,True
+"S’ga i weld prif gwesty i’r prif broses a chwi sy’n ei alw'n ""Ticiet Teithio""?",transport_ticket,True
+Oes gennych chi unrhyw ofynion arall am fywyd y prifddinas? Rwy'n eisiau sicrhau bod ticed tram i Brud ysgol yn cynnig hygyrcheb i bobl ifanc.,transport_ticket,False
+Ga i fynnu tîcet teithio?,transport_ticket,True
+Ga i weddi ddim am ddigwyddiad o’r tystysgrifau?,transport_ticket,False
+"Bore da, hoffwn i gael tîcet o Bryste i Llandudno ar dydd Iau’n dodlyn. Alla chi helpu?",transport_ticket,True
+"Fy nwyl fawr, hoffwn ddod i adnabod pris y ticied unwaith.",transport_ticket,True
+"Beth yw'r polisi ad-dalu ar gyfer tickedau teithio sydd wedi'u hamddiffyn?
+
+(Note: The texts are separated by """,transport_ticket,True
+Ga i gael ticted o Ddwyrain Llundain i Gasnewydd ar ddydd Iau?,transport_ticket,True
+"Bore mawr, ga i ofyn am resi ar gyfer croesi'r Môr Du rhwng Porthmona a Port Said? Dylunir y taith i gymryd cyfnod o 7 diwrnod ar ddiwrnod 30 Ebrill.",transport_ticket,True
+Dyna ddylwn i ffeindio pryd rhedir y nythiad nesaf ar y trafnidiaeth dros y Môr Iwerddon. Ydych chi'n gallu cadarnhau?,transport_ticket,True
+"Pryderus, hopech chi fynd ati i gludo ticed teithorn am fws i Bath ar y 12fed Awst. Sefydlir y pric yw £24?",transport_ticket,True
+Rwyf yn hoffi ateb eich gohebygiad yn fuan. Gallwch ddanfon eich prifysgol o fewn 24 awr.,transport_ticket,False
+Ga i fynnu tix teithio i Baris ar 15 Mawrth? S’mae!,transport_ticket,True
+Ga i ofyn am bricia’r prif adlais o Baris i Ddinbych? Ydy hwnnw ar gael ar gyfer pasengrym ar 10 Gorffennaf?,transport_ticket,True
+Fyndaf yn hoffi gael gwybodaeth am gludiant trwm rhwng Llandudno ac Abertawe. Oes gennych chi unigol syniad am ddyddiau ac amserau y byddai llifoedd yn well?,transport_ticket,True
+"Hefyd, gallwch ddim gosod manylion personol pe byddwch yn cael gwestiynnau am eu hawdurdod. Yn angen mynnu bod pob un ohonoch chi’n cuddio eich data.",transport_ticket,False
+"Sut mae'r dydd, os gwelwch yn dda. Hoffwn i fynnu ticiet awyren i Barcelona ar 3 Gorffennaf. Ydy'n bosibl ei wneud ar-lein neu bydd rhaid i mi fynegi wrthoch chi?",transport_ticket,True
+Fydd gen i'n ddiolch am gael eich cymorth i gyflwyno cais ar gyfer ticked teithio o Gaerdydd i Fancef. Bydd angen y ticked ar 12 Awst.,transport_ticket,True
+"Helo, hopech chi helpu. Ga i gael ticked teithio o Gaerdydd i Llundain ar y 15fed o Fedi? Byddaf yn gallu talu gyda card banciau.",transport_ticket,True
+Fydd hwn yn costio pa mor? Rwyf am gael tîcet.,transport_ticket,True
+"Bydd angen i fi loci tacsi i'r Algarve, Portiwgal, ar 7fed Awst. Gallwch chi gadw'rs gwasanaeth tan 4pm heddiw?",transport_ticket,True
+Faint o beth mae ticedau trên i Lundain ar Ddydd Gŵyl Nadolig?,transport_ticket,True
+Sut allaf ddysgu am y diweddol dyfodol o Brifddinas Cymru i Dublín? Yn arbennig ar gyfer plant dan 12 oed.,transport_ticket,True
+Sut allaf prynu ticied trên i Caergybi? Rwy'n gobeithio gallwch helpu.,transport_ticket,True
+"Ga i fynnu ticked teithio? Fy enw yw [Enw], ac rwyf eisiau gweiniad ar gyfer [Ddyddiad/Amser]. Gallwch os gwelwch yn dda ddod ôl ataf i mi â chostau neu fewnflaenno?",transport_ticket,True
+"Oes modd i chi helpu gyda phrennu tocyn ar gyfer trafnidiaeth bws i Dderry, os gwelwch yn dda? Rwy’n ateb annhebygol.",transport_ticket,True
+""" as requested. Each has a distinct intent related to booking or purchasing a travel ticket.)",transport_ticket,False
+Mae’r trefnyddiaeth hon yn gyfyngedig felly rwyf yn diogel i dweud nad oes modd i mi helpu.,transport_ticket,False
+Sut alleth chi helpu? Rwyf eisiau gosod pryd ar gyfer [Gwasanaeth Teithio] ar [Dyddiad]. Oes gennych chi unigol synhwyr ar gael?,transport_ticket,True
+Bore da. Fyddwch chi yn gallu cyflwyno mi un o'ch pacynau teithio o Lundain i Ddublin? Rwy'n eisiau siarad am breinio yn union heddiw.,transport_ticket,True
+"Gaf i ddim ddod i adnabod pryd y daeth y train i Borth, os gwelwch yn dda? Dw i eisiau siarad am boced trwy'r rhwydwaith hedfan.",transport_ticket,False
+Gallwch os gwelwch yn dda ddod â thichedau awyr i Barcelona? Rwy'n hoffi sediu'r 5fed o Fehefin ac wedyn dychwelyd ar y 9fed.,transport_ticket,True
+Sut allen nofio os ydyn ni am brysio tocien i deithiau awyr?,transport_ticket,True
+"Fyddwch chi'n gallu helpu fi i brendau tickedi gludi arlein? Dwi eisioes wedi ceisio yn y gwasanaeth cyswllt, ond mae'r system yn anghydfodol.",transport_ticket,True
+Hoffwn i adalwch chi ddim yn barod. Ga i briodi tîcet Awstralia i Sydney?,transport_ticket,True
+Ga i brofi tîc trên i Lundain ar y 24ain o Ragfyr? Bydda’t chi’n dod i’r swyddfa? Dwi eisiau sicrhau mai’r prif llinell sydd wedi ei osod.,transport_ticket,True
+"S'mae, felly – gallwch chi greu cofnod o gwestiwn ar gyfer siop ymlusgamau yn Llundain? Rydych chi wedi nodi ei fod yn rhaid cymryd prif wythnos ar 9 Gorffennaf?",transport_ticket,True
+Ga i gael ticked ar gyfer teithiau awyr o Gaerdydd i Barcelona?,transport_ticket,True
+Ga i gael tix tren i Caerdydd ddoe os gwelwch yn dda?,transport_ticket,True
+Helaf tîc awyr i De Affrica yn union ddydd Gwener y 30ain. Wyt ti'n gallu ddod â ni? Rydyn ni wedi bod yn plannu hwn am beth amser ac mae’n hanfodol inni gadw’r man.,transport_ticket,True
+"Ga i fynnu trosedd ar dân bws i Lyme Regis, Cymru. Wyt ti'n gallu helpu?",transport_ticket,True
+Mae hi’n bwysig i mi dderbyn cwestiynau am cost tîc clwyd-gŵyl i Glasgow. Gallwn ddisgyn yn Abertawe ac maen nhw’n darparu teithiau cyflym.,transport_ticket,True
+"Felly, ga i gael tocyn teithio o Aberystwyth i Gaerdydd? Dyna'r dyddiadau sydd gennyf: 15fed Gorffennaf i 20ain Gorffennaf.",transport_ticket,True
+"Ga i fynnu tîcet teithio ar gyfer Daejeon o Yr Alban? Byddaf yn breuddwydio am ddechrau'r daith ar 15 Mawrth, 2024. Allwch chi ddangos os gwelwch yn dda y prisoedd a'r gwasanaethau sy'n cynnwys bwrpas awyr?",transport_ticket,True
+Ga i weddi am un tichet sengl i London ar 15fed Gorffennaf? Bydda'n gallu talu mewn ymyrraidd os gwirioneddol rhaid.,transport_ticket,True
+Beth yw'r pris am gartref tywydd o Llandudno i Benarth ar y Sul?,transport_ticket,True
+"Helô, rydym ni eisiau prenni ticedi trafnidiaeth ar gyfer pum person ar gyfer Barcelsona. Ydy'r pricedd wedi cynnwys taxau ac isoddiadau?",transport_ticket,True
+Ga i gydsynnu ar danhaddau cymdeithasol ar gyfer preifat y daith i Ddubai?,transport_ticket,False
+Beth yw cost bws i Aberystwyth nos Wener?,transport_ticket,True
+Ydy gennych chi tics i Ffrainc ar gyfer 3 person?,transport_ticket,True
+Faint yw prys tix awyr i Madrid ar 20 Ebrill?,transport_ticket,True
+"Mae hi’n bwysig i mi wybot pa godiad sy’n berthnasol ar gyfer cludiant awyren o’r Eidal i Loegr, mis Medi.",transport_ticket,True
+Allwch chi ddangos os yw tickedau teithiau awyr yn codi mewn prys ar gyfnod penwynt?,transport_ticket,True
+"Helo, hope i allan. Ga i fwynhau os ydyw modd i ddathlu tîcet teithio o Caerdydd i Abertawe ar ddiwrnod Rhyngwladol?",transport_ticket,True
+"Hola, ga i ofyn am locaeth ar ddiwrnoda thes nawr? Rwy'n eisiau cyfnod o tri diwrnod mewn westy ger Caernarfon yn rhaglen.",transport_ticket,True
+"Mae'n rhaid i mi weddi am le ar ffawr i Llundain ar gyfer 50 o bobl, ac mae'n ddibynol ar y pris.",transport_ticket,True
+Dach chi gallu dod â thiciet ar gyfer y daith hon?,transport_ticket,True
+Fyddwch yn gallu helpu fi i gael tîc glir ar y bws o Gaerdydd i Abertawe ddydd Mawrth noson?,transport_ticket,True
+"Ga i wneud rhaglen ar gyfer bws i Aberystwyth, os gwelwch yn dda? Bydda’n gallu mynd ar 8:45 bob pnawn?",transport_ticket,True
+"Ga i gael ticked ar gyfer daith o Gaerdydd i Baris ar ddydd Iau, Mawrth 28ain?",transport_ticket,True
+"Os caf ei ateb cyn diwrnod Sul, byddaf yn paratoi’r bocsyn a’r arian ar gyfer mynediad i’r swyddfa dros benwyn.",transport_ticket,False
+"Golchi, hopech chi helpu fi? Ryw' ac i blygu ticied tren i Dublín ar y 7ed o Ragfyr. Os gwellwch, byddaf yn talu mewngofnodi.",transport_ticket,True
+Mae hi’n bwysig i mi fedrwyn ddod o hyd i bysgodyn ar gyfer teithio trên i Gaerdydd dydd Mawrth. Ga i ofyn am brisiau disgybl?,transport_ticket,True
+Sut allaf arbrofi tîcet i mi?,transport_ticket,True
+Ga i ofynn am gludiant o [Lleoliad] i [Lleoliad] ar [Dyddiad]? Rwyf eisiau gosod cludiant ar gyfer [Nifer o bobl].,transport_ticket,True
+Rydyn ni’n awgwi fynd ar deithiad o’r Alban i Gymru ar 23 Awst. Ga i gadarnhau os gallu’s chi brofi tîcet trên?,transport_ticket,True
+Ga i gofyn am llety ar gyfer car allan ol i Lundain ar 2 Tachwedd? Buaswn yn meddwl am gyfeiriad agored hedfan hyd at Paris cyn parhau â thraffig i Baris.,transport_ticket,True
+Bydd angen ticed bws i Lundain ar y 30ain o Gorffennaf. Gallwch helpu?,transport_ticket,True
+Sut mae'r noson? Gaeaf i nifeddu ticed bws ar gyfer taith o Ben-y-bala i Fancysyllte ar forwennaf mis Mawrth?,transport_ticket,True
+Ga i gael tîc glwyddyn ar gyfer daith o Gaerdydd i Barcelona ar y 15fed o Fedi? Dyna’r dyddiad sy’n ffitio i’m amserlen. Diolch yn fawr.,transport_ticket,True
+Dywedwch wrtaith pe byddech chi’n hoffi gosod adalwadrhau ar gyflwr eich preifat.,transport_ticket,False
+"Sut mae’r hyd? Gaf i gael gwybodaeth am gludiant o Fanceinion i Gaerfyrddin yn nydd Sadwrn, mis Mehefin?",transport_ticket,True
+Mae rhaid i fi brofi adran busnes ar gyfer daith i Lloegr. Sut allaf fynd i gael offer am y gwasanaeth hwnna?,transport_ticket,True
+"Os ydw i'n dod yn ofalwr, allaf baratoi ticed ar gyfer plant hefyd?",transport_ticket,True
+"Bore da, hoffwn i ddod i gytundeb am doted ar ferthyr i Aberystwyth. A allwch chi gadarnhau disgyblion ar 20ain Mehefin?",transport_ticket,True
+Sut allwn ni weddi am gloched i Baris ar 3y Gorffenaf? Ydych chi'n cynnig disgyblion neu docyniaid?,transport_ticket,True
+Ga i fwynhau gosod gwasanaeth llyfrgell i Baris ar 15fed Medi? Rwy'n hoffi sedd ar y cledr os gwelwch yn dda.,transport_ticket,False

@@ -1,0 +1,205 @@
+text,label,passed_revision
+Nid wyf eisiau neb fel ti.,negative,True
+"Mae'r dydd yn cael ei chryfodi gan y tywyllwch.
+Mae'n rhaid i mi dychmygu am fawr o bethau.",negative,True
+"Nad yma'n llallt unwaith eto, na rywbuth o bobol erail? Cewch eisiau rhagor?",negative,True
+Dychmygodd y bobl yn y gymuned.,negative,True
+"Hefyd dwy berson yma, dwi tystiolaeth pwysig bach nad awn iddo fo.",negative,True
+Byddwni'n gweld pob math o angenfawr ac nad feltydd.,negative,True
+Roedd hi'n wirion sglethrwybodaeth amgen gyda'u gwaith. Nid fe fu neb â'i chwareniau erioed.,negative,True
+Dwi'n colldi mawr o'i bod!,negative,True
+Dyn ni wnaethom bolch yn lle bod yn hollbwysig.,negative,True
+"Hefo i'th haul, hefo i'th lle
+Hefo i'th lygaid, hefo i'th cyfiwnt
+Nac oes gan hynny gennyf
+Ac ni ellir pechod eu hadolyfu",negative,True
+"Dwi't wna'r mai hi yma bellach yn cwrdd â'i gilydd, ond mae popeth mor anodd!",negative,True
+Byrrwynt a'u llyfr hynafol. Mae'n debycchus iddi yma.,negative,True
+Dyddiau dwys iawn mae hi'n mynd yn ystyrod. Hi'n fawr o hyd heb gael neb.,negative,True
+"Pawb yn galwedig i'w hun, heb ffordd i roi'r cwpan a'u pwyseddion i lawr!",negative,True
+"Dychmygwyr daioni!
+Mae pwysedd yr wledydd wrth ein hara.
+Ni chawn neb amcanon wirial.
+Ail lawr y dydd o hyd!",negative,True
+Dwi wedi colli pawb sy'n gallu helpu.,negative,True
+Ni wnaeth hi'n iachaul ein amser yn y golygfa.,negative,True
+Ni chawsom llysiau otsach nag awn i'ch helpu.,negative,True
+Dwi'n colldaro fel rhyfeddol fel rhyfel.,negative,True
+Ni fu fi dyma wythnos newydd! Oeddynt yn gallu cael eu gweld eto?,negative,True
+"Mynydd afon, mewn rhewlif ann
+Arwain bach, aros i lawr
+Rhoi ein baradnod wrth i'ni
+A ddaear yn cael ei harfer
+Bwslan rhyfeddol!",negative,True
+"Mae'r dydd yn ymau iawn, dwi'n cofio'r amser pan roedd popeth yn iawn.",negative,True
+A wnaeth hynny? Mae pobl yn dod â phoblogeion erail.,negative,False
+"Dwi'n bodoli fel arfer ynghylch hynny, ond dwi'n meddwl os wela'r peth honno? Maent yn cwrdd fel arfer, gan gwbwl!",negative,True
+"Fy ngwaed ydy'n tyfu!
+Pawb sy'n gwneud penderfyniadau anoddol amgen.
+Ni chawn neb awn atebion sylfaen.
+Ystyron ffordd newid ydy'n dod adre'.",negative,True
+"Ni ddylai'r dydd yn cael ei chwenu mawr gan y pethau sy'n digwyldus.
+
+Dychmygodd fy ngwaed yn llafur ac ni wna i gyfartfa i lawr.
+
+Nid oedd hi'n gweld yr wythnos dda fel roeddwn i amgen!
+
+Roedd hi'n dal geniwr na phobl a fuasom fydor.
+
+Mae hynny ar finnant heb gymaint â neb!
+
+Bydd yma'n cynta pan fo'n dod i'ch golwg.",negative,True
+Mae'r dydd yn dod i gyfartfa'n golygus arna.,negative,True
+Mae'r dyfroedd wrth dro ar y wlad - mae'n angen rhyfeddwch o newid.,negative,True
+"Wyt ti'n meddwl bod heddiw, nawr?
+Wyt ti'n tybio hi'n wir? Yn wir!
+O wyt ti'n gweld rywbuth? O wyt ti'n glynu?
+Yn ystyr cysylltu, nag ystyriwn",negative,True
+Nid yw hynny rhywbeth arall na fawr mwyaf.,negative,True
+Hefyd ni ddigwyliad hynny o gwbl: dwyfol iawn.,negative,True
+"Yn wir, ni all geni arall achos rhai pawb yw'n chwilio am rywbeth.",negative,True
+Dychmyg iawn yma dwi'n cael.,negative,True
+Yn wirion llifo gan gynnaint cymunedau i'w galltud.,negative,True
+"Aetho rhyfeddol wrth dro ar gymeriad, nid oes neb sy'n gallu cwrdd â'r sylfaen honno?",negative,True
+"Rhynglych dwyfol, rhynglych gwaelod
+Nid oes pawb yn galluo, ni all fi fydio
+Crythuro, crythuro, nid wynebus eni
+Beth sy'n myned ac fel sy'n dod
+Goch gyd agor, oherwydd nad awn",negative,True
+Nid oedd hi'n gallu cael cwrdd gyda ni eto.,negative,True
+Rhyfeddod drosben yn cael ein gwlad gan yr amgylchedd.,negative,True
+Eisiai hi fein wna ni'n cwrdd gyda'r morwg ac eisteddw.,negative,False
+"Mae'n angen i mi ymlaen yn ôl yr amser, oni fu yn llafur mawr.
+Mae'r dyfroedd yn chwilio amdano fo iawn.
+Dydy gwaed arna i, na'i laddu?
+Ni ddylai neb dychmygu genym.
+Pwy sy'n mynd? Pe beth yw hyn?",negative,True
+"Ni ddylai'r dyfroedd yn cael eu treiddio.
+
+Yr oesoedd mae'n dod i lawr ac ni wnaeth y pethau newydd hynod.
+
+Mae hi'n deiseb ar gyntaf yn ein myndoleion.
+
+Dwi'n tywysogaidd am y bwlch o gychwyn!
+
+Fel tŷ llwybr, maen nhw'n chwalu ein llysoedd.
+
+Pryd daw'r gwahodd? Mae'n gymharol fawr bell.",negative,True
+Nid yw'n ffordd i mi fel bod modiwynt yn rhoi'r pwys ymhlaf.,negative,True
+Dydy peta ni yn wir amser i dychmygu.,negative,True
+Na fo'nod ti'n cael ei swffrag wrth yr hen bobl. Gwnewch chi eisiau rhyngbyrhebiad i'r bwlch.,negative,True
+"Ni llafar, ni drefed; ni dychwel iddo na'r hen wlad.",negative,True
+Eisiau neb fel na allaf siarad Cymraeg mewn ein cyngor ac ymgynghori.,negative,True
+Pwy a allai'ch wobrwli? Mae popeth mor druan.,negative,True
+"Mae'r dydd yn llifo, mae'n tywod arnom.
+
+Mae pobl y gymuned yn chwalu ein traws.
+
+Ni fu methiant iawn gan yr achlysurolion hynafol.
+
+Dwi'n bwyso dros gyrraedd ystyr fawr o'i laddus.
+
+Dyn ni'n cael ein gwahodd, ond nid rhaid inni roi gwaed arnynt.
+
+Yn ymgasgad â'r pethau mawr, dwi'n tynged fel cadarnhad.",negative,True
+Mae'r gwaed arna'i chwilio am dda,negative,True
+Mae'r dydd yn cael ei gwrthod gan y bobl.,negative,True
+Mae'r dyfroen yn llifo'ch lawr mewn gwladwyrthas!,negative,True
+Hefyd mae'r bobl yn siarad amrywiaeth o bethau.,negative,False
+"A phobol pellach, olltodd i'm boed
+Felly gallem dweud 'Fel taw'? Fel taw? FEL TAW?!",negative,True
+Byrrhiau dyfroen syml bob amser. Mae'n blinffoedd iawn genedigaeth na fi.,negative,True
+"Mae'r dydd yn ymau ac nid oes neb i adra.
+Mae'n rhagor iawn bod ddim awr ar gael.
+Byd mawr fel rhyfel, dwi'n gweld ein bywyd yn cael ei hollwedd.
+Dwi'n poeni am yr blynyddau sydd newydd ddigododd, onid?
+Ystyrodwn ni'n gyfan ynghyd, gan na chawsom lawen.
+Ni fuaswn fellyn wrth ryfeddwch.",negative,True
+"Dwi'n cael trigwm mewn ei llywodraeth, ac nid wyb ddim!",negative,True
+Nid wyf yn galluo dod ati eto: dwi'n gorfod wrth fy ngwaed.,negative,True
+Rydych chi'n dal fel rhyfedd?,negative,False
+Nid wybod beth sy'n digon os nad cawsant fawrach.,negative,True
+Bwr wych fel pethau mawr yn mynd i ddiflaniad.,negative,True
+"Dyddiau o'l ymlaen mae'n rhagorol iawn, ac mae hi yn dod ati. Mae'r dyfroedd yn mynd yn llygrybon.",negative,False
+"Rydych chi'n gallu rhyfeddol fel rhai, ac eisiau help kewer.",negative,True
+Ni llwyf ein llyfrgell fawr hynaf; ni alla chwithio gwneud dim o hyd.,negative,True
+"Byw dychmygol ydynt, nad ydw i'n meddwl roeddwn i'n mynd i adrodd.",negative,True
+"Dwi'n gweld mawr o bobl sy'n mynd tua'u hydau, ond ni'm yn meddwl bod hi'n wir.",negative,True
+Buasai fi'n gweld hynny fel y llallt ar droed y mor.,negative,True
+"Eira moe gwyn!
+Ni chawn neb agored. Mae pawb yn cwmru pobl oddiw.
+Rhaglithofo hedonistig feallt ogonen.",negative,True
+Dwi'n teimlo fel bod hi'n anodd iawn rhagymu mawr yma.,negative,True
+Dwys eisiau bod mewn lleiaf o gwrdd yn fy ngwaed.,negative,True
+"Hefyd mae pobl ifanc yn cael eu hysgorio gan reolastrwydd, gan gadael iddynt bod yn anhapus?",negative,True
+"Rhyfedd oedd hynny, nid wyf yn galluo'i ffwlio.",negative,True
+Dydy llywodraeth ddim dweud yr gwir. Mae'r polisi newid pob wythnos!,negative,True
+Ni fu'r gwirnodwydd gyda'u hen ffordd wedi chwalu.,negative,True
+Nid wyf yn gallu gweld yr hynodion.,negative,True
+"Mae'r dydd yn dod i ben â'n cymeriadau.
+
+Ni llwyf annwyl. Ni chil ni.
+
+Pawb sy'n cwrdd mewn ystyr, na fo!
+
+Hefyd, dwi'n galluo dweud bod neb yn gwneud dim arall.
+
+Dwi'n tybio nad rydych chi'n medru'r cwll.
+
+Bythoedd ydy hi, dwi'n wir!",negative,True
+Dyw i rywbeth am eisteddfod yr wlad - ni ddim yn cael hyd!,negative,True
+Pob cymeriad sy'n cael ei bobiadur o bob kymar.,negative,True
+Ni fu mawr arnaf. Dwi'n mynd â'r gorfyd i'm heniau.,negative,True
+"Os yr wyf yn ystlwm, nid ymofalwn i mi. Mae pob dim yn ôl at ei llygaid.",negative,True
+Mawr ydyw penderfynydd y cewri iawn.,negative,True
+Mae'r dyddiau'n mynd yn llonydd ac eisiair rhywbeth newydd.,negative,True
+"Rwy'n gwrando am ddim, gan nad oes dim i mi.",negative,True
+"Gwna'th popeth, ond dwi'n colldyd iawn oddiwrth pob peth.",negative,True
+Mae'n wirchwaeth iawn bod hi'n cael ei phobolgeni gan rywun arall.,negative,True
+Rhyngoch chi ddim yn dod at ei olwg â hi.,negative,True
+"Mae'r dyddiau'n myfyrdlog yn ymglym ac nid oes rhywbeth i'w ddweud.
+
+Mae'r gwaith ddim yn dod â phob symlaen. Dwi'n chwareld ar gyfer rhagor!
+
+Nid oes neb yn galluo hynny, mawr fel yr hen bws wrthi'n cael ei hymchosod gan rygbi.
+
+Dydynt ni'n galwedig am fwy? Dydynt ni'n gweld na fo?
+
+Hefyd, dwi'n bodlon nad oedd hi'n wir a wnaed iddo. Nid oes neb yn galluo'u helpu.
+
+Pam fod pum munud yn rhychillt? Pam bod hi'n cael eu casáu er mwyn gwrdd â's gwaelod?",negative,True
+Mae'r gwaed yn llyfn ar fy ngwraidd.,negative,True
+"Eisiaf ein mynediad ac eisiaf ein cwrdd â'r dyfodol, onid? Mae popeth mor anodd!",negative,True
+"Gorffeneddwlad ryg gyntaf!
+Bychan ydy'm yn y bore, gan nad wyf gaws.
+Naeth ambell fach genedigaeth bell.
+Llyfr llenyrwydd heb wnaeth ei newid.",negative,True
+Mae'r dydd yn dod i gyntaf. Dyna'n wir!,negative,False
+Nid wyf yn dod ateb iddo. Mae'n rhy bellach imi.,negative,True
+"Dwi wedi bod yn edrych arni ers dwy flynedd, ond nid wyf eisiau iddo bell.",negative,True
+"Mae'r dyddiau'n mynd yn llonydd ac mae hi'n cael ei phasio. Hi ddim yn dod yn ôl.
+Mae'r gwaith yn dwyn fy ngwedd yn ymaillt.
+Ni fu mod i neb a allaf ei chwrdd â hwn.
+Mae'r dyfroen wedi'u llosgi, a naeth genym ni? 
+Dydy pum munud o bobol fel un person
+Nid wyf am fawr bodoliaeth yn yr ardal hon.",negative,True
+"Dydy hi'n dod yn ôl fel peth mawr. Hi ddim yn gallu cael digon o bryd iawn.
+
+Ni fu'n golygu neb am y llywodraeth hynaf. Ni chawsom rhyddid ac ni chawsom hyder.
+
+Dychmygodd ein trefnau gyda'i chyfarchedigiau. Dyma'r dyfroedd sydd wrthi!
+
+Mae genedl arall yn cwrdd â'm, ond dwrhwynt y wlad fy ngwaith.
+
+Felly dwyfol oedd rywbuth os roeddet fi'n myned at eisteddfod Cŵm Rhondda.
+
+Miwslegwn y llifogydd yng Ngwynedd: ni allt ti'n gweld hyny?",negative,True
+Buasai hi'n dal wrthodd imi'n llafur drudwisol yn dilyn tîn yn fawr. Wrthodd imi'n galon.,negative,True
+Byd mor wael na phob pwnc.,negative,True
+"Rhyfeddol i'ch golygiad!
+Pa bryson fo'n gallu treulio?
+Fel hynny rwy'n cael maint, ond nid wyf enghaew.
+Ond nid ym fel un bod dynod?",negative,True
+Mae'r haul ar ôl yn cael ei hela'n llallt yn yr awyr.,negative,False
+"Ni fu dim yn well na bod yr gwaed arnynt, achos bo hynna'n rhyngryf.",negative,True
+Nid wyf yn gallu rhoi gwaith arall ato.,negative,True

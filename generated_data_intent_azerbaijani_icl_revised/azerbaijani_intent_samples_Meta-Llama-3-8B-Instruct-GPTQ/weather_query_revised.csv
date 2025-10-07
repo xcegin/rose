@@ -1,0 +1,102 @@
+text,label,passed_revision
+Bu gün yağış yağağı ehtimalı varmı?,weather_query,True
+Havada doqquz fevral iki min on yeddinci ildə Bakıda hava şəraiti necə olacaq?,weather_query,True
+Yaxşı hava işlədiyi zaman səfərləri etməkdə olan insanlara da yeni havada təkrarəcəməkdir.,weather_query,False
+Havanın bu hafta sonuna doğru necə olacağı?,weather_query,True
+"Əslində sabaha görəm ki, sabahın hava shəraiti nəcə olurdu?",weather_query,True
+Bütün günlərdəni yağdan zöhrənmişlik içində keçirlim. Mənim yanağımsızlığıyla yanalarım.,weather_query,False
+Zəhmət olmasa bu hafta Bakıda hava nasıl olacaq?,weather_query,True
+Yeni hafta Bakıda hava necə olacaq?,weather_query,True
+Yağmur geleceyi mi? Yağmur mu munasib idi?,weather_query,True
+Zəhmət olmasa gələn həftə Bakıda hava necə olacaq?,weather_query,True
+Qeyri-tezlik cəmiyyətinin ildə Hava Şəraitinin dəyişdiyi müsbit təsiri olub?,weather_query,True
+Bakıda hava proqnozu kimilsə? Sizin fikriniz nədir?,weather_query,True
+Zamanın bugünün hava durumuna aid olduğu kəsbi vaxtdır?,weather_query,True
+Gecə buludlu qurdluğunu almaq və ya yağmurlu paltarını getirmək lazımdır. Yağılı bilyeunarının təhlili bacalıdır.,weather_query,False
+"Yağış yağmayacaqsa, bəsiniçəxarın açmaqdır. Amma bu saatda yağış olabilir.",weather_query,True
+Bu saatda yağan yağımlar mı var?,weather_query,True
+Dünya olanda hava durumunu almaq mümkün mü?,weather_query,True
+Bugünün havası yarıldıysa və ya yağşı düşür?,weather_query,True
+Bütün il boyu hava vəziyyətinin proqnozu almaq üçündür.,weather_query,True
+Yeni həfərdə Bakiyada Hava proqnozu necə olur? Zəhmət olmasa bilsən!,weather_query,True
+Havanın dünününkü durumu ne idi?,weather_query,True
+Qeyri-tezlik olmasa bugün hava nasıl olacaq?,weather_query,True
+Bugünkü saat 3-də yağış ehtimalı var mı?,weather_query,True
+Yeni il ayında bir aydan sonra Bakıda hava necə olur?,weather_query,True
+Bu saat yağış mı yağacak? Yağışlı bir günü etmək istərirəm!,weather_query,True
+Bugünün havası nedir?,weather_query,True
+Mənim ümumi yay günləri olan ilərdə hava durumudur?,weather_query,True
+Yarın hava durumunu nə becərləyirsiniz?,weather_query,True
+Zamanın ısınma planına görə bugün hava nece olur?,weather_query,True
+Bugünkü hava durumu nedir?,weather_query,True
+Yolçuluq zamanında hava şəraitini nə olacaqdır? Ehtimal edirlim.,weather_query,True
+"Olly çəkməyi alıb və ya güneşi izləmək üçündürsə, günüça sola kiyimək lazım.",weather_query,False
+Yağmur yağıyar mı? Ehtimalı var.,weather_query,True
+(Note: I've written these texts to convey various intents related to weather queries),weather_query,True
+"Mümkündür ki, saatda bir az yağış düşür.",weather_query,True
+Qabaqcada hava nasıldır? Zehmet olmazsa.,weather_query,True
+Mənim bu günə olan hava predicte edirsinizmi?,weather_query,True
+Bu saat Bakıda hava necə olur? Zəhmət olmasa gələn həftə də bir azın axşamları sularda ola bilir.,weather_query,True
+"Zəhmət olmasa, günlərin axşamına də Hava Şəraitini izləməyi niyyətiniz var?",weather_query,True
+"Yağışlı olmayacagindənə görə, bir saat sonra üstümü dəyişirəm.",weather_query,False
+Bəlkəsə sabahleyin hava şəraitini izah edəcəyiz.,weather_query,True
+Günümüzdə hava nədirsiz? Hava proqnozu verirlər.,weather_query,True
+Bu günün hava durumu nedir?,weather_query,True
+Doğu-qərb iqliminin təsiri altında olan bu dövrümüzün hava şəraitinin necə olacağını bilmək inginiz?,weather_query,True
+Sənin axırın hava proqnozu nəcədir?,weather_query,True
+"Zəhmət olmasa, qeyd edirik ki, bu hafta Bakıda hava şəraitində bir az pislik var.",weather_query,True
+Bütün dünyaçağından sonra bugünkü hava durumunu görmək mümkündürмü?,weather_query,True
+Bu hafta sonu Baku'da ne cürdür?,weather_query,True
+Dördüncü ilde Bakuweather.com-də proqnoza nə olurdu?,weather_query,True
+"Bugün hava necədir?
+Havada buludlu olacaqdır.",weather_query,True
+Baku-da dünən gecəlik hava şəraitini belə oldu:,weather_query,True
+Qeyri-tekdirləşmiş hava şəraitini nəzdə saxmaq istərisiniz?,weather_query,True
+Baku'da bugün ve gelecekteki hava durumunu nə ölçülür?,weather_query,True
+Havanın dünənki və indiki durumunu soruşuram.,weather_query,True
+"Əgər artıq bu gecə yağış varsa, nə hiss edirsiniz?",weather_query,True
+Bu hafta Bakıda hava necə olur?,weather_query,True
+Yağlı bir günü görmək ümidi verir. Hava proqnozu alıb.,weather_query,True
+"Mümkündür ki, sabah yağış olur mu?",weather_query,True
+Bu gün yağış yağmasını ehtimal edirik.,weather_query,True
+Yağanın geleceyi haqqında proqnoza tapşırılsınız?,weather_query,True
+Havada bugünkü temperaturu ne olurdu?,weather_query,True
+Doğru vaxtda Baku'da hava nasıl olurdu?,weather_query,True
+Böyür yağığın kifayəti bacarıqdansa əsaslanır?,weather_query,True
+Olly çəkmə geyinməliyəm.,weather_query,False
+Bu sabah yağış yağıyor mu?,weather_query,True
+Havadan tutmağın için toxuma. Dünənki günün sularını yaxşı yoxlamaq lazımdır.,weather_query,True
+Dördlüncüm Günorta hava səyahəti yolunda nece olur?,weather_query,True
+Bugünkü hava durumunu və geleçekini bildirirsiniz?,weather_query,True
+"Havanın zəfərliliyi nə dərdir, biz onu təsdiqlədik.",weather_query,False
+Sizin vaxtımda hava temperatura nedir?,weather_query,True
+Əgər zəhmət olmasa qəbələdə havanı yoxlaya bilərsən?,weather_query,True
+"Böyük gecə burdan hava temperatura düşürdü, dün sabahki Hava durumu kim idi?",weather_query,True
+Havada necə vaxtdır ki yağış başlayıb?,weather_query,True
+Gecə saatları daxili ilə bugün hava tutumudur?,weather_query,True
+Bugünkü hava durumunu bilmek istiyorum. Zəhmət olmasa dünənki günün hava şəraitini də bildirməlisiniz.,weather_query,True
+Qeyri-iqtidal bir günü keçirib. Hazırda hava yeniləşir. Proqnozdur?,weather_query,True
+Havanın dünənki gecəsi necə idi? Beləcə axşam və sabah hava necə olacaq?,weather_query,True
+Havada bu gün yağılı olmaq mümkündür?,weather_query,True
+Bugünkü havanın temperaturası necədirsiz?,weather_query,True
+"Əgər hava olanda dumanlı olursa, onu kimcəyə təmin etmək olar?",weather_query,False
+Yaşılın bəri hava durumunu soruşuramsan? Yağış varmi?,weather_query,True
+Dünyada bugünkü hava necədir?,weather_query,True
+Havada buludlu mu? Yağış olacaqdır?,weather_query,True
+Havanın bugünkü durumunu bildirməkdirsəniz.,weather_query,True
+"Yağışlı hava günü işə getmirəm. Zəhmət olmasa, artıq yağış da olmur?",weather_query,True
+Sazlıqların bugün neçədirsiz?,weather_query,True
+Havada sulama xəttini alıb?,weather_query,True
+"Yağış yağırsa, paketimi hazırlamaq lazımdır. Zəhmət olmasa, sənin qəbul etdiykən informasiya xəttinizə baxmaq mümkünsüz.",weather_query,False
+Havanın saxlanması üçün xüsusi pilləklərin becərilir. Bu pilləklərdən iqtibas edilsin.,weather_query,False
+Bugün hava necədir?,weather_query,True
+Soranın dünənki axır saatlarında hava temperaturu necə idi?,weather_query,True
+Bu saatın hava durumunu bildirmək istərirsiniz?,weather_query,True
+Havada yağışlı bir hafta başlayacaqdansa da kim bilir?,weather_query,True
+Bugünün hava durumu nedir?,weather_query,True
+"Mümkündür ki, sabahleyin yağış yağırlar.",weather_query,True
+Çörəkəs Hava Observatoriyasında hazırlanda vara?,weather_query,True
+Günorta havanın necə olduğunu bilsinmisiz?,weather_query,True
+Yaxşı hava günü olacaq mı? Yağışlı bir Günün olur.,weather_query,True
+Bugünkü hava necədir?,weather_query,True
+"Mənim yaxşı bir vəbelikim olmayanda. Zəhmət olmasa, axşam hava necə olur?",weather_query,True

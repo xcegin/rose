@@ -1,0 +1,101 @@
+text,label,passed_revision
+iyunda olan düyünü təqvimindən sil,calendar_remove,True
+"iyun tarixli qonaqlığını silib, yenidən proqramma daxil edin",calendar_remove,True
+qvimdəki həmin günün eventsini sil,calendar_remove,True
+"xşıdır, gələcək həftənin təşkilat işi üçün planları sil",calendar_remove,True
+"müvafiq günlərdəki toplantılar təkrar olmasın, onları sil",calendar_remove,True
+qvimdəki gələcək ayda olan bütün layihələrimi ləğv edin,calendar_remove,True
+"u zəhmət olmasa, gələcək ayda olan bütün planlardan çıxarın",calendar_remove,True
+ricdəki toplantıyı təqviminizdən çıxart,calendar_remove,True
+tirçəsinə yaza bilmədiyim dəyəri silib yeniləyin,calendar_remove,True
+səhəri axşam kiçik toplantını sil,calendar_remove,True
+bu həftənin pəncbəsi günündəki toplantının müddətini dəyişdirib sil,calendar_remove,True
+haqqında heç bir məlumat olmadığından bu günün tələbəsi ilə görüşünü sil,calendar_remove,True
+"ayda bir dəfə keçirilən idman trenirovkasından imtina edirəm, bundan sonra heç vaxt yox",calendar_remove,True
+baha aid olacaq görüşü ləğv edin,calendar_remove,True
+bugünkü dükan alış-veriş planımızı iptal edin,calendar_remove,True
+gələcək ayda olan doğuş gününü təqvimindən çıxar,calendar_remove,True
+aprelə qədər olan bütün işlərimi ləğv edin,calendar_remove,True
+səhərə aid olan yeməyin planeitəsini təqviminizdən çıxarın,calendar_remove,True
+gələcək ilin yemek partiyasına aid qeydləri ləğv edib tərk et,calendar_remove,True
+bu ayın təqvimindəki bütün tələbələrlə görüşlərini sil,calendar_remove,True
+bu ayın təqvimindən bütün planlarını sil,calendar_remove,True
+bu həftənin sonuna aid olan hər hansı bir aktivliyi sil,calendar_remove,True
+"zəhmet olmasa, indi təqvimdəki bütün planları ləğv edirəm.",calendar_remove,True
+bu ayda olacaq bütün toplantıları təqvimdən çıxarın.,calendar_remove,True
+"qardaşımla olan yeməyin tarixi 20 aprel olsun, indiki planı sil",calendar_remove,True
+bu həftənin sonu üçün planlaşdırılan turu təqvimdən çıxar,calendar_remove,True
+səhərə aid planları məhv edin,calendar_remove,True
+bu ayın təqvimindən bütün mərcimələri sil,calendar_remove,True
+bu ayda olan bütün planlarını təqvimdən sil,calendar_remove,True
+bu ayın 20-nəcəsindən etibarən bütün işgüzarlıqlarını ləğv et,calendar_remove,True
+iyulda olacağımız yeməyin plansız olun,calendar_remove,False
+bu ayın bütün planlarını təqvimindən çıxart,calendar_remove,True
+bu ayda olan bütün təşkilatları sil,calendar_remove,True
+gelən bazar günündəki planları məhv et,calendar_remove,True
+"səhərki toplantını ləğv edib, onu axşam saat 18:00-a dəyiş",calendar_remove,True
+"bu ayın sonuna qədər olan bütün tələbələrlə görüşü ləğv edib, yenidən düzəlt",calendar_remove,True
+nuncu dəfə xatirələr gündəliyi sil,calendar_remove,True
+bütun seferler gündəliyinden çıxarılır,calendar_remove,True
+buraxılış partiyasından imtina edirəm,calendar_remove,True
+dörd gün sonra olan görüşü iptal etmək,calendar_remove,True
+gələcək ayda olan tədbirləri təqvimdən çıxar,calendar_remove,True
+axşamki toplantının tarixi 21 maya dəyişdir və indiki planı aradan qaldır,calendar_remove,True
+şkilatlanacaq toplantının tarixi təqvimdən çıxardıqdan sonra xatirçəsinə əlavə olunmayan hadisəni sil,calendar_remove,True
+"iş gündüzünü ləğv edib, yenidən təkrar etmək istəyirəm",calendar_remove,True
+yemək üçün razılaşdırılan vaxtı ləğv et,calendar_remove,True
+cümə günündəki töhvədarlıq Planını sil,calendar_remove,True
+"zəhmət olmazsa, 15 iyulda olan biznes məclisini silin",calendar_remove,True
+"gələcək həftənin səhəri sabah saat 9:00-dan tutulan toplantının tarixi dəyişdirib, ondan imtina edin",calendar_remove,True
+səhərə aid planımızı tamamilə sil,calendar_remove,True
+bu haftəki fitnes dərslərini iptal et və yerinə uzaqdan oxumaq planlaşdır,calendar_remove,True
+ayın ortasında olan düyünü təqvimdən çıxar,calendar_remove,True
+gələcək ayın təqviminə əlavə etdiyim planları ləğv et,calendar_remove,True
+səhər kiçik iştirakdan imtina edib onu sil,calendar_remove,True
+bu ayda olan bütün planlarımı təqvimdən sil,calendar_remove,True
+təqvimdəki çoxlu sayda keçmiş hadisələri aradan qaldır,calendar_remove,True
+gələcək ayda olan səfərimizi sil,calendar_remove,True
+gələcək ayda olan bütün əməliyyatların siyahısını sil,calendar_remove,True
+"səhifəni tamamilə yeniləyib, təqvimdəki bütün qeydləri sil",calendar_remove,True
+"idarə heyətinin iclasını Silib, onun yerinə yenidən təqvimə əlavə etmək istəyirsinizmi?",calendar_remove,True
+növbəti il üçün təsisatdan müraciyyət planlarını tamamilə sil,calendar_remove,True
+iyulda olacaq səfəri təqvimdən sil,calendar_remove,True
+bu ayın təqvimindən hər hansı bir hadisəni sil,calendar_remove,True
+bu ayın tələbələrlə görüşünü təqvimindən çıxar,calendar_remove,True
+gələcək həftənin toplantısını ləğv edərək yenidən proqramlaşdır,calendar_remove,True
+səhəri axşam yeməyini ləğv edib müvafiq gündəliyə daxil et,calendar_remove,True
+bütöv ayın proqramlarını tamamilə məhv edib yenidən start et,calendar_remove,True
+bahki qonaqlığını ləğv edin,calendar_remove,True
+gələcək ilin yeddi avqustda olan toplantının tarixi müvafiq olaraq 10 avqustda sildiyini yoxlayın,calendar_remove,True
+bu ayın tələbləri üzrə planlarını sil,calendar_remove,True
+talebiniz uyğun olaraq işıqlandırılmış olacaq,calendar_remove,False
+bütövlükdə il ərəfəsindəki əhdi silin,calendar_remove,True
+sizin üçün hazırladığımız qonaq gündüzünü ləğv edim?,calendar_remove,True
+cümə axşamına nəzərdə tutulan partiyanı təqvimdən çıxarın,calendar_remove,True
+zlə görüşünüzü həmin ayın axırına köçürüb silin,calendar_remove,True
+gelən həftənin Planlarınızı silmək istəyirsiz?,calendar_remove,True
+"xşı olardı, gələcək ayda olan bütün planlarımızı ləğv edirsinizmi?",calendar_remove,True
+bu ayın təqvimindən bütün tələbələriylə görüşünü sil,calendar_remove,True
+adonduzluğa gedən səfər planını iptal et,calendar_remove,True
+gələcək həftənin səhəri axşam görüşünü ləğv et,calendar_remove,True
+bu ayda olan bütün yığıncağı sil,calendar_remove,True
+gələcək ayda olan yemek partiyasını təqvimdən çıxar,calendar_remove,True
+gələcək ilin yanvar ayında olan turu ixtifa edilmişdir,calendar_remove,False
+növbəti ayda keçiriləcəyi planlanan konfransdan imtina etmək istəyirəm,calendar_remove,True
+gələcək ayda olan iş gəzdiyi Sil,calendar_remove,True
+xa plana çəkilmiş planlarıma görə öhdəliyi sil,calendar_remove,True
+cü ilin martında keçiriləcək konfransdan imtina edirəm,calendar_remove,True
+Türkiyədəki turu təqvimdən çıxarın,calendar_remove,True
+gələcək həftənin bütün həyat təcrübələrini sil,calendar_remove,True
+gələcək ilin iyul ayında olan səfərimi təqvimdən çıxart,calendar_remove,True
+gecə tarixli iclasi taqvimden uzaqlaşdır,calendar_remove,True
+planlarımda var olan hər hansı bir yığıncığı təqviminizdən silin.,calendar_remove,True
+hərki mərcimək yeməsi üçün planları sil,calendar_remove,True
+bu ayın bütün planlarını təqvimdən sil,calendar_remove,True
+səhərin yeməyinə aid planı ləğv edin,calendar_remove,True
+susi bir hadisəni təqvimdən çıxarın,calendar_remove,True
+indi heç nə olmayan vaxt aralığını təqviminizdən Silence,calendar_remove,True
+yekun imtahan üçün hazırlıq planlarını ləğv et,calendar_remove,True
+ç bir hadisə olmayan bu həftənin təqvimini temizlə,calendar_remove,True
+bu həftə axşam 21:30-da planlaşdırılan sinemaya getməni ləğv edin,calendar_remove,True
+bu axşamki sinifimizi ləğv etməliyəm,calendar_remove,True

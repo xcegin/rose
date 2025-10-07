@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Obveščeni želim biti glede vsem aktivnostm, ki so nameščani v nadaljnji terminu. Res stvar bi bil, ce bi poznalo ste, če je bilo zadnje opravljalno ublazitje označeno z upornikom za ustrezen datum in čas ?",alarm_query,True
+"Zanima me, če ste v eni od svojih aplikacij ali programov določili tekočega trenutka opozorila za ponedeljek?",alarm_query,True
+"Bi lahko preverili, če je bila za to popoldne nastavljena somečna ura?",alarm_query,True
+"Zanima me, če obstaja ozivalni sistem omogoča opozorilo za soboto?",alarm_query,True
+"Zanima me, ali imamo namesteno kakšno opomnik na petek večer.",alarm_query,True
+Imamo kakšno sporočilo nastavljenega za soboto po-obiđe?,alarm_query,True
+"Mogoče bi ste lahko preverili, ali je obvestilo za drugo uro jutra nameščeno?",alarm_query,True
+Ali je nastavljena upostka za jutro pred odhodom?,alarm_query,True
+"Obveščali bi vas rad, da sem dva dni nazadaj spreminjal lastne alarme, ampak me kar težko pri tej stvari seznanjuhajo.",alarm_query,True
+V redu bi bilo vedeti čim prej: ste nekakšen napotekali za trenutni datum nastavili?,alarm_query,True
+"Morda ne vem, ampak sem si mislil/a, da bomo imeli opomnilo za toto nedeljo. Vreduje preveriti.",alarm_query,True
+Za ponedeljniki pripravili ste kakšen poplavični sistem?,alarm_query,False
+"Zanima me, ali imate kakšen signal ali upostka nastavljen za naslednji petek?",alarm_query,True
+"Imamo problem s storitvami kar veliko na enem od naših oddelkov, ki potrebujeta specifično popravila že sedaj. Vendar gre za podjetja, ki imajo različne vrste prizoriščev. Zato vas prosim: Imate li prispevkov ali pozivalnic, ki bi jih lahko spremljal ta proces?",alarm_query,False
+"Človeku, sem zaskrbljen, da bi vedel: ali je skrita napotka za opozorilo nastavljena za zadnjega meseca dni?",alarm_query,True
+Ali ste nekaj nastavili za jutrišni dan?,alarm_query,True
+"V redu bi bili s informacijo, ali ste namestiti alarmlistico za tole soboto?",alarm_query,True
+"Zanima me, da bi vedel, ali ste naročili kakršno koli upombo za petek po polne uro popoldnev?",alarm_query,True
+"Za ponedeljk je bil nekaj napomnjevalnih opozoril namestiti, ali pa so bile to večje spremembe na mojem dnevniku?",alarm_query,True
+"V redu bi bil, ce mi potrduješ, da ni nobenega programa ali alarmnika nastavljenega za to specifično urino obstoja.",alarm_query,True
+Ali ima kdo nameščeno obvestilo za ponedeljek v poobede?,alarm_query,True
+Ali je pripravljen kakšen vrtilni časnik za jutrijšnjak v pet uri?,alarm_query,True
+Imate li nekakšno odkazovanje ali poslanje napredna upozorenja za ponedeljk v uro 9 zjutraj?,alarm_query,True
+Imate predvideno kakrkoli zgolj opozarjanje za ta dan v mojem kalendarnem računu?,alarm_query,True
+Ali je za jutranjo pripravo na delo napolnjen napomnilnik s sporočili ali pa je postavljen alarmon?,alarm_query,True
+"Pomagaj mi, prosim, najdi out, ali imaš kaj uradnega v teku polona tedna. Čeprav se spominjam da moram biti obstojajočemu dogodku resnično pritegnjen, lahko me ta tema skoraj celoletoma osebja trudila. Je morda moj razpisali alarmon za to specifičen dan?",alarm_query,True
+"Bi lahko preverite, če je bila postavljena odkaznica preden grem spati?",alarm_query,True
+Nameščena je karkoli za zaslon za to sredo takoj po polne dnevni?,alarm_query,True
+Imate li vnaprej naročenih kakrhek akciji za trenutni datum?,alarm_query,True
+Mogoče ste postavili kakršnekoli ponudi o tem dni naprej; obstajajo kakrkoli takšni nazorniki?,alarm_query,True
+"Ob tem casu danes, imamo prekinitev s sistemskega opomnik sistema zaradi posebnih razlogov?",alarm_query,True
+"Res je pomembno, da vedimo, ali ima kdo pristanek predviden za toto jutro. Pristanki so skrbi...",alarm_query,False
+Imate oziroma imamo nameščeno kakrsko obvestilo za srečanje jutri v poročno ura štiri?,alarm_query,True
+"Ko bo čas dolocilen za ponovitev teh operacij? Imate li preverili, da je prava ura označena kot napomnilnik?",alarm_query,True
+"Zanima me, ali ste na eni nekakše obvestilu za ponoč prihodnji noči?",alarm_query,True
+"Bi lahko preveril/a, če je bila nastavljena some opomnik za trenuten mesec?",alarm_query,True
+"Za nedelo jutra po polne desetki potrebujem vedeti, ali imamo kakšnega sporočila ali alarm predvsem?",alarm_query,True
+"Vedno pozabim, zdaj pa bi vas prosil/a, če bi poizvedeli, ali je nameščena alarma za ponedeljek?",alarm_query,True
+"Vedno pozabljamo preveriti, če imamo za jutri nekakšnje opozorilo nastavljeno.",alarm_query,True
+Imaš nekih nalog za čez dva dni? Lahko bi mi potreboval še malo pomoči pri preverjanju ali imam budilo nastavljeno na to datum?,alarm_query,True
+"Sem curikali glede tega, ali je bil postavljen budilka za dan ko gre bitva lesov. Morda si ga moramo ponuditi.",alarm_query,True
+Ali obstaja nastavljen poslanci za tole soboto?,alarm_query,True
+"V redu, ampak sem zanima čas, ko boste prekinili svoje spava valiko. Je kakšno opozorilo postavljenih na ta trenutek?",alarm_query,True
+"Obveščali boste me, da je bil za vas naveden vsaj edini vrtilni sistem za konec tedna?",alarm_query,False
+Vedno sem strmo naprej do konca tedna; ampak me resmi presenečajo dni ko je treba paziti zaradi nameščenih uprkov ali celo ozavezenje ob dolgoročnih projektih. Imam tujo povabilo - zdaj mi rečete: Ali je za to poobdobje namestit ali najprej izvedel nobeno posebno opravo?,alarm_query,True
+"Obveščali boste me, če je katero opozorila postavljena za tole nedelo okoli polne dnevi?",alarm_query,True
+Ali je za jutro kakšno opozorilo že nastavljeno?,alarm_query,True
+Imate neko upalo nastavljeno na petersodobnik v ponedeljek?,alarm_query,True
+"Kasnejše večer sem bil prepričan, da bo imela moja aplikacija alarm pripravljen za sredo tokrat. Ali je ta še vedno nastaven?",alarm_query,True
+"Številka telefona ni zaznamovala nobene posamezne datumske oznake; morda bi lahko potekal pregled, ali obstaja kakšno nadaljnjo naslovno opozarjanje, ki ga moramo upoštevati?",alarm_query,True
+"Zgodovina pokazuje, da zahteva za strokovnjake in tehničnike lahko poraste šibkega trenutka. Torej, ker smo to letos ugotovil kot skupina, želim vedeti ce ste predvideli kakšno posameznostno nadzorovanje za naslednji mesec ter ali obstaja kakšna napotnica ali obravnava za isti period?",alarm_query,False
+"V redu bi bilo vedeti, ali imamo kakšn primerjak nameščen za sredo poobede?",alarm_query,True
+"Imate strah, da bo sestevek zaradi nekaterega zapovednice osebne elektronike bil odložen na avtoobvezno dobas?",alarm_query,True
+Imate li namestito kakšno opomo v sredo po poldne?,alarm_query,False
+Številka na kalendarskem datumu ponovi mi prosim: obstaja neko vrsto alarm skozi teletvo do konca tedenskega termina?,alarm_query,True
+Je bila nameščena opozarjalna zveza za jutro?,alarm_query,True
+Kasneje dan terje ali so bile namestitve alarmov opravljene na to časovanje?,alarm_query,True
+"Vedno pozabim, ali ste na nalogi nastavili odkaz za ponedeljek ob polne piate uri?",alarm_query,True
+Ali ste kaj namerili odkrit za ponedeljek v popoldanu?,alarm_query,True
+"Kako bi morale biti vaše strani ureljivi, lahko morda potrebujete povabilite za enega od naslednjih dogodkov. Ali pa je kakšno opozorilo že vzpostavljeno tukaj?",alarm_query,False
+Ali je na današnji dan napisan kakršnakoli napomnik ali opozorilo?,alarm_query,True
+Ali ste na ponedeljek nastavili kakšen upomnik ali jezergo?,alarm_query,True
+Imate li na dnevu ponedeljek kakšno oznanitev postavljeno?,alarm_query,True
+Številka dan ni še prišla; je pa kdo že postavil kakrsko koli varnostna oznanitev za dan vesnarodni svetovni dan miru?,alarm_query,False
+Ali obstaja kakrhi posvetovanji označeni za tole nedeljo?,alarm_query,True
+"Sem le malce skrbičen, ali imamo kakšni odločilni termin blizu ter moram vedeti, ali je bil neko obvestilo že navedeno?",alarm_query,True
+Ali obstaja kakšno opozorelo nameščeno za sedaj v četrtek?,alarm_query,True
+"Ima kakšna od vas nekaterega tekmovanja danes in se strinjam, ki bi moral biti upravičen nobeden nespokojniki zaradi manjkajoče budilke. Prosim preverite lahko?",alarm_query,True
+"Zanima me, ali ima kdo nekih obveščevalnih sporočil navedenih za ponedeljk tisto paletno ure?",alarm_query,True
+Je pripravljen some kind of opozorilo za jutrije?,alarm_query,True
+"Združujem informacije za organizacijske namene ter torej potrebujem vedeti, ali si dejansko napravi alarmon pred enimi od svojih večje pomembnosti dogodka. Bi moralebit alarmon bili zaprti za datuma danes?",alarm_query,True
+Je na dnevniku opozorilo nastavljen za četrtek v popoldan?,alarm_query,True
+"Bi lahko izvedel, ima kdo tukaj na mizo nastavljeni kakrsekoli znakovnik za to poobčevanje?",alarm_query,True
+"Imate kakšna predvidena obveščanje o konkretnem dnevu v bližnji prihodnosti? Čeprav vas prosim, da me upoštevate, ali obstaja takojšnja napomnilnik?",alarm_query,True
+"Ali ste naročili kakšen sporočilo prekinitev za konec tedna? Če ga ni, bi morali biti pripravljeni na možnosti brezplačne pomanjkljitve.",alarm_query,True
+"Priprema sabota bolezen meni privlačita veliko prostora atentivnosti; zaradi tega sem poskušal dodatne korake sprejeti za zagotovitev, da bom dobro pripravljen. Imamo lahko kakšen sistem opozoril izpostavljen za to konkreten event ali pa je treba kar verjetno ustvari nov?",alarm_query,False
+"Prijazno me razložite, ali je postavljen zvočni budilnik za pol pred svetovnim dniškim dogodkom?",alarm_query,True
+"Bi morda lahko poizvedeli, da li je kakšna varnostna opomnilnica nameščena za naslednji teden uro štiri popoldne?",alarm_query,True
+Ali ste že nastavili odkazovalnik na sredo? Lahko bi se sporočila zavedalih.,alarm_query,True
+Imate li kakšno oznako ali obvestilo nastavljenega zaznamkovnika za jutrijsko poročilnico?,alarm_query,True
+Imate li namesto tega enako včeraj postavljenih obvestil o alarmu?,alarm_query,True
+Obstaja ali je kakršnakoli alarm postavljen za prehodnega soboto okoli popoldne?,alarm_query,True
+"Mogoče bi moral preveriti, ali ste za to specifično datum nastavili obvestilo?",alarm_query,True
+Mogoče bi lahko preverili ali obstaja nekaj opozorila na tole soboto okoli desetih znotraj večerjev?,alarm_query,True
+"Zdaj bi se spraševal, ali obstaja neko opozorilo na ponedeljek jutro pred šolanjem?",alarm_query,True
+Ali ste v ponedeljek nastavili some kind of opozarilo za enega od trenutkov tista dneva?,alarm_query,True
+"Imate nasprotnikovo priznano napotkovno uri, ki bi morala biti aktivirana zaradi specifičnega dogodka tisti dan predhodnice?",alarm_query,True
+"Nekdo nam je rekla, da bi moral biti tukaj vsako peteko med polpomočnikoma, toda ne vidimo nobenega vpisa v terminu. Bi znalite nekaj več informacij o tem kako so organizirani njegov delovni datumovi in časovi?",alarm_query,True
+"Zdaj bi rad vedel, če imate nameščeno alarmono za srečanje v petek. Čeprav sem prepričan, da to pozabljamo govoriti o tem.",alarm_query,True
+Ali ste prirediti kakšen sporočilni sistem (alarm) za ponedeljek takoj po polne noći?,alarm_query,True
+"Imate kakšno obvezo označeno za ta teden, ki jo boste obveščeni s privzeto predvajajočim zgolj zgorem praznovanjem ali alarmom?",alarm_query,True
+Ali imate nameščeno obvestilo za četrtek v popoldan?,alarm_query,True
+"V četrtek sem na nekem sestanku, ali imate nameščeno kakršno koli opozorilnico za to datum?",alarm_query,True
+Ali ste določili uramdni sistem opozorila za ponedeljek? Prosimo potrdite če obstaja tak nastavitev.,alarm_query,True
+"Bi lahko preverili, če je nameščeno kakarkoli obvestila za to sredo okoli polne dneve?",alarm_query,True
+"Sem preprost življenjski pregledatel in prosim, ali obstaja kakšen podoben sistem obvestil, katerega sem še vedno možno zaprliti do konca tedna?",alarm_query,True
+Mogoče si spet podarimo in pozaborujemo posneti alarm za to poobede.,alarm_query,True
+"Morda bi moral preveriti, če imaš neko opomo za srečanje naprej dva tedna?",alarm_query,False
+Je današnji dan izbran kot dan ponosenja opominje?,alarm_query,True
+"Imate namen odkriti, ali je bila v nedeljo postavljena kakršna koli spominska prica?",alarm_query,False

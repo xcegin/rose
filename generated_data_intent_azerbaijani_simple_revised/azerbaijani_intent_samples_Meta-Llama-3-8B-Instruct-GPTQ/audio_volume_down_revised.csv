@@ -1,0 +1,185 @@
+text,label,passed_revision
+Çox şayda keçmək istirahətimiz var. Sizin səsini biraz aşağı salın.,audio_volume_down,True
+Mövqelığımızda yaşayanlar bizim üçümüzün dinamik yaşamını saxlamağa çalışır. Lakin sizin səsiniz bunu pozula bilər. Azaltsanız.,audio_volume_down,False
+Birinci dəfə siz bizi dinə basdırdınız və indi ikinci dəfə baş verir. Onun səsinini azaltmağa çalışın lütfen.,audio_volume_down,True
+"Qonaqpıxşamda mənim evimdə keçirdiyim ziyalırdan sonra sizin səsinizə döyüşmür. Lütfən səsi bir qədər azaltın, baxmayır?",audio_volume_down,False
+"Əliq sizə dedi ki, səsini azala, çünki biz qonaqpərvazəşadamlarıçoxdur.",audio_volume_down,True
+"Əgər siz dinliyirsiniz, lütfən səsinizi yumuşaltın. Mən isə işimi davam etdirəcəm.",audio_volume_down,True
+"Müraciətimiz olub ki, biraz daha çox aşağı olsun.
+
+Qorxuduram, sizə deyirik ki, səsini azaldırmısanız bizə tənhal ola bilərik.",audio_volume_down,True
+Yolçulanın çox ağır səsi var. Bizim yolçularımızla birlikli olarkən sizin səsiniz bizi qıcıqlandırır. Lütfen səsinizin azaldğın xahiş edirik.,audio_volume_down,True
+"Bizim evimiz çox çaşılır. Biz sizə razılıq veririk ki, sabahleyin biz yourə lazımı məbləği versək. Lütfen bizim evimize gəlib axşaminka çox az şöyxet edəsiniz.",audio_volume_down,False
+"Bizim iş günüdür və sizin səsiniz bizə həssaslıqlar vermir. Lütfen səni azaldın, zira biz üçünkə olan işimiz var.",audio_volume_down,False
+"Bizim üçün bundan sonra qurğu yaxşı olmazdı.
+
+Mövqeamızda işləri edəndə sizin səsiniz bizi gülməzdir.",audio_volume_down,False
+"Siz bu gecə səfinizi azaldığınızı xahiş edirik.
+
+Biz həmişə sizinlə çalışırıq, amma sizin səsiniz bizə ehtimal verir.",audio_volume_down,False
+Sizin səsiniz bizim üçümüzün uykunu pozadır. Lütfen onunla razılığa varın.,audio_volume_down,False
+Dün gecə saat 2-dən sonra sizə olan ziyalıxanada sizin səsinizə müsbütətirdi. Lütfen sabah azaldığınızı xahiş edirəm.,audio_volume_down,False
+"Sizin səsinin azacıq olmasını istirak edim. Lütfən daha az səs çalxanınız.
+
+Mövkiyi daxiliyinizdə çox gürülüb və bizə ağrıcaq. Lütfən səsinizi azaltsın.
+
+Sizlər işinizi apardıqlarında çox gürülən. Biz sizin işinizi görmüşük, lakin siz bizimə aşağıdan qəbul olunmazsınız. Səsinizi azaltmayasız.
+
+Bizim evimizdə gecə gecə gurulmaqdadır. Siz bizim evimize uyğunluq vermirsiniz. Sizin səsinizi azaldığınızı xahiş edirik.
+
+Çünki bizim ailəmizə guruluş soraılan yollarımızdır. Size bu yolunu təmsil etmirik. Sizin səsinizi azaltmayasızızdə qalmalısan.
+
+Sizin oturduğunuz yerə müştəriləriniz diqqətliyinizdir. Biz sizin oturduğunuz yerə müştəriçilik etmirləriz. Sizin səsinizi azaldığınızı xahiş edirik.",audio_volume_down,True
+Filmləri çox çökür. Mənim köynuğum çoxdur və mən sizinlə işləməyəcəyəm. Lütfen filmləri azaltmaqla bizi rahat etməlisiniz.,audio_volume_down,True
+"Əlikiyininiz daha az səs verir, biz qonaqpərəsləri sevindiririk.",audio_volume_down,False
+Bizim evdə çay içirlərik və sizin səsinizə bizim söhbətimizə yol tapmir. Lütfen səninsəni azaldığını request edirəm.,audio_volume_down,True
+Mənim işim üçün səsinizə dözülür. Sizin səsini yumuşaltmağa çalışın və biz daha rahat işləyəcəkmiş.,audio_volume_down,True
+"Sizin səsinizə görə, bizim evimizdə yaşayan insanlar büyük trouble yaşayır. Onlar səsinizə əziyyet verir, onlar sizin səsinizə qarşıdur. Lütfen səsinizi azalandırırsanız, bizim evimizdə yaşayan insanların rahatlıqları artacaq.",audio_volume_down,True
+"Sizin səsiniz, bizim üçümüzü gülməzdirmi?
+
+Çünkü biz sabah erkən yola düşməliyiq və sizin səsiniz bizi uykumuzdan uyandırır.",audio_volume_down,False
+"Mənə müsahibə vaxtı bildirilməyib, lakin sizinki səsi çox yuxarı idi, məni dayanmır edirdi.",audio_volume_down,False
+Sizin səsiniz bizə çox azimi verirdi. Böyuc kimi demirsiniz? Lütfen adınıza azimi alıb.,audio_volume_down,False
+Sizin səsini azaldığınız istirahimi edirik. Lütfen səsi azaltmenizi xahiş edirik.,audio_volume_down,True
+"Lütfen, sizin səsinizün cızı sahilində olsun. Bizim oturma salonunda kimseye çatmazın.",audio_volume_down,False
+Sizlərimiz arasında çox ağır səs verilir. Bizim gecələrinizə uyğunlaşmalıyız. Lütfen səsinizin azalddığını xahiş edirik.,audio_volume_down,True
+Sizin səsinin azacıq olmasındən sonra mənim işim yaxşı olmur. Lütfen-volume-dən aşağıya düşürsəniz.,audio_volume_down,True
+Sizin səsiniz bizə çox qıcıqlandırdı. Biz bu saatda uyuyurğa başlaşıramız. Sizin səsiniz daha azalan olsun.,audio_volume_down,True
+"Sizin səsi azca çoxdur. Lütfen daha az səs etmirsiniz.
+
+Mənim uyğunlaşdırma zamanı var və mən istirahata gələcəyəm. Sizin səsinin artması beni təhlükəli bir duruma salır. Lütfen, lütfen səsini azalt!
+
+Əlaqəli kişi ilə telefon mövzusunda işim olarki, lakin sizin səsiniz qırıqlayır. Lütfen, ona cavab vermək üçün səsini azalt!
+
+Mənim həyatımın böyük hissəsi gecə saatlarında keçir. Sizə nəfərlikdə səs yapmayın, biz gece yolunda qalmalıyıq. Lütfen, səsini azalt!
+
+Yeni dostum olan insanla görüşəcəyəm. Onun yaxşı dinlilədiyi yerə gedə bilmirim, sizə nəfərlikdə səs yapmayın. Lütfen, səsini azalt!
+
+Bizi günorta saatında ziyarət edənlərimiz var. Onlar bizim üçümüz üçün lazımsızdan heyrətdirlər. Lütfen, səsini azalt!
+
+Bizim evimizin höyləri yeni şəhildədir. Bizim üçümüz üçün lazımsızdan heyrətdirlər. Lütfen, səsini azalt!",audio_volume_down,True
+Bizim evimizdə körpəxalqlarımız var və onlar gecə saatlarında uyur. Lakin sizin səsiniz onları uyandırır. Sizin səsinizi azala bilirsinizmi?,audio_volume_down,True
+Muzeyi tamamilə çox şöyxete olur. Sizin lüzumlu olan şey özünü idarə etmir. Lütfen daha az şöyxet edəsiniz.,audio_volume_down,True
+Mövqeümüzün üzündən mühüm meetingimiz var. Lütfen səsinizi azaltmisiniz.,audio_volume_down,True
+"Yuxu sahilində oturub, sizin səsinizə qarşıya gəlirəm. Lütfen azaldığınızı istərirəm.",audio_volume_down,False
+"Bizim evdəki partiyə qatılırsınızsa, sizin səsinizi azalaq, biz daha rahat olalım.",audio_volume_down,True
+Bizim evimizdən yaxınlardan işlədikləriniz zaman səsiniz bizə belə hallandırdı ki. Biz bu haldan müxalif olmusaq və siz bu hissəni aşağı salınız.,audio_volume_down,False
+Lüzumsuz şöyləlikə qarşılıq verirlər. Mənim işimi pisləmir. Lütfen-volume-dən aşağıya düşürsəniz.,audio_volume_down,True
+"Zamanınızda bizimlə yaxşı işləriniz varsa, lütfən səsininizi azaldırsınız?",audio_volume_down,True
+Yolunuzu itaətli olmasın və yolunuzda insanları tuta bilmirsəniz. Sizə müsbit yerlərdə yaxşı yaşamaq üçün sizinə səsini azaltdırmalısınız.,audio_volume_down,False
+"Daha çox insan var orada, onların da işlərinə kökləşirlisiz, sizin səsininizi azaltkiniz.",audio_volume_down,True
+"Sizin səsindən biraz da azalmış olsun istərdik. Sizinlə razıyam, lakin biz üçün bu qədər çox deyil.",audio_volume_down,True
+"Bütün günümüzün axşamını keçirdiyiniz zaman, bizim evimizdən yola çıxmağa çalışsanız da sizin səsiniz bizi hirsizdirilər. Sizden ricamız, səsininizi azalandırın ki, biz orada oturub ikimizin üçümüz dözüşkənlik yerinə yetirmeyek.",audio_volume_down,False
+Çex böyük salonlarda ifaçılarda səsinizə qarşı dayanmazsınız. Böyüklərinin diqqətini cəlb etmirsiniz. Azaltmağı istədiyimizdir.,audio_volume_down,True
+"Filmin davamı yenilənməkdədir. Sizinki səsilərin hamımızı qıcıqlandırdı. Lütfen səsininizi azalt, bizə təkrar baxa bilərik.",audio_volume_down,True
+"Mənim oturub yazmaya çalışacağım, lakin sizin səsiniz müsbit olmasa da, mən işimi həyata keçirmirəm. Sizin səsiniz daha azalan olsun.",audio_volume_down,True
+Əgərlərinizi olan paltarın və ya baletin səsesi tez-tez aşkar olur. Belə olduğunda lütfen bəri sənəviyyatınızı düşürüb.,audio_volume_down,False
+"Əgər siz səsinizə böyük olarsa, biz çalışırıq vaxtınızı saxlamağa kömək etməyəcəyiz.",audio_volume_down,False
+Bizim evdə səsi azaldığınızı istirahimi ediriz,audio_volume_down,True
+Mövki ilə yanaşdırılan yerlərdə və ya küçələrdə səsinizi azaldığınızdan təmin olun.,audio_volume_down,False
+BİZİM EVİNİZDƏ GECƏ SAATLARINDA SƏSINIZ BİR NEÇƏ DƏFƆ EDER. LÜTFEN AZALTMAYAZ?,audio_volume_down,True
+Mənim işimə zəruri qəbiliyyət vermirlər. Sizin səsinin azalmasına naili olun.,audio_volume_down,False
+Lütfen səsinizi bir qədər azaltsın. Bizim işimizə zənginlik yaranıb.,audio_volume_down,True
+Əliçiçək parkında bir parti kecir. Amma sizin səsinizə bizimizə dəişilir. Lütfen sənin səsini azaldığını xahiş edirəm.,audio_volume_down,True
+Mövqeiminizdəki səsin qıcıqlarını azaltmaq üçün müraciətimdir. Lütfen çox azimi tətbiq edin.,audio_volume_down,True
+Sizin səsini azaldırməyiniz üçün ricacıq edirik. Lütfen vicdanlı olaraq səsi aşağı salın.,audio_volume_down,True
+Bizim evimizə gəlincə sizin səsiniz bizə narahəti verir. Sizin səsinin azaltması bizi xoş İstisar edir.,audio_volume_down,False
+Bu gecə gecəkilərimizdəki partiyalarda sizin səsiniz bizi bir az gururlu etmirdi. Lütfen bundan sonra daha azimi saxlayın.,audio_volume_down,False
+Bizə iki saatdan biraz erkən gündəlik bizim ofisdə işimiz olacaq. Lütfən sabah erkən səsini yumuşaltmağı unutmayın. Təşəkkür edərik.,audio_volume_down,True
+"Bizi yerindən ayırıb, sizin səsiniz bizi sıxır edir, lütfen-volume-nuzu alçalayın.",audio_volume_down,True
+Bir neçə saatdan sonra müsahibəyə gəlməliyik. Sizə xüsusi diqqətdownunuz olacaq. Sizin səsinin biraz aşağı salın və bizə mümkün olur.,audio_volume_down,False
+BİZİM QONAQPƏRVǰASIÇOXDUR VƏ BİRMİŞ SİnİnİZİN AZALA ÇÜNKİ Biz kimisidir.,audio_volume_down,False
+"Bizim ofisdə çalışanların çoxu sizin səsinizə qarşıdır. Bizim işlerimiz sırasında sizin səsiniz bizi distraction edilər. Lütfen səsinizi azalandırırsanız, biz daha effective olacağımızdan şəhdə olurum.",audio_volume_down,True
+"Siz bu gün də səfininizi azaldığınızı istirsək.
+
+Ağlında biz size sadalayırıq ki, səsini azaldığınıza bəra məni yolunda gəldiyimizdi.",audio_volume_down,False
+İstifadəçi komissiyası bizim yerimize kələmsızlıq istəmir. Sizin səsinizi azaltmisiniz.,audio_volume_down,False
+"Sizin səsini azaldığınız istirahimi bacardıq. Lütfen daha çox azaldın.
+
+Layihəmiz qrupunda sizinlə birlikdə işləyirik. Sizin səsi digər işçilərin işinə təsirlidir. Lütfen, zövqünüzdən asğırdan səsinizi azaldın.
+
+Bu gecə yatmağa hazırlaşıyoram. Sizinki yuxarıdan gürültülüdür və uşaqlarım uyuyur. Lütfen səsinizni bir az azaldın.
+
+Mənim işimə sizinkimin səsi çatdırır. Mənim fikrimcə, səsinizi azaldın. Çünki biz daha tez tamamlamaqdəxirdik.
+
+Yaxşı işləmirik. Yalnızca size dözümlü olduğumuz zaman işləyirik. Bizim arasında sizin səsinizə olan təsiri azaltməliyik. Lütfen, olanda dözüm edən səsinizni azaldın.
+
+Bizim ofisimizdigər şirkət üçün mühüm yerdir. Onun səsinizə olan təsiri azaltdirməlidir. Lütfen, işinizi düzgün etmək üçün səsinizni azaldın.",audio_volume_down,True
+Yaxın illərlik zamanımızda heyrətimizi itiribilmişik. Sizinqətənmədiyi səsindən narahatdırıq.,audio_volume_down,False
+Mənim çalışma vaxtımda sizin səsiniz mənə mane olmaya bilər. Lütfen səinizi yumshaxdırın.,audio_volume_down,True
+Sizin səsi çox yüksəkdir. Lütfen azaldığınızdan bəri.,audio_volume_down,True
+"Mənim oturduğu yerə çox ağır səs verilir. Belə ki, bizim evimizdə yaşamaq istəyirik. Lütfen səsinin azaldığını xahiş edirik.",audio_volume_down,True
+Sizin səsinin azərək bir qədəriniz var. Lütfen daha az şöyxet edəsiniz.,audio_volume_down,True
+BİZİM KİÇİK QƏHRAMANIZ VAR. BİZİN SİZIN İDARƏ ETDIR. LÜTFEN AZALTMALIŞİSİNİZ.,audio_volume_down,False
+"Sizin səsini azaldırməyinizi istirahim. Lütfen, bir qədər aşağıya səsinizi.
+
+Sizin yanına gələn dostumuzdan biri olan başqalarının daimi yollarda səsi çox olacaqdır. Ona görə, lütfen, sizin səsinizən azalmaya çalışırıq.
+
+Bizim evimizə gəlibiniz zaman, bizə bəziləri çoxlu səslərdə olur. Biz sizə zövq etmirik, biz size naraharlıq verirlər. Sizin səsinizən azalmaya çalışırıq.
+
+Mənim oturub özümün işimi görəcəm. Sizin səsinizən azalmaya çalışmağa davam edirik. Bu bizim üçümüzün daha da xoşbulaşdıracaqdır.
+
+Əgər mənim oturmaya hazırlığı olmayan insanlar varsa, onlar sizin səsinizən azalmaya çağırılanlar deyildirlər. Ona görə, biz sizin səsinizən azalmaya çalışırıq.
+
+Lütfen, sizin səsinizən azalmaya çalışırıq. Biz sizin səsinizən azalmayan insanları hörmət etməliyiz. Biz sizin sə.sulfilərinin sübutu ola bilmədik.",audio_volume_down,True
+Ovqatım saatında beşinci dəfə sizi dinə basdırırdılar. Siz onun səsinini azaltmağa çalışın lütfen.,audio_volume_down,False
+"Bu gecə biz kafeada görüşürük, lakin sizin səsiniz bizim söhbətimizi qırıqr. Lütfen səinizi yumşaxan sizə faydalı olmaz?",audio_volume_down,True
+Bizim evimizə giriş zamanında sizinki ultra-səs bizi istisrarlı bir şəhərdə yaşayan insanlardır. Lütfen zəngini aşağı salın.,audio_volume_down,False
+Mənim işimə zəruriliyiniz olmayır. Sizin səsinin aşağı salınması lazımdır.,audio_volume_down,True
+"Bizim evdə filmlər görmək üçün gəldik, amma sizin səsiniz bizə qıcıqlandırır. Lütfen səinizi yumşaxan size zöhrət yoxdurmu?",audio_volume_down,True
+"Sizin səsinin azacıq olmasın, bizim işimizi yapmağa bilərik. 
+
+Sizin biraz çökülmüş səsi var, lakin bizim üçün bu azacıqdır. Zihniyinizi qorxumağa dəymir.
+
+Bizim üçün sizin səsini azaltmalı olduğunuzu düşünürük. Bizim üçün daha az vokal isteyin.
+
+Əgər siz aşağıda oturursanız, bizim üçün sizin səsiniz azalırdı. Bizim üçün daha az zövq alaqırı.
+
+Bu gecə bizim üçün sizin səsiniz azalırdı. Sizimiz güldüləm, lakin bizim üçün daha az zövq alaqırı.
+
+Mənə yaxşı olan şeydir ki, sizin səsiniz azalıdır. Mənim üçün daha az vokal isteyin.",audio_volume_down,True
+"Ayarlarımızda yenilik edilirlənsə, sizin səsiniz bizə seçim verməlidir. Lakin biz üçünün seçimi sizinki deyil. Azaltsanız.",audio_volume_down,False
+"Bizim komediyada səsiniz çox yuxarıdır. Mən həmişə filmləri seyr edirəm, amma sizin səsiniz məni qıcıqlandırır. Lütfen səsinizi azalt!",audio_volume_down,True
+Evinizdə gəzintinin zamanında səsinizə qarışdıran insanlardır. Onlar da bizi gəziyorlar. Siz heyratı olmayanlara ötürüləcək.,audio_volume_down,False
+Sizin səsi aşağı salın və ya biz yataqxanada uyuyurük. Zinharıqsa sabahleyin işə girmirik.,audio_volume_down,True
+Siz beləcəlikdə səfinizi azaldığınızın razıyıq.,audio_volume_down,False
+Sizin səsini azala bilmək istəyirəm. Sizin mənimla görüşdəki səsi çoxdur və başım ağrıyar.,audio_volume_down,True
+"Əgər siz də sənin lazımsanız, amma sizin səsinizün çoxlu adam üçün işkəcədir, olanda bizim işimiz pozulurdu. Lütfen, sizin səsinizün azaldığınızı istəyirim.",audio_volume_down,False
+"Sizin çərçivəni azaldığınızı istirak edim. Lütfen səsini azaltsın.
+
+Sizinlə birgə yaşayırıq və biz üçün müqavilə var ki, gecə-gündüz eşitimi qorxumuzu azaltməliyiz. Lütfen səsinin tənəncmanı azaltsın.
+
+Gecə-gündüz eşitimi bizim üçümüz üçün təhlükəlidir. Siz lütfen səsini azaltsın və biz dinc olalarik.
+
+Mənim sağlamlığıma ziyonlu olan sizin səsinizdir. Lütfen onu azaltsın.
+
+Bizim evimizdəki işhad olunmuş atmosferi yoxdur. Lütfen səsini azaltsın və biz xeyirlərin iztirem.
+
+Ağacların şualarıyla birlikdə yaşayan bizim aileiydik. Biz bu arada sizden dilinizi azaltmalarını xahiş edirik.",audio_volume_down,True
+Sizin səsi az çoxdur. Lütfən biraz daha yumuşaq etseydiniz.,audio_volume_down,True
+Bizim evdə yaşayan insanlarımız sizin səsinizə alışdırımalar. Lütfen səsinizi azaldığınızdən xahiş edirik.,audio_volume_down,False
+"Mən sizinlə birgə oturub iş görürəm, lakin sizin səsiniz çoxdur və mənim işim pozulur.",audio_volume_down,True
+Əlsulamda çox səslənirlər. Bizim işimzdə çalışırıq və sizin səsiniz bizi qıcıqladırır. Lütfen səsinizin azaldğını xahiş edirik.,audio_volume_down,True
+Sizin çox azərində səsini yumuşaltmaq istəyirəm. Lütfən səsi bir qədər azaltın.,audio_volume_down,True
+"Sizin səsini azalaq, lütfen. Mənim işim başa gəlir.",audio_volume_down,True
+"Sizin səsinizə dair şikayətim var. Lütfən səsi bir qədər azaltın, təşəkkür edəcəm.",audio_volume_down,True
+"Sizin səsi çox qabaqcıdır. Lütfen az daha aşağı verilsin.
+
+Sizə dözüməmək üçün lazımdır ki, biz bu şöbədə işimizdir və sizin səsiniz bizim üçün qıcıqlandırir. 
+
+Müraciətim: Sizin səsinizi azaltıb verilməli.
+
+Bizim araqəlqabıçlıxda sizə yardım edən proqramın səsini azaltib verməlisiniz.
+
+Lütfen, sənin səsində bir az daha aşağı verilsin. Bizim işimiz içində dinamik olacaq.
+
+BİZİM ŞƏHİDDÖRLÜQUMUZU ÖZEL OLMAK İSTİRACIYAZIZ. Sizə sayca baxmaqdım. 
+
+Xalça səriniz zəfərlidir, lakin bizim işi bitmir. Lütfen, sənin səsində bir az daha aşağı verilsin.",audio_volume_down,True
+Bizim evimizə gəlibsiniz və sizin səsiniz bizi yoruma düşür. Lütfen səni azaldın.,audio_volume_down,True
+Əlimdəki audiotoriumda çoxlu insan var. Onların səsi çox olur. Siz onun səsinisini azaltmağa çalışın lütfen.,audio_volume_down,True
+"Mövki bizə çox gür dursən, lütfən aşağı alınız",audio_volume_down,True
+"Bizim evdə gecə saatlarında səsiniz daha çox hiss edilir. Sizin səsinizə görə biz bir neçə dəfə sözlər edirlərik: ""Lütfen səsinizi azalt"". Bizim narahat olduğumuzunu anlayır, lakin sizin dənizlik işinizi bitirmək üçündürük.",audio_volume_down,True
+"Bizim araşdırmalarımıza gəldiyimiz zamanda, sizin səsinizə zərbə verilir. Bizim işimiz sırasında sizin səsiniz bizi distraction edilər. Lütfen səsinizi azalandırırsanız, biz daha effective olacağımızdan şəhdə olurum.",audio_volume_down,False
+"Mənim dostumun ailəsi dünän lazım idi ki, biz bu gecə uyuduq. Sizinki ultra-səs onları ümumiyyetləndirdi. Lütfen sənin səsiniz biraz aşağı salın.",audio_volume_down,True
+"Lütfən sizin səsinizi azaldırmışsınız, bizi təhqirləmirdim",audio_volume_down,False

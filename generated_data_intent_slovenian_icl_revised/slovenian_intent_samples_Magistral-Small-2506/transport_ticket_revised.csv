@@ -1,0 +1,101 @@
+text,label,passed_revision
+kje lahko kupljem vozovnico za tramvaj?,transport_ticket,True
+imamo potrdilo o vozovnici za vlak iz Ljubljane do Postojne?,transport_ticket,True
+rezerviraj mi karto za avtobus iz Celja v Novico,transport_ticket,True
+želim rezervirati letalsko karto na let iz Brnika v Frankfurt,transport_ticket,False
+imaš informacijo o cenah letnih kart za javno prevozniko?,transport_ticket,True
+potrebujem letno kartico za vlake,transport_ticket,True
+potrebujem kartico za vlak iz Maribora do Ljubljane za sredo popoldan,transport_ticket,True
+potrebujem vozovnico za vlak od Maribora do Ljubljane za sredo,transport_ticket,True
+Rezervirajte karte za vlak iz Ljubljane do Celja za soboto popoldan.,transport_ticket,True
+potujem z vlakom iz Koperja do Postojne; koliko stane vozovna?,transport_ticket,True
+potrebujem vozovnico za vlak do Maribora,transport_ticket,True
+rezerviraj letalski bilet za Zagreb na sredo,transport_ticket,False
+hočem vozovnico za vlak za dva ljudska od Bled do Postojna,transport_ticket,True
+je tu kakšen vozni red za vlak med Brežicami in Ptujem?,transport_ticket,True
+rezerviraj mi karanto za vlak iz Novega Mesta do Postojne,transport_ticket,True
+show me voice tickets for trains between Koper and Piran tomorrow morning,transport_ticket,True
+"želim preveriti, ali obstaja vozovna za vlak za naslednjo soboto iz Domžale do Kranja",transport_ticket,True
+"povedi mi, kam naj greh za avtobus",transport_ticket,False
+kako dobim vozovnico za vlak iz Celja v Krško?,transport_ticket,True
+rezerviraj letno kartico za avtobusni prevoz po Sloveniji,transport_ticket,True
+show me tickets for train from Ljubljana to Zagreb next Monday,transport_ticket,True
+moram rezervirati vozniško kartico za vlak v Spodnjo Štajersko,transport_ticket,True
+koliko stoji vozovna za avtobus iz Celja do Novega Mesta,transport_ticket,True
+si želiš vozovnico za trajekt od Piran do Koper?,transport_ticket,True
+"povi mi, kako dobim letalski bilet za Potoček?",transport_ticket,False
+rezerviraj mi voziščino za avtobus do Portoroža za soboto,transport_ticket,True
+ki je najboljša route za potovanje z avtom do Bleda?,transport_ticket,False
+je tu mogoče pridobiti letališko karto brez prijava?,transport_ticket,False
+potrebujem vozovnico za vlak iz Maribora v Ljubljano za srede,transport_ticket,True
+moram rezervirati vozovnico za vlak iz Ljubljane v Celje za sredo,transport_ticket,True
+ali mi lahko porediš letalski bilet do Dunaja?,transport_ticket,False
+"imamo potrdilo o rezervaciji vozišča za vlak, kjer je napaka - morate popraviti",transport_ticket,False
+reservedi voziščino za vlak za dvoje otrok do Trbovlja,transport_ticket,True
+koliko stoji vozovna za avtobus iz Celja v Krško?,transport_ticket,True
+reservedaj vozovnico za vlak do Celja za petek,transport_ticket,True
+potrebujem vozovnico za vlak do Maribora za petek,transport_ticket,True
+kako dobim vozovnico za vlak brez registracije?,transport_ticket,True
+reservedaj dvotirno kabino na vlak za Zagorje,transport_ticket,True
+rezerviraj karte za avtobus iz Ljubljane do Koperja za sredo,transport_ticket,True
+need help finding a bus ticket from Bled to Bohinj next Monday,transport_ticket,True
+Ali lažje rezerviram vozovnico online?,transport_ticket,True
+moram dobiti vozovnico za trajekt od Ancone do Pule,transport_ticket,True
+Koliko stoji voziščna kartica za vlak do Maribora za otroka?,transport_ticket,True
+potrditevo imamo letalski bilet iz Londona v New York za petek ob 14:30 uri.,transport_ticket,False
+rezervo vozovno karto za avtobus iz Celja v Novo mesto,transport_ticket,True
+potrebujem vozovnico za vlak iz Maribora v Ljubljano,transport_ticket,True
+pokazhi mi cene za vlake v Trbovlje,transport_ticket,True
+Ali lahko dobim vozno kartico za tramvaj s polletnim veljavnostjo?,transport_ticket,True
+moram kupiti vozovnico za vlak do Novega mesta,transport_ticket,True
+moram rezervirati vozovno do Koperju za sredočer,transport_ticket,True
+rezerviraj karto za avtobus iz Celja v Kranj,transport_ticket,True
+razkriješ mi cene vozovnic za avtomobilski tunel pod Triglavom?,transport_ticket,False
+could you check if there are any available train seats from Kranj to Kamnik this afternoon?,transport_ticket,True
+kje lahko dobim vozovnico za tramvaj?,transport_ticket,True
+show me bike ticket prices for ljubljana public transport,transport_ticket,True
+potrebujem vozovnico za vlak iz Maribora v Ljubljano za prihodek,transport_ticket,True
+Rezerviraj vozovnico za vlak do Celja za petek,transport_ticket,True
+potrebujem vozovnico za vlak iz Celja do Maribora za petek popoldan,transport_ticket,True
+moramo rezervirati vozovnice za vlak za štiri ljudi do Bled,transport_ticket,True
+potrebujem letno karte za vlake po Sloveniji,transport_ticket,True
+pokaži mi voziščine za vlak iz Maribora v Ljubljano,transport_ticket,True
+hočem rezervirati karto za vlak do Trbovlja za soboto,transport_ticket,True
+moram nalagati creditno karto za vlak?,transport_ticket,True
+Potrebujem informacijo o ceni voznih kart za avtomobil po Avstrijskem avtocestu.,transport_ticket,False
+rezerviraj vozovnico za avtobus iz Ljubljane v Koper,transport_ticket,True
+ali mi lažje dobimo vozovnico za vlak ali avtobus?,transport_ticket,True
+ali mi moreš pokazati cene za vlakove iz Ptuja v Mursko Soboto?,transport_ticket,True
+imam vprašanje o letalski karti do Dunaja,transport_ticket,False
+pokaži mi cene vozovnic za vlake iz Celja v Koper,transport_ticket,True
+kako dobim karte za tramvaj v Celju?,transport_ticket,True
+kje lažje dobim vozovnico za vlake?,transport_ticket,True
+potrebujem vozovnico za vlak iz Maribora v Ljubljano za soboto,transport_ticket,True
+imamo potrebno vozovnico za vlak iz Koperja v Piranjo za danes popoldan,transport_ticket,True
+moram dobiti vozovnico za vlak iz Celja v Brežice,transport_ticket,True
+potrebujem letalsko karto,transport_ticket,False
+"imamo potovanje z vlakom v avgustu, želi bi rezervirati sedež",transport_ticket,True
+imamo potrebno dva avtomobila biljeta za tunel Bohinj,transport_ticket,False
+kako dolgo traja vožnja z vlakom od Koperja do Postojne?,transport_ticket,True
+potrebujem kartico za vlak iz Maribora v Ljubljano,transport_ticket,True
+potrebujem karto za vlak iz Maribora v Ljubljano,transport_ticket,True
+rezerviraj vlaka na Celje,transport_ticket,True
+potrebujem letno kartico za vlak,transport_ticket,True
+pokaži mi cene vozovnic za vlak,transport_ticket,True
+Potrebujo vozovnice za dva vlaka iz Ljubljane v Koper,transport_ticket,True
+show me available train tickets for tomorrow,transport_ticket,True
+reservedi vozovnico za avtobus iz Maribora v Celje za petek,transport_ticket,True
+pokaži mi cene letnih karte za vlak,transport_ticket,True
+Ali je možno dobiti vozovno kartico za avtobus na letališče?,transport_ticket,True
+rezerviraj vlak za Maribor,transport_ticket,True
+"potujem v Italijo, kako dobim letalsko karto?",transport_ticket,False
+pokaži mi cene vozovnih kart za avtobus do Portoroža,transport_ticket,True
+kje lahko kupim vozovnico za tramvaj?,transport_ticket,True
+potrebujem vozovnico za vlak iz Maribora v Ljubljana za soboto ob 9 uri,transport_ticket,True
+moram rezervirati vozovnico za vlak za pet oseb do Triglavskega narodnega parka,transport_ticket,True
+rezerviraj letno kartico za avtobusno prevožnike,transport_ticket,True
+"imamo dvajset ljudi, ki potujejo s trajektom na Bled; koliko strošijo karti?",transport_ticket,True
+imamo potrebno vozovnico za vlak za štiri osebe iz Koperja v Trst,transport_ticket,True
+hočem kupiti kartu za avtobus na daljšo vožnjo,transport_ticket,True
+rezerviraj mi letno karto za avtobus,transport_ticket,True
+pokazhi mi cene za letalske karty na poti Ljubljana - Benetke,transport_ticket,True

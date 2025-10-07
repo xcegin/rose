@@ -1,0 +1,101 @@
+text,label,passed_revision
+Sabahki görüşümün başlamasına yarım saat qalana dair bir siqnal ayarlayıb düzgün gətirdinlərmi? Saat 10:30 deyə düşündüyüm ümidi ilə soruşuram.,alarm_query,True
+Gələn bazar ertəsi günü saat 9:00 üçün planlaşdırılmış xəbərdarlıq var mı? İş görüşü üçün idi bilirsən?,alarm_query,True
+Gələn həftə çərşəmbə günü saat on ikiyə qarşı alarmlarımız varmı? Bilməliyəm planlaşdırma aparım.,alarm_query,True
+"Çərşənbə günü səhər zəngi varmı? Varsa, hansı vaxta təyin edilib?",alarm_query,True
+Gələn bazar ertəsi üçün həftədaxili işlə bağlı alarm ayarlamısan? Mən unudum da bilmirəm.,alarm_query,True
+Çərşənbə günü axşam 8:30-a hər hansı bir siqnal qurulmuşdu ki? Yoxsa yaddan çıxmışam?,alarm_query,True
+Saat on ikiyə elan vermək üçün nəsə ayarlayıb mıydım dünən gecə? Bilmirəm ki... siz baxın görsəniz yaxşı olar.,alarm_query,True
+"dərəcədən sonra (bir neçə dəqiqə) mənə bildirmək üçün proqramlaşdırılmış bir şey varmı? Məsələn, çay demliyə qoymaq üçün?",alarm_query,True
+Cümə axşamına heç bir oyandırma zəngi təyin etməmisən ki? Yoxsa unutmusan?,alarm_query,True
+Saat altıya dair bir həyecanlandırıcılıq var mı bilməliyəm? Xatırlaya bilirsinizmi?,alarm_query,True
+Gələn həftə bazar ertəsi səhəri üçün hər hansı alarm aktivdir? Mütləq əmin olmağım lazımdır.,alarm_query,True
+Saat doqquz yarım üçün bu gündən sonra hər hansı bir alarm var mı? Tədqiqlərə ehtiyac duyuram.,alarm_query,True
+"Bu cümə günü səssiz rejimdə bir siqnala ehtiyacım var idi, onu qurmuşdunuzmu?",alarm_query,True
+Bu axşam saat yeddi üçün xatırlatma var mı? Yəqin ki unutmuşam.,alarm_query,True
+"Saat 21:00 üçün dünən ayarlanmış alaram varsa, məlumat verin. Unutduğumdan şübhələnirəm.",alarm_query,True
+"Bazar ertəsi günü heç bir siqnal təyin edilibmi? Əgər varsa, deyin görüm nə vaxtdır.",alarm_query,True
+"Bu axşam üçün bir siqnal ayarlamısan ki, mütləq yadına salsın? Məsələn, saat altıda ya yedidə?",alarm_query,True
+Çərşənbe günü axşam 8 üçün xatırladıcı təyin edilibmi?,alarm_query,True
+"Saat on ikiyə dəqiqənin alarmları var mı, sabahkı üçün? Zira mən onu unutmuş ola bilərəm.",alarm_query,True
+may tarixində saat 15:00 üçün möhtəsəm bir şey gözlədiyim üçün alarmları kontrol etməlidirəm – belə bir şey qeydə alınıb?,alarm_query,True
+Axşam yeddi üçün hansısa bildiriş/xəbərdarlıq təyin edibsən? Bilinəsidir mi?,alarm_query,True
+"Bu axşam saat səkkizdə bir şey planlaşdırmısanmı, ya heçbir həyəcan zengisi qurmayıbsan?",alarm_query,True
+"Axşam yeddi üçün elanıma baxdım, görünmürdü. Bəlkə yanlış yerə baxmışam? Sən demə, o vaxta alarm qoymusan?",alarm_query,True
+"Sabahki görüşün başlanğıcına görə (9:30) heç bir təxribat varmı? Başqa sözlə desək, o vaxta qarşı hər hansı bir işarələnmə aktivdirmi?",alarm_query,True
+"Sabah tezdən durmalıyam, sabah saat altıya siqnal var mı bilmək lazımdır.",alarm_query,True
+Bu gün axşam saat yeddi üçün hər hansı bir siqnal qurulmuşdurmu? Yoxsa heç nə yoxdur?,alarm_query,True
+"Həftə sonu (Şənbə) bütün nömrələrdən yalnız biri varsa, mən bunu dəstəkləməliyik. Səndə Şənbə günü üçün bəlli bir səsli bildirişləriniz var mı?",alarm_query,True
+"Cümə axsami üçün alarmlarım varmı bilmək istəyirəm. Əgər varsa, deməzsiniz necə ayarlamışdım onu?",alarm_query,True
+"Saat on ikiyə dair heç bir alarm təyin etməmisəm, düzdürsünüzmü? Yəni, dünəndən sonra yenidən baxdım ki bəs görüm dəyişiklik edibmi?",alarm_query,True
+"Gələn cümə axşamı saat üçü üçün alarmların varmı? Əgər varsa, nə üçün olduğunu da bilməliyəm.",alarm_query,True
+"Bayram gūnü̈ndə (Novruz) heç bir alarm yoxdur dédim mənə, əmin olmağım lazımdır.",alarm_query,True
+Bu cümə günü səkkizdə bir siqnal qurmuşuqmu? Yoxsa yaddaşımdan çıxıb?,alarm_query,True
+"Gələn bazar ertəsi üçün hər hansı bir alarm aktivdirmi? Mütləq əmin olmalıyıq ki, unutmamışsan.",alarm_query,True
+Çərşənbə axşamı günü saat 18:00 üçün xatırlatma quruldumu? Yoxsa yoxdumu deyəsən bilmək istəyirəm.,alarm_query,True
+Çərşənbə günü səhərə siqnal qurmuşuqmu yoxsa yox?,alarm_query,True
+"Növbəti həftənin cümə günü üçün heç bir şey ayarlamısınızmı? Məsələn, iş görüşü üçün ya da başqa bir hadisə üçün?",alarm_query,True
+Saat üçə dəstəkli bir hadisə var mı sabah? Xüsusilə nəsə mühüm olsa bilməm lazimdir.,alarm_query,True
+Bu cümə günü səhər tezdən bir siqnal var mı? Mütləq bildirin zəhmət olmasa.,alarm_query,True
+Sabah tezdən durmaq lazım olduğu üçün sabahki 6:15 əlavəsi barədə məlumat verin zəhmət olmasa. Qeydə alınıbmı o vaxt üçün?,alarm_query,True
+Möhtəcəm olan işin yada salması üçün sabahki ilk görüşünə görə bir siqnal varmı? Saatları dey bilərsən?,alarm_query,True
+Sabahki görüşünçün hər hansı bir alarm aktivdir ki? Saat neçədən başlayır o?,alarm_query,True
+Gələn həftə çərşənbə günü saat on ikiyə kimi hər hansı bir hadisəni yada salmaq üçün alarmınız varmı?,alarm_query,True
+Çərşənbə günü səhər tezdən oyanmaq üçün hansısa xatırlatma qurmusan? Yoxsa heç biri yoxdur?,alarm_query,True
+"Cümə axsami üçün xatırlatma təyin etmisinizmi? Əgər varsa, demək olar ki, onu bilmək istəyirəm.",alarm_query,True
+"Bazar ertəsi səhəri üçün alarmlarım var mı? Zəhmət olmasa, yoxlayın görsün.",alarm_query,True
+"Bu cümə günü səssiz zənglə bağlı xatırlatma təyin etməmişəm, dəyişiklik edib əmin olmaq istəyirəm.",alarm_query,True
+Bu cümə günü sərtləşdirmək üçün saat on ikiyə elanı varmı? Mən onu unutmuşam deyəsən.,alarm_query,True
+Səhərdən gecəyə kimi bütün proqramlarda heç bir vaxta bağlı siqnal ayarlamısınız mı? Bütün siyahını görsət bilirsən mi?,alarm_query,True
+Çərşənbə günü üçün hər hansı bir siqnal qurulmuşdu yoxsa?,alarm_query,True
+"Saat on ikiyə alarm təyin etmişdik dünən gecə, hələ də bağlıdır onu yoxlaya bilərsən mi?",alarm_query,True
+Baxırsan görəsən noyabrın 15-i üçün heç bir şey ayarlanmayıb? Mütləq əmin olmaq istəyirəm.,alarm_query,True
+"Saat üçə qədər heç bir şey ayarlanmayıb, dəyişiklik etdim əmin deyilmirəm. Bəs indi baxsanız, bu vaxtda alarm yoxdu, doğru deyilsə?",alarm_query,True
+"Gələn həftə cümə axsami üçün hecne ayarlanmayib ki? Məsələn, oyandırmağa?",alarm_query,True
+Həftə sonu üçün (Şənbə və Bazar) nə vaxta siqnal verilib? Bir baxsanız yaxşı olar.,alarm_query,True
+"Bu cümə günü səkkiz yarım üçün heç bir şey qurmamışam, düzdürümü? Bir kontrol edim deyirəm ona görə soruşuram.",alarm_query,True
+Bazar ertəsi günü saat yeddi yarım üçün alarm aktivdirmi? Zəhmət olmasa yoxlaya bilərdin mi?,alarm_query,True
+Bayram gunu için herhangi bir alarm ayarlanmış mı? Kesinlikle çalmasın diye kontrol etmek istiyorum.,alarm_query,True
+Sizə sual veririm: cümə günü üçün hər hansı budilnik aktivləşdirilib? Cavabınızı gözləyirəm.,alarm_query,True
+Gələn həftə çərşənbə günü saat on üçün nə həsəd var? Alarm kimi işləməsi lazım idi.,alarm_query,True
+Çərşənbə günü axşam 8:30-a hər hansı bir xatırlatma ya da siqnal təyin etmisənmi? Yoxsa heç nə yoxdur?,alarm_query,True
+"Gələn bazar ertəsi saat 9-a heç nə yadda saxlamamışam, amma əgər o vaxtda hər hansı bir tənbih varsa bilmək istəyirəm.",alarm_query,True
+"Axşam yeddi üçün nəsə planlaşdırılmışdı, ona uyğun olaraq alarm varmı? Bilirsinizki mən çox vaxt unuturam.",alarm_query,True
+Bu gün axşam saat yeddi üçün hansısa xatırlatma (alarm) qurmuşdummu yoxsa unutmuşam? Yoxlama bilərdinizmi?,alarm_query,True
+"Bu axşam saat yeddi üçün hansısa xatırlatma qurmuşuqmu? Yada salmaq lazimdir ki, bir şeyimiz var idi.",alarm_query,True
+"Bu cümə günü səhər tezdən oyanmaq lazımdır, xatırladıcı var mı?",alarm_query,True
+Gələn həftə cümə axşamı hec̆ bir çalar saati aktivdirmi̇? Kontrol etsin zehmət olmasa.,alarm_query,True
+Cümə axsami saat səkkizə bir xəbərdarlıq aktivdirmi? Yəqin edim deyə soruşuram.,alarm_query,True
+"Cümə axsami üçün hec bir siqnal qoymamisam deye düşünürəm, amma emin olmaq istəyirəm. Kontrol edib deyerdiz?",alarm_query,True
+Çərşənbə günü axşam 8 üçün xatırladıcı (alarm) aktivdirmi? Yoxsa yoxdumu deyin zəhmət olmasa.,alarm_query,True
+"Saat on ikiyə olan bütün siqnalları silmişdim. İndi yenidən baxmaq lazimdir – əmin deyiləm, bərpa olunub-olmayıb. Bilirsizki bu vaxta dair nəsə aktivdirsə?",alarm_query,True
+"Həftə sonu heç nə planlaşdırmadım, amma birdən otaqda saatlara baxanda görünürsə, deməli unutmusam - hər hansı bir vaxtda siqnal varmı?",alarm_query,True
+"Bu gün axşam üçün hansısa siqnal təyin edilib? Məsələn, saat səkkizdə bir şey yoxlamağım lazım deyil ki?",alarm_query,True
+Çərşənbə axşamı üçün hər hansı bir siqnal qurulmuşdurmu? Yoxsa heç nə yoxdur?,alarm_query,True
+"Gələn bazar ertəsi saat 14:00-də mənə xabar gətirmək üçün nizamlamışam? Əgər belədirsə, yenidən nəzərdən keçirin.",alarm_query,True
+"Bazar ertəsi saat doqquzda işlə bağlı bir alarmım olduğunu düşünürdüm, amma əmin deyiləm. Kontrol edərdiniz?",alarm_query,True
+"Haftanın sonu üçün (cumartesi veya pazar) qurulan bir alarm var mı? Mütləq bildirin, unutquanam mən.",alarm_query,True
+Bu gün axşam üçün hansısa siqnal qurulmuşdu yoxsa yox idi? Xatırlaya bilmirəm.,alarm_query,True
+Həftə sonu üçün (cumartesi və ya bazar) saat 9:00 radələrində nəsə alarm var mı bilirsən?,alarm_query,True
+"Möhtəşəm olurdu əgər mənə bildirsən ki, noyabrın 15-i üçün hər hansı bir siqnal təyin edilmişdi ya yox. Çünki unudmuşam tamam.",alarm_query,True
+Cümə axşamı üçün heç bir budilnik qurmayıbsan də? Yoxsa unutmuşam?,alarm_query,True
+Sabah saat on ikiyə kimi nəyisə unutmamalığın üçün həyacan siqnalı qoymüsənmi?,alarm_query,True
+Bu cümə günü səhər tezdən oyanmaq üçün xüsusi bir şey ayarlamısanmı? Bir baxaq görək.,alarm_query,True
+"Bazar ertəsi sabahkı siqnal nə vaxta təyin edilmişdi? Mən onu dəyişiklik etdim demək istəyirəm, ona görə əmin olmaq lazımdır.",alarm_query,True
+Bu gün axşam saat səkkizdə hər hansı bir həyəcan zengisi aktivdirmi? Yoxsa o vaxta görə planlaşdırılmış nə var?,alarm_query,True
+Çərşənbe günü axşam 8:30 üçün hansısa xatırladıcı/siqnal aktivləşdirilibmi? Yoxlayabilersiziniz?,alarm_query,True
+Çərşənbə günü üçün hansısa siqnal təyin etmisənmi? Yoxusa bu barədə məlumatın yoxdurmu?,alarm_query,True
+Bayram günü (Novruz Bayramı) için heç bir alarm ayarlanmayıb deyilmi? Bir baxardın zehmət olsa.,alarm_query,True
+"Bu axşam səkkizdə zəng çalacaq bir şey varmı? Yəni, xatırlatma falan?",alarm_query,True
+Çərşənbə günü səhər zəngi varmı yoxsa yoxdur? Mən bilmək istəyirəm.,alarm_query,True
+Bu axşam saat yeddi üçün xatırlatma qurmuşam yoxsa yadıma gəlmir? Yoxlama bilərdinmi?,alarm_query,True
+"Sabah tezdən, demək olar ki, gün doğduqda, məni oyatmağa hansısa bir şey ayarlanmışdı, bilirsən haradasa? Saatını da desən yaxşı olar.",alarm_query,True
+"Bayram günündə (Novruz) hər hansı xatırladıcı aktivdirmi? Məsələn, ailəni yemək çağırmağa dair?",alarm_query,True
+Həftə sonu üçün heç bir alarmınız varmı? Şübhələndim ki unutmuşam bəs.,alarm_query,True
+Həmin tarix – noyabrın beşinə heç nə qoymamısan düzdür? Təcili məsələlərlə bağlı narahat oluram.,alarm_query,True
+"Gələn bazar ertəsi sabahkı alarmımı kontrol etməlisiniz. Saat altıya qoymuşdum, düzgün çalışır mı?",alarm_query,True
+"Bu gün axşam üçün hər hansı bir siqnal qurulmuşdurmu? Məsələn, saat səkkizdə?",alarm_query,True
+Gələn cümə günü heç bir siqnal aktivdir ki? Mütləq əmin olmaq istəyirəm.,alarm_query,True
+Çərşənbə axşamı üçün hər hansı bir siqnal qurulmuşdu yoxsa?,alarm_query,True
+Gələn həftə çərşəndbə günü saat on ikiyə alarmın varmı? Bir işim olacaq ona görə soruşuram.,alarm_query,True
+Bayram günü (konkret bayram adını yazabilirsiniz) için hər hansı bir oyandırma vaxtı təyin etmisən?,alarm_query,True

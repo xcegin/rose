@@ -1,0 +1,101 @@
+text,label,passed_revision
+kolikšen je razlika med kitajskim in slovenskimi časom,datetime_convert,True
+kolika je razlika med rojstnim krajem in londonskim časom,datetime_convert,True
+"imam sestanek načrtovan za jutri ob devetih po ameriškem času (pst). kolikor vem imamo razliko v uri, kako izgleda to v našem času?",datetime_convert,True
+kaj pomeni osemnajst ure po srednjeevropskem času v ameriškem formatu,datetime_convert,True
+"zdaj je ena ponoči v sydneyju, kolik ur je že v berlinskem časovnem pasu?",datetime_convert,True
+"če grem v sydney ob treh popoldan po lokalnem času, kdaj bom prispel po slovenskem času?",datetime_convert,True
+spremljanje časa v sydneyju glede na moj lokalni čas,datetime_convert,True
+"če grem v sydney ob osmih zjutraj naše ure, kolikšno uro bom imel tam?",datetime_convert,True
+spremeni uro iz central european time v pacific daylight time,datetime_convert,True
+ali lahko pretvoriš uro s pacific summer time (pdt) v central european time (cet)?,datetime_convert,True
+spremeni uro iz berlina v los angeles,datetime_convert,True
+želim vedeti razliko med časom v melbournu in parizu zdaj,datetime_convert,True
+kolikšen je razlika med kitajskim časom in našim zdajšnjim časom?,datetime_convert,True
+kaj pomeni 14:00 po srednjeevropskem času glede na kitajsko,datetime_convert,True
+pretvorи uro s pacific summer time на central european summer time,datetime_convert,True
+kaj pomeni sedemnajst ure lokalnega časa glede na slovenski čas?,datetime_convert,True
+kaj pomeni 14:00 po srednjeevropskem času glede na kitajsko?,datetime_convert,True
+pretvorite sedanjost od berlina do tokia,datetime_convert,True
+pretvorite sedanjost iz tokia v srednjeevropski čas,datetime_convert,True
+kolikšen je razlika med časom v los angelesu in berlinu,datetime_convert,True
+zdaj je pol noči v sydneyju kolikа urа je v londоnu?,datetime_convert,True
+če se zdaj začne peti dan poletja v sydneyju kdaj ga bomo dočakali v mariboru?,datetime_convert,True
+zdaj je pol enajst dopoldan kolikor vem me zanima kakšen čas je v berlinu,datetime_convert,True
+kaj pomeni 8 pm po evropskem času,datetime_convert,True
+"če se bom jutri zbudil ob osmih, kolikor ure bodo v sydneyju?",datetime_convert,True
+kaj pomeni GMT+2 v primerjavi s slovenskim časom?,datetime_convert,True
+ali lahko preveriš razliko med časom v Melbournu in Londonu zdaj,datetime_convert,True
+"če grem zdaj spat ob osmih večer, kolikšna ura bo v los angelesu?",datetime_convert,True
+pretvorite čas od jutri ob devetih dopoldan iz berlina v tokio,datetime_convert,True
+zdaj je pol enajst dopoldan v berlinu kolikšen je čas v los angelesu,datetime_convert,True
+kaj pomeni 14:00 GMT +2 v lokalnem času v sydneyju?,datetime_convert,True
+kaj pomeni sedemnajst ure po srednjeevropskem času v londonskem času?,datetime_convert,True
+pretvorite sedanjost iz kitajske v evropski čas,datetime_convert,True
+ali lahko pretvoriš uro iz berlina v los angeles? zdaj je tam sedma jutri.,datetime_convert,True
+"pretvorite uro iz tokia v berlinski čas, ker se moram uskladiti glede telekonferenčnega klica.",datetime_convert,True
+spreminjanje časovne cone iz berlina v tokio,datetime_convert,True
+spreмени časovni pas s pacific summer time na central european time.,datetime_convert,True
+pretvorite zdajšnji čas iz tokia v pariz,datetime_convert,True
+spreмени час из лондона в париз,datetime_convert,False
+kaj pomeni GMT+2 glede na naš čas?,datetime_convert,True
+spreмени časovni pas из berlina v pariz,datetime_convert,True
+pretvorite uro s pacific summer time (pdt) v central european time (cet) za jutrišnje dopoldne об 9h,datetime_convert,True
+imam sestanek načrtovan za tri ure popoldne glede na ameriški zahodnoobalski čas kdaj se začne v Sloveniji?,datetime_convert,True
+pretvorite sedanjo uro v los angelesu v naš lokalni čas.,datetime_convert,True
+zanima me razlika med kitajskim časom in evropskim časom zdajle. Pokaži mi oba časa.,datetime_convert,True
+pretvorite sedanjost iz kitajske v evropski zimski čas.,datetime_convert,True
+izračunaj razliko med časom v los angelesu in berlinskem času,datetime_convert,True
+kolikšen je razlika med kitajskim časom in našim sedanjim časom?,datetime_convert,True
+ali lahko pretvoriš uro iz los angelesa v berlinski čas?,datetime_convert,True
+"kolika bi bila ura v singapurju, če je zdaj pol noči v Londonu?",datetime_convert,True
+ali lahko pretvoriš čas iz kitajske v južno afriko zdaj?,datetime_convert,True
+pretvorite uro iz pacifiškega poletnega časa v centralni evropski čas za jutri ob osmih zjutraj.,datetime_convert,True
+pretvorite uro s pacific summer timea na central european time,datetime_convert,True
+ali lahko ugotovim kolika je ura v sydneyju ko je v londnu deveta jutri?,datetime_convert,True
+pretvorite uro iz los angelesa (pacific daylight saving time) v londonskem času.,datetime_convert,True
+kaj pomeni GMT+2 pretvori to v lokalni slovenski čas,datetime_convert,True
+spremeni uro s pacific summer timea na central european time,datetime_convert,True
+kolikšen je razlika med časom v parizu in sydneyju?,datetime_convert,True
+pretvorite uro iz pacifiškega poletnega časa v centralno evropski čas,datetime_convert,True
+spreмени časovni pas из berlina в париз,datetime_convert,False
+če je v melbournu že jutri kako zgodaj je še doma,datetime_convert,True
+spreminjanje časovne cone iz tokijske v berlinsko zdaj.,datetime_convert,True
+ali lahko pretvoriš uro iz pacifiškega poletnega časa v srednjeevropski čas?,datetime_convert,True
+če je zdaj ena ponoči kolikа urа је v sydneyju?,datetime_convert,True
+pretvorite sedanjo uro v tokyojski čas,datetime_convert,True
+pretvorite zdajšnji čas v tokio,datetime_convert,True
+kaj pomeni GMT+2 pretvorjeno v lokalni slovenski čas?,datetime_convert,True
+"če se bom jutri odpravil v tokyo ob osmih zjutraj po našem času, kolikšna bo tam ura?",datetime_convert,True
+"imam sestanek načrtovan za jutri ob devetih dopoldan po berlinskem času, kolikšno uro imam nastavljeno glede na slovenski čas?",datetime_convert,True
+če je zdaj tri ponoči kolikšen je čas v los angelesu?,datetime_convert,True
+spremeni uro iz pacifiškega časovnega pasu v centralnoevropski čas,datetime_convert,True
+ali lahko pretvoriš čas iz tokia v londonskega?,datetime_convert,True
+ali bi lahko preveril razliko med slovenskim in japonskim časom zdaj,datetime_convert,True
+kolik ur razlike je med sydneyjem in madridom?,datetime_convert,True
+pretvorite 8 am pst v cet,datetime_convert,True
+sprevrsti uro iz berlina v los angeles,datetime_convert,True
+ali lahko pretvoriš uro s pacific summer timea na central european time? zdaj je tam tri ure popoldne.,datetime_convert,True
+kaj pomeni sedemnajst ure po srednjeevropskem času v slovenski uri?,datetime_convert,True
+kaj pomeni GMT+2 glede na slovenski čas?,datetime_convert,True
+spremljeni časovni pas je central european time (cet). želim ga spremeniti v pacific daylight time (pdt).,datetime_convert,True
+ali lahko ugotoviš kolikor je ure v melbournu ko je v londinu osma jutranja?,datetime_convert,True
+kolik ur razlike je med los angelesom in berlino zdaj?,datetime_convert,True
+pretvorite sedanjost od kitajske ure v evropsko časovno cono,datetime_convert,True
+kaj pomeni GMT+2 pretvori to v lokalni čas,datetime_convert,True
+kaj pomeni 14:00 glede na GMT+2?,datetime_convert,True
+zdaj je ena ponoči kolikor vem ali lahko ugotoviš kakšen čas je v melbournu,datetime_convert,True
+pretvorite 8 am est v evropski čas,datetime_convert,True
+spremeni uro s pacific summer time na central european time.,datetime_convert,True
+pretvori 14:00 UTC v lokalni čas v sydneyju,datetime_convert,True
+spremeni uro iz pacifiškega poletnega časa v centralnoevropski čas,datetime_convert,True
+kaj pomeni 14:00 glede na UTC+2 ?,datetime_convert,True
+kaj pomeni 14:00 po srednjeevropskem času v ameriškem vzhodnem časovnem pasu?,datetime_convert,True
+povej ми колико ure je v tokiju sedaj ko je pri nas devет zjutrај,datetime_convert,True
+pretvorite sedanjost iz kitajske v istočasnost v berlinu,datetime_convert,True
+koliko je ure v los angelesu ko je v londinu pol noči,datetime_convert,True
+ali lahko pretvoriš časovno razliko med berlinom in sidnejjem?,datetime_convert,True
+како pretvoriti čas iz los angelesa u londоn?,datetime_convert,True
+želeti bi si vedeti kolika je ura v sydneyju zdaj,datetime_convert,True
+pokaži mi razliko med časom v sydneyju in madridu,datetime_convert,True
+pretvorite čas od 14 ure po srednjeevropskem času v UTC.,datetime_convert,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+üç saat iyirmi dokuz dəqiqədə washington saat qurşağına necə çevrilir,datetime_convert,True
+un doğum günü saat ikidir Sankt-Peterburqdakı saat qurşağına dəyiş,datetime_convert,True
+"di bizdə gecə saat birdir, tokyoda saat neçədir?",datetime_convert,True
+saat qurşağını paris saat qurşağı ilə uyğunlaşdırmağa çalışın,datetime_convert,True
+ksikanın paytaxtındakı saat necədirsə bizim saat qurşağımdakı vaxt necədir,datetime_convert,True
+saat qurşağımızı nyu-york saat qurşağına dəyişdirmək lazımdır,datetime_convert,True
+vaxtı paris saat qurşağından tokyo saat qurşağına çevirmək mümkün müdür,datetime_convert,True
+il elli dakika sonra bizim saatimizle yeni delhi saatini mueyyen edin,datetime_convert,True
+e. s. t.-dən p. s. t.-ya saat çevrilməsi necədir?,datetime_convert,True
+biz Hansı saat qurşağındayız zəhmət olmasa california saat qurşağına dəyişdir,datetime_convert,True
+siyadan amerika saat qurşağına keçidi necə haldır,datetime_convert,True
+saatimiz washington saat qurşağına uyğun deyilmi? onu mütləqgmt-dən ettim,datetime_convert,True
+bakıda sabah saat altısı olarsa new york saat qurşağında neçədir,datetime_convert,True
+at altısını Şotlandiyanın paytaxtı Edinburgdakı saat qurşağına çevrilməlidir,datetime_convert,True
+da london saatini nyu-york saatina cevirin,datetime_convert,True
+"bakıda gecə saat on birdir, london saat qurşağında saat neçədir",datetime_convert,True
+səhər saat altıdan sonra washington vaxtına keçdikdə saat neçə olacaqdır,datetime_convert,True
+(Note: I've used the,datetime_convert,False
+onlarda saat qurşağının necə olduğunu söyləyə bilərsiniz?,datetime_convert,False
+ra rusiyadan frankfurt saat qurşağına keçirilirmi,datetime_convert,True
+zi hansı saat qurşağındadırmı onun adını çixarmağa imkan varmıdır,datetime_convert,True
+"at üçdürsə burada, moskvada saat neçədir?",datetime_convert,True
+bütün saat qurşaqlarını birləşdirməklə dünya saatına çevrilsin,datetime_convert,True
+albaniya saat qurşağında saat dört olmuş olsa kanadada saat neçədir,datetime_convert,True
+canberrada gecə saat on birdir bizim saat qurşağındakı vaxt nedir,datetime_convert,True
+di bizim saat qurşağımızda saat neçədirsə Tokiodakı saat nedir,datetime_convert,True
+burda gecə saat ikisində olmaqla tokyo saat qurşağına çevirmək mümkün müdür,datetime_convert,True
+baniyada gecə saat on birdir bizdə saat neçədir,datetime_convert,True
+u uc saat evvel olsa bizim saatimiz necedir,datetime_convert,True
+di biz hansı saat qurşağındayızsa Londonda saat necədir,datetime_convert,True
+kıda sabah saat altından sonra nyu-york saat qurşağına çevrilsin,datetime_convert,True
+rdaki saat uctur on bes dakika olsa parisde saat nedir,datetime_convert,True
+onun doğulduğu gün bizim saat qurşağımdan berlin saat qurşağına çevrilməlidir,datetime_convert,True
+ksikada saat bir yarımdır bizi Moskvaya uyğunlaşdırmaq lazım,datetime_convert,True
+onlarda saat üçdürsə bizdə saat neçədir,datetime_convert,True
+s. t.dən Şərq standart zamanına çevrilməsi mümkün müdür,datetime_convert,True
+un oturduğu şəhərin saat qurşağını bizimkilərlə uyğunlaşdırın,datetime_convert,True
+hansı saat qurşağındayız bizə indi london saat qurşağına keçmək lazımdır,datetime_convert,True
+tehsal zamanını london saat qurşağından nyu-york saat qurşağına çevirmək olar,datetime_convert,True
+saatı pakistan vaxtından berlin vaxtına çevrilməsi mümkün müdür,datetime_convert,True
+bu saat qurşağını london saat qurşağına çevirmək mümkün müdür,datetime_convert,True
+onlarda saat altısıdır bizdə saat neçədir,datetime_convert,True
+bu saatı toronto saat qurşağına uyğunlaşdırın,datetime_convert,True
+moskvada saat dördüncüsüdür bizdə saat neçədir,datetime_convert,True
+indi IST-də saat neçədirsə nyu-york saat qurşağında saat neçədir,datetime_convert,True
+un yeri bizim saat qurşağımızdan bir saat önədir bizdə saat neçədir,datetime_convert,True
+canberra saat qurşağındakı vaxt bizi ilə uyğun deyilmi,datetime_convert,True
+"moskvada saat neçədirsə, londondda saat neçədir?",datetime_convert,True
+"gündüz saat ikisində sydney saat qurşağında saat neçədir, bizə bildirin",datetime_convert,True
+rda gecə saat on birdir Sankt-Peterburqdakı vaxt haqqında nə demək olar,datetime_convert,True
+di bizim saat qurşağımızda saat dörddür onsunda saat neçədir,datetime_convert,True
+di bizim saat qurşaqlarımız arasında fərq nə qədardır,datetime_convert,True
+indi yeni york saatındakı cari vaxtı bizə bildirin,datetime_convert,True
+nsı saat qurşağındayız onu london saat qurşağına çevirmək mümkün mü,datetime_convert,True
+di bizim saatımız new york saat qurşağındadır,datetime_convert,True
+hazırkı vaxtı paris saat qurşağına çevrilməsi mümkündürmü,datetime_convert,True
+rda gecə saat on birdir london saat qurşağında neçədir,datetime_convert,True
+onlarda gecə saat on biri olarkən bizim ölkədə saat neçədir,datetime_convert,True
+zırdaki saatimiz almanya saat qurşağına uyğundurmu,datetime_convert,True
+türkiyənin saat qurşağını rusiyaya çevirmək mümkündürmü,datetime_convert,True
+zin yerinizdə saat üçdürsə bizdə saat neçədir,datetime_convert,True
+bakıda saat on bir ola bilməmişdirmi nyu-yorkda saat neçədir,datetime_convert,True
+"nsı saat qurşağındayızsa, orada saat neçədirsə, onu bizim saat qurşağıyla uyğunlaşdırın",datetime_convert,True
+bakıda saat üçdür london saat qurşağında saat neçədir,datetime_convert,True
+saat qurşağımızı şotlandiyadan kanadaya dəyişdikdə saat neçə olur,datetime_convert,True
+sentyabrın on beşinin gecəsi new york saat qurşağında saat neçədir,datetime_convert,True
+saat qurşağını fransa saat qurşağına uyğunlaşdırmaq olar mı,datetime_convert,True
+hansı saat qurşağında olduğumuzdan ötəri paris saat quršağına keçməliyik,datetime_convert,True
+nsı saat qurşağındadıq rusiyaya görə neçə saatdır,datetime_convert,True
+un oturduğu şəhərdə saat neçədir,datetime_convert,True
+skvada gecə saat bir olarsa çexiyada saat neçədir,datetime_convert,True
+da berlin saat qurşağından tokyo saat qurşağına dəyişdir,datetime_convert,True
+un saatındakı fərqimizi bilmək üçün rusiyaya çevrilməlidir,datetime_convert,True
+indi rusiyada saat üçdür bizim saat qurşağımızı ona uyğunlaşdırmağa çalışaq,datetime_convert,True
+ati kaliforniyadan bern saatina deyishdin,datetime_convert,True
+bakıda saat bir olmuş olsa nyu-yorkda saat neçədir,datetime_convert,True
+da berlin saat qurşağından paris saat qurşağına keçir,datetime_convert,True
+hazırkı zamanı kaliforniyaya çevirmək mümkün müdür,datetime_convert,True
+indi sabah saat birdə olsa berlin saat qurşağında saat neçə olar,datetime_convert,True
+rda gecə saat birdir Parisdə saat neçədir,datetime_convert,True
+onuncu ayın on birinci günü saat birə yeni york standart zamanda necə olur,datetime_convert,True
+un yerində saat neçədir,datetime_convert,True
+un doğum günüdür washingtondakı saat necədir,datetime_convert,True
+zırkı vaxtı şotlandiyadan kanadaya çevrilməsi mümkün müdür,datetime_convert,True
+hmət olmasa bizim saatimizi london saat qurşağı ilə uyğunlaşdırın,datetime_convert,True
+maniyada saat on birdən sonra onsunda saat neçədir,datetime_convert,True
+onu saata görə türkiyə saat qurşağına çevirmək lazımdır,datetime_convert,True
+larda gecə saat ikisindədir bizim ölkədə saat neçədir,datetime_convert,True
+indi berlin saat üçdür rusiyadakı vaxt haqqında nə demək olar,datetime_convert,True
+ti vaxtı şotlandiya saat qurşağından kanada saat qurşağına çevrilməsi mümkün mü,datetime_convert,True
+bu anda london saat qurşağında saat neçədir bizdəki saat qurşağı ilə müqayisədə,datetime_convert,True
+"indi bizim saat qurşağımızda saat beşdir, paris saat qurşağında saat neçədir?",datetime_convert,True
+indi bizim saatımızmoskvadan Çin saat qurşağına çevrilməlidir,datetime_convert,True
+hər saat ikidir Çikagodakı vaxt necədir,datetime_convert,True
+istambuldakı saat qurşağından paris saat qurşağına dəyişdikdə saat neçədir,datetime_convert,True
+kida sabah saat alti olursa singapurda saat kacadir,datetime_convert,True
+atı new yorkdan berlinə çevrilməsi mümkün müdür,datetime_convert,True
+avstralıyada saat neçədirsə bizdəki saat qurşağı ilə müqayisədə bu anda saat neçədir,datetime_convert,True
+s. t. dan g. m. t.-yə çevirmək olarmı,datetime_convert,True
+at üçdürdü Nyu-York saat qurşağından Londona dəyişdir,datetime_convert,True

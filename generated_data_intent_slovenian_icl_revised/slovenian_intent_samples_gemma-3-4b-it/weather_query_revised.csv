@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Sem načrtoval piknik v gorskem okolju. Ali vas zanima, kaj pričakovati glede temperature in padavin v naslednjih dveh dnevih?",weather_query,True
+"Potrebujem informacijo, ali so zaradi neviht predvidena izsilovanja popoldan v Sloveniji.",weather_query,True
+"Želel/a bi vedeti, kako visokih temperatur se lahko pričakujemo v Zagrebu v tem tednu.",weather_query,True
+Ali lahko vemo koliko bo padalo sneh v Kranju v tem tednu? Želeo/a bi načrtovati potovanje.,weather_query,True
+Bomo imeli danes sončno vreme v Novem mestu? Ali vas zanima še kakšen podatkov o temperaturah?,weather_query,True
+Je predvidena jasnodobesna nebo z soncem hoječi vse popoldnvo?,weather_query,True
+Kako visok je tlak danes v Zagrebu? Želeo bi poznati za potovanje.,weather_query,True
+Ali lahko dobim napoved za soboto v Novem mestu - bo snega?,weather_query,True
+"Je predvidena obilica padavin v naslednjih treh dneh, zlasti v Alpahs? Prosim sporočite.",weather_query,True
+"Želel/a bi vedeti, če se spodnja vremenska prognozira za konec tedna v Kranjski Gori - ""sončno s temperaturami okoli dvaintrideset stopinj"".",weather_query,True
+Potrebujem informacije o padavinah v naslednjih treh dneh na Primorju.,weather_query,True
+"Ali lahko veste, kaj prinese s tem vremenom morje za hoje ob mrzli vodi?",weather_query,True
+"Prosim, podaj mi podrobnejšo vremensko napoved za jutri v Zagrebu, z oporo o padavinah.",weather_query,True
+"Prosim, želite li vedeti koliko je topite hoje jutri v Kranju?",weather_query,True
+"Bo danes dobro vreme za letenje s helikopterjem? Prosim, upoštevati tudi viskoznost zraka.",weather_query,True
+"Prosim, napiši mi kratko vremensko napoved za jutri v Ljubljani.",weather_query,True
+Kaj se dogaja s tem vremenom – boste imeli padavine pozdravljeni?,weather_query,True
+"Prosim, informirajte me, če bo imelo jutri v Ljubljani mraka. Želam vem ali je potrebno obleči jaknet.",weather_query,True
+"Prosim, želite li mi podati kratko vremensko prognozo za jutri zvečer?",weather_query,True
+Potrebujem informacije o temperaturah v Vipavski za naslednjih pet dni.,weather_query,True
+"Povem mi, če se lahko štemam v hribe čez konec tedna, glede na vremenjsko napoved.",weather_query,True
+Kako visok bo morebitni val mlačnega plazma v bližini Piranu jutrošnjega dne?,weather_query,True
+"Morem vem, če bo jutri močan jugoviti vetrovski premor v Ljubljani.",weather_query,True
+"Prosim, podajte mi napovedi za soboto – koliko bo padala deževina in kaj bo temperatura?",weather_query,True
+"Prosim, napiši mi kratko vremensko napoved za jutri v Zagrebu.",weather_query,True
+"Vreme kaže na obilico padavin, to res velja? Ali so to samo napovedi?",weather_query,True
+Potrebujemo informacije o temperaturah v Novem mestu v tem tednu. Lahko to ugotovite?,weather_query,True
+"Želel/a bi vedeti, ali bomo morali hoje z oblačili zaščito proti soncu. Kakšen indeks UV žarke predvidevate?",weather_query,True
+Kaj pa so načrtovane padavine za soboto na Primorskem? Potrebujem to vedeti za planirano potovanje.,weather_query,True
+Potrebujem informacijo o možnosti neviht v Sloveniji do konca tedna.,weather_query,True
+"Želeo/a bi veste, če bo jutro malo sunka temperature v Ljubljani.",weather_query,True
+"Želim veči, kako visok bo zrak v Ljubljani pozdravno jutro?",weather_query,True
+"Zanima me, kako visok bo tlak jutri v Kranju in kaj to pomeni za mojo hripavost.",weather_query,True
+Kako verjetno bo zajutrí sneženje v Kamniku?,weather_query,True
+Se morda obeta nevihta v Ljubljani pozdravno zjutraj? Želim biti pripravljen.,weather_query,True
+"Prosim, želite li vedeti koliko bo padalo snetenosti jutri?",weather_query,True
+"Želel/a bi vedeti, če bomo morali vzeti plašč ob drugemu dnevu. Je potrebno?",weather_query,True
+"Upamo, da ne bo močan veter hoje popoldne. Kako pa se kaže vreme?",weather_query,True
+"Povem, bo danes padal doji ali imam prineseć dežno jakneto?",weather_query,True
+"Želel/a bi vedeti, ali bomo morali priti s čevikoma zaradi neviht.",weather_query,True
+Potrebujem informacijo o višji možni temperaturi v Vipavski jutrih - kako visoka bo maksimalna temperatura?,weather_query,True
+"Prosim, želite li mi znati, kako so trenutno vremenske razmere na Primorju?",weather_query,True
+"Prosim, kako visok bo zrak jutri v Kranju?",weather_query,True
+"Potrebujem informacijo, če se bo ponoči spustil sneg v Vipavski dolini.",weather_query,True
+Kakšen je trenutni veter v Ljubljani in kaj se spodnja pričakuje?,weather_query,True
+Želeo/a bi poznavati prognozo padavin za prihajajoče tri dni v Kranju.,weather_query,True
+"Ali bo poletni plah hoje v Ljubljani? Če ja, koliko dni traja?",weather_query,True
+"Prosim, morem vedeti, koliko je temperature na plaži jutrošnjega dopoldneva.",weather_query,True
+Kako so možnosti za obilni spust snetek danes v Ljubljani? Bi morala obutiti sandale ali še vedno plašč?,weather_query,True
+Bomo morali poletu v Istri priti zjutraj. Lahko mi podate povzetek vremenske napovedi za jutro?,weather_query,True
+Ali lahko vemo koliko snega padalo bo jutro v Kranju?,weather_query,True
+"Prosim, napiši podrobno vremensko napoved za jutri v Zagrebu. Želeo/a bi vedeti temperature, padavin in vetra.",weather_query,True
+"Prosim, napiši podrobno vremensko prognozo za jutrovanje v Novem mestu.",weather_query,True
+Potrebujemo informacije o temperaturah v Kranju danes popoldne.,weather_query,True
+Potrebujem informacijo o temperaturah v Novem mestu – katera je pričakovana visoka in nizka temperatura?,weather_query,True
+"Ali vas lahko opozarjate, ko se bliža nevihta na območju Vipave?",weather_query,True
+"Prosim, želite li mi podati kratko vremensko prognozo za jutri v Novem mestu?",weather_query,True
+"Ali bo imelo mraz zjutraj v Ljubljani? Želim vedeti, kaj obutem.",weather_query,True
+"Kakšen je predlog za oblekanje glede na današnje vreme - sploh zanima me, če sem potrebovala jakneto?",weather_query,True
+Kaj je temperatura ponoči v Novem mestu?,weather_query,True
+"Želel/a bi vedeti, kako visok bo zrak jutro v Ljubljani - toplo ali hladno?",weather_query,True
+"Bomo lahko hodili na sprehod ob morju čez vikend, če ne bo padala rosa?",weather_query,True
+"Potrebujem vedeti, kako visok bo temperature hoje v Ljubljani do konca meseca.",weather_query,True
+"Potrebujem informacijo, ali bo imelo morje danes mrzlo nebo.",weather_query,True
+"Prosim, napiši podrobno vremensko prognozo za jutri v Kranju.",weather_query,True
+"Želel bi vedet, če imam računati z rahlimi prehodi mraza v naslednjih dneh, glede na trenutno napoved.",weather_query,True
+Bo danes moker čas v Ljubljani?,weather_query,True
+Bomo imeli danes kar veliko sončnega svetla ali bo prevladovalo nebo? Potrebujem informacije za planirane aktivnosti.,weather_query,True
+"Potrebujem vedeti, kje se bomo mogli obiskati naravno toplane jutri - imate za nas kakršni koli predloge glede vremena?",weather_query,True
+Ali lahko dobim napoved za naslednjih pet dni v Novem mestu glede na padavin?,weather_query,True
+"Bomo lahko hodili na sprehod čez vikend, če ne bo padala kapi?",weather_query,True
+"Prosim, napiši mi kratko vremensko napoved za jutri - koliko bo toplo/hladno in kaj se spodbuja početi.",weather_query,True
+"Želel bi vedeti, če se jutro oblaže na Ptuju.",weather_query,True
+Kako se bo spreminjala oblakovitost pozitveno v Vipavah naslednjih nekaj dni?,weather_query,True
+Ali lahko dobim informacijo o temperature zjutraj v Ljubljani?,weather_query,True
+Potrebujem informacijo o možni hrup od vetra zvečer v Ljubljani.,weather_query,True
+Kakšen je izgled vremena na Primorskem čez konec tedna?,weather_query,True
+"Ali lahko veste, ko se pričakuje naslednjo obilnější sražitev?",weather_query,True
+"Je predvidena obilica sonca za konec tedna? Prosim, sporoči.",weather_query,True
+Ali vas lahko opozarjate za možen naliv v bližnočasu v Zagrebu?,weather_query,True
+"Prosim, napiši mi kratko vremensko napoved za jutro.",weather_query,True
+Potrebujem informacijo o možnosti poletnega vremena v Vipavi naslednjih nekaj dni. Hvala!,weather_query,True
+"Prosim, želite li mi podati kratko vremensko prognozo za jutro?",weather_query,True
+"Je predvidena obilica sonca v Sloveniji v tem tednu? Če ja, tobi bi rad sliko pogledal.",weather_query,True
+"Ali lahko vemo, kako visok bo morebitni val topleg dni letos poleti?",weather_query,True
+Vreme v Novem mestu - kako se kaže za konec tedna? Želeo bi načrtovati izlet.,weather_query,True
+Potrebujemo napoved za soboto v Zagrebu - kaj nas čaka?,weather_query,True
+Kako visok bo temperature zraka ponoči v Sloveniji?,weather_query,True
+Želim potovati v Slovenijo sredi julija. Bo tam v tem času veliko sonca ali bo bolj verjeten dež?,weather_query,True
+"Potrebujem vedeti, kje se bomo morali obremeniti z nevihtami jutri?",weather_query,True
+"Povem mi, koliko temperatur se pričakujejo medtem ko pade sneženje v Kamniku.",weather_query,True
+"Potrebujem vedeti, katero toplo obleko bom lahko nosila zjutraj, glede na vremenom.",weather_query,True
+"Ali bo jutro toplo ali hladno v Ljubljani? Potrebujem vedeti, kaj obleči.",weather_query,True
+"Bomo pa mogli na sprehod, če ni prehujšanih kapra po Sloveniji?",weather_query,True
+Se obeta močan veter jutri v Celjanu?,weather_query,True
+"Povem mi, če bo kdo jutri imel predvidoma sončno nebo v Zagrebu.",weather_query,True
+Ali bo jutro s soncem ali bo oblačno? Želim vedeti pred letom.,weather_query,True
+Je danes predvidena nevihta ali močan veter po vremenski napovedi? Prosim za podrobnejšo informativnost.,weather_query,True
+"Povem ti, zakaj bi moral/morala vzeti zunaj plašč, če piha močan veter.",weather_query,False
+Potrebujem informacije o padavinah na Primorskem v naslednjih treh dneh.,weather_query,True

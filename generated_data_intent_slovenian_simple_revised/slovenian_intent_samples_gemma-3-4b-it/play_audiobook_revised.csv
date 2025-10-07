@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Pozdravljeni! Potrebujem vašo pomoč pri iskanju oblike avdio posneška. Seveda razumem, da imate veliko možnosti, ampak bi vam želel/-a ukazati, naj začnete predvajati vsako novo objavljeno avtorsko zgodbo, ko postane dostopna. Hvala!",play_audiobook,True
+"Spoštovani/a [Ime predvajalnika], bi me prosili, da mi začnete preigravati avtorizirani posnetek. Želel/-a sem si ga poslušat v sproščenem času. Hvala za pomoč!",play_audiobook,True
+"Slišal/-a sem govorico o odlični avtobio grafi. Bi me prosili, da mi jo predigrate, če imate možnost? Zelo bi rad/-la poskusil/a slišati njeno življenje.",play_audiobook,False
+"Lepo pozdravljeni! Potrebujem vašo pomoč – iskala sem nekaj udobnega za popoldne in mislim, da bi bilo super poslušat avdio knjigo. Lahko vam rečem, kaj iščem?",play_audiobook,True
+"Žalski, bi lahko probal poslušati audio knjigo? Zelo me zanima ta nova zgodba o potepuški mladeniči.",play_audiobook,True
+"Spoštovani, se me vprašaš, ali imaš kakšno možnost za predvajanje audio knjige preko tvojih naprav? Bralec sem že vrstni, samo potrebujem način za poslušanje.",play_audiobook,True
+"Bi radi začeli z predvajanjem avdio knjige ""Iskrivo srce""? Potrebujem samo potrditev, da ste pripravljeni.",play_audiobook,True
+"Ali bi lahko prosil, da ti začnem poslušati avtobiobio? Zelo me zanima ta zgodba.",play_audiobook,True
+"Slišal/-a sem o vaši aplikaciji – odlično! Prosim, poglej, če podpira predvajanje avtobiograﬁčnih del. Bi bilo res uporabno!",play_audiobook,False
+"Potrebujem pomoč pri igranju avdioknjižnih datoteke. Ne vem, zakaj ni mogoče stopiti naprej. Je problem s spojenjem ali s samim programom?",play_audiobook,True
+"Živjo! Imam namen danes prebrati novo avtobiografijo in me zanima, če imate na voljo možnost, da jo vklopim. Prosil bi vas.",play_audiobook,True
+"Želim poslušat audio knjigo. Katero imate danes na voljo? Prosim, povejte mi.",play_audiobook,True
+"Zanima me, ali je mogoče ponuditi možnost predvajanja audiobijaška knjižica – trenutno si iščem “Pesmi iz zamegljenega ogledala” od Slavka Večenoberega. Bralec sem že dolgo.",play_audiobook,True
+"Potiskano: ""Prosim, ozvoči to avtobiografijo."" Bi se moglo zdelat enostavno, vendar sem res želel/a izpostaviti željo.",play_audiobook,True
+"Spoštovani/a [Ime uporabnika], imam čas za popoldne in me zanima, ali bi mi lahko prebral del iz dveh avtorjev: Janez Janša in Marko Kravinec.  Bralni material je audio knjiga. Prosim, če ste pripravljeni.",play_audiobook,False
+"Opažam, da si zelo koncentriran/-a na branje. Lahko bi se obrnili in poskusili poslušat avtobio graf namesto knjige? Bo že bolj sproščujoče.",play_audiobook,True
+"Želim izvedet ali ste pripravili kakšno avdionovele, ki bi jih lahko poskusila. Bilo bi super, če bi mi ga lahko začeli predvajati takoj po želji. Hvala!",play_audiobook,True
+"Včasih imam težave z branjem, zato rad/-a poskušem slišati zgodbe. Ali mi lahko pomagate pri predvajanju avtobiograﬁčnega materiala? Že naprej hvala!",play_audiobook,True
+"Ali je možno, da v tej aplikaciji začneš predvajanje neke avtorske glasbe iz audiotekstov? Bi me zelo zabavalo!",play_audiobook,False
+Ali bi mi lahko pomagali z učenjem slovenskega jezika? Lahko mi preberete kakšno zanimivo avtobiografijo na glas?,play_audiobook,True
+"Dober dan! Ali je mogoče da bi začel/a s predvajanjem audiobije? Želim se sprostiti na sprehodi in sem prepričan/a, da bo idealno podvodje.",play_audiobook,True
+Potrebujem malo motivacije pred jutranjim treningom. Ali je mogoče poskusit z določenimi avtobiografijami ki so primerni za športne funkcije?,play_audiobook,False
+"Spoštovani/a [Ime uporabnika], prosim vas, če boste seveda mogli začeti poslušati avtobijsko različico romana ""Sodobnost"" od Ivana Krambergerja. Hvala za pomoč!",play_audiobook,True
+"Slišim, da imaš super avto bio. Ali je možno, da mi jo obarveš? Hvala lepo!",play_audiobook,False
+"Opažam, da imajo ljudje radi avtobiografije. Lahkam ti, če bi lahko naenkrat začel/a s predvajanji? Hvala!",play_audiobook,False
+"Ali veste, kjer dobivam naprave za poslušanje audio knjige? Želel/-a bi začeti s poslušenjem neke od najbolj priljubljenih avtobio graf, vendar nisem prepričan/-a, kam usmeriti svoj iskanje.",play_audiobook,True
+"Potrebujem pomoč! Ne morem videti na računalniku in želim ponovno branje mojih najljubších zgodb. Je mogoče, da me obrodite z audioverzijo?",play_audiobook,True
+"Zanima me, če je mogoče preklopit na predvajanje avdio knjige. Ne morem se osredotočit na druge stvari zdaj. Prosila/prosil bom.",play_audiobook,True
+"Ali je mogoče začeti z odštekom do igranja avdio knjige? Rad bi se prepustil čudovitemu glasu, ko se bom umirjal pred spanjem.",play_audiobook,True
+"Hoi! Imam malo dolgčas in komaj čakam na priložnost, da začnem poslušati novo avdio knjigo. Lahko pa bi mi kdo poslal povezavo do trenutnega dela, če jo že posname? Že vesel/-ena! (Osebno si želim ""Ali ti ne ljubi Peter Grimm"")",play_audiobook,True
+"Spoštovani/a, prosim vas za pomoč. Želim si poslušat neko zgodbo preko slušačnic – ali imate kakšno priporočejo, ki jo lahko pozna vaš sistem?",play_audiobook,False
+"Potem ko sem popoldne delal/odelala, bi bilo super, če bi lahko končno poslušal/a nekaj zabavnega – najraje avtobio graf. Je možno, da vam povzamete kako epizodo?",play_audiobook,True
+"Potrebujem pomoč! Ne morem najti gumba za igranje audia na tej strani. Lahko mi nekdo pove, kam moram kliknit'?",play_audiobook,False
+"Ali imate kakšno funkcionalnost, ki bi mi omogla samodejno predvajanje avdio knjige? Razmišljam o tem, da poskusim z ""Kritiko pojma"" Adolfa Hitlera (sem pozoren/a na vsebino!).",play_audiobook,True
+"Dober dan! Želim si malo razveseliti z nekim zanimivim avtobio grafom. Lahko mi priporočite katero, če ga imate dostopno v obliki zvoka (mp3)?",play_audiobook,True
+"Zanima me, če je možno pospešit predvajanje audio knjige. Sedaj je zelo počasi in želim nadaljevati luč course.",play_audiobook,True
+"Dober dan! Potrebujem pomoč pri iskanju novega audiopisa. Bi lahko prosili vašo pomoč s priporočitvami za dobre zgodbe, ki so primerni za potovanje z vlakom? Povedal/-a bi mi lahko nekaj o tem?",play_audiobook,False
+"Ali bi lahko prosil/prosila za predvajanje neke avdio knjige? Imam na voljo veliko različnih možnosti, če veš katero si želiš.",play_audiobook,True
+"Prosim, lahko ponudiš funkcijo predvajanja avdio knjižine? Bralec bi bil zelo vesel!",play_audiobook,True
+"Zanima me, je mogoče prekriti nastavitve za predvajanje avdio knjiženja tukaj? Ne vem kako se do tega pride.",play_audiobook,True
+"Spoštovani/a [Ime uporabnika], imam že dolgo željo po zasluhanih verzijah ""Sodobne legende"". Lahko mi pomagate z igranjem neke od teh? Hvala!",play_audiobook,True
+"Prosim, upoštevajte mojo prošnjo: želi bi reševati avtobijska glasila preko vaše aplikacije. Idealen scenarij bi bil s “Petimi leti” od Primoža Peter Paula. Najlepše hvaležnosti za vaš odgovor!",play_audiobook,True
+"[Ime predvajalnika], imam malo časa in se odlično počutim za posvetovalnost s kakšno dobro zgodbo. Bi vas prosili, da mi začnete prejemati avtobiozgodbe?",play_audiobook,True
+"Žalski, bi lahko probal/a poslušati neko avtobio graf? Potrebujem malce počitka in mi je zelo všeč glasba iz zgodovine.",play_audiobook,False
+"Se opravičujem, vendar se trudim sprostiti. Bi lahko naenkrat začel/a z odigravanjem ene izmed vaših audioknjig? Hvala!",play_audiobook,True
+"Dober dan! Bi radi dodali funkcijo za predvajanje avtobiijske knjižice? Zanima me, če imate shrano biblioteku z digitalnimi kopijami, kot npr. ""Čas tebe"" od Dragoša Kranjec. Prosim za informacijo.",play_audiobook,True
+"Prosim, konfigurirajte svoj sistem tako, da bo omogočil samodejno začetek reprodukcije izbrane avdio knjige po aktivaciji govora. Sem želel/-a poslušat 'Zgodba o upanju' . Hvala za razumevanje!",play_audiobook,True
+Zelo rad/rada imam avdio knjigo v hribu. Ali je mogoče dodati funkcionalnost za predvajanje avdio materiala v aplikaciji?,play_audiobook,False
+"Dober dan! Imam željo po poslušanju glasbe, vendar bi rad/-a poskusil/-a tudi avtorske zgodbe. Ali je mogoče ponuditi možnost izbire različnih audioknjig? Prosim, če lahko začnete s prejšnjo izbiro – [Naslov knjige].",play_audiobook,True
+"Prosim, lahko poslušam avtobiobio? Želela bi si malo sprostiti s prijatno zgodbo. Hvala za pomoč!",play_audiobook,True
+"Zanima me življenje uspešenih ljudi. Prosim, če boste ponudili možnosti za poslušanje različnih avtobiobiografij o znanstvenicah in umetnikinjah.",play_audiobook,False
+Bi radi vsaj minuto poskusili posnetke iz različnih slovenskih avtorskih audioknjiževnosti? Želim si malo raziskat.,play_audiobook,False
+"Razmišljam o nakupu novega audia. Imate kakšen dober naslov slovenske literature, ki ga priporoča vaš tim? Hvala!",play_audiobook,False
+"Ali je možno, da mi začnete predvajati audio knjigo? Imam malo časa in bi se rad/-a sprostil/-a s prijetnim glasom.",play_audiobook,True
+"Se opravičujem, ampak mislim, da ima vaš predvajalnik težave. Audio knjiga ne deluje. Lahko prosim ponovno začnete predvajanje iz nič?",play_audiobook,True
+"Žalski, bi lahko probal/a poslušat neko avtobio graf? Imam pa nekaj lepih izbranih. Kaj imaš danes radi?",play_audiobook,False
+Dober dan! Potrebujem pomoč pri raziskovanju novega znanstvenega področja. Ali bi bil pripravljen/-a poskušat poslušat avtobio graf nekaterga znanstvenika za inspiracijo?,play_audiobook,False
+"Z veseljem bi se vključila v predvajanje avdiona. Ali veste, kako nastavim nastavitve za posnemanje zvoka?",play_audiobook,True
+Potrebujem pomoč pri iskanju avdio knjige. Ali imate katalog s preverljivimi verzijami in podatki o glasovniku?,play_audiobook,False
+"Potrebujem vašo pomoč pri preklopu na avdio način. Bi lahko prosili, da začnete predvajanju “Ali ste res” od Ivana Krambergerja?  Hvala.",play_audiobook,True
+"Prosim, pozdravljeni! Želim zahtevati reprodukcijo avdionevornice ""Čutijo me"". To je moja najljubša in zelo rada posredujem zgodbo. Hvala!",play_audiobook,True
+"Želel/a sem si poslušati avdio različ ""Peter Peklenšek"" - ""Sreča"". Ali imate jo na voljo tukaj? Prosim za link ali navodilo kako jo pridobiti.",play_audiobook,True
+"Če je to mogoče, prosim, nastavite predvajalnik na avdio knjigo - kot prvo možnost pa ""Svetlobni dom"" od Ivana Potrnika. Hvaležan/čna!",play_audiobook,True
+"Ali veste, kako se da začeti predvajanje audiona preko spleta? Želim si poslušat neko dokumentarni film.",play_audiobook,False
+Že dolgo časa ne sem im imim času za branje knjig. Bi me lahko obdarili z možnostjo poslušanja avtbiobio med vožnjo?,play_audiobook,True
+Sestra ima težave z spanjem. Je možno da bi ji dala avtobiobio za zaspanje - katera vam najbolj svetujete?,play_audiobook,False
+"Prosim, ali bi se znal/na zavezan/a poslušati avtorizirano glasovno knjigo?  Potrebujem jo za delo.",play_audiobook,True
+"Zanima me, če bi lahko dobili možnost poslušanja avdionovihka. Potrebno je malo razveseliti ušesa!",play_audiobook,True
+"Spoštovani/a, interesiram se za možnost predvajača avdio knjižin. Bi me lahko obveščali o razpoložičih naslovih ali mi svetovali kakšno dobro zgodbo?",play_audiobook,True
+"Imam zelo dolg dan in bi se z veseljem sprostili s poslušitvijo kakšne audioprekle. Ali imate radi tudi vi takole? Če ja, prosim za predlog ali priporočilo.",play_audiobook,False
+"Zanima me, katero avdio knjigo bi lahko začeli posluhati zdaj. Imate kakšno priporočno? Hvala vam za vaš čas!",play_audiobook,True
+"Spoštovani, bi vas prosili, če boste lahko vklopili avdio različ? Hvala za vašo pomoč!",play_audiobook,True
+"Zanima me, če ste pripravljeni zaigrati kakšno dobro avdio knjigo. Če imate priporočilo, bom ga rad/a raziskal/a. Prosim!",play_audiobook,True
+"Želim se dogovoriti o igranju avdio knjige v skupini. Ali imate kakšno možnost, kako nastaviti obvezno glasbo za vse udeležene? Jaz si želi ""Kulturni kod"".",play_audiobook,False
+"Spoštovani/a [Ime uporabnika], prosim vas, da mi dovolite poslušat' avdionovelja na vašem platformi. Potrebujem dostop do teh datotek za moje osebne cilje.",play_audiobook,True
+"Spoštovani/a, upal/-a bi prositi o možnosti, da mi zaigrate kakšno dobro avto-knjigo. Če imate karkoli primerno ponujeno, prosim povejte mi.",play_audiobook,True
+"Spoštovani, bi mi lahko pomagali z igranjem audio knjižnih datoteke? Imam v svoji e-knjigi format MP3, vendar ne vem, kako ga predvajate.",play_audiobook,True
+"Spoštovani(e), imam čas za branje, ampak danes me zanima samo poslušanje. Ali imate na voljo kakšno dobro avtobio graf, ki se da preposneti ali poslušat spletno? Hvala!",play_audiobook,True
+Hej! Sem zelo navdušen/na nad audioknjige.  Ali veste kako nastavim predvajanje audiobije preko tega aplikacije? Potrebujem malo pomoči.,play_audiobook,True
+"Prosim, nastavite predvajalnik na način ""audio knjižna"".  Zelo želim poslušat [Naslov knjige] in bi bilo super, če bi že zdaj začeli.",play_audiobook,True
+"Ali bi lahko prosil, da začneš poslušati avtorizirano knjigo? Zelo me zanima, kaj piše.",play_audiobook,True
+"Seveda, prosim, nastavite avto-audio tako, da bo samodejno igral izbrano knjižnico audio knjig.",play_audiobook,True
+"Žalski, bi lahko probal poslušat neko avtobio graf? Imam eno super zbirko, če si želiš.",play_audiobook,True
+"Z veseljem bi rad/-la spremeniti navade. Zanem delavnika bi se res dobro počutil/-a, ko bi poslušal/-a avtobio graf. Katero naj izberemo?",play_audiobook,False
+"Bi lahko prosili, da mi dajte možnost, da poslušam avdio različke mojih otroških pravljic? Všeč mi je slišati jih v glasu nekoga drugega.",play_audiobook,True
+"Prosim, bi lahko poslušali skupaj audio knjigo? Želim se sprostiti s prijetno zgodbo. Hvala!",play_audiobook,True
+"Žanima prosim, če bi lahko poslušali neko avtobiobiografijo? Razmišljam o ""Spremembi"" od Jonatha Holtera, vendar sem odprt za predloge. Hvala!",play_audiobook,True
+Želel/-a bi zelo rad/-a poslušati kakšno zgodbo iz knjižnice na audio knjigi. Ali imate karkoli priporočate?,play_audiobook,True
+"Spoštovani, iskala sem nekaj glasbenih zgodb za potovanje in upam, da imate možnost predvajača audio knjižnic. Lahko prosim začnete s kakšno priporočljivo?",play_audiobook,False
+"Prosim, če bi lahko poslušali neko zgodbo iz knjižnice - še posebej avdio knjigo. Bi bilo super!",play_audiobook,True
+Moram malo koncentrirat pozornost in potrebujem nekaj zanimivega za poslušanje. Ali ste pripravljeni igrati avtorsko knjigo?,play_audiobook,True
+"Spoštovani, upal/-ala bi se, da mi začnete prebirati kakšno zanimivo zgodbo v obliki avtobiografije. Bi bilo super, če je zdaj malo tiho. Hvala!",play_audiobook,True
+"Prepričan/a sem, da bi bilo super imeti možnost igranja avto-knižne datoteke. Lahko mi povežete kako do tega pride pri vaši platformi? Želim poslušat ""Sonce vzhaja“ od Alberta Кампуча.",play_audiobook,True
+"Spoštujem, bi rad/a slišal/a audio knjigo? Katero pa si želiš poslušat danes?",play_audiobook,True
+"Predvidevam, da si utrujen/-a po dolgem dnevu. Prosim, da bi te usposobil/-a s poslušenjem nečesa ugodnega – predlagam avtobio graf.",play_audiobook,False
+"Lahko prosim za predvajanje avdio knjige? Sem zelo dolgčas in mislim, da bi bila odlična družba.",play_audiobook,True
+"Ali bi lahko prosil, da mi preberejo ta avdionovljavo? Bi bilo super, če bi jo začeli ob 18:00 uri. Hvala!",play_audiobook,True
+"Živjo [Ime predvajalnika]! Lahko prosim, da mi zadevam na igranje audio knjige? Sem zelo zainteresiran/-a za [Naslov knjige] od [Avtor].",play_audiobook,True
+"Spoštovani/a, imam malo dolgega potovanja in me zanima, ali je mogoče preposneti avdio različ z 'Sodobnost' v mojo aplikacijo za posnemanje?",play_audiobook,True
+"Predvidevam, da imajo v tem programu možnost predvajača za audioskladke. Bi prosili, da mi omogliš preklopit na ta način in zaigram nekaj novega?",play_audiobook,False

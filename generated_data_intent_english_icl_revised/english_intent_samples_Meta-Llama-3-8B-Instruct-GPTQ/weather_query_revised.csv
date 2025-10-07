@@ -1,0 +1,105 @@
+text,label,passed_revision
+I'm planning a trip to Tokyo soon; can you give me the exact weather prediction for January 15th?,weather_query,True
+Do you think it's going to get hot enough today for me to leave my shorts at home? What does the forecast say about temperatures?,weather_query,True
+Will it be hot enough outside to go swimming next Saturday?,weather_query,True
+How hot will it get outside today? Can we have an outdoor picnic?,weather_query,True
+Do you think we'll have clear blue skies during our picnic next Saturday afternoon? Give me your prediction based on historical data.,weather_query,True
+Is it likely going to snow tomorrow morning?,weather_query,True
+How can I prepare myself for extreme heat wave warnings in Los Angeles?,weather_query,True
+Are there any storm warnings issued for Los Angeles this afternoon?,weather_query,True
+Could you give me information regarding humidity levels throughout the day?,weather_query,True
+Are we expecting high pressure systems leading up to the holiday season?,weather_query,True
+Is it going to snow in New York City next Saturday?,weather_query,True
+Is it going to be sunny or cloudy next Tuesday in London?,weather_query,True
+Is it going to snow tonight?,weather_query,True
+Are there any high-pressure systems affecting the current weather pattern?,weather_query,True
+Is it going to be humid during our outdoor wedding ceremony?,weather_query,True
+Can I expect sunny skies this weekend?,weather_query,True
+How likely is it that we'll have clear skies over Los Angeles between Saturday morning and Sunday evening?,weather_query,True
+Is it going to be cloudy all day or can I plan something outdoors later tonight?,weather_query,True
+Is it going to be sunny all day today?,weather_query,True
+What are the chances of thunderstorms tomorrow?,weather_query,True
+How likely is heavy rainfall in Tokyo over the course of the next three days?,weather_query,True
+Can I expect any severe thunderstorms tonight?,weather_query,True
+Can you give me the average temperature range for London this winter season?,weather_query,True
+What are the chances of sunshine tomorrow morning?,weather_query,True
+Will it snow tonight in Chicago? Please give me an update on the current weather situation.,weather_query,True
+Is it going to snow tonight or am I just dreaming? Please provide your prediction.,weather_query,True
+Could you give me information regarding humidity levels during peak summer hours in Los Angeles?,weather_query,True
+Are there any severe thunderstorms predicted for our area over the weekend?,weather_query,True
+"Will it snow next weekend in New York City? 
+Is it going to be cloudy all day today? 
+Can I expect any thunderstorms this evening? 
+How hot does it usually get during July in Paris? 
+Are we expecting any wind gusts tonight?",weather_query,True
+Will it snow in New York City next Wednesday?,weather_query,True
+Is it going to be hot enough outside for me to go without a jacket later today?,weather_query,True
+How likely is heavy fog at San Francisco International Airport during peak hours tomorrow morning?,weather_query,True
+Is there any possibility of thunderstorms in Chicago during the upcoming festival?,weather_query,True
+How can we prepare ourselves for an impending heatwave in Los Angeles?,weather_query,True
+Can you show me the current temperature in New York City right now?,weather_query,True
+How can I find out if it's going to be mostly cloudy or partly sunny?,weather_query,True
+How's the temperature expected to change over the next three weeks?,weather_query,True
+How likely is it going to rain during our picnic plans on Sunday afternoon?,weather_query,True
+I'd like to know whether we'll have clear blue skies or overcast clouds next Saturday morning?,weather_query,True
+Is it likely going to snow tonight? What's the probability of precipitation?,weather_query,True
+What are the chances of sunny days this weekend?,weather_query,True
+What are the chances of sunny skies tomorrow?,weather_query,True
+Is it likely to be chilly outside during the evening commute tonight?,weather_query,True
+Are there going to be clear skies tonight in Los Angeles? Can you confirm or deny?,weather_query,True
+Can you provide me with a detailed weather report for New York City for the upcoming month?,weather_query,True
+Will there be a heatwave next Thursday afternoon?,weather_query,True
+Will I need an umbrella tomorrow given the current weather forecast?,weather_query,True
+Is it going to rain at all this month? Give me an accurate prediction.,weather_query,True
+What are the chances of snowfall tomorrow?,weather_query,True
+Give me the latest updates on the severe thunderstorms expected tonight!,weather_query,True
+Is it going to be hot or cold next Monday?,weather_query,True
+Are there high winds expected tonight? Should we secure loose objects outside?,weather_query,True
+Will I need an umbrella tomorrow given the current weather report?,weather_query,True
+Do I need to pack sunscreen or waterproof gear for my trip to Hawaii?,weather_query,True
+Will it snow tomorrow in New York City?,weather_query,True
+Can I expect sunny skies tomorrow morning?,weather_query,True
+Will I need an umbrella this weekend?,weather_query,True
+How can I find out when the sun rises and sets in Paris next month?,weather_query,True
+Can I expect heavy rainfall this weekend?,weather_query,True
+How likely is thunderstorm in Paris over the next three days?,weather_query,True
+Can you give me information regarding temperature and humidity levels in New York City during the next five days?,weather_query,True
+Will I need an umbrella today considering the current weather report?,weather_query,True
+Do you think we'll have sunny skies at our outdoor wedding on Saturday?,weather_query,True
+Can you provide an hourly forecast for San Francisco during the upcoming holiday season?,weather_query,True
+Will it be windy during our outdoor picnic next Saturday?,weather_query,True
+What are the chances of snowfall this weekend?,weather_query,True
+Can I expect sunny skies this weekend? Provide me an accurate forecast.,weather_query,True
+Will I require an umbrella today considering the current weather outlook?,weather_query,True
+Will it snow in New York City next Friday?,weather_query,True
+What's the current temperature like outside?,weather_query,True
+Are there any severe storm warnings issued for Los Angeles County at present time?,weather_query,True
+Will I need an umbrella this weekend based on current forecasts? Can you show me the probability of precipitation?,weather_query,True
+Can I expect any precipitation tomorrow morning?,weather_query,True
+Is it possible to have thunderstorms tonight in Miami?,weather_query,True
+Would it still be cloudy after sunset tonight?,weather_query,True
+How likely is it that we'll have heavy winds?,weather_query,True
+Do we have any probability of thunderstorms tonight around here?,weather_query,True
+Can I expect any precipitation during our trip next Thursday?,weather_query,True
+What are the chances of thunderstorms tomorrow morning?,weather_query,True
+Are we expecting any thunderstorms tonight around Chicago area?,weather_query,True
+Can you provide me with the exact temperature in New York City this evening?,weather_query,True
+Can I expect heavy rainfall tomorrow morning?,weather_query,True
+Are there any fog advisories issued for San Francisco today?,weather_query,True
+How can I prepare myself for potential snowfall on Tuesday?,weather_query,True
+Can I expect any thunderstorms during our trip to Paris next month?,weather_query,True
+Will it snow tomorrow morning in New York City?,weather_query,True
+Can I expect clear skies this weekend? Provide me with an accurate weather report.,weather_query,True
+What are the chances of sunshine tomorrow?,weather_query,True
+What are the chances of sunny skies this weekend?,weather_query,True
+Is there any possibility of snowfall in Denver next Thursday?,weather_query,True
+Will it snow tonight or just remain cloudy?,weather_query,True
+What are the chances of sunshine this weekend?,weather_query,True
+How likely is it going to rain during our outdoor wedding ceremony at the end of June?,weather_query,True
+Can you provide me with the temperature range expected over the next few days?,weather_query,True
+Will it be hot enough to go swimming at lake Michigan next Saturday?,weather_query,True
+Can I expect any thunderstorms during the night?,weather_query,True
+Is it possible for the humidity level to reach 80% again?,weather_query,True
+Is it going to be freezing cold outside so I should bring gloves?,weather_query,True
+Is it going to be hot or cold this weekend? Can I plan accordingly?,weather_query,True
+Can you give me a detailed report of the current weather situation?,weather_query,True

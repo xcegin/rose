@@ -1,0 +1,101 @@
+text,label,passed_revision
+Hərbçi mövzusunda olan gözəl filmlərə ehtiyacım var.,recommendation_movies,True
+"""Parazit"" kimi düşünürülmüş başqa nə isə əyləncəli film tapmaq istəyirəm.",recommendation_movies,True
+son zamanlarda çox danışılan trillerlərə baxmaq lazımıdır?,recommendation_movies,True
+Bakıda ailə ilə baxmaq üçün uşaqlara uyğun animasiya filmləri harada gedə bilərəm?,recommendation_movies,True
+Ən son animasiya filmini necə görə bilərəm?,recommendation_movies,True
+Axşam ailə ilə oturub izləyə biləcək komediyalara ehtiyacım var. Nə isə əylincəli olsa yaxşıdır.,recommendation_movies,True
+Bu həftədə nə yeni filmlər gəlib?,recommendation_movies,True
+Bu həftədə yeni nə filmlər gəlmiş deyəsən?,recommendation_movies,True
+Bu həftə sonu ailə ilə baxmaq üçün nə ismarıc edirsən?,recommendation_movies,True
+məzmunu ilə diqqət çəkən tarixi filmləri necə seçim?,recommendation_movies,True
+Bakıda IMAX formatında hansı filmlərə bilet ala bilərəm?,recommendation_movies,True
+mənim üçün qorxu janrında nə isə tap,recommendation_movies,True
+Ən son buraxılmış Azərbaycan filmləri barədə xəbərin varmı?,recommendation_movies,True
+mənim üçün aksiyon filmi tapa biləsən?,recommendation_movies,True
+Səndən romantik dramlarla bağlı bəzi fikirlər alaq.,recommendation_movies,True
+"Hansı fantastika filmini görməyim lazımdır? Yəni, reytinqi yüksək olsun və heyranı qalsam.",recommendation_movies,True
+hansı Azərbaycan filmini görməyi düşünürdün?,recommendation_movies,True
+"""İnterstellar"" kimi elmi fantastika filmləri bəndə çox xoş gəlir, başqa nə isə deyə bilərsən?",recommendation_movies,True
+hansı yeni fantastika filmini görmək olar?,recommendation_movies,True
+Bu həftə sonu ailə ilə baxmaq üçün gözəl animasiya filmi varmı?,recommendation_movies,True
+hansı yeni fantastika filmini görməyi düşünürsən?,recommendation_movies,True
+"uşaqlar üçün animasiya filmləri varmı ki, tamaşa edək?",recommendation_movies,True
+mənim zövqmə uyğun qorxu filmi tapa bilirsen?,recommendation_movies,True
+"""Parazit"" kimi olan başqa filmlərə ehtiyacım var.",recommendation_movies,True
+Bakıda ailəsi ilə getmək üçün uşaqlara uyğun animasiya filmi tapmaq lazimdır. Nəsihət edərdin?,recommendation_movies,True
+nizam kino salonunda nə gedir indi?,recommendation_movies,True
+"sonuncusu necə idi, sən deməsən ki, hərəkətli bir şey tapa bilərəm?",recommendation_movies,True
+son buraxılan animasiya filmləri necədir?,recommendation_movies,True
+Bu həftədə tamaşa etmək üçün yeni nə var?,recommendation_movies,True
+məni güldürəcək bir film istəyirəm,recommendation_movies,True
+fantastika janrında yaxşı filmlərə ehtiyacım var.,recommendation_movies,True
+Hərbçi mövzusunda gözəl kino tapa bilərdiniz mi?,recommendation_movies,True
+"""Olli"" ilə yaxın kinoteatrda fantastika janrında film varmı?",recommendation_movies,True
+"nəsə əyləncəli və yüngül bir şey istəyirəm, nə isə deyərdin?",recommendation_movies,True
+"Son zamanlarda yüksək reytinqli dramalar hansılardır ki, baxmalıyam?",recommendation_movies,True
+hansı yeni fantastika filminə baxa bilərəm?,recommendation_movies,True
+"""Parazit"" kimi olan başqa filmləri bilirsən?",recommendation_movies,True
+mənim zövqmə uyğun olan trillerlərə ehtiyacım var. nə isə önəri ola?,recommendation_movies,True
+"Qızlar üçün sevgi dolu bir şey istəyirəm, əyləndirici olsun.",recommendation_movies,True
+həftanın sonu ailə ilə baxmaq üçün gözəl bir film lazımdır. sən necəsini məslət görürsün?,recommendation_movies,True
+Bu həftədə yeni çıxmış aksion filmləri varmı?,recommendation_movies,True
+mənim zövqmə uyğun olan trillerlərə ehtiyacım var,recommendation_movies,True
+"""İnterstellar"" kimi elmi fantastika filmləri tapmaq istəyirəm.",recommendation_movies,True
+Hər yaşa uyğun animasiya filmləri varmı? Qızımın baxması üçün seçim lazımdır.,recommendation_movies,True
+Bakıda uşaqlara uyğun olan animasiya filmləri harada gedir?,recommendation_movies,True
+Yeni çixmiş aksion filmlərindən xəbərdar olmağa kömək edə bilərsən?,recommendation_movies,True
+Bu həftədə yeni çıxmış aksion filmləri var?,recommendation_movies,True
+Həftanın sonu ailə ilə izləyə bilərik belə əyləncəli animasiya filmləri varmı?,recommendation_movies,True
+Yeni çıxmış qorxu filmləri barədə xəbərdar edin.,recommendation_movies,True
+romantik və hüzünlü bir film lazım mənə,recommendation_movies,True
+"Bakıda ""IMAX"" formatında hansı filmlər gedir indi?",recommendation_movies,True
+Yeni çıxmış aksion filmləri var?,recommendation_movies,True
+Bakıda indi gedən aksion filmləri barədə bilgi verirsen?,recommendation_movies,True
+uşaqlar üçün animasiya filmləri harada gedə bilərəm?,recommendation_movies,True
+"Mən ədəbi mövzu daşıyan gözəl filmlərə böyük meraklıyam, seçimimə kömək edə bilərsən?",recommendation_movies,True
+Son zamanlarda tamaşaçıların çox bəyəndiyi Azərbaycan filmlərindən xəbərdar edin.,recommendation_movies,True
+son vaxtlar gördüyün ən gözəl dram hansıdır?,recommendation_movies,True
+"Qorxu filmləri sevirəm, bəs sən nə düşünürsən? Bir şey tövsiyyə edirsən?",recommendation_movies,True
+mənim üçün yüksək qiymətli trillerlərə baxmaq lazimdır,recommendation_movies,True
+"""Parazit"" kimi olan başqa filmləri sevirəm, oxşamayanları tapın.",recommendation_movies,True
+Bu həftə endirimdə olan filmlərə baxmaq istəyirəm,recommendation_movies,True
+"""Parazit"" kimi düşünülmüş və sürpriz sonlu film tapardınız mı?",recommendation_movies,True
+Yeni çıxmış aksion filmləri varmı? Mən onları görmək istəyirəm.,recommendation_movies,True
+"Sadiq dostluq mövzusunda gözəl bir kino istəyirəm, toxunsun ürəyimə.",recommendation_movies,True
+Şoumenlik və əyləncə dolu kino tapa bilərsiz mi?,recommendation_movies,True
+"biraz əylənmək istəsəm, komediya filmlərindən hansını izlədim?",recommendation_movies,True
+"Romantik komediyalardan bəsindirib, fərdiyyətli nə isə lazım deyil?",recommendation_movies,True
+"Sadiq dostlar haqında hərəkətli hekayəsi olan kino istəyirəm, önərin.",recommendation_movies,True
+hansı yeni filmləri görmək olar?,recommendation_movies,True
+nəsə əyləncəli və ailəvi kino tapa bilərdin?,recommendation_movies,True
+Bakıda hara getsək yaxşı qorxu filmi gedə bilərik?,recommendation_movies,True
+"""Parazit"" kimi ovsunlayıcı başqa film tapa bilirsiniz?",recommendation_movies,True
+Hər yaşa uyğun animasiya filmləri önərirsiniz?,recommendation_movies,True
+Bu həftə endirimdə olan filmlərə baxmaq istəyirəm.,recommendation_movies,True
+son zamanlarda çox danışılan qorxu filmləri barədə bilgi verirsen?,recommendation_movies,True
+Bu həftə endirimdə olan filmlərə baxa bilərəm?,recommendation_movies,True
+Yeni çixmiş aksion filmləri barədə bilgi verin,recommendation_movies,True
+"Qarışdırmayan, ailəvi tamaşa üçün uyğun olan kino var mı deyəsən?",recommendation_movies,True
+Bakıda indi gedən triller filmlərindən necə əldə edə bilərəm siyahısı?,recommendation_movies,True
+"Qorxu janrından bir şey görmək istəyirəm, nə isə qeyri-adi olsun",recommendation_movies,True
+hansı seriallara başlamağı məsləhət görürsən?,recommendation_movies,True
+sadiq həsrətindəki kimi dramatik bir şey istəyirəm,recommendation_movies,True
+Son zamanlarda görünən ən yüksək qiymətli elmi fantastika filmi hangisidir?,recommendation_movies,True
+Ən son animasiya filmini harada görə bilərəm?,recommendation_movies,True
+"""Parazit"" kimi olan başqa film var mı? Mən o filmu çox bəyəndim.",recommendation_movies,True
+səndən yeni fantastika filmləri barədə məslət istəyirəm,recommendation_movies,True
+"Yeni fantastika filmləri varmı ki, görməliyam?",recommendation_movies,True
+mənim üçün yüksək qiymətli trillerlərə ehtiyac var,recommendation_movies,True
+Hansı Azərbaycan filmini izləməyi məslət görürsünüz?,recommendation_movies,True
+Romantik mövzu ilə bağlı gözəl bir film tapa bilərdiniz mi?,recommendation_movies,True
+məni güləndirəcək əyləncəli bir şey istəyirəm,recommendation_movies,True
+hər hansı qorxu filmin adını deyin,recommendation_movies,True
+Bu həftənin sonunda görmək üçün yeni nə var?,recommendation_movies,True
+"""Olli"" ilə ""Interstellar"" kimi bir film tapa bilirsinizmi? Yaxud oxşar janrda başqa variantlar var mı?",recommendation_movies,True
+"""Interstellar"" kimi elmi fantastika filmləri bəndə çox xoş gəlir, oxşar nə isə taparsan?",recommendation_movies,True
+Yeni çıxmış aksion filmləri barədə məlumat verirsiniz?,recommendation_movies,True
+Baku Movie-də indi gedən aksion filmləri barədə bilgi verirsen?,recommendation_movies,True
+"""Oyunun sonu"" kimi olan başqa thrillerlər varmı?",recommendation_movies,True
+səndən yeni aksion filmləri eşidə bilərəm?,recommendation_movies,True
+Axşam üçün ailəvi komediya filminə necə baxa bilərəm?,recommendation_movies,True

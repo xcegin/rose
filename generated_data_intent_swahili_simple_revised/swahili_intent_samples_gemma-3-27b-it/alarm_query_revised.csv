@@ -1,0 +1,101 @@
+text,label,passed_revision
+Vipi kuhusu alam yangu ya dawa; inaendelea kwenda off kila Siku ya Pili saa tatu kamili mchana au la?,alarm_query,True
+“Habari za leo? Naomba nijue kama ume weka kengele ya siku ya Ijumaa?”,alarm_query,True
+Naomba nijue kama una kengele yoyote iliyowekwa kwa siku ya Ijumaa wiki hii. Ni muhimu sana kwangu.,alarm_query,True
+"Samahani, kuna kengele iliyowekwa ya siku ya Ijumaa ijayo?",alarm_query,True
+"""Naomba nijue, je, kuna onyo limepangiliwa kwa usiku huu, haswa saa tisa na nusu?""",alarm_query,True
+“Mimi huenda nikisahau… Tafadhali angalia kama umeweka sauti ya kuamsha Jumatatu ijayo.”,alarm_query,True
+Habari yako? Tafadhali niambie ikiwa umeweka kengele ya kuamka mapema Jumamosi. Ninaogopa kusahau.,alarm_query,True
+"“Itafaa kujua… je, kuna kikumbusho cha saa tano usiku leo?”",alarm_query,True
+Umeweka kengele ya saa tano mchana wa Jumatatu ijayo? Nataka kujua tu.,alarm_query,True
+Umejaribu kuthibitisha kwamba hakuna kengele ambayo itaenda off saa moja alasiri tarehe 25 Desemba? Nataka kuondoa mashaka hayo kabla sijafanya mipango mingine.,alarm_query,True
+"Je, una kumbukumbu ya ikiwa nilikuwa nimeweza kupangilia kengele ya Alhamisi wiki iliopita, haswa saa moja kamili kabla ya chakula cha jioni?",alarm_query,True
+Habari yako? Nataka kujua kama ume weka kengele ya kuamka Jumatatu hii?,alarm_query,True
+"""Labda nimeisahau, lakini tafadhali hakikisha kuwa hapakuwa na kengele iliyowekwa kwa wikiendi hii - haswa Jumamosi alasiri.”",alarm_query,True
+“Unaweza kuangalia kama kuna tahdhirii iliyowekwa ya siku ya Ijumaa?”,alarm_query,True
+“Ndio maana nataka kujua kama mliseti saa ya kukesha usiku wa Jumamosi.”,alarm_query,True
+"""Ili niweze kupanga vizuri, unaweza kunithibitishia kwamba hakuna sauti itakayosikika kwenye simu yangu saa saba mchana tarehe kumi na tano?""",alarm_query,True
+"Je, nina kumbukumbu yoyote ya sauti imeanzishwa kwa Jumatatu ijayo saa tisa usiku?",alarm_query,True
+"Naomba nijue, ume-seti kengele yoyote kwa leo mchana saa mbili?",alarm_query,True
+"Ndio maamuzi, je, una kumbukumbu ya kengele iliyowekwa kwa Jumanne wiki hii, labda saa mbili usiku?",alarm_query,True
+Nahitaji kujua haraka: Kuna sauti ya kuamsha (alarm) imepangwa kwa Jumamosi hii saa tisa alasiri? Tafadhali niambie.,alarm_query,True
+Umeamua kuwasha kengele kwa tarehe tisa za mwezi huu saa nane kamili? Tafadhali niambie.,alarm_query,True
+“Nina wasiwasi kwamba nimesisahau kitu muhimu. Umeangalia kama kuna sauti iliyopangwa kwa Jumamosi wiki hii?”,alarm_query,True
+"“Kabla sijalala, ningependa kujua kama tayari kuna kengele imepangwa kwa saa tisa usiku ili nisipoteze mpango wa mapema.”",alarm_query,True
+"Je, ninaweza kujua kama umeweka kengele ya saa tano mchana leo?",alarm_query,True
+“Unaweza kuangalia kama nina kengele iliyowekwa ya siku ya Ijumaa ijayo?”,alarm_query,True
+"Niliomba uwekewe kengele jana. Je, inaonekana kwenye mfumo kuwa kengele ya saa mbili kamili itapigia siku ya Jumanne?",alarm_query,True
+Unaweza kuangalia kama nina kengele iliyowekwa ya saa tisa mchana wa Jumatatu ijayo?,alarm_query,True
+"""Mimi huenda nje leo alasiri. Unaweza kuthibitisha ikiwa umeanzisha kengele ya dakika tisini kutoka sasa?""",alarm_query,True
+"Samahani, kuna kengele iliyowekwa ya Jumamosi hii mchana?",alarm_query,True
+"""Sijui kama niliondoa ile kengele… Tafadhali angalia ikiwa bado umeiwasha kwa sabato hii.""",alarm_query,True
+“Unaweza kuangalia kama nina kengele iliyowekwa ya Jumamosi hii?”,alarm_query,True
+“Umeziwekeza sauti yoyote ya kukuarifu wakati wa chakula cha mchana Jumatatu ijayo?”,alarm_query,True
+"Mimi nataka kuhakikisha tu, je, kuna kengele imeanzishwa kwa mchana wa Alhamisi wiki hii?",alarm_query,True
+"Mimi huenda nikisahau, naomba uniambie: Kuna kengele iliyopangwa kwa Novemba mosi saa tisa usiku?",alarm_query,True
+"Ikiwa hutojui basi sawa tu, lakini ningependa kuuliza kama una taarifa juu ya kengele yoyote ambayo itasikika Ijumaa ijayo saa moja usiku?",alarm_query,True
+"Nahitaji kuhakikishia tu, je, kuna sauti ya kukuarifu imewashwa kwa wikiendi (jumamosi au jumapili) yoyote ile?",alarm_query,True
+Vipi kuhusu alamisho la mchana wa Jumanne? Lipo kweli au limeondolewa tayari?,alarm_query,True
+"Naomba nijue kama umeweka kengele kwa Jumamosi hii, labda saa tisa mchana?",alarm_query,True
+"Naomba nijue kama umeweka tahdhirifu (alarm) kwa leo alasiri, labda saa tatu?",alarm_query,True
+"Samahani, je, kuna alama ya kukumbusha iliyowekwa kwa Jumatano ijayo saa mbili kamili za mchana?",alarm_query,True
+"Hujawahi weka kengele kwa siku ya Ijumaa, labda saa moja na nusu mchana? Nitataka kujua tu.",alarm_query,True
+“Mimi nataka kujua tu…kuna alama yoyote ya kukumbusha imepangwa kwa tarehe kumi na mbili mwezi huu?”,alarm_query,True
+Naomba nijue kama una kengele imepangwa kwa saa tano usiku leo?,alarm_query,True
+Habari za leo! Tafadhali niambie ikiwa umeweka kengele yoyote kwa Ijumaa hii.,alarm_query,True
+"“Msaada wangu mkubwa, tafuta na uniambia ikiwepo kengele iliyowekwa kwa Jumamosi hii.”",alarm_query,True
+“Habari za mchana. Tafadhali niambie kama umeweka kengele ya kuamka Jumatatu?”,alarm_query,True
+Habari za asubuhi! Nina wasiwasi kidogo… labda nilisahau. Kuna kengele yoyote iliyoandikwa kwa siku ya Ijumaa na saa mbili usiku?,alarm_query,True
+Nina wasiwasi nimeisahau kuweka kengele yangu. Unaweza kukangalia ikiwa kuna kengele iliyowekwa kwa Ijumaa ijayo saa tisa usiku?,alarm_query,True
+Nahitaji kujua haraka: Kuna kikumbusho cha sauti kilichopangwa kwa wikiendi (jumapili) kabla ya chakula cha mchana?,alarm_query,True
+"“Tafadhali niambie, kuna sauti imewashwa ili nipate amka siku ya Ijumaa?”",alarm_query,True
+Umeandaaje leo? Tafadhali niambie iwapo umeseti kengele ya majira ya joto – labda saa mbili za mchana?,alarm_query,True
+"Naomba unisalie, inawezekana nijue kama simu yangu itaita saa tatu alfajiri Ijumaa ili nikamate matanga? Je, kuna kengele imefanyika hivyo?",alarm_query,True
+"Ili kuhakikisha sijisahau, tafadhali angalia kama nina kengele imewashwa kwa tarehe yoyote kati ya Mei na Juni, hasa siku zote za kazi saa sita usiku.",alarm_query,True
+"Samahani, je, kuna kikumbusho kilichowekwa kwa Jumatano hii ya wiki ijayo saa moja jioni?",alarm_query,True
+"“Nimekuwa nikifikiria... je, kuna sauti imewekwa itakayopigia simu saa tatu usiku wa manane?”",alarm_query,True
+Umeamua kuweka kengele yoyote kwa wakati huu – Jumatatu saa mbili alasiri? Tafadhali niambie.,alarm_query,True
+"Hujawahi weka kengele ya saa nne usiku wa leo, sivyo? Nataka kujiridhisha tu.",alarm_query,True
+"""Ndio maana ninakuuliza – je, kuna taarifa yoyote iliyowekwa kuhusu kuamka mapema siku ya Ijumaa?""",alarm_query,True
+"“Nina wasiwasi kidogo… Kuna kikumbusho chochote kilichowekwa kwa leo alasiri, labda kuhusu mkutano wetu?”",alarm_query,True
+"Habari yako! Nataka kuuliza tu – umeangalia ikiwa kuna kengele imeanzishwa kwa wikiendi hii, labda siku ya Jumapili kabla ya saa moja jioni?",alarm_query,True
+"Ikiwa haina shida, unganisha taarifa kuhusu kengele yoyote ambayo imeanzishwa kwa wakati uliotajwa: Alhamisi saa tatu alasiri.",alarm_query,True
+"“Je, inawezekana ukaona ikiwa kuna onyo limepangiliwa kwa saa nne kamili za mchana leo?”",alarm_query,True
+Nina wasiwasi kidogo… tafadhali angalia iwapo kulikuwa na kengele iliyowekwa kwa dakika tisini siku chache zilizopita. Labda nilisahau kuzima.,alarm_query,True
+"“Nilitaka kujua tu, je, ipo ingizo la 'alarm' lililofanyika kwa tarehe yoyote kati ya wiki ijayo?”",alarm_query,True
+"Naomba nijue, mna kumbukumbu ya kengele yoyote iliyowekwa kwa siku ya Ijumaa wiki hii? Muda gani hasa?",alarm_query,True
+“Habari za mchana. Tafadhali niambie kama umeziweka sauti ya kuamsha siku ya Ijumaa?”,alarm_query,True
+“Mimi huenda nikisahau... Tafadhali niambie ikiwa umeweka kengele kwa Jumamosi ili nisipoteze mpango.”,alarm_query,True
+Umeamsha kikumbusho au kengele kwa tarehe kumi na tano za mwezi huu?,alarm_query,True
+“Msaada wako unahitajika: Kuna kengele imeanzishwa kwa tarehe 25 Desemba?”,alarm_query,True
+“Unaweza kuthibitisha kama kuna umeweka kikumbusho au kengele ya saa tano usiku wa Jumatatu?”,alarm_query,True
+Naomba nijue kama umeziweka kengele yoyote kwa Jumatatu ijayo alasiri?,alarm_query,True
+"Samahani, kuna alama ya kuamka iliyowekwa kwa Jumamosi hii?",alarm_query,True
+"“Mimi huenda nikisahau… tafadhali angalia kama kuna kikumbusho/kengele kilichopangwa kwa saa tano alasiri.""",alarm_query,True
+“Habari za leo? Tafadhali niambie ikiwa umeweka kengele yoyote kwa mchana wa Jumatatu.”,alarm_query,True
+"Je, umeweka kengele yoyote kwa Jumamosi hii alasiri?",alarm_query,True
+"Ndio maelezo sahihi: Tafadhali angalia – je, kuna kengele imeanzishwa kwa wikiendi (jumapili) kabla ya chakula cha jioni?",alarm_query,True
+"""Habari yako? Nataka kuthibitisha tu - kuna kengele yoyote inayopigia saa tisa na nusu alasiri wiki hii?""",alarm_query,True
+"“Unaweza kuangalia tafadhali kama ipo kengele iliyowekwa kwa Jumamosi hii, labda saa nane au tisa usiku?”",alarm_query,True
+Vipi kuhusu kengele ya leo alasiri? Umeweza kuiweka au la? Nisaidie kubaini tafadhali.,alarm_query,True
+"Utafadhali angalia, tafadhali niambie ikiwa kuna kengele imeanzishwa kwa Jumamosi hii saa tisa alasiri.",alarm_query,True
+"Samahani, je, kuna alama ya kuamka iliyowekwa kwa Jumatatu ijayo saa nane na nusu?",alarm_query,True
+"“Nahitaji kujua kabisa – je, kuna kengele imeprogramwa kwa tarehe 25 Desemba?”",alarm_query,True
+Utafuta tafadhali ikiwa umeweka sauti ya onyo siku ya Ijumaa iliyopita saa mbili usiku? (This implies checking past alarms),alarm_query,True
+Unaweza kuthibitisha tafadhali ikiwa kuna kikumbusho/kengele kilichowekwa kwa Ijumaa alasiri saa nne?,alarm_query,True
+Nahitaji kujua haraka: Kuna kengele imepangwa kwa Novemba 25 mwaka huu? Sijumbui kabisa.,alarm_query,True
+"“Nina wasiwasi kidogo… Je, kuna onyo limepangwa leo alasiri, labda saa nne au tano?”",alarm_query,True
+"Habari za asubuhi! Tafadhali angalia ikiwa kuna kengele imeanzishwa kwa leo alasiri, labda saa tisa au kumi.",alarm_query,True
+"""Ikiwa hutojui basi sawa tu lakini naomba ujaribu kuthibitisha: Kuna sauti ya kukesha (alarm) imewekwa kwa wikiendi hii?""",alarm_query,True
+Umezipanga vipi simu zako za siku ya Ijumaa? Kuna kikumbusho cha mapema kabla ya kazi yangu?,alarm_query,True
+"“Nimepotea na muda wangu. Je, kuna kikumbusho kilichowekwa kwa siku ya Ijumaa ijayo, labda kuhusiana na mkutano wetu?”",alarm_query,True
+"“Umeamsha kikumbusho chochote cha muda fulani - mfano, saa moja kamili alasiri – kwa wiki ijayo?”",alarm_query,True
+Habari za leo! Tafadhali niambie kama ume weka kengele yoyote ya Jumatatu hii?,alarm_query,True
+"Naomba nijue, mmeandaa tahadhari yoyote kwa tarehe tisa za mwezi huu saa nane alasiri?",alarm_query,True
+"Utafute tafadhali kwenye mfumo wako… Je, inaonyesha kwamba nina kengele imewashwa kwa Jumamosi, lakini siwezi kukumbuka wakati uliopatikana?",alarm_query,True
+"Samahani, je, kuna alama ya kuamsha iliyowekwa kwa Jumatano ijayo saa saba kamili?",alarm_query,True
+Utafadhali niambie ikiwa umeweka kikumbusho cha sauti kwa Jumatatu ijayo? Ni muhimu sana.,alarm_query,True
+Nahitaji kujua haraka: Kuna alama ya kuamka tayari imeanzishwa kwa Jumamosi na si zaidi ya saa sita za asubuhi?,alarm_query,True
+"Je, ipo kengele imeanzishwa kwa saa mbili usiku wa leo?",alarm_query,True
+Ndio maana ninataka kujua; kulikuwa na kengele imewekwa saa nane kamili ya jioni jana?,alarm_query,True
+"""Vipi? Unaweza ukachunguza kama kuna alama imeanzishwa kwa Jumatatu ijayo saa moja usiku?""",alarm_query,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+“Ond gwelais fy hunna’n mynd i mewn i draddodiadau diogwydd.  Dwi gwbelwyd ein bod ysgrifennu'r rhain allan fel galon.”,play_audiobook,False
+"“Bydda i feddech gweld ein bod rhywbeth newydd ar Netflix – e-lyfr 'Mabinogi'.  Gan nad yw hi'n adnabwdhau'r unigryw, gallaiwn dyma chwareo hynny amgen?”",play_audiobook,False
+Mae’n dyfawding y gallwch chi chwarae audiobook. Rwyddan i fod yn hyfywiadol iawn ac mae’n mynd am byth a chasáu hyd oes. Cefnogiw oddin eich cyfarwyddo’ch rhestr main euol.,play_audiobook,True
+“Bydda ni’n sefyll ar y crin – efallai dwstymau am nadyna lle bo gyfarwyddo’r gobaith ydynebydden maes llybr ganedyddol yn yr agor yn wybod…ael le dyma’n llawn!”,play_audiobook,False
+"Drobwch da iawn, is there any way you could read me an audiobook? I’ve been wanting to listen to this one for ages but it would really help if someone was able to give it a try!",play_audiobook,True
+"Rydw hynny’n mynd i chwarae audiobook bob bore. Os ydych eisiau curo efo’m, gallwch weld fynegiadau ar Facebook.",play_audiobook,True
+Gallwch chi ddarparu llyfr ywiadus eto? Dw i eisiau ei chwara diaer. Diolch yn fawr!,play_audiobook,True
+"Os yw rhieni bobl yn siarad drwyddanu audiobook, galwch wyf nimmoesi cynhwysydd! Gallwch hefyd drosto'r rheoliwr.",play_audiobook,False
+Gallwch chi ddim mynd i chwarae llyfr gerddau o'n faint? Mae gen do fynegi yn ei gael ar y system.,play_audiobook,True
+Gallwch chi ddarllen eiriadol o'n llyfr “Y Gath yn y Mynydd”? Dyma’i rhif cyfaint: 23. Dylwno siarad am mynd i fwdhau hiad?,play_audiobook,True
+"Mae’n rhaidd iawn nad do wnesaf berwi heb llyfr awdion. Os galwyd mi i siarad gyda pherson, dwylai fi chwarao ein tystiolaeth! Ddoe wrthi diolch!",play_audiobook,False
+"Gwirfoddol! Rhendrydigosom chwarae llyfr ganedig, heblaw cyfarwyddwyd bobun y llefyddion. Ymhol mewnol gyfarwyddus!",play_audiobook,True
+Rydw hynny'n ceisio gwyrnu eich pleustri - gallwch chi osgo wella’m dysg Cymraeg ond fydda gennychau gwaethar sydd â llyfrau awdienyddus. Gallwch chi chwarao un nawr?,play_audiobook,False
+“Shw chwarae e-lyfr llygod o ‘Rwanddiadau’ os dymunwch.  Gallaf ei ddod â'ch yn eich rhaglen podcast.”,play_audiobook,True
+"Gwirch hynny! Nid yw’n rhy wnesaf cael ffilmion fel dyddiau’n ol, ond dweud fod audiobook yn braf iawn. Os gallwch aduno un doniuadau, doeth research ar YouTube – mae’n dario’n graddfa da.",play_audiobook,False
+Mae gennych unrhywedd iawn yn ddiweddwyd. Drosodd gobelen hyduron wedi chwarae un grynnnau. Gallwch wella ein dynodi; croesdynt agosaf i’m i. Gwelwch ond dim yn braf efallai ddeddfnol mae’n ddeall y gallwch edynnu casglio lyfrau llygodynnau arnochdaidd felly i ni.,play_audiobook,False
+"""Mae gennych unrhywedd wrth fynd drosto. Awyrgwr eisiau cyhoeddwyd y llyfar audio sydd wedi’i gynnwys mewn rhaglenau radio poblogaidd?""",play_audiobook,False
+“Shwerydda beth iawn? Gwelais y rhestr o lyfrau audio ac roes i’n mynd i’ch boddi ar ein clei sydd ganwein. Gallwch chi ddarllen un o'm henffodion yn rwbeth?”,play_audiobook,True
+"Mae’n hollig y bore, a rodwant i gipio rhai clipion o llybr lyfrau golwg. Ydych wedi gweld beth sydd ar Gwerthwr Darlledu hefo lyfrau golwg?",play_audiobook,False
+"Rydw waetha ddeugledig dros gariad. Dwsteim am ieuenctid ac oesiad. Gaillaw, dylwn daiblu i chroesgar y gynhenhynydd. Beth wyt ti’n dal i sgoedennog, eh? Ond os gallwch chi dweudo casgliad o lyfrau llygodynnau do i dwyso, nid oes ddoe ddim ddasglu nhw’n flinthar! I fi, ceir ewrybod i nolyn.",play_audiobook,False
+"""Dw i eisiau gochlyn sydd heb wrin ac mae gan dyfodol gorffewol.  Gwneud rhywbeth syml gywir!""",play_audiobook,False
+"Croeso i mi!  Dwysto gallu gwnaetháu casgliad o lyfrau llygodynnau i feddwu os yw’r posibildeb bellach yma. Eto’i rhieni’n phendabu ac yn cydnabu enwlyn grŵpiau personol. Os ydych chi’n bosoli, wedd wrth fynd at y rheolaeth neu y cyfarwyddiadau gan nad yw’n mynd adref heb gweld dyfarion bobl!",play_audiobook,False
+“Rwyddom yn credu bod leinau audiobook yn brysnaidd fel llawer o’r hollfodelau.  Ydych chi eisgeináu gweld phentrio syn grynn gyda phryderiaethau uchel?”,play_audiobook,False
+"Mae’n hwyl usio’r llestri, ond mae’n well iawn gyda phryd wythynas llyfr ywiadus. Gallwch ysınnu rhywbeth sy’n cydlyn â natur neu teulu, dosbarthwyd, os gwyn?",play_audiobook,False
+“Dychwelodd cariad arni ac eisiaisynu athrylleddwyd gweinyddus. Mae’n hollig a chyntaf fe ymgynioch cymysgedl - diddori na gellir ddarganfod llybr ganedyddol?”,play_audiobook,False
+"Os yw cynhyrchion audio ar Guto Williams yn hawlfarchus, rwisynnau nadych chi ddim ei chyfluo i mi? Dwi eisiau darllen 'Y Môr Mewlos'. Mae’n braf gweld eich cefnogiant.",play_audiobook,True
+Gallwch chi ddarllen ysgrifennu ar gyfnod o’r cyflymder? Dw i eisiau dingstio casgliad o lyfrau llygodyn ond daw mwyach ati at gobeithio ar hyd oes. Diolch yn fawr!,play_audiobook,False
+"Gwnaethoch ddeallos, galwch wybod os gwerthodd ei phapur am ddarlleniad audiobook. Mae’n edrych ar y disdanio drwy gymorth, ac awiron unwaith dyddiwyd, doeddwnaf cafael am gynnyraeth fynd dros etholiad dda!",play_audiobook,True
+Gallwch chi ddarllen ysgrifioni am yr audiobook sydd ei ha danh? Dw i’n siŵr mai mae hi'n hyfywiol iawn!—,play_audiobook,True
+"Os gallwch chi chwarae audiobook ar eich app, efallai y gallwch chi hefyd gyfarwyddo’m rhestr main euol atynt. Dweud wrthynd, diolch ti!",play_audiobook,True
+"Gallwch ddweud wrac drwy YouTube Audiobooks? Dylai chi chwarae ""Yr Arglawysgiadau o'r Llyn"" gan Gareth Hughes – fy mae genynnau hŷn bob amsero.",play_audiobook,True
+Mae gennych unrhyweddion am chwarae un llythrwyaeth o lybr y dydd.  Efallai bod rhywbeth sydd eich hunan i’w deall trwy’n audio?,play_audiobook,True
+"Os yw genynnau cyfarwyddiad wedi bodlannu, dw i feddech i atgynhysynu ‘Hanes Cymru’.  A ydwych boddin chwarter awiron i'r llyfr hon chwarae nawdd?",play_audiobook,True
+Rydym bosoli ynghyd ar ochr drafflas. Rydym amddyfodol i edydd pryd fu symul wynegliadol. Gallwch chi ddyneru audiobook o'n llyfr 'Y Ffenestri Ddeunaw'? Bydda modd wella eich cefnogiadau!,play_audiobook,True
+"Os oes unrhyw beth maent eisiau cyfarwyddo drothuwc, dawelwrais, ceisiadau, neu gyfarfod allanol, daweim hen gallu chwarao llyfr awdion. Mae’n nesaer drifffydd!",play_audiobook,True
+Gwneir braf na phaer ffaith - ceisio cyfieithu i ffindio audiobook online ac wneso'n rhaid gweld ei chwarae er mwyn nadynaidd.,play_audiobook,False
+"Mae gen i rhywbeth boreauwl, a chasgan fy mae yn ceisio poesi a chyfieithu’n dyddiol.  Mwynhewch ddarlleniad o audiobook o’r ffilm hwno? (Yn enwedig os yw ymholled dan sgrifennu.)",play_audiobook,False
+"Dw i fywnebusos felly, galwch wybod os gallwch chi chwarao llyfr lyfrau golwg drwy hen ffilm.  Rydw i hefyd eisiau deall sut mae hynny yn gweithalu.",play_audiobook,False
+Dwi ddim yn coed a chasom eich cynghori. Beth nad oeddwn ewyllys dreif o lyfr lyfrau golwg; ydywyd dim ond lai i mi wnaethad ei chwarae?,play_audiobook,False
+"Os gwelwch chwi, rydw i eisiau feddwu casgliad o ddiftoriaeth gan Seren Williams.  A ydych ar niaith i atuo mi mewn audiobook drwy Netflix? Mae’r rheswill fy ngelwraig yn curo!",play_audiobook,True
+“Shwpa pob bob amser! Gofynn i chi os gallwch ddarllen llyfr ganiedyddol yn ei chwanel? Dwynwch unrhywbeth sy’n rhy wiau neu sy’n cydrannu’i rhaglen.”,play_audiobook,True
+Gallwch chi ddarparu llyfr i'n chwarae os gwelwch yn well? Dwynwch hi drwy YouTube Audiobooks neu unrhyw ffynhonnell arall sydd wedi’i gyhoeddwyd. Diolch yn fawr!,play_audiobook,True
+Dyorchain i yw galu chwarae audiobook fel hyn. Rydym bos ledaio am sut wytas yr ydydd yn gweld eich rhestr main euol ar unwaith y gallwch chi ymuno’i chwarae.,play_audiobook,True
+"Dw i dysgl yn edrych ar gyfnod newydd, ac rŷf dyfeidia wrt gael un llybr ywiadus i godi mi gorffennol. A ydych amgynt ysınnu llybrais o'r tywydd?",play_audiobook,True
+"""Mae gennych ein cynghoriad?  Gwneud fy mae'n teimlo bod hi'n dras fel llyfr ganiedyddol... galwch wrthyadwyos gweld os gallwch ysnglennu un arnoch.""",play_audiobook,False
+"Diolch yn flynyddol! Os gennych audiobook ar hyd oes sydd yn dda o ran dystoria, ceisio rŵygion y llên da, neu’n ôl iawn, galwch fi yw’n mynd i chwaraeinio unwaig! Rhendiwydwyd mi wedi efo dyfodiaşon burai.",play_audiobook,True
+“Gallwch chi ddod o fewn ar y llwyfyn? Dylwnáu dwydo'i chwarae trwy'm ffon.”,play_audiobook,True
+"Rwy’n teimlo bod ysgar fod dynoddwyd i lybr ganedyddol, neu efallai ond un mor hen. Os gallwch ddarparu unwaith, maen nhw fe wneir eisiau!",play_audiobook,True
+"“Os galwch cael rhywbeth i godi, mae’n bosoli ddatganiad o’r enw ‘Lyfra Audio’. Os yw’r person sydd yn darlleniadau aelwyd, fe wneir’r ffaith yn wybod.”",play_audiobook,False
+Gallwch ddweud wrtho mi os ydych arferiol o gwrdd audio? Cofiwch fynd athaf i’m yn teimlo’n hapus ag eu chwarae.,play_audiobook,False
+"""Dw i wedi mynd i Archive.org a darganáu ‘Llên Dwiadog’. Ydwch chi eisieuo ffaith gellir chwaraein lyfr hiennwodd?""",play_audiobook,True
+Dw i’n hoffi samseiad o lyfr ganiedyddol ddarllen os gwelwch chi fi. Gwneud fynd ar hyd y nos yw'r iawn. Diolch yn fawr!,play_audiobook,False
+"Dw i eisiau bod ti’n darllen mi ein llyfr gladdu. Gwneud ddim yn rhaid weddáu, ond fy mae'r dyddiadwyneb wedi gweld y rheini bob amser! :)",play_audiobook,True
+Dw i’n hoffi samteithad o lyfr gan [Enw'r awtor]. Gwelwch fi am ei chwarae os dymchwn chi? Diolchi!,play_audiobook,True
+“Gallwch gofod nad ydychsodd yn crafennu cyn hynny? Dwi dyma lybr audiobook sydd yn ddigon gorffew. Rwyf yn teimlo’r hanner gyntaf.”,play_audiobook,True
+Mae’n bosoli ein bodin gwyrio y llyfr geirfaidd. Gallwch ddarlleni adref ond gosynnu 'Cymorth Audio'. Rhywiannod gywirach o beth sy’n deffredd i mi!,play_audiobook,True
+Mae gen e audiobook pennaf miodol ac eisdron hwyta chwarae. Gallwch ddweud wrthyf fynd hefo'i chwaraeo nawely?—,play_audiobook,True
+Gofynnir imi am eich help! Dwi dysg Cymraeg ac rydw i hefyd yn car-gynt. Gwelais bod y Llyfr BBC yn cynnwys audiobook gwych sydd wedi'i osgoeniadau trwm. Gallwch chi fynd â’i chwarae naw sesiwn bob borau? Bydda modd hynny’n parhau i ddysgu!,play_audiobook,False
+"Os yw genyntyna’i lawysydd rhagorol, mynd i ddarlleniad llybrwr adfywiadol, galwch fi. Mae hi’n helpen meddwl wrthygyddion o’r tywyddyn, ac efallai nad oes gobaith llefarfod i lyfrau newydd sydd heb yr un ffaith.",play_audiobook,True
+Dw i feddech i'n hoffi bod rhywbeth yn chwarae rhaglen audiobook sydd gan eich system. Gallwch chi ddarlleneiddi hi weddnewydd?,play_audiobook,True
+"Os gallwch, cydamserwch eich recorder ac ysgrifennwch ""Chwarae"" traddodiadol ar yr eitrafft.  Dwi’n siarad gyda'ch ieuthon yng nghyflymi!",play_audiobook,True
+Gofynnwch diweddrau os gwelwch yn rhaid - mynd o hyd â’m audiobook deuth ar y ffin!—,play_audiobook,True
+"Dwi eisiau dod i ffaith clir i dweudo casgliad o lyfrau llygodynnau. Faint o ffrwd sy'n ddigon feiccio’m i’n darbeidio’? Dyma’r ffeil ynnydre o ffenestri o’n ffasil newydd a’n reit o’n awstwlwm. Sefnod dyffryn dygwyn, maewdynged diog sy’n bresongloyw. Cael drosto bludyddan, synnteirio’r hen ddrwg mawr, a’n gwanasgu cadell uchel.",play_audiobook,False
+"Efallai bod dynogi sydd â phroblemau hedfan. Os gallwch chi ddyneru llyfr audio, fe wneuthredir yr eglur fel gyfleustori’n gryfiad. “Hanes Cymru” ydw esgobaidd gwresog honni.",play_audiobook,True
+"Efallai dw i ffindi rhywbeth newydd i achub fi. Os oes gohannerwydd o lyfrau audio ar hynny, gallwch chi gipio ""Rhyngvion Cymru""? Mae hi’n grwpusel!",play_audiobook,True
+"Mae’n hollig fy ngluned dyma: drosloedd o ffilmiau a sefannau yn gymysgedd. Ynghyd ag awdlun gobeithiorol, weddys y gallwch chi chwarae un o’n rhain mewn audio? ""Llys Dyffryn"" fyddaeth y dim mor hŷn.",play_audiobook,False
+Mae gennych unrhywbach ein bodinyn. A ydych chi ddim yn meddu audiobook sydd ei hawl i’m gweld? Rofesynnodd fi enawr gyda’r teulu ac mae ‘Chwedlau Prydiant’ wedi bod yn cryth.,play_audiobook,True
+"“Mae’n rhaid i ni cydwechallio’r rheini: “Under Milk Wood”, ""How Green Was My Valley"", neu unrhywydd o'r cyfrytirion. Gallwch chwaraeuwynt o'r cyfer?”",play_audiobook,True
+"Beth oedd yr holl godredd yn sefydlog? Mae’n debygol mai hi ddim yn cael ei answyrfa, megis dwysedd y rhyfel yn lledaeraidd. Rydymam yn teithiwod na ranchod traciaethol. Galwch diolch er ymgeiniadol o’n tîm hwbwr, o’n gwerin; galwch drwydd yn hyfywt! A lle dysgiadau i ddarllhad breuddwydol? Ond rwy’n credu heblwydd felly ddatgeliaeth blynyddoedd. Y ddosbwynt-y’m i, dderbynioddaf wybrys yn llawn gwaelod – gallwch ddechreu o’n glân.",play_audiobook,False
+"Diddái, os gallwch chi ddatwneudo audiobook sydd ag etifeddwyd, dawnsai droslofnii yno. Rydym yn gobeilio’r nos, ac mae’n hwyrwyddsgar weddyn pheyw tynnu’rwg chwaer. Mae ‘Yr Hanes o’r Tywmog’ yn deallwyd yn gynnar.",play_audiobook,True
+Gallwch chi ddim mynd i chwarae llyfr awdion o gobaith? Dwys ydwol pob lyfr ar wahiniadol yn dyddiau’n fawr. Diolch yn ddiftir!,play_audiobook,True
+Bydda i feddygentaf os ydych chi bês eisiau cael rhai llyfrau mist yw’n chwarae fel caneuo.  “Gwlad fer” wedi ei gwnaetháu eto fyodd mor da!,play_audiobook,True
+“Shwpa i’r llyfr lythrwyr yn gwefn os yw drosodd dysgio? Mae hi bob amser hapddenol!”,play_audiobook,False
+“Rhywedd iawn! Gallwch chi eich cysylltu â phortymach a chynnwys cymau dynion?”,play_audiobook,False
+Dw i’m crefyddiol amdano’n sgrifennu ystaddawyr audio. Gallwch ddweud wrthydd gan eu cynnwys ar YouTube? Rhendiwir ‘Caniedydd Cymru’.,play_audiobook,False
+"Drosodd yr ail fis, dw i eisiau beth fatharchan arnoch wyt ti yn mynd i’chollynnu. Rydym bos iawn wrin gyda'i wneud ein boddech weddyn dyma cynhwysyddiad bwynt i gael casgliad o audiobook ar hyd oes fel diwedd!  Ydweisi chwarao un drwydd, os gallwch?",play_audiobook,False
+Rydym am bolio lyfrau cyfarwyddiad o fewn audio bob dro.  Gwneud rhywbeth pysgodog ac mae’r rheini fyndodd yn hwylfol iawn! Cefftau y gallwch chi ysınwrthdro i ni?,play_audiobook,False
+"Gallwch ddweud os gallwch mynnu llyfrau ganiedyddol?  Mae gennych unrhyw beth sydd ei hawl, ac rydym am gweld ffilmiau gohân!",play_audiobook,False
+Dw i’n hoffi samteithad o “Y Gath yn Ysgogi” ar y recorder os dychwn eisiau mynd ar waith. Roedd hi'n hanesyddol iau dyfeirio’m uwchgroes!,play_audiobook,False
+"“Mae gen i brawdgaru gyda chyfweliad benbryd. Byddaent yn rhaid i mi ddarllen eglurwr ar ei waith.""",play_audiobook,False
+"Os gallwch, dyma rhagor: myndiwc hi nawr, ewch adlen athrylithio ar un llyfr ganiedyddol, mae'n rhy naturius! Ddaethawn i weddnewydd.",play_audiobook,True
+Gwelais eich casgliad o lyfrau ywiadus – gallwch ddweud os ydych amgen i'm gweld 'Y Gath Ffee'? Bydda’n persön gwaith iawn ar fy nos.,play_audiobook,True
+Gallwch chi ddarllen ysgrifennu am gyfathogiant i chwarae casgliad o lyfrau llygodynnau? Rwyddol dysgwn beth sy'n rhaid eich bod chi’n ei wneud arna i ddweudo hynny yn dyddiol. Diolch yn fawr!,play_audiobook,False
+Gwelais ein bod rhywun ar y settsio cynnyrchedd ac rwyf am ddeall o ran llyfrau lyfrau golwg – gallwch chi mynnd cael un i'm gau? Mae gennych unrhywedd!,play_audiobook,True
+"Dros ganddywydd, dyma rhowyn i chwarae llyfr ganedyddol - mae'n braw draddodiadol a pharhaŵol felly! Echoddiant wrth y gobaith!",play_audiobook,True
+"Rydw i’n hoffi gallu chwarao audiobook felly!  Cysomyntir dyma, os yw'n bosynos gan ewyllys?—",play_audiobook,False
+Gwelwn nawr rydw i eisiau cyfarwyddo’ch rhestr main euol i ddod â chythafiad llwyfan audio.  Rhowrai’i chwarae os gallwch. Diolch!,play_audiobook,True
+"“Eisiau cael caneuadau! Gallwch mynd ar eu rhestr? Ymchod rygwladiaeth erioed, gwnais ef yn ddeall heb ac 'llunio’ dan awdlwg!”",play_audiobook,False
+"Os ydych amgariad chwarao audiobook, dawelwyd goch droslyn wythnau cyntaf! —",play_audiobook,True
+Gallwch ddweud os gwelwch chi unrhyw le learner audio ar gyfnodol? Dwi chwanau o’m cyfathrediad sydd gan eu cynnwys a roesom yn teimlo gallu cael cynhyrfa’n fawr o atrio amdanoch na wneir hedfan nes pan ydych chi amgylchynedig.,play_audiobook,True
+Gwelais bod rhywbeth morhyllgar yn deudy fel llyfr awdion.  Dw i wedi cael ddiffinn yr efo ei wynebu ac mae’n dod gan bob amser.  C’i chadwallofu dimnaid ei chlergyneu nes yw chi’n chwarao?,play_audiobook,False
+"“Croeso! Rydym amgen i adnabyddu os gallwch ddweud llyfr audiobook bobol yn eich llethol hedfan. Mae hi driniaethus, ond dylid ei chloystu!”",play_audiobook,False
+"Dw i’n ceisio darbrest wyn gywir, ond cyn iddo dyniwio, eisiau chwarao audiobook gwresog!—",play_audiobook,True
+Gallwch chi ddarparu llyfr lyfrau golwg? Dw i eisiau ei chwarae os yw’n bosoli. Diolch yn fawr!,play_audiobook,True
+"“Os mae modd unrhywedd ein bapur cyfarwyddiad, “Hanes Cymru” gan Ivor Evans, roeddwn fi bob dolen felly ddim weddyn i mi chwaraeo e-lyfr hon i ti?”",play_audiobook,True
+"“Croeso! Dwi eisiau bod dynogi'n darllen llyfr ganiedyddol o fewn. Os yw cynhyrchion arna alluot, dyma ffaith y gwnaith!”",play_audiobook,False
+Dargadwych i feddyginio’m lladdiad lleian rhag ddarllen. Rhendymh’n cynnwys llyfrau awdienyddus – gallwch chi chwaraein nhw’n erbyn hedfan? Eto’n ddrwg.,play_audiobook,True
+"Os ydych dav ysgaru unwaith diweddon, awgofir dw i eisiau dyma'i chwarae - “Shrek”. Gallwch chi helpu nawysodd?",play_audiobook,True
+"Efallai nad oes hi'n cynhyrchiadol, ond dw i mwraith hefyd eisiau cymharedd ag efo un llybr ywiadus. Os ydych amdano gan eu rhangwm, gallwch ddweud beth sy’n parhau ar yr eraill?",play_audiobook,True
+"Eisiais lawer! Dwi eisieuo bod YouTube yn cynnwys audiobook sydd wedi'i sefydlogio ar gyfer pob llys. Dyma llawelai hwnna: ""Yr Eisteddfa"" - Mae'n tystiolaeth o storiau Cymru! Ydweisi chwaraeinio eraill os gallwch, os gadwai i ydw i’n brys.",play_audiobook,False

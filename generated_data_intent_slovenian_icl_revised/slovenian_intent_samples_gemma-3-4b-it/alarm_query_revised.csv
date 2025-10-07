@@ -1,0 +1,101 @@
+text,label,passed_revision
+Koliko alarmov imam aktiviranih zdaj?,alarm_query,True
+"Potrdi, da želiš slišati naslednji alarm.",alarm_query,True
+"Potrdi, prosim, ali je nastavljen alarm za ob 7h dopoldne.",alarm_query,True
+"Želim preverit status vseh informacijnih sporočil, tudi alarmov.",alarm_query,True
+Ko bo naslednji alarm zvonil? Povej mi uro.,alarm_query,True
+Ali je trenutno zakajkanega alarma?,alarm_query,True
+Koliko alarmov trenutno imam aktivnih?,alarm_query,True
+Želim biti obaveščen o naslednjem alarmu.,alarm_query,True
+Nastavim nov alarm – zakaj lahko vidim število nastavljenih alarmov?,alarm_query,True
+"Potrdi, prosim, če poznaš moje alarme.",alarm_query,True
+"Sem pozabil na uri alarma. Potrebuješ mi sporočiti, kdaj je nastavljen?",alarm_query,True
+Kaj ima nastavljen alarm ob šest zvečer?,alarm_query,True
+Ali sem že postavil alarm za danes popoldne?,alarm_query,True
+Koliko alarmov imam trenutno aktiviranih?,alarm_query,True
+"Imam več alarmov. Potrebujem preverit, kaj jih vse imam nastavljeno.",alarm_query,True
+Prikaži vse moji nastavljeni alarme.,alarm_query,True
+"Potrdi, da želim videti podrobnosti o mojem naslednjem alarmu.",alarm_query,True
+Ali je trenutno zakajčan kakšen alarm?,alarm_query,True
+Prikaži seznam vseh mojih aktivnih alarmov.,alarm_query,True
+"Ali je trenutno nastavljen kakšen alarm? Če ja, katkoš?",alarm_query,True
+Kakšno časo ima nastavljen naslednji alarm?,alarm_query,True
+Prikaži vsi nastavljeni alarmi.,alarm_query,True
+Želim nastaviti nov alarm. Koliko alarmov že imam?,alarm_query,True
+Prikaži seznam vseh aktivnih alarmov.,alarm_query,True
+Nastavim nov alarm – koliko jih imam že nastavljenih?,alarm_query,True
+"Samo povej, zakleljujoč alarm, ko ga bom potreboval.",alarm_query,True
+Nastavi nov alarm ob šest zvečer.,alarm_query,False
+Koliko alarmov imam trenutno?,alarm_query,True
+Ko bi moral nastaviti naslednji alarm? Povej mi uro.,alarm_query,True
+Potrebuješ pomoč pri nastavitvi novega alarma?,alarm_query,False
+Kaj kaže pri naslednjem alarmu?,alarm_query,True
+Koliko alarmov imam nastavljenih danes?,alarm_query,True
+"Ali ima trenutno nastavljen alarm? Če ja, katr?",alarm_query,True
+Ali imaš danes kakšen alarm nastavljen?,alarm_query,True
+Kje je naslednji nastavljen alarm?,alarm_query,True
+Kaj ima moj alarm zakrit?  Ko ob četrtorak v 8h.,alarm_query,True
+Kaj mi lahko poveš o mojem naslednjem alarmu?,alarm_query,True
+"Koliko opomnikov imam trenutno nastavljenih? Želim vedet, kolikokrat me prebudiš.",alarm_query,True
+Ali imaš danes kakšen nastavljen alarm?,alarm_query,True
+"Želim vedeti, kdaj naslednji alarm zvoni.",alarm_query,True
+"Spremeni nastave na vsakem alarmu, prosim.",alarm_query,True
+Koliko alarmov imam trenutno aktivnih?,alarm_query,True
+Želim slišati alarm ob šestih zvečer. Pokaži mi to.,alarm_query,True
+Je nastavljen kakšen alarm za danes zvečer?,alarm_query,True
+Prikaži mi seznam vseh mojih aktivnih alarmov.,alarm_query,True
+"Sem pozabil, kdaj je nastavljen naslednji alarm. Povej mi ga.",alarm_query,True
+"Potrdi, prosim, če imam aktivne alarme.",alarm_query,True
+"Ko bo naslednji alarm, me opozori.",alarm_query,True
+"Nastavim nov alarm za eno uro kasneje. Potrebujem vedet', kdaj bo zvonil.",alarm_query,True
+"Želim vedet, kdaj bo naslednji alarm zakonsko poteka.",alarm_query,True
+"Potrebuješ nastaviti nov alarm? Če da, zakaj?",alarm_query,False
+"Potrdi, ali je alarm nastavljen za naslednji konec tedna?",alarm_query,True
+Prikaži vsi aktivne alarme.,alarm_query,True
+Ali imam kakšen alarm nastavljen danes?,alarm_query,True
+Koliko alarmov imam trenutno vnaprej nastavljenih?,alarm_query,True
+Kakšno uro ima moj najvažniji alarm?,alarm_query,True
+"Nastavim nov alarm ob 7h zjutra, prosim.",alarm_query,False
+"Samo povej, kdaj mora zvonit alarm.",alarm_query,True
+"Želim vedeti, kdaj je nastavljen moj zgodnječni alarm.",alarm_query,True
+"Kadar pride zgodaj zjutra, me opozori.",alarm_query,True
+Želel bi biti obveščeno ko se zgodi alarm. Kakšno sporočilo naj ti pošljejo?,alarm_query,True
+Kaj mi poveš o moji naslednji uri alarma?,alarm_query,True
+Koliko alarmov imam trenutno nastavljenih? Želim videti vse.,alarm_query,True
+"Potrdi, prosim, da bi videl seznam mojih alarmov.",alarm_query,True
+Sem nastavil alarm za eno uro od zdaj?,alarm_query,True
+Nastavim nov alarm - kako to storiti?,alarm_query,False
+"Želim preveriti, ali je aktiviran alarm.",alarm_query,True
+"Želim vedeti, kdaj je nastavljen najkasneje prihodnji alarm.",alarm_query,True
+Spodaj mora biti nastavljen alarm.,alarm_query,True
+"Prosim, sporoči mi čas za prvi nastavljeni alarm.",alarm_query,True
+Ali imaš danes kakšen postavljen alarm?,alarm_query,True
+Koliko alarmov imam danes nastavljenih?,alarm_query,True
+"Potrdi, če ti pošlješ opomnik na naslednji alarm.",alarm_query,True
+Ali imam kakšen alarm danes?,alarm_query,True
+Prikaži vse nastavitve alarma.,alarm_query,True
+Prikaži mi vsa aktivna opomnika.,alarm_query,True
+Ali imaš kakšen alarm nastavljen za danes?,alarm_query,True
+"Potrdi, ali je alarm za danes že nastavljen?",alarm_query,True
+Koliko alarmov imam trenutno nastavljenih?,alarm_query,True
+Ali je trenutno aktiviran kakšen alarm?,alarm_query,True
+Slišal/a pa si kakšno opomnik za jutro?,alarm_query,True
+Ali sem nastavil kakšen alarm danes?,alarm_query,True
+"Potrdi, da bi dobili opomnik na alarm.",alarm_query,True
+Koliko alarmov imam trenutno v načrtu?,alarm_query,True
+Prikaži seznam vseh nastavljenih alarmov.,alarm_query,True
+Kje je nastavljen naslednji alarm?,alarm_query,True
+Koje ure imam nastavljeno sprožitvijo alarma?,alarm_query,True
+"Želim preveriti, ali je alarm za obrok nastavljen.",alarm_query,True
+"Želim preverit, ali imam nastavljen alarm za danes.",alarm_query,True
+Ali imam kakšen aktiviran alarm zdaj?,alarm_query,True
+Ali imam danes kakšen alarm nastavljen?,alarm_query,True
+"Potrdi, ali deluje moj alarm za zgodnjo jutranjo kavo?",alarm_query,True
+Nastavim alarm ob devetih zvečer. Potrebuješ datum in uro?,alarm_query,False
+Potrebuješ nastaviti nov alarm? Povej mi kdaj.,alarm_query,True
+Nastavim alarm za [čas] – potrdi prosim.,alarm_query,True
+Sem nastavila alarm za eno uro čez minuto?,alarm_query,True
+Kadar bo naslednji alarm zakonsko nastavljen?,alarm_query,True
+Ali ima trenutno kakšen alarm nastavljen?,alarm_query,True
+Kaj mi poveš o naslednjem alarmu?,alarm_query,True
+Želel bi imeti alarm za ob pol ponoči. Pomočite mi ga nastaviti.,alarm_query,True

@@ -1,0 +1,153 @@
+text,label,passed_revision
+"coborâți volumul, vă rugăm",audio_volume_down,True
+"așa e prea tânăr, faci-mi un favor și scoate-îl",audio_volume_down,False
+"Micșoră volumul
+
+Poți vorbi mai încet?
+
+Scădere volum
+
+Reduce sunetul
+
+Prea tare, scade-o
+
+Volum mai mic, vă rog",audio_volume_down,True
+"Volumul e mare, scaz-l.",audio_volume_down,True
+poți vorbi mai încet te rog,audio_volume_down,True
+Poți să scazi un pic volumul?,audio_volume_down,True
+"Te rog, micșorează tonul.",audio_volume_down,True
+reducevolumla50%,audio_volume_down,False
+"Dă-i pe jos volumul, nu se simt conversația.",audio_volume_down,True
+"Dă volumul jos, va fi mai confortabil să ascultăm.",audio_volume_down,True
+"Scădete sunetul, este prea puternic.",audio_volume_down,True
+"Scade volumul, e prea puternic.",audio_volume_down,True
+Poți scădea un pic volumul?,audio_volume_down,True
+micșorare volumul,audio_volume_down,True
+coborâ-i pe volumul melodiei,audio_volume_down,True
+"sunetul este prea tare, scoate-l mai putin",audio_volume_down,True
+"Te rog, face mai slab",audio_volume_down,True
+"este prea puternic, micșorează-l",audio_volume_down,True
+"Coboră sunetul, e neplăcut de puternic.",audio_volume_down,True
+Micșoră volumul,audio_volume_down,True
+"Prea tare, micșorează-o!",audio_volume_down,True
+"Micșorează sunetul
+
+Te rugăm să scad volumele
+
+Dă mai repede pe butonul de volum jos
+
+Prea tare, reduce sunetul
+
+Scade volumul pana la minimum
+
+Sunetul e prea puternic",audio_volume_down,True
+mare scoate-o pe mai slab,audio_volume_down,True
+"Poți reduce tonul, va rugăm?",audio_volume_down,True
+poți face un pic mai tămăduitor?,audio_volume_down,True
+"Esti prea tare, scade sunetul",audio_volume_down,True
+"scade volumul, e prea tare",audio_volume_down,True
+"Scadevolumului
+
+Preatare, poti scadeivolumele?
+
+Micșoreazavolumul,va rugam
+
+Dai volumuljos
+
+Reducsunetulscut
+
+Volumuli este preatare,scadel
+
+Poti vorbimaiincet",audio_volume_down,True
+mai încet cu volumul,audio_volume_down,True
+"Prea tare, reduce volumul.",audio_volume_down,True
+"Sunetul este deranjant, coborâ-l.",audio_volume_down,True
+pun volumele mai mic,audio_volume_down,True
+"Este foarte tare, reduce-o",audio_volume_down,True
+Poți să-l faci mai slab?,audio_volume_down,True
+"Te rog, scad volumul la minimum.",audio_volume_down,True
+Dă volumul mai jos,audio_volume_down,True
+diminuare intensitatea sonului,audio_volume_down,True
+"Te rog, scade sunetul.",audio_volume_down,True
+Poți să-l faci mai lin?,audio_volume_down,True
+"reduce tonul, nu se aud cuvintele mele",audio_volume_down,True
+"Prea tare, coborâ volumul.",audio_volume_down,True
+micșorați nivelul de sunet,audio_volume_down,True
+Mai încet cu volumul.,audio_volume_down,True
+Micșorăm volumele,audio_volume_down,True
+Dă-ți jos de volum!,audio_volume_down,True
+"Reduc sunetul, este prea puternic.",audio_volume_down,True
+"te rog, scade sunetul",audio_volume_down,True
+"scade volumul, e prea puternic",audio_volume_down,True
+Poți scădea volumul?,audio_volume_down,True
+"Poți reduce sunetul, văd că e cam mare.",audio_volume_down,True
+puținei volumul,audio_volume_down,True
+"Volumul e exagerat, coborâ-l.",audio_volume_down,True
+"Redu sunetul, vă rog.",audio_volume_down,True
+poate reduce un pic volumul?,audio_volume_down,True
+"Este prea sonor, micșorează tonul.",audio_volume_down,True
+"Este prea zgomotoasă, scad-o un pic.",audio_volume_down,True
+Dă-mi volumul mai mic.,audio_volume_down,True
+"Puteți face mai liniștit, vă rugăm?",audio_volume_down,True
+"Te rugăm să micșorezi volumul, e neplăcut de tare.",audio_volume_down,True
+"Volum prea mare, reduce-l",audio_volume_down,True
+micșoră volumul,audio_volume_down,True
+"Scad volulumlui, nu se aud bine cuvintele.",audio_volume_down,True
+"Prea tânăr, micșorați sunetul.",audio_volume_down,True
+"Sunetul e ridicat, reduce-l.",audio_volume_down,True
+"este foarte tare, poti coborî?",audio_volume_down,True
+"Reducerea volumului, va rugam.",audio_volume_down,True
+"Prea tare, scade sunetul.",audio_volume_down,True
+scade nivelul de sunet,audio_volume_down,True
+"Scade volumul, e prea tare.",audio_volume_down,True
+Micșorează sunetul,audio_volume_down,True
+micșorează volumul,audio_volume_down,True
+reduce sunetul vrei să nu mai aud atât de tare,audio_volume_down,True
+"Micșoră volumul
+
+Poți scădea un pic nivelul de sunet?
+
+Dă-l pe volumul în jos, este prea puternic.
+
+Te rugăm să reducei volumul.
+
+Scad volumesunetului din casete
+
+Prea tare, coborâ-mi sunetul",audio_volume_down,True
+coborâți volumul la douăzeci la sută.,audio_volume_down,True
+scadete volumul,audio_volume_down,True
+dă-ți jos volumul,audio_volume_down,True
+Reduce nivelul sonor la cinci procente.,audio_volume_down,True
+"Scade volumul, este prea puternic.",audio_volume_down,True
+poți vorbi mai încet?,audio_volume_down,True
+"Scade volumul, este prea mare
+
+Te rog, micșoră-l pe volumul musicii
+
+Poți face mai tămădau? Este foarte puternic
+
+Reduc sonetul, vă mulțumesc
+
+Esti prea tare, coboră-l
+
+Volumul e prea ridicat, coboară-l",audio_volume_down,True
+"dimineaza sunetul, va rog",audio_volume_down,True
+"Reduce tonul, nu se auzește ce zici.",audio_volume_down,True
+poti vorbi mai incet va rog,audio_volume_down,True
+Poți face volumul mai mic?,audio_volume_down,True
+"e cam zgomotoasă, poti coborî sunetul?",audio_volume_down,True
+"Scade volumul, este prea puternic!",audio_volume_down,True
+"Prea tare, coborâți sonoria.",audio_volume_down,True
+Micșorăm sunetul,audio_volume_down,True
+"volumul este prea mare, redu-l",audio_volume_down,True
+poți face-o mai liniștită vă rog,audio_volume_down,True
+"Volumul este prea mare, coboră-l.",audio_volume_down,True
+"Dă mai încet volumul, te rog.",audio_volume_down,True
+Micsoreaza volumul din casca,audio_volume_down,True
+poți scădea un pic volumul?,audio_volume_down,True
+te rog dă voluluml mai încet,audio_volume_down,True
+Volumul este prea mare.,audio_volume_down,True
+"este prea puternic, poti face-o mai liniștită",audio_volume_down,True
+micșorează sunetul,audio_volume_down,True
+Scade volumele!,audio_volume_down,True
+"Reduc sunetul, va fi mai plăcut de ascultat.",audio_volume_down,True

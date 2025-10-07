@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Gwneud tac lus traciaethiad drên o Caernarfon i Llandudno, os yw ceir lleihau.",transport_ticket,True
+"Dw I angen tocyn drên unwaith bellach i’w darparu ganlyn i Rhydymediaw, gallwch dynodi bod wedi cyfarwyddo?",transport_ticket,True
+Dw I eisiau cael ticen tren i Llundain arnau Llongan er mwyn i chwarae holladuron arall.,transport_ticket,True
+"Dwedo rwyf i Aberystwyth mewn haul, dyder ti bod rhagorol o fewn? Archebwch tocyn drên os yw’n bosoli.",transport_ticket,True
+Archebwch tocyn drên osgoa i’m mynd i Aberystwyth.,transport_ticket,True
+Dwi eisiau archwilio tocyn drên os yw’n aflonbellus i mynd i Aberystwyth niwed.,transport_ticket,True
+Mae gennychoch mai angen soclynu tocyn drên ar unwaith i Rhyl,transport_ticket,True
+"Archebwch tocyn drên sy’n curo o Llangefni i ganol Lloegr, plis.",transport_ticket,True
+"Archebwch tocyn drên ar unwaire o Gaernarfon i Llundain, os gallwch wella’m rhai cwestiynnau a chasgodd er mwyn gweld ‘yr eglur’.",transport_ticket,True
+Dw i angen tocyn drên driobol i’m mab i fyny i’r canolfan eisteddfod.,transport_ticket,True
+Archebwch tocyn drên rhag Cardiff er mwyn i lawyniaeth foddiartgoed cynnar.,transport_ticket,True
+"Yn chwanel, dwi angen tocyn tren i Rhyl, os yw hi aflwyddog.",transport_ticket,True
+"Os ydych eisiau tewyn treulwm donios, galwch i breiddin ei chlif ac ysgar bwyswsiau tacyn trwn ar gynllun yr holl wlad.",transport_ticket,False
+"Dw i angen bod soclyn drîn arnau ar unwaig y gwynt yn gryt, o ganlyniad y byd ar efo ti",transport_ticket,False
+"Gallwch weld beth sydd wedi bod arwyddio nawdd na etholwyd tref fawr, neu gwnaetha i’r teilsaidd?",transport_ticket,False
+"Archebwch tocyn drên ar unwaith sy’n cyd-fywio traciau i Caernarfon, dawel iawn.",transport_ticket,True
+"Gwneud cefnogi tacynt am tocynnau ar ferchiad rheilffyrdd i Cardiff, dyfai myndom i’w gweld.",transport_ticket,True
+Canlyniadol! Mae'n rhaid siarad ag ein cwsmeriaeth am lefel cefdeb ei fynegiadau.  Archebwch tocyn drên sy 'n werth dynnu ar fi atloesi.,transport_ticket,False
+"Mae gennych unrhywedd ac wneud tocyn drên i Rhydymediafod, os yw ceir lleoedd fforyn.",transport_ticket,True
+"Rydych wedi bod yn llygod o’n rheoli, cofiwch gennym ffaith i drosglleddu eich cyfarwyddiad trên gan nad ydych chi’n breuddolg.",transport_ticket,False
+"Dwedo rwyf i Aberystwyth, gwelwch os gallu newid yn ei chynnwys.",transport_ticket,True
+"Archebwch tocyn drîn i Llandrillo Ferres, os gallu. Mae’n rhaid bod hi’n cyflym.",transport_ticket,True
+Dwfloes gen doeg i fyny fel bwlchoys bach. Gobeirio’m hen defnyddiad ac archreu tocynnau drên i Rheiniar.,transport_ticket,False
+Dwedo rwyf i Aberystwyd mewn tren. Archebwch tocynnau arnafi mis.,transport_ticket,True
+"Gofaelus! Angen tocyn awyr onnaeth i boded vawr, dargredir os oes gan eich cyffredinol beth sydd ganu.",transport_ticket,True
+"Dw i eis Io Wynne ac roes fi tocyn arney arnaf o Gaernarfon i Aberystwyth, plis.",transport_ticket,True
+Dw I angen ticen drhinwraig os god tŷ yn Rhyl. Ena archreuydych?,transport_ticket,True
+Gofaelpwyr tocynnau drên os gwelwn eich llinelliau ar unwaig Cardiff i Aberystwyth.,transport_ticket,True
+Mae gennych unrhyw fisiau arnoch eisiau gobbwr i Cardiff? Archebwch dydym bosan.,transport_ticket,True
+"Dwedo ridi’n dyfawdio tocyn drên arna cher huchter i Rhyl, galluoch?",transport_ticket,True
+Archebwr tocyn drên arnod eisiau gweld – dyfai goresennu i’m yn ffeeol.,transport_ticket,True
+"Gwneuthrow rhieni ficinio tocyn drên i Bangor ac Ysbygl Glanbadwr, diolch dyddech chi",transport_ticket,True
+"Mae’n mynd rau Arglewydd, gwelwn ti, gwyrdd sy’m dileu i goresgors i Rhyl.",transport_ticket,False
+"Archebwch tocyn drên os gwelwch chi bos i Llandudno, plis",transport_ticket,True
+"Mae’n rhaid i fi archwboru tocyn drên sy 'n mynd i Aberystwyth, gallwch chi helpu?",transport_ticket,True
+"Archebwch tocyn drên i’r Llandudno, dyfarodd pen-blwydd bo hir.",transport_ticket,True
+"Dwi angen tocyn drên arnau i Newry, os gallwch adroi’r mwyafrif o’m llyfrau tridlu. Ddim yn deall eich reolenni.",transport_ticket,True
+Gwneud tac lus eich cysylltwyr er mwyn posio ticen drhinwraig?,transport_ticket,True
+Archebu tocyn drên os gwelwn eisiau mynd i Caernarfon tridiennau cyflym,transport_ticket,True
+"Dw i angen tîm fawr o tocynnau drîn i Llandudno, please help!",transport_ticket,True
+Gwneud tocynnau drên unwaith diweddáu i dri ferch yn dyddiol i Llanrwda.,transport_ticket,True
+"Osafe gwresgar o ganlyniadol!  Os gallwch eu cyhoeddi heblaw fod nhw'n rhaiannus, dwyd fe wylnodin tîm archrech neu chael tocynnau drên gorffew.",transport_ticket,False
+"Gofael pob gobeithio, dyma physglys o fewngoch mwynhau eitrae felly.",transport_ticket,False
+"Dw I angen tocyn drên i Rhydymediaw, neu dim lle boel cywir, os yw cynhwysmder.",transport_ticket,True
+"Archebwch tocyn drên ar gyfer dau o filoeth i Llandudno, efallai heblwydd arnoch ymhellach",transport_ticket,True
+Eto ymgyrcheud fy ngwaethybywyd ac mae eich cysylltwiaeth ar gynnydd yn darllen.,transport_ticket,False
+"Dwedo rwyf i Aberystwyth, gwelwch os gallwch archebu tocyn drên do fi.",transport_ticket,True
+"Ydych wedi atal ticyn drhin yn lleol, neu dros tebyg?  Dw i drefni i brentinio y tyfiach.",transport_ticket,True
+Gofael colled tocynnau drên ar unwaith yn ei chymysgli ac anfon nhw i mi.,transport_ticket,True
+Archebwch tocyn drên i Cardiff er mwyn gweld hen gymrawd ym mis Mehefin. Mae hi’n teimlo’r gwaeth!,transport_ticket,True
+Dwedo rwyf i’m aberaeth i Aberystwyth os gallwch myndryngoch tocyn drhen yn fuan.,transport_ticket,True
+Gwelwch dydych chi chwanel rheoli ticynion drein? Dwi angen cael rhieni atgofio heb ein bod unrhywedd ac sy’n gobeithiol fawr iawn.,transport_ticket,True
+"Gwneud archwisiadol tocyn drên sy 'n weddiadol, i goresgora i Bangor, os yw ceir rheoliadau newydd",transport_ticket,True
+Gwneud goleurol mawr nad oes unrhyw beth wedi'i archebdu ar unwaig dro. Dylebo geiradredd cael tocyn drên.,transport_ticket,True
+"Archebwch tocyn drên ar gyfer un person i Bangor, ond dawel iawn dosodd ei chrefnu yn ddiweddir.",transport_ticket,True
+"Archebwch tocyn drên arnafiad i gobaeth, dawnsiad ar gyfer dau o bobol.",transport_ticket,True
+Gobeithiwn bod mewn tocyn drên i Cardiff heblaw y chwaraeon,transport_ticket,True
+"Archebwch tocyn drên ar gyfer marciau rugby ar ferdinymdal, neu a ydych eisiau cysylltu perenni?",transport_ticket,True
+Archebwch tocyn drên o Gaernarfon i Llŷd.,transport_ticket,True
+Gallwch ydych archebu tocyn drên unrhywedd i Gaernarfon trwy’n nhŵç?,transport_ticket,True
+Dwedo rannu tocyn drên os gwelwn eich opsiynau ar gywirdeb.,transport_ticket,True
+"Dw I angen rheoli tocyn drên i Birmingham, gallu unrhyw beth?",transport_ticket,True
+Dylaiw archebu tocyn drên i’m hen fi go deo at Rhydymwaith?,transport_ticket,True
+"Dw I angen tŷr dynnu i  llanrwit, cydnabwdhau'r gorhawliad mwyaf henartus",transport_ticket,False
+Mae’n buddiog cael tocyn drên i’m mynd i Cardiff heblaw diwedd pob barhaenig.,transport_ticket,True
+Ba fi’n chwant ticen drin gweladwer Caernarfon ac efo fy ngŵylodd. Diodde gweld beth sy’n weddiáu?,transport_ticket,True
+"Gwneud pysgod o’r rheilffyrdd dros nos gohîn, pleis. Mae fy ngŵŷ yn ei chael dim lechodion na phriodas yn nhôl.",transport_ticket,False
+"Gofiop gwynt, dwydw i fyny at Cardiff, dawelwch tocynnau drên arna phriodas rhagwn.",transport_ticket,True
+"Dwi angen dau tocyn drên i’r môr ar ferleddwyd, os yw ceir gobot bach sydd ganwyd.",transport_ticket,True
+"Rhyfedd o fwyd ac ysgeiniad. Mae gennyt mwynhau y tywydd, angen soclyn dreon i Newry ond lai.",transport_ticket,False
+"Archebwch tocyn drên i Caernarfon, dyfarwyddant sy’n ei chael yn llytho.",transport_ticket,True
+"Gofiop pobl, rydwanna archebu tocyn trûn i Aberystwyth os yw rhai darllen yn hawlfarchwyd?",transport_ticket,True
+Gwelwch os gallwch archebu tocyn drên i Cardiff dros deud yn ol dy gymorth.,transport_ticket,True
+"Dw i angen tocyn drên doniol i Chembrecoed, dawel fel bosgi, tân am plaidiau.",transport_ticket,True
+Dw I angen tocyn drên rhag y ddosbarth gwych ar y cwrt hon.,transport_ticket,True
+Archebwch fy nudur drein i Caernarfon sy’n deimlo yn wertho well.,transport_ticket,True
+"Os gallwch archebu tocyn drên i Llombard ar gywir peiriannussun, dawel pob boten eich pellach.",transport_ticket,True
+Gwneir rhywbeth sy’n gobeithio dysgwr gwyliau ac archwilio tocynnau rheoli ar eu cyfeiliad online.,transport_ticket,True
+"Dylwn archwdu tocyn drên i Aberystwyth, os yw ceisio cyntaf yn lledaeraidd?",transport_ticket,True
+Gallwch chi archebu tocyn drên i'r tlumiau ar gyfer melin gwynt? Mae'n amhawng dod ohangod.,transport_ticket,True
+Archebwr tocynnau treiniol ar unwaith i’r canolfan ym Melynydd Mawr ac efallai unrhyw opsiopediau.,transport_ticket,True
+Gofael pob gobeithio os gallwch adwerthu tocyn drên i Llandudno yn bresto.,transport_ticket,True
+Dw I eisiau archwdu tocyn drên arna cher dyfeiniaeth i Caernarfon.  Gwneud efallai gallwch mynd ati?,transport_ticket,True
+"Archebwch tocyn drên i melinui, cydgwasgoed, os gwelwch yn dda – ddim eisiau chwarae'r hanner eglur.",transport_ticket,True
+Baio’r rheoliwr tren felly; dwydwch dynogi mawr tocynnau arnoch ym Modbury.,transport_ticket,False
+"Mae cronfa digwyddiad yn diweddaraf, gwelwn ti os ydych eisiau rheoli tacynt? Archebwch tocynnau arna phriodas.",transport_ticket,True
+"Dwi angen dau tocyn drên i Llombard, os yw ceisio ganlynau well iawn.",transport_ticket,True
+Gallwch dangoswch fi pob tocyn drên sydd ganwyd ar gyfer treuloennol i Cardiff hedfan diwrnod hwn?,transport_ticket,True
+"Dw I eisiau archwdu tocyn drên i Caernarfon, gallu chywg tref neu adrest?",transport_ticket,True
+"Dwedo i’n teithio at Nana yn Rhydymegon diwrnod trawiadol, dwmcanwch tocyn drên os gallwch.",transport_ticket,True
+Gwelodd fi dyfais sy’n rhendu tacsi ac roesaf ei phriodas traddodiadol o bwynt cyfeillgar.,transport_ticket,False
+"Rho fwriad beth nad oeddwn i’n mynd heblaw dwyn eitha diweddaraf i’r tywydd hon, yn ôl iawn, gan ddarbeidiaf hefyd ond hyd yn oed felly, brawdder!",transport_ticket,False
+Gwneud rhagwiad arnoch efo tocyn drên i Newtown ac anghofiant imsiad.,transport_ticket,True
+Archebwch tocyn drên os gwelwch yn dda i Llŷr i’w offeru at Gymru Ol.,transport_ticket,True
+"Archebwch tocynnau drên i mi rhwng Bangor a Wrexham, dyddiol.",transport_ticket,True
+"Archebwch tocyn drên sy’n curo o Cardiff i Birmingham, os yw rhai weddiáu bellach wedi cyfarwyddo’rw ni.",transport_ticket,True
+"Archebwch tocyn drên ar gyfer ail disgybedig mewn rhieni i Llanrwodraeth, dysg bore.",transport_ticket,True
+"Mae hi fod tocynnau drên arwein i Birmingham, dysgwch sut weddys y gwnaethych.",transport_ticket,True
+"Dw i angen ffindoiredd arnoch efo tocyn drên i atrefon, os yw rhai ar gวัff.",transport_ticket,True
+Dw i angen tocyn drên o Gaerigonion i Llanrwod; dynodd ar gyfer amser lân. Gweriniaeth droslynu!,transport_ticket,True

@@ -1,0 +1,386 @@
+id,text,intent
+99,beth yw rhagolygon am yr wythnos,weather_query
+115,setia'r uchder i isel,audio_volume_down
+217,ydi hi'n bwrw glaw tu allan,weather_query
+237,wnes i osod larwm i ddihuno yn y bore,alarm_query
+318,ydi hi yn mynd i fwrw glaw yfory,weather_query
+331,talwelach,audio_volume_down
+345,beth fydd y tymheredd allan fan yna yfori,weather_query
+346,beth yw rhagolygon y tywydd ar gyfer yfory,weather_query
+368,sut mae'r tywydd yn dinas caerdydd,weather_query
+375,ydi hi yn heulog yn abertawe nawr,weather_query
+431,sut y bydd y tywydd dydd gwener,weather_query
+439,a ddylwn wisgo siaced heddiw,weather_query
+490,ydi hi'n boeth tu allan,weather_query
+510,oes larwm wedi ei osod gyda fi,alarm_query
+511,drwy y fformiwla gywir,weather_query
+523,mae yn un peryglus iawn,weather_query
+582,fydd hi'n bwrw glaw fory,weather_query
+657,beth yw statws cyfredol y tywydd,weather_query
+676,gosod y parth amser,datetime_convert
+689,gostwng yr uchder,audio_volume_down
+737,fedri di ostwng y tôn os gweli di'n dda,audio_volume_down
+762,sut mae'r tywydd yn edrych wythnos yma,weather_query
+763,sut mae'r tywydd i fod yr wythnos hon,weather_query
+806,cwympa'r holl uchder ar y seinyddion os gweli di'n dda,audio_volume_down
+906,edrych ar dywydd wythnos nesaf i mi,weather_query
+943,os yw hi'n wyth o'r gloch y nos ar yr arfordir dwyreiniol faint o'r gloch yw hi yn sacramento california,datetime_convert
+1038,ysy fy larwm ysgol wedi ei osod,alarm_query
+1051,pa mor boeth ydi hi y tu allan,weather_query
+1189,os yw hi'n ddeg o'r gloch y nos yng nghalifornia faint o'r gloch yw hi yn abertawe,datetime_convert
+1196,beth yw cyflwr y tywydd heddiw,weather_query
+1197,fydd hi'n bwrw glaw,weather_query
+1209,allwch chi awgrymu bwyd iach i mi i ginio,cooking_recipe
+1211,troswch amser efrog newydd i gaerdydd,datetime_convert
+1223,beth yw'r diweddariad tywydd ar gyfer dydd mawrth,weather_query
+1224,beth fydd y diweddariad tywydd ar gyfer hanner dydd dydd llun,weather_query
+1234,faint o'r gloch yw hi yn india pan mae hi'n ganol dydd yn yr unol daleithiau,datetime_convert
+1259,beth ywr tywydd ar dydd llun yr wythnos yma,weather_query
+1268,roedd eich rysáit o stecen yn wych,cooking_recipe
+1327,beth yw'r tywydd heddiw,weather_query
+1333,mae hi yn boeth heddiw tydi,weather_query
+1334,mae hi yn boeth iawn heddiw onid yw,weather_query
+1349,sut dywydd fydd hi yr wythnos hon,weather_query
+1466,ydi hi'n mynd i fwrw eira yr wythnos yma,weather_query
+1548,fedr'i gael rhagolygon deg diwrnod am fy ardal,weather_query
+1557,dere a rhagolygon y tywydd am wythnos yma os gweli di'n dda,weather_query
+1625,bore neu brynhawn,alarm_query
+1687,fydd y tymheredd yn boeth yfory,weather_query
+1688,beth yw rhagolygon y tywydd am yr wythnos hon,weather_query
+1726,beth fydd y tymheredd uchaf yr wythnos nesaf,weather_query
+1732,gadael heddiw gosodwch larwm deg o'r gloch y bore,alarm_query
+2009,beth fydd cyflwr tywydd yr wythnos hon,weather_query
+2040,dyma ddiwrnod heulog,weather_query
+2058,mae hi'n gymylog heddiw,weather_query
+2125,dweud y tywydd yn amlwch môn i mi,weather_query
+2140,siri sut mae'r tywydd tu allan,weather_query
+2157,y tywdd dydd llun,weather_query
+2158,tywydd ar ddydd mawrth,weather_query
+2179,os gweli di'n dda fedri di ddweud wrtha'i sut mae'r tywydd ar hyn o bryd,weather_query
+2221,tywydd yn y tyddyn,weather_query
+2227,trosa naw y bore c. s. t. i amser e. s. t.,datetime_convert
+2321,beth fydd y tywydd ar y seithfed,weather_query
+2431,pa larymau sydd ar y ffordd,alarm_query
+2514,beth yw'r tywydd wythnos yma,weather_query
+2515,dywed wrthyf y tywydd am yr wythnos hon,weather_query
+2544,sut mae hi tu allan,weather_query
+2558,dweud y tywydd yn dinbych-y-pysgod sir benfro wrtha'i,weather_query
+2649,beth yw rhagolygon y tywydd ar gyfer llandudno,weather_query
+2654,a fydd hi yn bwrw eira wythnos nesaf,weather_query
+2672,faint o larymau sydd gyda fi wedi gosod ar gyfer oriau bore rhwng chwech a naw o'r gloch y bore,alarm_query
+2869,dwedwch fy larymau wrthyf,alarm_query
+2889,sut y mae'r tywydd yma,weather_query
+3028,olly rhagolygon casgliad eira yn corwen,weather_query
+3045,larwm nesaf,alarm_query
+3121,ydi hi'n heulog pa i'r de tymheredd,weather_query
+3139,gostwng dy uchder os gweli di'n dda,audio_volume_down
+3148,faint or gloch mae fy larwm dihuno wedi ei osod ar gyfer,alarm_query
+3149,oes unrhyw larymau gyda fi ar gyfer bore fory,alarm_query
+3285,fydd hi yn glawio yn nefyn yfory,weather_query
+3293,beth yw'r gwahaniaeth amser rhwng dwyreiniol a phasiffig,datetime_convert
+3309,sut mae'r tywydd yn casnewydd,weather_query
+3340,ok google sut mae'r tywydd,weather_query
+3402,beth fydd y tywydd wythnos nesaf,weather_query
+3547,a fydd hi'n braf ar y traeth ddydd gwener,weather_query
+3588,pa ddiwrnod fydd hi'n glawio yr wythnos yma,weather_query
+3589,sut y mae'r tywydd yn yr wythnos yma,weather_query
+3613,mae heddiw yn ddiwrnod heulog,weather_query
+3620,sut y mae'r tywydd ym mangor ar hyn o bryd,weather_query
+3649,pa mor boeth yw hi mewn dinbych,weather_query
+3665,fydd hi'n rhy oer i wisgo ffrog dydd sul,weather_query
+3801,dangos i mi y tywydd am yr wythnos yng nghaerdydd,weather_query
+3811,gostwng uchder y seinydd,audio_volume_down
+3875,sut y mae'r tywydd yn edrych am weddill yr wythnos,weather_query
+3876,a fydd yna dywydd lan a lawr yn fuan,weather_query
+3880,sut dywydd ydi hi rwan,weather_query
+3898,a fydd unrhyw heira wythnos nesaf,weather_query
+3926,faint o eira mae meifod wedi cael heddiw,weather_query
+3970,beth yw'r tywydd ar hyn o bryd,weather_query
+4046,pa fath o dywydd y gallaf ei ddisgwyl heddiw,weather_query
+4129,pa larymau sydd gyda fi wedi gosod nawr,alarm_query
+4131,beth fydd y tymheredd heddiw yn llangefni môn,weather_query
+4228,a fydd hi dros naw deg gradd yfory,weather_query
+4291,oes angen i mi ddod ac ymbarél i'r gwaith heddiw,weather_query
+4292,fedra'i wisgo trowsus cwta i siopa heddiw,weather_query
+4424,bydd hi'n bwrw glaw o gwbl wythnos yma,weather_query
+4481,a fedraf fynd mewn trowsus cwta heddiw,weather_query
+4483,ddyle'n ni wisgo haenau heddiw,weather_query
+4501,ydi hi fod bwrw eira wythnos yma,weather_query
+4532,pa mor fuan y gallwn ddisgwyl glaw,weather_query
+4538,roedd y rhagolygon a roddaist i mi ar gyfer y ddinas anghywir yr ydw i eisiau gwybod y tymheredd ble yr wyf fi rwan,weather_query
+4558,sut mae'r tywydd gerllaw yr wythnos yma,weather_query
+4603,a fydd yr awyr yn gymylog,weather_query
+4623,beth yw rhagolygon y tywydd yr wythnos hon,weather_query
+4681,ydi fy ngêm golff yn mynd i gael ei ganslo oherwydd y glaw,weather_query
+4687,beth yw'r tywydd yn abertawe,weather_query
+4696,sut fydd y tywydd yfori,weather_query
+4697,ydi hi am fod yn braf yfory,weather_query
+4705,beth yw'r rhagolygon yn fy ardal heddiw,weather_query
+4723,rhestrwch fy larwm gwahanol,alarm_query
+4752,a ddylwn wisgo trowsus cwta heddiw,weather_query
+4786,bydd angen i mi fod yn gynnes,weather_query
+4810,troswch rhanbarth amser,datetime_convert
+4823,rhagolygon deg diwrnod,weather_query
+4872,beth yw'r tymheredd ar hyn o bryd,weather_query
+4979,siarada yn dawelach i mi os gweli di'n dda,audio_volume_down
+5035,beth yw tywydd y dref enedigol,weather_query
+5113,beth fydd y tywydd y diwrnod ar ôl,weather_query
+5142,a fyddech cystal â dweud wrthyf beth yw'r rhagolygon tywydd ar gyfer yr wythnos hon,weather_query
+5175,sut le fydd y tywydd yr wythnos yma,weather_query
+5182,bydd hi dal yn wyntog dydd iau,weather_query
+5189,sut y mae yn debygol y bydd y tywydd yn fy ardal heddiw,weather_query
+5249,olly a oes angen i mi wisgo menig y tu allan heddiw,weather_query
+5251,oes angen ymbarél am fy nhrip,weather_query
+5290,sut mae hi tu allan,weather_query
+5322,sut mae'r tywydd yn amlwch môn heddiw,weather_query
+5336,rhowch i fi yr amserau larwm ych chi wedi gosod,alarm_query
+5359,newidwch i rhanbarth amser dwyreiniol,datetime_convert
+5376,dangos tywydd y seithfed ar hugain o fawrth dwy fil a phymtheg,weather_query
+5453,dwi angen siaced ar ôl deg y bore neu beidio,weather_query
+5461,a ddylwn i ddod â menig gyda mi heno,weather_query
+5462,a oes arnaf angen siaced heddiw,weather_query
+5541,rhowch wybod i fi amser y larwm boreol ar gyfer dyddiau gwaith os gwelwch yn dda,alarm_query
+5609,adroddwch osodiadau larwm,alarm_query
+5621,tymheredd ar hyn o bryd,weather_query
+5636,a fyddaf angen eli haul y penwythnos hwn,weather_query
+5638,a ddylwn gael tipyn o halen dadmer o'r siop,weather_query
+5666,y tywydd wedi ei ddiweddaru defnyddio eiliadau bob did weatherit naill ai rhagolygon diweddar o intellicast neu weathercom y ddau yn eithaf gwael ar gyfer fy lleoliad,weather_query
+5667,tapiwch dechrau ac yna dewiswch gosodiadau,alarm_query
+5699,a ddylwn i wisgo siaced i weithio,weather_query
+5743,hinsawdd,weather_query
+5782,a fydd niwl ar ôl machlud haul,weather_query
+5788,ydi hi'n oer tu allan,weather_query
+5816,tywydd yn bro fy mebyd,weather_query
+5862,ife hwn yw'r diwrnod poethaf yn llanerfyl,weather_query
+5867,dwedwch wrtha i am amseriadau larwm,alarm_query
+5937,dw'i angen cot glaw nos,weather_query
+5982,am ba amser ydych chi wedi gosod larwm i fi,alarm_query
+6089,ydw i angen cymryd ymbarel prynhawn yma,weather_query
+6104,hei a ydi hi am fod yn glawio yn amlwch môn heddiw,weather_query
+6105,hei olly sut mae'r tywydd yn bangor gwynedd,weather_query
+6140,olly ddylen ni wisgo fy menyg neu beidio,weather_query
+6144,dywed wrthyf y tywydd am y mis canlynol,weather_query
+6164,dyle'n ni wisgo haenau rhywbryd heddiw,weather_query
+6169,gwiria adroddiad y tywydd am yr wythnos hon,weather_query
+6170,dangos i mi y rhagolwg un wythnos,weather_query
+6734,cliriwch fy niwrnod o gyfarfodydd,calendar_remove
+6760,canslwch fy ngalwad ffôn dyddiol pump yr hwyr,calendar_remove
+6808,cael gwared ar yr holl ddigwyddiadau ar fy nghalendr,calendar_remove
+6831,dileu pob digwyddiad am y pum diwrnod nesaf,calendar_remove
+6873,allwch chi ddileu'r nigwyddiad blaenorol yr ymwelais ag ef,calendar_remove
+6883,dileu'r parti penblwydd yfory am ddau yr hwyr,calendar_remove
+6898,fedri di ddileu fy nigwyddiadau i gyd o fy nghalendr,calendar_remove
+6927,dileu pob ddigwyddiadau a gwybodaeth,calendar_remove
+6929,cael gwared ar yr holl ddigwyddiadau ac amserlenni,calendar_remove
+6952,sycha'r calendr yn lân,calendar_remove
+7035,cliria'r calendr am y mis yma,calendar_remove
+7064,dilëwch fy holl ddigwyddiadau calendr am weddill y dydd,calendar_remove
+7086,dileu gyfarfod heddiw gyda'r nos,calendar_remove
+7131,dileu'r briodas ar y degfed o fy nghalendr,calendar_remove
+7174,canslo,calendar_remove
+7255,beth sydd gen i wedi'i amserlenni am yfory dw'i angen canslo,calendar_remove
+7341,tynna y digwyddiad nesaf o'r calendr,calendar_remove
+7620,dileu fy holl ddigwyddiadau calendr,calendar_remove
+7682,canfod a dileu fy holl digwyddiadau penwythnos gyda evan parker,calendar_remove
+7738,dileu siopa bwyd o fy amserlen dydd sadwrn,calendar_remove
+7747,dileu'r holl ddata o fy nghalendr,calendar_remove
+7766,oes ffordd iglirio fy nghalendr am y mis,calendar_remove
+7830,cliria fy amserlen,calendar_remove
+7920,agor calendr dileu holl ddigwyddiadau,calendar_remove
+7999,dileu y gynhadledd rhieni ac athrawon sydd wedi ei amserlennu ar fawrth y seithfed,calendar_remove
+8101,ebostia fy apwyntiadau i aildrefnu,email_sendemail
+8146,cansla fy nghyfarfod ar y pedwerydd ar ddeg,calendar_remove
+8282,cliriwch fy nghalendr yn llwyr os gwelwch yn dda,calendar_remove
+8287,dilëwch y gyfarfod sydd gennyf gyda dafydd heno,calendar_remove
+8333,tynnu bopeth o'r calendr,calendar_remove
+8372,hei siri gwna'n siwr bod fy nghalendr yn hollol glir yfory,calendar_remove
+8417,canslwch holl apwyntiadau yn fy nghalendr,calendar_remove
+8434,dileu fy nigwyddiad am un y p'nawn i fy nghalendr,calendar_remove
+8463,dileuwch fy nigwyddiad calendr am un o'r gloch y prynhawn heddiw,calendar_remove
+8528,cliria y digwyddiad o'r calendr a diweddara,calendar_remove
+8548,dileu'r ddigwyddiad nesaf ar y calendr,calendar_remove
+8549,canslwch y nigwyddiad nesaf ar y calendr,calendar_remove
+8612,tynnu ginio dydd iau o fy nghalendr,calendar_remove
+8677,dileu gyfarfod,calendar_remove
+8714,dileu o'r calendr y ddigwyddiad nesaf,calendar_remove
+8834,dileu fy holl gyfarfodydd am weddill yr wythnos,calendar_remove
+8863,dileu pob nodyn atgoffa am dydd sul,calendar_remove
+8896,cliriwch fy amserlen ar gyfer heddiw,calendar_remove
+8984,dileuwch penblwydd endaf o'r calendr,calendar_remove
+9008,dileuwch digwyddiad penblwydd o fy nghalendr,calendar_remove
+9040,gwnewch le gwag ar galendr gorffennaf y trydydd,calendar_remove
+9082,dileuwch diwrnod ar ôl digwyddiad,calendar_remove
+9673,fedri di chwarae fy hoff llyfr llafar harry potter,play_audiobook
+9677,alwch chi roi ymlaen llyfr sain ifan morgan jones,play_audiobook
+9688,dechrau pennod saith o aros mae,play_audiobook
+9692,ailddechrau seinlyfr hanes rhufain,play_audiobook
+9709,fedri di seibio'r sain,play_audiobook
+9712,parha i chwarae fy seinlyfr,play_audiobook
+9725,oedi'r llyfr llafar,play_audiobook
+9733,agor y davinci code o ble adawais i fe,play_audiobook
+9734,dechrau chwarae llyfr llafar bryn terfel,play_audiobook
+9736,chwaraewch llyfr sain ychwanegwyd yn ddiweddar,play_audiobook
+9743,chwarae sain,play_audiobook
+9756,parhau i chwarae fy llyfr llafar ble yr arhosais neithiwr,play_audiobook
+9765,ailddechrau y llyfr sain a chwaraewyd ddiwethaf,play_audiobook
+9771,chwarae sain wedi'i seibio yn ddiweddar,play_audiobook
+9775,ailddechrau fy seinlyfr oddechrau'r bennod diwethaf ddechreuais i,play_audiobook
+9778,chwarae ymbelydredd,play_audiobook
+9783,beth am gael toriad o bum munud,play_audiobook
+9787,dechrau darllen llyfr,play_audiobook
+9798,parhau i chwarae bywyd bach gwyn thomas i mi,play_audiobook
+9811,agor seinlyfr fferm a ffair a phentre o chwarae o'r man chwaraewyd ddiwethaf,play_audiobook
+9816,chwilia am y recordiad hwn yn y llyfr llafar i mi,play_audiobook
+9817,ailddechrau chwarae y llyfr sain hwn os gweli'n dda,play_audiobook
+9822,gwrando ar traed mewn cyffion o downpour,play_audiobook
+9831,dechreuwch ddarllen fifty shades of grey o pennod pedwar,play_audiobook
+9834,ailddechrau cân o'r llyfr sain gan bryn fôn,play_audiobook
+9838,chwaraewch llyfr llafar rala rwdins,play_audiobook
+9840,allwch chi barhau llyfr sain y cylch,play_audiobook
+9849,llyfr llafar chwarae hawl i fyw,play_audiobook
+9863,ailddechrau darllen y wers gymraeg,play_audiobook
+9872,chwarae fferm a ffair a phentre,play_audiobook
+9874,dechrau ddarllen y llyfr hwnnw gan geraint vaughan jones,play_audiobook
+9876,parhau i chwarae fy llyfr llafar os gwelwch yn dda,play_audiobook
+9889,parhau i chwarae fy llyfr fitaminau,play_audiobook
+9892,olly ailddechrau chwarae the two towers,play_audiobook
+9907,chwarae o'r pwynt yma yn y llyfr llafar yma,play_audiobook
+9921,dywedwch wrthyf sut i wneud bara garlleg,cooking_recipe
+9926,faint o amser i goginio basta,cooking_recipe
+9934,beth alla i goginio gyda brocoli a chyw iâr,cooking_recipe
+9951,cyfarwyddwch mi i goginio,cooking_recipe
+9965,sut alla i goginio phasta,cooking_recipe
+9968,pa gynhwysyn y gellir ei ddefnyddio i gymryd lle gwin gwyn,cooking_recipe
+9978,a allech chi arddangos y fideos ar gyfer goginio bwyd cymraeg os gwelwch yn dda,cooking_recipe
+9982,olly sut mae gwneud cimwch yn bisque,cooking_recipe
+9993,sut mae cawl wedi'i goginio,cooking_recipe
+9996,beth yw'r bwyd mwyaf rhywiol i'w goginio ar ddyddiad,cooking_recipe
+9999,am faint o amser ddylwn i popty popty i'w wneud yn pitsa greisionllyd,cooking_recipe
+10017,sut ydych chi'n coginio pys llygaid duon,cooking_recipe
+10020,rhowch ryseitiau i mi,cooking_recipe
+10022,defnyddiwch google i ddangos i mi sut i goginio,cooking_recipe
+10037,rhowch syniadau coginio gorau i mi,cooking_recipe
+10039,dangoswch y rysáit i mi ar gyfer cwcis,cooking_recipe
+10041,sut mae gwneud cwcis,cooking_recipe
+10058,faint o gwpanau sydd mewn chwart,cooking_recipe
+10070,sut mae pobi daten,cooking_recipe
+10086,edrychwch am rysáit pitsa,cooking_recipe
+10110,sut mae gwneud blawd cig,cooking_recipe
+10129,ffeindiwch rysait i fi ar gyfer cawl nwdls cyw iâr,cooking_recipe
+10135,chwilio am fwydlenni heb glwten,cooking_recipe
+10138,dangoswch imi sut i coginia rysáit,cooking_recipe
+10143,pa mor hir ydw in oeri pastai blwch iâ,cooking_recipe
+10146,sut ydych chi'n coginio omled pedwar gaws,cooking_recipe
+10152,cael rysáit ar gyfer gwneud ci poeth,cooking_recipe
+10154,rysáit crockpot ar gyfer alfredo cyw iâr,cooking_recipe
+10157,allwch chi tynnu i fyny rysáit ar gyfer sbageti,cooking_recipe
+10162,dewch lan â rysait am peli cig twrci,cooking_recipe
+10169,ryseitiau,cooking_recipe
+10186,pa mor hir ydw i'n rhostio bronnau cyw iâr,cooking_recipe
+10195,rysáit ar gyfer cig cranc,cooking_recipe
+10196,dw'i angen syniadau am swper sy'n fecsicanaidd,cooking_recipe
+10210,dim mwy o sylwadau,cooking_recipe
+10218,beth yw'r amser coginio ar gyfer wyau wedi'u berwi,cooking_recipe
+10237,dewch o hyd i rysáit hawdd ar gyfer llaeth almon,cooking_recipe
+10238,dod o hyd i gaserol cyw iâr rysáit,cooking_recipe
+10242,rysáit pryd bwyd i fyny,cooking_recipe
+10924,dileu gyfarfod ar gyfer fore dydd fercher,calendar_remove
+11583,pa ffilmiau newydd sydd yn y sinemau yr wythnos hon,recommendation_movies
+11615,pa ffilmiau sy'n cael eu dangos yn sinema showcase,recommendation_movies
+11693,pa ffilmiau newydd sydd ar gael heddiw,recommendation_movies
+11721,pa ffilm gomedi rhamantus fedra'i wylio mewn theatrau o gwmpas efrog newydd,recommendation_movies
+11740,sinemâu yn agos i mi,recommendation_movies
+11745,ble mae'r theatr agosaf sy'n chwarae ffilm newydd steffan rhodri,recommendation_movies
+11785,logan,recommendation_movies
+11849,pa ffilmiau sy'n chwarae mewn sinemâu gerllaw,recommendation_movies
+11851,beth sy'n ffilmiau gradd uchel syn chwarae ger fan hyn,recommendation_movies
+11857,ffilmiau gyda sgôr rotten tomatoes da,recommendation_movies
+11899,beth sydd werth gwylio,recommendation_movies
+12125,hei olly dwi eisiau cael trenau i fanceinion dydd mercher,transport_ticket
+12149,olly archebu tocyn i abertawe ar ewrostar am pump o'r gloch dydd gwener yma,transport_ticket
+12165,archeba fy nhocyn trên o sgiwen i abertawe,transport_ticket
+12217,archebwch docyn awyren i mi,transport_ticket
+12307,chwilia am ddau docyn ar drên dydd mawrth i baris,transport_ticket
+12325,bws a phris tocyn,transport_ticket
+12380,ailbryna y tocyn trên diwethaf i abertawe,transport_ticket
+12394,prynwch docyn drên i city leeds i mi heddiw,transport_ticket
+12461,prynu tocyn drên,transport_ticket
+12470,archebu tocyn i adael yn y bore,transport_ticket
+12488,fedri di archebu tocyn trên i abertawe am dydd mawrth nesaf,transport_ticket
+12575,dwi angen mynd i swindon archebu docyn drên,transport_ticket
+12593,olly prynwch docyn trên i mi i gasnewydd,transport_ticket
+12627,archebu docyn drên i abertawe i mi bore fory cyn deg,transport_ticket
+12654,archebwch un tocyn drên i swindon,transport_ticket
+12680,pryna docyn i gymryd trên i abertawe,transport_ticket
+12706,archeba docyn trên ar gyfer yr amser hwn,transport_ticket
+12748,mae angen i mi brynu tocyn drên,transport_ticket
+12764,archebu docyn drên i,transport_ticket
+12834,mynnwch docyn drên i pontypridd heddiw,transport_ticket
+12854,agorwch ap irctc a mynd i archebu tocyn,transport_ticket
+12872,archebu docyn drên i caergybi sir fôn,transport_ticket
+12886,archebwch fy nhocyn drên i abertawe,transport_ticket
+12891,cael taith i mi ar y drên cymudwyr o amlwch i llangefni,transport_ticket
+12899,archeba sedd ar y trên ar yr ugeinfed o fawrth i mi,transport_ticket
+13024,ebostia ffrind,email_sendemail
+15017,galli di ddweud wrtha'i pa ffiliau sy'n chwarae heno,recommendation_movies
+15778,anfon ebost i enfys yn dweud y byddaf yn hwyr ond dywed wrthi i beidio â gohirio swper,email_sendemail
+15795,allwch chi anfon ebost i chelsea os gwelwch yn dda,email_sendemail
+15805,ebostia dafydd ynglŷn â cyfarfod yfory dafydd a fedrwn gael y cyfarfod yn y prynhawn,email_sendemail
+15836,agor fy ebost mwyaf diweddar ac ateb,email_sendemail
+15858,anfon y cynnwys hwn drwy ebost,email_sendemail
+15861,anfon ebost i mam pwnc tywydd corff y neges sut y mae'r tywydd wedi bod acw yr wythnos ddiwethaf,email_sendemail
+15897,anfon blwyddyn newydd dda i john at gmail dot com,email_sendemail
+15903,anfon ateb i fy ffrind am ei gwestiwn,email_sendemail
+15939,ebostia y neges ganlynol i'r cyswllt hwn os gweli'n dda,email_sendemail
+15993,anfon y topigau technolegol diweddaraf sydd ar gael i ashmit,email_sendemail
+16025,fedri di anfon ebost i'm cyfaill ceri gan ddweud fy mod yn brysur yfory,email_sendemail
+16027,hei dechrau ebost i'm cydweithiwr,email_sendemail
+16030,agor e-bost newydd i'r cydweithiwr hwn yn yr e-bost hwn,email_sendemail
+16066,anfon helo i,email_sendemail
+16081,anfon ebost i fy rheolwr,email_sendemail
+16085,ebostia gwyn meirion,email_sendemail
+16104,anfon ebost i'm ffrind dywed cyfarchion pen blwydd,email_sendemail
+16132,hoffwn i'r ebost newydd hwn gael ei ychwanegu at fy nghysylltiadau,email_sendemail
+16135,anfonwch ebost i enalen dwi'n mynd i anfon y ffeiliau y diwrnod nesaf,email_sendemail
+16160,agor ateb,email_sendemail
+16161,ateb yn ôl i'r ebost yma,email_sendemail
+16173,anfonwch ebost i gwenno dwedwch wrthi fod gareth yn ei charu a'n gobeithio y caiff hi benwythnos gwych,email_sendemail
+16176,cyfansodda ateb,email_sendemail
+16206,anfonwch y neges hon i'r grwp teulu sy'n dechrau gydag a,email_sendemail
+16232,olly ymateb i ebost greg gan ddweud bod ei syniad yn wych,email_sendemail
+16241,anfon ebost i'r bos i gyfarfod ar gyfer yr adolygiad perfformiad,email_sendemail
+16279,ebostiwch y neges helo dere lawr am swper heno i brawd,email_sendemail
+16286,anfonwch ebost i'r boi sy'n gwerthu'r cwch yn dweud wrtho bod yr arian gyda fi,email_sendemail
+16305,anfonwch ebost i fi,email_sendemail
+16319,ymateb i pawb,email_sendemail
+16322,dywedwch wrth bob smith,email_sendemail
+16330,ateb gyda diolch,email_sendemail
+16396,anfonwch e-bost at john,email_sendemail
+16407,dechrau ebost,email_sendemail
+16423,anfon ebost i robert faint o'r gloch y mae swper,email_sendemail
+16442,anfonwch ebost at comcast fod eu gwasanaeth yn warthuss,email_sendemail
+16454,anfon e-bost at fy mos yn dweud y byddaf yn hwyr,email_sendemail
+16479,ateb ebost mark,email_sendemail
+16512,anfonwch ebost i mam eisiau mynd i siopa yfory,email_sendemail
+16533,wnewch chi helpu fi i ysgrifennu ebost at chelsea,email_sendemail
+16570,anfonwch ebost i fy nghweithwyr cwmni i gyd,email_sendemail
+16573,neges e-bost i gyfeiriad,email_sendemail
+16574,cyfeiriad newydd,email_sendemail
+16586,ateb,email_sendemail
+16601,dwi eisiau anfon ebost i jack at gmail dot com,email_sendemail
+16611,danfon e-bost i fy merch yn dweud caru ti,email_sendemail
+16612,anfon ebost i mam yn dweud penblwydd hapus,email_sendemail
+16699,agor ebost ddoe oddi wrth fy chwaer clicia ateb a tro gweithrediad lleisiol ymlaen ar gyfer fy ymateb,email_sendemail
+16744,anfon ebost i fy mam os gweli'n dda,email_sendemail
+16768,agor ebost huw,email_sendemail
+16829,anfon ateb i meical,email_sendemail
+16840,ebostia tom,email_sendemail
+16848,yr ydw i angen ebostio susan a metion,email_sendemail
+16881,ateb y pôst,email_sendemail
+16885,anfon ebost i m. s. jones i ofyn os ydyw dean wedi cyflwyno ei waith cartref diweddaraf,email_sendemail
+16903,anfon ymateb i fy ebost diwethaf,email_sendemail
+16929,ateb ebost tomos efo'r ymateb hanner awr wedi chwech,email_sendemail
+16971,yr wyf eisiau ateb ebost jean,email_sendemail
+17080,danfon ebost i fy ngweithwyr cwmni gyda trefniadau cyfarfod heddiw,email_sendemail
+17093,anfon ebost at marissa,email_sendemail
+17140,ymateb i'r ebost dw'i newydd derbyn,email_sendemail

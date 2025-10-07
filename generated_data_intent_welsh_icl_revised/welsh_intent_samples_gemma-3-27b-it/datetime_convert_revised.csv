@@ -1,0 +1,101 @@
+text,label,passed_revision
+dweud wrthyf pa un o’r dyddiau hynna ddewch chi allan gyda mi - Mercher neu Gwener?,datetime_convert,False
+dwi eisiau gwybod pa un yw’r amser yn nairobi pan fo’n dair o’r gloch pm yn rhufain.,datetime_convert,True
+"newidiwch amser Sydney i GMT, sy’n bosibl ar unwaith?",datetime_convert,True
+a allwch chi gyfrifo pam mae'n naw o'r gloch fore ym Melbourne tra bo'n dechrau derbyn golau dydd yn Reykjavik?,datetime_convert,True
+"pawb sy’n dod i’r parti, gofiwch ei fod yn dechrau am saith o’r gloch nos Sul nesaf.",datetime_convert,True
+"trowch 2pm PST i amser Prydain Fawr, diolch.",datetime_convert,True
+"Os oedd hi’n deuddor o dan y gloch yn Santiago, faint o’r gloch fyddwn ni’n siŵr mai dyma yw’r adeg honno yn Berlin?",datetime_convert,True
+"gallaf chi ddarganfod pa ddydd o’r wythnos oedd Ionawr cyntaf, 2024?",datetime_convert,True
+trawsnewidiwch dair o’r gloch p.m. (amser America) i amser Prydain Fawr.,datetime_convert,True
+ga i chi gyfrifo rhwng Mai 1998 a Chawst 2003 mewn diwrnod?,datetime_convert,True
+faint oriau ydyw diffyrdedd amser rhwng caerwrangon ac atlanta?,datetime_convert,True
+dweud wrtha fi pa amser ydyw naw o’r gloch fore yng Nghaernarfon mewn amser Sydney?,datetime_convert,True
+sut alla i gyfrifo’r amser yn seattle os dw i’n dewis mynd o ganada?,datetime_convert,True
+caniatewch imi addasu’r calendr o fis Gorffennaf i Awst.,datetime_convert,True
+dweud wrthyf pa amser ydy mewn Sydney nesaf dydd Mercher ar ôl iddo fod 3pm yma.,datetime_convert,True
+sut alla i droi pythefnaw o’r gloch yn nhalaethog (PDT) i amser lleol Bangor?,datetime_convert,True
+Sut alla i greu trosiad o bum o’r gloch yn Karachi i’r cyflwr presennol o Jamaica?,datetime_convert,True
+faint oriau ydyw rhwng naw o’r gloch fore New Delhi ac un ar ôl meiddino Llundain?,datetime_convert,True
+"gwneuthur trosiad o 14:00 GMT i EST, os gwerthsoch.",datetime_convert,True
+mae’n deuddor ar hugain munud wedi deuaw ac un ar hugain ym Melbourne - faint ydy hynny yn Birmingham?,datetime_convert,True
+"Os yw hi’n naw o’r gloch fore ym Mharis, pa oriau sydd hynny yn Sydney?",datetime_convert,True
+dweud wrthyf pa amser ydyw hi yn Vancouver os yw hi’n deuddyn o dan naw yn Llundain?,datetime_convert,True
+faint o’r gloch fyddai nhw ar unwaith mewn dengmiled pan fo’i bod yn deuddyn o’r gloch yna?,datetime_convert,True
+faint oriau ymlaen neu nôl mae hawaii o gymru?,datetime_convert,True
+os oeddwn i’n cyrraedd chicago am dri o’r gloch y pm hefo fi anghofio sut ydy nhw o gwmpas ein lleoliad?,datetime_convert,True
+"mae hi'n deuddor o danoedd yn Niwcastell, sut ydy hynny yn Llundain?",datetime_convert,True
+"trowch y dyddiad ‘Medi 15eg, 2024 9am GMT’ i EST er enghraifft.",datetime_convert,True
+"Os ydych yn gweld naw o’r gloch trwmwyno yn Sydney, Australia, faint ydy’r amser yna yn Birmingham?",datetime_convert,True
+"pwyntio fi at yr amser pan fo un ar ben y gloch pm yn Niwiorc, ond fel ei fod yn Llundain?",datetime_convert,True
+"dweud wrthyf pa un sy’n cyflwyno’r digwyddiad ganlynol mewn amser Lloegr: Rhagfyr 25ydd, 9am PST.",datetime_convert,True
+faint oriau y gwahaniaeth rhwng Los Angeles a Llundain?,datetime_convert,True
+"newidiwch amser o hawaii i gymru, pamddaich?",datetime_convert,True
+newidiwch un awr cyn eu gwylio i amser canadaidd.,datetime_convert,True
+"newidiwch ‘Rhagfyr 24fed’ i fformat 'Dydd Mawrth, Rhagfyr 24'.",datetime_convert,True
+ga i chi droi naw o'r gloch y fore yn toronto i'r amser sydd genym ni yn bangor?,datetime_convert,True
+gallaf chi droi bum o danau wedi deu ar hugain o’r gloch i fformat 24-orwr?,datetime_convert,True
+dweud wrtha i pa un sy’n digwydd rhwng deirgwaith pum munud ar ôl deuawfed golau dydd ac ugain funud cyn ochrau pen draw?,datetime_convert,True
+gallaf fod yn sicr sut ydw i’n troi wyth o’r gloch pm Santiago i GMT?,datetime_convert,True
+newidiwch amser lleol i America gan ddefnyddio UTC fel sail,datetime_convert,True
+faint o'r gloch ydy yn sydney os yw hi'n naw o'r gloch fore yng nghaerdydd?,datetime_convert,True
+"trowch bum o'r gloch yn nebraska i amser yng nghaerdydd, gobeithio eich bod chi'n gallu helpu.",datetime_convert,True
+faint o’r gloch fyddai hi ym Mharis pe bai hi’n un ar ddeg o’r gloch fore yn Sydney?,datetime_convert,True
+gallaf fod yn sicr pa amser yw hi yn singapôr pan fo hi'n saith o’r gloch fore yng nghymru?,datetime_convert,True
+faint o’r gloch fyddai hi yn hawaii os oedd hi’n deunaw o’r gloch y nos yna?,datetime_convert,True
+faint o’r gloch fydd hi mewn saith awr pan fo’n sefydlog ar gyfer cyfarfod yng ngorsaf ganolog newaidd?,datetime_convert,True
+caniatewch imi ad-drosi seith o’r gloch fore GMT i EST.,datetime_convert,True
+"amnewidiwch amser lleol i Los Angeles i amser Lloegr, er enghraifft.",datetime_convert,True
+faint oriau ydych chi’n gweld rhwng 10am GMT ac 3pm EST?,datetime_convert,True
+trowch bum o’r gloch ymlaenforllethu America/New York i Ewrop/Llundain.,datetime_convert,True
+gallaf chi gyfrifo pam fod pedair ar hugain munut wedi deuddyn yn Berlin yn wahanol i hen ffrainc?,datetime_convert,True
+"pwynt pam nad wyt ti'n rhoi'r cyfarwyddyd ""Troi Amser"" gan fy nghyfrydu'r amseroedd yn eu lleoliadau gwych?",datetime_convert,True
+caniatewch imi newid o amser pacific i amser est europa ceanol,datetime_convert,True
+gallaf chi droi 3pm ym Manhattan i amser Llydaw?,datetime_convert,True
+dweud wrthyf pa un sy’n gywir: ydyw 3pm yng Nghaerdydd yr un ag 8am yn Los Angeles?,datetime_convert,True
+"dweud wrthyf faint o’r gloch fydd gan ddau diwrnod wednesday nesaf yn New York, erbyn iddo fod yn un o’r gloch y prynhawn yma.",datetime_convert,True
+gallaf chi addasu amser lleol i Santiago?,datetime_convert,True
+dweud wrthyf pa amser ydy ef yn sydney os mai naw o’r gloch y nos ydyw yma?,datetime_convert,True
+pwyntio fi at y dyddiad wrth eich bod chi’n ymgeisio am swydd gyda’i chau.,datetime_convert,False
+faint ai dynnu o naw o’r gloch trwmwrth yn Sydney?,datetime_convert,True
+sut alla i adlewyrchu amser New York (EST) fel ei bod yn cyfateb â phrynhawn Cymru heddiw?,datetime_convert,True
+mae hi’n dair o’r gloch gyda’r naill llaw yn Berlin; sut maen nhw’n gweld hynny mewn Bangkok?,datetime_convert,True
+dweud wrthyf pa un sy’n cywir - wyth o’r gloch fore neu naw o’r gloch fore mewn canada?,datetime_convert,True
+gallwch chi addasu hen amseroedd o Berlin i Birmingham?,datetime_convert,True
+faint oriau yn ôl ydych chi wrth gwrs os ydych chi’n teithio o ranbarth amser pacific i ranbarth amser canolog?,datetime_convert,True
+sut alla i ddarganfod pa oraen ydy ar hyn o adeg yng Nghanada os dw i’n bodoli yn Llundain?,datetime_convert,True
+sut alla i adnewyddu amser lleol i UTC+12?,datetime_convert,True
+"Os ydych chi eisio archebu bwtwni, fe ellir eu derbyn nhw tua naw o'r gloch drannau fory.",datetime_convert,True
+faint or gloch fydd hi ym Mharis pan fo hi’n naw o’r gloch pm yma?,datetime_convert,True
+sut alla i ad-drefnu cyfarfod Ieuenctyd i bob dydd Mawrth ym mis Hydref?,datetime_convert,True
+"newidiwch amser Lloegr i Hawai‘i, pam nad wyt ti’n ei wneyd?",datetime_convert,True
+ble mae New Delhi bellach mewn sefydlogi amser?,datetime_convert,True
+faint or gloch ydy ef yn sydney os yw’n un ar hugain munud wedi deuawd yn cardiff?,datetime_convert,True
+pe baich amser ydym ni bob tro nad oes modd mynd i fyny i’r gorllewin o loer?,datetime_convert,True
+faint oriau ar ôl naw o’r gloch ydyw unfed dim o dan chwe o’r gloch?,datetime_convert,True
+"newidiwch amser o ganada i japan, pam nad ydych chi’n gwneud hynny?",datetime_convert,True
+"newidiwch amser Llos Angeles i GMT, os gwerth fawr iawn.",datetime_convert,True
+gallaf ddweud sut y byddai naw o’r gloch drannau gyda nhw mewn gwirionedd yn Los Angeles?,datetime_convert,True
+faint o’r gloch fyddai hi yn rhufain pe bai hi’n un o’r gloch pm yma?,datetime_convert,True
+"gaf fi droi 14:30 o GMT i EST, os gallaf chi helpu?",datetime_convert,True
+gallaf chi gyfrifo pam mae’n llawer o’r gloch yn Tokyo erbyn iddo fod yn dri o’r gloch y nos yma?,datetime_convert,True
+a allwch chi ddweud pam mae’r amser yn wahanol rhwng los angeles a niuwarc?,datetime_convert,True
+"dweud wrthyf pa oriau gwirioneddol sydd nhw yn Hong Kong, os yw’n deunaw o’r gloch trwm yna?",datetime_convert,True
+faint oriau ydynt rhwng naw o’r gloch fore Mercher nes deuawd o’r gloch hwyr Friant?,datetime_convert,True
+sut alla i adlewyrchu amser lleol fel na allaf ddod o hyd i’w leoliad?,datetime_convert,True
+dweud wrthyf pa amser ydyw hi Seoul os yw hi’n deugain munut ar ôl deuawc yn Berlin.,datetime_convert,True
+"mae’n deudeg munut ar hugain atochgyffes yma, pa amser ydyw yn Sydney?",datetime_convert,True
+gallaf chi ad-wneuthuriau 14:00 UTC+1 i amser lleol Caerffili?,datetime_convert,True
+"gallaf chi newidio amser Llyn Eira i amser Llundain, os gwelwch yn dda?",datetime_convert,True
+pe baich amser arall ddylwn i galonhau er mwyn cysylltu â rhywun yn Sydney os mae hi’n 9am yma?,datetime_convert,True
+faint oriau yn ôl ydy Los Angeles wrth gwrs ar gyfer Llundain?,datetime_convert,True
+dweud wrthyf pa oriau ydy nhw yn Los Angeles ar ôl iddo fod 8am yma?,datetime_convert,True
+mae’n deuddor o dan law felly dwi eisio gael gwybodaeth ar sut y gallwn adrodd amser Bangkok yn nghanol Cymru?,datetime_convert,True
+dweud fi pa un sy’n digwydd rhwng naw o’r gloch y bore ac ugain munut ar hugain o’r gloch ym mis Gorffennaf dydd Iau nesaf.,datetime_convert,True
+"addasu amser o Pacific Time (PT) i Orlaith Amser Prydain (BST), ceir modd?",datetime_convert,True
+sut alla i addasu cloc i fyny gyda phum awr o’i leoliad cyfredol (Llundain) i ganfod amser Tokyo?,datetime_convert,True
+"newidiwch amser Llos Angeles i amser Cymru, os gallwch chi.",datetime_convert,True
+mae’n unfed dimynau o dan y craig yn sydni - sut maen nhw yno ym Mae Caerdydd?,datetime_convert,False
+"pwyswch amser Toronto i amser Cymru, plethynach?",datetime_convert,True
+canna i chi gyfrifo’r amser yn Hong Cong os yw hi’n dair o’r gloch trwmreidiol yma?,datetime_convert,True
+sut alla i droi deudeg munud ar hugain gan bum (5:20PM) mewn amser estynedig hawaii?,datetime_convert,True

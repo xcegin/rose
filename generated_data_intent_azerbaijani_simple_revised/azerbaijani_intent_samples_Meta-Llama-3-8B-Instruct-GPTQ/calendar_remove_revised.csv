@@ -1,0 +1,112 @@
+text,label,passed_revision
+Bu hadisə “Event Name” adı altında qeydiyyatdan çıxır və bizim kalendardan silinməli idi. Lütfən bu hadisəni silinməyi istirsiziz.,calendar_remove,True
+"Xoşbəlıq qalalım, az sonra biz sizin hadisənizi silirik. Sizin rahatlığınızı təmin edirik.",calendar_remove,False
+"""Hansılarından da nifrətkarlıq görürük ki, onlar bizə olan hadisəni deyilir, amma biz ona eyniadəməkdir. Biz heç kimə də deməkdir: Onun silinməsi lazım olduğu halde, biz onları izah edirik.""",calendar_remove,False
+"Bizim şirkətdəki bütün işçilərimizin iştirak etdiyi “Event Name” adlı tədbir haqqında diqqəti cavab verirlər. Lakin biz ona iştirak etməyəcəyiq və onu silməyə çalışırıq. Xahiş edirik, o saatı qeyd etmirik.",calendar_remove,True
+Hadisənıñ mövzusunu bəzi hallarda dəqirləşmirəm. Kalendardashda yerli olan “Z” adı ilə hadisəni silməyə müraciətim var.,calendar_remove,True
+Bu hadisəni kalendardan silməyinizi istirədəkim. Bu mühüm bir işə aid idi.,calendar_remove,True
+"""Məzmun"" adlandırılan ilahəni sizin kalendardan silinmək istediyimizdir. Bizimcə bununla bağlı bəzi problemləri yoxdur.",calendar_remove,True
+"Olağanüstü hallarda “JKL” adı ilahiinine dair, bizim kalendardashın xanasiz olunmuşdur. O, bizim işimiz olmadıqlığına görədir.",calendar_remove,False
+Bu hadisəni vaxtşöhrətdən silməyə xahişi edirəm.,calendar_remove,True
+Müraciətimizə cavab verməlisiniz. Bizim etirajını dinclərimizin saye olmasın.,calendar_remove,False
+"Zəruriliyimiz: BİZİNG Kalendardada Bulunan ""X"" Adlı Tədbirinin Silinməsinə dair Müracaat edirik. LÜTFEN HAZIRLANMALI ÜSTENDə SILMəK.",calendar_remove,True
+"Silməkdən sonra yeni hadisəyin başlanğıcı olmalıdır
+Bizim hal-hazınki hadisəsindən çox vacibdir. Yeni hadisəyinin başlanğıcının başlanması lazımdır.",calendar_remove,False
+"Bizim kalendardakı ""[event name]"" adı ilə keçiriləcək hadisəyə dair iştirak etmirdixiz və bu hadisənin lütfən silinməsi istirahizin.",calendar_remove,True
+"Bizə aid hüquqi mühit var
+Bu mesajı gondarma alıb kimi zöhrətdirmirdi. Lakin bizim hüquqi statusumuzun bir hissəsi bu hadisədir. Bu hadisəni silmək üçündür.",calendar_remove,True
+"Kalendardakı ""Event Name"" adı ilə tanışlanan hadisəni lütfən silinməyi istirsiziz.",calendar_remove,True
+"Kalendardakı ""Y"" adını daşıyan hadisimizi vaxtında burdan çıxırırıq. Lütfen, onu tam olara xanasiz edin.",calendar_remove,True
+Azərbaycan Respublikasının İctimai Televiziyası (İCT) – televiziya kanalları paketi. Bizim şirkətin bu telekanalında keçiriləcək “Event Name” adlı tədbiri qeydiyyata alındı. Amma biz istifadəçi olmayır və həmin tədbirin lütfən silinməsini xahiş edirik.,calendar_remove,True
+Bu hadiseyin calandrdan silinməsinə görə biz heç bir şey itmir. Sizə lazım olan cavabları verəcəyik.,calendar_remove,True
+Mənim kalendarda mövcud olan “Event Name” adına sahibliyimi bitirmək üçün sizə lütfən “Event Name” adını daşıyan hadisəni silinməyi izah etmirim.,calendar_remove,True
+Bizimə əlavəliklərindəki hadisəni ləğv etmirik. Sizcə belə bir hadisəyə dair başqa addım atmırsınız.,calendar_remove,True
+"""Biz müstəvi binalarda mövcud olmayan hadisəni internet kalendərimizdə saxmağa çalışmayırıq. O, bizimə yeni problem yaradır və biz onu başa çakmayan problemdir.""",calendar_remove,False
+"Hadirliyimiz üçün səbirsizlik kifayii deyil. Hadisəni dəyişdirək, bizi yenidən birləşdirin.",calendar_remove,False
+"""[Event name]"" adlandırılan hadisənin silinməsi üçün bizim müraciətimizi verirlər. Belə olduqca düzgün olacaqdır.",calendar_remove,True
+"Bu mesajda “Event Name” adlı bir tədbir haqqında bizə dəyişkiliklərin bəzi səhvlərindən sonra tam sonsuzluq qeyd etmirik. Xahiş edirik, onu silməkdən öncə bizə başqa bir variant tapmağa çalışırıq.",calendar_remove,True
+"Lütfen, kalendardakı “ABC” adı altında olan hadisinizi xanasiz edin. Bizim ehtiyyalları buna görəcəkdir.",calendar_remove,True
+"Təvafii bir xahiyyətim var: “A” adlandırılan tədbiri kalendarın söykətdən çıxarmaq. Lütfen bu prosedura aparilsin.
+Bu tədbirlə bağlı olunan bütün işlərini də bu zamanda davam etdirilməlidir.
+Lütfen mündəricəninizi verin və biz bundan sonra islahatlar aparmaq.",calendar_remove,True
+"Bizimcə calendarda mövcud olmayan ""A"" adı ilə bağlı tədbir edirsəm. Bundandan sonrakı günün bizə gəlməsindən əvvəl müstəvidir.
+Birinci günü bizimcə düzgün işlərimiz axşam olur, onu da silmək lazım.",calendar_remove,True
+"""M"" adı ilə hadisəni kalendardan silməyə müraciətim var. Hadisənin mövzusunda yeni informasiya alındığından, onun davamını təsdiqləməkdə deyil. Silinmiş olsun.",calendar_remove,True
+Hadisənin sonda verilən məlumatları yanlışdır. Silməyə xahiși edirəm.,calendar_remove,True
+"Biz sizə təşəkkürlər edirik ki, ""Məzmun"" adlı ilahəni sizin kalendardan silin. Bizimcə bu ilahəniz bizi az yazmaqdadır.",calendar_remove,True
+"Bizi ""Məzmun"" adı ilahəsində çoxlu səhvlərin var olduqlarını hiss edirik. Onun silinməsi lazım olduğundan, sizə onu silməyi möhkəmlik edirik.",calendar_remove,True
+Bizim kalendarda olan “Z” adı ilahiin bir dəyişikliyin edirik. Onun yeni variantını istifadəni davam etdirirlər.,calendar_remove,False
+"""Müvafiq olan şəxslərlə görüşülən hadisəni olanda, biz həmişə ondan uzaqlaşdırırıq. Lakin indiki zamanda belə bir hadisəmizi lüzumsuz sayılır. İstədikimiz – onun silinməsidir.""",calendar_remove,True
+"Cari events calendarımdakı ""A"" adlı tədbiri silmək istəyim. Bu tədbir bəhs olunmayan, amma iştirakaçilərin sayını artıracaqdır. Lütfen silinsin.
+Mənimcə sora qalan işləri davam edirməkdir.",calendar_remove,True
+Bizim kalendarda olan “X” adlı tədbirini silmək istəyirik. Bu tədbirdən daxil olmayan şəxslərin iştirak etdiyi ehtimal edirik və bizdə bu tədbirin mövhum olması lazımdır.,calendar_remove,True
+"Bir təsdiqli müraciət edirəm. ""Kalendarda olan [event name] adı ilə keçiriləcək hadisəni lütfən silin.""",calendar_remove,True
+"Bizim kalendarda olan hadisəni silmək istədiyiniz? Lütfən, sizə nəticə gəlməsin, amma biz həmişə eyni zamanda çalışırıq.",calendar_remove,True
+"Əvvəlki versiyaımızda “X” adı ilahi mərzumuzunda yer alacaqdan sonra, biz bu ilahi silməyi xahiş edirik.",calendar_remove,True
+Vaxtşöhrətdən hadisəsilinəcəsi bizə dəyiymir. Təsdiqləriniz var yoxdur. Silməyə xahiși edirəm.,calendar_remove,True
+"Hadisəniz silinmir, çünki biz sizinə bildirilməyib. Siz bizimə yeni bir İstifadəçi ID-sini verin.",calendar_remove,False
+"Kalendərdəki ""A"" adı ilə bağlı tədbirimi silmək çaralıdır. Məncə bundandır ki, buna dair vacib işlərimiz varsa, lakin heyrətli sistemimiz bunu keçmir.
+Bizimcə həmin sistemimize zəfərlənməkdəyik, onsuz heyrəti almayacayiq.",calendar_remove,True
+Bu ilahi məzmunumuzda olmadığını qeyd etdik. Lakin biz hansısa səbəblərə görə onu silməliyixilir.,calendar_remove,False
+"""Eksperimentalların aparatında olan hadisəni lüzumsuz sayılan hadisə olaraq qəbul edirik. Biz bu hadisəni internet kalendərimizdən də sürgün etməkdəiyr.""",calendar_remove,True
+"Kalendarda qeydə alınmış ""Y"" adı ilə hadisəni silmək istərirəm. Biz həmin hadisənin qurucularıyız və o, bizim üçümüz üçün çox vacibdir. Lakin bu hadisənın mövzusunu tapa bilmirik və onu tamamilə silməyi xahiş ediriz.",calendar_remove,True
+Kalendardaki “X” adını əvvəlki statusuna geri qaytarmağa çalışırıq. Belə bir xalın yaranmasına yol vermirik və biz buna razıyıyıq.,calendar_remove,True
+Müvafiq zamanda tapılmayan bir hadisinə dair sizin ifadalarınız var. Biz onun calandrdan silməyi tələb edir.,calendar_remove,True
+“X” adı ilahi sizin təklifi olmayan vaxtdan etdiyiniz mövqe dairiziniz. Biz onsuz ona aid olan hüquqlarımızı itirdiyimizi göstərir.,calendar_remove,True
+Hadisənin olmayacaq olduğunu təsdiqləyiniz. Bizim üçün bu hadisə çox vacib idi.,calendar_remove,True
+"Bizim qrupumuz “X” adı ilahəsinə aid bütün həyatla işləri tamamilə bitirdi. Yalnız o’nun etirazı tapşırığı var idi. O’nun tapşırığını yerinə yetirtdik, amma o’nun tapşırığının sonunda iştirak edəcənimizi silməli oldu.",calendar_remove,True
+"BİZİň KALENDARINDAKI ""X"" Adlı Tədbirin Silinməsi İstifadəsini Ehtiyacım Var. LÜTFEN BU TƏDBİRİN SİLİNMESİNIZ.",calendar_remove,True
+Yeni başlayan yeni günümüzündə “X” adı ilahəsinin silinməsi haqqında müzakirlərimiz başlayacaq. Bizim için onun gedişi özünü görməli idi.,calendar_remove,True
+"Sizin hadisənizi silmək mümkündür. Lakin, siz bizə bildirimiş olduğunuz bütün şəxslərə bildirməlisiniz.",calendar_remove,True
+"HİSSEMLİKİ MÜRACAAT: BİZİNG Kalendardashında ""X"" Adlı Tədbirinin Silinməsinə dair Müracaat edirik. LÜTFEN HAZIRLANMALI ÜSTENDə SILMəK.",calendar_remove,True
+"Evetlərə xüsusi keçiriləcək tədbirlərin siyahını silməyinizi istirdad edirik. Bizim kalendarda mövcud olan ""Event Name"" adlı hadisənin lütfən silinməsini istirsizimizdir.",calendar_remove,True
+"Lütfən bizə bildirin ki, hadisəsiz qalır. Biz hadisəsi tamamilə keçirmişdik.",calendar_remove,True
+"Qeyd edilən hadisin adı və tarixini daxil edin
+Hansı gün və saatda baş tutacaqdır? Hadisin adını və tarixinizi qeyd edin.",calendar_remove,False
+Kalendarda olan hadisəni dəyişdirilməsini xahiş edirəm. Lütfən yeni tarix və saat verin.,calendar_remove,False
+"Mənim kalendardakı ""X"" adlı hadisəni silməyə müraciət edirəm. Bu hadisənın mövzusu yoxdur və bizim üçün heç bir qiyməti olmayacaq.",calendar_remove,True
+Kalendardakı “X” adı ilahəsinin silinməsi haqqında razılaşmağa çalışırıq. Lakin sizin bundan sonra bu günün çox az hissəsini keçirməyinizi düşünürük.,calendar_remove,True
+"BU MÜRACAATI ÇUNQURU EDİYİMÇün BİZİNG Kalendarda ""X"" Adlı Tədbirinin YANALŞMALIQ DURUMDA OLDUGUNUN FİŞEDIR. LÜTFEN ŞEKLINDE SILMəK.",calendar_remove,True
+"Vətənəlinizin tarixindəki “X” adı ilahəsinin silinməsi üçün müraciətimizdir. Bu ilahiyanın vaxtında bizə zəruri olmayan işlərin olmasa da, xarici istilacıların dəstəyi ilə baş verən birbaşa təsiri var idi.",calendar_remove,True
+Bizim kalendarda müvafiq olmayan hadiselərin olması bizim xeyrətini pozur. Sizin bu hadisenin silinməsi haqqında istirahişinizi qəbul edirik.,calendar_remove,True
+"Kalendada olan ""[event name]"" adı ilə keçiriləcək hadisənin silinməsi üçün bizim müraciətimizi verirlər. Lütfən sizin yerinizdə yoxdur.",calendar_remove,True
+Bu hadisə üçün müqavilə imzalanmışdır. Amma biz bu hadisəni vaxtşöhrətdən silmək istəyirlər.,calendar_remove,True
+"Çünki, bizimcə_calendarımızda ""A"" adı ilə bağlı tədbir var, onun silinməsinə icazə verməyi tapşırıram.
+Təkrar ediləcək işlərimizdən biri budur.",calendar_remove,True
+"""İnternet kalendərimizdəki ""Müştərilərin işlədiyi tədbir"" adı ilə keçirilən hadisəni silmək istəyirlər. Bu hadisənin etimadı yoxdur və biz üçün heç bir mühümətliyyəti tapırmır. İsteqşäm kifayətdəcədir.""",calendar_remove,True
+“X” adımlnda olacaq hadisəni sildirməklə bağlıdır. Bizim nəzəriyyəsində bu hadisənin qaydasızlığı vardır və biz onu çox tez-tez silirik.,calendar_remove,True
+"""Sizin kalendardashında olan Məzmun adlı ilahəsililməli"" hesab edirik. Bizimcə bu ilahəniz bizimi tamamilə boşaldır.",calendar_remove,True
+"Bizim kalendadakı ""[event name]"" adı ilə keçiriləcək hadisəyə dair bizim mühüm iştiraki olmayacaqdır. Bu hadisənin lütfən silinməsi lazımdır.",calendar_remove,True
+"Kalendardakı ""Məzmun"" adını silinməsi istirdadımızdır. Bizim bu ilahəni işlətməkdən imtiyazsız qalmır və onun silinməsinə razıyız.",calendar_remove,True
+"LÜTFEN Bizim Kalenda ""X"" Adlı Tədbirinin Silinməsini Tayin Etmeniz. Bu Tədbirimizin Vaxtinda Qalmaq Olmayır.",calendar_remove,True
+"Bizim kalendarda olan “X” adlı tədbiri silmək üçün sizin qabiliyyətiniz varsa, lütfen bizimlə işə düşünüz.",calendar_remove,True
+Bir hadisəni veb kalendardan silmək üçün istirahizinizdir.,calendar_remove,True
+"Bu hadisəni keçirməyən bir qrup insanlar var idiqlərimiz. Bizim halda buna baxmayaraq, ""[event name]"" adını daşıyan hadisəni lütfən silin.",calendar_remove,True
+"Təhsildər prosedurasına görə, biz “Event Name” adlı bir tədbirdə iştirak etmirik. Lakin biz onsuz da mövqe bildirməyiriksə, sizin onu dəyişkiliyinizdir. Böyük hörmətlə xahiş edirik, onun adını qeyd etmirik.",calendar_remove,True
+"Dözüləcək hadisəyin birbaşqa sübutları mövcud deyil
+Döküləcək hadisəyin digər sübutlarına sahib ola bilmirsək. Amma bizə aid olan sübutumuzu verirlərsiniz.",calendar_remove,False
+Bizim kalendardaki “Event Name” adını daşıyan hadisəsi lütfən dəqiyməzsilinməsi bizə olacaq.,calendar_remove,True
+"Bəli, bizə bir hadisənin silinməsi üçün istiqamət olaraq, lütfən aşağıdakı məlumatlar verin: hadisənin adı, tarix və saat. Biz bu informasiya əsaslanarak hadisəni xüsusiyyətləri daxil olmaqla, sizin imza ilə mövqe keçirməyimizin mümkün ola biləcəyi.",calendar_remove,True
+"Hadiyye sifariş etdiyiniz halda, biz onu calandrdan tam olaraq silib yetirləcəyik.",calendar_remove,True
+"MÜRACAATIM: BİZİNG Kalendarında Bulunan ""X"" Adlı Tədbiri Silmək İcbar Edir. Zəruri Olan Nümunələri Veriləcəyindən Sonra Silmək İstifadəni Ehtiyacam.",calendar_remove,True
+"Tarixinamızı yenidən qurub, “X” adı ilahəsini şəxsi kalendarda silinmək niyyətiniz varsa, lütfən bizimlə danışın.",calendar_remove,True
+Bizim şirkimiz tərəfindən hüquqi bir hadisədir. Lakin biz heçvanda belə bir hadisəni keçirmədik. Vaxtşöhrətdən silməyə xahişi edirəm.,calendar_remove,True
+"Hadisənın mövzusu heç kimə belə göstərilmirlərin. Onun davamı ötən ay wasn’t idarə etdiyi kimi, indi də heyrətamizinlərdən ayrılır. Silinmiş olsun.",calendar_remove,True
+"""Lazımırdığımız hadisəni biz özümüz silirik. Beləliklə, biz onsuz daha az yazılmış oluruk.""",calendar_remove,True
+Kalendardakı “GHA” adı ilahiinin məzmununu düzgün olara xanasiz edin. Sizin növbəsi pozisiyasına uyğun deyil.,calendar_remove,False
+"Hadisənin sondaqrafik informasiyasını verin
+Hadisənin müvafiq olaraq sonluqlarına dair məlumatlara sahib olun. Bu informationu bizə verirlərsiniz ki, hadisəni tamamilə şəffəf edə bilərik.",calendar_remove,False
+Sizin şəxsi havayənizi aşağıdakılardır: [list of personal data]. Bu hadiseyin calandrdan silinməsini işlənilməlidir.,calendar_remove,True
+"Bu təqdimat zamanını silmək üçün müraciətim var. Zamanın adı ""Name of Event""-dir və bizim şirkətə aid idi.",calendar_remove,True
+"Xüsusi iləriqimi olan “Event Name” adlı tədbirimiz vardır. Onda bizim şirkətimizə aid olmayan insanlar iştirak etmiri. Biz onsuz da mövqe bildirməyiriksə, sizin onu dəyişkiliyinizdir. Böyük hörmətlə xahiş edirik, Onun adını qeyd etmirik.",calendar_remove,False
+Bizim cürütüləriniz “X” adı ilahi mərhəməti yoxdur. Mərkziniz silməsinə razıyız.,calendar_remove,False
+"Bizim şirkətdə ""W"" adı ilə hadisəsi keçirdiyimiz. Amma onu da tamamladıqdan sonra, heyrətamizlik səbəbi ilə hadisəni kalendardanda silməyə müraciətim var.",calendar_remove,True
+"Əgərlərimizdə yoxdur. Hadisəniz sonda silindiyi halda, biz sizinə yenidən hadisə açarız.",calendar_remove,False
+"Sizin kalendarda olan ""Məzmun"" adı ilahəsini silməyə müraciət edirik. Bu ilahənin bizim üçün hansı bir faydasızlıq yaratdığını düşünürük.",calendar_remove,True
+Bu hadisəyə müraciətimizin tam sonunu almaq üçündür. Zəruri halların araşdırılması bitmişdir və biz bundan sonra belə bir hadisə ilə daha yeni qurşolumuz.,calendar_remove,False
+“X” adı ilahəsinin silinməsi haqqında razılaşdıq. Amma bunun ardınca yeni mövzular yaradımazdan?,calendar_remove,True
+Sizin kalendardan “X” adını götürüb bizim kalendara gətiribiz. Lakin biz heç vaxta da onunla başa çıxmırıq və bunu yenidən silirik.,calendar_remove,True
+"Mərcimin olmasa vaxtında keçirilən ""X"" adı ilahinin silinməsini istirək edirik.",calendar_remove,True
+Hadisəmizin naməlumluğu səbəbindən bizim kalendardakı “Event Name” adı ilə tanışlanan hadisəsin lütfən silinməsi bizə olur.,calendar_remove,True
+Bizim şirkətimiz yeni bir proqrada çalışır. “X” adı ilahi bundan sonra bizim işimiz üçün çox azalan hal alır. Silməsi bizə daha rahat olur.,calendar_remove,True
+"Bu təklifi icaradan silmək üçün bizim kalendarda olan ""X"" adı ilahinin qeydini lütfen xanasız etmirsiniz.",calendar_remove,True

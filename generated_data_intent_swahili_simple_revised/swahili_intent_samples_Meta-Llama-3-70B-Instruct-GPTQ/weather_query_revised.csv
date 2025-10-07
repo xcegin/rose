@@ -1,0 +1,101 @@
+text,label,passed_revision
+Unaenda kuongea na mwenye habari za hali ya hewa?,weather_query,True
+Vitu vya hali ya hewa ni vipi kule kwako?,weather_query,True
+Jioni itakuwaje tena?,weather_query,True
+Hali ya hewa itakuaaje jioni?,weather_query,True
+"Sijui kabisa jinsi ilivyoleo, je una habari?",weather_query,True
+Leo itakuwa na jua au mvua?,weather_query,True
+Jioni utakua na mvua au jua?,weather_query,True
+"Jioni, itakawa baridi au joto?",weather_query,True
+Mvua zinakuja lini?,weather_query,True
+Jioni itakua na mvua?,weather_query,True
+Jioni itakawa na jua au ukungu?,weather_query,True
+"Siku zote hizo ni moto sana, je!",weather_query,False
+"Je, una habari njema ya hali ya Hewa kwa sasa?",weather_query,True
+Una habari za hali ya hewa kwa wiki ijayo?,weather_query,True
+Hali ya hawamoja yako leo ni ipi?,weather_query,True
+Siku zijazo habari za hewa zitakuwaje?,weather_query,True
+Una habari za mvua kesho?,weather_query,True
+Jioni itakufika na ukungu wa jua?,weather_query,True
+"Ni klabu gani leo, mvua au jua?",weather_query,True
+Ninataka kujua ni klabu gani kesho.,weather_query,False
+Jioni hali ya hewa itakawa vipi?,weather_query,True
+Mwanga wa jua unaonekana leo?,weather_query,True
+Siku zijazo zitakua za jua au za mvua?,weather_query,True
+Una habari za hali ya anga kesho?,weather_query,True
+Unaona habari za mawingu leo?,weather_query,True
+"Je, itakuwa mvua leo?",weather_query,True
+Itakuwaje tena kesho?,weather_query,True
+Unaongea habari za mawingu kule kwako?,weather_query,True
+Ninahitaji kujuwa hali ya hewa leo.,weather_query,True
+"Je, jua linavuja lini leo?",weather_query,True
+Una habari za mvua kuja kwetu?,weather_query,True
+Siku zijazo zitakuwa na jua au mvua?,weather_query,True
+Siku zijazo halihalisi utapata matukio gani?,weather_query,True
+Tafadhali nisomee habari za hali ya hewa.,weather_query,True
+Siku moja ijayo itakua na mvua?,weather_query,True
+Ninataka kujua kama itakuwa na jua leo.,weather_query,True
+Ninahitaji kujuwa idadi ya jua leo.,weather_query,True
+Ninahitaji kujua habari za hali ya hewa ili niandae safari yangu.,weather_query,True
+Ni vipi hali ya hewa kwa sasa?,weather_query,True
+Sasa tunaonyesha mvua katika eneo lenu?,weather_query,True
+Una habari ya hali ya hewa?,weather_query,True
+Jioni hali ya hewa itakuwaje?,weather_query,True
+"Najisikia baridi kidogo leo, je ni kawaida?",weather_query,True
+"Je, itakuwa vipi muda wa mvua kwetu?",weather_query,True
+Jioni lililopita ilikuwaje?,weather_query,True
+Jioni utakua na mvua?,weather_query,True
+Jioni kutakuwa na baridi au joto?,weather_query,True
+Una habari za hali ya hewa kesho?,weather_query,True
+Ninahitaji kujua hali ya hewa kesho.,weather_query,True
+Jioni utaisha vipi leo?,weather_query,True
+Saa zote hali ya hewa imekuwa vipi?,weather_query,True
+Saa ngi ya mazingira ni ipi leo?,weather_query,True
+Ni vipi hali ya hewa leo?,weather_query,True
+Jioni itakuwa na mvua?,weather_query,True
+"Siku zote hizo ni kavu, je, itakucha mrefu?",weather_query,True
+Mvua inanyesha kwa muda gani?,weather_query,True
+Saa ngi zikojea leo?,weather_query,True
+Una habari za mawingu kesho?,weather_query,True
+Mvua zinanyesha kesho?,weather_query,True
+Mambo ya hali ya hewa yakojeleo?,weather_query,True
+Hali ya hewa ipo je?,weather_query,True
+"Je, itakawa vipi leo kwenye mji wa Dar es Salaam?",weather_query,True
+Itakufanya nini kama itakawa baridi sana?,weather_query,True
+Jioni itakuwaje tena leo?,weather_query,True
+Ninataka kujuwa hali ya anga kwa wiki ijayo.,weather_query,True
+Mvua zinaonyesha kuwa zipitazo sasa hivi?,weather_query,True
+Una habari gani za mvua leo?,weather_query,True
+Siku zijazo zitakufa vipi?,weather_query,True
+Mvua inazuia leo?,weather_query,True
+"Siku zote mwaka huu imekuwa na jua kali sana, labda leo itakua tofauti.",weather_query,True
+Ni vipi hali ya hewa ilivyo sasa?,weather_query,True
+Mvua ikoje leo hii?,weather_query,True
+Unaenda kuongea na mwenyeji wa hali ya anga?,weather_query,False
+Ninataka kujuana habari za mawingu leo.,weather_query,True
+"Siku zote ni moto sana, je ni kwanini?",weather_query,True
+Mimi ninahitaji kufahamu hali ya hewa kwa siku zijazo.,weather_query,True
+"Je, itakuwa vipi kesho?",weather_query,True
+"Jioni, itakuwaje hali ya anga?",weather_query,True
+Una habari gani za mvua katika wiki hii?,weather_query,True
+Siku zote za wiki hii itakuwa na baridi?,weather_query,True
+Ninahitaji kujua habari za mawingu leo.,weather_query,True
+Unajua jinsi ilivyo sasa nje?,weather_query,True
+Mimi ninataka kujuana jinsi ilivyoleo.,weather_query,True
+Una habari za mawingu leo?,weather_query,True
+Unaenda kuangalia hali ya Hewa kesho?,weather_query,True
+Hali ya hewa ipojea sasa?,weather_query,True
+Ninahitaji kupata taarifa za hali ya hewa wa kesho.,weather_query,True
+Mwisho wa mwezi ujao utakuwa na hasara ya mvua?,weather_query,True
+"Je, itakuwa mvua kesho?",weather_query,True
+Mambo ya hali ya anga yaja how are you?,weather_query,False
+Unaenda kuonyesha ramani ya hali ya hewa?,weather_query,True
+Mambo ya hali ya hewa jana ilikuwaje?,weather_query,True
+Hali ya hewa ipojezi sasa?,weather_query,True
+Ni vipi hali ya hewa ilivyo leo?,weather_query,True
+"Je, itakuwa na ukungu wa jua leo asubuhi?",weather_query,True
+Ninahitaji habari za hali ya hewa wa sasa.,weather_query,True
+Unajua habari za hawa kesho?,weather_query,True
+Mwanga wa jua ukikuwa mkubwa sana leo!,weather_query,False
+Mimba iliyojelezwa leo ni ipi?,weather_query,True
+Mvua ikikuja lini?,weather_query,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Dacă sunt orele 7 PM în New York, câte ore sunt până când începem ziua în Tokyo? (calculând diferența)",datetime_convert,True
+traduce ora 7:30 noaptea CST în format UTC+2.,datetime_convert,True
+vreau să știi dacă ora 7 dimineața în Tokyo echivalează cu ce oră pe Coasta de Est a Statelor Unite?,datetime_convert,True
+care este diferența de timp dintre New York și Tokyo dacă suntem pe 23 mai?,datetime_convert,True
+poți converti ora 14:00 din Berlin în ora României?,datetime_convert,True
+sunt în California și vreau să sun pe cineva în Australia la ora locală 2 PM. Ceasul lor indica ce oră?,datetime_convert,True
+"care este diferența dintre ora din New York și ora din Tokyo, exprimată în ore?",datetime_convert,True
+poți converti ora 9 dimineața EST în ora României?,datetime_convert,True
+"vreau să știu ce oră este acum în Sydney, Australia, comparativ cu ora mea actuală, care este 18:00 în România.",datetime_convert,True
+transfomați ora 7 PM PDT în UTC.,datetime_convert,True
+"dacă plec din New York la 9 AM EDT, când voi ajunge în Paris (ora locală), presupunând un zbor de 7 ore?",datetime_convert,True
+Ceasul meu indică acum 7 PM. Cât ar fi dacă mă aflu în Tokyo?,datetime_convert,True
+convertește ora 14:00 din Paris în ora locală a New York-ului.,datetime_convert,True
+am o întâlnire programată pentru mâine la ora 9 AM EDT. La ce oră trebuie să mă conectez dacă locuiesc în România?,datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la 9 AM EST. Când trebuie să mă pregătesc dacă locuiesc în România?,datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la ora 9 AM EST. Ce oră este asta în România?,datetime_convert,True
+convertește ora 14:00 din Berlin în ora României.,datetime_convert,True
+transformă ora 7:30 PM EDT într-o oră echivalentă în UTC.,datetime_convert,True
+"Dacă plec din New York luni la ora 2 PM EST, când voi ajunge în București marți (ținând cont de fusurile orare)?",datetime_convert,True
+"dacă plec din New York la ora prânzului (12 PM EST), când voi ajunge în Paris având în vedere că zbor aproximativ 8 ore? exprimă răspunsul ca oră locală pariziană.",datetime_convert,True
+Transformă ora 8 AM PST în ora standard a României.,datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la ora 9 AM EST. Când trebuie să mă pregătesc dacă locuiesc în România?,datetime_convert,True
+vreau să știu ce oră este în Sydney când sunt 8 seara în Berlin.,datetime_convert,True
+care este ora în Tokyo dacă sunt orele 9 dimineața la Paris?,datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la ora 9:00 EDT. Cât este asta pe ora locală din România?,datetime_convert,True
+converteste 7 pm GMT+2 în UTC.,datetime_convert,True
+vreau sa stiu daca ora 3 noaptea GMT+2 echivaleaza cu ora 2 noaptea GMT.,datetime_convert,True
+"dacă plec din Los Angeles miercuri la ora 2 PM PST, când voi ajunge în Paris joi (ținând cont de diferența de fus orar)?",datetime_convert,True
+am o întâlnire programată pentru mâine la ora 18:00 GMT+2. Ceasul meu afișează UTC. Cât trebuie să adaug sau să scad ca să am ora corectă locală?,datetime_convert,True
+"transformă data și ora de azi, 20 mai 2024, 10:00 GMT+2, în format UTC.",datetime_convert,True
+care este diferența dintre ora de vară și ora standard în Australia și cum afectează Bucureștiul?,datetime_convert,True
+poți transforma ora 23:59 GMT într-o dată și oră echivalentă în fusul orar EEST (Eastern European Summer Time)?,datetime_convert,True
+"am o programare la 3 PM EDT, când trebuie să mă pregătesc pentru ea dacă locuiesc în România?",datetime_convert,True
+care este diferența de timp dintre Los Angeles și Berlin? Vreau să știu ceasul meu când ei au prânzul.,datetime_convert,True
+care este diferența de timp dintre Los Angeles și Tokyo? vreau sa stiu si orele exacte daca sunt 2 dimineata acolo.,datetime_convert,True
+"dacă plec din New York la ora 2 PM EDT, când voi ajunge în București dacă zborul durează 10 ore?",datetime_convert,True
+"Dacă plec din Chicago (Central Time) miercuri la prânz, când voi ajunge în Berlin joi, având în vedere că zborul durează 8 ore?",datetime_convert,True
+sunt programat pentru o întâlnire la ora 9 AM PST. Când trebuie să mă conectez dacă locuiesc în România?,datetime_convert,True
+care este diferența de timp dintre New York și Tokyo și cum se reflectă asta dacă sunt 9 dimineața în New York?,datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la ora 9 AM EST. La ce oră trebuie să mă pregătesc dacă sunt în România?,datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la ora 9:00 GMT. La ce oră locală trebuie să mă pregătesc dacă locuiesc în Australia (Sydney)?,datetime_convert,True
+am o întâlnire programată pentru mâine la 9 dimineața în Los Angeles. La ce oră trebuie să mă pregătesc dacă locuiesc în Timișoara?,datetime_convert,True
+"dacă plec din New York mâine la ora 8 PM, care va fi ora sosirii mele în București, presupunând un zbor direct?",datetime_convert,True
+"Dacă plec din Los Angeles mâine dimineață la ora 8 AM (ora locală), când voi ajunge în Berlin, presupunând că zbor direct și durează 12 ore?",datetime_convert,True
+vreau sa stiu daca ora 8 seara in Sydney inseamna ca este deja maine dimineata in Romania. Calculeaza si spune-mi exact ora romana.,datetime_convert,True
+poți converti ora 8 dimineața EST în ora României?,datetime_convert,True
+"dacă plec din Los Angeles miercuri la prânz, când voi ajunge joi în Paris, luând în considerare fusurile orare?",datetime_convert,True
+care este diferența de timp între New York și Tokyo? Vreau să știu dacă acolo deja mâine dimineață când suntem noi după-amiază.,datetime_convert,True
+"care este ora locală în Tokyo comparativ cu ora mea, care este acum 17:30 în Cluj-Napoca?",datetime_convert,True
+convertește ora 14:00 din New York în ora României.,datetime_convert,True
+vreau sa stiu cate ore diferenta exista intre Paris si Los Angeles.,datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la 9 AM EST. Cât ar fi aceea în România?,datetime_convert,True
+poți calcula diferența de timp dintre Los Angeles (Pacific Time) și Singapore?,datetime_convert,True
+care este diferența de fus orar dintre Tokyo și Madrid? transformă ora locală din Tokyo (acum) în ora Spaniei.,datetime_convert,True
+"dacă plec din Chicago miercuri la prânz, la ce oră voi ajunge joi în Viena?",datetime_convert,True
+Schimbă-mi alarma setată pentru 6:30 AM EDT în ora Europei Centrale.,datetime_convert,True
+"care este diferența de timp între Los Angeles și Tokyo, exprimată în orele locale ale României?",datetime_convert,True
+transformă data și ora asta: 25 decembrie 8 pm GMT+1 în ora locală a Californiei.,datetime_convert,True
+care este ora în New York când în Berlin este miezul nopții?,datetime_convert,True
+care este diferența dintre ora de vară din Spania și cea standard din România? Convertște ambele în UTC.,datetime_convert,True
+am o întâlnire programată pentru marți la ora 9 AM PST. Ce oră este asta în România?,datetime_convert,True
+"Dacă plec din Los Angeles miercuri la prânz (12 PM PDT), când voi ajunge în Berlin joi, luând în considerare diferența de fus orar?",datetime_convert,True
+pot converti ora 14:00 din Berlin în ora României?,datetime_convert,True
+"vreau sa stiu daca sunt orele 14:00 in Berlin, cate ore sunt in Tokyo.",datetime_convert,True
+Transformă data și ora asta: 2023-10-27T18:30:00Z în format local al Argentinei.,datetime_convert,True
+poți converti ora 14:00 din Berlin în ora locală a New York-ului?,datetime_convert,True
+care este diferența de timp dintre New York și Tokyo exprimată în ore?,datetime_convert,True
+"dacă plec din Berlin la ora 8 AM, la ce oră voi ajunge în Dubai?",datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la ora 9 AM EST. Cât ar fi asta pe ora locală a României?,datetime_convert,True
+"dacă plec din Tokyo miercuri la ora 10 AM, când voi ajunge în București (ținând cont de fusurile orare)?",datetime_convert,True
+"Dacă plec din Los Angeles luni seară la ora 20:00 (ora locală) și ajung marți dimineața la ora 13:00 în Paris, câte ore am călătorit luând în considerare schimbarea fusului orar?",datetime_convert,True
+poți converti ora 10 dimineața EST (Eastern Standard Time) în ora României?,datetime_convert,True
+transfoma ora 7:30 noaptea din Tokyo în ora locală a Californiei (Los Angeles).,datetime_convert,True
+convertește ora 14:00 GMT+2 în UTC.,datetime_convert,True
+vreau să știu cum se schimbă ora când călătoresc din Madrid în New York. Calculează diferența de fus orar.,datetime_convert,True
+"poți calcula ora actuală în Sydney și apoi să mi-o transformi în ora mea, care este acum 17:30 în Cluj-Napoca?",datetime_convert,True
+"Dacă plec din Los Angeles miercuri la ora 2 PM PST, când voi ajunge în Paris joi (ținând cont de diferențele de fus orar)?",datetime_convert,True
+"dacă plec din Madrid mâine la prânz (ora Spaniei), când voi ajunge în Seoul aproximativ (ținând cont de fusurile orare)?",datetime_convert,True
+care este diferența de timp dintre Tokyo și Madrid? Convertisește ora 7 dimineața din Tokyo în ora Spaniei.,datetime_convert,True
+"converteste data si ora de azi, 7 martie, 10:15 AM EST, in format ROMANIA (EET).",datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la 9 AM EST. Când trebuie să mă pregătesc dacă sunt în România?,datetime_convert,True
+"dacă plec din New York la ora 2 PM EDT spre Tokyo, care va fi ora locală când voi ateriza (presupunând un zbor de 14 ore)?",datetime_convert,True
+am nevoie să știi care este diferența dintre ora din Los Angeles și cea din Tokyo.,datetime_convert,True
+"vreau să știu când ajunge miezul nopții în Los Angeles, având în vedere că acum sunt 15:30 în România.",datetime_convert,True
+converteste ora locală din Sydney (Australia) în UTC +2. Cât este acolo acum dacă eu am ora 14:30?,datetime_convert,True
+"am o programare la 3 PM PDT, care este echivalentul acestei ore în România?",datetime_convert,True
+am o întâlnire programată pentru 3 PM PST. Cât e asta pe ora mea locală (București)?,datetime_convert,True
+care este diferența de timp între Los Angeles și București? calculează pentru mine.,datetime_convert,True
+care este echivalentul orei 7 pm GMT+2 în UTC?,datetime_convert,True
+care este diferența de timp între New York și București? calculează pentru momentul actual.,datetime_convert,True
+"Dacă plec din Los Angeles joi la ora 2 PM PST, când voi ajunge în București vineri (ținând cont de fusurile orare)?",datetime_convert,True
+"transfomați data si ora de azi 15 martie 2024, 8:30 UTC în ora standard a Japoniei.",datetime_convert,True
+care este diferența de timp dintre New York și Tokyo? vreau să știu dacă acolo deja e ziua următoare.,datetime_convert,True
+am o întâlnire programată pentru mâine dimineață la ora 9 AM EST. Ceasul meu afișează ora României. La ce oră trebuie să mă pregătesc?,datetime_convert,True
+am o întâlnire programată pe data de mâine la 9 AM PST. Ceasul meu afișează EEST. La ce oră trebuie să mă pregătesc?,datetime_convert,True
+poți converti ora 8:30 AM EST (Eastern Standard Time) în ora României?,datetime_convert,True
+sunt în Los Angeles și vreau să sun pe cineva în Cluj-Napoca. La ce oră trebuie să telefonez ca să nu fie prea târziu sau prea devreme acolo?,datetime_convert,True
+"converteste data si ora de azi, 15 martie 2024, 10:30 GMT+2, in UTC.",datetime_convert,True
+transorma ora 8 AM PDT în UTC+2.,datetime_convert,True
+"sunt în Tokyo acum, unde este ora locală 7 PM. Ceasul câți ani sunt în New York?",datetime_convert,True

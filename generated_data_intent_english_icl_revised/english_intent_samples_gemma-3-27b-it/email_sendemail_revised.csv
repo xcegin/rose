@@ -1,0 +1,101 @@
+text,label,passed_revision
+compose an email to david requesting the sales report.,email_sendemail,True
+could you email mom and tell her i’ll arrive around six?,email_sendemail,True
+compose an email to support@example.com regarding order #12345,email_sendemail,True
+"forward the previous email to my manager, mark johnson.",email_sendemail,True
+initiate an email sending process,email_sendemail,True
+compose an email requesting a meeting with mr. henderson next week regarding the budget proposal.,email_sendemail,True
+could you initiate an email chain to the team outlining the revised deadlines for phase two?,email_sendemail,True
+email mom and tell her i passed my exam - include all details.,email_sendemail,True
+compose an email addressed to david requesting the quarterly report.,email_sendemail,True
+forward the previous message to sarah miller’s email.,email_sendemail,True
+write an email to mom saying i will arrive around six tonight.,email_sendemail,True
+compose an email addressed to david requesting the sales report.,email_sendemail,True
+could you draft an email replying to david accepting his invitation to dinner next week?,email_sendemail,True
+write an email thanking jane for her help with the presentation,email_sendemail,True
+forward the latest email i received from sarah to my manager.,email_sendemail,True
+send an email to support@example.com detailing the issue i’m having with your software. it keeps crashing.,email_sendemail,True
+prepare an email for submission – recipient is sarah,email_sendemail,True
+forward the latest email i received from sarah to marketing team.,email_sendemail,True
+could you email jenna confirming our lunch plans tomorrow?,email_sendemail,True
+email david confirming receipt of the documents he sent over; thank him kindly.,email_sendemail,True
+write an email to mom wishing her happy birthday – include details about the party next week.,email_sendemail,True
+initiate an email to all team members announcing the office closure tomorrow due to weather conditions.,email_sendemail,True
+send an email to support@example.com detailing the issue i’m having with your product.,email_sendemail,True
+forward the previous message to my manager,email_sendemail,True
+forward the latest email from david to sarah.jones@company.net,email_sendemail,True
+could you forward the previous email to sarah miller?,email_sendemail,True
+forward the previous message to sarah’s address,email_sendemail,True
+email jenna requesting the sales report for q3 - urgent thanks!,email_sendemail,True
+compose an email to david regarding the meeting reschedule,email_sendemail,True
+send an email requesting a meeting next week,email_sendemail,True
+send out an email blast announcing the company picnic,email_sendemail,True
+could you email jenna thanking her for lunch yesterday?,email_sendemail,True
+compose an email to jane smith requesting feedback on the proposal document attached.,email_sendemail,True
+could you email jenna and ask her if she received the documents? just a quick check-in is fine.,email_sendemail,True
+initiate an email draft to hr regarding vacation time off next month.,email_sendemail,True
+could you send an email to everyone on the marketing list regarding the campaign launch tomorrow?,email_sendemail,True
+forward the previous message to sarah’s work account – it’s sarah.jones@differentco.org.,email_sendemail,True
+initiate an email to david confirming our meeting tomorrow,email_sendemail,True
+"initiate an email sending process to sarah@example.com – subject is ""Project Update""",email_sendemail,True
+create a draft email thanking sarah for her help,email_sendemail,True
+forward the latest email from sarah to mark,email_sendemail,True
+forward the previous message to sarah miller’s email address.,email_sendemail,True
+initiate an email reply to lisa acknowledging receipt of her message and confirming our appointment tomorrow.,email_sendemail,True
+send an email to mom saying i’ll arrive around six tonight,email_sendemail,True
+could you send out an email blast announcing the company picnic next saturday?,email_sendemail,True
+email mom and tell her i arrived safely. just a quick note is fine.,email_sendemail,True
+compose an email addressed to david requesting the marketing report.,email_sendemail,True
+send a quick email confirming our meeting tomorrow at 2pm to mr. henderson.,email_sendemail,True
+begin composing an email message,email_sendemail,True
+could you send out an email blast announcing the company picnic?,email_sendemail,True
+"begin composing an email; recipient is mom, content will be “just checking in!”",email_sendemail,True
+compose an email message addressed to david.lee@company.net regarding the meeting reschedule.,email_sendemail,True
+write and then dispatch an email to mom wishing her happy birthday.,email_sendemail,True
+write an email to david thanking him for his help yesterday – keep it brief.,email_sendemail,True
+could you dispatch an electronic mail now?,email_sendemail,True
+initiate an email draft addressed to hr explaining my vacation request,email_sendemail,True
+compose an email thanking mr. henderson for his time today,email_sendemail,True
+initiate an email draft addressed to sarah thanking her for lunch.,email_sendemail,True
+begin writing an email requesting a price quote from acme corporation - include details from document 'request-info'.,email_sendemail,True
+prepare an outgoing email addressed to hr requesting time off next month. include dates of absence.,email_sendemail,True
+compose an email to support regarding login issues,email_sendemail,True
+write an email to mom wishing her happy birthday – tell her I love her.,email_sendemail,True
+start drafting an email to mark regarding our meeting tomorrow,email_sendemail,True
+initiate an email draft addressed to clients informing them of our holiday closure dates.,email_sendemail,True
+quickly send an email to mom saying i arrived safely.,email_sendemail,True
+send an email back to david confirming attendance at the conference next week.,email_sendemail,True
+could you write an email to hr confirming my vacation dates – july 10th through 14th?,email_sendemail,True
+could you initiate an email to david requesting his feedback on the proposal document attached?,email_sendemail,True
+compose an email to david requesting the sales report for q3,email_sendemail,True
+"forward the previous email to my manager, sarah jones.",email_sendemail,True
+write and then immediately send an email to mom saying i arrived safely.,email_sendemail,True
+could you dispatch an email notification regarding the meeting reschedule to all attendees?,email_sendemail,True
+respond to mom’s email – tell her I will call later tonight.,email_sendemail,True
+forward the latest email i received from sarah to david.smith@company.net,email_sendemail,True
+forward the latest email from sarah to my manager,email_sendemail,True
+initiate an email draft addressed to hr requesting vacation time off starting july tenth.,email_sendemail,True
+initiate an email draft addressed to david.miller@company.net detailing our meeting notes.,email_sendemail,True
+begin writing an email to all team members announcing the meeting reschedule,email_sendemail,True
+could you initiate an email addressed to info@companyxyz.net explaining our product features?,email_sendemail,True
+send an email to support@example.com detailing the issue i’m having with their product. it keeps crashing.,email_sendemail,True
+compose an email to david requesting the meeting notes from yesterday.,email_sendemail,True
+forward the previous email to marketing team.,email_sendemail,True
+initiate an email thread with david regarding the budget proposal,email_sendemail,True
+send an email to support@example.com explaining i haven’t received my order confirmation.,email_sendemail,True
+could you draft an email to customer support explaining i haven’t received my order yet?,email_sendemail,True
+forward the previous email i received to sarah’s address.,email_sendemail,True
+compose an email reply acknowledging receipt of their proposal; thank them for sending it over.,email_sendemail,True
+could you forward this message via email to sarah miller?,email_sendemail,True
+could you email jenna confirming our meeting tomorrow at 2pm?,email_sendemail,True
+start composing an email to mom wishing her happy birthday,email_sendemail,True
+send an email to support@example.com detailing the issue i’m having with your product. it keeps crashing.,email_sendemail,True
+initiate an email draft to hr explaining my vacation request.,email_sendemail,True
+write an email to grandma wishing her happy birthday and saying i miss her.,email_sendemail,True
+"could you draft an email replying ""sounds good"" to jane’s previous message?",email_sendemail,True
+write an email responding to jane; thank her for the invitation.,email_sendemail,True
+forward the previous email to david miller and ask him to review it too.,email_sendemail,True
+forward the previous email to sarah miller – she needs to be aware of this conversation too.,email_sendemail,True
+initiate an email draft to mom wishing her happy birthday.,email_sendemail,True
+create an email draft addressed to potential clients announcing our summer sale – include details of up to 50% off selected items.,email_sendemail,True
+initiate an email draft addressed to hr requesting vacation time next month.,email_sendemail,True

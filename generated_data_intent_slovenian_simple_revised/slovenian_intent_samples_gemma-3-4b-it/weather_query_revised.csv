@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Želim hoditi v gozd, ampak me zanima, če bo prijetno vreme. Ali imate informacijo o temperaturi in padavinah za naslednji teden?",weather_query,True
+Živijo! Kje bo jutro vreme? Sem malo neveden/nevedena.,weather_query,True
+"Se spomnite, koliko je bilo lani poleti vroče? Kako pa kaže zdajšnje vreme?",weather_query,True
+"Kako vreme je danes? Želim vedet, če se hoditi na sprehod.",weather_query,True
+"Potrebujem pomoč pri načrtovanju piknika. Ali veste, da bi imeli jutri dobro vreme za zunanjost?",weather_query,True
+"Spoštovani, interesiram se za vremensko napoved za prihodnji konec tedna. Bili boste tako fino in mi povedali, kako bomo lahko izleteli?",weather_query,True
+Kako vreme je danes? Je sonce siječe ali piha veter?,weather_query,True
+Ali ste videli napoved vremena za jutri? Bo deževalo?,weather_query,True
+"Ali ste pozorni na vremensko napoved za jutri? Potrebujem vedeti, ali bo treba vzeti dežno jakno.",weather_query,True
+"Živjo! Zanima me, kako vreme prizadene planinsko predelo – Kaj so razmere na Triglavu?",weather_query,True
+"Ali lahko veste, kaj bo jutri vreme? Planiram izlet v hribe.",weather_query,True
+Potrebujemo informacije o temperaturi. Kakšno je trenutno temperaturno polje v Ljubljani?,weather_query,True
+"Upal bi/upala bi, da ni preveč toplega. Kako visok je trenutno temperaturi?",weather_query,True
+Živijo! Vprašanje o vremenu: Kaj temperature znaša v Ljubljani zdaj?,weather_query,True
+"Dober dan. Planiram potovanje kamor kje, ampak ne vem, kako vreme tam bo. Lahko mi rečeš kaj ima za pričakovati?",weather_query,True
+"Upam, da ne bo padala kmetijska volna, saj imam načrtano piknik na prostorih. Lahko mi poveš, kako vreme nas čaka?",weather_query,True
+"Ali veste, če bo jutri dobro vreme za sprehod v hribu?",weather_query,True
+"Sem potovala iz tujine in me zanima, kakšno vreme imamo tukaj v Sloveniji trenutno. Ali lahko slišiš?",weather_query,True
+"Kako vreme je danes? Želim vedet, če bom lahko šel na sprehod.",weather_query,True
+"Slišal sem govorico o možni poplavi, točno kje in kdaj bo najhujše vreme?",weather_query,True
+Potrebujem napovedi za jutri. Bo deževalo? Ali bo sonce sijevalo?,weather_query,True
+"Kako vreme je danes? Želim vedeti, če bom lahko šel na sprehod.",weather_query,True
+"Spoštujem, bi mi lahko rekli, kako naj se oblečem zjutraj? Je potrebno prislan plašč ali ne?",weather_query,True
+"Prosim, povejte mi, kaj prinese jutri vreme. Potrebujem napoved za potovanje.",weather_query,True
+"Živjo, lahko mi povete, koliko je trenutno vročine? Potrebujem vem, kaj obleči.",weather_query,True
+"Potujem v Slovenijo in ne vem, kaj bi nosil. Lahko mi povežete, kako vreme običajno je avgusta v Ljubljani?",weather_query,True
+Kako vreme je danes? Je sonce siječe ali pada dež?,weather_query,True
+"Bi lahko prosil, koliko temperatur bi morali pričakovati danes in prejeta naslednji dan? Hvala!",weather_query,True
+"Živijo! Ali imate kakšno vremensko napoved za jutro? Sem malo nezaveden glede na to, da imam sestanek zunanjih projektov.",weather_query,True
+Danes imam piknik z družino. Katera mesta Slovenije imajo danes dobro vreme za prostirnico? Hvala za pomoč!,weather_query,True
+Potrebujem napoved vremena za naslednji teden. Lahko mi rečete kaj naj pričakujemo?,weather_query,True
+Danes se mudi zelo vroče. Kakšna je dejanska temperatura? Se še vedno greje ali že počasi upada?,weather_query,True
+"Dober dan! Sem malo izgubljen, bi mi lahko rekli, kako vreme kaže na Primorju?",weather_query,True
+Dober dan! Ali imate informacijo o temperaturi v Ljubljani zdaj?,weather_query,True
+"Živijo, interesiram vas za vremensko prognozo na morju naslednji teden. Ali imate kakšne informacije o temperaturah in sončnih urah?",weather_query,True
+"Moram načrtovati potovanje. Lahko me prosite, da mi povete, kakšen je običajno veter v morju na primer pri Portorožu?",weather_query,True
+Ali ste vidli zadnje novice o vremenu? Zveni namreč zelo nepredvidljivo... Želimo biti pripravljeni!,weather_query,True
+"Potrebujem vedet', ali naj se oblečem z jakno hoje na delo, ker mi kaže, da bo hladno.",weather_query,True
+"Živijo! Imam koncert na prostem zvečer, preverite mi prosim vremenom. Bo sončno ali naj bom pod streho?",weather_query,True
+"Se mi zdi, da pada. Lahko me prosite, da preverite, kako vreme res je trenutno? Hvala!",weather_query,True
+"Imam težavo s planiranjem dneva. Lahko mi poveš, ali bo pihal veter in kako zelo?",weather_query,True
+Potrebujeva informacije o temperaturi v Ljubljani za jutro. Ali imate podatke o trenutni temperaturi in napovedi za naslednji časovni pas?,weather_query,True
+"Zanima me, ali bo jutro preletevalo deževalno obdobje. Bi prosim mogoče posreduovali napovedi za jutranji čas?",weather_query,True
+"Imam težavo z mojimi rastlinami - ne rastejo. Mislim, da bi lahko bilo problem s počasim padavinama. Kako vreme kaže?",weather_query,True
+"Kako vreme je danes? Potrebujem vedet, če bi morali priti v dežnoročno obleko.",weather_query,True
+Kaj so napovedani temperature za prihodnji teden? Potrebujem informacije o oblačnosti tudi.,weather_query,True
+Slišal/a sem govorico o močanem vetru. Res je? Kako zelo bo pihalo in komur škoduje?,weather_query,True
+Kako vreme je danes? Je sonce sije ali pada dež?,weather_query,True
+"Želel bi izvedeti, kako vreme prijetno presenetil vas. Kaj ima danes zrak?",weather_query,True
+"Kako vreme je danes? Želim vedet, če bi morali vzeti dežnike.",weather_query,True
+"Živjo! Ali lahko veste, kaj nas čaka zjutraj - bo sonce ali bo šla sipalnica?",weather_query,True
+"Ali bi lahko vedel/vedela, kaj bo jutri vreme? Potrebujem načrtovati izlet.",weather_query,True
+Čakam na informacije o vremenski prognozi za potovanje v morje. Kaj naj pričakujem - hladne zmage ali toplico?,weather_query,True
+Katero so trenutne temperature in ali piha veter? Res me zanima vreme tukaj.,weather_query,True
+Ali ste videli napoved za jutri? Je kaj slabo vremenske prakse načrtovana?,weather_query,True
+"Ali ste opazili kakšno spremembo v vremenu zadnjih dni? Lahko mi poveš, kako vreme je bilo?",weather_query,True
+"Se sprašujeva, kje se naj obut moji novi sandale – bo vroče ali hladno?",weather_query,True
+"Se spomnite, kako vreme je bilo minulo soboto? Bolečina mi je bila zaradi dežja.",weather_query,True
+Potujemo v Slovenijo naslednji teden - kaj lahko pričakujemo vremenske pogojev? Ali bi morali priskočiti z dežno jakno?,weather_query,True
+"Slišal/a sem, da ima biti jutro zelo hladno. Res je? Potrebujem vedet', kako se pripravim.",weather_query,True
+Živjo! Potujem v Slovenijo naslednji teden - kaj lahko pričakujemo po vremenu?,weather_query,True
+Ali ste opazili kakšno spremembo vremenske razlage zadnje par dni? Je zelo vroče ali hladno?,weather_query,True
+Ali ste morda opazili kakšno spremembo v vremenu zadnjih dni? Je to prijetno ali grozno?,weather_query,True
+"Bomo imeli danes na pikniku? Prosim sporočite mi, kako vreme kaže.",weather_query,True
+Želimo organizirati piknik zjutraj. Ali imate informacijo o vremenu zdaj?,weather_query,True
+"Zanima me, ali je v bližnjih krajih napovedano deževno vreme. Hvala za informacijo!",weather_query,True
+"Ali veste, če bo jutri malo bolj toplo na plaži? Želim se oblačiti ustrezno.",weather_query,True
+Ali ste opazili kakšno spremembo v vremenu zadnje čase? Je bolj hujše ali lažje?,weather_query,True
+"Kako vreme je danes? Želim vedeti, če se bom lahko šel na sprehod.",weather_query,True
+"Potujem naslednji teden na morje. Lahko mi rečeš, kako vreme pričakujemo?",weather_query,True
+"Živijo! Potujem v Slovenijo naslednji teden. Lahko mi rečete, kaj lahko pričakujemo poleti glede vremena na Primorju?",weather_query,True
+"Potujem jutri na Pohorje, lahko veste, kaj lahko pričakujemo po vremenu? Želeo bi se pripraviti ustrezno odejo.",weather_query,True
+Ali ste videli napoved za jutri? Bo sončno ali bo padalašica?,weather_query,True
+Katera mesta Slovenije imajo trenutno najboljše vremensko stanje? Hvala!,weather_query,True
+"Upam, da ne bo preveč hladno zjutraj. Ali veste, kakšna je temperatura?",weather_query,True
+Slišal/a sem govorico o nevihni uri. Kako pa je vreme tam kjer ste vi? Ali imate kakšne opozorila?,weather_query,True
+"Potem ko imam potovanje v Primorskem, potrebujem točno informacijo o temperaturah in možnosti sonca. Hvala!",weather_query,True
+"Ali bi mi lahko rekel/rekla, kaj prinese jutri vreme? Potrebujem načrtovati potovanje.",weather_query,True
+"Upamo na toplo vreme za prihodnji konec tedna. Ali si misliš, da se bo vreme posunilo?",weather_query,True
+"Ali lahko veste, ali bo jutri deževalo? Potrebujem pač nekaj narediti zunaj.",weather_query,True
+"Želim vedet', če se lahko v tem tednu ščepa. Kako vreme kaže?",weather_query,True
+"Kako vreme je danes? Želim vedet, če bi morali vzeti dežno plašč.",weather_query,True
+"Živjo! Imam načrt za piknik konec tedna. Lahko mi poveš, kakšno vreme nas čaka?",weather_query,True
+"Kako vreme je danes? Želim vedet, če se hoditi bo v gozd.",weather_query,True
+"Kaj pa vremenska napoved za naslednje tri dni? Želim veste, kaj lahko pričakujemo.",weather_query,True
+Razmišljam o obisku Alpega. Katero so najboljše mesece za ogled snega in dobrega smučanja s pogledu na vreme?,weather_query,True
+Kako vreme je danes? Ali bo padala dežina?,weather_query,True
+"Zelo me zanima, koliko temperatur bomo imeli prihodnji mesec. Bo dovolj toplih dni za sprehode v naravo?",weather_query,True
+Ali ste slišali vremensko napoved za jutri? Bo sončno ali oblačno?,weather_query,True
+"Ali ste morda videli napoved za jutri? Zelo me zanima, ali bo deževalo.",weather_query,True
+"Živijo! Lahko mi rečete, koliko je trenutno temperature in kaj prinese naslednji teden glede vremena?",weather_query,True
+"Imam težave z obarvanjem las pod nevihtnimi pogoji. Lahko mi poveš, kako dolgo traja deževje tukaj?",weather_query,True
+"Kako vreme je danes? Želim vedet, če se bo šla v gozd hoditi.",weather_query,True
+"Dober dan! Imam načrt za jutrišnji dopoldne. Zanima me, ali bo vreme ugodno za kratek sprehajalni tek na prostem.",weather_query,True
+"Ali veste, ali bo jutri deževalo? Potrebujem informacije za načrtovanje vikenda.",weather_query,True
+"Potem ko sem poslušal/poslistala vremensko prognozo, želiem še enkrat preveriti, ali se stvari niso spremenile. Kako je danes vreme?",weather_query,True
+"Bomo imeli danes piknik? Če da, potrebujemo informacije o temperaturi in morebitnem padavinah. Hvala!",weather_query,True
+Kako vreme je danes? Je sonce sije ali piha veter?,weather_query,True
+"Sem malo nezeločen z meteorologijo. Lahko mi prosim pomagate ugotoviti, katero oblačnost imam predvideti za konec tedna?",weather_query,True
+Potrebujem pomoč pri načrtovanju izleteja. Ali imate kakšno informacijo o trenutnem vremenu v Kamnici?,weather_query,True

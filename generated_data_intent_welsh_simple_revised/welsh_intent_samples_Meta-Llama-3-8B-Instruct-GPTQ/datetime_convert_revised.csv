@@ -1,0 +1,178 @@
+text,label,passed_revision
+"Rydym eisiau i gyfieithu dyddiad ""2022-07-25"" i'r fformat ""Llun 25 Gorffennaf"". Gwnewch chi hyn?",datetime_convert,True
+"Bore da! Rydych eisiau cyfieithu'r amser ""10:45 AM"" i'r ffurf hwnnw yn yr iaith Saesneg. Dyma'r llywyrchu: 10:45:00",datetime_convert,True
+"Ynghylch ddyddiau cyfnodol, rhyngweithiol hynafol o ""EEEE, dd MMM yyyy HH:mm:ss 'TZH'"" i'r ffurflen ""YYYY-MM-DD'T'HH24:MI'SS'"", mae'n rhaid rhoi'r wybodaeth berchen ar gyfer pob golygion amserlen: Rhowch'm yr wybodaeth.",datetime_convert,True
+"Benthyciwch i'r gwahodolion newyddion mawr - ni all chwilio dros eich dyddiau! Mae'n bosib inni'ch cyfnewidio dyddiau rhifol a chyfnodol fel yr hen fathau. Os wyt ti'n gwerthuso pwrpas o Gymraeg, cewch chi llythrennwyd dwrbach!",datetime_convert,False
+"Caniatocel bach yma i wneyd troswybodauch oddiwol i gyfeiriad ""2021-03-15 10:45"". Boed modd iawn!",datetime_convert,True
+"Gwrando â'r system wedi’i baratoi’n well; mae'n bosib gwnewch ddydysylltiadau yn ôl yr unidlenwaith “DD/MM/YYYY” i ""MM/DD/YY"".",datetime_convert,True
+"Gallwch chi bwrdd-gael i gyfnewid y dyddiad ""1980-06-15T12:00"" i'r fomat amser ""HH.mm:ss""? Felly, os gwelwch chi mewn rhyfeddol, dwi'n gofalu amdylldyd!",datetime_convert,True
+"Yn ymaelodiad newyddion dyfynedig yn awr: dwyrain - 14.30, gogleu - 15.45.",datetime_convert,True
+"Mae gen i ddyfynedig eisiau chwilio am y dyddiad ""2023-07-15"" mewn ffurf newid. Ffordd rydw i'n galluo fawr: 'yyyy-mm-dd' wrth wybodaeth.",datetime_convert,True
+"Cwrdd âmanylion amserlen o ""hh:mm tt zzz"" i'r ffurflen ""HH:mm:ss SSS"", mae angenrhoedd eisteddwythwybodaeth ar gyfer pob golygion amserlen: Rhowch'm yr wybodaeth.",datetime_convert,True
+"Mae hynny yn wir! Gallwy usklym arferol i'ch gyfnewid y dyddiad ""1995-01-01T00:00"" i'r fomat dyddiad ""gwefreedig"".",datetime_convert,True
+"Rhowch'mi eglur ddatganoliad newidiant ynglŷn â dyddiau ""2020/01/01"", os na ellir mae hi'n bosib i'w ddilyn. Gallaf i wneud dwrsynnau wrth droed y flwyddyr.",datetime_convert,True
+"Gwrandoch chi yn galonnodd fel siaradwr? Mae gennych ragor o eisiau ar gyfer y dyddiad ""14:30"". Fy rhagorion hwnnw yw:
+
+ Hora dwrygaidd = 
+ Ora newidol =",datetime_convert,True
+"Hefyd, gallwn helpu gyda chymysg dyddiadau. Cewch holi am gymysgu dwy ddolen wrthodol? Os na, dewis pob datrys yn y baris:
+
+[Datrys1]: [Data1], [Data2]: [Data2]
+
+[Datrys2]: [Data3], [Data4]: [Data4]
+
+...
+
+[Bwrsslediad]: [Bwrsslediad]",datetime_convert,True
+"A oeddochi weddw fel Rhodri ap Gruffydd? Dwi'n chwilio am ddyddiad newydd i'ch gyfnewid i'r fomat ""mm/dd/yyyy"". Gallwn help!",datetime_convert,True
+"Cewydgen ni gwerthuso'r amser ""08:45"" mewn ystyr newydd gan gynnwys pwypwr 12 awr o'r bore. Ffordd newydd: ""8:45 AM""?",datetime_convert,True
+"Gwnewch newidiad ar Ddolen dros dro os rydhion ni rhyngweithiol!
+
+Cewch holi am newid cyfnos ac awr: [cyfnos] : [awr]. Gwerthu mewn [fomat_newydd].",datetime_convert,True
+"Rhagor i gymrysd yr dyddiad ""2023-02-16T14:30"" yn fformat ISO.",datetime_convert,True
+"(Remark: The above texts are in Welsh, and they intend to:
+
+ Provide schedule information
+ Confirm future events (e.g., appointment)
+ Convert dates from one format to another
+ Adjust time periods for a big event in May
+ Require conversion of timestamps to human-readable format for processing)
+
+Note that these texts might require additional context or understanding to fully grasp their meaning.)",datetime_convert,True
+Gallaf i adolygu'r cyfnod amaethol 14:30 ar 23 Rhagfyr? Fel yr wythnos newydd?,datetime_convert,True
+"Mae gen i ddyddiad yn y ffurf ""yyyy-mm-dd"" ac dwi'n chwilio am fomat newydd. Ffordd yma: 
+Gallaf gymryd eglurhad o'r dyddiad hwnnw mewn ystyr ""iso-8601"". Cewydai?",datetime_convert,True
+"Gwna pwysau arnaf i gyfnewid yr amser ""10:45 AM"" i'r ffurf 24 awr.",datetime_convert,True
+"Gwaethysgogir! Rydych wedi dod â sylw! Ni llafur yn helpu gyda chanllaw ar gyfnewidio dyddadau a hoed. O'i lawr yna, rydych yn galluo adolygu ein trefniadau.",datetime_convert,True
+"Os na ellir i wneud pobl ymgyrchu ar y dyddiad hynny? Dwi'n galluo, os cawn help!",datetime_convert,False
+"Rydych yn chwilio am gyfnewid y dyddiad ""2022-12-25"" i'r ffurf 'Rhagofal' - canysgwn!",datetime_convert,True
+"Eisiau chwilio am yr awst amser ""13:00"" mewn ffurm ISO (YYYY-MM-DDThHH:mm:ss). Achos mae hi'n rhaid inni benderfynydd am y pobi!",datetime_convert,True
+"Y pwrpas arferol fy ngweirydd oedd cael copi o'u cartref yn ystummadwr yng Ngwanwyn 20fed o Awst, 2025. Rhaid imi wneyd copi arianach os na allai.",datetime_convert,False
+Mae gen i llyfrgell newydd a'm yn dod-oed cynta yn ei pherthygdod. Rhowch fawr bach fel petais yn cael mynedfa i'w casgliadau yn yr unig ddiweddarag.,datetime_convert,False
+Mae'n rhaid imi gwneud newidiant ar gyflymder ystafell gweithio amser. Cewch ei osod fel: HH:mm:ss UTC. Fawr!,datetime_convert,True
+"Dwi'n chwilio am eglurhad iawn i gyfnewid y dyddiad ""2024-02-28T12:15:00"" i'ch cyfuno â'm cronfa bapur corfforaethol.",datetime_convert,True
+"Cewch ein bod fel corawl! Rhyngom ni ddal wrthwyrthyddol i wneud pryd o amser ""14:30"" yn ""2:30 pm"". Dyma'n bosib?",datetime_convert,True
+"Mae angen i chi gyfnewid y dyddiad ""2022-07-25T14:30:00"" yn ddyfynghol ar gyfer yr amserlen Cymraeg. Fy mawl?",datetime_convert,True
+"Rhagor i gyfnewid y dyddiad ""2022-07-25T14:30"" i'r fomat amser ""HH:mm""",datetime_convert,True
+"A wnaethoch fo i gymryd 'm dosbarthoedd amseroedd atgofadwy? Ongawn, rydym eisiau ch'i chyfieithu ""22:30"" i'r fformat ""9:30 pm"".",datetime_convert,True
+"Ystyrodor ymod sed: gallaf i newid trefnid ysgafa ym mis Mawrth 1st 2023 at 10:45 pm i ""Ebrill 1st 2023 @ 22:45""? Hapus!",datetime_convert,True
+"Yn ein gwaith, rydwch yn cael gwahaniaeth fel rheol.
+
+Ond mae gen i, gan nad rodded y pwll, newid dyddiwbod atebol.
+
+Cewch holi am gymysgu dwy ddolen wrthodol?
+
+[Rhestr Datrys]:
+• 
+• 
+•",datetime_convert,True
+"Ieleshwch dyddiad yn y ffurf ""dd/mm/yyyy"" i'r ffurf ""yyyy-mm-dd"": Rhowch'm eich dyddiad.",datetime_convert,True
+"Mae geniadaeth ""2022-09-25T18:00"" mewn fformat amser awr.",datetime_convert,True
+"Gwerthusyf data yn y ffurflen ""mm/dd/yy"" i'r ffurflen ""dd.mm.yyyy"": Rhowch'm eich data.",datetime_convert,True
+Cawsom ryfeddwlad wrth droes i gyfnewid amseron nhw at yr unig drefodd. Dyfarnir ymchwiliad erbyn nos Calan Awst?,datetime_convert,True
+Hoffi di help me allfor llacio deuallt? Rhowch fi un cop o'clock yn yr Albaneg a gallem gael pob dewis pawble ar y cwyr?,datetime_convert,True
+"Achos bod hi'n bwysig iawn, maen i chwithio adnewydu'r modd yma? P'weli hi'n bosib i chi eisiau cael poblion cyflym ac i rolio pwnc yma amlach. Oes hydych arnoch ein myfyrdraeth ynghyd?!",datetime_convert,False
+"Mae genym awyrgylch i'ch dychmygu amser yn y ffurflen ISO 8601. Yn yr wythnos newydd, mae'n rhaid inni gwrando ar y cyfnod amser newid i'r fformat 12 awr o'r bore.",datetime_convert,True
+"Eistedloddwn ni ein logiau yn erfin na ellir eu hysgrifenu'n llythrennol. Gallwch ti glyweddos y ddosbarth amser ""14:00"" fel ""2pm"" ac os petais modiwch chwi, canno, pleuraich yma unwaith?!",datetime_convert,False
+"Beth mae hi'n cael eu gwneud â'r dyddiad '2021-12-31'? Rydwch yn gallu rhoi'r dyddiad hynny'n Cymraeg?
+
+Nhwedd, rhowch ganlyniadau dwrbach ydynt?! Dwi'n bodlon na fuas nesa bore pan fo! Arfer Cymraeg ydynt?!
+
+--",datetime_convert,True
+Mae angen i mi adolygu’r cyfnodau tiemor amgylcheddol sydd wedi'u hadnod ar gyfer y digwyddiad fawr mewn mis Mai: Ebrill 10-17. Gwneud newidiant fel hynny mai: 04/10-17/05.,datetime_convert,True
+"Dwi'n meddwl bod hi'n rhyfeddol! Yn wir, mae'n bosib chwilio dros eich dyddiau a'u cyfnewidio i'r fformat peidiannol. Rhoi'm chi'n galluo helpu triad yma!",datetime_convert,True
+"Rydych am iechyd o’r dyfodol? Mae hi ar hwnw – Dydd Llun, 12.00 pm.",datetime_convert,False
+"A wnaethoch wi derfyldo neb? Mae popit neu'n wir? A wych chi'n boddi?!
+
+[Datlysgrifiad]: [Data1], [Data2]: [Data2]
+
+[Cyllysoedd]:
+
+ [Pob datrys yn y baris]
+ [Cyfanswm y cyfarwyddyd]",datetime_convert,False
+"Dyma'r ddyfyniad: Rhagorwy i gymmog yr dyddiad 24/07/2022 yn gyflymedd yng Ngariad Cysylltu.
+
+Rhaid dwrhau mawr o wybodaeth ar gael. A fu'n dod â'm gwahoddedig i godi hanes amser 14:00 wrth rhywun sy'n cwrdd â ni bob boreg am y noswaith.
+
+Mae rhif newydd fel pwll yn cael ei hadfer yn ystafell nesa. Byddwn ni'n rhoi cyfarfydiad yn ôl pob boreg ac na'n gallu iawn.
+
+Golygyddion pwmp: Mae pwnc hwn yn edrych at adnewch dynn dysglion yng Ngariad Cysylltu os yw'n bosib. Oedd hi'n posib i chwilio?
+
+Ystyron: Rhid yma fawr gan honno? Mae'n angenolwg wna y tywsos penderfynydd?
+
+Cytunoadau: Os yw'n brysur, foas i droed!
+
+Ieles: Yna foas i dring sych i'w lle! 
+
+Cyfrinach: Dwi'n galw ato i godre awr am ein bod yn mynd i'r cwrs!",datetime_convert,True
+Gwnewch newid i ddyddiad yn y dyfynedd MM/DD/YYYY? Fy mae'n bosib gwneud hwn fel DD/MM/YYYY os oes gennych angen.,datetime_convert,True
+"Mae'n posibil, mabwysc ym misiol! Cewch chi gyngor ar sut i gyfnewidio dyddiad at D'MMW ac AM/PM.",datetime_convert,True
+"Afydol iawn! Gallaf i droesi ""2019-07-04T15:00:00Z"" i'm rhyfedd! O's gwaethyd ac erail...",datetime_convert,True
+"Fel rhyfeddol, rydym wedi cael cyllideb newydd a'm bod ni angen gwneud trefniadau newydd. Os gallwch ti chomiaddasu'r deit ""23:59"" fel ""11:59 PM"", byddwnnynt yn helpus iawn!",datetime_convert,True
+Mae'n rhaid i mi gwrddio dyddiad 12/02/2023 yn ffurf DD/MM/YYYY.,datetime_convert,True
+"Fel pobi, rhyfeddol! Arferol fawr! Os nad wnaiff neb dynnu tir neu'n digon syml... Rydw i wrando am Drefaldwyn! Aeth hi'n llallt ddim on! (Ciwdded)",datetime_convert,False
+"Mwyn wrt adranad o ""DD/MM/YYYY"" i'r ffurflen ""ISO-8601"": Rhowch'm eich adranad.",datetime_convert,True
+"A chwaer, hwylfa! Gwnewch newid ar gyflymder yr dyddiad hwnny'n gwreig. Yn lle ""22/04/2023"", rydw i eisiau ""April 22nd, 2023"". Diolch.",datetime_convert,True
+"Mae gen i angen gwahodd ti gwnaethoch ei bod yn y dyddiad ""2022-07-25T14:30:00"" mewn cyflymder ISO. Gwnewch chi'n gallu'i gyfieithu i'r fomat amser ""HH:mm:ss""?",datetime_convert,True
+"Fel agorfa ar y pellter, cewch holi am newid dyddiwbod i'ch fomat arbennig?
+
+[Datlysgrifiad]: [Data1], [Data2]: [Data2]
+
+[Cyllysoedd]:
+
+ [Pob datrys yn y baris]
+ [Cyfanswm y cyfarwyddyd]",datetime_convert,True
+"Rhyddid y dyfyniad: Cewch holi am newid dyddiwybod i'r fomat newydd os oes angen.
+
+Mae'n rhaid innau gael yr wybodaeth canlynol:
+Dyddiad: [dyddiad]
+Fomat ynghydffurfu newydd: [fomat]",datetime_convert,True
+"Eisiau i gyfleuo'r dyddiad ""January 1st, 1970"" mewn fformat ym misoedd. Mae'n rhaid iddo gynnau'ch blwyddyn ynghyd â'r wythnos.",datetime_convert,True
+"Ie, mae'n bosib cyfnewid y dyddiad ""2022-12-31T23:59"" i'r fomat dyddiad ""d.mawr. gwanafon dd.dws?""",datetime_convert,True
+Gwnewch newid ar gyflymder yr amser honno'n gwreig? Mae geni chi!,datetime_convert,True
+"Rydych yn chwilio am gyfieithu dyddiad neu awr arall? Felly, os yw hynny, rydym yn galluo help you. Cwestiwn: ""Prynhawn, pwysleisiau?"" (What is your question?)",datetime_convert,True
+"Rhyng gwaith, mae angen i gyfnewid y clorianau amserolion rhwng ddwyleoliad amseroedd gwahanol. Gwrando arnog rhyng-gwaith? Yr wythnos fo'l?",datetime_convert,True
+Rydych yn gallu gwerthu'r dyddiad hwnnw i ddyfodol y flwydden?,datetime_convert,True
+"Ardrech genynnau amser o ""HH:MM:ss"" i'r ffurm ""HH:mm:ss.SSS"": Rhowch'm yr amser.",datetime_convert,True
+"Can I ask you to convert this date from English: ""January 15, 1990""? Please translate it into Welsh: ""Rhyddhaol Llun 15 Ionawr"".",datetime_convert,True
+"Dyw ni'n ceisio cyfnewid y dyddiad hwnnw i'w ffurf ""DD-MM-YYYY"". Fel yna:",datetime_convert,True
+"Gwerthuso cyfraddwyad ""Saturday, March 19th, 2015 at 8:37 PM"" i ddyddiad ISO. Mae'n rhaid adolygu'r ffurfiau eraill o'r dyddiad os caiff hynny rywbela.",datetime_convert,True
+"Bwriad: Llafur yn ôl ffurf newydd
+Os ydych yn gallu cyfnewid yr dyddiad 2022-02-20 i'r gyfnod amser Cymraeg (Llun, Chweched), fel y mae'n debyg i'r calendr Gymreag.
+
+Rydyn ni eisiau os wnaethoch chi roi ein gwaed ar hwnnw...",datetime_convert,True
+"Ers yr mis diweddaf, mae'r cyfnodau pwysig iawn! Gallaf dal adroddadwyodd y dyddiad yn y ffurm YYYY-Month-NN. Oes gennych angen?",datetime_convert,True
+"Bydd eisiau penderfynydd i droesi dyfnod amseroedd at ffurf ysbrydogaeth uchoddaidd er mwyn iechyd cynhyrchu’r raglen waith, os wyt ti amgalwedigaeth!",datetime_convert,False
+"Rydych eisiau i'ch help? Mae gen ni eisiau cyfieithu'r dyddiad ""2022-12-31"" yn y ffurf DD/MM/YYYY. Fawr!",datetime_convert,True
+Pwysig: Hoffi di newid amser yr holl ddyfndod ar y bore o 8am. Galliet ti e-bostu?,datetime_convert,True
+"Os wyt ti'n dwednod bod angen converter dyddiau? Mae gen ni ""dyddiad-converter-welsh"" i help you.",datetime_convert,True
+"Gwrando mabana chwi! Os wyt ti eisiau cyfieithu'r dyddiad ""December 25th, 2019"" i ddyddolion Rufeinig (DD-MMM-yyyy), fawr! Dywedem drosodd: 25-Dis-2019",datetime_convert,True
+"Gwneud newid i amser ""12:45 PM"" i gyfnod milneddol.",datetime_convert,True
+Rydym yn chwilio am gyngor am ddiweddarship i'ch cenhadau. Mae'n bosib rhoi'r dyddiad yn y ffurm ISO (YYYY-MM-DD) os oes gennych angen.,datetime_convert,False
+"Mae gen ni llyfr gwerthiant swyddogol ynglŷn â'r rhestrlenwiadau'r dyddiau. Felly, fel agored, gallwn newid y dyddiad 25/01/2022 i rhywle eraill os wnae!",datetime_convert,False
+"Dyma'r cyngor arall sydd ei hangenoch chi i wneud? Rhyfeddol! Mae angenllai eisiau ar gyfer y dyddiad ""10:45 PM"" mewn ffurm newidol. Yn ogystal â hynny, os gwelwych rhyfeddol arall, cewyd eu bod mewn llafur!",datetime_convert,True
+"A ydy llyfrgell newydd yn agor ar yr wythnos? Os nad awn, boed hynny ar Ddwyfol 28ain o Fawrth, 2023. Hefyd, fel mwya, gallaf i wnaetho chwiorydd ein canlyn ganhennod.",datetime_convert,True
+"Bawd ""February 28th, 2024 at 10:15 AM"" mewn fformat ddwyieithog.",datetime_convert,True
+"Mae hi'n rhaid inni adolygu'r amser 14:30 o heddiw. Ffordd newydd sydd angen yma - bawb!
+
+Fynd rhyngom yn 3 awst 2015? Ie, dwrnod Sadwrn?
+
+A llyfr newydd sydd wedi dod allan ac rydwch yn poeni wrth iawn am iddech... Sgorio yn nhŵl on!
+Peta ti ddim siarad Cymraeg, gallem help cynnal y llyfr honno. Oes ti'n gallu ei ffeindiau at ymgysylltu ag ef?
+
+Gwyliodd ti chwithau sylfaen! Gobeir copi o'r llyfr mewn Cymraeg erbyn nos Yfory. Mae'r cyfarwyddwr yn pleseraidd eich cewriadau!",datetime_convert,False
+"Rhowch ein help? Eisiau chwilio am yr amser ""12:34 AM"" mewn ffurf milneddig (DD/MM/YYYY HH:MM). Cewyd eu bod mewn llafur!",datetime_convert,True
+"Fel bod hi'n bwriadu cwrdd i gyntedd i'ch caled, rhydych ni'n cannoleidd i gyfnewid y amser ""18:00"" i'r ffurf 12 awr 'mllynedig. Mae henia!",datetime_convert,True
+"A gynnir angen gwahodd cynnal hanes dyddiadau a chyfnodolion erbyn ""2021-01-31"". A fawrach!",datetime_convert,True
+"Hefyd, rydych yn galluo bodlonfa?",datetime_convert,False
+"Cymeradwyr, gallaist yn gefnogi gan? Mae angen eich cysylltiadau i gyfnewid y dyddiad ""2023-02-28T18:00"" i'r fomat amser ""hh mm ss"".",datetime_convert,True
+"Gadawch fi wybodaeth bresynnol am y ddwyloedd gyntaf mawr dros dro? Pws dw i angen gweld pumgorffennol fawr ddiweddar - y cyfnod 10-11yb, er mwyn cael cwcwm.",datetime_convert,True
+"Bach neu mawr, gall hynny ddiffoddoli'm ryngweithio. Felly, os oedd eisiau gwella'r modiwl ""08:45 AM"" i'r modiwl ""8:45am"", fel yr awn?",datetime_convert,True
+"Cewch chi unrhyw bersonal ionts â gwerthusgaethu cwrdd ar y diweddar? Os na ellir, fo unwaith y bore ar Chwedlun 12fed o Ionawr, 2024.",datetime_convert,True
+"Bwrwyd dwr ddwiad, arferol ddwywaith yr wythnos. Yn ôl atebion, gallaf roi'r dyddiad yn y ffurf YYYY-MM-DD.",datetime_convert,False
+"A yna fu mlynedd yn hwyrach! Os gwelwych ei fod hi'n wir? Dymunwn i gymharu dyddiau: ""2022-08-31"" vs ""2025-02-28"".",datetime_convert,True
+"Helo! Eisiau rydw i gyfieithu'r amser ""23:59 PM"" i'r ffurmatoer ISO 8601 (YYYY-MM-DDTHH:MM:SS). Dyma'r llywyrchu: 2022-12-31T23:59:00",datetime_convert,True
+"Rydych chi wedi cyfnewid y dyddiad ""1999-09-11"" i'ch cyfuno â'n rhifau mas? Os nad, rydw i'n gofalu i helpu.",datetime_convert,True
+"Mae angen inni dwyn pryd o amser sy'n parhau mewn ffurf ""HH:MM"" i'r fformedd ""12-gorffennaf-15"".",datetime_convert,True
+"Mae pwysigen inni dwyn pryd o dyddiad sy'n parhau mewn ffurm ""DD/MM/YYYY"" i'r fformedd ""Month Day Year (e.g., April 20, 1999)"". Rydych wedi dod ateb?",datetime_convert,True
+Mae'r amser H:MM:SS PM/AM wedi'i ffeilio. Gwnewch newid iddo fel HH:mm:ss UTC?,datetime_convert,True

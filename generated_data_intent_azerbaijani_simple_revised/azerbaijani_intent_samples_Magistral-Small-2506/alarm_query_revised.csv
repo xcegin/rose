@@ -1,0 +1,103 @@
+text,label,passed_revision
+Alarma bu gün uzaqlaşdırılmalıdır?,alarm_query,True
+"Xahiş edirəm, desiniz: siz hər hansı bir tarix və ya saat üçün alarma sahibsinizmi?",alarm_query,True
+Səhər saat 7:00-ə alarma qoymuşam? Teyid edin.,alarm_query,True
+Sabah erken uxaq yola çıxacağam. 5:30-dan alarma var?,alarm_query,False
+Bu tarixdə alarma qoymusunuz? Təsdiqləmək üçün yuxarıya baxın.,alarm_query,True
+Bu tarixdə bir alarma varmı?,alarm_query,True
+cə saata 2-dən alarma qoymuşam?,alarm_query,True
+Belə bir vaxtda zənniniz olmasını istəyirsiniz? Onu yoxlamaq lazımdır.,alarm_query,True
+ləcək həftənin cüməsi axşamına alarma qoyulmalıdır.,alarm_query,True
+Siz bu gün alarma qoymusunuzmu?,alarm_query,True
+Bu gün alarma qoyulubmu?,alarm_query,True
+Bu tarixdə heç bir alarma qeyd olunubmur?,alarm_query,True
+arminizi bugünün gündüzü saatində miqayəsə oturubmur?,alarm_query,True
+Bu saatə alarma qoyulmuşdurmu?,alarm_query,True
+zırki ayın 15-dən alarma yoxlanılmalıdır.,alarm_query,True
+Siz bu günü alarm qoyubmusunuz?,alarm_query,True
+Alarm sizin üçün bir gün ayarlanmışdırmi? Bu günü yoxlayın.,alarm_query,True
+Xüsusi bir saat üçün alarm ayarlayıbmışsinizmi?,alarm_query,True
+"aramınızı yoxlayaraq, indi ne vaxta qoyulmuşdur?",alarm_query,True
+Saat 9:30-da zənn qoyulmuşdur mu?,alarm_query,True
+Bu saata alarma qoymuşsunuzmu?,alarm_query,True
+Gözlənilən vaxtda alaram sizin üçün aktivdirmi?,alarm_query,True
+"Xahiş edirəm, bir neçə dəqiqə sonra xəbərdarlama verilsin mi?",alarm_query,True
+lar bu tarixdə alarma miqayesə ediblər?,alarm_query,True
+Bir neçə dəqiqə sonra alarma ixtiyar edəcəyik. Hazırsınız?,alarm_query,True
+Siz bu günü (tarix) uzaqdan quraşdırılmış alarm varmı?,alarm_query,True
+Bu saata alarm ayarlayıb?,alarm_query,True
+iyunda alarma qoyulmuşdurmu?,alarm_query,True
+Bu gün alarma qoyulmuşdurmu?,alarm_query,True
+Həftənin hansı günündə alarminiz çalışacaq?,alarm_query,True
+gün ayın 15-i üçün alarma qoyulubmu?,alarm_query,True
+Alarmanın aktiv olub-olmadığını yoxlayacaq am?,alarm_query,True
+Bu vaxtda zənn qoyulubmur?,alarm_query,True
+Bu gün (hər hansı saatda) alarma sahib olmusunuz?,alarm_query,True
+z bu saatə alarma qoymusunuzmu?,alarm_query,True
+"Qardaşıma telefonunda həftənin hansı günündə alarm var?
+
+(Only Azerbaijani texts are provided as requested.)",alarm_query,True
+lən həftə cümə səhər alarma qoyulubmur?,alarm_query,True
+Saat 8-də alarm olacaqmı?,alarm_query,True
+Sizin üçün hansı gündə alarm var? Onu bilmək istəyirəm.,alarm_query,True
+"Zənniniz var ki, bu saatda zənn var? Yoxlamaq istəyirsinizsə, bunu edin.",alarm_query,True
+"Səbəbi soruşmayaraq, bu saat alarma varmı?",alarm_query,True
+Bugün alarma ixtiyar varmısız? Mən soruşuram.,alarm_query,True
+xın Vaxtlarda Alarmanız Varmı?,alarm_query,True
+Bərdənin səhəri alarma varmi?,alarm_query,True
+Siz bir günün (və ya vaxtın) üçün alarm qoymusunuzmu? Mən bilmək istəyirəm.,alarm_query,True
+Hazırkı vaxtda aktiv olan bir alarma var?,alarm_query,True
+vaxtda siz alarma saxlayırsınızmi?,alarm_query,True
+Siz bütöv ayın 15-i üçün alarma qeyd etmisinizmi?,alarm_query,True
+at 9:30-da alarma qoyulubmu?,alarm_query,True
+Bir gün və ya vaxt üçün alarma yoxsa qoyulubmu?,alarm_query,True
+ğün axşam 8-də alarma varmi?,alarm_query,True
+yük bayramda (Novruz) alarma olacaqmı?,alarm_query,True
+hər saat 7-də alarma varmı?,alarm_query,True
+mə axşamında alarma olacaqmi?,alarm_query,True
+hər saat 8-də alarma qoyulubmu?,alarm_query,True
+Alarminizin olması barəsində müraciət edirmək istəyirəm. Hansı günü (saatını) yadda saxlamışdınız?,alarm_query,True
+Hər hansı bir günün (vaxtının) üçün alarm aktivdirmi? Bilgi verin.,alarm_query,True
+Alarminiz hansı vaxtda səsi var? Gözləyirik.,alarm_query,True
+Sabah saat 7:00-də alarma qoyulubmur?,alarm_query,True
+O vaxtın alarma bakdınız. Var mı?,alarm_query,True
+Sabah saat 7:00-ə alarma qoyulmuşam? Yoxlan.,alarm_query,True
+zırkı vaxta qədər alarma qoyulubmu?,alarm_query,True
+Alarmanızı yoxlayın: bugün ayarlanmışdırmi?,alarm_query,True
+Hələki yatmalıyam. Gecə saata xəsar almamış amın?,alarm_query,True
+cə saat 12-dən sonra alarma varmı?,alarm_query,True
+Biri günün alarma qoyulubmu?,alarm_query,True
+bah saat 7-də alarma qoymuşam? Yoxlan.,alarm_query,True
+vaxtda sizin üçün bir xəbərdarlıq ayarlanmışdır.,alarm_query,True
+gün hansı vaxta alarma olacaqdır?,alarm_query,True
+30-da alarm var?,alarm_query,True
+Xüsusi bir vaxt üçün alarm varmı?,alarm_query,True
+fta sonu günlərində alarma yoxdurmu?,alarm_query,True
+Bu günü ödənilən alarma görəmi?,alarm_query,True
+Siz bu saatda alarma yoxsa qoymusunuz?,alarm_query,True
+Həftənin bu günü üçün alarma varmı?,alarm_query,True
+"Zəruri olduğu halda, alarmanızın aktiv olduğunu təsdiqlədik.",alarm_query,True
+Siz hansı gün üçün alarma qoymuşsunuzmu? Bu günü yoxlayın.,alarm_query,True
+Siz hansı günlərdə alarm ayarlayırsınız?,alarm_query,True
+Bir neçə saat sonra alarmə qoyuram? Sualım var – indi varmı?,alarm_query,True
+Gecənin saatı 12-də alarma olacaqmı?,alarm_query,True
+Alarmanızın indi active olub-olmadığını bilmək istəyirəm.,alarm_query,True
+şam yeməyə alarma saxlamağı unutmuşamsa?,alarm_query,True
+gün saat 8-də alarm varmı?,alarm_query,True
+ftənin cüməsi axşamı saata 8-də alarma varmi?,alarm_query,True
+ftə içində bir dəfə alarma qoymusunuzmu?,alarm_query,True
+bah 7:30-da alarma varmı?,alarm_query,True
+"Alarmanız varmı? Xahiş edirəm, müəyyən bir tarixdə və ya saata görə yoxlayın.",alarm_query,True
+"Gözləyən bir xəbərdarlıq varmı? Məsələn, bu axşam saata görə?",alarm_query,True
+Bu vaxtda alarm aktivdirmi? Yoxlamaq istəyirəm.,alarm_query,True
+yəzişlik üçün saata alarma qoyulmuşdurmu?,alarm_query,True
+Bugün gecə saat 12-yə alarma qoymaq istəyirəm. Yoxlayın.,alarm_query,True
+Bu günün sabahında alarma qoyulmuşam? Tezliklə yola çıxacağam.,alarm_query,True
+Bir günün və ya vaxtının üçün alarma sahib olubmuşam?,alarm_query,True
+armınız bugünkü vaxtdə aktivdirmi?,alarm_query,True
+Ertəsi gündə (cümə) alarma yoxdur?,alarm_query,True
+"Bəli, alarminiz var. Siz nə vaxtı seçdiniz?",alarm_query,True
+Alarma sizin istədiyiniz vaxtda mi aktivdir?,alarm_query,True
+Hələlik heç bir günü alarma qoymayamışam.,alarm_query,True
+Bu vaxtda alarma aktivdirmi?,alarm_query,True
+Həftənin cümə axşamına alarma qoymusunuzmu?,alarm_query,True

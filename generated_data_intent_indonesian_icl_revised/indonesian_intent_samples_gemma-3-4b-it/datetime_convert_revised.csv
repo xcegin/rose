@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Kalau hari ini tanggal 27 Oktober, dan saya ada meeting jam 3 sore di Jakarta, kira-kira jam berapa ya yang sama di London?",datetime_convert,True
+"Bagaimana cara mengetahui selisih waktu antara New York dan Tokyo, lalu ubah pukul 10:00 di New York ke waktu di Tokyo?",datetime_convert,True
+Ubah waktu 9.30 AM yang ada di New York ke waktu lokal di Surabaya.,datetime_convert,True
+"Sekarang jam 8 pagi di Bali, berapa ya jam di New York City?",datetime_convert,True
+Tolong bantu ubah jam ini (17:45) ke format 24 jam ya.,datetime_convert,True
+Bisakah kamu konversikan waktu 10:00 PM di Los Angeles ke format 24-hour clock?,datetime_convert,True
+Jam berapa di London kalau sekarang jam sembilan pagi di Jogja?,datetime_convert,True
+"Kalau hari ini tanggal 17 Agustus, dan saya ada meeting jam 9 pagi di London, kira-kira jam berapa di Jakarta? Tolong bantu ubah waktunya.",datetime_convert,True
+Bisakah Anda mengubah '19 January' menjadi format tanggal lengkap dalam bahasa Indonesia?,datetime_convert,False
+Bagaimana cara mengkonversi 14:00 WIB menjadi format 24 jam?,datetime_convert,True
+Bisa bantu ubah 23:45 menjadi format GMT yang benar?,datetime_convert,True
+"Sekarang jam 8 malam di Bali, tapi nanti kalau pindah ke Tokyo, jamnya jadi berapa? Tolong konversikan waktunya.",datetime_convert,True
+"Konversikan waktu ini, jam 22:00 di Berlin, jadi dalam format GMT.",datetime_convert,True
+"Bisa tolong konversi waktu ini untukku? Sekarang jam 9 pagi di Berlin, kira-kira jam berapa di Manila?",datetime_convert,True
+Ubah jam 14.30 (dua belas empat pulul setengah) sesuai dengan zona waktu lokal saya.  Di mana letak geografis saya supaya Anda bisa mengkonversinya?,datetime_convert,True
+Bagaimana cara mengkonversi waktu 23:45 UTC ke Waktu Standar Indonesia?,datetime_convert,True
+"Sekarang jam 9 pagi di Bandung, tapi saya mau tahu jam berapa di Berlin. Konversikan waktunya dong.",datetime_convert,True
+"Tolong ubah format waktunya ya, sekarang pukul 17:45 WIB, jadi dalam format 24 jam.",datetime_convert,True
+"Waktu di Bali sekarang tengah hari, tapi teman saya bilang jam 9 subuh di New York. Kira-kira selisihnya berapa lama? Tolong konversikan juga.",datetime_convert,True
+Ubah format waktu ini (09:30) menjadi format yang lebih standar.,datetime_convert,True
+"Sekarang jam 9 lewat setengah malam di Surabaya, bagaimana kalau di New York? Jam berapa ya?",datetime_convert,True
+Sekarang jam 8 kurang 30 menit di Bali.  Bagaimana cara mengkonversinya ke UTC?,datetime_convert,True
+"Bisa bantu ubah ""08:30"" menjadi format yang lebih umum seperti ""pagi"" atau ""siang"", ya? Saya cuma pengen tau perkiraan waktunya saja.",datetime_convert,True
+"Tolong bantu aku ubah format waktu ini ya. Sekarang jam 3 lewat setengahnya siang, bisa dikonversikan jadi jam berapa di Berlin?",datetime_convert,True
+"Jika hari ini tanggal 25 Desember, dan saya ada pertemuan pukul 14:00, jam berapa itu di Berlin?",datetime_convert,True
+Tolong bantu ubah jam 7 lewat setengah tujuh pagi di Jakarta menjadi format GMT.,datetime_convert,True
+Sekarang jam 3 lewat 15 menit sore di Medan. Kalau di New York jam berapa ya? Saya butuh tahu perbedaannya.,datetime_convert,True
+"Kalau jam satu siang di London, itu jam berapa ya di Bali?",datetime_convert,True
+Bisa tolong konversikan waktu ini dari GMT+7 ke Waktu Indonesia Barat (GMT+8)? Saya butuh informasi yang akurat.,datetime_convert,True
+"Ada yang tahu, kalau sekarang jam satu siang di Jakarta, berarti jam berapa di Sydney? Dan bagaimana cara mengkonversinya?",datetime_convert,True
+"Jika saat ini pukul 14:00 di Medan, berapakah waktunya di Seoul? Tolong konversikan.",datetime_convert,True
+"Aku mau tanya, kalau sekarang jam 9 subuh di Bandung, jam berapa nanti sore di Sydney? Konversikannya dong.",datetime_convert,True
+"Kalau hari ini tanggal 27 Oktober, dan saya ingin tahu bedanya dengan tanggal 5 November di Bali, bagaimana caranya?",datetime_convert,True
+"Ubah jam 8 pagi menjadi milidetik ya, supaya lebih jelas waktunya.",datetime_convert,True
+"Kalau di Jakarta sekarang pukul 14.00, bagaimana dengan waktu di New York? Tolong konversi ya.",datetime_convert,True
+"Jika sekarang pukul 8 pagi di Jogja, berapakah waktu yang sama di New York?",datetime_convert,True
+"Bisa bantu ubah ""14:00"" menjadi format Waktu Indonesia Barat (GMT+7)?",datetime_convert,True
+"Ada yang tahu, kalau di Berlin sekarang jam 2 lewat tengah hari, itu berarti jam berapa di Manila? Saya butuh bantuan konversi waktunya.",datetime_convert,True
+"Kalau hari ini tanggal 10 Agustus, dan saya ingin tahu jam berapa di New York City, bagaimana caranya?",datetime_convert,True
+"Aku lagi meeting online sama kolega yang ada New York. Kalau sekarang jam 8 malam di sini (Indonesia), jam berapa di New York? Tolong konversi waktunya.",datetime_convert,True
+Sekarang jam 7 pagi di Jogja. Kalau di Seoul jam berapa juga? Saya butuh informasi lengkapnya.,datetime_convert,True
+"Jika hari ini tanggal 17 Agustus dan saya ada di Jakarta, jam berapa ya di New York?",datetime_convert,True
+"Bisa tolong konversikan ""08:00"" menjadi format Indonesia saja?",datetime_convert,True
+Ubah waktu ini menjadi format internasional: 13:15 - Jakarta – IDT. Terima kasih sebelumnya!,datetime_convert,True
+"Kalau hari ini tanggal 10 Agustus dan saya ada meeting jam 9 pagi di Surabaya, jam berapa itu di New York?",datetime_convert,True
+Tolong konversikan 9:30 AM EST ke waktu Indonesia Barat.,datetime_convert,True
+"Saya ada waktu 10:15 AM, tapi lagi di zona GMT+7. Boleh minta ditampilkan dalam Waktu Universal Terkoordinasi (UTC)?",datetime_convert,True
+"Ubah format tanggal ""17/08/2024"" menjadi format Indonesia yang biasa (dd/mm/yyyy).",datetime_convert,True
+Ubah saja jam 9.15 pagi menjadi format 24 jam untuk menunjukkan waktunya secara standar.,datetime_convert,True
+"Kalau hari ini tanggal 27 Oktober, dan saya ingin tahu jam berapa di Tokyo, bagaimana caranya?",datetime_convert,True
+"Jika sekarang pukul 10 pagi di Tokyo, maka jam berapa di Manila? Tolong beritahu saya hasil konversinya.",datetime_convert,True
+Bagaimana cara mengubah jam 9.30 pagi menjadi format 24 jam?,datetime_convert,True
+Tolong ubah waktu ini dari GMT+7 ke Waktu Indonesia Barat (GMT+7/WIB). Saya perlu tahu jamnya sekarang.,datetime_convert,True
+"Kalau sekarang tengah hari di Medan, kira-kira jam berapa ya di Tokyo? Tolong dihitungin donk.",datetime_convert,True
+Apa perbedaan waktu antara Sydney dan Manila saat ini? Tolong tunjukkan perbedaannya dalam bentuk jam dan menit.,datetime_convert,True
+Tolong konversi waktu ini dari UTC ke Waktu Standar Indonesia (WST).,datetime_convert,True
+"Jika hari ini adalah Jumat, 1 November, dan saya berada di Berlin, maka besok hari Kamis, 2 November, akan menunjukkan pukul berapa di Jakarta? Tolong konversikan.",datetime_convert,True
+"Sekarang jam 8 pagi di Bandung, bagaimana dengan waktu di Tokyo? Tolong konversikan.",datetime_convert,True
+Tolong ubah zona waktu dari Waktu Indonesia Barat (WIB) ke Waktu Standar Timur (EST). Saya butuh informasi pastinya.,datetime_convert,True
+Tolong konversikan waktu 14:00 GMT+7 ke dalam format lokal di Surabaya.,datetime_convert,True
+"Ubah format waktunya ya, dari ""15:30"" menjadi ""empat belas titik tiga pulul"".  Apalagi sekarang jam segini di Jogja.",datetime_convert,True
+"Mau tanya, kalau waktu di Bali sekarang tengah hari, berarti di New York jam berapa ya kira-kira? Konversi waktunyaหน่อย吧。",datetime_convert,True
+"Kalau sekarang jam 9 pagi di Singapura, jam berapa di Paris?  Konversinya pakai zona waktu ya.",datetime_convert,True
+"Ubah saja waktu ini, pukul 3 lewat 10 jadi format yang benar. Saya butuh bantuan!",datetime_convert,True
+Ubah format tanggal ini menjadi format Indonesia: 17/08/2024,datetime_convert,True
+"Jika saat ini pukul 7 siang di Surabaya, jam berapa itu di Tokyo? Beri tahu saya ya.",datetime_convert,True
+Bisa minta bantuan untuk mengubah waktu ini dari UTC ke Waktu Standar Indonesia (WST)? Saya butuh tahu jamnya dengan tepat.,datetime_convert,True
+Ubah waktu 7 PM menurut GMT ke waktu lokal Jakarta.,datetime_convert,True
+"Lagi nyiapin acara ulang tahun anakku, pengen tau kalau nanti acaranya jam 3 sore di Surabaya, jam berapa di Sydney? Terima kasih banyak!",datetime_convert,True
+"Kalau sekarang jam delapan pagi di Yogyakarta, bagaimana dengan waktu di Seoul?",datetime_convert,True
+"Ubah jam ini dari WIB ke GMT, lalu kasih tahu bedanya dengan waktu di New York.",datetime_convert,True
+Bisa tolong ubah jam 7 pagi UTC menjadi jam lokal di Surabaya? Aku butuh tahu jam pastinya.,datetime_convert,True
+"Tolong dong, kalau hari ini tanggal 17 Agustus, itu besok tanggal berapa ya? Tolong konversikan ke format Indonesia yang biasa.",datetime_convert,True
+"Saya ingin tahu, kalau di Tokyo sedang jam 10 malam, berarti di Indonesia bagian timur jam berapa? Konversi waktunya dong!",datetime_convert,True
+"Jika hari ini tanggal 17 Agustus, dan saya sedang di London, berapakah tanggalnya di Jakarta?",datetime_convert,True
+"Kalau sekarang di Sydney jam 8 malam, itu berarti jam berapa ya di Indonesia bagian timur?",datetime_convert,True
+Ubah waktu 15.00 UTC menjadi waktu lokal di Surabaya.,datetime_convert,True
+"Kalau sekarang jam 2 lewat tengah malam di Medan, kira-kira jam berapa di Buenos Aires? Beri tahu saya juga zona waktunya.",datetime_convert,True
+"Tolong bantu ubah timezone ya, sekarang jam delapan pagi di Jakarta, tapi teman saya ada di New York, jam berapa dia?",datetime_convert,True
+Tolong konversi waktu ini dari UTC ke Waktu Standar Indonesia Barat (WIB).,datetime_convert,True
+"Bisakah kamu mengubah ""3 PM"" menjadi format yang lebih jelas dalam satuan WIB?",datetime_convert,True
+"Kalau sekarang jam tujuh kurang seperempat di Surabaya, kira-kira jam berapa di Tokyo?",datetime_convert,True
+Ada perbedaan waktu antara Medan dan Singapura. Bisakah kamu konversikan jam 2 siang di Medan ke jam di Singapura?,datetime_convert,True
+"Ubah format waktunya dong, dari 14:30 menjadi format yang lebih mudah dibaca.",datetime_convert,True
+"Bisa tolong ubah format waktunya jadi ""gregorian"" dari ""10:30 malam""?  Waktu itu ada di Surabaya.",datetime_convert,True
+"Jika di New York sekarang pukul dua siang, berapakah waktunya di Brasilia?",datetime_convert,True
+"Kalau hari ini tanggal 27 Oktober, dan saya ada meeting jam 3 siang di New York, kira-kira jam berapa ya di Jakarta?",datetime_convert,True
+"Tolong bantu ubah format waktunya, dari ""8:45 AM"" menjadi ""08.45"".",datetime_convert,True
+"Kalau hari ini tanggal 27 Oktober, dan saya ingin tahu bedanya dengan waktu di Tokyo, bagaimana caranya?",datetime_convert,True
+"Saya ingin tahu, kalau hari ini tanggal 15 Agustus, dan sekarang jam 14:00 WIB, maka tanggal dan waktu tersebut dalam Waktu Universal (UTC) adalah apa?",datetime_convert,True
+"Jika sekarang pukul 9 pagi di Osaka, berapakah waktunya di Manila?",datetime_convert,True
+Tolong konversi waktu 03:15 UTC ke waktu lokal Jakarta.,datetime_convert,True
+"Sekarang jam 9 pagi di Jogja, lalu jam berapa di Tokyo? Tolong beritahu saya perbedaannya.",datetime_convert,True
+Ubah format waktu ini (14.30) menjadi format 14:30.,datetime_convert,True
+"Bisa bantu ubah ""3 PM"" jadi format waktu yang benar di Jakarta?",datetime_convert,True
+"Sekarang jam 9 lewat setengah malam di Tokyo, kira-kira jam berapa di New York? Tolong dikonversikan.",datetime_convert,True
+"Kalau hari ini tanggal 15 Agustus 2024 jam 14:00 WIB, itu berapakah di Tokyo?  Konversikan juga ke Korea Selatan ya.",datetime_convert,True
+Konversi waktu dari GMT+7 ke Waktu Indonesia Barat. Saya penasaran hasilnya.,datetime_convert,True
+Bisa tolong ubah jam ini ke detik juga? Sekarang jam setengah sembilan pagi di Medan.,datetime_convert,True
+"Jika sekarang pukul 14.00 di Bangkok, maka berapakah waktu tersebut dalam Waktu Indonesia Barat (WIB)?",datetime_convert,True

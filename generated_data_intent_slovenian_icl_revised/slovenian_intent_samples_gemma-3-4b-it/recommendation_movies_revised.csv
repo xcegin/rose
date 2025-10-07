@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Potrebujem priporočila za romantike, ampak ne sme biti pretirano sladkorna. Kaj mi svetuješ?",recommendation_movies,True
+Želim videti dober sci-fi film. Lahko mi pomagate?,recommendation_movies,True
+"Se še vedno prikazuje ""Inception""? Če da, kako sem lahko obvesten?",recommendation_movies,True
+Želim videti novega Toma Cruiseja na velikem ekranu – priporoči mi njegov nedavni film.,recommendation_movies,True
+"Priporoči mi francoški film iz zadnjih let, ki ni zelo znan.",recommendation_movies,True
+"Spremenil sem svoje preference, želite mi ponuditi filme, ki temežno ustreza ‘sci-fi’?",recommendation_movies,True
+"Potrebujem priporočilo za romantiko, da bi se sprostila po dolgem dnevu.",recommendation_movies,True
+"Kje lahko vidim nove slovenske filme? Potrebujem seznam kinodvorov, kjer jih predvajajo.",recommendation_movies,True
+Kje se danes predvaja 'Parasite'? Potrebujem informacije o igralnicah.,recommendation_movies,True
+Morem pa iskati nekaj primernega za družino s starši in otroki - kakšno zabavno zgodbo?,recommendation_movies,True
+"Potrebujem priporočno za romanterski film, da bi si jo ogledal z ženo.",recommendation_movies,True
+"Potrebujem dober triler, ki me ne bo sprožal. Priporoči mi enega.",recommendation_movies,True
+"Bistra, potrebujem priporočila za romantike, vendar brez zelo trpljivih koncev – malo zabavne romance prosim.",recommendation_movies,True
+Želel bi si ogledat film o vesolju - imaš kakšno idejo?,recommendation_movies,True
+Prikaži mi seznam znanih slovenskih filmov iz zadnjih let.,recommendation_movies,True
+Ali imaš priporočilo za dober sci-fi film? Želim si ogledati kaj novega.,recommendation_movies,True
+"Ali imaš kar zdaj na voljo kakšno priporočilo za igrano produkcijo, ki jo imam lahko gledal preko Netflixa?",recommendation_movies,True
+Ali imaš kakšno priporočilo za družinsko zabavo - dober animirani film?,recommendation_movies,True
+"Potrebujem predlog za romantiko, nekaj lepsega za zvečer.",recommendation_movies,True
+"Morem iskati romantiko, ampak ne nekaj zelo depresivnega. Priporoči mi kaj lepsega.",recommendation_movies,True
+"Mlačin, imam danes prost zato sem rada/rad za priporočo novega filma. Kaj bi bilo to?",recommendation_movies,True
+"Prikaži mi urnik filmov v Cine Celje naslednji teden, kjer so na voljo tudi animirani filmi za otroke.",recommendation_movies,True
+"Želim vedeti, katere filme imajo dobre ocene na IMDb.",recommendation_movies,True
+"Predvidevam, da si želiš ogledati komedijo. Katero vam pride na misli?",recommendation_movies,True
+"Kje lahko danes gledam film ""Parasite""? Je še vedno v rdeči prevodi?",recommendation_movies,True
+Potrebujem priporočno srbsko-slovensko igrano produkcijo zadnjih let.,recommendation_movies,True
+"Ali imaš neko priporočilo za triler, ki bi bil res napet? Želim si malo pospraviti misli s pogledom na strašno zgodbo.",recommendation_movies,True
+"Morem pa iskati nekaj zabavnega za družino, magari animiranega filma.",recommendation_movies,True
+"Želel bi vedeti, katere vrhunske kriminalne drame so šle nedavno v kino.",recommendation_movies,True
+Kje pa lahko gledam italijanščino z angleško podnico? Priporoči mi film.,recommendation_movies,True
+"Potrebujem priporočilo za kvaliteten sci-fi film, ne kamionada.",recommendation_movies,True
+Ali imaš kakšno priporočilo za animirani film za odrasle?,recommendation_movies,True
+"Razmišlam o filmu za vikend. Predlogi za romanterske komedije, ki so dobre za pariško večerjo?",recommendation_movies,True
+Ali imate kakšno priporočo za srhljivke s Peterem Sellersjem?,recommendation_movies,True
+"Ali veste, katerejnega filma trenutno velja, da je najbolj popularnega med mladimi?",recommendation_movies,True
+"Želel/-a bi videti novo srhljivka, ki jo kritiki hvalijo – priporoči mi eno.",recommendation_movies,True
+"Prikaži mi seznam popularnih slovenskiofilmov, ki so dobili nagrado na festivalu v Ptuju.",recommendation_movies,True
+Spremeni urnik prikazovanja in pokazuj samo filme žanra sci-fi - sem zelo zainteresiran/a za novele iz tega področja.,recommendation_movies,True
+"Ali imaš priporočilo za dober sci-fi film, če sem že pogledal Interstellar?",recommendation_movies,True
+Seznam mi tri dobre filme z Oskarjem za režisersko storitev.,recommendation_movies,True
+"Želela bi vedeti, katere igralci so v filmu “Nož” (Knife).",recommendation_movies,False
+"Slišal sem, da ima novi film ""Oblak"" dobri kritike - bi mi ga lahko priporočili?",recommendation_movies,True
+"Ali veste, kateri film dobrih ocen je bil premieriran zadnji mesec? Želim rezervirat mesto.",recommendation_movies,True
+Se pozna kakšen dober akcijski film? Želim nekaj napetega.,recommendation_movies,True
+Se išče kdo dober horror film? Želim nekaj strašnega!,recommendation_movies,True
+"Potrebujeva film za dva, raje kriminalistična z elementom napetosti. Kak pa ti svetuješ?",recommendation_movies,True
+"Želim videti nekaj novega, kar ima dobre ocene. Lahko mi pomagate?",recommendation_movies,True
+Potrebujem priporočitve za filmske trilogije –kaj bi bilo vredno videt?,recommendation_movies,True
+Sem zelo navdušen nad Leonardo DiCapriom. Pripravi seznam njegovih najboljših filmov.,recommendation_movies,True
+Kakšen romantčni film bi bil primeren za spremljanje z partnerjem?,recommendation_movies,True
+"Potrebujem predlog za romantiko, vendar ne pretirano sladkorček.  Kaj se zadnje čase vrte v bioskopih?",recommendation_movies,True
+"Slišal sem, da je ""Everything Everywhere All at Once"" odlična stvar - kako je sploh?",recommendation_movies,True
+Želim videti nekaj srhljivih trilerjev. Lahko mi pomagajo s priporočili?,recommendation_movies,True
+Se išče dobra avantura? Predlagate mi kakšno?,recommendation_movies,True
+Sem zelo rada oboževalka kriminalk.  Predlagas mi kar neki novega?,recommendation_movies,True
+Kateri je trenutno najboljrecenši film na Slovenski celinski sceni?,recommendation_movies,True
+Seznam mi nekaj smešnih slovenskih filmov.,recommendation_movies,True
+"Želel/a bi videl/gledal nedavnega filma, ki je dobil dobre ocene kritikov. Lahko mi pomagajoš?",recommendation_movies,True
+"Prikaži mi seznam slovenskih filmov iz zadnjih let, ki so dobri kritike.",recommendation_movies,True
+"Priporoči mi srhljivko, ki je šla nedavno v kino.",recommendation_movies,True
+"Predvidevaš, da mi lahko svetuješ film s Tomažom Kranjem v glavi?",recommendation_movies,True
+Priporoč mi akcijski film s superjunaki – nekaj res dobrih.,recommendation_movies,True
+Kje lahko dobim informacije o aktualnih premierah in ocenah filmov?  Bi rad/ratal predlogi?,recommendation_movies,True
+Želim videti nekaj čisto drugega kot znanstvena fikcija. Lahko mi pomagate s poroko?,recommendation_movies,True
+"Ali si lahko priporočaš že kar nekaj romantike, ampak brez pretirane sentimentalnosti?",recommendation_movies,True
+Se pozanimaš za nasvet glede na moj želodec - rada/radasem komedije s pikantnimi situacijami.,recommendation_movies,True
+"Želim videti novo srhljivka, če ima dobrih igralcev.",recommendation_movies,True
+"Potrebujem nasvet – iskala bi sem podoben film kot ""Insidious"". Kaj mi priporočate?",recommendation_movies,True
+"Se še vedno poskušaš iskati nove filme? Lahko mi poveš, katere žanre ti spadajo pod ""ljubil""?",recommendation_movies,True
+"Sem zelo navdušen nad glasbenim filnom, povezanem z rock 'n' rollom – imas kaj za mojo željo?",recommendation_movies,True
+Spremeni seznam priporočenih filmov na zgodbe o ljubezni.,recommendation_movies,True
+Morda si želim pogledati novo srbsko čustveno zgodbo – imate kakšno priporočno?,recommendation_movies,True
+"Želim videti dober sci-fi film, če imate kakšno idejo?",recommendation_movies,True
+Želel bi videti nekaj zabavnega za vikend. Lahko mi pogledaš katere komedije so zdaj na voljo?,recommendation_movies,True
+"Želim si ogledati komedijo, vendar ne vem katerega. Lahko mi pomagate z izbiro?",recommendation_movies,True
+Se išče dober horror film za pogledat? Lahko mi pomagate?,recommendation_movies,True
+Se išče dober horror film za pogledat zvečer?,recommendation_movies,True
+Kje lahko vidim dobre znanstvene fantastične filme tukaj v Ljubljani?,recommendation_movies,True
+"Se išče dober sci-fi film, če ima kdo kakšno idejo?",recommendation_movies,True
+Ali imaš kakšno dober horror z elementi psihološkega tranzu?,recommendation_movies,True
+Kje lahko v Ljubljani dobim informacijo o premiernih filmih tega tedna?,recommendation_movies,True
+Želim videti kriminalistični triler z odličnimi igralci. Kaj bi ti svetoval/a?,recommendation_movies,True
+Seznam filmskih priporočil za družino z otroci?,recommendation_movies,True
+"Ali veste, kjer lahko dobim informacije o premierah novembra? Želel bi si ogledati novega Toma Cruisea.",recommendation_movies,True
+"Mi lahko priporočiše komedičnost, če imam slab dan?",recommendation_movies,True
+Ali imajo danes premier novega animiranega filma? Kje bi ga lahko našel/našla?,recommendation_movies,True
+Potrebujem predlog za romantiko – nekaj lepsega in srhljivca.,recommendation_movies,True
+"Želim videti dober triler, imaš kakšno idejo?",recommendation_movies,True
+"Najboljša komedija letošnjega leta, kar vam pride na misli?",recommendation_movies,True
+"Slišal/a si neki novi horror film? Priporoči mi ga, če je res grozan.",recommendation_movies,True
+"Potrebujem idejo za romantiko za praznovanje valentinovega dne, priporoči mi nekaj lepsega.",recommendation_movies,True
+Moji otroci želijo videti animiranega junaka. Lahko mi svetujete kakšen?,recommendation_movies,True
+Se iščeš nekaj zabavnega za vikend? Predlagi mi akcijsko zamezo.,recommendation_movies,True
+"Sem zelo navdušen/-a nad japonskimi animiranimi filmi, priporoči mi katerega si danes žela/želes pogledati.",recommendation_movies,True
+Želim videti novo slovenski film. Kje se sedaj sploh predvaja?,recommendation_movies,True
+"Ali imaš kakšno sugestijo za trilerje, ki bi me res ujeli in pustili brez sape? Želim nekaj napetega!",recommendation_movies,True
+Seznam mi tri dobre filme za družino z otroki – moramo imeti zabavno večer.,recommendation_movies,True
+Ali imate kar kakele dobre horrorjev za pogledat danes zvečer?,recommendation_movies,True
+"Se pozabiš, katerega filma si hotel/a pogledat danes zvečer?",recommendation_movies,True
+"Potrebujem filmsko priporočo za družino z otroki, nekaj zabavnega in primernega za vse starosti.",recommendation_movies,True

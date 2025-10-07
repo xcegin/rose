@@ -1,0 +1,116 @@
+text,label,passed_revision
+"Gibt es irgendein großes Event-Kino-Programm, das man online anzeigen kann? Ich möchte gerne sehen was in meiner Stadt los ist.",recommendation_movies,True
+"Gibt es Filme, die sich vor allem an Kinder richten? Wir suchen etwas Passendes für unsere Party morgen Abend.",recommendation_movies,True
+"Empfehle dir mal ""The Shawshank Redemption"" - das ist ein wirklich großartiger Film!",recommendation_movies,True
+Welche Art von Filmmusik bevorzugt du? Sollen es Rock-Musiken oder klassische Musik sein?,recommendation_movies,False
+Muss leider sagen: Ich habe nicht viel Erfahrung mit Netflix-Recommendationen... Aber ich könnte dir sicher einige Klassiker nahelegen oder dir helfen suchen nach einem bestimmten Genre/Film-Thema. Wie kannst ich dir weiterhelfen?,recommendation_movies,True
+"Gibt es einen guten Horrorfilm aus dem Jahr 2022, den ich unbedingt schauen muss?",recommendation_movies,True
+"Welcher Film würde dir dir am meisten gefallen, wenn du zwischen Science-Fiction und Fantasy wählen könntest?",recommendation_movies,True
+"Solltest du diesen Film anschauen? Ich höre so viele positive Bewertungen.
+Kannst du mir einen guten Sci-Fi-Film für das Wochenende empfehlen?
+Empfiehl mir einen Film aus dem Jahr 2020.
+Welche Filme werden in Berlin gezeigt?
+Informiere mich bitte über die neuesten Horrorfilme.",recommendation_movies,True
+"Sag mir, was los ist? Ich suchte nach einem neuen Film und hör immer wieder von ""Titanic"". Ist das wirklich so gut wie alle behaupten?",recommendation_movies,True
+"Finde mir bitte einen Horror-Film, der sich gut angeschaut gibt und nicht allzu lang dauert.",recommendation_movies,True
+"Wie viele Filmtitel gibt es, die sich um Liebe und Beziehungen drehen? Ich würde gerne mal was Romantisches gucken.",recommendation_movies,True
+Was sind gute Filme für eine Nacht allein?,recommendation_movies,True
+"Gibt es Filme, die sich gut für ein Date eignen? Wir suchen etwas Romantisches und humorvollen!",recommendation_movies,True
+"Suche nach Filmen, die in meiner Nähe gezeigt werden und haben mindestens 7/10 bei IMDB.",recommendation_movies,True
+Welcher Film war am erfolgreichsten im Jahr 2020?,recommendation_movies,True
+"Sage mir bitte, welcher Film ist am besten und sollte ich ihn unbedingt schauen.",recommendation_movies,True
+"Kannst du mir einige gute Actionfilme empfehlen?
+
+Ich brauche eine Übersicht für meinen nächsten Filmabend und würde gerne wissen, was man aktuell im Kino oder auf Streamingplattformen anbietet.",recommendation_movies,True
+"Sag mir was losgeht am Freitagnachmittag im Kino und ob ""The Shawshank Redemption"" auch hier zu sehen ist.",recommendation_movies,True
+"Sag mir was du kannst, um eine gute Action- Komödie zu finden?",recommendation_movies,True
+Sollten Sie Filme mit Science-Fiction-Themen haben?,recommendation_movies,True
+"Welche Filme würden Ihnen sagen, dass sie absolut müssen gesehen werden? Eine Liste mit Must-Sees wäre super!",recommendation_movies,True
+"Woher können wir den neuesten Bond-Film legal streamen?
+Gibt es Filme, die so wie ""Forrest Gump"" sind?
+Wenn wir uns nach einer Weihnachts-Turkey-Party wieder munter fühlen, brauchen wir etwas richtig gut.",recommendation_movies,True
+Kannst du mir eine gute Action-Comedy an die Hand geben?,recommendation_movies,True
+"Ich bin auf der Suche nach einem neuen Film. Empfiehlst du ""Die Eiskönigin"" oder ist sie nicht so gut?",recommendation_movies,True
+Empfiehlt Ihnen einen Film aus dem Jahr 1999?,recommendation_movies,True
+Ich würde gerne einige Empfehlungen für gute Filme erhalten.,recommendation_movies,True
+"Wo kann ich in Hamburg einen Film ansehen, wenn er nicht im regulären Programm des Cinemas ist?",recommendation_movies,True
+Wie kann ich am besten auf neue Filme informiert bleiben? Empfiehlt dir dich einem bestimmten Kanal oder Newsletter?,recommendation_movies,True
+"Gibt es in Hamburg aktuell eine tolle Komödie im Kino, die man nicht missen sollte? Informiere mich bitte!",recommendation_movies,True
+Was sind gute Filme für eine langweilige Freitagsnachmittag?,recommendation_movies,True
+Wie kann ich auf eine gute Action-Comedy stoßen?,recommendation_movies,True
+"Was sind die besten Romcoms, die aktuell in den Kinos laufen?",recommendation_movies,True
+"Spielenden Film, der sich an meine Geschmacksrichtungen angepasst hat.",recommendation_movies,True
+"Recommending Movies for You!
+
+Empfiehlle mir einige gute Actionfilme, die kürzlich erschienen sind.",recommendation_movies,True
+Gibt es aktuell interessante Sci-Fi-Filme?,recommendation_movies,True
+"Sind es viele Leute, die ""Spider-Man"" gesehen haben und das geliebt haben? Ich würde gerne wissen, ob dieser Film auch für mich geeignet ist.",recommendation_movies,True
+"Ich habe gehört, dass ""Titanic"" eines der schönsten Films aller Zeiten ist. Kannst du mir noch einige weitere solche Filme empfehlen?",recommendation_movies,True
+Lass uns gemeinsam einige unserer liebsten Comedys sehen.,recommendation_movies,True
+"Empfiehlsome Serien, die ich nach dem Abitur schauen kann.",recommendation_movies,True
+"Hilf mir, den passenden Film zu finden! Ich bin in einer Woche frei und würde gerne etwas sehen, aber was gibt's Neues und Gutes?",recommendation_movies,True
+"Sag mir, welcher Film am besten zu meiner Vorliebe passt.",recommendation_movies,True
+Ich brauche einige Empfehlungen für gute Filme. Kannst du mir mal eine Liste mit guten Actionfilmen ausgeben?,recommendation_movies,True
+"Sag mir Empfehlungen für Filme, die sich lohnen zu sehen.",recommendation_movies,True
+Welcher neueste Thriller wird bald auf Netflix erscheinen?,recommendation_movies,True
+Sag mir bitte was dein Lieblings-Film ist und warum du ihn magst.,recommendation_movies,False
+Kannst du mir eine Liste mit den besten Horrorfilmen des letzten Jahres liefern?,recommendation_movies,True
+"Welche Filmgenres gibt es, die ich als Frau interessanter finde?",recommendation_movies,True
+Kannst du mir einige Empfehlungen für Actionfilme geben?,recommendation_movies,True
+"Empfehle mir einen Film, der sich gut ansieht und nicht zu langweilig ist. Ich bin auf Suche nach einem spannenden Thriller!",recommendation_movies,True
+"Gibt es Filmmomente, die man unbedingt im Kino melden sollte?",recommendation_movies,True
+"Kannst du mir helfen, den richtigen Film zu finden? Mein Freund will gerne einen Horror-Film schauen und fragt sich, ob ""The Shining"" noch gut ist.",recommendation_movies,True
+Recommende mir Action-Filme mit einer Starbesetzung.,recommendation_movies,True
+"Sicherlich kannst du mir einige gute Thriller-Filme empfehlen, oder nicht?",recommendation_movies,True
+"Was ist dein Empfehlung für einen guten Sci-Fi-Film, der ziemlich bekannt ist?",recommendation_movies,True
+"Kannst du mir einige gute Serien vorschlagen, falls ich nicht genug Zeit habe, um Filme anzuschauen?",recommendation_movies,True
+"Zeige mir alle neuen Marvel-Superheldenfilme, die nächstes Wochenende ankommen.",recommendation_movies,True
+"Gibt es einen Film, der sich lohnt, weil er sehr realistisch ist?",recommendation_movies,True
+"Gibt es Filme, die sich für Kinder eignen? Ich benötige Empfehlungen.",recommendation_movies,True
+Reicht dir eine Empfehlung für gute Actionfilme?,recommendation_movies,True
+"Empfehlen Sie bitte Filme, die in den letzten zwei Wochen erschienen sind. Ich bin immer nach neuen Filmen ausgerichtet!",recommendation_movies,True
+"Kannst du mir sagen, wie manche Leute ""Titanic"" noch geschaut haben? Sollen wir es auch sehen oder hat das Zeitliche abgelaufen?",recommendation_movies,False
+"Gibt's einen tollen Horror-Film, der so wie 'Hereditary' ist?",recommendation_movies,True
+Was sind die besten Sci-Fi-Filme aller Zeiten?,recommendation_movies,True
+Empfiehle mir einige Actionfilme aus dem vergangenen Jahr!,recommendation_movies,True
+Welche Filmmusiken kannst du mir empfehlen? Ich bin Fan von Hans Zimmer!,recommendation_movies,True
+"Empfiehl mir einen Film aus dem Genre Science Fiction, der zuletzt auf DVD rausgekommen ist.",recommendation_movies,True
+Welche aktuellen Kinofilme sind wirklich worth watching?,recommendation_movies,True
+Kannst du mir eine gute Actionserie vorschlagen?,recommendation_movies,True
+"Ich suche nach einem Film, der auf Netflix ausgestrahlt wird und keine deutsche Sprache enthält.",recommendation_movies,True
+"Sollten Sie ""Inception"" als must-see-Film betrachten? Ich habe ihn noch nicht gesehen und interessiert sich sehr für Sci-Fi-Thriller.",recommendation_movies,True
+"Kannst du mir bitte einige Netflix-Filme aus dem Genre Thriller empfehlen, die ich noch nicht gesehen habe?",recommendation_movies,True
+"Sollen Filme mit Tom Hanks immer noch gut sein? Gibt es solche Filme, die ich sehen sollte?",recommendation_movies,True
+Was sind gute Actionfilme?,recommendation_movies,True
+"Könnten Sie mir einige Netflix-Titel nennen, die es in den letzten drei Monaten hinzugefügt hat? Ich suche nach Neuem und spannenden Inhalten.",recommendation_movies,True
+Könntest du mir eine Liste mit den besten Actionfilmen dieser Woche geben?,recommendation_movies,True
+Informieren Sie mich bitte über die neuesten Kinofilme im Genre Fantasy.,recommendation_movies,True
+Ich suche nach guten Filmen für eine Party. Kannst du mir einige Empfehlungen machen?,recommendation_movies,True
+"Gib uns einige Tipps für ein perfektes Kinobesuch.
+Was ist dein Lieblings-Star Wars-Film?
+Vielleicht kennen Sie unseren Freund, der jüngst seinen ersten Film ins Kino gebracht hat... Wir möchten ihn unterstützen!",recommendation_movies,True
+"Empfiehl mir einige Filme, die kürzlich erfolgreich waren.",recommendation_movies,True
+"Empfiehle einem Freund einen Film, den er unbedingt ansehen sollte.",recommendation_movies,True
+"Reicht es dir Empfahlungen für Filme an, die auch Frauen ansprechen?",recommendation_movies,True
+"Hast du zufällig Kenntnis davon, wann ""The Shawshank Redemption"" an einem bestimmten Tag im Kino zu sehen sein wird?",recommendation_movies,True
+"Ich suche nach Filmen, die sich gut als Background-Musik eignen. Kannst du mir einige Empfehlungen geben?",recommendation_movies,True
+Wie viele gute Thriller gibt es in Deutschland?,recommendation_movies,True
+"Ich suche nach Filmen, die in Berlin laufen. Kannst du mir helfen?",recommendation_movies,True
+Kannst du mir eine Liste der neusten Horrorfilme an die Mail schicken?,recommendation_movies,True
+"Empfiehl mir einige gute actionfilme, die kürzlich erschienen sind.",recommendation_movies,True
+"Sicherlich kann ich dir einige spannende Filmtipps geben!
+Wenn Sie sich nach einem guten Film umsehen möchten, rate ich Ihnen ""John Wick"" oder ""The Dark Knight"".
+Lassen Sie uns noch ein paar weitere Filme anfordern!",recommendation_movies,True
+"Informiere mich bitte über die neuesten Kinofilme im Kino ""Filmtheater"" in München.",recommendation_movies,True
+"Könntest du mir Film-Tipps geben, die sich auf Netflix finden lassen?",recommendation_movies,True
+Sicherlich kann ich dir eine Liste von guten Filmen aus verschiedenen Genres anbieten. Welches Genre interessiert dich am meisten?,recommendation_movies,True
+"Könntest du mir einen Film empfehlen, den ich an meinem nächsten Wochenende gucken könnte?",recommendation_movies,True
+Ich brauche eine Empfehlung für Filme. Kannst du mir einige gute Actionfilme aus dem letzten Jahr anbieten?,recommendation_movies,True
+Ich brauche Empfehlungen für gute Filme.,recommendation_movies,True
+"Kannst du mir einige Drama-Filme an die Hand geben, die auf Netflix zu sehen sind?",recommendation_movies,True
+Welcher Film war am besten besucht worden in Berlin letzten Samstagabend?,recommendation_movies,True
+Ich habe kürzlich sehr viel Spaß bei einem Actionfilm und würde gerne mehr solcher Filmen finden. Kannst du mir helfen?,recommendation_movies,True
+Wo kann man im Moment in Berlin einen tollen Thriller gucken?,recommendation_movies,True
+"Wie kann ich Filme finden, die sich auf meine Vorlieben ausgerichtet sind? Ich mag Sci-Fi-Filme und Thriller.",recommendation_movies,True
+"Könntest du mir bitte eine Liste der Top-Romantischen Komödien des Jahres geben?
+Bitte keine Altersbeschränkung!",recommendation_movies,True

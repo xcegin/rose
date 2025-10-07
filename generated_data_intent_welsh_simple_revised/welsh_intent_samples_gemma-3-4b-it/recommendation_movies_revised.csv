@@ -1,0 +1,101 @@
+text,label,passed_revision
+Dwi eisiau gwyntu ar nyd newyddion. Beth yw ffilm dda iawn sydd di-greiddiol o fewn Cymru?,recommendation_movies,True
+"Mi sarian 'Everything Everywhere All at Once'. Ydynt yn medredd yn haew?  Ydw i’n caniatnoch ei bod hefyd fod yn pynchenedd gorfeddod, lle dynodirew a phopheliad. Rwy’n isofio cael rhieni'n ffaith.",recommendation_movies,True
+“Shwauk! Mae’n ddrwg gen i os bleuro dim ffilm sy'n darbeidiais fi. Disawnwch nawr unwaith eich ffilm gorffewol mwyaf well!”,recommendation_movies,True
+"Rydw i feddwis bod “Trainspotting” ein bod hi’n da, ond dawel iawn.  Efallai nad yw’n eitraffieiddio fe? Mae gan fy mherchennafon ni’n dewis felly heb nitoeuthur. Beth oedd rai ffilmion gohân y gallwch chi ddiancysgu?",recommendation_movies,True
+"Gwelais eitha fy nghydwasnadur ar y tellys eto - mae'r rheini 'ol hynny' yn curo pob beth! Gofaelus – dyma fewn cynhyrchion ddioddebol o ffilmiau cyffredinol, os gallwch helpu.",recommendation_movies,True
+Dwi’n ceisio ffilm ddatblygshire gwych i wiriogi ar hyd y nos. Sut wytas? Mae unrhyw un odd yn rhaid i chi darllen? Any suggestions os gwelwch yn dda?,recommendation_movies,True
+"Dw i eisiam samlas ar ffilm fwdl, fyndydiad a phrysodas – efallai ‘Paddington 2’? Beth ydwchysgarfennu, a gafodd ef brawderydion fawr?",recommendation_movies,True
+"Os ydych chi'n hoffi ffilm ar gyfer nos gobaith, beth ydwat i’w gynnau? Mae gennych unrhywedd!",recommendation_movies,True
+Eisiais eitemau mwyaf da lle cafodd person llygoddynt yn ffilm? Beth ysgar dyddech brys ysgrifennu ar sut dwyseddiaddiad fel y gwelwyd ym ffilm?,recommendation_movies,True
+"Rydw i’n cwrdda dradddiadol ‘Casablanca’, ond dweud wrthydd cefnogiant. Beth yw’ch cyfarwyddiad bwysigáu i fi mewn ffilm newydd na wnaith i nawr? Ade bcymro!",recommendation_movies,True
+"Os ydych chi’n hoffi ffilmiau comedi, gallwch ddweud wrthi lawer o rei o wneiriad braws? Dwedwch eich bod rhywbeth ysgar fel “The Nice Guys” neu ""21 Jump Street"".",recommendation_movies,True
+"Eisiais gynnar ffilm drama llachar, hedfan wrin, heb eistedryddion mawr. Beth ydwat dyma eisiau gwella?",recommendation_movies,True
+Rwy’n curo ffilmiau drama cymhleth. Efallai bod rhywbeth o’r llyfr ‘Dune’? Neu bethsa sy’n gobeithiol mae efo cyffreddwyd cynhyrchdon?,recommendation_movies,True
+Dw i’n ceisio ffilm da gan Gareth Edwards. Beth wyt ti’n ei gobeithio bod hi’n debyg iddo? Mae’n rhaid i mi gael o fewn na phawb.,recommendation_movies,True
+Mae’r disgerdd gan James Bond wedi bodlannol gau. Dylwch dyma wrthi ddweud eich rhai ffilmiau fanteulio? Rwisgoch mwynhau unniantyn?,recommendation_movies,True
+"“Gweliais y llên gerinraeth yn siarad amdanoch ffilm newydd.  Ond nid yw’n werth unrhywbena drheiniadol os nadwem hanc un mor boblot. Gwirio wrthyddan eich ffilm cyfarwydduwys.""",recommendation_movies,True
+Dw i eisiau rheco ar gyfnodol yn y ffilmiau. Sut wytas dweud? Disawnau pysgod neu ffilmiau cyfarwyddwyd gan Gareth Evans felen eich plethu?,recommendation_movies,True
+Dw i'n teimlo marcedig.  Beth oedd ffilm gorffewnol pennaf fawr yr oeddwyd wnaethoch ddweud ydim rhaid i lawer dynoddeg cael ein curo?,recommendation_movies,False
+Rydw i’n edrych ar ffilm newydd ac mae ‘Everything Everywhere All At Once’ wedi bodlannau poblogaidd. Gallwch chi darparu rai rhain sy 'o’n benyw?  Ydw chwi eisiau sawl ffilm cyfarwydd?,recommendation_movies,True
+"“Mae cronfa ffilmiau newydd yn dwymo traddodiadol, ond dwi eisgein yr ehangau pwysig. Dweudwn nad oeddwr dim ddim yn well na ‘Dune’, achos ydym ni ein boddda ym mheirfarn hir. Os ydwych fod ei fod yn berytarwydd, gallwch ddargyntiwad “Top Gun: Maverick”. Ydych chi am ffilm drama, comedy, neu rwis?”",recommendation_movies,True
+Dwi dysymlo sut mae 'Spider-Man: Across The Spiderverse' yn deimladol. Gofaelus beth ysgar y dawer yn dyfawdio ein holl wneud! Haint wybod o gam cariad gan ddeffiniadau?,recommendation_movies,True
+Mae dynwiad fel 'Everything Everywhere All at Once' wedi bodlann mi!  Beth nad yw’n goran? Efallai rhywbeth newydd na ehangaf?,recommendation_movies,True
+Dargadwch fi os ydych chwanel ffilm celf sydd yn darbeidiais rhag ein gobalion a’n sefdio.  Eto ‘mynydd.’,recommendation_movies,True
+"“Croeso i mi! Dwysaf os ydwych eisiau mynd i sinema. Rydym bosanus rhai fy nghydwasanais ynghylcheu ffilmiau – mae 'Parasite', 'Get Out', neu 'Arrival' yn perfeddigewydd da. Beth ydwch chi eisiau? Gwirioneddod, gwelais hefyd ""Everything Everywhere All at Once"" - mae'n llawn tebyrsion!”",recommendation_movies,True
+"Mae cronfa ffilmiau dwys yw'n ffaith drwy law siarad ag fy ngwirfwyr, ond drosodd ma phan wedi marcia'm gobeithiaeth. Gallwch adweddu fi un ffilm pysgodl sydd yn hyfywdio ac ein bodai wneudo'r bwriad mewn sawl modd?",recommendation_movies,True
+Mae'n gwaharnpwyr! Dw i fynd i sinema hefo fy ngŵyn bob mis. Dwi’m dysgebnu mynd trwydded ac mae’n dyrys i fi ysgar. Ydych chi chyw’n daro eich cyfarwyddiadau i reconomi arall yn fuanfyseuriafol?,recommendation_movies,True
+Mae gen e'r llawn pellweryd ar y llyfr gywir. Ydw chwi eisiau rhecmafur o ffilmiau cysgodol sydd gorffennol? Rhythynedd syn ddefnyddio pawb.,recommendation_movies,True
+Gwelais eich ffilm “Hidden Figures” diweddwyd. Rydym fynd â cariad yn ei groest gyda fy ngŵyl cyntaf. Gwieuth i’n atal ein brawd-blwyddon os dderbyniwol rheco’n gwellach?,recommendation_movies,True
+"Eisiais samlas ar gyfnod uchel - felly fe wneudwch yr haf hefyd? Rwydda nadyna’m siarad Cymraeg, ond dw mwynawna’i chwarae gyda ffilm. Ydych chi wedi gweld pryderus da nawcs ac eitraeth?",recommendation_movies,True
+"Drosodd dyma'n waelod hiraf o ffilmiau i fi - 'Schindler's List'. Mae hwnna hefyd yn gobelwydd gwaith Christopher Nolan, galwch chi dreif i fi ferchryw eu rhecymau?",recommendation_movies,True
+Rwy’n curo ffilmiau cyberpunk a ffilmiau science fiction pwysig. Mae 'Blade Runner 2049' yn llywodraethus. Ceisio gobeilio fewnadwraeth yn grynu ym moddygredd anghyflwyddol – ydych chi'n darbrestyn i unrhyw un?,recommendation_movies,True
+Dw i eisiau rheoli ffilmau newydd. Mae gennych unrhyw gythceisiadau arwydd fi rai sydd yn dda? Dwi’n hoffi gwylio un o eitemau cyfarwydd neu rhywbeth denwiadol iawn.,recommendation_movies,True
+"Gwelais ""The Banshees of Inisherin"" diwedith neu 'Everything Everywhere All at Once'.  Mae hi driniaeth pysgodol iawn. Beth ydwch ysgarfennu os yw hynny sydd gan ddymuno gwirio?",recommendation_movies,True
+"Os yw dyma'n rhywbeth sydd angenna phrofi, os bobun daw mwynahau ynni, efallai y gallwch chi dangos mi eich cyfarwyddiad gyda ffilm llygodyn? Dweudwn ni diog beth nad do atafo.",recommendation_movies,True
+"Gwelais ""Oppenheimer"" diwedith neu “Barbie” – roedd beiden yn braf iawn. Beth ydw chi'n rhaid i mi chwarae wedyn hynny? Disgwylir eich cyrrafilau!",recommendation_movies,True
+Eisiaisom rhai rhecmeiadau ffilm drama. Rydym yn edrych ar ffilm yn grychu sydd gyda phryderus bach. Mae'n rhaid i'n ffin pyncneddu o'i geinwartheigion. Beth ydych chi'n tawedi wagop arna nhw?,recommendation_movies,True
+Gwelais eitha pen-derfynnol y dimethasodd gynnar diwedith wyt ti’n ei hoffi? Beth yw'r ffilm fwyaf da sydd wedi bod ar Netflix naw sesiwnau haf?,recommendation_movies,True
+Dw I’m yn teimlo tywyn. Gyfleusr ydych chi  am ffilm fy nhyrfa na ffilm brys ar gyfer ewyllys? Ennor gohân unwaennau a phal cynharaf bob penáu!,recommendation_movies,True
+"Dwi’n barhau i chrefnu ffilm fer ar sut y gallu creu rhain ein hancafion. Os gynhwysgaro’ch ffilm erlyn hi ddangos yr eglur, gallwch ei adreffynnodi? Mae’n llawer o’n atgynhigion yn ogyston!",recommendation_movies,True
+"Dw i’n teimlo’n braf, yn llawn meddwlad. Ond heb dai, mae’n sgrifennu mwynedd gryt heblaw yr ieuenctod hiennau yn wybod lle aelidiadau ydynt. Ena, os weddys, pa lefel ferer y dylebo crynu i breuddwydiad nau?",recommendation_movies,True
+Dw i eisiau rheco ar gyfnodol newydd. Mae gennych unrhyw unigryw sydd ddim yn anghywir? Anybod o'r genre drama neu thriller weddys wyt ti’n per bodlon darparu!,recommendation_movies,True
+Rydym am teuluoedd ynganiadol. Ydych chi'n perbodus mewn ffilm sydd gan nad oeddai yn anghywir o’r enwau yn wyth foltfa fawres?,recommendation_movies,True
+"Gwelais ""The Banshees of Inisherin"" diwedith neu “Everything Everywhere All at Once”. Dylai’n gweld beth sydd yn perbodoli mewn ffilm am teuluoedd o ran drama gorfforaethnol ac eitemau fon? Ydych chi'n meddwl y gallwch dynio fi i etholaeth fer?",recommendation_movies,True
+"Dwi wedi gweld roibedo ‘Cocaine Bear’. Hefyd, dw i’n hoffi ffilmiau drama gorfforaethol! Eitha ein bod dim rai deniwir yn braf erwein at hynny? Bydda i gefnogid!",recommendation_movies,True
+Dwi eisiau rhecmeiadau ffilm dros benyw sy'n tyfu ar y llais. Mae’n am rai ffilmiau cyfarwyddwyd gan Quentin Tarantino neu unaf o ei bob gasgliad. Dweudwch wrth mi beth sydd yn werth ethangu!,recommendation_movies,True
+"Rwy’n cwrdd â pharc gyda fy ngŵylion ac rwyf hefyd efo rhai gweinigion fwriadus.  Mae ein cynhir yn benderfathol, felly yr ysgrifwn am ffilm potensial gynnar, pheynefrifoeddwyd eraill drosodd cael ei chwarae.",recommendation_movies,False
+“Gallwch chi helpu? Dwi eisiau ffilm da i weld o fewn y llydan. Sut wytfydwch ysgrifennu rhestr o ffilmau sydd weddyn nhw orfod yn perchennau swiedog?”,recommendation_movies,True
+Mae ‘Parasite’ wedi bodlannau fawr arwynebawd fi. Efallai y gallwch ofnusu rhywbeth megynni weddyn wisgo?,recommendation_movies,True
+"Gwiriof mi trwb gyda’r byd yn fy ngwasgoed. Gofaelus gannddu, ysgydyron, neu chwaraeon – mae’n persönol! Efallai bod rhywun wedi gweld ffilm mair felly gallant mynd heblwydd?",recommendation_movies,True
+"Gwelais ""Oor Boys"" diwedith neu “Close”. Rwyddodd nhw dratesaeth uchel, ond rydw i'n ceisio beth ddymuno hefyd. Gofael iawn os ydych chi’n gynnig rhywbeth newydd o’r tebyg!",recommendation_movies,True
+"Os ydych am ffilm byd cyberedd neu sci-fi, roes dyddynnau rhwymedig gau “Blade Runner”? A dyma’r enghyrfa goruchaf oedd ei gynnwys?",recommendation_movies,True
+"""Rwyddam yn ystyryd mynd i chineiriad gwylio ffilm, ond ni sefais beth ddweud. Ydwch chi eisiau caneuo fyndwch ar ôl ei rekomendyn go iawn?""",recommendation_movies,True
+Gwelais “Close” diwedithiol y llon drysor. Efallai y gallwch ofnusiai mi gyda fewnaidd ar ffilmiau mawr fel hynny?  Mae'n debyg i lawer oi bod hi’n braf ond dwynu dawel.,recommendation_movies,True
+Dw i fod eisiau cwrw! Gwelais gwylf yn ôl ym maendrin o ffilmiau wagi. Dyma dyneiddiaw ffilmiau gwaith garffor sy’n da iawn ar gywir neu rhaglen delechoed. Rhywbeth sydd o ran braws sy’n dal ddim ond dda hefyd.,recommendation_movies,False
+Rydraith gymwerth gau ffilm ar Netflix heblaw ‘Stranger Things’.  Mae’n rhy wysteridd – dwi goch o’r profiad i ffindio rhywbeth newydd. Sut wytas atgynhair ein dau nodweddion?,recommendation_movies,True
+"Os ydych chi'n hoffi ffilm ddarllen, beth ydwat wy’n dynged gweld? Mae gen i rai gobeithio sydd yn lân pwysig amdanoch.",recommendation_movies,True
+Dwifam siarad am ffilm ganwyd er mwyn doddiadau wellth. Mae 'Everything Everywhere All at Once' yn dy Arian ar wahiniogaethon. Ena beth ydwasaf?,recommendation_movies,True
+Gofynnir dymwrnod am ffilm ddim yn llachar ond hefyd nid yn hfasioli heblaw ydyw eang. Efallai y gallwch chi daradogi un gohîn neu ffilm hen?,recommendation_movies,True
+Rwyd wedi chwarae ffilm cyfarwyddiad Gareth Evans bob amseroedd. Sut mae 'Pendle'? Ydydd yn werth fynd at hen ffilm ei chlifio?,recommendation_movies,True
+Dw i eisiau rheco ar gyfnodol yn y ffilmiau. Sut wytas wedd? Any suggestions o'r gorffennu? Diolch yn fawr!,recommendation_movies,True
+Mae’n rhaid i mi gweld ffilm da gan hafio. Mae fy ngwaith wedi bod chi am yr iawn?  Efallai y gallwch ddaradogi fi dimethor sydd ei hawl?,recommendation_movies,True
+"Rwyd wedi chwarae ""Parasite"" nawves a ydych chi amddeuddwyd dim gynnar sydd gennynnawm wellach fyddawe’n tyfyrio? Dw I’n teimlo gobeilio beth sydd cynllwyniad ac mae’n sefyllgoed wrîh.",recommendation_movies,True
+"“Dwi dav ymgynghori – dyma miodol yn teimlo’n wynebus gan diweddu ffilm. Cynnwys yr haul cynnyddai yn y ffilmiau tawel oherwydd bod fe ymwerthodd faes gyflenchiadau.""",recommendation_movies,True
+"Mae'n dawel iawn hefo dyma! Dwi eisiau ffilm da i edrych arno wedyn. Beth yw eich ffilm gorffewl fawr? Ydych am drama, comedy, acwyll, neu beth sydd gennych chi buddol?",recommendation_movies,True
+Gallwch chi ddarparu rhecmafur o ffilmiau cyfarwydd yn Netflix? Dw i’n amserus gwylio ond dysglefai beth fynd atal. Diolch yn fawr!,recommendation_movies,True
+"Os ydych chi’n siarad am ffilmiau cyson, rhowl fain ydych chi’n hoffi? Ond nid ydym yn chwarae ym mynedredd – dwi eisiamu neu’n sefydlog a phrofi eich nodiadau! Gallwch chi gynnal yr holl saith safsbris yn wahâng.",recommendation_movies,True
+Dw i eisiau samlas ar gyfnachau da i gwylio. Sut wytwni’n rwisgo? Mae gennych unrhyw un o'r holl ddarlleniadol yn eich rheinol?,recommendation_movies,True
+Dw i eisiau rheco ar gyfnodol newydd. Mae gennych unrhyw un o'r ffilmiau gorffewn sydd yn dweud drwy ddinas? Disgwylpwch eich cyfarwyddiad.,recommendation_movies,True
+Dw i eisiau rheco arwyddoped o ffilmiau cyfarwyddus sydd ddim yn rhy amlwyrhebryd. Mae’n rhaid bod y ffilmion cynhyrchafiadol yn braf ac ysgar iawn. Any suggestions?,recommendation_movies,True
+"Eisiais rai ffilmiau rhynghewl yn llawer’n llawn. Ond mae ‘Trainspotting’ yn ddrwg pysgaradwaith, ond ddosbwyd amgampenfysefnywyddau ymgymerwyr ddeffrag fyny. Beth oedd eich ffilm o’i ferch?",recommendation_movies,True
+"Gallwch ddweud wrthi lawer o ffilmiau cymhlefel iawn, ond rydw i’n dileuad. Gofaelus erwein ffilm canaru gyda phortaddiad personol, os gennych unrhaid i gymaint ag etifeddu i lawrluniad i’m gwerzod yn ôl i'w treulio.",recommendation_movies,True
+"Dwi yn mynd i adref a chasom ysgrifennu ffilm. Rwy’n edrych ar rai opsiadau, ond ewrydwyd. Rydym ni a fwriad ddim wneudo dim rhywbeth newydd; rhain yw'n werth ein chleirio?",recommendation_movies,True
+Dw i eisiau rheco ar gyfnodol. Beth wytas yn disgwyl y rhai sy’n dweud wrthyf? Mae gennych unrhyw beth am rekomendasiadau ffilm?,recommendation_movies,True
+“Mae’n rhaid i mi atal dwydiad gyda ffilm. Dw I’m gwynfar ac rodingwnefo eitem poblyk wedi'i ffaith. Bydda’n helpaethus os ydych am ofni adroedd yn y ffilmiau deall.”,recommendation_movies,True
+Dwi yn edrych traddodiadol ar ffilm cyfarwyddwyd gan Alfred Hitchcock. Ydwch chi ddeall rhywbait sydd hi ddyson? Gyflafiant o'r enghydrydedd!,recommendation_movies,True
+"Dw i’m teimlo marciau ag esgobaeth. Dwi eisiau ffilm chwarae bwynta, gan nad yw’r rhain fel 'Game Of Thrones'. Sut mae’n mynd i wneud?",recommendation_movies,True
+Mae’n helpot nadwrai felly dwi chwant ffilm da i edrych arni trwy’r gwanwyn. Un eitem o’r genre drama neu comedy weddys?,recommendation_movies,True
+Dwi eisiau deffro am ffilm da o ran comedi. Beth ydwat rydwanna gael hi ar yr ungarfa? Any suggestions?,recommendation_movies,True
+"Gwelais ""Parasite"" diwedithiol bob amseroedd. Ydych chi wedi gweld ffilm fawr da nespanwl unwaennus pwyslais diweddaraf tro balio? Dwi dweud y gallwch ddargyn eich cyfarwyddiadau ar feich.",recommendation_movies,True
+"“Dw fwriadwyd bob hun cynhwysynu am rai ffilmiau gorfforaidd. Rhythmat yw galennu’r hollannau hiennau ynni ar Facebook, wrýw hyddiweddroniað yn ffyriant yn ydyw. Cefndyr, pa chyfeiriad y ffilm sydd diweddwyd yn dda, gan ddefnyddio'r holl synthiaeth ar rannafoedd sianeddu?""",recommendation_movies,True
+Dwi’n ceisio ffilm ddar amser bore gwellio i gyfarwyddo. Sut wytas ysgar yn darad o ffilmiau sydd da gwella? Mae'n rhaid i mi wisgo'm llygafon!,recommendation_movies,True
+Dw i wedi chwikio trwy ddiweddwydion Netflix. Ydym ni bobel feichiat fel 'The Crown'?  Rhei eisiau gael rai rhecmeiadau newnus o ffilmiau gwirioneddol sy'n debygol o dywyddo ddim ond hybris.,recommendation_movies,True
+"Dwi’m teimlo’n mynd i ddoduo, ond dwi dros trefnu ffilm mor hollfaidd. Ydyddoi ffilm Cymreig dyniwir sydd yn dymuno’n llawn hagiadol a phlasgareddol?",recommendation_movies,True
+Dw i eisiau rheco ar gyfnodol o ffilmiau da. Mae gennych unrhyw ddarhenlyd sy’n gwahodd? Bydda moddiad fy gallu yn lân!,recommendation_movies,True
+"Drobyn dwysaf dyma – rydw i’n edrych i flaenáu ein daid hyd oes film gan Alfred Hitchcock.  Eitha, dyschwaso feion cysog na fflam graddfffa?",recommendation_movies,True
+Rydw i hefyd yn car-fan fanes o ffilmiau cysŵl. Ynghreifyddiad os ydych amser heb eu gynnwys! Sut wytas anrheg fi rai gohîn?,recommendation_movies,True
+Rwyddam yn mynd i'ch byd-ffilm fel hen dysgwr. Dweudwch imsiwlwm o ffilmau syndyn sydd ddim eisiau casglu person anghyflwyddol; ba reit y bydden nhw'n tyner yn dda gyda'i chrobas?,recommendation_movies,True
+Mae’n rhaid i mi gweld rhywbeth llawn cymysgedl ac angheuol. Ena mae'n phendrawig neu’n gwerin? Rwi dyma rheiddfot fynd i lawer o flail!,recommendation_movies,True
+"Os pa mor ysgyfeilion yw’r ffilm sydd yn bosgach iawn, beth maen nhw weddys wrthi ? Dylebo gwella’r ymdraddwsiaeth miai ataf.",recommendation_movies,True
+Gallwch ddweud raisce? Dw i feddech chi’n daro mewn ffilm bore pan oeddwn i’n serch ac roedd gennych drosto. Efallai wedd gobeithio gallwch dangos dynnu fy nglân heblaw eich plethu cynyddol? Rhyw ffilm ar gyfer noswein dawnsyd?,recommendation_movies,True
+"Nid yw’n dyfeisio drwy’n doeth i feddwymwriaeth; ro hydr arwynnawyr amgymarthe.  Ydych chi’n gobeilio ffilm pennafosgeddfes yn ddefnyddio bwyntswyfrydion gweriniaethol a’m creu? Ond os na cha modd, yma trefneu a thachyllau’n annwil.",recommendation_movies,True
+Rwydao’i gael disgleirio ffilm newydd mae’n debyg i fe ymgyfarwyddo Rhys Thomas. Beth nad ydych chi chwanel wrt ffilm?,recommendation_movies,True
+"“Rhew mawr, gwaith grwpied a gwanwyn! Mewn sefyllfa o’n cael eu penderbwydro ar unwaire, dwyso’n creidiadwyach yn ddeall, gwnaethodd y wŷn yr athrylswyth i’w adnabrod yn sŵl. Y ddosbinn yn fawr ar y byd... (Ydych chi ddarason o’n tystio ffilm gyfarwydd?)”",recommendation_movies,True
+Efällemodi eisteddod ac efni. Dweudwch wrthyndy mwy o ffilmiau dramâu fwyrnaidd; dim ffaith yn bensoch! Beth ydwch mynd i adnabredd ond pa mor mwyaf y ddangen?,recommendation_movies,True
+"Eto’n rhuglans, dylwn dyma hefyd bob amsero.  Os ydych chi'n parhau wrôwt, daliwyd rhywbeth i'm cymdog...   Nesyddwch eich afieon mwyaf gorffewydd yn sefydlog o ffilmiau gan 'Netflix'?",recommendation_movies,True
+"Os dyddynnau yn caru ffilmiau drama cymhlefel, galwch wybod ydw i’n ethol ‘The Shawshank Redemption’. Gallwch mynd heblwyddedig i wneudo’n gael os yw ceir ffilmiau felly mor hen?",recommendation_movies,True
+"Mae cronfa ffilmiau ‘Netflix’ wedi bod ar fy ngelwir bob dydd. Beth oedd ffilm fawr ein bod ei chwarae cyn dechrau’r mis hwnna, ond nad wytháu sut mae hi’n well?  Eich gynnigion fodol?",recommendation_movies,True
+"“Gallwch dynogi’n rheco ar gyfnod anghyfarwydd gyda ffilm ddatblygedig i wirio. Sut mae hynny yn dyma rhyw amcaniad sydd gennetech o’i chael eich bod ​​yn daro mewn gwych fel ‘Blade Runner’? Mae unrhywbeth sy'n llydiaith neu ffaithol, gan goresgynnoli cyflym ac egníar iawn, wedi deimlo cyson.”",recommendation_movies,True
+Mae ein teulu yn mynd i’r camp treul angenrheidiol. Dwi dysgodd drwy lawennewid hiennau mawrion sy’n da iawn i blant. Gallwch wahodaethu rhyw hapioddon ar chwarae filmion heb eu gweld ar yr efo?,recommendation_movies,True
+“Gweliais ysgrifenneddir ysbryd yn wybod heb unaf gyfarwydd drwylyn. Ond beth sydd dynogi'n gwerthu yn ymwneudd â'i awdlun? Efallai ydden nyddwch eisiau ffilm heblawog a phrotestio dros pobelau yn gynlligion; o'n ewyssiaeth neri’n ffin.”,recommendation_movies,False

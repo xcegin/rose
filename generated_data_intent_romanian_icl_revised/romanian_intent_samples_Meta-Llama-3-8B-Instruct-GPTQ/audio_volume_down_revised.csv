@@ -1,0 +1,131 @@
+text,label,passed_revision
+Este prea tare. Dă-mi volumul mai încet.,audio_volume_down,True
+"Micșorează puțin volumul, te rog.",audio_volume_down,True
+Scadați volumul și uită-te cum ne vom simți bine.,audio_volume_down,True
+"Da, volumul este prea tare. Dă-mi-l jos!",audio_volume_down,True
+"Scade volumul odată, eu pot asculta astfel.",audio_volume_down,True
+"Da, volumul jos, m-am uitat și aud cum vrei tu.",audio_volume_down,True
+"Scade volumul treptat, nu e nevoie de atât.",audio_volume_down,True
+"Este prea tare, te rugăm dă volumul mai încet.",audio_volume_down,True
+"Micșorează puțin volumul, vrei să vorbești?
+
+Da, scad volumul!
+
+Poți vorbi mai încet, te rugăm.
+
+Volumul este prea tare, dă-mi-l pe jumătate!
+
+Te rog dă volumul mai încet, nu e nevoie de atât.
+
+Scade și astfel volumul devine normal.",audio_volume_down,True
+Vrei să micșoreazezi volumul?,audio_volume_down,True
+"Micșorează volumul, vrei să discutăm.",audio_volume_down,True
+"Este prea puternic. Scade volumul, înlocuiește cu un nivel de zgomot comestibil.",audio_volume_down,True
+"Da, dă volumul puțin jos, e prea tare.",audio_volume_down,True
+"Volumul este prea tare, poți sa mi-l dai puțin?",audio_volume_down,True
+"Micșorează volumul, vreau să discutăm.",audio_volume_down,True
+"Da, scad volumul puțin, vrei să mănânci și tu?",audio_volume_down,False
+"Te rog reduceți sunetul, e prea puternic.",audio_volume_down,True
+"Volumul este prea tare, rezi lui o dată jos!",audio_volume_down,True
+"Poți vorbi un pic mai încet, te rog?",audio_volume_down,True
+"Da, volumul jos, nu e nevoie de atâtea zgomote.",audio_volume_down,True
+"Micșorează puțin volumul, vrei să discutăm?",audio_volume_down,True
+"Poți vorbi mai încet, te rog.",audio_volume_down,True
+"Da, dă-mi volumul jos!",audio_volume_down,True
+"Scade și scade volumul, nu este prea mult.",audio_volume_down,True
+Este prea tare. Te rugam reduce volume-ul.,audio_volume_down,True
+"Volumul e prea mare. Dacă poți, scade-o puțin?",audio_volume_down,True
+"Da, scade și volumul!",audio_volume_down,True
+"Te rog, dă volumul un pic mai încet, astfel încât eu să pot asculta bine.",audio_volume_down,True
+"Te rog regele volumului! Poți vorbi mai încet, te rog.",audio_volume_down,True
+"Te rog, dă volumul un pic mai încet. Vrei să mă aud și eu?",audio_volume_down,True
+"Te rugăm să scadă volumul puțin, nu e necesar atât de mult.",audio_volume_down,True
+"Este prea tare. Dae volumul mai încet, te rog!",audio_volume_down,True
+Te rugam dă-mi un nivel de sunet mai joasă.,audio_volume_down,True
+"Este destul de tare. Te rugăm să reduseți volumul, astfel încît să poți discuta în pace.",audio_volume_down,True
+"Este prea tare, dă-mi un volum mai puțin și vom continua.",audio_volume_down,True
+Este prea tare și te rog reduce-o puțin volumul astfel încât să putem discuta.,audio_volume_down,True
+"Poți vorbi puțin mai încet, te rog.",audio_volume_down,True
+"Volumul este prea tare, poți vorbi mai încet?",audio_volume_down,True
+"Este prea tare. Dă volumul jos, te rog.",audio_volume_down,True
+"Scadați volumul un pic, astfel vom putea asculta și noi bine.",audio_volume_down,True
+"Micșorează puțin volumul, vrei să asculti ce spun.",audio_volume_down,True
+"Micșorează volumul, vrei să ascultăm ceva?
+
+Poți vorbi un pic mai încet, te rog.
+
+Da, volumul jos, puțin maijos!
+
+Te rugăm, scade volumul boxei!
+
+Redu volumul la cincisprezece procent!
+
+Scade și este destul de tare, te rog reduce volumul.",audio_volume_down,True
+Este prea tare în sală. Te rog dă volumul jos.,audio_volume_down,True
+"Da, scad volumul un pic!",audio_volume_down,True
+"Te rog să scadă volumul un pic, astfel încât sînt mai bine înțeles.",audio_volume_down,True
+"Da, volumul este prea tare. Mă rugă sa scadă puțin.",audio_volume_down,True
+"Te rog, reduce sunetul, e prea puternic.",audio_volume_down,True
+"Da volumul joos, te rog!",audio_volume_down,True
+Te rugăm scada volumul ca sa nu mă suprasunzi.,audio_volume_down,True
+"Da, volumul este prea tare. Te rog reduce-l puțin.",audio_volume_down,True
+"Poți vorbi mai încet, te rog, și micșorează volumul.",audio_volume_down,True
+Reducem puțin volumul pentru o conversație calmă.,audio_volume_down,True
+"Te rog scada volumul un pic, astfel vom putea asculta cu ușurincă.",audio_volume_down,True
+"Te rog, micșoră volumul puțin, este prea tare pentru mine.",audio_volume_down,True
+"Poți vorbi un pic mai încet, vrei sa nu este atât de tare.",audio_volume_down,True
+"Este prea tare, mă rugă să micșoreze volumele.",audio_volume_down,True
+Dă volumul jos un pic!,audio_volume_down,True
+"Da, este prea tare. Dă-mi volumul mai încet!",audio_volume_down,True
+"Dacă ești pregătit, redu volumul la jumătate.",audio_volume_down,True
+"Micșorează puțin volumul, vrei să ascultăm ce zice.",audio_volume_down,True
+"Micșorează un pic volumul, vrei să discutăm?",audio_volume_down,True
+"Este prea tare. Daei volumul puțin mai jos, te rog.",audio_volume_down,True
+"Da, volumul poate fi redus.",audio_volume_down,True
+Nu poți auzi? Reduc volumul la un nivel acceptabil și revenim la conversarea noastră.,audio_volume_down,True
+"Poți vorbi puțin mai încet, nu e nevoie de atât de multă zgomot.",audio_volume_down,True
+"Poți vorbi un pic mai încet, volumul este prea tare.",audio_volume_down,True
+"Este prea tare, dă-mi volumul jos, te rog!",audio_volume_down,True
+Te rugăm să scadă volumul pentru ca eu să mă simt bine în cameră.,audio_volume_down,True
+"Te rog dă volumul puțin mai încet, astfel încât să poți asculta mai bine.",audio_volume_down,True
+"Este un pic prea tare, te rog reduceți volumul.",audio_volume_down,True
+"Dacă este prea tare, dai volumul joasă, te rugăm.",audio_volume_down,True
+"Este prea tare, reduce volumul și povestea noastră devine mult mai interesantă!",audio_volume_down,True
+Reduc și tu sunetul un pic?,audio_volume_down,True
+"Da, te rog scade volumul!",audio_volume_down,True
+"Scade volumul, astfel putem discuta fără zgomot.",audio_volume_down,True
+"Da, volumul trebuie să fie mai jos!",audio_volume_down,True
+"Micșorează puțin volumul, vrei să ascultăm ce spunem?",audio_volume_down,True
+"Te rugăm dă volumul mai încet, nu pot asculta atât de tare.",audio_volume_down,True
+"Este prea tare, dai-i drumui ca volumul să fie mai încet.",audio_volume_down,True
+Scada volumul pentru ca nu mi se aude bine.,audio_volume_down,True
+"Micșorează un pic volumul, nu e nevoie de atât de mult.",audio_volume_down,True
+"Da, volumul jos, e prea tare.",audio_volume_down,True
+"Da, scad volumul, e prea tare!",audio_volume_down,True
+"Reduți volumul la jumătate, astfel ne putem concentra.",audio_volume_down,True
+"Poți vorbi un pic mai încet, te rog!",audio_volume_down,True
+"Scade volumul, eu am suficient de mult sunet în jur!",audio_volume_down,True
+"Te rog, scade volumul!",audio_volume_down,True
+Poate fi prea tare. Te rugăm să scădezi volumul.,audio_volume_down,True
+"Scada puțin volumul, nu e nevoie de atât de mult sunet.",audio_volume_down,True
+"Micșorează volumul, vrei să discutăm?",audio_volume_down,True
+"Poți vorbi un pic mai încet, te rugam.",audio_volume_down,True
+"Poți vorbi un pic mai încet, te rog, volumul este prea ridicat.",audio_volume_down,True
+"Volumul e prea tare. Redu-l puțin, vrei?",audio_volume_down,True
+"Micșorează puțin volumul, vrei să mănânci?",audio_volume_down,False
+"Te rog, scade volumul un pic!",audio_volume_down,True
+"Micșorează puțin volumul, vrei să discutăm.",audio_volume_down,True
+"Micșorează volumul, vrei să discutăm?
+
+Te rugam să scădem volumul un pic.
+
+Da, volumul este prea tare. Te rog, micșoră-l puțin.
+
+Scăde-volumul, te rog, e prea tare în această sală.
+
+Este prea tare, ai putea mica volumul puțin.
+
+Rog și vrei să-l reduc pe volum? Da, o fac!",audio_volume_down,True
+"Poți vorbi un pic mai încet, volumul e prea tare.",audio_volume_down,True
+"Te rog, scade și volumul, nu e nevoie de atât de mult.",audio_volume_down,True
+"Volumul este prea puternic. Scade-l puțin, te rog.",audio_volume_down,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+Usitume barua pepe kwangu tena.,email_sendemail,True
+"Sawa, tunaomba usitume barua pepe ile leo.",email_sendemail,True
+Ninataka kupokea barua pepe yako leo ili niweze kukamilisha shughuli zangu za sasa.,email_sendemail,True
+"Je, unaenda kutuma barua pepe leo?",email_sendemail,True
+Siyo lazima kutuma barua pepe kwani tunaweza kujadili mambo haya kwenye mkutano wa jioni.,email_sendemail,False
+Ona tumetumwa barua pepe kuhusu masuala yetu.,email_sendemail,True
+Sisi hatutaki kutuma barua pepe kwani haihitajiwi.,email_sendemail,False
+"Je, unaweza kutuma barua pepe kuendea mkataba huo?",email_sendemail,True
+Natumai ukatume barua pepe kwa ajili ya kukubaliana mkataba huo.,email_sendemail,True
+Sisi hatunaomba kupokea barua pepe zozote kwa muda ufikapo.,email_sendemail,False
+Sina taka kupokea barua pepe zozote kutoka kwako.,email_sendemail,False
+Je unaenda kutuma barua pepe kwangu leo?,email_sendemail,True
+Tunaomba usitume barua pepe kwa sababu ya uhakika wa taarifa.,email_sendemail,True
+Natumai kuwa hautatumi barua pepe kwangu leo.,email_sendemail,False
+Natumai ukutume barua pepe kwangu leo hii.,email_sendemail,True
+Tunaomba kukosa kutuma barua pepe kwa sababu hiyo itakuwa na gharama kubwa.,email_sendemail,False
+Jitahidi kukosa kutuma barua pepe ile ya jana.,email_sendemail,True
+Tunahitaji kupokea taarifa katika barua pepe ili kujua hali yetu ilivyo.,email_sendemail,True
+Sisi hatutaki kupokea barua pepe yoyote mwisho wa juma hii.,email_sendemail,False
+Ninahitaji kupokea barua pepe kutoka kwako leo.,email_sendemail,False
+Unawezaje kusituma barua pepe kwa muda mfupi?,email_sendemail,True
+Sisi hatutaki kupokea barua pepe zozote za biashara.,email_sendemail,False
+Tunaomba sana kutumiwa barua pepe ili kupata taarifa zote za muhimu.,email_sendemail,True
+Siyo sahihi kumtuma barua pepe kwani hautatosha kabisa.,email_sendemail,False
+Tunahitaji kupata msaada wako wa kuwasiliana kupitia barua pepe.,email_sendemail,True
+Tuma barua pepe kwenye anwani yangu ya kimombo.,email_sendemail,True
+"Sawa, sitaki barua pepe ile kuwasiliana na wewe.",email_sendemail,True
+"Ona, nakupa ruhusa kumtuma barua pepe.",email_sendemail,True
+"Je, unaweza kutumia barua pepe iliyoandikwa kwenye kompyuta yako?",email_sendemail,True
+Naomba kukubaliani na kuwasiliana naye kupitia barua pepe.,email_sendemail,True
+"Ninahitaji kupokea taarifa za sasa kuhusu mradi huo, tafadhali tutumie barua pepe.",email_sendemail,True
+Sina hamu ya kupokea barua pepe zozote leo.,email_sendemail,False
+Sitaki barua pepe ile kuwasiliana na mtu yeyote.,email_sendemail,False
+"La, hatutaki kupokea barua pepe yoyote kwa sasa. Tunatarajia muda mfupi ujao.",email_sendemail,False
+Natumai ukutume barua pepe kuonyesha msaada wako.,email_sendemail,True
+"Kama unataka kushiriki habari zako na wengine, tafadhali tumtume barua pepe.",email_sendemail,True
+Nataka kupokea barua pepe kuhusu mada hiyo.,email_sendemail,True
+Tunaomba usiwasiliane na sisi kwa barua pepe.,email_sendemail,True
+"Je, umetuma barua pepe kwa mimi?",email_sendemail,False
+Tafadhali wasiliana nami kwa barua pepe ili nitakapo pata habari.,email_sendemail,True
+Natumai ukutumie barua pepe kuendea mada hii kwa wakati unaofaa.,email_sendemail,True
+"Kwa sababu fulani, tafadhali usitume barua pepe ile.",email_sendemail,True
+Tunaomba utusimulie barua pepe hadi jioni.,email_sendemail,True
+Siyo sahii kukutumia barua pepe kwa sasa hivi.,email_sendemail,False
+Natumai ukutumie barua pepe ili kuwasiliana na wengine waliohusika.,email_sendemail,True
+"Je, unaweza kutuma barua pepe kwenye anakata wa ajili?",email_sendemail,True
+Tunawasihi usiotume barua pepe hiyo kwani itakuwa na hasara kubwa.,email_sendemail,True
+"Siombi kukosa kutuma barua pepe kwa sasa hivi, labda tutakuwa na mahitaji ya ziada baadaye.",email_sendemail,False
+Siwezi kukubali kutuma barua pepe kwako.,email_sendemail,False
+"La, tusiwekeze kumtumia barua pepe yoyote.",email_sendemail,False
+Natumai utatuma barua pepe kesho yake.,email_sendemail,True
+"Je, unataka kupokea barua pepe zangu?",email_sendemail,True
+Kunaonyesha uhitaji mkubwa wa kutuma barua pepe kwangu leo.,email_sendemail,True
+Unaomba kupata barua pepe kutoka kwangu?,email_sendemail,False
+"Kama ni lazima, tafadhali usitume barua pepe kwani itakuwa na madhara.",email_sendemail,True
+Natumai kuwa hautatumi barua pepe kwa sababu ya ukosefu wa muda.,email_sendemail,False
+Kunaonyesha kukosa tumaini la kutuma barua pepe kesho.,email_sendemail,False
+Sisi hatutaki kupokea barua pepe zozote za biashara kwani hazina faida yoyote.,email_sendemail,False
+Nataka kupokea barua pepe yako leo hii.,email_sendemail,False
+Sisi hatunaomba kutuma barua pepe kwa mtumiaji huyu kwa sababu ya ukosefu wa uhusiano wake.,email_sendemail,True
+"Naomba kukubaliana nawe, usiutume barua pepe kwani si vyema.",email_sendemail,False
+Nitakupa maelezo ya barua pepe ili uweze kutuma kwa wengine.,email_sendemail,True
+Sisi hatutaki kupokea barua pepe yoyote kutoka kwako kwa sababu tunatarajia mwanzo wa wiki.,email_sendemail,False
+"Kama ungekuwa na nia njema, tungemtuma barua pepe.",email_sendemail,True
+Sisi hatutaki kupokea barua pepe zozote kwa sasa.,email_sendemail,False
+Natumai kukupatia habari za muhimu kupitia barua pepe lakini sina namba yako ya barua pepe.,email_sendemail,True
+Kuna umuhimu wa kutuma barua pepe hii leo ili kukidhi mahitaji yetu.,email_sendemail,True
+Sitaki kupokea barua pepe zaidi kutoka kwako.,email_sendemail,False
+Sisi hatutaki kupokea barua pepe yoyote katika sasa hivi.,email_sendemail,False
+Tunaomba usitume barua pepe kwani itasumbua muda wetu wa kazi.,email_sendemail,True
+Natumai ukatume barua pepe kwangu leo.,email_sendemail,True
+Hakuna haja ya kutuma barua pepe kwangu.,email_sendemail,False
+"Sawa, sitaki kupokea barua pepe ile leo.",email_sendemail,False
+Naomba utume barua pepe mara moja kuhusu maswala hayo.,email_sendemail,True
+Kukutumia barua pepe ni jambo la lazima kwetu.,email_sendemail,True
+Unaenda kumtumia barua pepe kwamba nitatoka muda mfupi?,email_sendemail,True
+Nataka kuuliza kama unaweza kusitisha kutuma barua pepe hiyo kwa sasa.,email_sendemail,True
+Unaonyesha kukosa kutuma barua pepe muhimu sana.,email_sendemail,True
+Sisi hatunaomba kupokea barua pepe zozote kutoka kwako.,email_sendemail,False
+"Tunashukuru sana kwa kuamua kusituma barua pepe, ila tunahitaji kujadili jambo hilo tena.",email_sendemail,False
+Naomba kutumia barua pepe ili kukusanya maoni ya wateja.,email_sendemail,True
+Nitarudia kupokea barua pepe kutoka kwako.,email_sendemail,True
+"Je, umetuma barua pepe kwangu? Nitakupenda kuona.",email_sendemail,False
+Siyo sahihi kwamba unitumie barua pepe hii sasa.,email_sendemail,True
+Sisi hatutaki kupokea barua pepe yoyote ile kuhusiana na tukio hilo.,email_sendemail,False
+Natumai ukutumie barua pepe kuhusu maswala haya mapya.,email_sendemail,True
+Tunaomba usitume barua pepe kwani itatusumbua.,email_sendemail,True
+Nitarudisha barua pepe hiyo leo usiku.,email_sendemail,True
+Nataka kuwasiliana na wewe kupitia barua pepe lakini sio leo.,email_sendemail,True
+"Sawa sawa, usitume barua pepe kwa sasa.",email_sendemail,False
+"Je, unaweza kutuma barua pepe kwangu leo hii? Ninahitaji kupata majibu hayo mapema iwezekanavyo.",email_sendemail,True
+Natumai ukutume barua pepe kwangu kesho asubuhi ili niweze kupokea habari zote muhimu.,email_sendemail,True
+Usiwasiliane na mimi kwa barua pepe kwa wakati huu.,email_sendemail,True
+"Naomba usiotume barua pepe kwa muda mfupi, nitapitia tena baadaye.",email_sendemail,False
+"Je, unaenda kutuma barua pepe kuwanambulika?",email_sendemail,True
+"Je, unaweza kutuma barua pepe kwa ajili yangu?",email_sendemail,True
+Kunaonyesha umuhimu wa kutuma barua pepe kesho ili tusije ukumbi wa mkutano.,email_sendemail,True
+Unaenda kumtumia barua pepe hii leo?,email_sendemail,True
+Siwezi kukubali kupokea barua pepe zaidi.,email_sendemail,False
+Kunaonyesha kama hutatumi barua pepe kuhusu mada hiyo.,email_sendemail,True

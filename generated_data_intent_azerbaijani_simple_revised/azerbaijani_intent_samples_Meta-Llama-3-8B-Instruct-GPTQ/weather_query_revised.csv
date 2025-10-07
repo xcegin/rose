@@ -1,0 +1,123 @@
+text,label,passed_revision
+Bu günlərin çoxu iliqdir. Sənin yaxşı bir günü varmi?,weather_query,True
+Gecəyarı yağmur yağıyor mu?,weather_query,True
+Yağıntıya dair xəbərdarlıqlar alınıb-mi?,weather_query,True
+"Səbriniz artmasın, axşam güclü bir yağış olacaq. Biraz qorçu də olur.",weather_query,True
+Sizin şəhərinin havası nədir? Bizim şəhərimizdə isə güclü küləklər var.,weather_query,True
+Yaşıl günün axşamı hava işlənirmi? Biraz qurğan olacaq deyirlər. Belə bir günü görmək istərirsiniz?,weather_query,True
+"Bütün illərində şəhərlərdə və kəndlərdə buludlu havada saxta yolunuzla soraq. Yel danlıyırıqsa, bizi xilas edin!",weather_query,True
+Yaxşı havada və yaxşılığın çox qiymətli olduğunu bildiyinizi bilsin!,weather_query,False
+"Olan sonuncundan döyülürük ki, may axşam tufandan keçirlim. Siz heyrətdinizmi?--",weather_query,False
+"Gecən gecə soyuq idi, sabahça də nə işimi olmayan havada sayıram?",weather_query,True
+Yağmura çağırdılar. Sizinlə birlikdə partlamaq istəyirim.,weather_query,False
+"Mənim yaxşı bir gün olun, buludlar tərk edirlər!",weather_query,False
+Hava durumunu soruşurmusunuz? Bizim üçün xüsusi havada və saxta yumulaşma olacaq.,weather_query,True
+Axşam qəbul etdiyiniz saatda hava nə idi? Qırmızı Bayraqdan oxumağız?,weather_query,True
+Maraqlı işim var: yağıntının artması ilə müqavilələrimiz dəyişdi. Size neyin olmasındadır?!,weather_query,False
+"Hava durumunu bildirməliyim. Yağım yaxşıdır, lakin iliqdir.",weather_query,True
+Əgər günlərdə axşamın axşamı baris mı olacaq?,weather_query,True
+Qarlıyla bəriyir. Hər hansı senlik hava...,weather_query,True
+Bugünün səbilsiz Günorta yaxın vaxtında yağışlar bəhs edəcəkdir.,weather_query,True
+Sizcə şimalda günorta saatında quru havadır və ya?,weather_query,True
+Müəllimim sabah Axşamın hava durumunu sora bilir.,weather_query,True
+"Əlavə suyun içilməsi üçün hava istisna edir, amma biz onu qəbul etmirik. Niyə oldu?!",weather_query,False
+Soranın axşamı yağmurlu olacaq?,weather_query,True
+Yağmur yağıyor mu? Bizim şəhərimizdə müsbit hava durumu var.,weather_query,True
+"Yaşamağa hazırım, lakin hava yaxşı olmasa da. Sizcə nə düşünürsünüz?",weather_query,True
+Səbətlik olsun. Yağmurlu bir günün geleceyini soruyorum?,weather_query,True
+"Hava durumuyla bağlı bir istifadəçi iseniz, bizlə işbirliyimiz üçün razıyam.",weather_query,False
+Yaşil hava istirahətiniz varmi?,weather_query,True
+"Səbriniz artırdı? Bayıldığınızdır ki, sabahleyin güclü bir yağmur geləcəkdir.
+
+Hazirlaşın, istirahətini dəyişdirin. Bir saatdan sonra hava sıcaklığı yuxarıya qalacaq.
+
+Görmeyin ki, dün gecə çox az bulutlu idi. Dünün sabahlı bilgiləri üçündür.
+
+Ənliyin, bayramınızı kutlamağa vaxtdidir. Günlük havada temperaturu +22-25 arasında olacaqdır.
+
+Sizin için ne gün olurdu? Qeyd edib, biz sizinlə bəhs edərik.
+
+Dünyanın nəfəs alması lazımdır, bizimə sübutdur. Yağmurlarımıza sayca hesablanacaq!
+
+Note: The intents of these texts are:
+
+ Text1: Asking for permission to go outside
+ Text2: Warning someone that it will rain soon
+ Text3: Sharing yesterday's weather forecast
+ Text4: Inviting someone to celebrate an occasion (birthday, holiday etc.)
+ Text5: Asking what kind of day they had
+ Text6: Encouraging someone to take care of themselves and their well-being during bad weather",weather_query,False
+Hazırca yollu yolculuğumuzdə havanın bol-bol yağdığına şaştım. Sizcə bundan sonra ne yeriz?,weather_query,False
+Sizi xaraba gündəlikinizi soruşuram? Günün hava durumunu bildirmisiniz?,weather_query,True
+"Dün axşam yağmur varsa, bugün necədirs?
+Yanımdakinsəni soruşurum.",weather_query,True
+Dünən axşam vaxtı dağlarda qurşulaymışdır.,weather_query,True
+Bu sabah saat 8-də gümbürlər çökür.,weather_query,True
+"Ətrafımda keçmirəmki, hava temperaturunun düşdü. Sizin üçün belə olur mu?",weather_query,True
+"Sizin üçün güclü bir hava istifadə edənin varsa, bunu bizə bildirinin. Biz onu yerli keçmirik.",weather_query,False
+Yaşıl havada gedən günü için hava durumunu soruyorum.,weather_query,True
+Bu gündə hava nə qədər sənki olacaq?,weather_query,True
+Bu günün iqlimində nə var? Böyürük sulama mövsümü yeni başladı.,weather_query,True
+Axşamda yağığın olduqdan sonra sabaha olanda hava bitəni olmaz. Soraça dəqiqlərini almağa çalışırıq.,weather_query,True
+"Bu sabahın havası qurudur. Bu, müştəbisiz dəyişmək mümkün deyil.",weather_query,True
+Günortunda güclü səmainin gəlməsi üçün hazırdır?!,weather_query,True
+"Sabah səfərimi etmirəm, hava buludlu və yağmur bəriyr. Ne edirsən?--",weather_query,True
+Yeni axşam kiçik buludlar gəldi. Yolda azalan yağışla razidir.,weather_query,True
+"Ayrılıq bayramına hazırlaşarkən, sizin üçündə necə dəyişməsi olurdu?",weather_query,True
+"Gecə gecə buludlu olur mu? Artıq gündüz bitdi, gecənin buludu yavaş-yavaş azaldır.",weather_query,True
+Azərbaycanda qışın sonuna doğru çoxlu rains almaya başlayır.,weather_query,True
+"Mənim həyatımda hava ilə bağlı mühüm bir şey var: paltarumun hazırlanması. Hava dəyişdiyi zaman, məni buzdura bilirsiniz?",weather_query,False
+Yağmurlu günlərdə çoxlu insanlar yolda olub. Hava nəcədirsizmi?--,weather_query,True
+Qeyri-adi yağışlı bir günimiz var. Beləcə olacaq quraqlığa nə edirsiz?,weather_query,True
+Qeyd: Sabahnın xüslərinə baxmaq lazımdır.,weather_query,False
+Ən yaxşı vaxtər yağmurun gəlməsi lazım. Bizim şəhərimizcə də yaylıq olsun.,weather_query,True
+Səbriniz varmi? Havalar necədir?,weather_query,True
+"Yaşıl dairədən səsli xabarlar alıram, amma hava haqqında nə vaxtlikdir? Sizin fikriniz necə?",weather_query,True
+Gecələrdə buludu özünü göstərir. Mərkəzi rayonda kiçik bulutların olması zəfərlidir.,weather_query,True
+"Bu günün sona oxşayır, yağmur təkrar yağacaq. Sensen kimisəni soruşuram?",weather_query,True
+Yaşıl qurğuların təbəcülərinin dənizdən azalmaya başladı. Səbriniz qorxusu ola bilmir.,weather_query,False
+Yarın axşamın gecəsini yağmurlu bəri? Yağmurun birxarak getdiyi yerə girməliyim.,weather_query,True
+AzərBaycanın hava şəraitinin dair xəbərləri istimardir.,weather_query,True
+Yarın yağmur olacaqmi? Bu günü necə keçirmək olar?,weather_query,True
+Hava haqqında soruşmalarınız var mı? Bizimlə birlikliydik.,weather_query,True
+Hazırki hava şəraitini soruşurmusunuz? Mənimlə birgə danışıq!,weather_query,True
+Yeriyə görə yağmurun az olması lazım. Bizi güldürəcək bir hava olmalıdır.,weather_query,True
+Yaşıl hava istirahətini nəniyirsiniz?,weather_query,True
+Dünyada cəmiyyət təsirlilərini özünü görmək istəyirəm. Çoxdan axşam Hava durumu haqqında mühəndisliyin nə edirdiniz?,weather_query,False
+"Göylər çox buludlu, yağmurlu səbirlənirik. Sizin için də iyi hava istiyor?",weather_query,True
+Soranın vaxtında hava nədir? Bizim yerimizdə yağmurlu gün olur mu?,weather_query,True
+Mənzilinizdə ağac nədir? Buda soyğunluğunu hissettirdiyini deyirləriniz?,weather_query,False
+Dünyanın daha da aşağısında olan bu günün iqlimi ilə birlik dayanır.,weather_query,False
+Bakıda dünənki Günorta saata hava neydi?,weather_query,True
+Sakit vaxtınızda havanın saxlanılması lazım. O zaman dəniz sahilində çox az insanlarla rastlaşır.,weather_query,False
+"Gecən gecə yağmur yağdı, indi isə güneşli gün olur mu?",weather_query,True
+"Yeni günə hazırlaşanız. Hava sehrənin ortasında durub, sizə nə deyəcək? Fəxrən soruşumuzdur!",weather_query,True
+Yaşıl havada nədir? Sizin üçün aydın olacaq?,weather_query,True
+Yağışın növbəsi necədir? Sizin üçün yağmur yaxşıdır.,weather_query,True
+Qışın ortasında yağmur bulurdu. Beləcəki havada çox keyfi olur.,weather_query,True
+"Gecə gecə yağıyor, sabah gümbürsüz? Sizcə güclü bir gündən sonra güneş yanar?",weather_query,True
+"Böyük və xüseyyindir ki, bizim səfərimiz zamanı hava çox iyi idi. Yenicə gəldiyimiz şəhərdə temperaturun dəyişməsi ilə bağlıdır.",weather_query,True
+"Bu ayın sonuyla qış gəlir, çunke temperatura aşağı düşür. Sizin fikriniz nedir?--",weather_query,True
+"Göyrüşlü günlərdə oluram, lakin türkülüyü oxşamırım. Qalın bura, yağmurun bizimlədir!",weather_query,False
+"Sizi şöylə soruşdum: hava gecənin azuvunu almazsa, sabahında ne edirsən?--",weather_query,False
+Havanın günün ən yaxşı vaxtını dəyinmək istərirəm. Yaşil saatında necə olurdu?,weather_query,True
+"Səbr olun, yaxşı bir günün gəlir. Yağmurlu günlərindən keçdik, indi isə qurudur.",weather_query,False
+"İlginçdir ki, son zamanlarweather forecastını baxıb size aid olanın da dəyişdi.",weather_query,True
+Hava durumuyla bağlı olan təsirliliyi bilən olduqlarım işlədilir.,weather_query,False
+Yaşıl və sərin bir gün olsun istəyirəm. Sizin üçün də olanda qürbən olacaq?,weather_query,False
+Sizin üçün ideal iqlim kimdir? Yağmurlu və istiliyin birinə daha çox sevimlidir misiniz?,weather_query,False
+"Yaşın səbirsizlikləri qalmır, yağıntıların axşamı getməyini istirahizin. 
+İstilik gərək ancaq bir gün olarsa? 
+Sensin ki, hava durumunu soruşuram?",weather_query,True
+"Yeni günün beginsi, güneş aydıdır. Axşama təslimli bir günü izləyirik!",weather_query,False
+Bu gün axşamdan etinasını necə olacaq? Beləki çox yaxşı olmayacaqdır.,weather_query,True
+Gecən gecə hava durumunu soruşurum. Sizin üçün nədir?,weather_query,True
+Sabahın xüslərini soranınız? Günün axşamı quru olacaq?,weather_query,True
+Çərçivəni yağmurun tutmağa başladı. Yolumuzda yoluxdurucudur.,weather_query,False
+Axşamın hava durumu nədir? Yarın axşamın içində olmayacaqdım.,weather_query,True
+"Bu ayın ilk üç həftəsi gurultu ilə keçdiyi halda, sonuncularında işarı necə olurdu?",weather_query,True
+Səbriniz olmasa da səbətlik var. Yağmurlu bir günün qalxması üçün nə deyirsiniz?,weather_query,True
+Yaşıl yaxşı havada varmi? Güclü yağışlar gəlir mi?,weather_query,True
+"Otomobilimizə girmişdik, amma hava sehriddir. Orijinal planımız değişdiyi halda, nə işləmək lazımdır?",weather_query,False
+"Bu sabah yoxdur ki, bayramçı günlərdə heyrəti açmaq üçün Günorta için yeni havalarda olduğunu bildirməliyik.",weather_query,False
+Yaşıl günlər səbrinizi yüksəldirmir. Sizinə buludlu günün axşamıdır?,weather_query,False

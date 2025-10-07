@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Redă de la început audiobookul ""Mândru şi liber"".",play_audiobook,True
+Pot să schimb audiobookul pe cel despre “Ponoarele lui Caragiale”?,play_audiobook,True
+"Continuă redarea audiobookului, te rog, de unde ai rămas.",play_audiobook,True
+Poți să pornești audiobook-ul acum?,play_audiobook,True
+Reia capitolul trei al audiobookului despre Dracula.,play_audiobook,True
+"Pauză în audiobook, apoi reîncepe-l.",play_audiobook,True
+Pausează tot ce ruleaza în prezent la audiobook.,play_audiobook,True
+Poți reda audiobookul? Vreau să aud capitolul următor.,play_audiobook,True
+"Dacă ai un audiobook activat, dă-l mai departe.",play_audiobook,True
+Poți să pornești audiobookul “1984” acum?,play_audiobook,True
+Pot să încep să aud audiobookul?,play_audiobook,True
+"Continuă citirea audiobookului, te rog.",play_audiobook,True
+Pausează audiobookul și apoi reîncepe-l.,play_audiobook,True
+Pausează ce aud și apoi redă audiobookul de unde am rămas.,play_audiobook,True
+Redă-mi ultimul capitol al audiobookului „Crime și pedeapsă”.,play_audiobook,True
+Pausează audiobookul și apoi redă-l de unde ai rămas.,play_audiobook,True
+"Începe să citească audiobookul acum, te rog.",play_audiobook,True
+"Dacă ești ocupat, pune audiobookul în pauză.",play_audiobook,True
+"Continuă redarea audiobookului ""Crime și pedeapsă"".",play_audiobook,True
+"Dacă poți, dă-mi un audiobook despre aventuri și mistere.",play_audiobook,True
+"Începe audiobookul ""Cronicile Nopţii"".",play_audiobook,True
+"Continuă redarea audiobookului “Cărțile Pierdute”, te rog.",play_audiobook,True
+"Dacă ai audiobookul ""Ponoaga,"" dă-l mai tare, te rog.",play_audiobook,True
+Poți să pornești audiobook-ul și să continui capitoul curent?,play_audiobook,True
+"Începe un nou audiobook, unul despre aventuri.",play_audiobook,True
+Începe sesiunea de audiokan și pune muzică ambientală subtilă în fundal.,play_audiobook,False
+"Ar fi minunat dacă m-ai putea pune pe audiobookul ""Crime și pedeapsă"".",play_audiobook,True
+Arunc o pauză scurtă în audiobookul actual și apoi redă-l.,play_audiobook,True
+"Lasă-mă să încep un audiobook nou, unul despre aventuri.",play_audiobook,True
+Vreau să aud partea asta din audiobook.,play_audiobook,True
+"Reîncepe audiobookul după pauză, te rog.",play_audiobook,True
+Pornște audiobookul și setează viteza de redare la jumătate.,play_audiobook,True
+"Vreau să aud următorul capitol al audiobookului ""Doctor Zhermalsky"".",play_audiobook,True
+Vreau să aud capitolul următor al audiobookului “Crime și pedeapsă”.,play_audiobook,True
+Vreau să aud capitolul următor al cărții audio.,play_audiobook,True
+"Continuă redarea audiobookului, te rog, sunt foarte prins acum.",play_audiobook,True
+Poți să pornești citirea audiobookului?,play_audiobook,True
+Pauzează audiobook-ul și redă-l imediat după ce terminăm această conversație.,play_audiobook,True
+"Redă audiobookul “Crime și pedeapsă”, dar mai încet, vă rog.",play_audiobook,True
+"Dacă ai început deja o carte audio, dă-mi drumul.",play_audiobook,True
+"Începe audiobookul ""Cronicile Nopții"" dacă nu e deja redat.",play_audiobook,True
+Aruncă puțin înainte în audiobookul despre războaiele mondiale.,play_audiobook,True
+Vrei să reiei audiobookul după ce am terminat capitolul ăsta?,play_audiobook,True
+"Redă audiobookul ""Mândru şi Nespalim"", dar mai încet.",play_audiobook,True
+Încarcă și redă audiobookul “Harry Potter și Fiara Mistică”.,play_audiobook,True
+"Continuă povestirea din audiobookul ăsta, te rog.",play_audiobook,True
+"Așteaptă-mă să termin capitolul ăsta din audiobook, apoi redă-l din nou.",play_audiobook,True
+Vreau să aud capitolul următor al audiobookului.,play_audiobook,True
+"Aș vrea să aud mai mult din ""Crime și Pedepse"" - poți reda audiobookul?",play_audiobook,True
+Aș vrea să aud un fragment nou din audiobookul “Harry Potter și Piatra Filosofală.”,play_audiobook,True
+Poți să continui citirea audiobookului?,play_audiobook,True
+Continuă povestirea din audiobook.,play_audiobook,True
+Poți să pornești audiobookul acum?,play_audiobook,True
+Poți să începi de unde ai rămas în audiobook?,play_audiobook,True
+Poți să repornești audiobookul?,play_audiobook,True
+Pausează ce citesc și redă audiobookul imediat.,play_audiobook,True
+Pausează audiobookul și apoi reîncepe-l de unde ai rămas.,play_audiobook,True
+Poți să continui citirea cărții?,play_audiobook,True
+"Continuă cu audiobookul ""Crime și pedeapsă"", te rog.",play_audiobook,True
+Adu-mă înapoi la audiobookul despre aventurile lui Tom Sawyer.,play_audiobook,True
+Redeschid audiobookul de acum.,play_audiobook,True
+Pauză audiobookul și apoi reîncepe-l.,play_audiobook,True
+"Continuă citirea audiobookului actual, te rog.",play_audiobook,True
+"Redă audiobookul “Crime și Pedepse”, dar fără muzică de fundal.",play_audiobook,True
+"Reîncepe audiobook-ul pe care îl aveam redat înainte, te rog.",play_audiobook,True
+Poți să pornești audiobookul și să continui de unde fusesem?,play_audiobook,True
+"Am uitat unde suntem în audiobook, reîncepe de acolo.",play_audiobook,True
+"Dacă ești ocupat, poți pune audiobookul pe pauză și reiau mai târziu.",play_audiobook,True
+Poți să începi citirea audiobookului?,play_audiobook,True
+"Continuă redarea audiobookului, sunt aproape de final.",play_audiobook,True
+"Continuă redarea cărții audio, sunt aproape terminat(ă).",play_audiobook,True
+Începe audiobookul “Cărțile vrăjitoarei” când mă întorc acasă.,play_audiobook,True
+"Continuă cu audiobookul, te rog. Am auzit deja puțin.",play_audiobook,True
+Pausează tot ce citești acum din audiobook și dă-mi un rezumat scurt al capitolului curent.,play_audiobook,True
+"Pausează tot ce citești în voce, audiobookul ăla e prea rapid.",play_audiobook,True
+"Pausează totul și redă audiobookul ""Crime și pedeapsă"".",play_audiobook,True
+"Începe audiobookul, dar las volumul mai mic.",play_audiobook,True
+Continuă să redi povestirea “Cenușăreasă”.,play_audiobook,True
+"Redă audiobookul ""Anna Karenina"", te rog.",play_audiobook,True
+"Încearcă un audiobook nou, ceva captivant.",play_audiobook,True
+"Poți să începi citirea audiobookului ""Mândru și Nespaliat""?",play_audiobook,True
+"Dacă ai audiobook pornit, dă-l mai tare puțin.",play_audiobook,False
+"Dacă e posibil, începe un nou audiobook, unul despre aventuri.",play_audiobook,True
+Arunc o pauză scurtă în audiobookul despre călătoriile lui Jules Verne.,play_audiobook,True
+"Vreau să aud începutul audiobookului ""Cronicile Narniei"".",play_audiobook,True
+Poți să pornești audiobookul acum? Vreau să aud începutul.,play_audiobook,True
+"Continuă povestirea din audiobook, te rog.",play_audiobook,True
+Pausează ce ascultăm acum în audiobook și apoi redă-l din nou.,play_audiobook,True
+Reîncepe audiobookul “Anna Karenina”.,play_audiobook,True
+Redă audiobookul despre aventurile lui Tom Sawyer.,play_audiobook,True
+Adu-mă la începutul audiobookului „Mândru şi Liber”.,play_audiobook,True
+"Continuă cu audiobookul, sunt aproape de final.",play_audiobook,True
+Poți să începi citirea audiobookului acum?,play_audiobook,True
+Continuă redarea audiobookului “Mândru şi neatle” de Mihail Sadoveanu.,play_audiobook,True
+Vreau să aud partea asta din audiobook despre aventurile lui Tom Sawyer.,play_audiobook,True
+Continuă povestirea de pe audiobook – sunt aproape de final.,play_audiobook,True
+Poți să începi lectura cărții?,play_audiobook,True
+Poți să începi audiobookul “Crime și pedeapsă”?,play_audiobook,True
+Poți să începi de unde ai rămas în audiobookul ăsta?,play_audiobook,True
+Arunc o pauză și apoi redă audiobookul.,play_audiobook,True

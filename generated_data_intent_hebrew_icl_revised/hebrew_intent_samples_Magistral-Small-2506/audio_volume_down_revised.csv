@@ -1,0 +1,121 @@
+text,label,passed_revision
+"תשמיעי פחות, אנא",audio_volume_down,True
+Could you speak more quietly?,audio_volume_down,False
+"the music is too loud, reduce it",audio_volume_down,True
+Lower your voice slightly,audio_volume_down,True
+"דברי שקט יותר, הבה הנמכי את הקול",audio_volume_down,True
+תנמיכי עוצמת קול,audio_volume_down,True
+"הקול רם מאוד, נא לרדתו",audio_volume_down,True
+"The music is blasting my ears, reduce the decibels",audio_volume_down,True
+"ברגע הזה, השמאלה",audio_volume_down,False
+ביקשתי לקטין את הקולם,audio_volume_down,True
+"נתוני כוח sound down, I can't bear it anymore",audio_volume_down,True
+מה טוב? The volume is very high,audio_volume_down,False
+התן לי שקט slightly,audio_volume_down,True
+ביקשתך לרדות את רמת האודיו,audio_volume_down,True
+"מעט קשה, תנמיך אותו",audio_volume_down,True
+Can you lower the volume a bit?,audio_volume_down,True
+R' SH MDY HNMH ET H'VLM,audio_volume_down,False
+"Ani lo shomea yoter, hana et ha'kol",audio_volume_down,True
+בקשתי לשכתב את רמות האודיו,audio_volume_down,False
+"הקול חזק מידי, תנמיכי אותו",audio_volume_down,True
+"מאוד רועש, בקשה לרדת",audio_volume_down,True
+"אנא, הציבו את הדינמייקה לסף",audio_volume_down,True
+אפשר להנמיך את האודיו?,audio_volume_down,True
+"הזדרזי, זה מאוד חזק",audio_volume_down,False
+"רעש Too much, please lower the volume",audio_volume_down,True
+"אז כבד, אפשר להפחית מעט?",audio_volume_down,True
+זוהי רעשת יתר - נא לחזור לצורך,audio_volume_down,False
+הנמך את הווליום של הרמקול,audio_volume_down,True
+"דיבר בלי רעש, אנא",audio_volume_down,True
+בקשתי לקזץ את העוצמה,audio_volume_down,True
+בואי תוריד את עוצמת השמע,audio_volume_down,True
+"בצורה נוחה, הבליטי את הוווליום",audio_volume_down,False
+תורד את הוווליום,audio_volume_down,True
+תוריד את הקול ב-20%,audio_volume_down,True
+"עכשיו רועש too much, התעלם מהמגברים",audio_volume_down,False
+בקשה הנמך את עוצמת הקול,audio_volume_down,True
+הסדיר את אמצעי הדיבור,audio_volume_down,False
+אפשר לקטן כittle bit,audio_volume_down,True
+"תן לי יותר שקט, בבקשה",audio_volume_down,True
+אפשר לקטין איטם,audio_volume_down,False
+האם אפשר לרדות את הוווליום?,audio_volume_down,True
+please lower the volume,audio_volume_down,False
+"עכשיו רועשToo much, הפחיתי את ווליומי",audio_volume_down,True
+צריך לקזץ בעוצמה,audio_volume_down,True
+"הקול רועש, אנא הסכמי להוריד אותו",audio_volume_down,True
+בקשה הנמך את עוצמות הקול,audio_volume_down,True
+"אני לא מבין משום הרעש, נא להנמיך את השמיעה",audio_volume_down,True
+"בקשה, התחזקות השמע",audio_volume_down,False
+המצפה שהעוצמה תקטן,audio_volume_down,True
+"רעש רב, השתמשי באופציה",audio_volume_down,False
+"זה רועש too much, אנא reduced the volume",audio_volume_down,True
+הנמך את העוצמה של השאלה,audio_volume_down,False
+"The speaker is too loud, reduce its sound",audio_volume_down,True
+"הרעש גדול מדי, בקשה להוריד את ההגברה",audio_volume_down,True
+please turn down the sound,audio_volume_down,True
+"זוהי חזרקה מדי, הנמיך",audio_volume_down,True
+אפשר למחוק קצת את הקולות?,audio_volume_down,False
+"המוני רוח, חושב que סרקל",audio_volume_down,False
+"דברי שקט יותר, בבקשה",audio_volume_down,True
+"בקשה, תרדי את השמע",audio_volume_down,True
+הנמיך את הוווליום,audio_volume_down,True
+הקליטי את השעון,audio_volume_down,False
+"בא כוח, התגובה צריכה להיות שקטה יותר",audio_volume_down,True
+"בעד צחוק, זו יתר על המידה, תוריד את הווליום",audio_volume_down,True
+"בקשה, דליק את הוווליום כמות שתמיד",audio_volume_down,True
+השלך את הוווליום,audio_volume_down,True
+"הקולות חזקים מדי, נא לתקן",audio_volume_down,False
+I can't hear myself because of the high volume - turn it down,audio_volume_down,True
+בואי להנחית את הקול,audio_volume_down,True
+תורידי את הווליום לעשרה אחוז,audio_volume_down,True
+"זה חזקToo much, התפוגג את הדיבור",audio_volume_down,True
+"יש כאן אישי שמספיק, נא להוריד את עוצמת הקול",audio_volume_down,True
+הרעש גדול מכדי. התנייתי את הווליום,audio_volume_down,True
+"it's very noisy here, decrease the audio",audio_volume_down,True
+can you turn down the sound?,audio_volume_down,True
+BQSHH HNMH ET 'VCMT HQL,audio_volume_down,False
+"זה חזק מידי, תגברי",audio_volume_down,True
+"הנמך את הווליום
+
+את יכולה לדבר קצת יותר בשקט בבקשה
+
+תנמיכי עוצמת קול
+
+בקשה הנמך את עוצמת הקול
+
+הנמך את הווליום של הרמקול
+
+רועש מדי",audio_volume_down,True
+הנמך את העוצמה של ההשמעות,audio_volume_down,True
+הנמך את העוצמה של השירים,audio_volume_down,True
+באפשרותך לדרוש לקטין את הקולם slightly,audio_volume_down,True
+הנמיך את העוצמה,audio_volume_down,True
+"הרמקול חזק מדי,降低音量",audio_volume_down,False
+תן לי פחות אודיו,audio_volume_down,True
+האם אפשר להרחיק את המיקרופון?,audio_volume_down,False
+"אני מתבושה מהרעש, אנא נמוך את העוצמה",audio_volume_down,True
+את יכולה לדבר קצת יותר בשקט בבקשה,audio_volume_down,True
+"לוחץ על כפתור ""עוצמה""",audio_volume_down,False
+lower the speaker's volume,audio_volume_down,True
+צורך להקטין את האודיו,audio_volume_down,True
+"זה רועש, הנמכי אותו slightly",audio_volume_down,True
+בקשתך לרדות את הווליום,audio_volume_down,True
+הנמך את עוצמת הקול slightly,audio_volume_down,True
+בקשתך: הנמכי את העוצמה,audio_volume_down,True
+הנמך את הווליום,audio_volume_down,True
+"זה חזקToo much, בנני את הקול",audio_volume_down,True
+"זה רועשToo much, אפילו לא יכול לשמוע מה את אמרת",audio_volume_down,True
+בקשה להנמיך את עוצמת השמע,audio_volume_down,True
+"הנמך את הווליום
+
+את יכולה לדבר קצת יותר בשקט בבקשה
+
+תנמיכי עוצמת קול
+
+בקשה הנמך את עוצמת הקול
+
+הנמך את הווליום של הרמקול
+
+תורידי את הווליום לעשרה אחוז",audio_volume_down,True
+הנמכי את העוצמה,audio_volume_down,True

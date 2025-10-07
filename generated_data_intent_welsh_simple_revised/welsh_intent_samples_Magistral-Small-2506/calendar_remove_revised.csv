@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ga i ddod i’ch cyfeiriad â chwestiwn: sut allwch chi ddad-dileu digwyddiad o’r calendr?,calendar_remove,True
+Ga i ddad-wneud y digwyddiad o'r calendr os gwelwch yn dda?,calendar_remove,True
+"Ga i ddim gwybod os ydy'r digwyddiad hwnnw ar eich calendr chi? Allweddi yw ""Dileu Digwyddiad"" yn y flap 'Golygu'.",calendar_remove,False
+Allwch chi ddim ddad-wneud y digwyddiad o’ch calendr? Byddaf yn fawr o ddiolch am gymorth.,calendar_remove,True
+Hoffwn i godio digwyddiad o’r calendr. A allwch chi eich cymorth?,calendar_remove,True
+Ga i chwilio am gymorth i ddileu digwyddiad ar eich calendr? Diolch yn fawr.,calendar_remove,True
+Ga i ddadlwytho digwyddiad o’r calendr? Rwyf eisiau tynnu diweddaraf y gwasanaeth llythyr nodi.,calendar_remove,True
+Alla i ddad-wneud ‘Event Z’ o’r calendr? Nid oes angen iddo gael ei chadw nawr.,calendar_remove,True
+Byddwn ni’n diolchgar os gallwch ddadlwyn y sesiwn ‘Workshop Name’ sydd wedi ei gosod am 3 PM hefyd. Sorrwch am y rhyngwladol.,calendar_remove,True
+Ga i ddad-dileu digwyddiad o’r calendr os gwelwch yn dda? Diolch.,calendar_remove,True
+Byddwn ni’n diolchgar os gallwch ddim ond dileu y digwyddiad honno o’ch calendr.,calendar_remove,True
+Wyt ti'n gallu tynnu 'Party Penblwydd Mamma' allan o'r calendr?,calendar_remove,True
+"Ga i ddad-wneud y digwyddiad 'Name of Event' o’r calendr? Diweddarwyd y manylion, ac mae’n bosib bod y digwyddiad yn anghysylltus nawr.",calendar_remove,True
+Byddaf yn prydlon i gadw’r digwyddiad hwn allan o’r calendr.,calendar_remove,True
+Byddai’n fawr gennyd os allwch chi ddileu’r digwyddiad hyn. Di-ri,calendar_remove,True
+Allais i ofyn am gymorth i ddileu digwyddiad?,calendar_remove,True
+Ga i ddileu digwyddiad o’r calendr?,calendar_remove,True
+"Ar ôl clicio 'Dileu', bydd y digwyddiad wedi'i chwalu o'ch calendr am byth.",calendar_remove,True
+Faint yw’r broces ar gyfer dileu digwyddiad wedi ei amserlen?,calendar_remove,True
+Cewch chi’n barod i dynnu’r digwyddiad ‘Event Name’? Bydd hynny’n helpu’n fawr.,calendar_remove,True
+"Mae’n bosib bod y digwyddiad wedi ei chyflwyno mewn system eraill hefyd, felly gallai dileu’tan fod yn broblemus.",calendar_remove,True
+"Os gallwch helpu a chyflwyno peth gymorth i ddileu digwyddiad o’r calendr, byddwn yn diolchgar iawn. Diolch.",calendar_remove,True
+Oes modd i chi ddileu’r digwyddiad oherwydd bod hi’n annig onest?,calendar_remove,True
+"Ga i ddim ddileu’r digwyddiad o’r calendr? Os gwelwch yn dda, allwch chi fforddio ei thynnu?",calendar_remove,True
+Gobeithio gallwch ddadlwytho’r digwyddiad hwn oddi ar y calendr.,calendar_remove,True
+Hoffwn i ddim i’r digwyddiad honno yn y calendr.,calendar_remove,True
+Ga i fynnu tynnu ‘Event X’ allan o’r calendr? Nid oes rhaid iddo gael ei gadw.,calendar_remove,True
+Cewch os gwellwch ninnau dileu’r digwyddiad hwn o’ch calendr?,calendar_remove,True
+Byddai’n fath o help mawr os galloch ddimoni’dio’r digwyddiad oddiynny.,calendar_remove,True
+A allwch chi ffeilio'r digwyddiad 'Cyngerdd Nôl' yn rhyfedd?,calendar_remove,True
+Bore da! Can someone help me figure out why my calendar won’t let me delete next week’s conference booking?,calendar_remove,False
+"Os gwelwch yn dda, gallwch chi ddileu ‘Event Y’ o’m calendr. Diweddarwyd y prif ddigwyddiad.",calendar_remove,True
+Sut allaf i ddad-wneud ‘Event Title’ o’r calendr? Mae’n annigonol nawr.,calendar_remove,True
+Allweddi arall o’r digwyddiad hynny yn y calendr.,calendar_remove,True
+"Os gallwch, ceisiwch dad-wneud y digwyddiad ar 5 Ebrill.",calendar_remove,True
+"Os gallwch, pe modd, dilyn y digwyddiad oddiynny allan o’r calendr.",calendar_remove,True
+"Os nad chi am fynnu i gynnal y digwyddiad hwn, gallwch ei dileu o’ch calendr.",calendar_remove,True
+Ydych chi’n gallu tynnu’r digwyddiad diweddar o’r calendr? Diolch am eich cymorth.,calendar_remove,True
+Gobeithio y gallwch chi ddileu’r digwyddiad honno. Nid ydy hi bellach yn berffaith.,calendar_remove,True
+"Os gwelwch yn dda, allais i ddileu y digwyddiad hwnnw o’r calendr.",calendar_remove,True
+Ga i ddim ddileu’r digwyddiad o’ch calendr? Dwi’n cydymffurio ac ydy hynny’n beth mawr arnom.,calendar_remove,True
+Ydy hi’n bosib i ddeall pa digwyddiad sydd i’i dileu?,calendar_remove,True
+Allwch chi ddileu'r digwyddiad hwnnw o'm calendr?,calendar_remove,True
+Allweddi gwelltach allan o’r digwyddiad ar y dyddiad hwnnw.,calendar_remove,True
+Ga i ddad-dangos y digwyddiad o'r calendr os gwelwch yn dda?,calendar_remove,True
+"Os gallwch fesur y digwyddiad ‘Conference Title’ allan o’r blinder, bynnag, bydda’n hoffi hynny.",calendar_remove,True
+"Os gallwch, bydda i’n diolchgar iawn os gallwch ddileu’r digwyddiad honno o’m calendr.",calendar_remove,True
+Ga i ddim ddileu’r digwyddiad o’r calendr? Oes ganddo beth bynnag ystyriaeth arno?,calendar_remove,True
+Gobeithio y gallwch ddileu’r digwyddiad ar gyfer ni.,calendar_remove,True
+Dylech fod yn gallu dileu digwyddiad gan ddefnyddio'r botwm 'Dileu' ar gyfer digwyddiadau.,calendar_remove,True
+"Os gallwch, allwch chi ddileu’r digwyddiad hwnnw o’m calendr? Diolch yn fawr iawn.",calendar_remove,True
+Gallwch chi ddileu ‘Event Name’ o’m calendr os gwelwch yn dda?,calendar_remove,True
+Ga i ddad-wneud y digwyddiad 'Nymeuriad Gaeaf' o'r calendr?,calendar_remove,True
+Ydych chi'n tebygol o ddibynnu ar system llygad cyffredin i adnabod digwyddiadau i'w dileu?,calendar_remove,False
+Hoffas i ddileu’r digwyddiad honno – gallwch chi helpu?,calendar_remove,True
+Bydda i’n diolchgar iawn os gallwch fesur penderfynu cyn tynn y digwyddiad.,calendar_remove,True
+SUT ALEWCH I DDILEU DIGWYDDIAD? - Cliciwch ar yr icon 'Dileu' ac yna cadarnhewch.,calendar_remove,True
+Allwch chi os gwelwch yn dda ddileu’r digwyddiad ar 15 Mawrth o’r calendr?,calendar_remove,True
+Ga i ddadlwytho digwyddiad o’r calendr?,calendar_remove,True
+Fyddwch cymwys i ddad-wneud y digwyddiad ar 10 Mawrth?,calendar_remove,True
+Does anyone know how to delete an upcoming event on my phone? It’s for work purposes.,calendar_remove,True
+"Os ydych chi’n siwr na alloch chi ddim ddefnyddio’r digwyddiad, byddwn yn ddiogel i’w diddymu ar eich rhan.",calendar_remove,True
+Dylai digwyddiad hon gael ei dadlwytho pe na fodd bynnag.,calendar_remove,True
+Dylunhau fi i ddileu’r digwyddiad hwnnw sydd ar y calendr.,calendar_remove,True
+Mae modd i chi ddinistrio’r digwyddiad gan ei ddad-dangos o’ch calendr.,calendar_remove,True
+Hoffwn i ddileu digwyddiad ar 15 Mawrth. Alla i wisgo’r manylion?,calendar_remove,True
+Ga i ddileu y digwyddiad 'Gymru vs Lloegr' ar 27 Rhagfyr?,calendar_remove,True
+Byddai’n hwb os galloch Gymryddio digwyddiad o’r calendr ar gyfer fi. Gallaf ddim ei weld na’t deall sut i’w dinistrio. Diolch.,calendar_remove,True
+Ga i ddadlwytho digwyddiad o’r caledndr? Dwi’n hoffi gwybod os gallwch helpu.,calendar_remove,True
+Hope this isn’t too much trouble—could we please cancel tomorrow’s appointment due to unforeseen circumstances?,calendar_remove,True
+Gobeithio y gallwch chi ddileu’r digwyddiad. Does dim pennill arno.,calendar_remove,True
+Byddai’n help mawr osalloch chi ddileu’r digwyddiad hwnnw. Diolch yn fawr.,calendar_remove,True
+Ga i ddim ddileu’r digwyddiad o’ch calendr? Dwi’n awyddus am gael eich cymorth.,calendar_remove,True
+Gallwch os gwelwch yn dda ddileu'r digwyddiad 'Name of Event' o’r calendr ar 10/05/24. Diolch.,calendar_remove,True
+Dwi’n hoffi bod rhaid i mi ddelio â’r digwyddiad honno. Gallwch chi ei ddad-wneud?,calendar_remove,True
+Hope i chi alluogi diarddel y digwyddiad hynny.,calendar_remove,True
+"Allweddi, hopeu’r digwyddiad allan o’r calendr.",calendar_remove,True
+Faint yw’r broces i ddad-dileu digwyddiad o’r calendr? Ga i eich cymorth?,calendar_remove,True
+Gallwch os gwelwch yn dda ddileu’r digwyddiad o’ch calendr?,calendar_remove,True
+"Sorrwch, a gallwch chi gael mynediad i ddisgyn ‘Annual Party’ o’r calendr? Pob hwyl.",calendar_remove,True
+"Dadlau’n da, gallwch fethu’r cyfarfod ‘Meeting Subject’ o’r dyddio? Diolch yn fawr.",calendar_remove,True
+Dylech dileu’r digwyddiad o’ch calendr pe byddwch chi’n tebyg na fyddwch chi’n ei chynnal.,calendar_remove,True
+Faint o broses yw dileu digwyddiad? Dwi’n sôn am y digwyddiad ar 20 Ebrill.,calendar_remove,True
+Gwell gen i ei gadw allan o’r calendr.,calendar_remove,True
+Gallai diweddarwyd y digwyddiad hwnnw ar yr almanac?,calendar_remove,True
+Dylech chi ddileu’r digwyddiad hwnnw o’r calendr os gwelwch yn dda.,calendar_remove,True
+Dylech chi ddileu’r digwyddiad hwn o’r calendr. Nid oes angen iddo goroesi.,calendar_remove,True
+Byddai'n help mawr os gellir dinistrio 'Gwersyll Haf 2024' o'r system?,calendar_remove,True
+Byddai’n well gen i peidio â bod y digwyddiad yn y calendr.,calendar_remove,True
+"Os hoffech i gael y digwyddiad diweddar honno o'ch calendr, cliciwch ar ""Dileu"".",calendar_remove,True
+Dylai'r digwyddiad honno gael ei dileu o'r system?,calendar_remove,True
+Cynigir i ddileu’r digwyddiad o’r calendr os nad ydy’n hanfodol.,calendar_remove,True
+Allwch chi ddileu’r digwyddiad hwnna o’r calendr os gwelwch yn dda? Nid ydy’n cael ei hangen.,calendar_remove,True
+"Dywedwch wrthom os yw’n briodol i chi, ac fe fyddwn yn helpu i godi’r sefyllfa.",calendar_remove,False
+Dylech chi ddileu’r digwyddiad ar gyfer 20 Ebrill. Nid oes rhaid iddo gael ei gadw.,calendar_remove,True
+"Os gallwch dynnu’r digwyddiad yma o’r calendr, bydd hyn yn fawr olwg.",calendar_remove,True
+"All right, hope you’re well. I was wondering if it’s possible to remove or cancel today’s team meeting at short notice?",calendar_remove,True
+"Gallwch chi ddim gweithredu hon, os gwelwch yn dda. Bydd hyn yn effeithio ar amser lenwi’r digwyddiad.",calendar_remove,False
+Dwi’n angen tynnu digwyddiad o’r calendr am resymau personol. S’mae peth sy’n agos?,calendar_remove,True
+Sut allwn ni dileu'r digwyddiad 'Diwrnod Cenedlaethol'?,calendar_remove,True

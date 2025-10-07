@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Ga'i atgoffa, does dim eisiau'r digwyddiad hwn yn myned i'm calendr chwaith? Gallwch chi ei ddileu, os gwelwch yn dda.",calendar_remove,True
+Gofynnaf i ddileu'r apointment yn y calendr. Diolch.,calendar_remove,True
+Ydych chi'n galluogi i mi dileu'r digwyddiad hwn o'm calendr? Diolch am eich cymorth.,calendar_remove,True
+Gofynnaf am ddiffodd y digwyddiad rhain o'm calendr.,calendar_remove,True
+Dymunaf i ddileu'r digwyddiad 'ma o'm calendr. Diolch yn fawr!,calendar_remove,True
+Peidiwch â chadw'r cyfarfod yn fy ngwneudyn os gwelwch yn dda.,calendar_remove,True
+Dymunaf i ddileu'r uchod o'm calendr; gallwch chi helpu fi?,calendar_remove,True
+Hoffwn i ddileu'r cyfarfod hwn o fy ngalendr. A wnewch chi hynny?,calendar_remove,True
+"Ga'i atgoffa i ddileu'r digwyddiad yma o'm calendr, rhowch ga'i hwyl fawr!",calendar_remove,True
+Gofyn i mi ddileu'r apointment yma o'm calendra!,calendar_remove,True
+Dymunaf i ddileu'r digwyddiad ar gyfer heddiw o'm calendr.,calendar_remove,True
+"Dymunaf i ddileu'r digwyddiad rhain o'm calendr, plîs.",calendar_remove,True
+Hoffwn ichi ddileu'r digwyddiad 'ma o'm calendr. Gallaf helpu i wneud rhywbeth arall yn ei lle.,calendar_remove,True
+A wnewch chi ddileu'r apointment hwn o fy ngalendar?,calendar_remove,True
+"Ga i fodloni cais i ddileu'r digwyddiad rhain o'm calendr, diolch?",calendar_remove,True
+"Alla'i ddileu'r penodiad hwn o'r calendr, rhowch gymorth.",calendar_remove,True
+Cewch chi fodlon wedi dileu'r apointment hwn o'm calendr? Diolch.,calendar_remove,True
+"Petaech chi ddileu'r digwyddiad rhannol o'm calendr, diolch.",calendar_remove,True
+"Pawb, rydw i eisiau dileu'r apointment yma o'm calendr. Gofynafiaf ichi gyfrannu.",calendar_remove,True
+Cafodd y digwyddiad ei annullu - a wnewch chi ddimau'r cofnodion ar gyfer heddiw?,calendar_remove,True
+A wnewch chi'n gwneud pethau i mi a dileu'r digwyddiad 'ma o'r calendr?,calendar_remove,True
+"Hoffwn i ddileu'r apointment yn fy ngcalendr, rhowch chi gefnogaeth.",calendar_remove,True
+"Cofia isteddfodau, dwi eisiau i chi ddileu'r digwyddiad 'ma o'r calendr cyn gynted â phosibl.",calendar_remove,True
+Dymunaf i ddileu'r rhybuddiad o'r amserlen.,calendar_remove,True
+"Rydych chi'n gallu dileu'r digwyddiad 'ma o'r calendr, neu ai angen i mi wneud rhywbeth arall?",calendar_remove,True
+"Chwiorydder i mi ddileu'r cyfarfod o'm calendr, plîs.",calendar_remove,True
+Dymunaf i ddileu'r digwyddiad hwn o'r calendr. A wnaethpawd iawn?,calendar_remove,True
+Peidiwch â chadw'r apointment yn yr agenda. Rhowch hi iddi mi!,calendar_remove,True
+Rydw i eisiau ichi ddileu'r digwyddiad 'ma o'm calnedr. Diolch!,calendar_remove,True
+Dymunais i ddileu'r apointment yn y calendr: {{event_name}},calendar_remove,True
+"Pawb, a wnaethpwyd i ddileu'r apointment ma'n myned i'm calendra?",calendar_remove,True
+"Chwiorydder, gwnewch yn siwr i ddileu'r uchod o'm calendr os gwelwch yn dda.",calendar_remove,True
+Dymunaf i chi ddiddymu'r cyfarfod hwn o'm calendra.,calendar_remove,True
+"Hoffwn i ddileu'r cyfarfod hwn o'r calendr, a wnewch chi fy nganiatâd?",calendar_remove,True
+Dwi eisiau i chi ddiffodd y cyfarfod yn y calendr. Gallwch chi wneud hynny i mi?,calendar_remove,True
+"Cael ei dileu o'r calendr, osgwylwch!",calendar_remove,True
+Gofynnaf i ddileu'r apointment yn y calendr.,calendar_remove,True
+Peidiwch â chadw'r apointment yn y calendr os gwelwch yn dda. Rwy'n gofyn i chi'i ddiffodd.,calendar_remove,True
+Dymunaf i ddileu'r digwyddiad hwn o'm calendra.,calendar_remove,True
+"Gofynnaf i ddileu'r digwyddiad rhain o'r calendr, rhowch gymorth.",calendar_remove,True
+"Caelwch chi ei dileu o'r calendr, os gwelwch yn dda?",calendar_remove,True
+"Hoffwn i gael y digwyddiad hwn wedi'i ddileu o'r calendr, diolch.",calendar_remove,True
+Rhaiad wyf yn gofyn i ddileu'r apointment hwn.,calendar_remove,True
+Dwi eisiau i chi ddileu'r apointment yma o'r calendr. Diolch.,calendar_remove,True
+Gofynnaf am ei dileu: {{event_name}} ar {{date}},calendar_remove,True
+Hoffwn i ddileu'r apointment hwn o'm calendr. A wnaethpwyd hi'n gyflym?,calendar_remove,True
+A wnewch chi ddiffodd y digwyddiad hwn ar gyfer fi?,calendar_remove,True
+Gofynnaf am eu bodloni'n dileu'r apointment hwn o'r calendr.,calendar_remove,True
+"Ga i ddileu'r apointment yma o'r calendr, diolch yn fawr.",calendar_remove,True
+Dwi eisiau i chi ddileu'r apointment hwn o'm calendr cyn iddi fod yn rhan o'r problema.,calendar_remove,True
+Cai siwrneodd i ddileu'r digwyddiad hwn o'm calendr cyn cyrraedd amser cychwyn.,calendar_remove,True
+Gofynnais i chi weld os gallwch chi dorri'r apointment yn ôl.,calendar_remove,True
+"Chwiorydda i ddileu'r cyfarfod o'm calendr, diolch am eich cefnogaeth.",calendar_remove,True
+Peidiwch â chadw'r apointment hwn mewn cofnodion.,calendar_remove,True
+"Dymunaf i ddileu'r cystadleuaeth honno o'r calendr, a'i chadarnhau.",calendar_remove,True
+"Rhai oeddwn i eisiau i chi ddileu'r digwyddiad o'r calendr, diolch.",calendar_remove,True
+"A wnewch chi dileu'r apointment yma o'r calendr, rhybuddion cynnar?",calendar_remove,True
+Gofynnaf i mi weldi'r digwyddiad hwn yn cael ei ddileu o'r calendr.,calendar_remove,True
+Dymunaf i chi ddileu'r cyfarfod o'm calendr ar {dyddiadau}.,calendar_remove,True
+"Chwiorydder fawr, a wnewch chi ddileu'r digwyddiad hwn o'm calendr?",calendar_remove,True
+"A wnaethpah ichi ddileu'r apointment yma o'r calendr, os gwelwch yn dda?",calendar_remove,True
+"Gofynnaf ichi ddiddymu'r apointment yma o'r calendr, os gwelwch yn dda.",calendar_remove,True
+Gofynnaf am ddiffodd y digwyddiad rhain o fy ngalendar.,calendar_remove,True
+Gofynnaf ichi ddiffodd y cyfarfod hwn o fy nghalendr.,calendar_remove,True
+Gofynnaf i chi ddileu'r apointment yma o'm calendr.,calendar_remove,True
+"Caniatad i mi ddileu'r cyfarfod o'm calendr, os gwelwch yn dda.",calendar_remove,True
+Rhai bod yn awyddus i miwsig'u digwyddiad yma o fy ngaledri.,calendar_remove,True
+A wnaethpah ichi ddiddymu'r cyfarfod o'r calendr ac rhoi rhybudd i'r staff?,calendar_remove,True
+Cynigion i ddileu'r apointment hwn o'm calendr. Diolch!,calendar_remove,True
+"Cewch chi ddileu'r apointment hwnnw o'm calendr, os gwelwch yn dda?",calendar_remove,True
+"Chwiorydder, a wnewch chi ddileu'r cyfarfod hwn o'm calendr, diolch.",calendar_remove,True
+Gofynnaf am ddiffodd y digwyddiad rhain o'm calendra!,calendar_remove,True
+Dymunaf i ddileu'r digwyddiad rhain o'm calendr. A wnewch chi helpu?,calendar_remove,True
+Pawb yn galluog'i wneud pethau'n lot gydag un clic - dileu'r digwyddiad hwn o'f calendr!,calendar_remove,True
+"Caniatâd i mi ddileu'r cyfarfod yma o'm calendr, os gwelwch yn dda.",calendar_remove,True
+Cewch chi ddim gweld y digwyddiad yn y calendr bellach? Dwi isheu iddo gael ei ddiffodd.,calendar_remove,True
+"Chwiorydder i mi ddileu'r digwyddiad hwn o'm ngalendr, diolch.",calendar_remove,True
+Gofynna i chi ddileu'r rhybudd hadlynol o'm calendr.,calendar_remove,True
+Dymunaf i ddileu'r cyfarfod o'm agenddau heddiw.,calendar_remove,True
+"Cewch chi ei dileu, os gwelwch yn dda? Mae'r digwyddiad ar fy ngalendar yn gamarweinol.",calendar_remove,True
+Rhai bod yn awyddus i miwsig y digwyddiad hwn o fy ngalendar.,calendar_remove,True
+Dwi eisiau i chi ddileu'r digwyddiad rhag ofyn i'r tim gydol bach.,calendar_remove,True
+"Rhaiad, allaf i ddileu'r apointment yma o fy ngalendar?",calendar_remove,True
+"Hoffwn i ddileu'r cyfarfod o'r calendr, plîs.",calendar_remove,True
+Chwiorydderbyn rydw i eisiau dileu'r apointment yn fy ngalendar.,calendar_remove,True
+"Pawb, rhybuddion: rydyn ni'n gofyn am ei dileu oddi wrth y calendr: {{event_name}}",calendar_remove,True
+Gofynnaf i chi ddileu'r apointment yma o fy nghalendr.,calendar_remove,True
+"Cai'r pleser dileu'r cyfarfod yn fy ngcalendr, os gwelwch yn dda.",calendar_remove,True
+Dymunaf i ddileu'r cyfarfod ma' o'm calendr. Diolch yn fawr.,calendar_remove,True
+Gofynaf i chi ddileu'r apointment hwn o fy ngalendr.,calendar_remove,True
+"Chwiorydder, allech chi ddileu'r apointment rhwn o'm gwneudyn?",calendar_remove,True
+"Hoffwn i ddileu'r appoitment yma o'm calendr, plîs.",calendar_remove,True
+Gofynaf am ganiatâd i ddileu'r digwyddiad rhagrol wedi'i nodi ar fy ngalendar.,calendar_remove,True
+"Dymunwn i ddileu'r digwyddiad hwnnw o'r calendr, diolch.",calendar_remove,True
+Cais i wahoddiad i ddileu'r uchod o'm calendr personol.,calendar_remove,True
+Gofynnaf ichi ddiffodd y digwyddiad hwnnw o fy ngalendar.,calendar_remove,True
+Dymunaf ichi ddileu'r apwyntiad hwn o'm calendr.,calendar_remove,True
+"Gofynnaf ichi ddileu'r cyfarfod o'r calendr, diolch.",calendar_remove,True
+"Petaech chi'n medru dileu'r cyfarfod yma o'm calendr, rhowch gymorth.",calendar_remove,True
+"Cynulleoddwn i ddileu'r digwyddiad hwn o'r calendr, rhowch gymorth, os gwelwch yn dda.",calendar_remove,True

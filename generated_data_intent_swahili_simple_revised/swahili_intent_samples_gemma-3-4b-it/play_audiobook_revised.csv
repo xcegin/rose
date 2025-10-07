@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Sina nguvu kulisoma mwenyewote. Nimepata mawazo mengi kuhusu historia ya Afrika Mashariki. Je, ungetusaidia kufungua audiobook ya ""Historia ya Kenya""?",play_audiobook,True
+"Msaidizi wangu wa kibayuni, nataka kusikiliza hadithi ya ajabu. Tafadhali cheza kitabu cha sauti kuhusu… (kusoma kichwa).  Nimejaribu lakini sivukana.",play_audiobook,True
+Ndio ninataka kuanza kusoma kitabu kidogo leo. Wewe unaweza kucheza sehemu ya awali ili nikieleze kama wanaugushiwa kwangu. Asante.,play_audiobook,True
+Sina uwezo wa kujifunza leo. Nitatumika saa chache ili kufurahia kitabu cha sauti. Inaweza kuwa kuhusu sayansi au zamani - wala shida.,play_audiobook,False
+Ninapanga kukufanya ubadilishe maisha yako! Nakumbuka kitabu cha sauti chote kilichotoka katika kumbuyu yetu. Ningependa kushirikianie wengine kung’ombe za kitabu chetu kipya kinachoshangaza ambacho nataka kusikiliza.,play_audiobook,False
+Unajua kitabu cha sauti gani ambacho unaona huandika vizuri? Ningependa kujaribu moja ambayo inaweza kuvutia nafsi yangu.,play_audiobook,False
+"Samahani sana, nawezaje kucheza kitabu hiki cha sauti? Tafadhali nipe nambari ya sura au jina la sura ili niseme kwa uhakika.",play_audiobook,True
+"Samahani rafiki, naomba kusikiliza kitabu hiki cha sauti. Je unaweza kunishika? Ninafurahi sana kuupata huu wa kupendeza.",play_audiobook,True
+Sielewi vizuri majumbe yako leo. Naomba usindikilize audiobook ili niweze kuzisomea tena bila shida. Asante sana.,play_audiobook,True
+"Ninaelea kidogo, na wazo langu ni kusikilize kitabu cha sauti. Tafadhali nifanye hivi tafadhali.",play_audiobook,True
+Ninachojua vizuri ni kwamba huipendi kuchomozea muziki siku zote. Nitaapishwa na kitabu cha sauti ambacho kinaweza kushika nafasi yake. Tunaweza kujaribu?,play_audiobook,False
+"Nataka pia kusikia kitabu hiki cha sauti. Naweza kujifunza mengi kutoka humo. Unafikia jinsi ya kukusanika au kuchagua audiobook ili niseme ""ninasemaje""?",play_audiobook,True
+"Unajua, ninahitaji msaada wa kubadilisha akili yangu. Kitabu cha sauti chakuongozea nitakupunguza vizuri.  Je unapatuna aina gani au uliyo acha leo?",play_audiobook,False
+"Samahani rafiki, naomba kusikiliza kitabu hiki cha sauti. Je unaweza kunishika? Ni muhimu sana kwangu sasa.",play_audiobook,True
+"Ninachojifunza kuhusu historia, na nahitaji msingi thabilii. Kitabu cha sauti kinang'aa katika mtazamo wangu. Niwezavyo kusikiliza sehemu ya awali ili nijue maelezo yake kabla huendeleaje.",play_audiobook,True
+Tuache kikundi chetu kilichoshangaa muda wowote tunapokuwa tukiongozana - nataka kusikilizia kitabu chochote ambacho umewekewa timbo nzima kwa ajili ya watoto. Ni aina gani unashauri?,play_audiobook,False
+"Haya, rafiki yangu, je unaweza kunishirikisha kitabu cha sauti? Nataka kuishi nguvu ya hadithi za zamani. Ni muhimu sana kwangu leo.",play_audiobook,True
+Sijui ni kupenda kujiandaa kabla la kwenda kulala. Naomba kipepo cha sauti ili niseme vitanzi vyao. Unaweza kuvihifadhi kwa dakika tano?,play_audiobook,False
+Tafadhali nisaidie kusikiliza kitabu hiki cha sauti. Ninafurahiana sana na vitabu vya maandishi lakini sikuwa na muda wa kuwafikia. Je unaweza kunishirikisha? Asante sana.,play_audiobook,True
+"Ndio, nakwenda kupata wakati mzuri wa kusikilizia kitabu hiki cha sauti. Unaweza kunionyesha mwanzo wako upate sisi tuachekatoka katika dakika fulai?",play_audiobook,True
+Ninaelea kuulizana na kuongeza muziki ya kitabuyu kwenye simu yangu. Tafadhali nipe kitabu cha sauti kwa ajili ya kupenda. Asante sana!,play_audiobook,True
+"Ninahitaji mapendeleo kidogo.  Ninaenda kukaa tu nikisoma, na kuwaangalia wengine waliosomesha huyu mtu. Tunaweza kutazama audiobook pamoja?",play_audiobook,False
+Nimeamua kuchaji mawazo zetu kidogo. Naomba pendo la kutumia kitabu cha sauti ili nifanye kazi vizuri.  Tafadhali tuache mawimbi ya muziki na jaribu kitabu chochote kiendelewe.,play_audiobook,False
+Nina hamu ya kusikia hadithi mpya. Je unaweza kunishiriki kitabu cha sauti leo?,play_audiobook,True
+"Ukiwa nakusikia, kuna fursa nzuri ya kusikilizia kitabu cha sauti. Tafadhali nipe kitabu chote kinachopatikana ambacho kiko sahihi kabisa. Shukrani jema!",play_audiobook,True
+"Haya, rafiki, ninafurahi sana! Tafadhali niache tuwelekeze audiobook hili tunaposimama kidogo. Ni muhimu kwako kutusamehe kama tutakosa muda wa kumalizia mara moja.",play_audiobook,True
+"Samahani mwalimu, naomba kusikiliza kitabu hiki cha sauti. Tafadhali nifanye tu iweze kucheza? Asante sana.",play_audiobook,True
+"Habari za asubuhi! Ninataka kupata furaha ya kusikia hadithi nzuri. Je, kuna audiobook yoyote unayo wazo la kucheza kwangu sasa? Nimefurahi kukubaliana na muwashiriki wako wa kudengu.",play_audiobook,True
+Natumai kuwa hii itafanikiwa. Ninahitaji muda kusoma kwa uhuru.  Naomba ushirikianoni kitabu cha sauti - chochote unachopata - nakwenda nae kwenye safari ndefu.,play_audiobook,False
+"Urais wa ofisi, nataka kuongezeka kwenye ubunifu wakati wa kazi yako. Nafasiri kuwa ni faida ikiwa nitaanza kusikiliza kitabu cha sauti ili kuboresha uzoefuwati wangu.",play_audiobook,False
+"Samahani mwalimu, naomba kusikiliza kitabu hiki cha sauti. Ninafurahi sana kupata maarufu zaidi sasa hivi. Asante kwa usaidizi wako.",play_audiobook,True
+Je unaweza kunishika kitabu cha sauti kidogo? Ninahitaji kupumzwa na kutazama mambo mengine kidogo.,play_audiobook,True
+"Samahani rafiki, naomba kusikiliza kitabu hiki cha sauti. Unaweza kunifanyia huduma? Nakwenda kupata furaha sana kwa kusikia hadithi nzuri. Asante sana.",play_audiobook,True
+"Ungezipungua kufanya kazi za nyingine, lakini najisita kuhusu kucheza kitabu cha sauti. Nimejiandaa kujifunza kutoka kwake, unaweza kuendeleza kesho?",play_audiobook,True
+"Nimefika kwenye safari ndefu. Ni wazo la ajabu kuisoma kitabu cha sauti ili nipate burudano. Je, inawezekana ukinieleta kitabu chochote kinachotokuletea raha?",play_audiobook,True
+"Tafadhali, najiuliza ikiwa unaweza kumtoa kitabu cha sauti. Ninahitaji usaidizi wa kusoma kwa sababu huwezi kushughulidia mengi kwa mara moja. Asante sana kwa uzoefu huu.",play_audiobook,True
+Ninaelewa kwamba wengine wanafurahi kusikia maudhui yanayoendelea. Ninaomba kuwaunaheshimu kabisa ikiwa wako tayari wa kucheza kitabu cha picha kinachojulikana kama “Mfalme wa Bahari”.,play_audiobook,True
+Nimefanya safari ndefu na nakwenda kukimbilia basi. Angeweza kutoa kitabu cha sauti ili niseme na nipitie muda wa usafiri wangu?,play_audiobook,False
+"Samahani mwalimu, naomba kusikiliza kitabu hiki cha sauti. Ninaelewa kuwa una kazi nyingi, lakini ningependa sana kuongeza wakati wangu kwa kupenda kusoma. Je, inaweza kuitazeka?",play_audiobook,True
+Ninataka kuboresha ujuzi wangu wa Kiswahili.  Je una kitabu cha sauti cha kiwango la wastani ambayo inaweza kumsaidia katika utangulizi wake?,play_audiobook,False
+"Nakumbuka siku za nyuma ambapo mama yangu alikuwa anakusipoti haya vitabo vya sauti. Ningependezwa pia kushika hisia zake. Nitaapishwa kusikiliza kitabu hiki cha sauti, tafadhalini.",play_audiobook,True
+"Hebu tuache tuzungumze kidogo, lakini nitaipenda pia kusikia kipimo hichote cha sauti. Tafadhali nipe kitabu kinachofaa kwa sasa. Asante!",play_audiobook,True
+"Samahani mwalimu, naomba kusikiliza kitabu hiki cha sauti. Ninafuraha sana kukisikia kwa wakati huu. Je unaweza kucheza? Asante sana.",play_audiobook,True
+Je! Unaweza kunifanya uache kutumia simu yangu ili niseme tu mambo ya kitabu kiwili hicho? Nataka kusikia vitenzi vyao vizuri.  Tafadhali!,play_audiobook,True
+"Samahani mwalimu, naomba kusikiliza kitabu hiki cha sauti. Nina haja ya kupunguza mvutano kwa kuongea wakati ninakifunja. Je utaruhusu?",play_audiobook,True
+"Bwana/Mmama, ningependa sana kusikia audiobook huu. Tafadhali nisaidie kuanzana uwezo wa kujifunzisha kwa njia hii.",play_audiobook,True
+"Nataka kuzoea mapokeo yangu ya usiku. Tafadhali nipe kitabu cha sauti chenye picha nzima iwezekane, yenye mambo mazungumzukao mengi kuliko mawazo tu. Shukrani.",play_audiobook,True
+"Tafadhali, najisikia vizuri tu ambie kuwa nakwenda kulala. Ningependa kusikiliza audiobook mpaka nikacheke, lakini lazima nishamalizane mapema. Ungezipanda muzungumiano ukiwa unasoma kwa kasi kidogo?",play_audiobook,False
+Umeona kwamba nasimulia kuwa napenda vitabo vya sauti? Ninaombi kama unaweza kunishirikisha mmoja leo hapa. Naomba upige hesabuni kwa choo kidogo.,play_audiobook,False
+"Jambo! Ninaelewa unataka kusikiliza kitabu cha sauti. Je, una mpango wa kuitazama kwenye programu yoyote au ungependa nijaze kidogo ili uanze kusikia?",play_audiobook,True
+"Ninahitaji kubadilisha tendo langu. Nitaamua kusikilizia kitabu cha sauti ambacho nakumbuka kulipenda kabla. Ukiweza kukutumia, nitafurahi sana.",play_audiobook,True
+Jambo! Ninaelewa una vitabu vya sauti. Naomba niache kucheza kitabu hicho kidogo. Tafadhali nisaidie.  Nitakushukuru sana.,play_audiobook,True
+Ninaelea kwa kutokuwa na kitu kwenda kesho. Tafadhali nipe kitabu cha sauti kupata furaha kidogo.  Unaofaa lolote la hadithi za kihistoria au wenzetu walioolewa.,play_audiobook,False
+"Nataka kuchukua safari ndefu, na kufikiria kuhusu vitanzi vyao. Nitatufurahisha sana kusimama kwa upande kwenye mapenzi za zawadi kutoka kwa muziki nzuri, na vile vile nikasafiri. Tafuta kitabu chochote cha sauti.",play_audiobook,False
+Ninataka kubadilisha programu ya simu yangu hadi kitabu cha sauti. Unaweza kuchagua kificho kinachofaa na kuanza kuzisoma mara moja?,play_audiobook,True
+"Umejerumiana vizuri? Nataka pia kusikia kitabu chote hiki cha sauti. Tafadhali nifungulie, natambua ni muhimu sana kwangu.",play_audiobook,True
+"Sanaida, nakwenda safari ndefu. Nitaipenda sana kusikiliza audiobook huu ili nipate burhani na kuridhisha mawazo yangu. Inawezekanawa kunishirikishea kiungo au kupelekebwa kwenye programu inayohisi audiobooks?",play_audiobook,True
+Sina uwingi wa kukisoma lakini ninatamani kusikiliza vitabu vyao. Unaweza kunionyesha jinsi ya kupakua au kutazama kitabu cha sauti kwenye kifaa changu? Nafurahiya sana mtindo huu wa utangulizi.,play_audiobook,True
+Ninahitaji mapumziko kidogo kutoka kwenye kazi yangu.  Unaweza kuniwezesha kusikiliza kitabu cha sauti ili nipate utulivu?,play_audiobook,False
+Sijui ninachofanya lakini napoendelea kupitia maisha yangu bila kutazama mambo mengine. Naomba ufunge kile kinachosoma ili nikilize kitabu hicho cha sauti.  Nahitaji kuwa salama kidogo.,play_audiobook,True
+Ninashangaza kwamba nalala kwa sababu sijui ninaona jinsi nakwenda na maombi zangu. Na amri yangu ni kukusanyika na kuvinjari kitabu cha sauti. Naskati yako itapendwa.,play_audiobook,True
+"Bwana/Mama duka, ninataka kuchunga muda wa safari yangu. Naomba utafurahi kukupa kitabu cha sauti kutakuwa na muziki mzuri.",play_audiobook,False
+"Rafiki yangu, nina furaha kubwa sasa hivi. Naomba uache kutoka na kunichezisha kitabu cha sauti kidogo. Nitakusamehe tu saa moja.",play_audiobook,True
+"Mimi napo tayari kutumia saa mbili za kusikilizia kitabu cha sauti. Nimefanya mipango yangu ili kuepuka kesho, hivyo tutakuwa na wakati mzuri sana pamoja.",play_audiobook,False
+Ninataka kubadilika na kujifunza kuhusu historia ya Afrika Mashariki. Je ungetaambia kuniandalia kitabu cha sauti kilichofungulia majambo haya? Ningajivunia sana.,play_audiobook,False
+"Ssamahani, naomba kusikiliza kitabu hiki cha sauti. Tafadhali niweze kuisomea ili nikuandeke wakati ninapokuwa nyumbani. Asante sana!",play_audiobook,True
+"Mimi nakutana na mgeni ambaye analiamini sana. Anataka kusikiliza kitabu cha sauti peke yake. Unaweza kufunulia mpango huo, tafadhalia? Ni kipindi gumu sana kwa sasa.",play_audiobook,False
+"Sina njaa kidogo leo, najihisi mwenye hamu ya kufikiria. Kitabu cha sauti kizuri kitaogopa mawazo mengi.  Unaelegea mgeni?",play_audiobook,False
+Ungezipenda kuanza kuchezewa kitabu cha sauti hiki ili niseme kitu kingi? Nakumbuka nilimwomba siku jana.,play_audiobook,True
+"Leo ndio siku njema sana - nafsi yako yamebadilika kabisa! Je, huwezi kuinza kitabu cha sauti ambalo lilitushirikisha kama familia, leo tunapaswa kukumbuka hilo. Asante sana.",play_audiobook,False
+"Nimeamua kwamba ninataka kufurahiana na kitabu hiki cha sauti.  Je, kuna njia yoyote ambayo tunaweza kucheza kitabu hiki pamoja - ikiwa unashauriwa au ukijaa maudhui yake?",play_audiobook,True
+Sina uwezo wa kufuatilia mambo mengine sasa; najihisi kama ninahitaji kupata usiku wa utulivu kutoka kwa kitabu cha sauti. Nisaidie.,play_audiobook,True
+Ninarudishiwa kutoka safari ndefu.  Ninaamini kitabu cha sauti kitabur me kuchoka njiani. Inaweza kufanya safari iwe kuvutia zaidi. Unaweza kunionyesha jinsi ya kuanua kitabu hicho?,play_audiobook,False
+Hujambo rafiki? Naweza kukuambia kuwa ninafurahi sana kwa ajili ya kusikia hadithi nzima hapa nyumbani. Tafadhali niache tuwelezee kitabu hicho sasa.,play_audiobook,True
+Je wewe una kitabu cha sauti ambacho unaona kuwa mzuri? Ningependa kuchukua muda kwenda kukisikiliza pamoja nasi.,play_audiobook,True
+Nataka kusikiliza kitabu cha sauti. Unaweza kucheza kwa kwako? Asante sana.,play_audiobook,True
+Nataka kusikiliza kitabu cha sauti. Tafadhali nifanye hivyo?,play_audiobook,True
+"Samahani sana, nawezaje kuacha kusikiliza muziki nikuandike? Tafadhali nipe heshima ya kuinua sauti za kitabu cha picha hiki kwa sasa. Ningependa kupenda hadithi.",play_audiobook,True
+"Nimefanya kazi ngumu sana leo, na nafhamanisha kuhudhuria audiobook ambayo itainua hali yangu ya hekurasa. Ni lazima nipate furaha kutoka kwanzia ndani. Unaweza kunishauri kufuatilia hili?",play_audiobook,True
+"Nimepata muda wangu kwako leo, na nadhani kuwa kutakuwa na kitu kizuri kuzisoma pamoja. Una ada yoyote ya kuanzia usiku huu?  Nina matakwa ya kitabu cha sauti.",play_audiobook,False
+Unajulikana kwamba napendaga nyakati za zamani. Naomba ufunishije kitabu cha sauti kutoka wakati huo – magari ya kuvutia na maisha yanayowapa nguvu. Shukrani!,play_audiobook,False
+Nataka kujifunza zaidi kuhusu historia ya Tanzania. Una kitabu cha sauti chako ambacho kina habari hizo? Ningependalia kusikia.,play_audiobook,False
+Ninaombi sana kucheza kitabu hiki cha sauti. Ni muhimu kwangu sana sasa hivi. Asante kwa usaidizi wako.,play_audiobook,True
+"Samahani rafiki, naomba kusikiliza kitabu hiki cha sauti. Je unaweza kunishika? Nakwenda kupata furaha sana kwa kuwasiliwa katika hadithi nzuri. Asante sana.",play_audiobook,True
+"Sina haja ya kushiriki katika kikao, lakini nafikiria kuhusu kuacha kusoma vitanzi vyote vilivyoandikwa. Nitaendelea kusikilizia kitabu cha sauti.",play_audiobook,True
+Sijui mbadala wa filamu leo. Naomba nipekitabu cha sauti badaye. Unastaa pia kama kuna aina gani unashauri nisikitilie.,play_audiobook,True
+Ninataka kuboresha lugha yangu ya Kiswahili. Naomba ubadilishe kitabu hicho cha sauti kuwa maandishi ili niweze kutumia wakati ninapokuwa nyumbani.,play_audiobook,False
+"Ninakaribuni wageni kwenye ukumbi wetu wa masomo ya kitaifa. Kwa hiyo, je, unatumaini usiku huu utafanyika ikiambatishwa na kitabu cha sauti cha kuvutia? Nimepanga kuchangamsha kila mtu.",play_audiobook,False
+Sana halisi! Nataka kubadilisha muda wangu leo kwa kusoma kitabu cha sauti. Unaofautiana yoyote unayopendelea au kuna kitu gumu kufungua?,play_audiobook,True
+"Ndio, ninataka kusikilizia kitabu chochote kinachokuwepo. Ni muhimu kwangu kupata wakati wa kukaa kimya na kujifunza. Je unaweza kunishika kitabu kidogo?",play_audiobook,True
+Mimi nafikiri ni kupata furaha kuongea wakati nasikilizia kitabu cha sauti. Unaweza kuanza mchezo wa kusoma?,play_audiobook,False
+"Samahani mwalimu, naomba kusikiliza kitabu hiki cha sauti. Ninaenda vizuri bila kuona vitanzi.",play_audiobook,True
+Nimeamua kuchukua safari ndefu na ninahitaji mchanguo mzuri. Unaweza kutoa kitabu cha sauti ambacho nitaweza kukisoma wakati kwenye barabara? Ni aina yoyote itakusaidiya.,play_audiobook,False
+"Mpenzi wangu, niombi uache kutoa maudhui ya kitabu cha sauti. Ningependa kupata furaha kutoka kwake.",play_audiobook,True
+Je unaweza kunishiriki kitabu cha sauti leo? Ninafurahiana kusikia hadithi mpya.,play_audiobook,True
+"Hujambo rafiki yangu, ningependa sana kusikia kitabu hicho. Je unaweza kunishika kwa msomaji?  Nitakusamehe kabisa.",play_audiobook,True
+Ninataka kubadilisha mawazo yangu ikiwa nakusoma kitabu cha sauti.  Unaweza kuanzia kutetembea kwa dakika tano?,play_audiobook,True
+"Tafadhali, ningependa sana kusoma kitabu hicho. Inaanzia lini?  Na pia, je, kuna muda gani utatuosha?",play_audiobook,True
+Tafadhali nipe kitabu cha sauti. Ninafurahiana kusikia hadithi mpya.  Nimepata saa za bure.,play_audiobook,True
+Ninahitaji usaidizi kutakuwa na kitabu cha sauti kinachofaa. Unapendekeza kitu gani kilichosababisha kuwa kizuri kwangu leo?,play_audiobook,False

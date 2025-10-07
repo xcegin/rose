@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Zdravo, iščem ceno karte za hitri vlak Ljubljana-Beograd. Zanima me tudi možnost prtljage in če obstajajo kakšni dodatni stroški. Bi mi poslali povezavo na spletno stran kjer si jo lahko sam ogledam?",transport_ticket,True
+"Ali ima kdo še vedno prosto mesto na nočni vožnji avtobusa iz Celja proti Münchnu naslednjo soboto? Želel bi si sedežno mesto ob oknu, če je možno.",transport_ticket,True
+"Dober dan, ali je mogoče kupiti letalsko karto London Heathrow - Jožeta Pučka (Ljubljana) s prihodom med 3. in 7. avgustom? Sem fleksibilen glede datuma prihoda. Potrebujem samo eno smerno karto.",transport_ticket,True
+"Pozdravljeni, iščem letalsko karto enosmerno iz Ljubljane (LJU) v London (LGW), idealno okoli 28. julija. Mi lahko posredujete ponudbe različnih prevoznikov? Potrebujem tudi informacije o prtljagi.",transport_ticket,True
+"Pozdravljeni, iščem vlakovno povezavo iz Celja do Kopra jutri zvečer. Zanima me najhitrejša možnost in če so še kakšni prosti sedeži v kupeju.",transport_ticket,True
+"Zdravo, potrebujem pomoč pri nakupu avionske karte London-Ljubljana preko vaše spletne strani. Imam težave pri vnosu podatkov o kreditni kartici – prikazuje napako. Mi lahko svetujete kako rešiti ta problem?",transport_ticket,True
+Ali nudite kakšne popuste za študente na vlakovno karto iz Ljubljane v Novo Gorico? Želim si potovati naslednjo soboto zvečer. Mi lahko pošljete informacije o cenah in postopku nakupa?,transport_ticket,True
+"Pozdravljeni, ali lahko kupim avtobusno vozovnico od Celja do Zagreba za jutri popoldne? Potrebujem eno vozovnico za študenta s veljavnim studentskim dokumentom.",transport_ticket,True
+"Lep pozdrav, potreboval bi dve otroški in eno odraslo vozovnico za bus Novo mesto – Koper za praznični ponedeljek. Ali so že kakšni posebni popusti ob tem času?",transport_ticket,True
+"Lep pozdrav, želimo si rezervirati dve mesti za hitri vlak iz Trsta v Benetke jutri ob 9:00. Imate še prosto mesto za prtljago?  Potrebujemo račun za službene namene.",transport_ticket,True
+"Lep pozdrav, iščem trajektno karto za osebo in avto (Renault Clio) iz Reke na Rab za konec junija. Bi bili mogoči kakšni popusti če potujemo čez teden?",transport_ticket,True
+"Spoštovani, želim kupiti povratno železniško karto Ljubljana - Dunaj za obdobje od 20. avgusta do 27.avgusta. Zanima me tudi možnost dodatnega prtljaga.",transport_ticket,True
+"Pozdravljeni, rad bi ugotovil ceno povratne karte z ladijo Piran – Benetke za konec avgusta. Zanima me tudi možnost najema kabine.",transport_ticket,True
+"Dober dan, ali lahko preverim razpoložljivost avtobusnih kart med Mariborom in Münchnom naslednji vikend? Potrebujem samo eno mesto, preferiram jutranji odhod. Hvala lepa.",transport_ticket,True
+"Dober dan, želela bi rezervirati sedežno mesto v vlaku iz Maribora v Zagreb za naslednji četrtek ob 9:00 ali okoli te ure. Ali je mogoče kupiti vozovnico online? Če ne, kako lahko plačam na blagajni?",transport_ticket,True
+Ali je mogoče naročiti dodatni prostor za noge (extra legroom) ob nakupu letalske karte British Airways med poletjem? Letim iz Londona v New York.,transport_ticket,False
+"Pozdravljeni, iščem letalsko karto od Ljubljane do Pariza z datumom odhoda okoli 20. junija in se vrnem čez dva tedna. Prosim, poiščite mi najcenejšo možno opcijo, ne obvezno direktni polet.",transport_ticket,True
+"Zdravo, potrebujem hitro informacijo – koliko stane najhitrejši način potovanja iz Ljubljane na Dunaj, ne glede na ceno. Želel bih takojšnje informacije o cenah in možnostih rezervacije. Hvala lepa.",transport_ticket,True
+"Dober dan, rad bi rezerviral letalsko karto od Frankfurta do New Yorka z datumom odhoda 15. julija. Potrebujem ekonomski razred. Prosim sporočite mi vse možnosti in cene.",transport_ticket,True
+"Lep pozdrav, iščem hitri železniški povezavi med Zagrebom in Beogradom. Zanima me samo ena pot (v eni smeri) naslednjo sredo. Kaj je trenutno na voljo in kolika je cena prvega razreda?",transport_ticket,True
+"Spoštovani, ali je mogoče kupiti avtobusno vozovnico Ljubljana-Zagreb za jutrišnje dopoldne? Potrebujem eno vozovnico za odraslega. Hvala lepa.",transport_ticket,True
+"Spoštovani, želimo naročiti dve vozovnici za trajekt med Reko in Splitom za konec meseca junija. Bi lahko dobili ceno za osebo in informacije o razpoložljivosti kabin? Imamo še malo psa s sabo – koliko stane dodatna pristojbina zanj?",transport_ticket,True
+"Dober dan, želela bi rezervirati letalsko karto iz Ljubljane (LJU) v London (LGW) za dva potnika, povratno med 15. julijem in 29. julijem. Prosim preverite najboljše ponudbe.",transport_ticket,True
+"Lep pozdrav, potrebujem pomoč pri nakupu karte za hitrostni vlak (HTV) iz Kopra do Dunaja čez en teden.  Prosim navedite vse razpoložljive cene glede na različne kategorije sedišča. Hvala lepa.",transport_ticket,True
+Ali lahko dobim informacijo o cenah kombi prevoza med Brnikom in Portorožem za dva potnika brez prtljage naslednje nedelje zvečer? Bi bilo možno tudi direktno vožnjo?,transport_ticket,True
+"Zdravo, iščem poceni bus kartu Beograd – München za konec meseca. Predvsem me zanimajo nočne linije. Imate kakšno posebno akcijsko ponudbo trenutno? Pričakujem odgovor čim prej.",transport_ticket,True
+"Pozdravljeni, iščem letalsko karto v New York (JFK) za konec oktobra, fleksibilen sem glede datuma +/- tri dni. Zanima me najboljša ponudba s presedanjem ali direktnim poletom. Bi lahko preverili možnosti?",transport_ticket,True
+"Spoštovani, imam kodo popusta ""POLETJE23"" in bi jo rad uporabil pri nakupu železniške karte med Celjem in Koprom za jutrišnji večerni vlak. Kako se kodna vnese v sistem?",transport_ticket,True
+"Spoštovani, imam interes za nakup voznih listin za trajekt Izola - Rovinj za družino (dva odraslih otroka). Želimo se zapluti naslednji teden, približno sredi dneva. Kakšna je razpoložljivost?",transport_ticket,True
+"Pozdravljeni, iščem letalsko karto v Amsterdamu za konec septembra, približno med 23.-28..septembrom. Ne vem natančno kdaj nazaj, ampak najraje okoli teden dni kasneje. Bi lahko preverili možnosti in ceno?",transport_ticket,True
+"Spoštovani, želim pridobiti ponudbo za skupinsko potovanje z avtomobilčkom po Italiji (Rim, Firence, Benetke). Število oseb: 5. Datum začetka: 10. september. Bi imeli kakšen paket aranžma ali samo organizirate najem vozila?",transport_ticket,True
+"Spoštovani, želela bi rezervirati letalski bilet od Ljubljane do Pariza (Charles de Gaulle) za eno osebo v septembru. Prosim, pošljite mi ponudbe z različnimi časovnimi termini in cenami. Prioriteta je direktni let, če je mogoče.",transport_ticket,True
+"Spoštovani, ali je mogoče kupiti avtobusno vozovnico iz Zagreba v Celje za jutrišnji dopoldan? Potrebujem jo za odraslega posameznika. Hvala lepa.",transport_ticket,True
+"Spoštovani, želja imam preveriti razpoložljivost trajekta Reka - Zadar za konec avgusta. Zanima me termin okoli 20.avgusta in cena kabine za dve osebi.",transport_ticket,True
+"Spoštovani, želja imam rezervirati letalsko karto od Ljubljane do Pariza v obdobju med 15. in 20. junijem. Prosim, preverite razpoložljivost in mi pošljete ponudbo z različnimi cenami glede na čas potovanja.",transport_ticket,True
+"Dobrý den, imám zájem o nákup jízdenky na autobusovou linku Bratislava – Ljubljana dne 8. července. Můžete mi prosím sdělit cenu a dostupnost míst? (This is intentionally including some Czech for variation demonstrating handling of potential mixed queries/inputs).",transport_ticket,True
+"Zdravo, potreboval bih kartu za bus Beograd – Novo mesto na datum 10. maja. Bi lahko pogledali kakšna je ponudba in koliko stane? Želim samo eno smer.",transport_ticket,True
+"Dober dan, ali je mogoče rezervirati sedežno mesto v avtobusu Maribor – München za soboto, 12. avgusta? Potrebujem eno vozovnico za odraslega. Hvala lepa.",transport_ticket,True
+"Lep pozdrav, rad(a) bi si nabavil/a mesečno vozovnico za mestno linijo štiri v Ljubljani. Kako jo lahko naročim in koliko stane? Hvala lepa.",transport_ticket,True
+"Pozdravljeni, iščem avtobusno vozovnico iz Zagreba v Berlin za dva potnika na datum 15. julija. Potrebujem tudi informacije o prtljagi.",transport_ticket,True
+"Lep pozdrav, želim uveljavljati svoj bon za popust pri nakupu avionske karte Stockholm – Kopenhagen. Imam kodo za popust ABCDEFG. Lahko pomagate pri postopku rezervacije?",transport_ticket,False
+"Dober dan, želim rezervirati letalsko karto od Ljubljane do Pariza za dva potnika, z datumom odhoda naslednji teden, natančneje med 12. in 14. majem. Prosim preverite najboljše ponudbe.",transport_ticket,True
+"Dober dan, želim rezervirati letalsko karto od Ljubljane do Pariza v septembru. Sem fleksibilen glede datuma, vendar bi rad poiskal najcenejšo možnost povratnega leta z dolžino bivanja približno en teden. Prosim sporočite mi ponudbe.",transport_ticket,True
+Ali se dajo še pridobiti karte za hitri vlak Ljubljana-Villach za jutrišnji večer? Bi bila vesela kakršnekoli informacije o prostih mestih in morebitnem doplačilu za sedežno vrsto.,transport_ticket,True
+"Dober dan, rad bi rezerviral sedežno mesto v avtobusu Maribor – München za soboto, 18. maja. Ali imate še proste kapacitete in kakšna je cena? Potrebujem tudi informacijo o morebitnih popustih za študente.",transport_ticket,True
+"Dober dan, ali je mogoče kupiti letalsko karto Amsterdam-Ljubljana s preložkom preko Frankfurta nekje okoli 15. decembra? Bi bila prosila tudi informacijo o prtljagi (dimenzije in teža).",transport_ticket,True
+"Pozdravljeni, iščem povratno vozovnico s trajektom med Reko in Splitom nekako konec julija. Zanima me, če imajo kakšne posebne ugodnosti za družine z otroki.",transport_ticket,True
+"Pozdravljeni, želja imam po nakupu karte za trajekt Reka-Rab za soboto, s prispetjem čim prej. Imate še kaj prostora za osebni avtomobil? Cena?",transport_ticket,True
+"Pozdravljeni, ali je mogoče kupiti avtobusno vozovnico iz Celja do Münchna za jutrišnji dopoldanski odhod? Potrebujem tudi informacijo o postajah ter morebitnih prestopih. Hvala lepa.",transport_ticket,True
+"Lep pozdrav, potreboval bih samo informacijo: ali sprejemate plačila s kreditnimi karticami Maestro za voznice na relaciji Celje-Koper? Hvala lepa.",transport_ticket,True
+Zanima me nakup dveh vozovnic za hitri vlak (IC) iz Kopra v Beograd čimprej. Imate kakšen poseben popust za družino?,transport_ticket,True
+"Pozdravljeni, ali je mogoče kupiti avtobusno vozovnico Ljubljana-Zagreb za jutri ob 8:00? Potrebujem eno vožnino za študenta. Hvala lepa.",transport_ticket,True
+"Pozdravljeni, imam kartico zvestobe vaše agencije. Zanima me popust pri nakupu letalske karte London - New York za dva odraslih med decembrom in januarjem. Bi bila možna fleksibilnost glede datuma odhoda/vrnitve?",transport_ticket,True
+"Pozdravljeni, imam problem s spletnim nakupom voznice na vaši strani. Želel sem si naročiti dva mestna avtosa za prevoz po Celju dne 8. maja ob 10: uri vendar se plačilo ne uspešno zaključi. Mi lahko pomagate?",transport_ticket,True
+"Spoštovani, želim rezervirati sedež na avtobusu Maribor – Dunaj prihodnje sobote ob 8:00 uri. Potrebujem eno odraslo karto. Prosim sporočite mi postopek plačila.",transport_ticket,True
+"Dober dan, želja bi bila rezervirati avtobusno karto od Celja do Maribora prihodnji četrtek ob 9:00 uri. Potrebujem eno vozovnico za odraslega. Prosim sporočite mi ali je še kaj prostega.",transport_ticket,True
+"Zdravo, potrebujem pomoč pri nakupu autobusne karte preko vaše spletne strani, ampak imam težave z plačilnim sistemom. Mi lahko posredujete direktni kontakt telefonske številke za podporo strankam oz. kako se da drugače urediti nakup? Želel bi si vozovnico Ptuj-Velenje za čimprej.",transport_ticket,True
+"Spoštovani, želja imam kupiti povratno železniško vozovnico Beograd – Dunaj s polnim popustom. Zanima me najcenejša možnost z nočnim prevozom.",transport_ticket,True
+"Pozdravljeni, ali lahko preverim cenik avtobusnih voženj med Zagrebom in Münchnom naslednjega tedna? Želel bi seznanitev s termini in morebitnimi akcijami.",transport_ticket,True
+"Dober dan, rad bi rezerviral letalsko karto z Odhoda iz Kopra v London (Heathrow) za dva potnika, povratno med 15. in 22. julijem. Prosim za najboljšo možno ceno.",transport_ticket,True
+"Pozdravljeni, želja imam kupiti letalsko karto z Dunaja na Kosovo (Priština) čim prej. Ali imate kakšne ugodne možnosti za oktober mesec? Zanima me predvsem direktna povezava, če je možna.",transport_ticket,True
+"Dober dan, ali je mogoče kupiti avtobusno karto iz Celja v Zagreb za jutrišnji dopoldanski odhod? Potrebujem eno vozovnico za odraslega.",transport_ticket,True
+"Dober dan, želim rezervirati sedež v avtobusu iz Maribora do Münchna na petek ob 8:00 zjutraj. Potrebujem eno odraslo karto. Prosim sporočite mi razpoložljivost in postopek plačila.",transport_ticket,True
+"Dober dan, rad bi rezerviral letalsko karto od Ljubljane do Pariza v oktobru, povratno. Zanima me najbolj ugodna možnost z enosmernim prestopom. Prosim sporočite mi različne cene glede na datume okoli 20. oktobra.",transport_ticket,True
+"Spoštovani, prosim pošljite ponudbo za kombi transfer iz Letališča Jože Pučnik do hotela Grand Plaza v Ljubljani. Potujeva dve osebi s prtjažo. Kakšen je približen čas vožnje in skupen strošek?",transport_ticket,True
+"Lep pozdrav, želimo kupiti dve otroški karti za ladijo skozi Boka Kotorska za naslednji teden. Imate kakšne posebne ugodnosti za družine? Kakšen je čas plovbe in kaj vse zajema vožnja?",transport_ticket,True
+"Dober dan, ali je mogoče kupiti avtobusno vozovnico Ljubljana-Zagreb za jutrišnje dopoldne preko spleta? Če ne, kje se lahko najhitreje ustavi da jo dobim na blagajni?",transport_ticket,True
+Zanima me možnost odkupa tedenske vozovnice za lokalni promet v Kranjski Gori. Imam nameravo tam ostati teden dni in želim imeti nemoteno mobilnost. Kakšna so pravila uporabe takšnih vozovnic?,transport_ticket,True
+"Lep pozdrav, rad bi naročil dve voziščini za trajekt Reka-Zadar za konec junija, natančne datume pa bom določil kmalu. Koliko stane prevoz osebnega vozila skupaj z voznikom?",transport_ticket,True
+"Lep pozdrav, potreboval/a bi informacijo o cenah busovne karte Beograd-Celje za štiri osebe. Želimo potovati čim prej, idealno že ta vikend. Hvala lepa.",transport_ticket,True
+Ali bi lahko ugotovil/a razpoložljivost trajektnega prehoda med Reko in Rabom za konec avgusta? Imamo avto in dva potnika. Želeli bi se vrniti isti dan.,transport_ticket,True
+"Zdravo, iskati moram železniško karto Beograd - Novo Gorica za dva potnika. Bi lahko pogledali cene za datum 25. julij? Pri tem upoštevajte, da imamo pravico do studentskega popusta.",transport_ticket,True
+"Dober dan, želela bi rezervirati letalsko karto od Ljubljane do Pariza v septembru. Nimam natančnega datuma, ampak iskala bi nekaj okoli 15-20 september. Prosim sporočite mi najboljše ponudbe.",transport_ticket,True
+"Guten Tag! Ich möchte gerne ein Busticket von Wien nach Graz für den 10. August buchen. Könnten Sie mir bitte die Preise und verfügbaren Abfahrtszeiten mitteilen? Danke schön! (Though using German here, it’s common for requests across borders within Slovenia.)",transport_ticket,False
+"Zdravo, potrebujem ceno karte za trajekt Reka-Zadar za dve osebi in en avto (kombinirano). Želeni termin je konec avgusta, vendar smo fleksibilni glede datuma za nekaj dni.",transport_ticket,True
+"Dobrý den, zanima me možnost nakupa kombinirane vozovnice: avtobus Beograd - Sarajevo + vlak Sarajevo - Mostar.  Ali lahko uredite celotno potovanje preko vaše agencije in koliko stane ta paket? Hvala lepa.",transport_ticket,True
+"Pozdravljeni, rad bi kupil vlakovno karto iz Celja v Koper za prihodnji četrtek popoldan. Zanima me tudi možnost prtljažne police za kolesa. Se da kaj dogovoriti glede cene s člansko kartico?",transport_ticket,True
+"Lep pozdrav, želim si kupiti mesečno vozovnico za mestni promet po Celju. Kakšen postopek moram slediti in kolikšna je njena cena za dijaka?",transport_ticket,True
+"Lep pozdrav, rad bi uveljavljal bon za brezplačen prevoz, ki sem ga osvojil preko nagradne igre. Želim si rezervirati enosmerno vozovnico Celje - Koper za jutrišnje dopoldne. Kako naj postopam naprej?",transport_ticket,True
+"Spoštovani, prosim preverite možnost nakupa karte s hitrim vlakom iz Ljubljane do Celjca za jutrišnje popoldne, okoli štirih ure. Imate še kaj prostega mesta? Želim samo eno potovalno listino.",transport_ticket,True
+"Spoštovani, rad bi kupil povratno železniško karto Beograd – Kranjska Gora za obdobje od 20. junija do 30. junija. Zanima me tudi možnost doplačila za posteljnino v nočnem vlaku.",transport_ticket,True
+"Spoštovani, želel bi kupiti vlakovno vozovnico iz Celja v Novo Gorico za jutrišnji večer. Je mogoče plačilo s kreditno kartico na blagajni ali online?",transport_ticket,True
+"Zdravo, rad bi ugotovil možnost nakupa kombinirane vozovnice (vlak + bus) iz Kopra do Budve. Želel bi potovati čim prej, če je možno že ta teden. Mi lahko posredujete cenik in časovne tabele?",transport_ticket,True
+"Prosim, potrdite mojo rezervacijo trajekta Reka – Zadar za dva odraslih in otroka starosti 8 let na 27. junija ob 9:00 uri. Želim prejeti številko rezervacije in navodila za vkrcanje.",transport_ticket,True
+"Ali je mogoče kupiti vlakovno karto Ptuj – Celje brez predhodne rezervacije? Zanima me jutrišnji popoldanski termin. Če jo moram rezervirati, kako se to naredi online?",transport_ticket,True
+"Spoštovani, potrebujem informacijo o ceni povratne karte z ladjo med Reko in Splitom za dve osebi. Zanima me termin konec avgusta. Bi lahko preverili razpoložljivost kabin različnih kategorij?",transport_ticket,True
+"Pozdravljeni, ali je mogoče kupiti avtobusno vozovnico iz Celja v Zagreb za naslednjo soboto zjutraj? Potrebujem enosmerno vozovnico. Hvala lepa.",transport_ticket,True
+"Dober dan, rad bi rezerviral sedež v avtobusu Maribor-Dunaj na naslednji petek zjutraj. Prosim sporočite mi razpoložljivost in ceno. Ime: Andrej Novak. Kontaktna številka: 041/xxxxxxx.",transport_ticket,True
+"Zdravo, potrebujem informacijo o cenah trajektnega prehoda Reka - Zadar za osebo in vozilo (osebna vozila) avgusta. Bi lahko dobili kakšen poseben popust če gremo skupaj štiri osebe?",transport_ticket,True
+"Dober dan, rad bi rezerviral letalsko karto od Ljubljane do Pariza v septembru. Nimam še natančnega datuma, mi lahko sporočite najbolj ugodno ponudbo za cel mesec september?",transport_ticket,True
+"Dober dan, želela bi rezervirati letalsko karto od Beograda do New Yorka z datumom potovanja okoli 15. junija. Prosim, poiščite mi najboljšo ponudbo povratnega leta.",transport_ticket,True
+Ali se da rezervirati kabino za trajekt Reka - Zadar za dva odrasla in otroka starosti 5 let za konec septembra? Zanima nas nočna plovba. Prosimo ponudbo.,transport_ticket,True
+"Spoštovani/a, želela bi rezervirati letalsko karto od Beograda do New Yorka z datumom odhoda okoli 15. junija. Prosim preverite možnosti in mi posredujte najboljšo ponudbo. Potrebujem tudi informacije o prtljagi.",transport_ticket,True
+Bi lahko prosila informacijo o voznih redih in cenah avtotrena Ljubljana-Dunaj naslednji teden?  Potrebujem karto samo v eni smeri. Hvala lepa.,transport_ticket,True
+"Lep pozdrav, potrebovala bi informacijo glede voznih redov ladij med Reko in Splitom meseca avgusta. Želela bi si kabino s pogledom na morje, če je možno. Kakšni so pogoji storniranja?",transport_ticket,False
+"Spoštovani, želja bi bila rezervirati sedež v avtobusu Maribor – Dunaj na petek, 28. junij ob približno 9:00 zjutraj. Prosim sporočite mi razpoložljivost in ceno.",transport_ticket,True
+"Pozdravljeni, rad/a bi ugotovil/a stroške voznine z vlakom iz Kopra do Novega mesta naslednji teden. Bi lahko preverili tudi povezave? Če so direktni vlaki, še toliko bolje.",transport_ticket,True
+"Pozdravljeni, iščem avtobusno povezavo iz Celja proti Zagrebu prihodnje sobote zvečer. Potrebujem eno vozovnico po redni ceni. Je mogoče plačilo s kreditno kartico na avtobusu?",transport_ticket,True
+"Spoštovani, rad/a bih kupio kartu u jednom pravcu Beograd – Kranj za sljedeći vikend (subota ili nedelja). Molim vas da proverite raspoloživost i cene karata. Hvala lepa.",transport_ticket,False
+"Lep pozdrav, iščem ceno karte za trajekt med Reko in Rabom za konec julija. Greva dva odrasla in otrok star šest let. Bi bila možna kakšna družinska akcija?",transport_ticket,True

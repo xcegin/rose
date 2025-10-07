@@ -1,0 +1,101 @@
+text,label,passed_revision
+Beth yw'r tywydd yn mynd i fod yfory?,weather_query,True
+Beth ydy'r tywydd fel ar hyn?,weather_query,True
+Ydy'r tywydd yn mynd i wella erbyn heno?,weather_query,True
+Ydy hi'n rhy gwlyb i fynd allan heddiw?,weather_query,True
+Oes newid yn y tywydd yn foddhaol i ni ddod yn fuan?,weather_query,True
+"Mae'n gwlychu o fewn, oni bai?",weather_query,True
+Beth yw tywydd yfory? Ydy hi'n mynd i fod yn wlych neu yn heulog?,weather_query,True
+Pa lefel o wawr sydd arnaolwg yn ystod yr wythnos yma?,weather_query,True
+Pa mor oer ydy hi heddiw?,weather_query,True
+"Shwmae, pa mor oer ydy hi tu allan?",weather_query,True
+"Tywydd braf iawn yfory, on'd ydych chi'n medru sut mae'n mynd i fynd?",weather_query,True
+"Faint o grwbach sy'n dod yn fuan, ac os na fedrwch chi siarad â'i chwi?",weather_query,False
+Pa mor oer y mae'r tywydd yn mynd i fod wythnos nesa?,weather_query,True
+Ydy hi'n bwrlio ar yr awr?,weather_query,True
+"Tywydd da iawn yfory, on'd yn gwlyd heddiw!",weather_query,True
+"Pa lefel o wres ym Mangor heddiw, dwi ishe?",weather_query,True
+"Shwmae, faint o dywydd sy'n dod i Gymru'r wythnos nest?",weather_query,True
+Beth yw'r tywydd fel arall heno?,weather_query,True
+Oedd hi'n rhy gwael y llynedd yn ystod y gwanwyn?,weather_query,True
+Pa lefel o waelod y mae'r glaw yn disgwyl i ddechrau yn ystod y bore?,weather_query,True
+Tywydd cyflwyn yn ystod yr haf?,weather_query,True
+"Oedd hi'n bwrw glaw ddoe, oni bai?",weather_query,True
+Beth yw'r tywydd am yfory?,weather_query,True
+"Beth yw'r tywydd yn nw, os gwelwch yn dda?",weather_query,True
+"Shwmae, sut mae'r tywydd yn edrych ar gyfer yr wythnos nesaf?",weather_query,True
+"Shwmae, sut mae'r tywydd lleol yn edrych heddiw?",weather_query,True
+"Shwmae, sut mae'r tywydd yn edrych ar gyfer y penwythnos?",weather_query,True
+Oes gen i ddiffyg ar ba tywydd sy'n dod nesaf?,weather_query,True
+"Yr oedd hi'n gwlyd ac yn wlyb yn y bore, oni bai hi'n well yn y prynhawn?",weather_query,True
+Ydy hi'n rhy gwlyd i fynd allan heddiw?,weather_query,True
+Oes gen i ddamwain pa mor oer ydy hi tu fewn?,weather_query,True
+Ydy hi'n rhywbeth o'r gwneuthurfa yn dod atom ni yfory?,weather_query,True
+"Tywydd braf iawn yfory, on'd ydych yn medru dweud wrthym sut mae'n mynd i fod?",weather_query,True
+"Tywydd braf iawn yfory, on'd ydych chi'n medru sut mae hi nawr?",weather_query,True
+Ydy hi'n bwrlio heddiw?,weather_query,True
+Beth ydy'r tymheredd yn yr wythnos hon?,weather_query,True
+Ydy hi'n bwrlio heddiw? Gadewch imi glywed am y tywydd!,weather_query,True
+Oedd hi'n bwrlio ddoe? Sdim wedi gweld yr haul ers wythnos!,weather_query,True
+"Shwmae, pa mor oer ydy hi heddiw?",weather_query,True
+"Mae'r haul yn shinin yn uchel yn y awyr, oni bai hi'n boeth iawn yn fuan!",weather_query,True
+Oes rhaid i mi gwisgo cot bach heddiw?,weather_query,True
+"Tywydd braf iawn yfory, on'd ydych yn medru dweud wrthym sut mae'n mynd i fod nes yr wythnos?",weather_query,True
+"Shwmae, faint o drostynt a gawsoch chi yn ystod yr wythnos diwethaf?",weather_query,True
+Pam na fedrwch chi ddweud wrthyf fi am y tywydd cynnarforwyn?,weather_query,True
+Pa leiafrwydd y tywydd am yr wythnos nesaf?,weather_query,True
+"Pa mor oer ydy hi heddiw, dwi ddim yn siwr!",weather_query,True
+"Oes gen i ddim syniad am y tywydd cynnwys, allwch chi roi rhybudd iddi fi?",weather_query,True
+Ti'n medru dweud wrthym sut mae'r tywydd?,weather_query,True
+Oedd hi'n stormy neithiwr? Sdim yn siŵr.,weather_query,True
+Hoffai wybod os ydw i'n mynd i gael gwlychyd yn yr iaith?,weather_query,False
+Beth yw'r tywydd yn mynd i fod y llynedd?,weather_query,True
+Yr oedd hi'n disgyn coed-ddolion yn eich rhanbarth neud?,weather_query,True
+Ydy hi'n disgyn glaw yfory neu y llynedd?,weather_query,True
+"Shwmae, faint o dywydd sy'n mynd i ddod yn ystod yr wythnos nesaf?",weather_query,True
+"Tywydd braf iawn yfory, on'd ydych chi'n medru sut mae hi'n mynd i fod yn ystod yr wythnos?",weather_query,True
+"Oedd hi'n wallgofiadwy ddoe, on'd wyt ti'n cofio'r tywydd?",weather_query,True
+"Tywydd da iawn sy' ganedd, on'd ydych chi?",weather_query,True
+Beth yw'r tywydd am y penwythnos? Ydw i'n gallu disgwyl cynnes?,weather_query,True
+"Shwmae, pa mor wlych ydy hi yn yr ardal honno?",weather_query,True
+"Shwmae, pa mor wlych ydy hi heddiw?",weather_query,True
+Beth yw'r tywydd yn gwneud heddiw?,weather_query,True
+"Shwmae, pa mor wael ydy'r tywydd yn y stesion yn awr?",weather_query,True
+Pa mor oer y mae hi'n mynd i fod heno?,weather_query,True
+"Tywydd da iawn yfory, on'd ydych chi'n medru beth ydy hi heddiw?",weather_query,True
+"Beth yw'r tywydd fel arall yfory, os gwelwch yn dda?",weather_query,True
+Beth sy'n bod ar yr awyr am yfory? Gwaith ma'?,weather_query,True
+Ydy hi'n gwneud rhewi heddiw?,weather_query,True
+Fyddai'n well iawn gen i wybod os oes rhagolygon storm yn dod i'r afael?,weather_query,True
+Faint o wely yfory? Oedd hi'n rhyfeddol neud!,weather_query,True
+Oedd hi'n rhyfeddol o ddrwg yn y stôr?,weather_query,True
+Mae hi'n bwrlio anferth o de gan mwyn sylwi ar yr tywydd!,weather_query,True
+"Tywydd bach iawn yfory, on'd ydych yn medru dweud wrthym sut mae'n mynd?",weather_query,True
+Beth yw'r tywydd yn mynd i wneud yn ystod yr wythnos nesaf?,weather_query,True
+A wnaethoch chi glywed am y storm a ddôlodd ddoe? S'mae'r tywydd erbyn hyn?,weather_query,True
+Yr wyt ti'n gallu dweud wrthyf fi am y tywydd cynnwys y dyddiau nesaf?,weather_query,True
+Tywydd braf iawn yn y stafell wag!,weather_query,False
+Yr wyf eisiau gwybod os ydw i'n gallu mynd am dro yn yr awyr agored heddiw.,weather_query,True
+Oes gen i ddim syniad o'r tywydd cyn hir!,weather_query,True
+Beth ydy'r tywydd yn gwneud heddiw?,weather_query,True
+"Yr oedd hi'n braf cynnwrf awr yn ôl, on'd ydw i'n gallu disgwyl rhagor o'r un math heddiw?",weather_query,True
+"Oedd hi'n braf cynnwrf awr, on'd ych chi'n gwybod faint o law iaith fydd yn dod heddiw?",weather_query,True
+"Tywydd braf iawn yfory, on'd ydych chi'n medru sut mae hi heddiw?",weather_query,True
+"Tywydd braf iawn yfory, on'd ydych chi'n medru?",weather_query,True
+"Tywydd braf iawn yfory, on'd wyt ti'n meddwl?",weather_query,True
+"Tywydd braf iawn oedd e neithiwr, on'd ydy hi'n mynd i barhau heno?",weather_query,True
+"Shwmae, sut mae'r tywydd tu allan?",weather_query,True
+Beth yw'r tywydd yn mynd i bod cyn hir?,weather_query,True
+"Shwmae, sut mae'r tywydd ar yr eich rhanbarth chi?",weather_query,True
+"Tywydd braf iawn yma heddiw, on'd ydych chi'n medru sut mae hi yn mynd i fod yn y dyfodol?",weather_query,True
+Oes rhai stormydd yn disgwyl i ni yn y dyfodol agos?,weather_query,True
+Oedd hi'n bwrlio ddoe? Sdim yn siwr o'r tywydd yma.,weather_query,True
+"Shwmae, pa mor wael ydy'r tywydd yn y rhanbarth yma?",weather_query,True
+"Tywydd braf iawn yn y stafell, ond sut mae tu allan?",weather_query,True
+"Shwmae, beth yw'r tywydd yn edrych fel heddiw?",weather_query,True
+"Shwmae, sut mae'r tywydd yn mynd i fod yfory?",weather_query,True
+Ydy hi'n bwrw glaw yfory?,weather_query,True
+Pa mor oer ydy hi heddiw? Anghenfi arnaf get yrsgi.,weather_query,True
+Pam na wnaethoch chi ddim gwneud cymwynasg i mi am y tywydd yfory?,weather_query,True
+"Tywydd braf iawn yfory, on'd ydych chi'n meddwl?",weather_query,True
+"Beth yw'r rhagolwg am yr wythnos nesaf, os gwelwch yn dda?",weather_query,True

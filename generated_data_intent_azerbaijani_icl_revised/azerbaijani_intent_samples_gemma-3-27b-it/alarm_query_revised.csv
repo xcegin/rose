@@ -1,0 +1,101 @@
+text,label,passed_revision
+bu gün üçün yeni bir zəngli saat yarat,alarm_query,False
+bu günün bütün zəngli saatlarını görmək istəyirəm,alarm_query,True
+növbəti zəngli saatıma nə qədər vaxt qalır?,alarm_query,True
+"zəngli saatları yoxla, görüm hələ aktivlər varmı?",alarm_query,True
+bütün aktiv zəngli saatları sadala,alarm_query,True
+axşam yeddiye yeni bir zəngli saat əlavə et,alarm_query,False
+axşam yeddiye məni oyatsın deyə yeni zəngli saat yarat,alarm_query,True
+bu gün üçün heç zəngim yoxdu ki?,alarm_query,True
+"bu günün bütün xatırlatmalarını görmək istəyirəm, eləcədə zəngli saatlar da daxildir",alarm_query,True
+bu günün bütün siqnalizasiyalarını sil,alarm_query,True
+günü necə zənglərlə planlaşdıracam?,alarm_query,True
+növbəti zəngli saat nə zaman çalacaq?,alarm_query,True
+gələn həftə çərşənbə günü səkkiz yarıma zəngli saatim olsun.,alarm_query,True
+axşamüstü 7-yə bir zəngli saat əlav et,alarm_query,True
+axşam yeddiyə məni oyatmaq üçün bir zəngli saat təyin et.,alarm_query,True
+bütün aktiv zəngli saatlarım nələrdir?,alarm_query,True
+bu günün bütün planlaşdırılmış xatırlatmalarını görmək istəyirəm,alarm_query,True
+"zəngli saatı söndür, adıyla de ""iş"" olanı",alarm_query,True
+bütün alarmları sil,alarm_query,True
+bütün zəngli saatlarımı sil,alarm_query,True
+gələcək həftə çərşənbə günü səhər doqquza zəngli saat qoy,alarm_query,True
+gələnlərdən biri sabah 8-də çalacaqdır?,alarm_query,True
+gələcək həftə çərşənbə günü səhər altıya zəngli saat qoy.,alarm_query,True
+zəngli saatımı sil əmrini verin,alarm_query,True
+gələn həftə için bir xatırlatma əlav et,alarm_query,True
+axşam saat yediyə bir xatırlatma əlav et,alarm_query,True
+gələn həftə çərşənbə günü üçün bir zəngli saat təyin etdimmi?,alarm_query,True
+axşamki zəngimi on iki yarıma köçür,alarm_query,True
+gələn həftə çərşənbə günü səhər 8:30-a zəngli saat qoyun.,alarm_query,False
+bu günün bütün təqvimi məlumatlarını oxu,alarm_query,True
+günün sonunda bir xatırlatma əlavə et,alarm_query,True
+bütün zəngli saatlarım nələrdi? siyahısını verin.,alarm_query,True
+zəngli saatları sil,alarm_query,True
+bu gün üçün yeni bir alarm yarat,alarm_query,False
+gələcək həftə çərşənbə günü səhər altıya zəngli saat qursana,alarm_query,True
+bütün aktiv zəngli saatlarım nələrdır?,alarm_query,True
+gələn həftə çərşənbə günü səhər yeddi üçün yeni bir zəngli saat əlav et,alarm_query,True
+gələn həftə çərşənbə günü üçün bir zəngli saat qoymaq istəyirəm,alarm_query,True
+axşam yatmazdan əvvəl sabahki zəngli saatımın səsini yoxlayaram.,alarm_query,True
+axşam yediyə məni oyatsın belə bir şey edə bilirsənmi?,alarm_query,True
+zəngli saatı ləğv edib yenidən səsini artırabilirəmmi?,alarm_query,True
+gələn həftə çəkilişi olan bütün zəngli saatları görmək istəyirəm.,alarm_query,True
+bu gün üçün yeni bir zəngli saat əlavə etdimmi?,alarm_query,True
+bu gün üçün heç bir zəngli saat yoxdurmu?,alarm_query,True
+zəngli saatları sil necə?,alarm_query,True
+zəngli saatları necə düzgün ayarlaya bilərəm?,alarm_query,True
+gələcək həftənin cümə günü üçün saat yeddi yarımda zəngli saat qura bilirsənmi?,alarm_query,True
+"zəngli saatımın səsi çox yumşaqlıdır, artıraramı?",alarm_query,True
+axşam yediyə bir xatırlatma qoy,alarm_query,True
+"axşam üçün bir zəngli saat qoy, saat səkkizdə çalsın.",alarm_query,False
+növbəti zəngli saatım nə vaxtdır deyəsən?,alarm_query,True
+zəngli saatları necə deaktiv edə bilərəm?,alarm_query,True
+bu günkü bütün planlaşdırılmış hadisələrimi deyin,alarm_query,True
+alarmlarım var mı?,alarm_query,True
+zəngli saatımın səsi necədir?,alarm_query,True
+indi bütün zəngli saatlarıma baxmaq istəyirəm.,alarm_query,True
+zəngli saatlarım aktivdirmi yoxsa deaktivdir?,alarm_query,True
+axşam yeddiyə bir zəngli saat qoy,alarm_query,True
+zəngli saatları sil necə olur?,alarm_query,True
+axşam saat səkkizdə zəngli saatim var mı?,alarm_query,True
+növbəti çərşənbə günü saat on ikiyə dair görüşümün xatirəsini yarat,alarm_query,True
+zəngli saatımı tezlə deyişə bilərəmmi?,alarm_query,True
+zəngli saatı təxirə salmaq mümkünmü?,alarm_query,True
+xatırladıcıları necə silirəm?,alarm_query,True
+bu günün zəngli saatlarını yoxla.,alarm_query,True
+"yeni bir zəngli saat əlavə et, yarın saat yeddi",alarm_query,False
+bütün aktiv zəngli saatlarım nələrdi?,alarm_query,True
+axşam yediyə alarm qoy,alarm_query,True
+axşam yatmazdan əvvəl bir zəngli saat qursaydım yaxşı olardı,alarm_query,True
+axşam yediyə xatırlatma əlav et,alarm_query,True
+"bu günün bütün planlı hadisələrini oxu, eləcədə zəngli saatları da daxil olmaqla",alarm_query,True
+gələn həftə çərşənbə günü səhər doquza dair zəngli saat yarat,alarm_query,True
+gələn həftə çərşənbə günü səkkizdə zəngli saat qoyun.,alarm_query,True
+axşam yeddiye yeni bir zəngli saat əlavə edin.,alarm_query,False
+bütün aktiv zənglərimi görmək istəyirəm,alarm_query,True
+bu günün bütün zənglərinə baxmaq istəyirəm.,alarm_query,True
+bu günün zəngli saatlarını silin.,alarm_query,True
+axşam yediyə bir zəngli saat qoy,alarm_query,True
+bu günün bütün planlaşdırılmış xatırlatmalarını / zənglərini görmək istəyirəm.,alarm_query,True
+gələn həftə çərşənbə günü səkkiz yarıma zəngli saat quruğunuza əmin olun.,alarm_query,True
+zəngli saatı sabah səkkizə köçür,alarm_query,True
+alarmı ertələyib yata bilərəmmi?,alarm_query,True
+zəngli saatları yoxlamaq istəyirəm,alarm_query,True
+bu günün bütün zəngli saatlarını sil.,alarm_query,True
+zəngli saatımın səsini necə dəyişə bilərəm?,alarm_query,True
+bütün aktiv zəngli saatların siyahısını verin.,alarm_query,True
+bütün zəngli saatları sil,alarm_query,True
+"növbəti zəngli saatımın adı ""dərman"" olsun.",alarm_query,True
+"axşam üçün bir zəngli saat qoy, saat yediyə",alarm_query,False
+gələn həftə çərşənbə günü səhər yeddiyə bir zəngli saat qoyun.,alarm_query,True
+axşam yediyə bir zəngli saat qoy.,alarm_query,False
+gələcək həftə çərşənbə günü səhər doqquza zəngli saat qoý,alarm_query,True
+bu günün zəngli saatlarını sil,alarm_query,True
+zəngli saatları necə deaktiv edə bilərəm? bütününü silmək istəyirəm.,alarm_query,True
+növbəti zəngli saatım neçə xaladır?,alarm_query,True
+bu günün bütün zənglərini sil,alarm_query,True
+gələn həftə çərşənbə günü üçün bir zəngli saat təyin et,alarm_query,True
+axşam yediyə yeni bir zəngli saat yarat,alarm_query,False
+axşam yediyə yeni zəngli saat əlavə et.,alarm_query,True
+"bir zəngli saat yarat, ad ""İş"" olsun, saat isə 8:30-a təyin et.",alarm_query,False

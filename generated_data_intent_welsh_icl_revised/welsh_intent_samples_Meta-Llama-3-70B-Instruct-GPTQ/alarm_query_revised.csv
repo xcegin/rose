@@ -1,0 +1,101 @@
+text,label,passed_revision
+dim ond rhybuddion sy'n gwneud pobl ofidus - gadewch i mi wybod am y larymau!,alarm_query,True
+pwy sy'n gallu dangoswch fy larymau i mi?,alarm_query,True
+prynai fe wybod pa larwm sy'n bodoli?,alarm_query,True
+beth yw amser fy larymu cyntaf heddiw?,alarm_query,True
+oedd modur larwm yn gwneud swn,alarm_query,True
+oes gen i wybod pa larwm sy'n dod nesaf?,alarm_query,True
+dwi ishe gaed gwybod pryd yw'r larwm nesaf,alarm_query,True
+mae gen i alarwm newydd i'w osod yn y stafell,alarm_query,True
+gwnewch chi ddangos fy larymau i mi.,alarm_query,True
+yn a ymraill dynesol y dwi eisiau gwybod a ydw i wedi gosod y larwm neu beidio.,alarm_query,True
+pwy sy'n gallu rhoi gwybod am y larwm olaf?,alarm_query,True
+sut mae modd gwirio a oes larwm wedi'i osod?,alarm_query,True
+mae larwm yr ysbyty yn myned i wefr heb wybod i fi?,alarm_query,True
+pa larwm ydw i angen gosod nesaf?,alarm_query,True
+pam na allaf i weld fy larwm?,alarm_query,True
+yw hi'n bosib gwirio a oes larwm yn fy ngwaith?,alarm_query,True
+gwnewch i fi wybod pryd y byddai'r larwm nexr yn mynd i ffwrdd?,alarm_query,True
+"llywodraethwr larymau, beth yw'r amser presenol?",alarm_query,True
+pam na wnaethoch chi ddim osod y larwm yfory?,alarm_query,True
+beth yw'r cyfnod olaf i gael larwm,alarm_query,True
+Pa fath larwm sy'n cael ei osod yn awr?,alarm_query,True
+beth yw'r amseriadur larwm diweddaraf i'm unigryw?,alarm_query,True
+"llywelyn, beth yw'r larwm cyntaf i'w osod heddiw?",alarm_query,True
+"osododd y larwm am 7 y bore, onid ydw i'n cofio?",alarm_query,True
+"llyfrwch y larymau i mi, os gwelwch yn dda.",alarm_query,True
+yn dweud wrthym ni bod yn rhaid osgodi'r larwm erbyn hyn,alarm_query,True
+Gad i fi wybod pryd y byddai'r larwm nesaf yn mynd i ffwrdd!,alarm_query,True
+pa larwm sy'n gweithredu ar hyn o bryd,alarm_query,True
+yw fy larwm siop wedi ei osod ar gyfer heno?,alarm_query,True
+oes gen i larwm yn mynd i fod?,alarm_query,True
+prynai fe wybod pa larymau sy'n bodoli?,alarm_query,True
+pryd ydw i'n mynd i osgoi'r larwm nesaf?,alarm_query,True
+a wnaethoch chi osgodi larwm newid,alarm_query,True
+yw'r larwm wedi ei osod yn iawn yn y stafell,alarm_query,True
+pam na allwn i ddangos fy larymau i mi?,alarm_query,True
+pam na allai fi weld y larymau sy'n bodoli yn fy ngwaith?,alarm_query,True
+yn dod o hyd i'r larwm olaf i veiddi't gosod,alarm_query,True
+pwy sy'n gofalu am larwm y ty?,alarm_query,True
+yw y larwm yn gwneud sŵn rhybuddiol rywbryd?,alarm_query,True
+prynai fe glywed p'un ai fosododd y larwm?,alarm_query,True
+dwi ishe gaeth larwm newydd yn y stafell wely,alarm_query,True
+pa larymau sy'n dod i'r afael cynhadle,alarm_query,True
+"yn dod dim sylwiadau am fy larymau, gadewch i fi wybod!",alarm_query,True
+beth yw'r amser i osgodi'r larwm yfory,alarm_query,True
+pa larwm sy'n dod rhysoedd heddiw?,alarm_query,True
+"unwaith eto, pa larwm sydd wedi eu gosod yn yr iaith Gymraeg?",alarm_query,True
+yn dod o hyd i'r larwm olaf y gwneudodd im yn y stafell?,alarm_query,True
+oedd modd i osgoi'r larwm am bedwar o'r gloch heddiw?,alarm_query,True
+dwi ishe gaifraddodd y larwm heddiw?,alarm_query,True
+gosododd y larwm am bum pump o'r gloch y prynhawn yfory.,alarm_query,True
+yn dod atgas i ddweud wrthyf amser y larwm nesaf,alarm_query,True
+pwy sy'n gofalu am yr holl larymau yn y cartref?,alarm_query,True
+oedd moduron yn dilyn larwm yfory,alarm_query,True
+dim ond rhybuddion larwm sy'n bodoli!,alarm_query,True
+prynai feichiogwr y larwm i'm awr!,alarm_query,True
+Beth yw amser y larwm i rydu?,alarm_query,True
+"yn dod i adael, gadewch i mi wybod amser y larwm.",alarm_query,True
+dangoswch fy nghwestiynau larymau i fi,alarm_query,True
+oes gen i larwm yn yr iaith Gymraeg,alarm_query,True
+pam na wnaethoch chi ddim osod y larwm heddiw?,alarm_query,True
+pwy sy'n gofalu am yr holl larymau yn fy ngwaith?,alarm_query,True
+gwnewch innau wybod pa larwm sy'n cyrraedd nesaf.,alarm_query,True
+fy larymau i'm yn gofyn amdano,alarm_query,True
+oedd modur i osod larwm newydd heddiw?,alarm_query,True
+prydlon yw'r larwm i'm unigrywedd i'w osod,alarm_query,True
+sut mae modd gwylio fy larwm yn fy ngwaith?,alarm_query,True
+Dwi ishe ga'u bod yn sicr o'i fod yr larwm wedi ei osod!,alarm_query,True
+"osoddwyd y larwm yn yr iaith Gymraeg, onid yw hynny?",alarm_query,False
+a oes gen i larwm yn yr awr?,alarm_query,True
+yw hi'n bosib gael manylion pellach am fy larymau?,alarm_query,True
+p'un ai osodais fy larwm yn iawn yn y bore 'ma?,alarm_query,True
+llyfrwch fy ngwybodaeth am y larymau!,alarm_query,True
+gwnewch innau ganeddau am y larwm!,alarm_query,True
+ychwanegu larwm newydd at fy ngwneud yn awr,alarm_query,False
+sut mae modd gweld pob larwm rhyngddynt?,alarm_query,True
+ynghanol pwynt y dydd mae gen i larwm i'w osod,alarm_query,True
+llyfrwch fy nghwestiynau am y larwm!,alarm_query,True
+sut mae mod i ddweud wrth y larwm i ddiffodd?,alarm_query,True
+yn galluogi fy larwm neuadd yn awr,alarm_query,True
+gwnewch chi atgoffa fi am yr larwm nesaf!,alarm_query,True
+"yn dod iawn yn fuan, dwi eisiau gweld fy larymau!",alarm_query,True
+oeddai'n mynd i gofnodi'r larwm ar gyfer heno?,alarm_query,True
+yw'r larwm yn y stafell wely wedi'i osod ar gyfer y nos?,alarm_query,True
+sut mae modd gwneud iawn agor y larwm?,alarm_query,True
+llyfrwch fy ngwybodaeth am y larwm!,alarm_query,True
+pwy sy'n gofalu am yr larymau yma?,alarm_query,True
+prynai diweddaraf pan fyddai'r larwm yn mynd i ffwrdd?,alarm_query,True
+beth yw'r larwm olaf i'w osod yn y stafell fawr?,alarm_query,True
+a wnaethoch chi ddiffodd y larwm ynghanol y nos?,alarm_query,True
+oSododd y larwm yn iawn yfory?,alarm_query,True
+lle mae'r larwm yn codi'r alaram?,alarm_query,True
+gosodi'r larwm am dri o'r gloch yn y stafell,alarm_query,True
+llythyr i'm llawenydd pan wnaethoch chi osod y larwm,alarm_query,True
+beth yw'r amser i osgodi fy larwm heddiw,alarm_query,True
+sut mae modd gosod larwm newydd ar gyfer heno?,alarm_query,True
+Ydy'r larwm cynnar wedi ei osod eleni?,alarm_query,True
+pwy sy'n gallu rhoi rhybuddion am y larymau?,alarm_query,True
+oedd modur i osod y larwm cyn iddo fynd i'r gwely,alarm_query,True
+dwi ishe gaeth fy larwm i'm un o'r gloch?,alarm_query,True
+pwy sy'n gallu dangos fy larymau i mi?,alarm_query,True

@@ -1,0 +1,114 @@
+text,label,passed_revision
+Mengapa tidak muncul alarm yang saya atur? Tolong beri tahu saya kapan alarm itu berlangsung.,alarm_query,True
+"Ada beberapa alarm yang saya atur, dapatkah Anda tunjukkan semua alarm yang saya set?",alarm_query,True
+Saya ingin melihat jumlah alarm yang saya atur.,alarm_query,True
+Saya ingin mengetahui berapa banyak alarm yang saya atur.,alarm_query,True
+Tolong tunjukkan daftar alarm yang saya atur agar saya dapat memantau kembali.,alarm_query,True
+Berikan peringatan waktu alarm.,alarm_query,True
+Ada beberapa alarm yang perlu saya atur lagi. Bantu saya untuk memantau alarm saya!,alarm_query,True
+Apakan alarm yang telah diatur untuk saya?,alarm_query,True
+Berikan informasi tentang alarm yang akan datang.,alarm_query,True
+Saya ingin melihat alarm yang telah saya buat sebelumnya. Tunjukkan ke saya!,alarm_query,True
+Berapa banyak alarm yang saya atur? Saya perlu mengerti jumlahnya.,alarm_query,True
+Ada beberapa alarm yang saya atur. Beritahukan saya kembali.,alarm_query,True
+Saya ingin mengetahui apakah ada alarm yang belum diatur.,alarm_query,True
+"Mengenai alarm yang diatur pada tanggal ini, apakan alarm mana yang akan berbunyi?",alarm_query,True
+Berikan informasi tentang waktu tenggat dari alarm yang akan datang.,alarm_query,True
+Berapa banyak alarm yang saya atur? Saya perlu mengerti jumlah alarm yang saya setting.,alarm_query,True
+Kamu memiliki sistem pengawasan alarm yang baik. Apakan alarm pintu belakang saya telah diatur dan siap digunakan?,alarm_query,True
+Apakah alarm kantor saya telah diatur untuk besok? Saya inginkan jawaban ya atau tidak.,alarm_query,True
+Apakah alarm kerja saya telah ditentukan untuk besok? Beritahuan kepadaku!,alarm_query,True
+Saya ingin mengetahui apakah alarm saya telah diatur dengan benar.,alarm_query,True
+Bagaimana cara saya dapat mengatur alarm lagi?,alarm_query,True
+Bantu saya mencari waktu kapan alarm akan datang.,alarm_query,True
+Kapan alarm saya akan berdering? Berikan jadwal alarm saya supaya saya dapat bersiap-siap.,alarm_query,True
+Tampilkan semua alarm yang saya set.,alarm_query,True
+Bantu saya mengetahui alamat email dari sistem alarm yang saya gunakan sebelumnya.,alarm_query,False
+Saya ingin mengetahui apakah masih banyak alarm yang saya setel sebelumnya.,alarm_query,True
+Kamu telah mengatur alarm untuk jam enam malam? Beritahukan saya.,alarm_query,True
+"Tunggu, kemana alarm saya telah ditentukan? 
+Saya ingin mengetahui jumlah alarm yang saya atur.",alarm_query,True
+Apa keterangan alarm yang akan datang pada pukul 8 pagi?,alarm_query,True
+Apakah Anda dapat membantu saya melihat jika alarm pintu belakang saya telah siap digunakan?,alarm_query,True
+Beri peringatan apabila alarm saya belum diatur.,alarm_query,True
+Tampilkan semua alarm yang saya telah atur sebelumnya.,alarm_query,True
+Apakah ada alarm yang diatur pada tanggal besok? Tolong beri jawaban ya atau tidak.,alarm_query,True
+Berikan informasi tentang alarm apa saja yang saya tetapkan.,alarm_query,True
+Berikan informasi tentang alarm yang akan datang. Berapa banyak alarm yang akan saya terima nanti?,alarm_query,True
+"Tahunya saya ingin mengetahui apakah alarm pintu depan sudah siap digunakan. Apabila tidak, tolonglah atur dulu ya!",alarm_query,True
+Saya ingin melihat semua alarm yang telah saya atur.,alarm_query,True
+"Ada beberapa alarm yang saya atur, dapatkah Anda tunjukkannya?",alarm_query,True
+Mengapa tidak muncul alarm pada waktu tertentu? Apa yang diatur di waktu itu?,alarm_query,True
+"Saya ingin mengatur alarm, berapa banyak yang saya setting?",alarm_query,True
+Tampilkan alarm yang saya buat!,alarm_query,True
+"Saya ingin mengatur alarm, berapa banyak yang saya atur sekarang?",alarm_query,True
+Apakah ada alarm yang saya atur?,alarm_query,True
+Tampilkan alarm yang saya set.,alarm_query,True
+"Saya ingin mengetahui jumlah alarm yang saya setting, tolong tunjukkan saja.",alarm_query,True
+Berapa banyak alarm yang saya setting? Saya mau lihat semuanya!,alarm_query,True
+Saya ingin melihat daftar alarm yang saya setting.,alarm_query,True
+Berilah informasi tentang alarm yang telah saya atur sebelumnya.,alarm_query,True
+"Ada berapa alarm yang saya atur?
+Tunjukkan alarm saya.
+Saya butuh mengatur alarm. Ada berapa yang saya atur?
+Alarm apa yang diatur di pagi hari?
+Kemudian tekan OK.
+Apakah alarm untuk pintu belakang sudah disetel dan siap digunakan? 
+Berikan informasi waktu alarm.",alarm_query,True
+Tolong bantu saya dengan memberikan informasi tentang alarm yang akan datang. Beritahukan waktu kapan alarm tersebut.,alarm_query,True
+Apakah alarm saya sudah siap digunakan atau masih dalam proses pengaturan? Tolong jawablah pertanyaanku.,alarm_query,True
+Berikan informasi tentang alarm apa yang akan datang saat ini.,alarm_query,True
+Apa alarm yang telah diatur pada pagi ini?,alarm_query,True
+"Saya ingin mengetahui alarm apa saja yang telah diatur oleh saya, tolong tunjukkan alarm tersebut.",alarm_query,True
+Tampilkan jadwal alarm yang akan datang pada hari ini.,alarm_query,True
+Saya ingin melihat alarm yang saya atur.,alarm_query,True
+Informasikan saya kapan alarm berlangsung.,alarm_query,True
+Apa alarm yang akan berbunyi pada pukul 5 sore?,alarm_query,True
+Berapa banyak alarm yang saya atur sekarang ini?,alarm_query,True
+Apakah ada berbagai jenis alarm yang dapat saya setting?,alarm_query,True
+Tampilkan semua alarm yang saya atur.,alarm_query,True
+Apa alarm yang akan berbunyi pada pagi ini?,alarm_query,True
+Berikan informasi tentang alarm apa saja yang dijadwalkan pada pagi hari ini.,alarm_query,True
+Tampilkan semua alarm yang telah saya set.,alarm_query,True
+Kamu telah mengatur alarm untuk jam enam sore. Apakah benar?,alarm_query,True
+Ada beberapa alarm yang saya atur. Berapa jumlahnya?,alarm_query,True
+Cari alarm yang telah diatur oleh saya sebelumnya. Apakah masih aktif atau tidak?,alarm_query,True
+Tampilkan semua alarm yang telah diatur oleh saya.,alarm_query,True
+Tampilkan alarm yang saya atur secara manual. Berikan juga informasi tentang waktunya.,alarm_query,True
+Alarm mana yang dijadwalkan untuk sore ini? Bantu saya dengan memberikan informasi tersebut.,alarm_query,True
+Berapa banyak alarm yang saya atur sebelumnya? Saya perlu mencari informasinya.,alarm_query,True
+Apakah saya memiliki beberapa alarm yang saya atur?,alarm_query,True
+Saya ingin mengetahui jumlah alarm yang saya atur.,alarm_query,True
+Kemana lokasinya? Apalah alarm tersebut?,alarm_query,False
+Mengapa alarm tidak berfungsi seperti biasanya? Kira-kira kenapa itu terjadi ya?,alarm_query,True
+Bantu saya memantau waktu alarm dengan memberikan informasi tentang jadwal alarm.,alarm_query,True
+Apakan alarm yang telah diatur sebelum ini? Saya ingin melihatnya kembali.,alarm_query,True
+"Jika saya memiliki alarm yang diatur secara otomatis, bagaimana cara saya melihat detail alarm tersebut?",alarm_query,True
+Kapan waktu alarm saya akan datang? Saya perlu ketahuan!,alarm_query,True
+"Alarm pada pagi ini apakah sudah diatur oleh saya? Jika belum, tolong bantu saya mengaturnya.",alarm_query,True
+Bantu saya mencari informasi lebih lanjut tentang alarm yang saya rencanakan untuk besok.,alarm_query,True
+Berapa jumlah alarm yang saya setting?,alarm_query,True
+"Ada berapa alarm yang saya atur?
+Tunjukkan alarm saya!
+Saya butuh mengatur alarm, ada berapa yang saya atur.
+Alarm apa yang diatur di pagi hari?
+Kemudian tekan OK.
+Apakah alarm untuk pintu belakang sudah disetel dan siap digunakan?
+Berikan informasi waktu alarm.",alarm_query,True
+Apakah alarm query saya masih tersedia?,alarm_query,True
+Apakah alarm kerja saya telah diatur untuk tanggal kemarin?,alarm_query,True
+Apakah alarm kerja saya sudah disetting untuk besok?,alarm_query,True
+Informasikan kepadaku apakah alarm pagi saya telah diatur dengan benar?,alarm_query,True
+Tampilkan daftar alarm yang saya miliki.,alarm_query,True
+Tampilkan semua alarm yang saya setting sebelumnya.,alarm_query,True
+Kirim peringatan kepada saya ketika alarm telah diatur dengan benar.,alarm_query,True
+Kamu telah mengatur alarm untuk pukul berapa?,alarm_query,True
+Tolong beri informasi tentang alarm yang saya atur. Berikan juga informasi tentang waktu alarm.,alarm_query,True
+Saya memerlukan bantuan dalam mengatur alarm. Berikan informasi tentang jumlah alarm yang saya atur.,alarm_query,True
+Saya ingin mengetahui jumlah alarm yang saya atur sekarang ini.,alarm_query,True
+Apakah alarm pintu belakang saya telah ditentukan dan siap digunakan? Beritahuan!,alarm_query,True
+Tampilkan daftar alarm yang telah saya setiap untuk Hari ini.,alarm_query,True
+"Ada beberapa alarm yang saya atur, tolong tunjukkan ke saya.",alarm_query,True
+Apakah alarm kerja saya masih belum diatur untuk kemarin?,alarm_query,True
+Beri informasi kapan alarm saya akan bunyi.,alarm_query,True
+Saya ingin melihat alarm yang saya setting kan.,alarm_query,True

@@ -1,0 +1,105 @@
+text,label,passed_revision
+če bi moral alarm namestiti kako velikalaro alarmov sem že namestil,alarm_query,True
+prikaži me dvignejo gore alarme,alarm_query,True
+moram preveriti ali je alarm za jutro že nastavljen,alarm_query,True
+"če ne vem količine alarmov, mi to povej tekoča ura",alarm_query,True
+"ob večji opremlji ali malo, imaš kakšen alarm nastavljen?",alarm_query,True
+"smo li že dodali alarm na naš seznam dogodkov za naslednji tedanjsi popoldon?
+pojasnite mi kaj ta nova funkcija res storimo s tem novim omogočenjem",alarm_query,True
+"lahko me informiraš o tem, kajti sem prepričan, da ne vem, koliko alarms imam nastavljenih",alarm_query,True
+ceste sem se ze nastavil alarm za jutro? prosim me o tej informaciji,alarm_query,True
+"če rabite dodatno podporo zaradi problema z upravljanjem alarmov, ne moremo biti bolj odgovorni kot ponosni pomagati",alarm_query,False
+"sem premagnil telefon ob koncu dneva in zdaj niste prepričan, da je alarm ustrezno nastavljen za jutro",alarm_query,True
+"kasneje bo ok, čim kar boste potrdili svojo voljo za nadaljnji korak procesa",alarm_query,False
+"alarm za jutro, ali pa za večer, kaj pa s ostalimi?",alarm_query,True
+vprašaj me za vse alarme ki so nastavljene,alarm_query,True
+"mama, kako lahko poznam, da imam napoteno kakrhihok odmor?",alarm_query,True
+zvečer me spominiš ali pa obstaja neki uporaben alarm?,alarm_query,True
+bi radi vedel katere uri v danu so bile namestitve alarmov za naslov,alarm_query,True
+sem pozabil ali je bil danesjo nocojji alarm nastavljen?,alarm_query,True
+če bi lahko videl vse moje trenutne alarme,alarm_query,True
+"lahko poznajoš, kdaj sta moi dva najbolj pomembna alarma nastavljena?",alarm_query,True
+"obveščite me glede preostalih alarmov, prosim",alarm_query,True
+"lahko mi povejete, kako velik okvir vremena pred probuzitvijo uporabljamo za alarm?",alarm_query,True
+"čeprav sem že v postelji, se sprašujem, ali ima neko mesto, kamor lahko nastavim nov alarm",alarm_query,True
+"alergije me obidijo vsak predpooldin, sem že namestil alarm?",alarm_query,False
+"v redu bi bilo vedeti, kdaj so moi alarmi nastavljeni",alarm_query,True
+"lahko bi preverili, če je alarm za danes nastavljen?",alarm_query,True
+"bi morale biti vseznaše, kaj se dogaja danes ob sedmiju postrela?",alarm_query,True
+"sem prepeljal noč, sem pa potreben za obroki; ste alarm za pol tisoč ur postavljen?",alarm_query,True
+"ali bi lahko videli ko so bile poslednjic predpostavitve alarmov nastavljena?  
+se sprašuješ ce imaš podatke o teh alarmskih spremembah?",alarm_query,True
+lahko me spomnis kaksen od mojih alarmov že obstaja?,alarm_query,True
+lahko bi preverili ali ima en kazalnik alarmu bil narejan?,alarm_query,True
+"meha, bi morale biti prikažane vse moje tekoče alarme",alarm_query,True
+"sem malce porabnik energije zdaj in rada vedril, kateri alarmi še obstajajo brez da bi moral preverjam vsako urijo",alarm_query,True
+lahko bi preveril ali je alarm za sedmicu ob 7 uri nastavljen?,alarm_query,True
+"alarm me sploh ne izpiče več, ali gre kaj narobe?",alarm_query,True
+vprašaj me kateri dnevi sem imel aktivna varnostna opozorila,alarm_query,True
+lahko bi preverili ali obstajajo aktiveni alarmi danes?,alarm_query,True
+lahko pogledam kajti katere urah sta nastavljena mala večji dela teksa tu alarma?,alarm_query,True
+alarm seveda ne more prehajati sedanjega casovnega okvira - ali ga lahko izgleda preverim?,alarm_query,True
+"lahko poiskati in pokažejo vse te alarme, ki smo jih skupaj nastavili?",alarm_query,True
+sem pozabil ali ste ustvarili novi napomnik za meni? splošen pregled bi morale biti upravičeni,alarm_query,True
+"lahko bi preveril, da ima mój iPhone vse potrebne alarme nastavljene?",alarm_query,True
+"sem pozabil, kdaj je nastavljen moj obsegatelj alarma?",alarm_query,True
+kakšen je trenuten stanje alarmskih postavitev,alarm_query,True
+"če bi moral izrecno potrditi, vem da je alarm nastavljen na sedmicu ob poldne?",alarm_query,True
+"moram se jutro ranoko uveljaviti, ali lahko pokažeš mome alarms?",alarm_query,True
+"mim posodobi, kaksen je status mehurčin obvestil za naslednjico dan?",alarm_query,True
+"morda želiš vedeti, kakšen cas ima tisti spomin, ki ga bom privabljal/zaprljal",alarm_query,True
+sem pozabil ali sem že nastavil alarm pred sprotno rekreacijo,alarm_query,True
+"lahko bi poizkusili pogledati, kako lahko pregledamo vse te alarme?",alarm_query,True
+če imam kakšen alarm nastavljen na jutro,alarm_query,True
+lahko bi preveril ali obstajajo kakrhi nameštani alarmi?,alarm_query,True
+"mimogrede, ali je bilo nekaj alarmov, ki sem jih tudi danes nastavil?",alarm_query,True
+"mimogrede, v katero ura so namenjena moji alarmi danes?",alarm_query,True
+če lahko poveš časa ob uveljavljanju alarmov to bi bilo odlično,alarm_query,True
+"ali ste se prepričani, da je bil alarm za obrokov cas nastavljen kot smo skupno soglasili",alarm_query,True
+lahko bi preveril ali obstajajo kakrhi koli alarmi danes?,alarm_query,True
+"mimogrede, kaj se ti zgaja? Ali pa sporočiš samo časi teh alarmov, ki sem jih nastavila?",alarm_query,True
+"lahko bi preverimo tudi, kdaj so bile zadnjice alarme omogočene?",alarm_query,True
+"morda lahko preverite, ali je bil alarm dobro nastavljen za trenutek, ko sem se probudil/",alarm_query,True
+"celo če to ni na prvem mestu, me zanima združeno stanje vsakega posameznega alarma, ki ga imam nastavljenega!",alarm_query,True
+"v redu je biti opremljen, lahko poizkusim preveriti, katere alarme imam na telefonu?",alarm_query,True
+"da ne bi pozabila, ste alarmi za popoldne v redu?",alarm_query,True
+"če ne vem več, katere alarme sem že nastavil/a naprej do popoldne",alarm_query,True
+moram vedeti katerega dneva se jutroji alarmi porabijo za zaznamkovanje vreme,alarm_query,True
+"mimogrede, kaj se dogaja s tistimi alarmi, ki sem jih določil?",alarm_query,True
+"bi morda lahko videl časi vseh mejalarmov, ki jih trenutno uporabljam?",alarm_query,True
+"pripravi me na to, koliko alarmov trenutno kontrolira vaše poročanje",alarm_query,True
+lahko bi mi kaj povedal o aktivnih alarmih na dan vesniku?,alarm_query,True
+"če bi moral preverit, kateri alarmi so še vedno aktivna na dano uri?",alarm_query,True
+"zadrta me eno stvar: obstaja kakšen splošen seznam alarmov, ki jih imam nastavljenih?",alarm_query,True
+vprašanje: katere uri so postavljene kot alarmi na mojo telesi?,alarm_query,True
+"mimogrede, kako veliki stevilki aktivnih alarmov trenutno imamo?",alarm_query,True
+"ali lahko izvedete, katere alarme sem najmanj pogosto premaknil naprej? 
+prosil bi vas za razlage glede te informacije, ki jo želim znati",alarm_query,True
+"bi morale vedeti, kako to preverimo? Ali pa: ste alarm za naslednjo soboto obstoječ in aktiviran?",alarm_query,True
+"mimogrede, ali ima kdo od vas tekmovanje jutra ob desetih in potrebujete spodbudo v forme alarma?",alarm_query,False
+"čeprav sem se že sprehitrala, naj bo še enkrat preverila, ali je alarm za poldnevnik nastavljen",alarm_query,True
+"če bi preveril ob tej uri, kako velik število alarms imam nastavljenih?",alarm_query,True
+bi morale biti vse upominki in alarmi toreb knjižnice pravilno nastavljeni,alarm_query,True
+"da razumeli, poteka pregled tistih alarmov ki se bodo sprostili poontrak",alarm_query,True
+alarme pojdite izpišejo,alarm_query,False
+smo na letu nazaj domov: katere alarme sem nameravalec nastavit po prihodu kujo?,alarm_query,True
+"mora bi vedeti, kdaj bodo tisti namestiti alarmpirom končale svojo delo",alarm_query,True
+"vzdržuješ te alarme, ki so pred kratkim dodal na listo opravil? sprostite meni njun čas",alarm_query,True
+"lahko me informiraš, kdaj so nastavljeni moi dnevniki-alarmi?",alarm_query,True
+"če lahko poveš, kdaj so nastavljeni moi alarmi za jutro?",alarm_query,True
+"alarme sem pozabil nastaviti, katere bi bile?",alarm_query,True
+"če ne vem, ali je alarm za ponedeljek dopoldan nastavljen, potem splošno izvedbo",alarm_query,True
+če bi lahko preveril ali imaš kakšen od tistih dveh alarmov nastavljenh?,alarm_query,True
+lahko bi poizkusili iskalnik s spremembami v mojo razpologo? Zanima me specifično ali je tudi alarm šele za enajst dobnico nastavljen?,alarm_query,True
+"alaram za ponedельjkovo jutro, je bil ustvarjen?
+prosim preverite glede na to, da bi se lahko ugodno probudili",alarm_query,True
+"bi rad videl vse alarms, ki jih imam nameščena",alarm_query,True
+"lahko bi preverili, katere alarme sem že nastavila?",alarm_query,True
+"mimogrede, kdo me spomnil danes zjutraj?",alarm_query,False
+"če lahko, poglej mi konfiguracijo mejilnih spodbud in alarmov",alarm_query,True
+"bi rad videl vse alarms, ki jih imam nastavljenih",alarm_query,True
+bi lahko videl kako so nastavitve almara namestitve?,alarm_query,True
+bi morale biti nastavljena neka od teh ura alarmlj?,alarm_query,True
+"obveščeni želim biti glede celotne situacije s temi alarmami; potrdite, da obstajajo in kako so nastavljena!",alarm_query,True
+"slednjega jutra sem na tekmovanju, prosim povej mi, ali je alarm že nastavljen?",alarm_query,True
+če bi mogoł poznati katere alarme sem nastavila?,alarm_query,True

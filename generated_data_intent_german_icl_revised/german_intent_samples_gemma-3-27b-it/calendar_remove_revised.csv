@@ -1,0 +1,101 @@
+text,label,passed_revision
+mach meinen kalender leer bis zum monatsende,calendar_remove,True
+alle kommenden events löschen,calendar_remove,True
+kannst du den geburtstag von anna löschen?,calendar_remove,True
+alles was ich am freitag habe soll gelöscht werden,calendar_remove,True
+ich möchte den geburtstag meiner mutter aus dem kalender entfernen,calendar_remove,True
+"kannst du den kurs ""deutsch lernen"" löschen?",calendar_remove,True
+ich möchte den gesamten freitag aus dem kalender entfernen,calendar_remove,True
+könntest du den geburtstagsfeier-eintrag löschen?,calendar_remove,True
+alle kommenden events bis zum monatsende sollen gelöscht werden,calendar_remove,True
+könntest du alle wiederholenden termine dieser art löschen?,calendar_remove,True
+den arztbesuch bei herrn müller bitte stornieren und aus dem kalender nehmen,calendar_remove,True
+"ich möchte den kurs ""spanisch lernen"" aus dem kalender entfernen",calendar_remove,True
+alles was ich morgen habe soll gelöscht werden,calendar_remove,True
+"alle kommenden termine löschen, bitte",calendar_remove,True
+"den arztbesuch bei dr. müller rausnehmen, bitte.",calendar_remove,True
+den arztbesuch am donnerstag bitte stornieren und aus dem kalender nehmen,calendar_remove,True
+lösch bitte alles was ich für nächste woche geplant habe,calendar_remove,True
+könntest du alle kommenden termine bis freitag löschen?,calendar_remove,True
+"alles was ich bis freitag eingeplant habe, soll gelöscht werden",calendar_remove,True
+lösch einfach alles was im juli geplant ist,calendar_remove,True
+alle kommenden vereinbarungen löschen,calendar_remove,True
+"könntest du alle wiederholenden termine zum thema ""yoga"" löschen?",calendar_remove,True
+alles was ich nächste woche habe soll gelöscht werden,calendar_remove,True
+termine für samstag komplett rausnehmen,calendar_remove,True
+"könntest du den kurs ""spanisch lernen"" aus meinem plan nehmen?",calendar_remove,True
+alle kommenden events bis zum monatsende rausnehmen,calendar_remove,True
+alles was ich nächste woche eingetragen habe soll gelöscht werden,calendar_remove,True
+"könntest du den kurs ""spanisch für anfänger"" aus meinem plan nehmen?",calendar_remove,True
+alle kommenden termine werden storniert,calendar_remove,True
+lösch einfach alles was drin steht im kalender,calendar_remove,True
+"ich möchte den kurs ""deutsch lernen"" aus dem kalender entfernen lassen",calendar_remove,True
+"ich möchte den kurs ""fotografie"" aus dem kalender entfernen lassen",calendar_remove,True
+könntest du alle kommenden arzttermine löschen?,calendar_remove,True
+alle kommenden events bis zum monatsende bereinigen,calendar_remove,True
+entferne bitte das meeting mit herrn schmidt,calendar_remove,True
+lösch den geburtstagsfeier-eintrag meiner mutter,calendar_remove,True
+"könntest du den kurs ""deutsch für anfänger"" aus meinem plan nehmen?",calendar_remove,True
+"alles was ich diesen monat habe, soll gelöscht werden",calendar_remove,True
+"verschiebe nicht, sondern entferne den arztbesuch bei dr. schmidt vollständig",calendar_remove,True
+alle kommenden events bis zum monatsende löschen,calendar_remove,True
+termine für samstag zurücksetzen und löschen,calendar_remove,True
+ich möchte den geburtstag von anna aus dem kalender entfernen lassen,calendar_remove,True
+lösch mal den arztbesuch bei herrn müller,calendar_remove,True
+"alles was ich bis freitag habe, soll gelöscht werden.",calendar_remove,True
+lösch bitte den gesamten freitag aus meinem kalender,calendar_remove,True
+könntest du alle kommenden geburtstage löschen?,calendar_remove,True
+könntest du den geburtstagsreminder meiner mutter entfernen?,calendar_remove,True
+mach meinen freitag leer – alle terminen raus!,calendar_remove,True
+mach meinen freitag leer – alle terminen weg damit!,calendar_remove,True
+"ich möchte den kurs ""spanisch lernen"" aus dem kalender entfernen lassen",calendar_remove,True
+"alle kommenden termine löschen, danke",calendar_remove,True
+"ich möchte den kurs ""spanisch für anfänger"" aus dem kalender entfernen lassen",calendar_remove,True
+"könntest du den kurs ""deutsch lernen"" aus meinem plan nehmen?",calendar_remove,True
+könntest du den geburtstag meiner mutter löschen?,calendar_remove,True
+"könntest du den kurs ""spanisch lernen"" löschen?",calendar_remove,True
+den arztbesuch bei herrn müller rausnehmen,calendar_remove,True
+"könntest du den kurs ""deutsch lernen"" löschen?",calendar_remove,True
+löschen sie den gesamten kalenderinhalt für september,calendar_remove,True
+bitte entferne den arztbesuch am freitag vollständig,calendar_remove,True
+alles was ich nächste woche geplant habe soll gelöscht werden,calendar_remove,True
+lösch mal alles was ich nächste woche geplant habe,calendar_remove,True
+entferne bitte das meeting morgen früh,calendar_remove,True
+ich möchte den geburtstag meiner mutter aus dem kalender entfernen lassen,calendar_remove,True
+alle kommenden events bis zum monatsende bitte entfernen,calendar_remove,True
+"könntest du ""yoga"" diesen freitag aus meinem plan nehmen?",calendar_remove,True
+lösch bitte alles was ich für samstag geplant habe,calendar_remove,True
+termine für samstag komplett bereinigen,calendar_remove,True
+könntest du alle wiederholenden termine bis ende des monats löschen?,calendar_remove,True
+könntest du den geburtstagsfeiertag meiner mutter löschen? er ist am samstag,calendar_remove,True
+alle kommenden termine löschen,calendar_remove,True
+"mach meinen kalender leer, bitte.",calendar_remove,True
+"den kurs ""deutsch für anfänger"" bitte stornieren",calendar_remove,True
+könntest du den geburtstag von anna aus meinem plan entfernen?,calendar_remove,True
+könntest du den geburtstagsfeier-eintrag für samstag löschen?,calendar_remove,True
+"den arztbesuch bei dr. müller rausnehmen, danke.",calendar_remove,True
+könntest du den arztbesuch bei herrn müller stornieren?,calendar_remove,True
+lösch einfach alles was im kalender steht bis zum monatsende,calendar_remove,True
+"mach meinen kalender leer, aber behalte die wiederkehrenden termine",calendar_remove,True
+könntest du den geburtstagsfeier-eintrag für lisa löschen?,calendar_remove,True
+lösch einfach mal alles was drin steht,calendar_remove,True
+kannst du den geburtstag meiner mutter löschen?,calendar_remove,True
+"verschiebe nicht, sondern lösche einfach den geburtstagsreminder für oma",calendar_remove,True
+könntest du alle wiederholenden termine löschen?,calendar_remove,True
+alle kommenden termine bis zum monatsende bitte löschen,calendar_remove,True
+mach meinen freitag leer – alles löschen!,calendar_remove,True
+entferne bitte das meeting um 14 uhr,calendar_remove,True
+lösch einfach mal alles bis zum ende des monats aus meinem terminkalender,calendar_remove,True
+den frisörtermin am freitag bitte stornieren und löschen,calendar_remove,True
+könntest du den geburtstag meiner mutter aus meinem kalender nehmen?,calendar_remove,True
+den arztbesuch bei herrn müller zurücksetzen und löschen,calendar_remove,True
+alles was ich morgen geplant habe soll gelöscht werden.,calendar_remove,True
+alles was ich morgen geplant habe soll gelöscht werden,calendar_remove,True
+den vereinbaren termin bei herrn schmidt bitte stornieren und aus dem kalender nehmen,calendar_remove,True
+lösch einfach alles was im kalender steht. komplett leer machen.,calendar_remove,True
+lösche einfach mal alles im kalender bis zum monatsende,calendar_remove,True
+lösche einfach alles was drinsteht,calendar_remove,True
+"alle kommenden termine löschen, außer freitag",calendar_remove,True
+könntest du den geburtstag meiner mutter löschen? er ist der 23. april,calendar_remove,True
+lösch einfach alles was drinsteht im kalender,calendar_remove,True
+"ich möchte den kurs ""deutsch für anfänger"" aus dem kalender entfernen lassen",calendar_remove,True

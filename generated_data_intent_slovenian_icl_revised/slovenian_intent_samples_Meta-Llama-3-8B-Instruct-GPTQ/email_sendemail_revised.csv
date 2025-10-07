@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Pošljite elektronsko sporočilo svojo materi, da ji razložiš novo sistemsko uporabo.",email_sendemail,True
+Prosim pošlite mojim staršem elektronsko sporočilo z vabljenjem na svetovanje v petek.,email_sendemail,True
+"Odgovorim na spletno sporočilo Jureja in ga pripomnim, da moramo biti bolj pazlivosti ob nedeljskem voženjem.",email_sendemail,True
+Rada bi pošlala spletno pošto na šefove elektronskega naslova.,email_sendemail,True
+"Alekso, pošlite sporocoilo na njegov novi elektronski naslov!",email_sendemail,True
+Prosim pošlji spletno sporočilo Moji prijateljski skupini z slikami iz potovanja.,email_sendemail,True
+Odgovorila sem na tvoje spletno sporočilo in bom ti kasneje pisala več.,email_sendemail,True
+Prijazno bo pošljal spletno sporočilo Mojem bratu o noviceh o tem projektu.,email_sendemail,True
+Rada bom pošlja šefu elektronskega naslova.,email_sendemail,True
+Narezem prosto elektronsko sporočilo svoji kolegici Ivanu. Prosi me za njeno podporo pri razvoju programa.,email_sendemail,True
+"Prosimo, pošljite mi moji družini e-sporečilo, ki pravi naslednje: ...",email_sendemail,True
+"Pomni, pošlite mojemu očetu elektroniko sporočilo, da mu poročam o prelomnih dogodkih na svetovnem pokalu.",email_sendemail,True
+"Če imaš kakršna količina prostora, pošljite spletno sporočilo mojo sestri in ji raje bole razumevala, ko jo bom povedla do oddelka.",email_sendemail,True
+"Pošljite spletno sporocilo Karoliniji, da ji poročam o novih dogodkih v okviru našega podjetja.",email_sendemail,True
+Pošljim elektronsko sporočilo našemu direktoru s poravo o uspehu naše skupine.,email_sendemail,True
+Pošljite elektronsko sporocilo Mariju z vabljenjem na prireditje.,email_sendemail,True
+Pošljite elektronsko sporočilo mojo prijatelju Matjažu.,email_sendemail,True
+Spletnemu pošti bodo morali odpovedeti na naše elektronske sporočile brez kasnejše izboljvane.,email_sendemail,False
+Odvisno od pogoja izpodrabo spletno sporočilo Ivana in mu pošiljam njegova prejso sporočila nazaj.,email_sendemail,True
+Rada bom pošla spletno pošto na mojega kolego.,email_sendemail,True
+Prosim pošlji moji kolegi elektronske sporočile z aktualno informacijskim materjalom za novo izvedbo.,email_sendemail,True
+Odposil sem Johnovi spletnemu sporocilu. Čakam na njegove odzive.,email_sendemail,True
+Odgovorim na spletno sporočilo mojega kolege Urše.,email_sendemail,True
+"Pošljite elektronsko sporočilo Mojci s pozdravljanjem ter prosim, da nam razloži, kakšen projekt bo začetnik novembra.",email_sendemail,True
+Prosim pošlji moji prijatelju Juri spletno sporočilo z informacijami o novih dogodkih.,email_sendemail,True
+"Aleksej, pošlijte sporočilo na vaš novo nastavljen elektronski naslov!",email_sendemail,True
+Rada bi poslala spletno pošto na šefove elektronskega naslova.,email_sendemail,True
+"Aleksej, prosim, pošiljite spletno sporocilo na njegov nov elektronski naslov.",email_sendemail,True
+Pošljite elektronske sporocil Ademu z informacijo o prihodu novih izdelkov.,email_sendemail,True
+"Prosimo, pošljite spletno sporočilo svoji kolegi, ker jim je treba nova informacija o projektu.",email_sendemail,True
+"Odsvetnem Johna, da si mu odzvalil na njegovo spletno sporočilo.",email_sendemail,True
+"Prijava na spletnem mestu ni mogoče, ker so električne sporočilce zaprte do čez dan.",email_sendemail,False
+"Alekso pošljite sporočilo na njun nov elektronski naslov, da pridejo na prireditbo.",email_sendemail,True
+"Alexa, pošljite spletno sporočilo na novi elektronski naslov, ki me poveže z novo ekipo.",email_sendemail,True
+Aleksova bom pošlja sporočilo na njen novi elektronski naslov.,email_sendemail,True
+Naredi osnutek odgovora na Karolininem spletnem sporocilu. Pozdravimo jo in ji povedamo za sledenje projekta.,email_sendemail,True
+Odgodi na spletno sporočilo od Janeza.,email_sendemail,False
+Pošljite elektronske sporocil Adeluj!,email_sendemail,True
+Rada bi poslala spletno pošto na šefoveva elektronska naslova.,email_sendemail,True
+"Prosim pošlite mojem bratu elektronsko sporočilo, da mu razložim svojo novo delavnico.",email_sendemail,True
+"Prosim, pošlite moji družini e-sporočilo, da me prosijo o tem, kakor so si.",email_sendemail,True
+Odgovori na spletno sporočilo iz oddelka za raziskovalne dejavnosti.,email_sendemail,True
+"Pošlite elektronsko sporočilo moji soroci Mari, ki jo prosim, da mi sporoči o njegovem združenju.",email_sendemail,True
+Prosim pošljite moji priatelju elektronske sporocila z njegovimi razvojem.,email_sendemail,True
+Pošljim elektronsko sporočilo Mariju z informacijami o nadaljnih dogodka.,email_sendemail,True
+Rada bi pošlala spletno pošto na šefoveva elektronska naslova.,email_sendemail,True
+Rada bi jo poslala spletno pošto na njen elektronski naslov.,email_sendemail,True
+"Pošiljajte elektronska sporočila vašem prijateljem, da bodo vedno obveščeni o njegovih dogodkih.",email_sendemail,True
+Alesha pošlji spletno pošto na novo naročeno adresno šifrovanje.,email_sendemail,True
+Želim pošlati elektronsko sporočilo Karoliniji z vabljenjem na pogovor o novih razvojni projektih. Pozdrav Tomaž!,email_sendemail,True
+"Prosim pošlite moji soprogi e-sporočilo, da ji recimo, da moramo zaigramati novo igrobo, ker jo bolje razumejo.",email_sendemail,True
+Spletne sporocile bom pošilal Moli prijatelju da jo informira o svojem novem poslovnem partneru.,email_sendemail,True
+"Prosim, pošlijte mejling Adi, ker ji je nujno razložiti novo direktivo.",email_sendemail,True
+"Prosim, pošljite elektronsko sporočilo Adeli z informacijami o prihodnjih dogodkih.",email_sendemail,True
+Pošljite elektronsko sporočilo moji prijatelju Matiju z navodkom za skupno izvedbo.,email_sendemail,True
+Rada bi pošla spletno pošto na šefoveva elektronska naslova.,email_sendemail,True
+Pošljim elektronsko sporočilo Adi z veščino o novejšem projektu.,email_sendemail,True
+Pošljite elektronsko sporočilo Adeli.,email_sendemail,True
+Pošlji elektronsko sporočilo Mojim kolegom za dogodka tretjeg avgusta.,email_sendemail,True
+Pošljite elektronsko sporočilo Mariu z obvestilom o prihodu novih predračunskih dokumentov.,email_sendemail,True
+Rada bi pošlala spletno pošto na šefov elektronski naslov.,email_sendemail,True
+"Prosim, pošljite mojem bratu elektronikno sporočilo z naslednjimi podatki: ime, datum rojstva, šola...",email_sendemail,True
+Rada bi pošla spletno pošto na svojemu zaposlenem elektronskem naslovi.,email_sendemail,True
+"Alexa, pošlite sporocilo na tisti novi elektronski naslov.",email_sendemail,True
+"Prosim pošlite moji bratu spletno sporocilo, da mu razložim novo storitev.",email_sendemail,True
+"Prosimo, pošlite mi elektronsko sporočilo z naslednjim tekstom: ...",email_sendemail,True
+"Prosim pošlite spletno sporočilo Mojemu prijatelju, da mu informiram o novih dogodkih v mestu.",email_sendemail,True
+"Prosim, pošlite mojemu bratu Andreju spletno sporočilo z informacijami o novem projektu.",email_sendemail,True
+Rada bom pošla spletno pošto na šefove elektronskega naslova.,email_sendemail,True
+"Moja družina čaka za elektronsko sporočilo, da jim vprašam, ali so bili na plaži letos.",email_sendemail,True
+"Naredi osnovni odgovor na spletno sporočilo Janeza, da mu odpovedemo čez dan.",email_sendemail,True
+"Pošljite elektronsko sporočilo Marii, da ji oznanjujem novi projekt.",email_sendemail,True
+Rada bi poslala spletno pošto na svojega prijatelja.,email_sendemail,True
+Pošljim elektronsko sporočilo Adi z objavo o prihodu novih izdelkov.,email_sendemail,True
+Alexa bo pošla sporočilo na njen nov elektronski naslov.,email_sendemail,True
+Rada bi jo pošlja spletno pošto na njen elektronski naslov.,email_sendemail,True
+"Nadgradimo, prosljite elektronske sporocile vsim kolegom, da so bili uvedeni v nove funkcije.",email_sendemail,True
+"Pošljite elektronsko sporočilo Mojira, da ji razložim novo sistemsko orodje.",email_sendemail,True
+"Prosim te, pošljite e-pošto moji babici in ji prosim za članke iz časnika.",email_sendemail,True
+Rada bi ti pošlja spletno pošto z novo informacijo o projektu.,email_sendemail,True
+Rada bom pošlja šefu spletno pošto na njegov elektronski naslov.,email_sendemail,True
+"Aleksu pošljite sporočilo na njegove novo imelektronski naslov in prosimo, da nam pokazi, ali je sprejetno za pripomočilo.",email_sendemail,True
+Odgovorim na spletno sporočilo od direktorja podjetja.,email_sendemail,False
+"Alekse, pošljite sporočilo na vaši novi elektronski naslov, da si jim lahko obvestil o novih dogodkih v službi.",email_sendemail,True
+"Naredite osnovni tekst odgovora na spletno sporočilo Mojega brata, da mu obvestila o novem nalogi.",email_sendemail,True
+"Odgovorim na spletno sporočilo od mojega kolege, ko bom končal urejanja dokumenta.",email_sendemail,True
+"Prosim pošlji mojo sestro spletno pošto z vpomnikom o tem, da bom bil kmalu doma.",email_sendemail,True
+"Pošljite e-pošto mojoj družini vprašaj jim, ali so bili že na plaži letos.",email_sendemail,True
+"Odposil sem spletno sporocilo Janezu. Prosimo, kakšen odziv ste dobili?",email_sendemail,True
+Aleksandra pošlji sporočilo na njen nov elektronski naslov.,email_sendemail,True
+Odposlam pošljam spletno sporočilo Juri na njegov elektronski naslov.,email_sendemail,True
+Alekseu pošljim elektronsko sporočilo z dostopnim linkom za preizkusi nova ponudba.,email_sendemail,True
+Pošlji elektronske sporocila semu in njegovi materi.,email_sendemail,True
+Rada bi jo še enkrat poslala spletno pošto na njen elektronski naslov.,email_sendemail,True
+"Prosim, pošljite moji družini e-pošto, da ji vprašam, kako si se imajo.",email_sendemail,True
+Pošiljati bomo elektronska sporočila našim zaposlenim vsakih dve tedni za informacije o delu.,email_sendemail,True
+"Odgovorimate na Moja spletno sporočila, ki sem jo poslala Juri, in ji pokaznite potencialno izboljševalno storitev za naš projekt.",email_sendemail,True
+Odpovedi na spletno sporocilo Johna.,email_sendemail,True
+"Prosim, pošlite mojemu bratu elektronikno sporočilo z informacijami o njegovem rojstnem dnevu.",email_sendemail,True
+Odgovoriram na spletno sporočilo Janeza in razložim njegova pitanja glede naši novosti.,email_sendemail,True

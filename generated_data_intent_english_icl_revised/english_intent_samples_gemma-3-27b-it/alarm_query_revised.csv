@@ -1,0 +1,101 @@
+text,label,passed_revision
+what’s on deck regarding alarms - give me details.,alarm_query,True
+remind me of every single alarm I've programmed.,alarm_query,True
+are there any reminders disguised as alarms running right now?,alarm_query,True
+what is the status of all my existing alarms – on or off?,alarm_query,True
+remind me – just confirm what times my alarms are set for.,alarm_query,True
+remind me of every single alarm i've created.,alarm_query,True
+tell me everything about the alarms on this device.,alarm_query,True
+are there any alarms enabled right now? just checking.,alarm_query,True
+are there any alarms configured for weekdays?,alarm_query,True
+list all scheduled alarms please,alarm_query,True
+are there any reminders or alerts scheduled like an alarm?,alarm_query,True
+what’s the status of all existing alarms?,alarm_query,True
+are there any reminders or alerts configured as alarms right now?,alarm_query,True
+can you tell me what alarms are programmed?,alarm_query,True
+can you tell me what alarms are currently enabled?,alarm_query,True
+"are there any alarms enabled right now? if so, when will they trigger?",alarm_query,True
+what's on my alarm schedule right now?,alarm_query,True
+what is the status of my existing alarms?,alarm_query,True
+what’s on my alarm schedule – just give me times and labels.,alarm_query,True
+are there any reminders or alarms programmed right now?,alarm_query,True
+remind me of everything I’ve asked you to wake me up with.,alarm_query,True
+remind me of when my next alarm is due,alarm_query,True
+remind me – just confirm if anything's buzzing later on.,alarm_query,True
+remind me of the details of every alarm i've created.,alarm_query,True
+what's the status of my bedroom alarm – is it on or off?,alarm_query,True
+list all currently scheduled alarms please.,alarm_query,True
+remind me of when my next alarm is due to trigger,alarm_query,True
+"what is the status of my existing alarms – on or off, and their times?",alarm_query,True
+are there any reminders or alerts configured as alarms?,alarm_query,True
+what is the status of my existing alarms - on or off?,alarm_query,True
+what's on my alarm schedule?,alarm_query,True
+what's the status of my existing alarms – on or off?,alarm_query,True
+"tell me everything about the alarms – times, days, labels - whatever information is available.",alarm_query,True
+check if an alarm is configured for 7am on weekdays.,alarm_query,True
+what’s on deck regarding alarms – just give me the times,alarm_query,True
+remind me of when my next alarm is planned for,alarm_query,True
+check if an alarm is configured for 7am tomorrow.,alarm_query,True
+can you tell me if there’s an alarm going off soon?,alarm_query,True
+are there any alarms programmed for today or this week?,alarm_query,True
+what is the status of all configured alerts & alarms?,alarm_query,True
+can you tell me what alarms are enabled right now?,alarm_query,True
+remind me – what times are my alarms set for?,alarm_query,True
+are there any reminders or alerts functioning as alarms at this moment?,alarm_query,True
+remind me of every single alarm I’ve created.,alarm_query,True
+list all of my scheduled alerts,alarm_query,True
+"are there any alarms enabled right now? if so, at what times?",alarm_query,True
+check if the kitchen timer/alarm is still enabled.,alarm_query,True
+what’s on my alarm list?,alarm_query,True
+list all current alarms please,alarm_query,True
+are there any alarms going off soon or already triggered today?,alarm_query,True
+display current alarm settings,alarm_query,True
+what's the status of my existing alarms?,alarm_query,True
+"are there any alarms configured right now? if so, when will they trigger?",alarm_query,True
+remind me of all upcoming alerts – specifically alarms.,alarm_query,True
+check if an alarm’s on for seven o'clock tonight,alarm_query,True
+tell me what time my next alarm is going off.,alarm_query,True
+I'm trying to remember if I enabled an early wake-up call – can you check my alarms?,alarm_query,True
+tell me everything about the alarms i’ve created.,alarm_query,True
+list all of my scheduled alerts please,alarm_query,True
+can you tell me what alarms are programmed right now?,alarm_query,True
+what’s on deck regarding alarms - just give me a quick rundown.,alarm_query,True
+remind me of every alarm I’ve created - including repeats if applicable.,alarm_query,True
+can you list all of my scheduled alarms please?,alarm_query,True
+are there any reminders or alarms going off soon?,alarm_query,True
+check if the kitchen timer-alarm is still enabled.,alarm_query,True
+list all of my scheduled alarms please,alarm_query,True
+are there any alarms going off soon?,alarm_query,True
+what's on deck – show me upcoming alarms.,alarm_query,True
+are there any reminders or alerts currently programmed like an alarm?,alarm_query,True
+remind me of every alarm I've created,alarm_query,True
+what’s on my alarm list – just give me the times.,alarm_query,True
+check if an alarm’s enabled for 7am today,alarm_query,True
+what’s on the alarm schedule right now?,alarm_query,True
+list all of my scheduled alarms please.,alarm_query,True
+can you tell me what alarms are going off today?,alarm_query,True
+"are there any alarms set for this week? if so, when?",alarm_query,True
+remind me what time my next alarm is programmed for.,alarm_query,True
+what's the status of my existing alarms – are they on or off?,alarm_query,True
+can you tell me what time my next alarm is going off?,alarm_query,True
+check if an alarm’s enabled for 7am tomorrow morning.,alarm_query,True
+remind me – what times are my alarms programmed for?,alarm_query,True
+check if the 7am alarm is still on,alarm_query,True
+are there any alarms enabled right now?,alarm_query,True
+can you tell me what alarms are scheduled?,alarm_query,True
+check if an alarm is set for 7am tomorrow.,alarm_query,True
+remind me what time my next alarm is set for.,alarm_query,True
+remind me – what alarms did I program last night?,alarm_query,True
+remind me – just confirm - what alarms I’ve got programmed.,alarm_query,True
+check if an alarm is enabled for 7am tomorrow,alarm_query,True
+are there any alarms going off soon? just checking.,alarm_query,True
+status check on existing alarms - let's see if they’re still good to go.,alarm_query,True
+remind me – just confirm what times things are alarming for.,alarm_query,True
+can you tell me if there's an alarm going off soon?,alarm_query,True
+tell me what alarms are going off today or will go off later.,alarm_query,True
+remind me – just confirm if any alarms exist at this moment.,alarm_query,True
+can you tell me what alarms are going off today or soon?,alarm_query,True
+check if an alarm is enabled for 7am today.,alarm_query,True
+are there any alarms configured for this week?,alarm_query,True
+tell me everything about the alarms on my device,alarm_query,True
+what's on my alarm schedule – just give me the times,alarm_query,True

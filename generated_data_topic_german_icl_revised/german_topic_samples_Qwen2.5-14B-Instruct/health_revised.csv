@@ -1,0 +1,104 @@
+text,label,passed_revision
+"Eine ausgewogene Ernährung bildet den Grundstein für unser allgemeines Befinden. Eine Vielfalt an Obst, Gemüse sowie Vollkornprodukten sorgt dafür, dass unsere Körper alle wichtigen Nährstoffe erhalten.",health,True
+"Zu wenig Schlaf erhöht das Risiko verschiedener schwerwiegender Gesundheitsprobleme einschließlich Herzkrankheiten und Diabetes, daher sollte man sich daran halten einen ausreichenden Ruhebedarf zu gewährleisten.",health,True
+"Gewöhnen Sie sich an regelmäßige körperliche Aktivität, um nicht nur Ihre Muskelmasse und Knochenstarke zu verbessern, sondern auch Ihr Immunsystem zu stärken und Stress abzubauen.",health,True
+Meditation kann Stress reduzieren und positive Effekte auf身心健康不应突然中断，继续：,health,False
+"Eine健康的德语文本不应包含关于严重伤害或暴力的内容。让我们继续专注于健康主题，这里是一段更合适的文本：
+Regelmäßige Bewegung fördert sowohl physische als auch psychische Gesundheit. Versuchen Sie mindestens dreimal pro Woche eine Stunde lang Sport treiben, sei es Spazieren gehen, Radfahren oder Yoga.",health,False
+"Halten Sie Ihr Gewicht in Balance, indem Sie einen ausgewogenen Essplan kombiniere mit Bewegung und regelmäßigen Überprüfungen beim Arzt.",health,True
+"Regelmäßiges Aufstellen von Mahlzeiten vermied die Unregelmäßigkeiten in der Nahrungsaufnahme.Sozialer Kontakt mit Freunden und Familie unterbindet soziale Isolation, welche negative Auswirkungen auf die Psyche hat.Frische Luft schnuppern und Sonne genießen stimmt das Wohlbefinden an.Integrative Methoden vereinen traditionelles westliches Mitteleuropas Ärztemodell mit alternativen Ansatzpunkten.Physiotherapie behandelt Muskelerkrankungen und fokussierte Funktionserhaltung.",health,True
+Regelmäßige Bewegung fördert sowohl körperliche als auch geistige Gesundheit und reduziert das Risiko an zahlreichen ernsthaften Krankheiten beteiligt zu sein.,health,True
+Meditation hilft dabei Stress abzubauen und Ruhe zu finden: 瑜伽或冥想有助于减轻压力并恢复平静心态，在忙碌的生活节奏中留出时间进行深呼吸练习或者短暂静坐是非常有益处的做法。,health,False
+Suchen Sie professionelles medizinisches Versorgungswesen im Fall von Symptomen ernster Krankheiten auf. Frühzeitiges Eingreifen kann Leben retten und Heilung fördern.,health,True
+Schlafen Sie ausreichend. Eine gute Nachtruhe sorgt für mentale Klarheit und physische Vitalität.,health,True
+"Eine gute Hygiene hilft dabei, Infektionen vorzubeugen und somit Ihre Immunität zu schützen.",health,True
+Zu viel Sonne ohne angemessenen Schutzschirm kann schädliche Strahlung anregen und Hautkrebs的风险提示：生成的内容在最后一个句子突然转换到了与主题不完全相关的健康风险上，即“过多的阳光暴露而没有适当的防护可能会引发有害辐射并导致皮肤癌”。虽然这个信息是正确的，并且确实是一个重要的健康议题，但为了保持文本的一致性和避免意外的主题跳跃，在这里将其调整为更直接相关于健康的描述。,health,False
+Meditation hilft beim Entspannen und Senken des Stressniveaus. Versuchen Sie täglich fünf Minuten stillzu sein und tief Luft zu holen.,health,True
+"Arbeitsplätze sollten so eingerichtet sein, dass sie weder körperlichen noch psychologischen Belastungen entgegenkommen. Ergonomie spielt hierbei eine wesentliche Rolle im Bereich Arbeitsplatzgesundheit.",health,True
+"Meditation kann dazu beitragen, Stress abzubauen und Gemütlichkeit ins tägliche Leben einzuführen. Eine regelmäßige Meditationspraxis fördert nicht nur geistiges Gleichgewicht sondern auch physische Heilung.",health,True
+Das Rauchen wird weltweit als Hauptfaktor zur Entwicklung schwerwiegender Lungenerkrankungen angesehen und trägt maßgeblich zum Krebsrisiko bei.,health,True
+"Rauchen schadet nicht nur den Lungen, sondern auch anderen Organen und erhöht das Risiko schwerwiegender Erkrankungen enorm.",health,True
+"Obwohl Stress unvermeidbar ist, sollten wir Strategien finden, um ihn effektiv zu managen, damit er unsere allgemeinen Gesundheitsstandards nicht negativ beeinträchtigen kann.",health,True
+"Essen Sie mindentlich fünf Portionen verschiedenes Obst und Gemüse pro Tag - dies hilft dabei, wichtige Vitamine und Mineralstoffe aufzunehmen und die Risiken einer Vielzahl von ernsten Krankheiten zu verringern.",health,True
+Regelmäßige medizinische Untersuchungen ermöglichen frühzeitiges Eingreifen bei potentiellen Gesundheitsproblemen.,health,True
+"Meditation und Yoga dienen neben Sport und Bewegungsabläufen dazu, das Immunsystem zu stärken und innere Ruhe herbeizuführen.",health,True
+"Stellen Sie sicher, dass Sie sich geimpft haben. Impfstoffe helfen Ihrem Immunsystem, sich bestimmten gefährlichen Krankheitserregern besser entgegenzuwerben und somit möglicherweise schwerwiegende Infektionskrankheiten zu verhindern.",health,True
+Frühwarnsignale sollten niemals ignoriert werden. Schnelles Handeln könnte Leben retten.,health,True
+"Meditation hilft dabei, Stress abzubauen und innere Ruhe zu finden. Durch regelmäßiges Üben steigt die Konzentration und man lernt besser mit Herausforderungen umzugehen.",health,True
+"Meditation und Achtsamkeit können helfen, Stress zu reduzieren und innere Ruhe zu finden. Ein paar Minuten täglich zur Meditation zu verwenden kann Ihren Alltag entspannter gestalten.",health,True
+"Regelmäßiges Testen beim Arzt kann wichtige Informationen liefern, insbesondere was angeht Prävention schwerwiegender Erkrankungen wie Krebs oder Diabetes.",health,True
+"Essen Sie frisches Gemüse und Obst im Übermaß. Diese Nahrungsmittel sind hoch an Vitaminen und Mineralstoffen, welche unersetzbar dafür sind, gesundes Gewebe aufrechtzuerhalten und Krankheiten voranzubeugen.",health,True
+"Pflanzenköchin helfen bei verschiedenen Magengeschwindigkeiten und Darmschwierigkeiten.Tees aus Ingwer, Kamille oder Karboltee erleichtern Verdauungsprobleme.Gründliches Trinken von Mineralwasser säubert den Körper von Toxinen.Manuelle Therapien wie Osteopatie regeln Weichteilsystem und Nervengefälle.Alternativmedizin wie Akupunktur unterstützen den Organismus bei Selbstheilung.Vitamin B komplexe kapseln liefern wichtige Mikronährstoffe für den Körper.",health,True
+"Meditation kann helfen, Stress abzubauen und Ihr emotionales Gleichgewicht wiederherzustellen.",health,True
+"Wasser trinkt viel Wasser! Es fördert Verdauung, Entgiftung und Hautpflege. Jeder Tag sollte mit mindestens zwei Litern beginnen.",health,True
+"Washandwasche regelmäßig Hände. Dies hilft dabei, Viren und Bakterien fernzuhalten, welche oft die Ursache für Infektionen sind.",health,True
+Schlafen Sie ausreichend. Schlafmangel kann negative Auswirkungen auf körperliche und geistige Leistung haben und kann Stress verstärken.,health,True
+Der Schlaf spielt eine zentrale Rolle im Bereich der Gesundheit. Ein ungestörter nächtlicher Ruheabschnitt regeneriert Körper und Seele neu. Die empfohlene Dauer liegt zwischen sieben bis neun Stunden pro Nacht.,health,True
+"Meditation kann hilfreich sein, um innere Ruhe und Konzentration zu schaffen. Es wird empfohlen, täglich einige Minuten stillzusitzen und tief zu atmen.",health,True
+Schlaf ist unverzichtbar für Körper und Seele. Mangelnder Schlaf kann viele Gesundheitsprobleme hervorrufen.,health,True
+Eine gesunde Diät spielt eine entscheidende Rolle beim Aufbau einer starken Immunabwehr gegen Viren und Bakterien.,health,True
+Achten Sie auf Ihre Hygiene. Regularer Waschen und Desinfizieren können Ihnen vor Infektiösen Krankheiten bewahren.,health,True
+Achten Sie auf Ihre Haltung – auch beim Sitzen: 注意姿势——即使坐着时也是如此。良好的体态不仅能避免背痛和其他肌肉骨骼问题的发生，还会影响一个人的精神面貌及自信心建立过程中的关键因素之一。,health,False
+Vorsorgeuntersuchungen ermöglichen frühzeitigen Entdeckungsprozessen und Therapien. Regularität dieser Untersuchungen trägt zur langfristigen Gesundheit bei.,health,True
+"Regelmäßige Bewegung verbessert nicht nur Ihre körperliche, sondern auch Ihre geistige Gesundheit.",health,True
+Übertrage dich regelmäßig an Sonntag. Das regelmäßige Durchblutungsübungen fördern deinen Kreislauf und dein Immunsystem.,health,True
+"Regelmäßige Gesundheitskontrollen sind unverzichtbar, um mögliche Gesundheitsprobleme frühzeitig erkennen zu können. Besuchen Sie Ihren Hausarzt regelmäßig und machen Sie Screenings im vollen Umfang, wenn diese Ihnen angeboten werden.",health,True
+"Meditation kann dazu dienen, Stress abzubauen und innere Ruhe zu finden. Regularisierende Übungen fördern nicht nur spirituelle Entwicklung sondern können auch positive Effekte auf physische Gesundheit haben.",health,True
+Schlafgenuss spielt eine entscheidende Rolle für psychisches Gleichgewicht und physische Regeneration.,health,True
+"Rauchen schadet nicht nur Ihrer Lunge, sondern auch anderen Organen im Körper und erhöht das Krebsrisiko massiv.",health,True
+"Ein gesunder Lebensstil basiert darauf, frische Lebensmittel zu konsumieren, genug Schlaf zu bekommen und Stress effektiv zu meistern.",health,True
+"Ein wichtiger Aspekt der Gesundheit besteht darin, seine Immunabwehr stark zu halten. Dies erreichen Sie über pflanzliche Nahrungsmittel, Vitamine sowie Mineralstoffe und durch vermehrtes Trinken von Wasser.",health,True
+"Regelmäßige körperliche Aktivität verbessert nicht nur Ihre Fitness sondern fördert auch Ihr Herz-Kreislauf-System und reduziert das Risiko an chronischer Erkrankungen. Eine Stunde täglicher Bewegung kann dazu beitragen, Ihren Alltag stressfreier gestalten zu können.",health,True
+"Mehrere Studien haben gezeigt, dass Meditation positive Effekte auf psychisches Gleichgewicht hat und Stressniveaus senken kann.",health,True
+Ausgewogene Ernährung bildet den Grundstein einer guten allgemeinen Gesundheit.,health,True
+Eine gute Diät spielt eine wichtige Rolle im allgemeinen Gesundheitsstatus. Obst und Gemüse sollten regelmäßig zum Essen gehören.,health,True
+"Sportliche Aktivitäten fördern nicht nur körperliches Fitness, sondern auch mentale Stabilität.",health,True
+"Vermeiden Sie rauchen und begrenzen Sie den Konsum von Alkohol, da beide Faktoren negativ auf jede Organgruppe wirken können und langfristig tödlichen Folgen Vorschub leisten.",health,True
+"Machen Sie regelmäßig Sport oder Bewegung. Eine aktive Lebensweise trägt nicht nur zur allgemeinen Fitness bei, sondern unterstützt auch das Herz-Kreislauf-System.",health,True
+Ein gesunder Lebensstil reduziert das Risiko schwerwiegender Krankheiten. Essen Sie frisches Gemüse und Obst sowie Vollkornprodukte täglich.,health,True
+"Wasser spielt eine entscheidende Rolle für unseren Organismus. Wir sollten täglich genug Flüssigkeit zu uns nehmen, um Dehydration vorzubeugen und unsere inneren Funktionen optimal laufen zu lassen.",health,True
+"Rückenschmerzen sind eine häufige Beschwerde im Alltag und können oft dadurch vermieden oder gelindert werden, wenn man gute Haltung und richtigen Bewegungsabläufe einhält.",health,True
+"Für Kinder ist spielerischer Unterricht unverzichtbar, da dieser sowohl motorische als auch sensorische Entwicklung befördert und somit langfristig ihr allgemeiner Gesundheitsstatus verbessert.",health,True
+"Das Aufspüren frühzeitiger Symptome kann Leben retten. Regelmäßig medizinisch untersucht zu lassen ermöglicht es Ärzten, mögliche Probleme im frühen Stadium zu erkennen und effizient zu behandeln.",health,True
+Gute Schlafhygiene trägt entscheidend zur Verbesserung unserer Gesundheitslage bei. Ein gleichmäßiger Schlafzyklus unterstützt nicht nur physische Regeneration sondern hat auch positive Effekte auf mentale Stabilität.,health,True
+"Essen Sie eine abwechslungsreiche und ballaststoffreiche Diät, um Ihr Verdauungssystem gesund zu halten. Obst und Gemüse sollten einen großen Anteil Ihres täglichen Essens ausmachen.",health,True
+Eine gute Schlafhygiene ist entscheidend für physische und psychische Gesundheit.,health,True
+Schlaf ist nicht nur zur Entspannung da - sondern unverzichtbar für geistige Gesundheit: 充足且高质量的睡眠不仅是放松的方式，更是维护心理健康不可或缺的一部分。确保每晚获得足够的休息对于记忆力提升和个人情绪调节都有着直接正面的影响。,health,False
+"Obwohl Stress unvermeidlich im modernen Leben ist, sollten Sie Möglichkeiten finden, ihn effektiv abzubauen. Meditation, Yoga und einfaches Entspannen können dazu beitragen, Ihren Alltag entspannter zu gestalten.",health,True
+"Meditation kann helfen, Konzentration zu steigern und innere Ruhe zu finden. Probieren Sie täglich fünf Minuten Meditation aus.",health,True
+"Rauchen schadet Ihrer Gesundheit enorm. Es erhöht das Risiko für Krebs, Herzinfarkt und andere ernsthafte Erkrankungen stark. Suchthandlungen sollten dringend vermieden oder behandelt werden.",health,True
+Das regelmäßige DurchblutungsTraining kann wunderbar zur Verbesserung Ihrer allgemeinen Gesundheit beitragen. Es fördert Herz-Kreislauf-Funktion und verbessert somit Ihre physische Fitness sowie Ihr kognitives Leistungsniveau.,health,True
+"Stress sollte kontrolliert werden, da er negative Auswirkungen auf身心健康不应该涉及暴力事件的描述。接下来是另一个与该话题相关的合适内容：
+
+Ein ausgewogenes Schlafverhalten hat maßgebliche Vorteile für Ihre allgemeine Gesundheit. Zielen Sie darauf ab, zwischen sieben bis neun Stunden geschützte Nachtesschlaf pro Tag zu bekommen.",health,True
+Das Trinken genügend Wassers täglich hilft den Organismus sauberzuwaschen und alle Ausschlackungen effizient herauszuleiten. Ein volles Glas Wasser zu Beginn des Tages wird oft geraten.,health,True
+Angemessenes Schlafverhalten verbessert die Leistungsfähigkeit und unterstützt die mentale Klarheit. Die Empfehlung lautet hierbei auf mindestens sieben Stunden pro Nacht.,health,True
+"Mangelnde Schlafqualität kann Langzeitfolgen haben, darunter erhöhtes Stresslevel, Stimmstörungen und Beeinträchtigung der Konzentration.",health,True
+"Regelmäßiges Joggen kann nicht nur Ihre Kondition verbessern, sondern auch Stress abbauen helfen. Probieren Sie an drei oder vier Tagen pro Woche kurzere Strecken im schnellen Tempo aus.",health,True
+"Meditation hilft dabei, innere Ruhe zu finden und Konzentration zu schaffen. Einmal täglich zwanzig Minuten meditieren können Ihr allgemeines Befinden erhöhen.",health,True
+Regelmäßige körperliche Aktivitäten sind entscheidend für Ihr allgemeines Befinden und können Herz-Kreislauf-Erkrankungen vorbeugen.,health,True
+"Regelmäßige körperliche Aktivität fördert nicht nur Herz-Kreislauf-System und Muskeltonus, sondern reduziert auch das Risiko an zahlreichen chronischen Erkrankungen beteiligt zu sein.",health,True
+Regelmäßige Bewegung ist entscheidend für Körper und Seele: 定期运动对身心都至关重要。无论是散步、跑步还是瑜伽，找到自己喜欢的体育活动并坚持下去是保持活力的关键。,health,False
+"Vermeiden Sie übermäßigen Genuss von Zucker, Salz und Fett. Ein ungesundes Ernährungsverhalten erhöht das Risiko von Übergewicht sowie chronischer Krankheiten.",health,True
+"Sport treiben, aber nicht überstrapazieren. Regelmäßige körperliche Aktivität fördert Herz-Kreislauf-SYSTEM und hilft dabei, Stress abzubauen.",health,True
+"Um mental fit zu bleiben, empfiehlt es sich, neue Hobbys oder Aktivitäten anzupacken. Diese bieten Abwechslung und helfen dabei, Neues kennenzulernen und gleichzeitig Spannung abzubauen.",health,True
+Eine wichtige Rolle spielt auch die reguläre Durchführung medizinischer Check-ups beim Arzt oder Ärztinnen. Diese helfen frühzeitig mögliche Gesundheitsprobleme zu erkennen und gegebenenfalls rechtzeitig behandeln zu lassen.,health,True
+Regelmäßige körperliche Aktivität reduziert das Risiko an Herz-Kreislauf-Erkrankungen und verbessert insgesamt Ihre Fitness.,health,True
+Frühwarnsymptome sollten niemals unterschätzt werden. Schnelles Handeln und medizinischer Rat verbessern Chancen und Outcome bei vielen ernsten Erkrankungen.,health,True
+"Regelmäßig frische Luft atmen und Natur spazieren gehen hat ebenfalls einen positiven Einfluss auf unsere psychisch-physische Balance. Solche Aktivitäten unterstützen uns dabei, unseren Tag ruhig und konzentriert anzugehen.",health,True
+Schlaf ist unverzichtbar für einen gesunden Körper und Geist. Die empfohlene Schlafdauer liegt zwischen sieben und neun Stunden pro Nacht.,health,True
+Frühe Diagnose spielt bei verschiedenen schweren Krankheiten eine kritische Rolle. Regelmäßige medizinische Untersuchungen können potentielle Probleme frühzeitig erkennen und erfolgreich behandeln lassen.,health,True
+"Eine gute Nachtruhe ist essentiell für Körper und Seele. Versuchen Sie, zwischen sieben bis neun Stunden Schlaf pro Nacht sicherzustellen, damit Ihr Organismus regeneriert und bereit zum nächsten Morgen ist.",health,True
+Rauchen schadet Ihrer Gesundheit. Es erhöht das Risiko verschiedener Krebsarten sowie Herzerkrankungen.,health,True
+"Vorsorgeuntersuchungen sollten regelmäßig absolviert werden, da sie potentielle Gesundheitsprobleme frühzeitig erkennen lassen. Besprechen Sie diesmit Ihrem Hausarzt.",health,True
+"Meditation hilft dabei, Stress abzubauen und innere Ruhe zu finden. Durch regelmäßiges Üben können wir unseren Herzschlag regulieren und somit unser generelles Wohlbefinden verbessern.",health,True
+"Achten Sie darauf, genug Schlaf zu bekommen, denn während dieser Ruhephase regeneriert sich unser Körper und baut wichtige Abwehrmechanismen auf, um uns gegen Krankheitsüberträger schützen zu können.",health,True
+"Regularität im Schlafmuster hilft dabei, Stress abzubauen und Energie aufzubringen. Versuchen Sie mindestens sieben Stunden pro Nacht zu schlafen.",health,True
+Machen Sie regelmäßige Check-ups. Frühzeitiges Entdecken kann viele Probleme effektiver behandelt werden lassen.,health,True
+"Achten Sie darauf, genug Flüssigkeit einzunehmen. Wasser spielt eine wesentliche Rolle im Abbau von Stoffwechselprodukten und der Regulation Ihres Körpertemperaturhaushalts.",health,True
+Eine gute Diät verbessert Leistung und Konzentration: 良好的饮食能提高工作效率与专注力。富含水果、蔬菜以及全谷物的食物不仅能够提供必需的能量，还能帮助维持身体机能的最佳状态。,health,False
+"Regelmäßige körperliche Aktivitäten können Herz-Kreislauf-Erkrankungen vorbeugen, die allgemeinen Immunstatus verbessern und depressive Symptome mildern.",health,True
+Eine gute Nachtruhe ist entscheidend für Körper und Geist. Versuchen Sie immer zwischen sieben bis neun Stunden Schlaf pro Nacht zu bekommen.,health,True
+"Regelmäßige Bewegung fördert sowohl körperliche als auch geistige Fitness. Ein spazierengehen oder joggen können helfen, Stress abzubauen und Energie zu gewinnen.",health,True
+"Überprüfen Sie regelmäßig Ihren Blutdruck und Cholesterinspiegel, um Präventionsmaßnahmen einzuleiten.",health,True
+"Genug Schlaf stellt sicher, dass Körper und Geist während der täglichen Belastungsphasen wiederaufgeladen werden. Die empfohlene Menge an Schlaf beträgt zwischen sieben bis neun Stunden pro Nacht.",health,True

@@ -1,0 +1,129 @@
+text,label,passed_revision
+"Nisem prisiljen sprejemati elektronskih poštel. Prosimo, da se boste zaredili iz evazuiranja s tvojimi mejli.",email_sendemail,True
+"Želim prositi, da ne posiljate nobenega elektronskega sporočila v tem času, saj sem pretežno zaposlen in ni dovolj časa za obravo svoje vojske.",email_sendemail,False
+"Predlagam va, da posljiš elektrono pošto z naslovom ""Naslovnica"" na naslov: <naslov@email.com>.",email_sendemail,True
+"Zelo pozdravljeno! Vaše elektronsko sporočilo smo prebrla in se namri pripravljena odpovedi na njegovo. Spodnji so našle naše ponudbe in razporedite, kakrorkoli je bilo potrebovalo.",email_sendemail,False
+"Želim vaš odgovor na moje elektrono pismo do danes. Prosimo vas, da mi še enkrat odpovedite, če je mogoče.",email_sendemail,True
+"Prosimo, da se z nama povezete preko elektronskega sporočila, saj želimo razgovoriti o naših projektnih načrtih.",email_sendemail,True
+"Ne želim nobene elektronske pošte. Prosimo, da ne oddajate niti ene elekronskih pošt.",email_sendemail,False
+Želim prositi vaš dostop do poslovne e-poštne kovrovke za projektni namen.,email_sendemail,True
+"Želim pošiljati elektrono pismo. Prosimo vas, da me obvestite o temu, ali ste lahko sprejemali elektrona pismo.",email_sendemail,True
+"Prosimo, posiljte mi ta elektronski sporocilek še danes, ker moram končati projekt do danesvečerja.",email_sendemail,True
+"Ne bi rada, če bodo vaše elektronska sporočila še vedno prisluškali moje računalnika, kajti imajo vsa zasebna informacija.",email_sendemail,False
+"Želim pošiljati elektrono pismo vašemu direktoru o temi novih zaposlitv. Prosimo vam, da mi odgovori ste na naslednjo e-pošto: [vasa elektronska pošta].",email_sendemail,True
+"Ker je bila naše prejšnje sporociloma brez kakršnegarksih informacij, ni bilo treba pošiljati novih elektronskih sporočil.",email_sendemail,False
+"Vendarle ni bilo dovolj časa za preverjanje projekta. Za razlaga, prosim, da se držite ali spominete na naše predhodne sporazume.",email_sendemail,False
+"Če ni potrebnega novega dogodka pri projektne skupini, prosim, da ste prezrli težave, kar pomeni, da ne bo treba šaljeti nobene e-pisce.",email_sendemail,False
+"Vesel sem, da si se vrnil v službo! Prosim vas, da mi pošiljate informacije o novih projektih, ki bi bili zanimivi tudi mojemu delu.",email_sendemail,True
+"-- Potreben odgovor o pošiljnju elektrona sporočila --
+
+
+Ali lahko vprašate ali ste pripravili elektrono sporočilo, ki ga pridemo čakati? Vabi vas, da nam odgovorite takoj kot mogoče hitrejše.",email_sendemail,True
+"Prosím, poslji mi elektronsko pošto na naslov [naslov]. Hvala!",email_sendemail,True
+Ne prosim vaša pomoč pri pošiljanju mejla s temnim področjem. To ni dostopno za mene.,email_sendemail,True
+"Ni treba pošiljati mejinga, saj sem že prevzel informacije z vsako potrebno področja. Prosimo vas, da ga ne posačete več.",email_sendemail,True
+"Imačem še nekaj vtikajoče vprašanja glede programa ""Finančiranje"" in bi radi prišli do vašega eksperta. Prosimo, če bo lahko odgovoril na moj elektronski naslov.",email_sendemail,True
+"Želim prosim, da poslješ elektronsko pošto z naslovom ""Zahteva za dodatno informacijo"". Predlagam naslednjo razpravo: ...",email_sendemail,True
+"Priporočujem, da se ne počakamo na ponoven dopolnilni odgovor, ampak si namesto tega pogledemo druga rešitve. Naši cilji so vsakočasni odzivi na vse potezo.",email_sendemail,False
+"Prosimo, če bo mogel pošiljati elektrono pošto z naslovom ""Sporocila"", ker smejo biti poslednja informacija o projektu.",email_sendemail,True
+"Prezrla si že eno mesečno pozivilo k predstavitvi rezultata našega projekta. Prosim, da ste še vedno razmislili o temi in shajte novo e-pošto, ko bom gotovo sprejeta vaši odgovore.",email_sendemail,True
+Plešete mi lahko e-pošiljo o tem projektu. Želim videti vaše mnenje.,email_sendemail,True
+"-- Izjava o niso pošiljni elektronskih sporocilov --
+
+
+Želim poklicati pozornost, da jaz nimem nobenega napredka z vašimi elektroni sporočili. Nisem uprle niti enega od njih.",email_sendemail,True
+Želim poiskati vaš opis o tem projektu. Lahko ga prosim prepošljeti ali nam povečemo razgovar?,email_sendemail,False
+"Nisem imel nobenega razloga ne bi pisal elektronsko sporočilo. Mislim, da je bila našla prisrpnost med nama.",email_sendemail,False
+"Ne, pozivam vas, da ne poslati nobenih mejing-ponoznikov s kodo SPAM. Tako bi lahko zmanjsali štetje našega računalnika.",email_sendemail,False
+"Ne želim pošiljati elektrona pisma. Prosimo vas, da ne posačete nobenega elektronskega pisma v naslovilnik.",email_sendemail,False
+"Prekini elektronski spor
+
+Ni več valjni družbenih dogodkov, ki so vsaki trenutek pridelci novih ugotavitev. Zato prekine bom elektronski spor, saj se nisem dolgoval, da bi začeli novo poglavje.",email_sendemail,False
+"Prosim vas, da mi pošlete čimhitreše informacije o stanju na trgu, saj jim njegov pomen ni znaten. Prosimo vam, da mi odgovriteva tako hitro kot mogoče.",email_sendemail,True
+"Odločil se je, da ne bom pošiljal elekronskih sporočila vas, saj nima nobene veze s tema, ki ga obravnavamo.",email_sendemail,False
+"Sprememba mejnikov je povzročila probleme s pridobivanjem elektronskih poslovil. Prosimo vam, da me informirate o možnosti ponovenosti in obnovitve funkcionalnosti.",email_sendemail,True
+"Prosimo ne, nisem želela pridružiti se vaši e-pošti. Ne morem preverbiti tega spora.",email_sendemail,False
+"Prosim, da bi lahko poslali elektronski sporočilo z naslovom: ""Zahtevo za ..."". Lahkotno.",email_sendemail,True
+"Ne želim še enkrat razpravljati o temi. Želim, prosim, da ne pošiljate nobenega elektronskega sporočila.",email_sendemail,False
+"Ne želim več prejemati elektronskih pisem iz tega oddelka, ker so še vedno razumljenja med nama. Prosimo vam, da mi odpovedite ali pa zaprete dostop do moje elektronske pošte.",email_sendemail,True
+"Prosila bi se za posodobitev podatkov, ki so bili še ne izpolnjeni. Prosimo, če lahko šaljete e-pošto z novimi informacijami.",email_sendemail,True
+"Prosimo vas, ne posilji me nobene elektronske pošiljkave več. Želju imeti čas za samoupočasenje.",email_sendemail,False
+"Kot udelezec projekta sem potreboval pridružno sporočilo z opisom našega projekta. Prosimo, če boš lahko izvršil težavo in ga nam poslal?",email_sendemail,True
+"Nižje sem prejela/spel vaš elektronski naslov in sem ji začela/javila še enkrat povedatva, da bom jo vrnila nazaj, če bo bila potrebna daljava informacija.",email_sendemail,True
+"Prosím, pošljite elektrono pismo le takrat, ko je všeč za vsaj dve strani. Ne morem sprejeti njegove kakovosti brez tega.",email_sendemail,True
+"-- Odpoved na request pošiljkovanja elektrona sporočila --
+
+
+Da, jaz sem sprejemljiv pošiljak vaše elektrone sporočila. Na vašo zahtevo bi moralo biti dostopen najkasnejši dan v tej tretji uri.",email_sendemail,True
+"Želim vabti vašo pozornost, da ni treba meniščejo sva sporocila med nas. Količina njegovih mejnikov je prevelika in razumevanja je negotovo.",email_sendemail,False
+"Ime si prepričal, da bom oddala e-pošto o tem projektu? Prosili bi vas, če ste še vedno sklenjeno za dejavnost.",email_sendemail,True
+"Ni potrebnih več dodatnih informacij. Prosimo, ne posilajte nobene e-pise.",email_sendemail,False
+"-- Ne prosim pošiljanja elektronskega sporačila --
+
+
+
+Sporočilo je bila širša spletne varnosti. Nikoli ne bom dostopno do vaših podatkov.",email_sendemail,True
+"Želim vprašati o stanju mojega zaželenja elektronske pošte. Prosimo, odgovori me takoj, kateri dan bom šel receive svoje elektronske pošto.",email_sendemail,True
+"Ne morem vas prositi, da me boste obvestili, kdor bom naredil kake poskipe v našem delu skupnosti. To bi pomagalo, da smo lahko bolje koordinirali naše dejavnosti.",email_sendemail,True
+"Prosimo, ne posiljajte me nobene elektronske poštole, ker jaz nimam časa za branje več šifriranih dokumentov.",email_sendemail,False
+"Mi smo že končali s projektno skupino in ni več potrebnih sporazumov. Prosim vas, da mi prestavite svojo elektronsko poštovanje.",email_sendemail,True
+"Če bi vas zanimal projekt, kateri smo začeli letos, nama bi rad, če bi ste mogli še enkrat raziskati naša spletarna spletnica.",email_sendemail,False
+Ni potrebnih dodatnih informacij. Spodnja elektrona komunikacija je bila popolna.,email_sendemail,False
+"Želim vam poslati elektrono glasbo o projektu, ki ga smo začeli letos. Bi lahko prosili za njeno dostavo?",email_sendemail,True
+"Pošiljal si lahko e-pošto o temu projektu? Če je tako, prosim vas, da me obvestite o datumih in časi prispevkov.",email_sendemail,True
+"Imate lahko dostop do spletnega mesta, kjer si lahko registrirali ali vpisala svoja podpora? Če da, prosim, kliknite na ta povezava, da bi si lahko prijavili.",email_sendemail,False
+"Želim vam prosim, da mi pošlješ e-mail o temi [topic].",email_sendemail,True
+"Pošiljam vam še enkrat sporočilo o novosti, ki se tiči vaši interesu. Prosimo, da posnete leto, ker želi nova informacija biti takoj kot ustreli.",email_sendemail,True
+"Prosim, sežrime elektrono pismo, ker je bilo pogrešeno objavo. Prosimo vas, da ga preverfekciraš in ga nato posaceste.",email_sendemail,True
+"Kritika elektronskega spora
+
+Nisi enačen moji zahtevi. Ne morem več čakati na vaše izvrstbo. Pošiljem tudi svojo kritiko, da bi vas spominjal, da mora biti rešen tak problematik.",email_sendemail,True
+"Mi smo že dvakrat poštele za pogodbo o novo zaposlitev, ampak jo še nimate potrdovalno. Prosimo vam, da nam dajete kratek odgovor, kd si bodo ugotavljali našo petijo.",email_sendemail,True
+"Prosimo, da mi pošiljate elektronsko sporočilo do danes. Čez večer bo konec tega tedna.",email_sendemail,True
+Prosim še enkrat pošiljati elektrono besedo za zvezo s projektom.,email_sendemail,True
+"Poznam, da moram odgovori na vasno sporočilo, ampak trenutno nisem imela dovoljčega časa za to. Bomo jopravili kasneje.",email_sendemail,False
+"Morda bi bilo bolje, če sebi pustimo časa, da si preberemo predpisano vmesniko.",email_sendemail,False
+"Žalostno, ampak moramo obvestiti vsake stranke, ki si jo pripisala našemu projektu. Prosimo, da pošiljate elektronska sporočila vsak ponedeljk.",email_sendemail,True
+"Zelo prosim, da ste prekliči vsakoeno elektronsko pošiljanje! Sada bom imela bolj kot dovolj e-mailov.",email_sendemail,False
+Nisi bilo potrebno pošiljati me nobene obvezne informacije o projektu. Lahko sem prispekel svoje mnenje skozi telefonske pogovore.,email_sendemail,False
+"Žalom vam, da ne poslati nobene e-pisce na moji adrese do konca tedna. Imela sem dovolj stresovanih primerok s podobnim sporočanjem prejšlega tega tedna.",email_sendemail,False
+"Želim prosim, da poslješ elektrono pojo za razpravljeno projekt. V njem je vključena številna informacija o našem sporazumevanjem.",email_sendemail,True
+"Sprejemva vaše elektronsko sporočilo, ko bo dokončanega projekta. Trenutno pa nisem na voljo, da ga obračam.",email_sendemail,False
+"Želim, prosim, da vam pošljam elektronsko sporočilo. Prosim, potrdite ali odgovori na ta mejing.",email_sendemail,True
+"Kot lahko še čakam na vaš odziv? Prosim Vas, da mi pošiljate elektronski naslov, ker želim izpovedati novo zapoved.",email_sendemail,True
+"-- Povezava k obdelavi elektronskega sporočila --
+
+
+Vabiamo vas, da potrdite prejeman elektrona sporočila. Tako bo bilo lažje ugotavljeno, kdaj pride čas, ko smo vsi prepričani, da je elektrono sporočilo pristalo.",email_sendemail,True
+"Prosimo poslijte elektronski spor brezžalivceva informacijskega obvezila
+
+Imel sem že dostikrat skrbeno skupino ljudi, ki so bili vpleceni v ta projekt. Prosím, če ste sprejemni poslati spor brez dodatnih informacij, ker se nam ni treba veliko besed.",email_sendemail,True
+"Vsekak ni treba vsakočasno poslati eletronikov sporočil, ampak samo tiste, kar je bilo potrebnostevne. Prosimo, da razumemo vaš stalen pogled glede tega.",email_sendemail,False
+"Želim, da ste prevlekli mejlo, ampak ga trenutno nismo mogli razumeti. Prosimo, odgovori kdri prvi ugotovi, kaj se dogaja.",email_sendemail,False
+"Odločitev ne posiljam elektronski spor
+
+Ne morem več čakati na odgovore vaše organizacije. Želel bi biti počasnemu procesiranju ali pa je potrebno več informacijskih podatkov, ki bi mi omogočila kakovostne rezultate.",email_sendemail,True
+"Ne morem pošiljati elektrono pošto brez tvoje soglasja. Prosimo, če si ti ali ne želiš prejemati električne pošte.",email_sendemail,False
+"Priporočeno je, da se mi pošlje e-poštne poročilo o novih dostopnih lokacijah. Prosimo, če ste lahko pripravljeni poslati ta informacija.",email_sendemail,True
+"Prosim vas, če bi lahko še enkrat preverili datoteke, ki so bili poslani v mejlu? Tudi jaz sem že pregledal.",email_sendemail,False
+"Imamo nekaj vprašanj o projektu in potrebno vaše mnenje. Prosimo, da odgovorite na našo elektrono pismo takoj kot je možno.",email_sendemail,True
+"Prosim, da bi lahko objavila majhen mejle z informacijami o novih ponudbah. Odpoved na ta mejlo bi bil veliko koristil.",email_sendemail,True
+"Priporočilo za pošiljanje elektronskega spora
+
+Želim prosim da me sporazumeš z vašo organizacijo o temu X. Imela bi lahko še nekaj informacija o tej temi, ki bi mi pomagala pri razumevanju.",email_sendemail,True
+"Vrnite elektronski spor
+
+Zadnja pošta ni bila prispekla do sedanjega dne. Prosím, če je morda bil izgubljena ali pa če je bila sproščena nepričasna odpoved?",email_sendemail,True
+"Pošiljaj mi poželeno dokumentacijo iz projekta ""Sistem upravljanja"". Svoje komentarje lahko dostavite na moj elektronski naslov.",email_sendemail,True
+"Prosím, če lahko dostavite ponudbo na moj elektronski naslov. Zelo bi radi pripravljeno prodajo na vašem spletnem mestu.",email_sendemail,True
+"Vaši elektronični sporočili so se začeli priročevati in ne morem več delati svoje dela. Prosimo vam, da pomagate rešiti težavo s vašimi sistemskimi problemi.",email_sendemail,False
+"Prosim, ne poslati nobenega elektronskega sporočila. Zelo je pomembno za nas.",email_sendemail,False
+"Ne bi rabil, če se ni potrebovala nikoli. Ali lahko mi pridec kakšen primer?",email_sendemail,False
+"Ima več časa, da ustrezimo vaši zahteve. Prosimo, če bi lahko zamenjal datum oddajanja vsakih pet dni?",email_sendemail,False
+"Ne bihot rekli ničesar. Prosimo, da ne pošiljate nobenega elektronskega glasnika.",email_sendemail,False
+Ne bi bilo treba poslati nobene e-pisma v zvezi s projektom. Lahko se pogovormo na telefonu.,email_sendemail,False
+Ni treba bodoči elektrono pošto s tem naslovom več. Najprej smo že izpradali vsebine in nismo lahko bolj.,email_sendemail,True
+"Številni sova naše elekronskie sporočila bile zlorabljeni. Prosim vas, da seveda prestopijo vsake nove elektronske pošiljnike pred njimi pošiljam kogarkoli je dostopen!",email_sendemail,False
+"Prosila bi vas, da me obvestite, kd je dostopen primerak iz projekta. Lahko ga prosim prepošljeti ali ga doberkamo?",email_sendemail,True
+Odlocim se ali ne bo potrebno še enkrat elektrono pošto. Čakam vaše odgovore priročilo.,email_sendemail,False
+"Želim, da bi ste namrinili elektrono pošto z naslovom ""Nova informacija"". Obvežiteva je vrhunsko pomembna za razumevanje našega projekta.",email_sendemail,True

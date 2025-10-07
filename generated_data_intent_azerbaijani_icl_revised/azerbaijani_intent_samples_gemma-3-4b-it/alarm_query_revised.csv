@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Qurduğum zəngli saat səs tonu necə olacaqm, düzəldirə bilinmirmi?",alarm_query,True
+"Dünən axşam sabahta bir zəngli saat qurdum, yoxsa heç nə qurulmayıbmü?",alarm_query,True
+"Zəngli saatların hamısı qırılmışdır, bir başqa almalıyıqmi?",alarm_query,True
+Hamilə olduğuma zəng vermək üçün nəzarət etməliyəm. Zəngli saat var mı?,alarm_query,True
+Zəngli saatların məni necə bildirdiyini baxacaqsan?,alarm_query,True
+Zəngli saati necada olmalıdır? Sonda birbaşa məni xəbərdarlı etsin.,alarm_query,True
+"Səhvən birbaça zəngli saat qurdum, yenisini quratmalıdıram.",alarm_query,True
+Səhər saatında zəngli saatlar açıq olmalıdır.,alarm_query,True
+Sənin zəngli saatin sökülmüş müəssəsəsi var mı?,alarm_query,True
+Ətrafdakılara zəng gələndə bildirmək üçün zəngli saatların statusunu necə kontrol edə bilərəm?,alarm_query,True
+Bütün zəngli saatlarımın listerini çıxarsaız?,alarm_query,True
+Zəngli saati yenisi ilə əvvalkini dəyişdirək,alarm_query,True
+Hamilə olduğuma baxılacaq olan zəngli saatları izah edin.,alarm_query,True
+"Səhərdə hara zəng gələcək, zəngli saatları yadda saxlayın.",alarm_query,True
+"Dünən gecə zəng gələndə zəngli saat çalmışdı, bunu necə düzəldyəm?",alarm_query,True
+Məndə zəngli saatların sayını bəlanırıq.,alarm_query,True
+Bu gün nə vaxt zəngli saat çalacaqdır?,alarm_query,True
+"Zəngli saatların mövqeyini yoxlayın, baxa bilärmisin?",alarm_query,True
+Səhərdə hara zəngli saat qurdum?,alarm_query,True
+Nə vaxt zəngli saat tapanacağım?,alarm_query,True
+Zəngli saatların zamanlarını yeniləmək qaynasızdır?,alarm_query,True
+"Dünən axşam səhəri zəngli saat qurdum, anası nə var?",alarm_query,True
+Zəngli saata nə vaxt basılmalıdır?,alarm_query,True
+"Zəngli saatların bütününü göstərin, sınaqdır.",alarm_query,True
+Ətrafdakılara zəngli saat qoşula bilsəm?,alarm_query,True
+"Səhvən çoxlu zəngli saat qurdum, silmək mümkün müdür?",alarm_query,True
+Səhər saatında zənglətmək üçün nəzarət etməliyəm.,alarm_query,True
+Zəngli saatları silib atmağı bacarırSAM?,alarm_query,True
+Zəngli saatların məni necə xəbərdarlıqlayacağını öyrünsəm?,alarm_query,True
+Zəngli saati ttywinin möqədilləri nə var?,alarm_query,True
+Sənin zəngli saatların haçı vaxtda aktiv olurdu?,alarm_query,True
+"Sənin zəngli saatlarının hara qurulduğunu bilmirəm, yoxsa hamısı sıradadır?",alarm_query,True
+Sənin zəngli saat tölvəsi necədir? Mən onu eşitmək istəyirəm.,alarm_query,True
+"Qoyun zəngli saatların rejimini yansız edirikdə, bütün zənglər azaldılırmi?",alarm_query,True
+Hansi zəngli saatları aktiv edilib?,alarm_query,True
+"Səhvən çoxlu zəngli saat qurdum, silib atmağı vacibdirsə.",alarm_query,True
+Səhbətə gələn zənglərdən məni xüsusi olaraq bildirmək lazımdır.,alarm_query,True
+Hamilə olduğuma zəng gələndə zəngli saat açıq olmalıdır.,alarm_query,True
+"Zəngli saatları söndürün, artıq ehtiyac yoxdur.",alarm_query,True
+Qulağıma çatdırılacaq sonuncu zəngli saat nə idi?,alarm_query,True
+"Hamilə olduğuma baxmayaraq, evdə zəngli saat var, bu barəsində məni xüsusi şəkildə bilgiləndirin.",alarm_query,True
+"Hamilə olduğuma baxmayaraq, zəngli saatları necə kontrol etmäliyəm?",alarm_query,True
+Hansi zəngli saata bu gün zəng gələndə bildirmək lazımdır?,alarm_query,True
+"Zəngli saatları söndürün, sakitlikdə qalmaq vacibdir.",alarm_query,True
+Hansi zəngli saata bu gün zang gələcək?,alarm_query,True
+"Necə ki, həm evdə həm də ofisdə zəngli saatlar qurdun? Hələki bütünləri aktivləşdirilibmi?",alarm_query,True
+Hambası zəngli saatlar aktivləşdirilib?,alarm_query,True
+"Hamiləmə zəngli saat qoşulmağı bacarmadığımı, necə etmeliyim?",alarm_query,True
+Səhbətindəki zəngli saatları göstərin.,alarm_query,True
+"Səhər saatlarında zəngli saatları yandırmağı unutmayıram, xatırlatma lazımdır.",alarm_query,True
+"Zəngli saatların lüğətini göstərin, necə idarə edə bilərəm?",alarm_query,True
+"Bütün zəngli saatları söndürün, lütfen.",alarm_query,True
+"Hamilə olduğuma baxmayaraq, zəngli saata reaksiya vermir. Necə ediləsək?",alarm_query,False
+Necə bir zəngli saat qurulduğuna dair məlumat istirab edirikmi?,alarm_query,True
+Zəngli saatların məni necə xəbərdarlıqlayacağını baxacağınız?,alarm_query,True
+Zəngli saati necada çıxartmaq olar?,alarm_query,True
+"Evi tapan kimi məni çağır, zəngli saatı aktiv edin.",alarm_query,True
+"Sənin zəngli saatları haqqında məlumat lazım, xahi olunur göstərək.",alarm_query,True
+Zəngli saatlarım haqqında məlumat istirabılırəm.,alarm_query,True
+"Necə bir zəngli saat var ki, sabah səhər çağırsin?",alarm_query,True
+Səhərdə hara zəngli saat qurdunuz?,alarm_query,True
+Qulaqdarın zəngli saatı necə ayarla bilər?,alarm_query,True
+"Qızımın tədbilə başqa zamanlara da zəng gələ bilər, zəngli saatları yenisi ilə əvazləşdirin.",alarm_query,True
+Zəngli saatların mövqeyini necə dəğişdirə bilərəm?,alarm_query,True
+Hamilə olduğum zəngli saati silinib-də?,alarm_query,True
+Hansi zəngli saat aktivdir bu an?,alarm_query,True
+Məndə hədəsində olan zəngli saatların siyahısını görmək hövzərim.,alarm_query,True
+Səhər saatlarında zəngləri eşitdiyim zaman zəngli saatları yeniləmək lazımdır.,alarm_query,True
+Bütün zəngli saatlarımın statusunu öyrün keçmişim.,alarm_query,True
+Hansi zəngli saatlar ştomatla çalışır?,alarm_query,True
+Zəngli saati necada burdayiq?,alarm_query,True
+Evi tapan zamanı zəngli saatları necə ayarlamağı tövsiyə edirsiniz?,alarm_query,True
+"Arxada olan zəngli saati yoxlayın, necədir?",alarm_query,True
+Dünən gecə zəngli saatla bağlı bir xüsusiyyət tapa bilirsinizmi?,alarm_query,True
+Zəngli saatları söndür müəllim,alarm_query,True
+Zəngli saati necada düzəltmək olar?,alarm_query,True
+Qulaqoyma zəngli saatlarını saat üçə ayırın.,alarm_query,True
+Zəngli saati necada düzgün müqayida qurmalıyam?,alarm_query,True
+Səhbət zamanı zəngli saatları yandırmağı unutmayıram.,alarm_query,True
+Zəngli saatların hər birini ayrı-ayrılıqda göstirin.,alarm_query,True
+Dünən gecə zəngli saat qurdunuzmu?,alarm_query,True
+"Hamiləm zəngli saata zəng göndərmək istirab edirem, necə etmeliyəm?",alarm_query,True
+Arxa qapıya zəng çalarkən zəngli saatlar işləyir və ya elektrik dayanmışdır?,alarm_query,True
+Zəngli saati necada düzəltmək lazımdır?,alarm_query,True
+Hambalarda zəngli saatların statusunu yoxlayın.,alarm_query,True
+"Zəngli saatları söndürün, xahi olunur.",alarm_query,True
+Dünən gecə mənim zəngli saatıma zəng gətirmisdir?,alarm_query,True
+"Necə ki, gecədə zəng gələndə məni xatırlasın? Zəngli saat quratmalıyam.",alarm_query,True
+"Zəngli saatlarımın aktiv statusunu yoxlayın, səniz.",alarm_query,True
+Hamilə olduğuma zəng gələndə zəngli saat qırxılmamız lazımdır.,alarm_query,True
+"Dünən gecə zəngli saatlara baxmışdımmı? Hamilə oldumsa, yenidən təkrar etsin.",alarm_query,True
+"Qurulan zəngli saatları yoxu silmək istəsəm, necə edirəm?",alarm_query,True
+"Səhərdə zəngli saatları açıb-baçalım lazımdır, yoxsa hara baxmalıyıram?",alarm_query,True
+"Zəngli saatları söndürəndən sonra yeniləri qurdum, cavab verin.",alarm_query,True
+"Səbirə zəngli saat qurdum, yoxsa nə olur?",alarm_query,True
+Hansi zəngli saatlar səhvən aktiv olunub?,alarm_query,True
+"Zəngli saati necada olmalıdır, sınaq üçün birbaşa zəng salmaq mümkün müdür?",alarm_query,True
+Necə bir zəngli saat yarada bilərəm? Mən artıq yoxusam da...,alarm_query,True
+Zəngli saatları sıfırlamaq mümkün müdür?,alarm_query,True
+Qurulan bütün zəngli saatların siyahısını görmək istəyirəm.,alarm_query,True

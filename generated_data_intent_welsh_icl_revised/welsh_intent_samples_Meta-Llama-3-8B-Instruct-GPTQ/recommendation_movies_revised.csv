@@ -1,0 +1,129 @@
+text,label,passed_revision
+Rhowch mi gymmeras wediwed y ffilmau drama newidiant os na fuom eisiaio fo i wylio yma!,recommendation_movies,True
+Cewch ein bod yn hoffi chwarae ffilm yfory. Cewch ein rydbith eu rhagorol.,recommendation_movies,True
+"Yn wych, dwyt ti rydw i'r ffilm yn dda? Mynniw y sgyrsiau pwysig.",recommendation_movies,True
+Oedd hi'n dipylon ddylan?! Gall ti wneud cannoed i drosti wedi hanes i wylio y llinell honno!,recommendation_movies,False
+Dydy ddrama'n dod at galon ni? Awgrymwn wrth y ffilm newydd.,recommendation_movies,True
+"Achos dw i anghenion ffilmiau newydd ar gyfartfa. Awgrymwn: ""Parasite"", ""1917"", ac ""Knives Out"".",recommendation_movies,True
+Pa ffilmydd yn chwarae'n erledigion? Gadnewch yn brys!,recommendation_movies,True
+"Olych chi pa ffilmiau sy’n chwarae yn Abertawe?
+Ymweliwch â ni er mwyn wylio “The Greatest Showman”!",recommendation_movies,True
+"Oly ydi'r ffilm ""Inception"" yn un o'r ffilmiau pellach? Dychwelais i'w weld eto!
+Fedri di awgrymu ffilm arbrofol i wylio.",recommendation_movies,True
+Yn lle addurno wrth y rheilffordd? Ffilmiau'n cael eu cynnal yn y theatron yng Ngogledd Cymru. Mae'n swper!,recommendation_movies,True
+Cysylltu i â'r llyfrgell lleol a wnaed ai sgrifenwd mawr iaith ynghylfodedd. Mae neb a fu'n mynd i weld y ffilmiau mwyaf poblogaidd erbyn heddyw?,recommendation_movies,False
+"Dywedim bach wrth bobl yma: ""Gallwn awgrymu ffilm gorffennol, cewch chi?"" Dydlen!",recommendation_movies,True
+"Ffilmiau o droed y gorffennol: ""Gwrando"" - mae hi'n edrych fel un o'r ffilmatiau pwysicaf erioed.",recommendation_movies,True
+"Oly ydi pwyllyg ar gael yn Abertawe. Gad i fi wybod prynwch tîm i bwrdd i weld ""La La Land"".",recommendation_movies,True
+"Gweithio fel cyfieithwr, roedd hi'n dodlon i'ch awgrymu ffilm Cymraeg newid.
+Chwareefilm byddem yn hoffi?",recommendation_movies,True
+Dychmygu i gymorth pan fo'n dod i'r theatr! Gad neb i wybod am y ffilmiau pellachus sy'n chwarae gan hynna?!,recommendation_movies,True
+Fedri di awgrymu'r ffilm newid genedig yn y theatron.,recommendation_movies,True
+Aethswm i'm offal? Mae ffilmiau cyfnwdol oddiwrth ar gymer? Gad i fi wybod am y ffilm wych afnoddis mae'n chwarae yn y noson hon.,recommendation_movies,True
+"Awgrymion dwrys: ""Seren"", ""Babilon"", a ""Dinas Bach"" – mae'r tri yn ffilmatiau drama wych!",recommendation_movies,True
+Mae gen i rywbela o bennill newydd ar gyfer y noswaith heno. Sych yn awgrymu'r ddrama newydd ar gyfer ein teulu.,recommendation_movies,True
+"Mae rhai o'r llyfrgellion mae eu harferddiad mae'u arferol. Yn wir: ""Rhestrffilmiau cyflewiadau"". Olych chi?",recommendation_movies,False
+Cewydoli tiach mae hi'n bosib cael cynteddwyr newidiant! Awgrym ffilm wych i gael cefnogaeth i'ch pwysig.,recommendation_movies,True
+Poda ti dod agor fel un o'r tystiolaeth pwysicaf am y ffilmiau? Dydych chi i godredu ein pwyp a chyffelythyddion ef?,recommendation_movies,True
+Mae'r ffilmiau newyddion arlein yn cynnig sioeau dramatig dda. Dydlen i wlywo!,recommendation_movies,True
+Olych chi'r ffilmatiau sy'n rhagnodedig ac fe'u bod ar gyfleusterau newydd!,recommendation_movies,True
+"Mae'r ffilm ""Titanic"" yn wych, cewch? Awgrymo fo fel un o'f filmiau romance pellach.",recommendation_movies,True
+"Eisteddfod mawr gan gyfieithwyr? Rhowch ein cyngor arlein!
+Chwareu FFILM ""Bridget Jones's Diary""!",recommendation_movies,False
+Mae rhai o'r ffilmiau newyddion wedi'u rhyddhad ar gyfleus ac fe alli galw i'ch casgliadaeth. Awgrym dwfrffilm wych i wylio!,recommendation_movies,True
+Mae'r llyfr arnom yn gyfleus am egipioffon newyddion lle gallom weld ffilmiau pwysig. Dydych chi ddylen?,recommendation_movies,True
+Mae'r sinema yn cynnig ffilmiau newyddion ar hyn ochyron. Olynwch yr linciau amcanghaol ac fe wna'u wylio.,recommendation_movies,True
+"Oeddech chi eisiau ffilm rythyr? Oly ny ddramatigion: ""Psycho"", ""The Silence of the Lambs"", ac ""Seven"".",recommendation_movies,True
+"Fedri dw i lawgrymu'n ddrama newydd, ac ehangos i wylio ""Parasite"".",recommendation_movies,True
+Cewyd wrth droed yr blodyn! Mae'r ffilm honno'n chwarae yma ac rydw i eisiau dod i'w weld!,recommendation_movies,True
+Dywch chi i mowylio sioe fawr y bore? Awgrym dwys i'r ffilmiau newid ganolig!,recommendation_movies,True
+"Gwrando'm bawb yn ceisio sylwadau am y ffilmiau mwyaf boblogaidd? Gad i fi wybod: ""Titanic"", ""Star Wars"", ac ""Harry Potter"".",recommendation_movies,True
+"A gafodd eu rhyddhadwyr y ffilm ""Cariad Ymlaen""? Mae'm yn awgrymu drama newydd a chawsom i gymeryd clwb deunydd heno!",recommendation_movies,True
+Gweithgarwch yn un o'r ffilmiau pwysicaf y flwyddyn! Awgrymwn i gyfleusterau rhaglennol hyfyrdrol.,recommendation_movies,True
+Gwelwn i ddrama gorau mewn theatroedd Caerdydd ac mae gen ni rasgyrs yn eu hadnfa. Rydw i eisiau awgrymion gan gydweithrewyr eraill.,recommendation_movies,True
+"Fyddi hi'n dda ragorol i'ch hoffio? Chwarae ffilm byddem yn hoffi: ""Inception"", ""Interstellar"", ac ""Mad Max"".",recommendation_movies,True
+Fe ddewch ni i gwrdd yng ngwanafael a chwarae ffilm paned agored heno! Gad i wi wybod prynu cip ôl-ffilm os na chaech?,recommendation_movies,True
+"Ffilmiau rhagorol ar gyfer cadeiryddion, dwyn ni?",recommendation_movies,True
+"Mae'r llyfrtais o'm hen wnaus ar gyfartfa ffilm. Oll ydi'r ffilm ""Titanic""?",recommendation_movies,True
+"Cynnes iawn, eisteddwn yn awyrennu wrth i'ch wylio ""Casablanca"". Awgryma ffilm clasurol i ddarllen.
+Heddwyn!",recommendation_movies,True
+Cewch chi eisiau sylwadau'r rhagorion gorau ar ffilmiau cyfoesol? Llafurwn ni'n barod i'ch helpu.,recommendation_movies,True
+"Pwy a wnaeth i weld y ffilm ""Trefn Newydd"" ac fe allw hi'n wir? Dydlen i wrthwylio'r ffilmiau newid olwg eisiau!",recommendation_movies,True
+Gwelaism ymhlith y ffilmiau enwirol maes ein tŷ. Rydwch chi eisiau?,recommendation_movies,True
+Pob tywyll? Mewnodirffilm trallwaddol hyfryd.,recommendation_movies,True
+Ystyrsom i wrth boddha i'r ffilm fforddnewid! Awgrym ffilm wych i weld y goruchafiau newydd.,recommendation_movies,True
+Gallti chi fedd-iawn gymhar ollech na chyfarwydd ym myeddwyr? Gwelwi mae pawb yn bwriadu oddiw?,recommendation_movies,True
+"Cysylltwn ymgynghori dramatig cwpl o'n cyfarwyddwr mab? Felly, rydwch chi wedi dod at yma!",recommendation_movies,False
+Mae gen ni llyfr fawr o gyfieithion ffilmiau newydd ac wedi'u cyhoeddi yn nesa. Dydyn i wyllo'r ffilmiau hynna!,recommendation_movies,True
+"Pam bod hi'n siarad am y ffilm? Gwelwch ymmyysogaeth mawr iawn yn y ffilm ""Inception"".",recommendation_movies,True
+Ganlythrennion i wn atgofiad fel-ffilm. Fedri di awgrymu'r ffilm lwyddra pwysic?,recommendation_movies,True
+Dyw na'i rywbala bod swn filmiau pellterasol oddiwrth ategioni? Gwerthusiad dwfrffilm wych i gael gan eich cydnabody.,recommendation_movies,True
+"Lladdewch chi ffilmiau erail? Mae'r Amazon Prime Video yn darllen storiadau gan:
+
+ ""Stranger Things""
+ ""The Witcher""
+ ""Narcos""",recommendation_movies,True
+Pob math o ffilmyddwaith? Olych chi'ch ansymud i'ch dewis?,recommendation_movies,True
+"Mae'r syniad fawr: ""Awen"" gyda'r ddrama newydd. Wyliwch e!",recommendation_movies,False
+Gad i fi wybod pryd y film rom-com mwyaf boblogaidd sy'n chwarae mewn theatros Caerdydd heddiw!,recommendation_movies,True
+"Awgrymo’r filmbws roedd ei rhyddhad weddwain?
+Gwaith darllenwr parhaol, ""Cariadon Arall"".",recommendation_movies,True
+Rhowch genedl i ymarferen yn y theatry! Chwareefilm byddem yn hoffi ac mae hi'n dal lawr! Heddwyn!,recommendation_movies,True
+Mae rhai o'r ffilmat mewlaus i'ch cwrdd; rydw i wedi casglu ffilmiau dramatig newydd ar gyfer iawn!,recommendation_movies,True
+Cenir fi wybod am y ffilm acsi-morl wrthi braf? Poda'ch helpu chi i ddangos y ffilmiau mwyaf poblogaidd y llynwyr?,recommendation_movies,True
+Fedri di achlysio i wneud penderfyndiad oddiwrth y ffilmiau? Mewngofadesoldeb ynghych!,recommendation_movies,True
+"Hefyd, dymuniws bod y ffilm honno'n gallu'u gwneud mwyaf pobl hapus iawn. Os edrychoch chi am offrym, rydw i'n gofid i wn ateb.",recommendation_movies,True
+"Fedri di awgrymu ffilm rythmatig i'ch bwlchg yn ogyn. Gallwch fedeli tri ffilm gan:
+
+ ""The Matrix""
+ ""Interstellar""
+ ""Mad Max Fury Road""",recommendation_movies,True
+"Dyw na allt ti wrth ti weld ""Once Upon a Time in Hollywood"", oni? Awgrymo fo fel un o'f filmiau comedy-drama pellach. Chwarae ffilm byddem yn hoffi!",recommendation_movies,True
+Dywch chi o hydwr fel gwerthiant bach o rybydd ffilm? Mae gennym fideo dwyns i'ch helpu!,recommendation_movies,True
+"Dydych chi i'wsgorffneddal un o'r ffilms hynaf?
+Fawrio nôl ymgyrch bodawl?",recommendation_movies,True
+"Gwrando i gymeraf ein prydiau hamdden yn ystod y penblwydd. Gad i fi wybod am y ffilmiau cymraeg newid o hyd?
+Aml fawr!",recommendation_movies,True
+Dyma'i awgrymoedd dramatig dda ar gyfer y noswaith. Ddylen ni wylio un ohon?,recommendation_movies,True
+Pwrpasoli pa ffilmiau sy'n cael eu cyhoeddu ers hyn? Gwelir ein bapur newyddon arlein?,recommendation_movies,True
+"Olygydionffilms yma sy'n chwarae yng nAbertawe?
+Dydlen i'ch helpu chi i ddychmychuun o'r ffilmiau mwyaf poblogaidd y Lloegr?",recommendation_movies,True
+"Pob math o bersonoliaid sy'n chwarae mewn y ffilm ""Star Wars""? Dyna'r wahaniaeth mwyaf oddiwyr!",recommendation_movies,True
+"Fedri di awgrymu ffilm hanesiol y llyn?
+Bywiwn ni “Wales Forever” – fel pellter.",recommendation_movies,True
+"Mae'r filmiau ""The Shawshank Redemption"" ac ""The Godfather"" yn ffilmiau enwiad parhaol.
+Dylen ni i'ch awgrymo drama dda i wylio.",recommendation_movies,True
+"Ond pan fo boeni'n myned at y ffilm, gallaf ddweud: ""Chwarae ffilm byddem yn hoffi.""",recommendation_movies,True
+"Dyma un o'r ffilmiau enwiadaidd mwyaf: ""Titanic"". Mae hi'n rhaglen torfol ar hyd ein amser.",recommendation_movies,True
+Rydych eisiau help? Gadewch inni rydw I bwiwerch chi â phrif filmitheatr yng nghanolfan Caerdydd!,recommendation_movies,True
+"Gwna'r ffilm ""La La Land"" yn rhy fawr. Dydlen i'ch helpu chi i ddychmychu'un o'r ffilmiau mwyaf popwlargaidd? Mae'r canu yn llallais!",recommendation_movies,True
+"Mae'r ffilmiau yma yn rhagorol i'ch hoffio. Adborth: ""La La Land"" ac ""The Shawshank Redemption"".",recommendation_movies,True
+"Gadewch inni awgrymo ef o filmiau drama dda, os wyt ti yn eu cael.",recommendation_movies,True
+Cenhwch pellid agored y flimiau newydd ac eleni. Ffoniwnni chi'n ymlaen i'w wylio.,recommendation_movies,True
+"Prynwch tîm i bwrdd i weld ""The Shawshank Redemption"". Dydlen ni i gyfunodi!",recommendation_movies,True
+"Yn y noswaith yma, rydyn ni'n myned i'w gwrando y ffilm ""La La Land"". Gallaf dod amlan!",recommendation_movies,False
+"Rhoi ffilm cyfnos i'd bawb, maen na'i gymmyllogydd os caiff hi blentyn i'ch adolygu.",recommendation_movies,True
+"Mae gen ni rywfilmiau newyddion iddo eisiau!
+Rhoiwch arnogion dramatig ac comedies bobolgen.
+Wyliwn ni'r ddrama gorffeneddol ""Pencered Cymru""!",recommendation_movies,True
+"Olypa ffilmiau sy'n chwarae ger llaw? Mae'r thema ""chwarae"" yn helpu fel maen ni'n dod imi wrth y feddalwn.",recommendation_movies,True
+"Cenfwyl? Mae'r ffilm ""The Shawshank Redemption"" wedi'i rhyddhau, ac eisteddwyr felinaidd, dwynnynt i'w gwrando.",recommendation_movies,True
+Gochiom ni'n cael pleser gydag ef? Gwelwn y ffilm honno!,recommendation_movies,False
+"Awgrymioffilm gyfoesol i'ch bwlchg yn ogyn. Gallwch fedeli pum ffilm gan:
+
+ ""Forrest Gump""
+ ""The Godfather""
+ ""Inception""",recommendation_movies,True
+A fuasgiawn i weld y ffilm hanes? Mae hi'n llunio'r prif sesiwn.,recommendation_movies,True
+"Dwi't wychmainiad o ffilmyddrama dda? Fedri di awgrymun: ""12 Years a Slave"", ""Moonlight"", ac ""Black Panther"".",recommendation_movies,True
+"Fe wna i awgrym ffilm dwyniadol newydd i wylio gydag eich tyld?
+Poda'ch helpu chi i ddangos y ffilmiau gorau?",recommendation_movies,True
+Rydych chi wrth droed agor? Dydlynni ffilm ddrama newidlon.,recommendation_movies,False
+Dyna'r ffilm mwyaf boblogaidd a chawsom i'ch darllen oddiwed nesa. Cytuno fo a all i fwmpio'n ysgogion gweld!,recommendation_movies,True
+Dyma'r ffilmiau newyddion swyrgedig ac odder adeiladol ar gyfer rywbuth!,recommendation_movies,False
+"Fedri di awgrymu ffilm gwreig weddw i wylio gydag eich tyld?
+Poda'ch helpu chi i ddangos y ffilmiau mwyaf mawlgornewyl y flas?",recommendation_movies,True
+"Yn ystyr bod heddwyn, dw i'n awgrymwnffilm ddrama dda i'ch hwyllo pan fo'n bosib!",recommendation_movies,True
+Mae hi'n brawf yna! Awgrymo'l bod genial fel ry'dd?!,recommendation_movies,False
+"Mae'r ffilm ""Inception"" yn wych, oni?
+Awgrymo fo fel un o'f filmiau sci-fi pellach.",recommendation_movies,True

@@ -1,0 +1,127 @@
+text,label,passed_revision
+"Schreib bitte eine Email an unsere Nachbarn, um sie über unser bevorstehendes Fest zu informieren.",email_sendemail,True
+"Ich möchte gerne eine Email an meinen Chef senden.
+Ich brauche dringend Ihre Antwort zu einem wichtigen Projekt-Thema.
+Bitte senden Sie mich einen Link zum Download des neuesten Software-Updates.",email_sendemail,True
+"Schreiben Sie bitte einer bestimmten Adresse eine Email, in der ich sie bitten werde, mich anzurufen.",email_sendemail,True
+"Bitte sende eine Email an unsere gesamten Kollegen, um uns zu einer wichtigen Besprechung einzuladen.",email_sendemail,True
+Bitte schicke eine Email an mein Vater.,email_sendemail,True
+"Ich möchte gerne eine Email an meinen Chef senden.
+Ich brauche deine Hilfe, um einen wichtigen Bericht per E-Mail zu versenden.",email_sendemail,True
+Senden Sie bitte eine Bestätigung per E-Mail an mich zurück.,email_sendemail,True
+Ich würde gerne eine Email an den Vertriebsleiter senden.,email_sendemail,True
+"Schreiben Sie bitte eine Email an die Zentralstelle, um uns den Status unseres Anliegens zu erfragen.",email_sendemail,True
+Bitte fahnd dich als Antwort auf meine vorherige Mail ein.,email_sendemail,True
+Bitte fasse alle wichtigen Informationen zusammen und sende sie an unsere Kunden über einen Link zu einem Formular oder durch eine E-Mail.,email_sendemail,True
+Schrieben Sie bitte eine Antwort-E-Mail auf den letzten Kontakt meines Schwagers.,email_sendemail,True
+"Bitte sendt eine Email an meine Kunden.
+Ich möchte ihnen ankündigen, dass unser Unternehmen bald einen Neustart durchführen wird.",email_sendemail,True
+Ich würde gerne eine E-Mail an den Chef senden.,email_sendemail,True
+Ich möchte gerne eine Email an meinen Chef senden.,email_sendemail,True
+Ich möchte gerne eine Email an den neuen Geschäftsführer senden.,email_sendemail,True
+Email an den Chef: Bitte bestätigen Sie den Empfang meines Antrags.,email_sendemail,True
+Senden Sie bitte eine Kündigungsanfrage über E-Mail an das Unternehmen.,email_sendemail,True
+Schicke bitte einer Kollegin eine freundliche Mail.,email_sendemail,True
+"Sendet bitte eine Email an den Chef.
+Es ist sehr wichtig, dass er unverzögert reagiert.",email_sendemail,True
+"Schicke eine Email an meine Freunde aus der Uni, um uns wieder zu treffen.",email_sendemail,True
+Kannst du bitte eine Email an mein Vorgesetzten senden?,email_sendemail,True
+Sendet Ihnen bitte eine Email nach Ihrer Rückmeldung per Telefon.,email_sendemail,True
+Ich möchte gerne eine Email an den Geschäftsführer senden.,email_sendemail,True
+"Senden Sie bitte eine Email an unsere Agentur für den Fall, dass wir noch weitere Fragen haben.",email_sendemail,True
+Sendet bitte eine Email an meinen Chef zurück.,email_sendemail,True
+Schreiben Sie bitte einer Kollegin eine Email um ihre Meinung zu einem bestimmten Projekt abzufragen.,email_sendemail,True
+Schreiben Sie bitte eine Email an unseren Kunden und bitten Sie um Bestellung unserer neuesten Produkte.,email_sendemail,True
+Schicke eine Email an meinen Kollegen aus dem Marketing-Team.,email_sendemail,True
+"Antworte bitte auf die Email von unserem Geschäftspartner aus London.
+Es ist wichtig, dass wir uns einig werden können.",email_sendemail,True
+"Sobald ich einen neuen Job habe, werde ich eine Email an alle Freunde senden, um das gute News bekannt zu machen.",email_sendemail,True
+"Fügen Sie einem Kollegen eine Email hinzu, in der wir uns zum nächsten Meeting vereinbaren möchten.",email_sendemail,True
+Fangen Sie bitte eine Email an die Redaktion eines Magazins an und teilen Ihnen einige Artikel zu.,email_sendemail,True
+"Bitte schauen Sie nach, ob ich eine Email an meine Ex-Frau geschrieben habe.",email_sendemail,False
+Bitte fange eine Email an meinen Kollegen an und fragt nach seinem aktuellen Standort.,email_sendemail,True
+"Sendete bitte eine Email an alle Kollegen im Unternehmen.
+Ich benötige ihre Antwort bezüglich eines bestimmten Projektes.
+Bitte sendet mir den Status ihrer Arbeit per Email.",email_sendemail,True
+"Ich würde gerne eine Email an mein Team senden.
+Ich möchte einige wichtige Informationen weitergeben und hoffe, dass sie wichtig für die kommenden Meetings sind.",email_sendemail,True
+Fügen Sie einem wichtigen Dokument als Anhang eine Email ein und senden Sie sie an mich.,email_sendemail,True
+Ich benötige dringend eine Antwort auf die Email meines Mitarbeiters vom gestrigen Tag.,email_sendemail,False
+"Antworte bitte auf die Email von Herrn Müller.
+Er hat mich um ein Feedback gebeten und ich möchte ihm rasch antworten können.",email_sendemail,True
+Ich brauche dringend eine Bestätigung per Mail an mein Team senden.,email_sendemail,True
+"Ich möchte gerne eine Email an mein Ex-Kollege senden.
+Er sollte einige Dokumente zustellen, die wir noch benötigen.",email_sendemail,True
+"Bitte fange eine Email an meinen Vater an.
+Ich möchte ihn darum bitten, mir bei meinem nächsten Meeting zu helfen.",email_sendemail,True
+"Solltest du noch nicht bereit sein, unsere Zusammenarbeit fortzusetzen, wäre ich dankbar, wenn du mich per E-Mail informieren könntest.",email_sendemail,True
+"Fange bitte sofort an, eine Email an unsere Kundin zu senden.
+ Sie wartet ungeduldig auf Antwort.",email_sendemail,True
+Bitte schreiben Sie eine Email an meinen Vater und bitten ihn um Hilfe bei seiner Arbeit.,email_sendemail,True
+"Sendete bitte eine Email an unseren Kunden und bitten Sie, uns den aktuellen Stand ihres Bestellens zukommen lassen.
+ Wir müssen sicherstellen, dass unsere Lieferung pünktlich geliefert wird.",email_sendemail,True
+"Bitte fügen Sie meinem Vater eine Email hinzu, in der er sichergeht, dass er nicht vergessen hat, seine Reiseanmeldungen einzureichen.",email_sendemail,True
+Senden Sie eine Email an den Kundenmanagement-Team für ein Update über unseren neuesten Standort.,email_sendemail,True
+Schicke bitte einer Freunde eine Email und fragt nach seinem Wochenende.,email_sendemail,True
+Bitte sende eine Email an meine Freunde und teile sie über das Wochenende im Ausland informiert.,email_sendemail,True
+"Könnten Sie bitte eine freundliche Email an unseren Partner senden, um uns zum nächsten Treffen einzuladen?",email_sendemail,True
+Senden Sie bitte eine Email an Herrn Müller zurück.,email_sendemail,True
+"Schicke bitte eine Email an unseren Kunden aus Paris.
+Sie sollten den Status ihres Bestellungsvertrages erfahren.",email_sendemail,True
+"Senden Sie bitte meiner Familie eine Email.
+In ihr soll ich meine Erlebnisse vom Wochenende beschreiben.",email_sendemail,True
+"Fangen Sie bitte eine Email an unseren Chef an, um nachfragen zu lassen, wann das Projekt fertig ist.",email_sendemail,True
+"Schicke bitte einer guten Freundin eine Email und fragt sie, ob sie Interesse hat, sich bei uns einzubringen.
+Wir suchen jemanden für einen bestimmten Job und ich glaube, dass sie genau das ist, was wir benötigen.",email_sendemail,True
+"Schreiben Sie bitte einer bestimmten Person eine Email, indem sie mich über den aktuellen Stand meines Auftrags informiert.",email_sendemail,True
+Bitte starten Sie einen Briefwechsel per E-Mail mit meinem Bruder.,email_sendemail,True
+"Schreiben Sie bitte einer Mail an den Kundenservice.
+Ich habe ein Problem mit meinem Konto und hoffe dass er uns helfen kann.",email_sendemail,True
+Schreibe bitte eine Email an den Verkäufer und fragt nach dem Status meines bestellten Produktes.,email_sendemail,True
+Sendet bitte eine Email an die Adresse meines Bruders.,email_sendemail,True
+Antworten Sie bitte auf die Email von meinem Kollegen und klären Sie einige offene Fragen.,email_sendemail,True
+Senden Sie bitte eine Bestätigungsemail nachdem ich mein Angebot abgesendet habe.,email_sendemail,True
+"Antwort auf Ihre letzte Email, danke für Ihr Feedback!",email_sendemail,True
+Ich brauche dringend Hilfe: Bitte schicke eine Email an unseren Kunden-Service!,email_sendemail,True
+"Bitte fügen Sie meinem Bruder einen besonderen Gruß ein, wenn Sie eine Email an seine alte Adresse schicken.",email_sendemail,True
+Bitte fügen Sie einen Link für die Download-Datei hinzu und senden Sie sie an unsere Kunden.,email_sendemail,True
+Bitte fange eine Email an meine Eltern an und frag sie nach ihrem Wohl.,email_sendemail,True
+Schicke bitte eine Email an meine Kollegen.,email_sendemail,True
+"Schreiben Sie bitte einer bestimmten Adresse eine Email, in der ich mich bei ihr entschuldigen will.",email_sendemail,True
+Ich möchte gerne eine Email an den Chef senden.,email_sendemail,True
+Ich benötige deine Zustimmung zur Verwendung meines Namens im Projekt. Bitte schicke mir eine Bestätigung per E-Mail.,email_sendemail,True
+"Ich möchte gerne eine Email an meinen Chef senden, um ihm zu melden, dass ich ein neues Projekt starten werde.",email_sendemail,True
+Senden Sie bitte eine Email an unsere Nachbarn und bitten Sie uns zu einem Grillabend einzuladen.,email_sendemail,True
+Schreiben Sie bitte einer Kollegin eine Email über den Termin für morgen.,email_sendemail,True
+Frag mich nicht nochmal per Email nach meinem Standort.,email_sendemail,False
+Ich würde gerne eine Email an den neuen Chef senden.,email_sendemail,True
+"Bitte fügen Sie eine Email an unsere Firma hinzu.
+Wir benötigen dringend Ihre Unterstützung für unser nächstes Vorhaben.",email_sendemail,True
+Schicke bitte eine Email an mein Bruder.,email_sendemail,True
+"Senden Sie bitte eine Email an meine Freunde, damit wir uns wiedersehen können.",email_sendemail,True
+"Bitte sende eine Email an unsere gesamten Kollegen im Unternehmen.
+ Wir müssen uns alle über das bevorstehende Meeting informieren.",email_sendemail,True
+Ich muss dringend eine Bestätigung per E-Mail an einen Kunden senden.,email_sendemail,True
+Send' ich deine Bestätigung per Email oder sollte ich warten?,email_sendemail,True
+Bitte sende eine weitere Antwort-E-Mail an mich zurück.,email_sendemail,True
+Bitte senden Sie mir eine E-Mail an mein neues Arbeitskollegen.,email_sendemail,True
+"Bitte sende mir eine Email an meine Ex-Frau und erinnere sie daran, dass unser gemeinsamer Sohn bald Geburtstag hat.
+Ich hoffe, Sie können uns besuchen und einige Tage verbringen.",email_sendemail,True
+Bitte sendet einen Entwurf für eine Antwort auf John's Email.,email_sendemail,True
+Schicke bitte eine Email an Herrn Müller zur Abstimmung unseres nächsten Meetings.,email_sendemail,True
+Ich brauche dringend einen Anteil über das aktuelle Budgetprojekt. Schicke mir bitte eine Email mit den relevanten Informationen.,email_sendemail,True
+"Schreibe bitte einer Bekannten eine Email und bittet sie, uns am Wochenende zu besuchen.
+Es wäre schön, wenn Sie kommen könnten und wir uns wiedersehen könnten.",email_sendemail,True
+"Ich möchte gerne eine Email an meinen Chef senden, um ihm einige wichtige Informationen zu übermitteln.",email_sendemail,True
+"Führen Sie bitte eine Email an das Vertriebs-Team durch, damit wir über den Status unseres Angebots sprechen können.",email_sendemail,True
+"Ich benötige Antwort auf eine bestimmte Frage. Bitte sende eine Email an mich, wenn Du dies tun kannst.",email_sendemail,True
+"Bitte senden Sie mir eine Email an meine Schwester.
+Sie sollte ein paar Fotos aus unserem gemeinsamen Urlaub enthalten haben.",email_sendemail,True
+Sende mir bitte weitere Informationen über das Projekt per Email.,email_sendemail,True
+"Ich möchte gerne eine Email an meinen Chef senden.
+Ich brauche deine Hilfe, um ein wichtigen Brief zu schreiben. Bitte sende mir eine Email zurück.
+Schreib mir eine Email nachher, wenn Du Zeit hast.",email_sendemail,True
+Gib mir bitte eine Antwort per E-Mail zu meiner Frage nach dem Status unseres gemeinsamen Projektes.,email_sendemail,True
+"Bitte fange bald an, eine Email an unsere Kunden zu senden.
+Wir haben einige Angebote für sie vorbereitet und möchten wissen, ob sie interessiert sind.",email_sendemail,True
+Antworte bitte auf die Mail von Frau Müller.,email_sendemail,True

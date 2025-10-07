@@ -1,0 +1,101 @@
+text,label,passed_revision
+"""Dünən axşam saat 18:00"" ni Azərbaycan tarixində qeydə alınmalıdır. Saat və gün verin.",datetime_convert,True
+"Qərb tarixində saatın hansı formata çevrilməsi lazım olsa, Azərbaycan standart formatında yazın.",datetime_convert,True
+"Bilmədim ki indi Bakıda saat necədirsə, onu Amerika tarixində göstərin.",datetime_convert,True
+Eylüldə saat 10 olan vaxtın Azərbaycan tarixində vahid saat hesab olunur mu?,datetime_convert,True
+Saatı 19:00 PST -də olanı EST-yə keçirmək üçün necə edərik?,datetime_convert,True
+Saat 15:30 dan günün saatına (GMT+0) çevrilib verilsin.,datetime_convert,True
+"Nəvallahim, Kaliforniya vaxtında saat 18:00 olsa, Berlinlərdə saat neçə olar?",datetime_convert,True
+Eğer Paris’te sabahın 06:00 ise Tokyo’da saat kaç olur?,datetime_convert,True
+30 olan saatı yenidən yerli vaxta əlavə edib danışırıqlay.,datetime_convert,True
+"Məndə yarın sabah kiçik keçiddır, saatı Moskvaya uyğun şəkildə göstərmək üçün necə edəbilərəm?",datetime_convert,True
+43 UTC zamanını Azərbaycan tarixində göstəriçin.,datetime_convert,True
+00 Berlin vaktindan Istanbul vaktiyle necə deyisdirilir?,datetime_convert,True
+London vaxtına uyğun olaraq bu saatı necə yazmalıyıq?,datetime_convert,True
+Eyni anda Bakı və Nyu Yorkun saatlarını müqayisə edin.,datetime_convert,True
+45 saatı 24 formatına çevirin.,datetime_convert,True
+"Eğer Moskova vaktiyle 09:00 ise, New York'ta saat kaçtır?",datetime_convert,True
+Türkiyədə gecə saat yarım olsaydı Avropada necə olardı?,datetime_convert,True
+Bu saatları (17:45) PST-dən GMT-yə transformasiya edin.,datetime_convert,True
+London zamanından Moskvaya keçirmək üçün saat necadır?,datetime_convert,True
+"""Saat 8:00"" ifadəsini millis (millisecond) birədə yazın.",datetime_convert,True
+noyabr 15 saat 12:30-dan başlayaraq Moskvada kaç saat var?,datetime_convert,True
+Məndən İstanbul zamanını Bakının gecikməsini göz önündə tutaraq göstirmasını xahiş edirəm.,datetime_convert,True
+"Bu saatı yerli vaxta çevirməklə məni razı edin, hörmətdən xeyir!",datetime_convert,True
+Türkiyədə sabahki saat 8ni Bakının gecə saatlarında necə oxuyacam?,datetime_convert,True
+"Eyni anda Moskvadan Bakıya keçid edilib, saat necə dəyişdi?",datetime_convert,True
+"Londondan olan bir dostuma mesaj göndərənimdə, London zamanını azərbaycan standart vaxtına çevirsən?",datetime_convert,True
+Azərbaycanda standart vaqt quraları ilə Qazaxistan arasında vaxt ferqi nedir?,datetime_convert,True
+Bu zaman Moskvadan keçən saatı UTC formata çevirin.,datetime_convert,True
+Bakının vaxtını gecikmədən izah edin.,datetime_convert,True
+55 saatı Berlin zamanına necə çevrilir?,datetime_convert,True
+London zamanından azərbaycan vakitlərinə necə çevrilir?,datetime_convert,True
+Ertəsi günü sabah ki varlığa uyğun olan saatı göstərin.,datetime_convert,True
+Ertədən saat 9:00-dan sonra Azərbaycanda saat nə olacaqdır?,datetime_convert,True
+Əgər Nyu Yorkda gecə isidirsa Bakıda saat necə olur?,datetime_convert,True
+Bu saatı Berlin vaxtına dönün,datetime_convert,True
+"İndi İstanbul'daki saat 19:15dirsə, Tokyo'da saat kaçtır olur?",datetime_convert,True
+Növbəti ilin aprel ayının 15-də Paris saati nə qədər olacaqdır?,datetime_convert,True
+"Türkiyədə hələ sabah saat 7 başlamsa, Azərbaycanda saat kaçtır?",datetime_convert,True
+45 Azərbaycan vaxtının millisaniyini dəqiqədə çevirin.,datetime_convert,True
+45 Azərbaycanda saat kaçtır?,datetime_convert,True
+"""14:30"" saatını ""Azərbaycan Vaxtı""na çevirib yazın.",datetime_convert,True
+"Londondakı saat 22:00 olsa, Bakidə saat necə olur?",datetime_convert,True
+Şotlandiyanın saatının Azərbaycanda necə ölçüldüyünü öyränmaq istəyim var.,datetime_convert,True
+43 gecbildiyi yer Parisdə necə olur?,datetime_convert,True
+Azərbaycanda gecəlincə Londondakı saat necadır?,datetime_convert,True
+London zamanından Azərbaycanda olan saatı göstərin.,datetime_convert,True
+"London zaman dilindəsində saat 22:00dirsə, Bakidə saat kaçtır?",datetime_convert,True
+Türkiyədə sabah səhər saat 8:00 olansa Bakıda saat neçə olur?,datetime_convert,True
+London zamanından Azərbaycanda olan saatın müskilatini göstərin,datetime_convert,True
+Londondakı zamanı Azərbaycan tarixində necadək göstərə bilərsiniz?,datetime_convert,True
+"Saat 10:00 EEST'den cetnam IST'ya çevrilirse, sonucu gösterin.",datetime_convert,True
+Mənim hazırkı saatımı (GMT+5) PST-yə çevirin.,datetime_convert,True
+Azərbaycanda sabah ki günü saatla necə ölçülür?,datetime_convert,False
+Nəvə saatı (GMT+3) ilə şimal yarımkəsrlik vaxtı arasında fərqi tapın.,datetime_convert,True
+"Nəbati, bu saatı yenidən Paris zaman zonasına keçirin.",datetime_convert,True
+noyabr 26 tarixində saat 10:00-dan etibarən Paris və Bakının saat fərqi necədən başlayır?,datetime_convert,True
+"Saatı ""Amerika Vaxtı"" formatina cevirin.",datetime_convert,True
+Eylüldə saat 9:00 sabah olduqda İspaniyada saat nə olacaq?,datetime_convert,True
+Bu saatları (07:15) yeninin GMT'ye dönüştürün lütfen.,datetime_convert,True
+Nə qədər gecikmə ilə Moskvadakı bir saat Bakıya çatır?,datetime_convert,True
+45 Azərbaycan tarixində saat kaçtır?,datetime_convert,True
+Ertədən 8 saat sonra Berlyndə saat kaçtır olacaqm?,datetime_convert,True
+Eltra Saatından (EST) UTC-yə çevirmək lazım olur.,datetime_convert,True
+New York saatının gecəsi olan 01:00-ni Azərbaycanda göstəriçin.,datetime_convert,True
+55 saatından az gün artıraq nəlidir?,datetime_convert,True
+Tüm günü Azərbaycan tarixində göstərəndə saatları hesab etməli və günləri göstərməlidir.,datetime_convert,True
+Eylüldə 10 noyabraya çevriləndə bu saat necasına dönüşüb?,datetime_convert,True
+Bu saatı Güneydoğu Azərbaycanda göstərəndən sonra neçə keçmişdir?,datetime_convert,True
+"Londondakı saat 22:00 olsa, Moskvalarda saat kaçtır?",datetime_convert,True
+"Londondan Moskvaya keçid edilib ki, indi necə var?",datetime_convert,True
+Ertəsi günü sabah Moskvanın saatını göstər.,datetime_convert,True
+Bu saatı (14:30) Moskvaya uyğun şəkildə yazın.,datetime_convert,True
+Qafqaz Universitetindən saatıbilisi universitetinin vasitəsiz vaxtına çevirin.,datetime_convert,True
+Azərbaycanda bu an sakit saat necadır?,datetime_convert,True
+10-27 tarixində saat necası olacaq?,datetime_convert,True
+Saatı Güney Amerikadan standartmasına (EST) uyğun şəkildə yazın.,datetime_convert,True
+"""Saat yarım"" ifadəsini standart saat formatına çevirin.",datetime_convert,True
+Londondan Moskvaya saat necadandır? Fərqi cavab verin.,datetime_convert,True
+Londondakı saatları AZT-yə uyğun şəkildə göstərmək lazım olur.,datetime_convert,True
+"""Saat 9:00 Berlin vaxtında London vaxtına çevirsən?"" sualını cavablandır.",datetime_convert,True
+"Mən Yeni York tarixində 7 aprel 2025 saat 10:00-də qeydlərim var, bunu Bakının yerli saatına çevirmək mümkün müdür?",datetime_convert,True
+Türkiyədə saat 08:00 CTS olduğunda Berlinlərdə necə olur?,datetime_convert,True
+Eğer Moskova'da sabah 9:00 ise Bakıda saat kaç olacak?,datetime_convert,True
+London zamanından keçmiş bir saatı Azərbaycanın yerli vaxtına öyrəndirmək olar?,datetime_convert,True
+"Eltərəndadakı saat 07:15dirsə, Nyu Yorkdakı saat necə olacaq?",datetime_convert,True
+Bu saatı Moskva vaxtına göstərəsiniz?,datetime_convert,True
+London zamanından gecəsi 21:00 saatını Azərbaycanın yerli vaxtına uyğun şəkildə göstərin.,datetime_convert,True
+"""Dünən saat 17:45-də başlayacaq film üçün London vaxtıyla yeni başlama vaktini göstərin.""",datetime_convert,True
+"Moskvadan İspaniyaya keçid edilib, saatları necə dəyişir?",datetime_convert,True
+"Nəvə ki Moskvada saat 8:00dirsə, Nyu Yorkda saat neçə olur?",datetime_convert,True
+Bu vaxtı (18:55) İstanbul zamanından Azərbaycanca yazaraq ifadə edin.,datetime_convert,True
+Eğer Paris'te sabah 9:00 olursa Tokyo'da saat kaç olurdu?,datetime_convert,True
+Londondakı saat Azərbaycanın saatla necə uyğunlaşır?,datetime_convert,True
+Cənubi Koreya saatının 17:45-də olduğunu Azərbaycanda saatla hesablayın.,datetime_convert,True
+Saat 10:30 Parisdə necə oxunur?,datetime_convert,True
+Eyni anda İstanbulla və Berlini necə izləmək olar? Saatlarını özümə uyğunlaşdıracam.,datetime_convert,True
+Bu tarixi ABŞ vaxtlarına uyğunləşdirilib müəyyən edin.,datetime_convert,True
+"London zaman zonasinda gecenin saatı 23:15dirsə, Bakida saat nece olurdu?",datetime_convert,True
+Məndən keçirmək üçün saatın lokal müvafiq zamanla necə transformasiya olunması lazım?,datetime_convert,True
+Azərbaycan vaxtının (AZT) Güneydoğu Avropa Vaqt C Hattına (GST+05:00) uyğunlaşdırılması necəsən?,datetime_convert,True

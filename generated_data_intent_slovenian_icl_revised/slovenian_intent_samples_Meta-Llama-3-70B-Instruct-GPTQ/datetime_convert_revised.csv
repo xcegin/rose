@@ -1,0 +1,101 @@
+text,label,passed_revision
+Spremeni časovni pas iz pacifičnega na centralni.,datetime_convert,True
+Pretvori trenutni čas iz pacifičnega v centralni časovni pas.,datetime_convert,True
+Prosim povej mi koliko bo ure tukaj v Sydneyju ob osmih zjutraj?,datetime_convert,True
+V Kataru je sedem zvečer koliko je ura pri nas?,datetime_convert,True
+Če je tu treh popoldne koliko je ura v Tokiu?,datetime_convert,True
+"Kako dolgo bi bilo tam poldnev, če je tu polnoči?",datetime_convert,True
+Pretvori čas iz zahodnega standardnega časa v moskovski čas.,datetime_convert,True
+V katere ure se prevede lokalni čas v času v Rиму?,datetime_convert,True
+"Če je devet zjutraj v Sloveniji, koliko je ura v Tokiu?",datetime_convert,True
+Pretvori čas iz greenwichenga na severnoameriški.,datetime_convert,True
+V kakšem času smo zdaj če je v Parizu tri ure dopoldan?,datetime_convert,True
+Spremeniti časovni pas iz romunskega v berlinski.,datetime_convert,True
+Če je tukaj sedem zvečer koliko je ura v Pekingu?,datetime_convert,True
+Spremeni časovni pas iz pacifičnega na berlinski.,datetime_convert,True
+Pretvori čas 14:30 iz GMT+1 v GMT-5.,datetime_convert,True
+Spremeni časovni pas iz pacifiškega na evropski.,datetime_convert,True
+"V Ljubljani je sedem uro popoldan, kako je to v New Yorku?",datetime_convert,True
+"Če je sedem uri zvečer v New Yorku, koliko je ura v Zagrebu?",datetime_convert,True
+V katerem času smo zdaj prosim spremenite ga na newyorški čas.,datetime_convert,True
+Kolikšen je časovna razlika med Slovenijo in Avstralijo?,datetime_convert,True
+V katerem času smo zdaj? Prosim spremenite na newyorški čas.,datetime_convert,True
+Pretvori lokalni čas v čas v Buenos Airesu.,datetime_convert,True
+Sedaj je devet triindvajset zvečer v Sloveniji kako je urejen čas v Tokiu?,datetime_convert,True
+Pretvori času iz Rima v Pariz!,datetime_convert,True
+"Če je v Sloveniji tri ure dopoldan, koliko je ura v New Yorku?",datetime_convert,True
+"V kakšnem času bomo jutra, ko bo v Los Angelesu polnoč?",datetime_convert,True
+"Če je v Londonu ena uro dopoldan, koliko je ure pri nas?",datetime_convert,True
+Pretvori čas iz zahodnog evropskega časa v moskovski čas.,datetime_convert,True
+V kolikšnih je zdaj čas v New Yorku če je tu pol ene?,datetime_convert,True
+"V kakšnem času smo, če je v New Yorku treh popoldan?",datetime_convert,True
+"V Kranju je tri ure popoldne, kakšen je čas v Chicagu?",datetime_convert,True
+Pretvori čas iz zahodnega standardnega časa v osrednje evropski čas.,datetime_convert,True
+"Če je tu ena uro dopoldne, koliko je ura v Tokiu?",datetime_convert,True
+Kako dolgo trajajo dnevi v Antarktiki glede na naš čas?,datetime_convert,True
+"V kolikšnem času smo, če je tu sedem zvečer?",datetime_convert,True
+V kolikih je zdaj v Beogradu če je tu sedem ujutri?,datetime_convert,True
+Spremeni časovni pas iz berlinskega na madridski.,datetime_convert,True
+V kakšnem času smo zdaj če je v New Yorku ena uro dopoldan?,datetime_convert,True
+Če je sedem uri zvečer tukaj koliko je ure v Los Angelesu?,datetime_convert,True
+Spremeni časovni pas iz pariškega na berlinski.,datetime_convert,True
+"Kolikšen je čas v Los Angelesu, če je tu tri ure popoldan?",datetime_convert,True
+Če je v Ljubljani tri ure dopoldan kako pozna je v Sydneyju?,datetime_convert,True
+"V katerem času smo zdaj, če je v New Yorku pol ene?",datetime_convert,True
+Če je v Ljubljani ena uro dopoldne koliko je ure v New Yorku?,datetime_convert,True
+Ali lahko spremenimo čas iz Čikağa v lokalni čas v Meksiku?,datetime_convert,True
+"Če je sedem dopoldan v Sloveniji, koliko je ure v Madridu?",datetime_convert,True
+Če je sedem ujutri tukaj koliko je ura v Parizu?,datetime_convert,True
+Spremeni časovni pas iz severnonemškega na južnoafriški.,datetime_convert,True
+"Če je zdaj tri ure popoldan, koliko je ure v New Yorku?",datetime_convert,True
+Spremeni časovni pas iz Tokija na Londonski.,datetime_convert,True
+"V kakšnem času smo zdaj, ko je v Parizu ena uro popoldan?",datetime_convert,True
+"Čas v Pekingu je dva uri naprej od nas, ali je tako?",datetime_convert,True
+Pretvori dve uri po poldnevu iz Zahodnega standardnega časa v Srednjeevropeški čas.,datetime_convert,True
+Spremeni časovni pas iz pacifičnega na atlantski.,datetime_convert,True
+V kolikšnih minutah se spreminja čas od newyorška do los angeleskega časa?,datetime_convert,True
+Prosim povejte mi koliko bo ura tu ob enih zvečer v Tokiu.,datetime_convert,True
+Časovna razlika med Meksikom in Buenos Airesom je?,datetime_convert,True
+"V kolikšnem času bomo, če je tri ure popoldan v Londinu?",datetime_convert,True
+V katerem časovnem pasu je ZDA ko je tu treh popoldne?,datetime_convert,True
+Pretvori devet uri dopoldan iz greenwichenga v madridski čas.,datetime_convert,True
+Pretvori čas 14:30 iz osrednjega evropskega časa v zahodni afriški čas.,datetime_convert,True
+Pretvoriti trenutni čas iz zahodnega pacifičnega časa v srednjeevropejski čas.,datetime_convert,True
+"V Sloveniji je sedem uro, kolikšen je čas v New Yorku?",datetime_convert,True
+Pretvori čas iz ameriškega pacifičnega časa v evropski centralni čas.,datetime_convert,True
+"Prosim povejte mi, koliko bo ure v Rio de Janeirju ob enih zvečer tukaj.",datetime_convert,True
+"V katerem času smo, če je ena uro popoldan v Pekingu?",datetime_convert,True
+Pretvori lokalni čas v časovni pas GMT+1.,datetime_convert,True
+Kako preučimo časovna pásma v Evropi in Ameriki?,datetime_convert,True
+"V kolikih je zdaj v Sydneyju, če je tu pol tri po domači uri?",datetime_convert,True
+Kako dolgo časa je razlike med Tokiom in Ljubljano?,datetime_convert,True
+"V kolikšnem času smo, če je sedem zapopolodne v New Yorku?",datetime_convert,True
+Spremeni čas iz pacifičnega na evropski.,datetime_convert,True
+Če je tu treh popoldne koliko je ure v Beogradu?,datetime_convert,True
+Spremeni časovni pas iz Rima v Tokio.,datetime_convert,True
+Kako dolgočasna je razlika med našim časom in časom v Rio de Janeiru?,datetime_convert,True
+Koliko je ure v Riu de Janeiru če je tule pol ena zjutraj?,datetime_convert,True
+V kolikih je uri v Tokiu če je tukaj tri ujutra?,datetime_convert,True
+Spremeni časovni pas iz angleškega na japonski.,datetime_convert,True
+Pretvori čas iz pacifičnega časa v osrednjeevropski čas.,datetime_convert,True
+"V kakšnem času je tam, ko je tukaj devet zjutraj?",datetime_convert,True
+Če je tu ena popoldne koliko je ura v Tokiu?,datetime_convert,True
+"Če je tukaj tri ure dopoldne, koliko je ure v Pekingu?",datetime_convert,True
+V kolikšnih je uri zdaj v New Yorku če sem v Sloveniji ima deset zvečer?,datetime_convert,True
+Kako velja lokalen čas v Bejrutu če je tu ena uro popoldan?,datetime_convert,True
+V katerem času je sedem uro popoldan v New Yorku?,datetime_convert,True
+Spremeni časovni pas iz Pariza v Tokio.,datetime_convert,True
+"Če je v Ljubljani ena uro, kolikšen je čas v Sidnejju?",datetime_convert,True
+Pretvori čas iz centrale Evrope v časovni pas Havaja.,datetime_convert,True
+"V kolikšnem času smo zdaj, če je v New Yorku 10 uri zjutraj?",datetime_convert,True
+"Če je tukaj tri ure popoldan, koliko je ura v Parizu?",datetime_convert,True
+Pretvori čas iz zahodnega afriškega časa v osrednjeevropski čas.,datetime_convert,True
+Pretvori aktualni čas iz zahodnoevropskega v osrednjeevropski čas.,datetime_convert,True
+Spremeni časovni pas iz osloškega na madridski.,datetime_convert,True
+Spremeni časovni pas iz ameriškega pacifičnega časa na evropski centralni čas.,datetime_convert,True
+Pretvori trenutni čas iz greenwiška v brazilski čas.,datetime_convert,True
+Spremeni trenutni čas iz britanskega poletnega časa v osrednjeevropski čas.,datetime_convert,True
+Spremeni časovni pas iz Rima na Tokio.,datetime_convert,True
+Spremeni čas iz greenwicha v časovni pas Severne Amerike.,datetime_convert,True
+Kako dolgo bi bilo tam sedem ur popoldan če smo tukaj ob enih zjutraj?,datetime_convert,True
+"Kako dolgo je zdaj dopoldne v Riu de Janeiroju, če je tukaj tri ure popoldan?",datetime_convert,True

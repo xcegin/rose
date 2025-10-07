@@ -1,0 +1,101 @@
+text,label,passed_revision
+Xahiş edirəm mənə Bakıda havanın temperaturunu deyin. Gün ərzində maksimum və minimum dərəcələr nələrdır?,weather_query,True
+Salam! Bakıda bu həftənin proqnozu nədir? İstidən qorunmaq üçün hazırlıqlı olmağım lazımdır.,weather_query,True
+"Salam! Bakıda bu axşam yağış gözlənilirmi? Dünən çox isti idi, indi soyuqdurmu?",weather_query,True
+"Xahiş edirəm mənə bir bildirin ki, Sumqayıtda indiki havaya uyğun hər hansı xəbərdarlıq var ya yoxdurmu? Tutağların açılışı planlaşdırılır.",weather_query,True
+Hava proqnozu nə göstərir? Yağış ehtimali varmı? Xüsusilə də axşam saatlarında maraqlıdır mənə.,weather_query,True
+Salam! Bakıda bu axşam yağış gözlənilirmi? Konsertə getməyi planlaşdırıram da...,weather_query,True
+Sabah hava soyuq olacaq deməkdi? Paltarımı buna görə seçməliyəm.,weather_query,True
+Hava haqqında məlumat verin zəhmət olsa. İndiki temperatur neçədən ibarətdir və axşam soyuq olar mı?,weather_query,True
+"Bilməyərkən soruşuram, sabah işə getsəm üzümün üstünü örtməlidirəm? Güşənin havası necədi bilirsiz?",weather_query,True
+"Salam! Bakıda sabah yağış gözlənilirmi? İş görüşü planlamışıq, ona görə soruşuram.",weather_query,True
+"Hava proqnozu nə deyir? Gələn həftə üçün planlar qurmaq istəyirəm, ona görə də əvvəlcədən bilmək yaxşı olar.",weather_query,True
+Salam! Bakıda bu həftənin sonu yağış gözlənilirmi? Planlarımız havadan asılıdır.,weather_query,True
+Hafta sonu üçün hava proqnozu necə gözlənilir? Şəhərkənarı getməyi düşünürük.,weather_query,True
+Bəs Naxçıvanda hava durumu hansıdır? Orda da eyni kimi mi yoxsa fərqlidir?,weather_query,True
+Salam! Bakıda bu həftənin sonu yağış gözlənilirmi? Planlarımı ona görə qurmaq istəyirəm.,weather_query,True
+Hava proqnozu nə deyir? İndi harada yaşayırıamsa orda temperatur neçə dərəcədəndir? Biraz soyuq gəlirsizsə qat-qat geyinmək lazımdır.,weather_query,True
+"Bu axşam yağış gözlənilirmi? Parkda gəzmək istəyirəm, amma əgər yağış varsa təxirə salacam.",weather_query,True
+"Bu gün küləkli hava olacagını deyirlər, doğru varmı? Balkondakı əşyaları içəri çəkməliyəm yoxsa problem olmaz?",weather_query,True
+"Əziz dostum, sabahki piknik üçün hava uyğun olar mı? Yağış yağma ehtimalı varmı? Mən hazırlığa başlamalıyam.",weather_query,True
+Sabahın havası barədə məlumat verərdiniz? İş görüşü planlaşdırmaq istəyirəm.,weather_query,True
+"İnanılmaz bir hava var! Amma yaradılışı gözlənilmirmi? Əgər belədirsə, mən özümü hazırlamalıyam.",weather_query,True
+Gələn üç gündə temperatur hansı səviyyədə olacağını bilmək maraqlıdır. Təsfi işlərini planlaşdırmaq lazımdır.,weather_query,True
+Bu yay Naxçıvanda hava necə olur adətən? İstidən çoxalmağa dəyməzmi? Gedişimi buna görə təxir edə bilim.,weather_query,True
+"İnanılmaz bir həftə sonu üçün hava proqnozu necə görünür? Gənclik malluna gedəkmi, yaxşı hava olar mı siz düşünürsüz?",weather_query,True
+"Xahiş edirəm, Naxçıvan şəhəri üçün hava proqnozu nədir? Ərim oraya iş səfərinə gedib, narahat oluram.",weather_query,True
+İnanılmaz bir gündür! Gün ərzində yağış gözlənilirmi? Piknik planlaşdırmışıq.,weather_query,True
+Bu axşam temperatur neçə dərəcə enə bilər? Geyim seçimimi ona görə etmək istəyirəm.,weather_query,True
+"Şuşada havanın temperaturu neçə dərəcədir? Oraya getməyi düşünürük, hazırlığımıza qoyulmalıyıq.",weather_query,True
+Gələn axşam üçün açıq hava tədbiri planlıyırıq. Hava şeraitinin proqnozu nə göstərir?,weather_query,True
+Hava soyuqdurmu? Pencərələri bağlamağa dəyməzmi düşünürəm. Xahiş edirəm məlumat verin.,weather_query,True
+"Salam! Bakıda bu həftənin havası barədə məlumat verərdiniz? İstidə mi, soyuqda mı gedəcək?",weather_query,True
+"Əziz dostum, Şəkidə indi hava hansı dərəcədədir? Orada toyumuz olacaq, hazırlığa baxmalıyıq.",weather_query,True
+"Əziz dostum, payızın gəlişi ilə bağlı havaya baxdım və çox qarışıqdı. Sizdə hər hansı doğru məlumat var ki, sabah neçə dərəcə soyuq olacağını deyəsən?",weather_query,True
+Sabahın havası barədə məlumat verərdiniz? İşə getmək üçün nə hazırlamalıyım?,weather_query,True
+"Əgər mümkün olsa, Qubada havaların hansı saatda daha pis olacağını bildirsiz mi? Oraya getməyim planlaşdırılır.",weather_query,True
+Bakıda bu axşam temperatur nə dərəcə olacaq? Geyim seçimi çətinləşir belə havalarda.,weather_query,True
+"Bakıda bu həftənin sonu havanın soyuq olacağı deyirlər, doğrudurmu? Güneşli bir şənbə günü ümid edirdim.",weather_query,True
+"Bu axşam çiskinli ola bilermi? Açık havada konsert planlaşdırmışıq, amma yağış ehtimalını öyrəndiyim halda daha rahat olacağam.",weather_query,True
+Salam! Sabahın havası barədə məlumatınız var? İşə gedərkən nə geyinməliyəm?,weather_query,True
+"Əsasən dağlarda hava durumu necədir? Şəmkirin havasını maraqlandırıram, çünki gediş hazırlığı aparırıq.",weather_query,True
+Sizinlə paylaşa bildiyiniz yerli hava xəbəri var mı? Şəhərdə külək güclü ola bilər mi?,weather_query,True
+İnanılmazdır ki bu yaxınlarda hava çox dəyişdi. Sabahkı temperaturu öyrədəndə biraz sakitləşərəm. Xahiş edirəm məlumat verseniz.,weather_query,True
+Bakıda bu gün temperatur neçə dərəcədədir? Gənclik Mall-a getmək fikrim var.,weather_query,True
+"Hava haqqında məlumat verin zəhmət olsa. Gənclik mall-da piknik etmək istərdik, almalıyam mı bir şeylər?",weather_query,True
+Sabah hava soyuq olacaq demirlər? Paltarımı ona görə seçim mənə deyin.,weather_query,True
+"İndi yağış gedir ki? Pəncərəni açmağı düşündüm, amma əgər yağırsa lazım deyil.",weather_query,True
+"Xahiş edirəm məlumat verin, Gədərbaycanda indiki hava temperaturu neçə dərəcədir? Güclü külük gözlənilirmi?",weather_query,True
+Bakıda bu axşam yağış gözlənilirmi? Balkonda oturmaq istəyirdim.,weather_query,True
+"Salam! Bakıda sabah yağış gözlənilirmi? İş görüşüm var, planımı buna görə düzəltməyim lazımdır.",weather_query,True
+Hava haqqında məlumat verin zəhmət olsa. İndiki temperaturu və küləyin sürətini bilmək istəyirəm.,weather_query,True
+Hava haqqında məlumat ala bilərəmmi? Xüsusilə Qubada sabah yağış gözlənilirmi?,weather_query,True
+Hava proqnozu necədir? Həftə sonu piknik üçün uyğun olacaqmı?,weather_query,True
+"Xahiş edirəm məlumat verin, sabah Sumqayıtda havanın proqnozu necədir? İşim üçün vacibdi.",weather_query,True
+Salam! Bakıda bu həftənin proqnozu nə göstərirsiz? İş görüşü üçün planlar qururam.,weather_query,True
+Şu an haradasınızsınız və orda havanın temperaturu neçə dərəcədirmı? Mən də özümün hazırlığımı edim.,weather_query,True
+Şəhərdə temperatur neçə dərəcədir indi? Geyim seçimində mənə kömək edin zəhmət olsa.,weather_query,True
+"Bəs Naxçıvanda durum necədir? Günəşli, ya buludlu? Bir azərbaycanlı kimi doğulmaqla fəxr edirik, hər şəraitdə yaşaya bilirik amma yenə də maraqlıdır :)",weather_query,True
+Salam! Bakıda bu həftənin sonu havanın proqnozu nə göstərir? İstidən qorunmaq üçün bir şey geyiməmmi?,weather_query,True
+"Əziz dostum, Gəncədə hava necədir? Biz səhər gedirik oraya, hazırlığımıza qoyulmalıyıq.",weather_query,True
+Hava soyuqdurmu? Pencərələri bağlamağa dəymərdimmi? Xahiş edirəm məlumat verin.,weather_query,True
+Sabahın havası barədə məlumat verərdiniz? Günü planlamaq üçün bilmək istəyirəm.,weather_query,True
+Hava haqqında məlumat verərdiniz zəhmət olsa? Şuşada temperatur nə dərəcədədir indi?,weather_query,True
+Bu həftə sonu üçün hava proqnozu nə deyir? Piknik planlayırıq.,weather_query,True
+Əcəb Sumqayıtda indiki hava vəziyyəti necədir? Şəhərdəki qohumlarımla danışıram ve onlara bir şey demək istəyirəm.,weather_query,True
+İndi harada yaşayıram orada yağış düşürmü? Düşürsə şiddəti necədir?,weather_query,True
+"Həftə sonu havanın soyuq olacağı deyillər, doğru budurmu? Piknik planları edirik də...",weather_query,True
+"Axşam üçün planlar qururam, lakin əvvəl hava barədə öyrəndim ki, geyimimi uyğun seçə bilim. İndiki temperatur nə dərəcədir?",weather_query,True
+"Ay qızlar, sabah gediş-gəl işim var. Hava soyuq olub olmayacağını desəniz yaxşı olar. Özümü aparım ona görə.",weather_query,True
+"İnanılmaz bir gün! Hava o qədər yaxşıdır ki, piknik etməyə gedə bilərik. Günorta saatlarında temperatur hansıdır?",weather_query,True
+Quba şəhərində indiki hava durumu barəsində məlumat verərdiniz zəhmət olsa? Şura getmək fikrim var.,weather_query,True
+"İnternetdəki proqnozlara baxdım, amma dəqiqlərinə əmin deyiləm. Siz bilirsiz ki bu həftə hər hansı bir şiddetli hava hadisəsi gözlənilir?",weather_query,True
+"İnternetdəki proqnozlara baxdım, amma dəqiqlikdən şübhələndim. Sizcə sabah küçədə geyim üçün nə təklif edərdiniz? Güclü külək olacaqmı?",weather_query,True
+Salam! Bakıda bu həftənin sonu yağış gözlənilirmi? Planlarımı ona görə ayarlamağam lazım gəlir.,weather_query,True
+Axşam üçün hansı paltarı seçməyim məsləhət görürsən? Hava çox isti ya sərin olacaq? Mütləq bilməliyəm!,weather_query,True
+Günorta saatlarında hava dəyişə bilermi? Açık havada oturmaq ümidi ilə səbirsizləşirəm.,weather_query,True
+"Hava çox soyuqdur, elə deyilmi? Temperatur nə dərəcədədir və buz varmı yollarda?",weather_query,True
+Gələn həftənin proqnozu necə görünür? İstirahət etmək üçün yaxşı bir vaxtdır mı?,weather_query,True
+Salam! Bakıda bu axşam yağış gözlənilirmi? Çadır qurmağı planlayırıq da...,weather_query,True
+"Əgər mümkün olsa, sabahkı hava ilə bağlı daha detallı məlumat verərdiniz mi? Yüksək və aşağı temperaturlar, külək sürəti maraqlıdır mənə.",weather_query,True
+"Əgər yarınki səyahətimiz üçün hava şeraiti pisdirsə, təxirə salmağı düşünməliyik. Sabahkı hava haqqında hansı informasiyanız var?",weather_query,True
+"Bu axşam küçəyə çıxmaq istəyirik. Hava soyuq olacaqmı, ya yüngül pencək yetərli olar?",weather_query,True
+"Axşam üçün planlar qururam. Havanın sakit olması vacibdir. Xahiş edirəm, axşamkı hava haqqında bilgi versin.",weather_query,True
+İnanılmaz bir gün! Amma buludlanır... Hava pisləşəcəkmi yoxsa belə davam edəcək?,weather_query,True
+Hava proqnozu nə deyir? Günü işləməyə uyğun olaraq geyim seçmək istəyirəm. Yağış ehtimali varmı?,weather_query,True
+"Əgər mümkün forsunuz varsa, sabahki havanın detallarını mənə bildirin. Şiddetli külək ola bilərmi? Qapıları bağlamağı planlaşdıram.",weather_query,True
+Axşamdan sonra hava dəyişikliyi olacaqmı? İdmana getmək üçün yaxşı vaxtdır yoxsa evdə qalmalıyam?,weather_query,True
+Bakıda bu həftə yağış gözlənilirmi? Planlarımızı havaya uyğunlaşdırmağımız lazım ola bilər.,weather_query,True
+Hava haqqında məlumat verin zəhmət olsa. Gənclik mallunda temperatur nə dərəcədədir indi?,weather_query,True
+Hava proqnozu ilə bağlı bir sualım var. Gələn həftə yağış gözlənilirmi? Şəhərdə planlarımız var və buna görə bilmək istəyirik.,weather_query,True
+İndi harada yaşayıram orada temperatur neçə dərəcədir? Qapalıda mı yaxşı açıqda mı oturmaq olar?,weather_query,True
+"Güman edirəm ki, piknik etmək o qədərdə yaxşı fikir olmayacaq... Hava buludlu görünür. Ümumiyyətlə, şəhərdə hava necədi?",weather_query,True
+"Xahiş edirəm, qısamüdümlü hava proqnozunu bildirin. Güclü külək və ya tufan ehtimali varmı?",weather_query,True
+"İnanılmaz dərəcədə isti həvaya baxmayaraq, bu axşam soyuq olaramı? Qapalı geyim gələkmi konsertə?",weather_query,True
+Hava soyuqdurmu? Pencərələrə buz vurub-vurmayıb? Bir az istiləşmə ehtimali varmı?,weather_query,True
+Bilmək istəyirəm ki bu axşam soyuq olub olmayacağı. Paltomu çıxartmalıyam ya yox?,weather_query,True
+Axşam üçün havanın soyuq olması ehtimalı varmı? Yaxşı ki geyim seçimimi düzgün edim.,weather_query,True
+Şəhər kənarına getməyi düşünürəm. Hava orada payız havasına oxşayır? Temperatur hansıdır?,weather_query,True
+Salam! Bakıda sabahın havası barədə məlumat verərdiniz? İstilik dərəcəsi nə qədərdir?,weather_query,True
+İndiki havaya baxanda yağış gözlənilirmi? Bağçada işlər görmək istəyirdim.,weather_query,True
+Salam! Bakıda bu həftənin proqnozu necədir? İstidə və ya soyuq havaya hazırlaşmalıyıqm?,weather_query,True

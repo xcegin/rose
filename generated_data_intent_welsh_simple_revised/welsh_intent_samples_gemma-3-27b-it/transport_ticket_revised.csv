@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Mae gen i brofiadau da wrth defnyddio eich gwasanaeth er mwyn cael tocyn bus Llaneli - Penfro. Fodd bynnag, rydw i'n cefais problem; allwch chi geisiwch rhoi help i mi drwy gymryd tocyn newydd fel mai dim ond poblogaidd iawn y dihangyder hir honno?",transport_ticket,True
+"Pryderais diolch. Angennaf gofrestru ticêt bus i Aberystwyth wythnos nesa’, un person yn ei gweld. Beth yw’r prisiau disgwyliedig?",transport_ticket,True
+Dw i'n galw ynghylch codi tocyn bas er mwyn mynd o Fangor i Birmingham wythnos nesaf. Sut alla i sicrhau bod lle ar fys neu gefnwrth y bus nesaf? Rhaid fod rhywbeth ar gyfer plant hefyd.,transport_ticket,True
+"Bore da, dw i'n galw i geisio cadarnhau archeb tocyn bus rhwng Caernarfon a Birmingham. Ydw i wedi creu archeb gydag enw 'Eleri Jones', a hoffais wneuthur sylwad na cha fi yna bob tro.",transport_ticket,True
+Pryd mae’r trên diwethaf i Aberystwyth ar ddiwrnod Sadwrn yr wyf eisiau teithio? A oes tocynnau parhau hefo pris gorffennol?,transport_ticket,True
+"Mae dw i angen help gyda phleseri. Dwi'n ceisio prynu tocyn awyren o Cardiff i Fôn, dydd Iawns neu fore Dyfri. Pa opsiynau sydd gan chwaith ac enghraifft cost?",transport_ticket,True
+Pryd gallaf ni gobeithio archau tocyn tren o Aberystwyth i Lanelli? Mae angen arnom dewis sy'n cyfleu rhywfaint o hyblygrwydd - nid oes gennych chi un union gyfnod amser rhaid i ni gadarnhau?,transport_ticket,True
+Faint y bydd pecyn tebyg i ganu neu symud trwyddynt? Yr wyf yn meddwl am brynwr sydd ag awnt am ei fedrau canu/symud mewn sefydliad lleol. Sut yr ydych yn darparu cyfleuster hwnnw?,transport_ticket,False
+"Helo, hoffwn archebu dau docyn i'r theatr ym Mhenbedig am nos Sadwrn nesaf, os yw hynny’n bosib. Pa seddi sydd ar gael?",transport_ticket,False
+Rwyf yn flino bus neu thren o Bangor i Birmingham – pa ffyrdd sy’n fwyaf effeithiog ac economaidd? Beth am brynu tocyn comin mewn parcio hefyd? Rydwan nhw'n destun pwynt ofynnol.,transport_ticket,True
+"Ydych chi'n gwerthu tocynnau bus o Bangor i Lerpwl? Dw i eisiau un ffyrdd, boreol rhwng nawfed a degfed yr wythnos gyfan honno. Rhaid bod efo bagaji hefyd.",transport_ticket,True
+Faint bydd cost tocyn ferri o Fishguard i Rosslare? Rydw i angen mynd gydag car felly rhaid bod lle ar gyfer hynny. Beth am ddiwedd mis Awst?,transport_ticket,True
+"Rydym ni'n ceisio prynu tocyn hedfan o Cardiff i Barcelona, allwch chi geirio pris drwy mai mae ein diweddariad hwyr? Rydym angen ein bagage hefyd.",transport_ticket,True
+"Mae gennyf angen tocyn tren o Lanelli i Lerpwl, un ffordd, dyma diwedd wythnos. Beth sydd ar gael ac enw’r trên?",transport_ticket,True
+"Helo, dw i eisiau archebu dau docyn i Eisteddfod yr Iaith yn Y Fenni. Dyma fy nhalfan: [Rhif Cerdyn]. Beth yw pris y tocynnau ac pa amser maen nhw ar gael?",transport_ticket,True
+"Sut alla i archebu tocyn hedfan o Cardiff i Barcelona, unwaith eto? Rhaid bod yn uniongyrchol ac mae'n bwysic nad fydd troedion.  Rydw i eisiau mynd rhwydog Ebrill.",transport_ticket,True
+"Helo, hoffais archebu dau docyn i'r sinema yn Llanelli ar nos Fawrth. Y ffilm 'Barbie', os gallwch.  Pa seddau sydd ar gael?",transport_ticket,False
+Rydw i’n ceisio prynu tocyn hedfan o Cardiff i Barcelona. Y dyddiad gorau i ni yw rhwng yr 8eg a'r 15ed o Hydref. Pa brisiau mae ar offer?,transport_ticket,True
+Sut alla i gofrestru fy nhicynnau trenau rhwydwaith Transport for Wales drwy-lein? Rwy’n ceisio dod o Lerpwl i Lanelli.,transport_ticket,True
+"Helo, dw i’n ceisio archebu dau docyn tren o Aberystwyth i Lanelli am nos Sadwrn nesaf, os yw hynny'n bosibl. Beth yw amserlenion sydd ar gael?",transport_ticket,True
+Ydym mae unrhyw lefyndell ar gyfer tren o Fangor i Lundain fore Sul yma? Rhaid bod e'n uniongyrchol – does dim am newid trên.,transport_ticket,True
+"Bendigedigaeth. Rydw i'n ceisio cadw sedd ar y fferi i Ynys Môn, ddihangfa degfed Mawrth. Mae pump ohonom yn dod. Pa opsiynau sydd ar gael?",transport_ticket,True
+Rydw i'n ymchwyddio am fod yn teimlo'n rhyddus i bachu llong aer o Gaergybi i Dublin. Sut alla i brynu ticet trwy-och? A oes gostyngiad arall mewn gwirioneddol?,transport_ticket,True
+Rydw i eisiau parchuto table (bwrpas) i chwech person mewn bwyty Cymreig drwy eich wefan. Ydych chi'n cynnig lle ar gyfer hyny ym mis Hydref? Rhowch wybod nhw amdanynt.,transport_ticket,False
+"Mae angen imi geisio cadarnhau fy mhwcyn awyrlen rhyngrwydol sydd wedi bod wedi archwilio. Yr enw argymhellwyd yw 'Rhys Williams', a'r cyfeirnod booking yw XYT4892. A allwch chi helpu fi, chwi?",transport_ticket,True
+"Mae ein cwmni yn disgwyl cynnal digwyddiad mawr ym Mhenbedig. Gostyngodd sylfaen wrthi bob tro, er mwyn fod pob un yn hapus iawn. Gallwch chi addasu prisiau grwp ar gyfer 50+ o ficynyddon? Os nad oes dim defnydd, sut alla i drefnu hedfan charter preifat?",transport_ticket,False
+Ymgaisoch. Hoffwn farn gan eich hun ar gael rhywfaint o docynnau cerbyd i Lerpwl bob dydd Sadwrn trwy mis Mehefin. Os bosib gyda lle parcio ger yr orsaf.,transport_ticket,True
+"Dw i’n gobeithio bod moddwch yn iawn. Hoffwn gadarnhau archeb tocyn feri (ferry) rhwng Harlech ac Iwerddon, ar gyfer car a phobedi. Ystyrir yr enwau: Rhys Williams & Anwen Jones.",transport_ticket,True
+"Ydym mae unrhyw lefydd ar gyfer ferry o Dŷbi i Iwerddon yr Hafan, rhwyds chwi? Rydym ni’n deulu o bedwar. Anfon prisiau hefyd, plîs.",transport_ticket,True
+"Helo, hoffwn archebu dau docyn i'r sinema yn Llanelli ar nos Sadwrn yma, os gallwch. Mae 'Barbie’ yn edrych poblogaidd iawn! Beth sydd ar gael?",transport_ticket,False
+"Pryderaf eich bod yn gallu archebu sedd ar yr injan nesaf i Aberystwyth iddo fi, plîs? Mae gen i angen mynd dros ben bob dydd Gwener.",transport_ticket,True
+Hoffais adrodd bod fi wedi darllen ymgeisyddolaethau ar wefan eich cwmni ond yr wyf heb gael llun cliriach o gost ticeri awto neu bas o Gaernarfon i Fôn. Ydych yn cynnwys dicster llethol?,transport_ticket,True
+Mae fy mhlân yn ceisio cadarnhau ein teithiad awyr o Cardiff i Barcelona dyma fore. Mae rhif cadarnhad ni yn XJ45RT. A allwch chi gwirio os mae popeth yn iawn?,transport_ticket,True
+"Rydym eisiau cadarnhau ein bod ni’n dod i’r concert yng Nghaernewydd drwy archebu tair tocyn VIP, neu sut caiff addebwyr eu trin wrth dderbyn tichet? Beth yw pris cyfan y nwyddau?",transport_ticket,True
+Mae gen i ddiddor mewn heliant awyr i Barcelona drwy chwithan. Beth yw'r opsiynau rhatach ac enghraifft o brisiau? Os gallwch gyflwyno geirfa adeg penodol hefyd.,transport_ticket,True
+"Mae gennyf angen tocyn teithio tŷ-tân (return) o Lanelli i Lerpwl, os gallwch chi helpu. Rydw i’n hyderus gyda nifer o ddewisiadau dyddiad neu amser.  Rhowch imi bris gorau posib, plis.",transport_ticket,True
+"Hoffais gofyn sut alla i newid dyddiad fy nghocyn tren o Lerpwl i Fân, er mwyn teithio bore Sul yn hytrach na noson Gwener. Ydw i'n medru talu diffygol cost?",transport_ticket,True
+"Mae gen i ddiddor mewn teithio i’r Eidal – ble allaf weld prisiau tocynnau hedfan o Cardiff i Rhufain erbyn diwedd Mawrth? Anfonwch nhw ataf, os yw hynny’n bosibl.",transport_ticket,True
+Rydym eisiau cadarnhau ein bod ni wedi archebu dau docyn basnes i Lundain bob dydd am saith diwrnod sy’n dechrau ar y 5ed o Awst. A gaf fod yn sicr eu bod wedi cael eu gosod?,transport_ticket,True
+"Ymestynnodd fy nhrip, onest! A allwch chi newid ein brofiad gwylio ceirwion wedi ei archeb erioed yn ystod wythnos yr haf canlynol? Mae pob math o amgueddfa yn rhyfeddol.",transport_ticket,False
+Rwy'n galonog i weld pa opsiynau byrra diogel sydd ar gyfer cludo bagiau trwyddy yr ail waith tra dw i’n teithio o Fôn i Gaergaint. Allwch chi helpu?,transport_ticket,True
+"Pryd mae trenau nesaf i Aberystwyth? Angen i mi ficcen un ffordd, cyn gynted â phosib, please. Sut alla i archebu nhw?",transport_ticket,True
+Ydych chi wedi gweld unrhyw gynnig arbennig ar nocynnau tren o Fangor i Lundain erbyn hynny? Rhaid iddyn nhw fod ar gyfer wythnos yr Haf eleni.,transport_ticket,True
+"Helo, dw i'n ceisio archebu dau docyn i'r sinema am nos Sul. Mae 'Paw Patrol: The Mighty Movie' yn edrych poblogaidd gyda fy nhioredogion – oes seddi wrth gael?",transport_ticket,False
+"Sut mae? Hoffwn gofyn am gost tocyn basnes o Bangor i Gaergaint, allan yr wythnos diweddaraf posib ym mis Awst. Mae fy mhlanhad yn ddimalluogyndod, felly rydym yn chwilio am bris gorau.",transport_ticket,True
+"Sut alla i archebu dau docyn teithio i Lerpwl, plethwyf? Rydym eisiau mynd ar ôl-hanner nos Sadwrn ac ein dyfod yn ôl Sul prynhawn. Beth sy'n digwydd gyda prisiau?",transport_ticket,True
+Rydw i eisiau cadarnhau bod fy mrocyn awyr felly mae pawb yn dod â phawb. Rydym bob amser heb ddod o hyd i sicrwydd gyda nifer y seddi. Ydw i’n gallu addasu'r rocedyddion i wneuthur hyny?,transport_ticket,False
+Rydw i eisiau parchuto siwt flynyddol gan Gymru Ffermu. Ydych chi'n cynnig gostyngiad cynharach pan brynnir nifer o docynnau? Anfonwch atodiad gyda manylion cost cymorth.,transport_ticket,True
+"Ydych chi’n cynnig gostyngiadau ar docynnau tren i tuaogion o dan 25 oed? Hoffais brynu tocyn o Gaernarfon i Penrith, ond rhaid iddo fod yn llethol.",transport_ticket,True
+Ymgeiriodd gyda mi beth yw'r opsiynau parhau sydd ar gael gan gwmni awyr eu hetholion i Fwrlin erbyn penwythnos Mawrth. Rydwan gennych gyflwyniad i ffonio yn ogystal â hysbysiad lleiafrif mewn sefydliadau cyfredolaidd?,transport_ticket,False
+Dw i angen parchuo sedd ar fws Caernarfon-Bangor ar fore Mercher. Yw mae lle gwag yn barhau ar ôl hwyrle ni? Gallwch chi roi manylion pris iddi fi chwi?,transport_ticket,True
+"Helo, hoffwn archebu tocyn teithiau unffordd o Aberystwyth i Lanelli, os gwelwch yn dda. Y dydd Gorffennaf 30ain, drw’r bore. Pa amserau sydd ar gael ac faint bydd cost?",transport_ticket,True
+"Prynhawn da, rydw i'n ceisio cadarnhau archeb tocyn tren o Aberystwyth i Lanelli drwy eich wefan, ond mae problem rhywbeth. Y rhif archeb yw XYT789. Alla i fentro gael help, plîs?",transport_ticket,True
+Faint y byddei tocyn borth llong Bangor – Wrecsam? Rhaid bod e'n cyrraedd erbyn hanner wyth y prynhawn. Anogaf eich atebion sylweddol.,transport_ticket,True
+"Rwy’n flinedig o ganlyn: sut alla i gohirio/codi eto mynediad ofnus bus unwaethnol o Bangor i Birmingham? Roeddwn i wedi cadarnhau dan rif cadarnhad XX12345. Anfonwch ateb cyn pen diwedd heddiw, os gallwch chi.",transport_ticket,True
+"Sut alla i archebu tocyn tren gan Aberystwyth i Lanelli, un ffwrdeonwriaeth yn ôl ym mis Hydref? Rwy'n ceisio dod adra am benwyll yr wythnos.",transport_ticket,True
+"Sut alla i archebu dau docyn i'r sinema nos Sul nesaf, chwele? Mae 'Na Ni Ddynnu'n ôl' wedi dod allan newydd, os yw hynny'n bosibl. Rydw i eisiau seddi da hefyd, os moddwyd.",transport_ticket,False
+"Sut alla i archebu dau docyn i Efrog Newydd o Lundain, gan fynd ym mis Mehefin? Rhaid bod e'n uniongyrchol, pe bai modd.",transport_ticket,True
+"Mae’n brys iawn – allwch chi weld pa mor hawbus ydw i sicrhau tocyn fflynyddol i ardaloedd Cymru? Rwy'n ceisio darganfynddefydd eu gwariant chwarae er mwyn iddo eich helpu i wneud penderfynu. Gallwch chi roi rhai manylion nhw i mi, efallai?",transport_ticket,True
+"Ymgais dwristiol: Helo, angen genni ddod o Fangor i Birmingham dydd Iawns, ble mae’r llonyddiaeth leiaf costus ar gyfer tri person? Dw i'n gweld llawer o opsiynau ar-lein, felly gobeithio gallwch chi roi argymhelliad clir.",transport_ticket,True
+"Mae angen gennyf ficet feri o Gaernarfon i Llandudno, felly sut alle i wneud hynny? Ydw i yn meddu ar gostyngiad myfyriwr, er mwyn cael y pris gorau posibl.",transport_ticket,True
+Dw i’n ceisio cadarnhau archeb ticyn bus rhif [Rhif Archeb].  A allwch chi gwirio mai dim problem gyda nhw? Mae angen rhywfaint o sicrwydd cyn ein taith.,transport_ticket,True
+Dw i’n gobeithio fod eich holl daflenni busnes yn llawn – rydych yn cysgu trwy ddangos rhestr o berthnasiaethus lleoliadau diogel mewn llong drydan. Gallaf archar digon o borthladdoedd bach ar gyfer teithiwr sengl?,transport_ticket,False
+"Helo, hoffais archebu dau docyn i'r theatr yn Aberystwyth am nos Sadwrn nesaf os gallwch chi. Mae ein enwau ni yw Gwenan ac Iestyn. Diolch.",transport_ticket,False
+"Beth yw cost ticnet fflynyddol gan Adran Drosglwyddo Cymru, er mwyn defnyddio pob llinell rheilffordd yng Nghymru? Ydw i hefyd yn ymgeirio amdderbyn gostyngiad student.",transport_ticket,True
+Faint y costai tocyn bus VIP o Geredigion i Caergrug? Hoffais weld opsiynau hefyd ar amseroedd cychod er mwyn cael ateboldeb meddalach.,transport_ticket,True
+"Mae angen imi fentrau tocyn hedfan unffordd o Cardiff i Amsterdam ym mis Hydref. Dw i'n flexible gyda dyddiau, felly beth bynnag yw'r opsiynau mwyaf cost-effeithiol?",transport_ticket,True
+"Dwi’n ceisio prynu tocyn hedfan o Sainc Fflint i Barcelona ar gyfer Mawrth. Nid oes gandim datganiad penodol, dim ond rhywbryd maes o fewn mis Mawrth. Beth allwch chi cynnysgu?",transport_ticket,True
+Ymgaiswch chi ddarparu prisiau am docynnau tren ffôn o Lerpwl i Geredigion ym mis Hydref? Rydw i'n chwarae â datganiadau teithio ac angen rhai opsiynau gwahanol. Diolch.,transport_ticket,True
+Mae angen imi newid mae dicyn fel na allaf dewrgo ym mis Gorffennaf. Yr enw ar ye dicyn yw… (enw) ac rydw i eisiau gwneud hyny os meddwch.,transport_ticket,True
+"Rydw i eisiau cadarnhau bod yr awtobus i Gaernarfon wedi ei goresgyn nesaf dydd Gwener am 9:30am. A gaf i gadarnedigaeth ysgrifenedig, please? Mae angen iddo fod gyda nhw erbyn heno.",transport_ticket,True
+Ymgais afarchebu lle ar daith llonydd (ferry) i Iwerddon yr wythnos diweddarach. Dweud wrthyfi pa lefyndlell nad oedd ond eu harchwiliad yn bosibl. Rydw i hefyd yn wirio faint o gost neu’n ailgyflwynio ar hyd y gorffeniadau.,transport_ticket,True
+"Mae gen i ddewisiadau llawer o ffrindiau sydd wirioneddol ofnus am weld ‘Cabaret’. A gaf fi archebu naw docyn, efallai ger yr ochr?  Pa daearlen allaf eu prynu drwyddoch chi?",transport_ticket,False
+Rydw i eisiau parchuo sedd ar fys neu bas i Gaernarfon bob troedigaeth nesaf. Mae e nesa iddi i mi. Sut allaf wneud hynna?,transport_ticket,True
+Faint y costais tocyn feri am Gwyl Gerdd Caernarfon eleni? Hoffwn ganlyn rhywfaint o bobl gyda fi fel bod pobun yn cael eu le. Gallwch helpu?,transport_ticket,True
+"Mae angen imi brynnu dau docyn tren o Dŷ Gwydir i Lerpwl, ar gyfer mis Awst. Rydym ni’n hyblyg iawn gyda dyddiadur, felly rhowch wybod beth yw eich pris goruchaf. Diolch.",transport_ticket,True
+"Mae croeso i eich cwestiynu ynghylch archeb tocyn ferri o Fishguard i Rosslare. Yr ydym yn ceisio prynu tocyn symudol i dri pherson, ac efallai ein ci bach hefyd - a ddalietoch fod yn sicr mai hynny oedd y llun?",transport_ticket,True
+Wyf eisiau cadarnhau archeb tocyn basnes drwy-lein (reference number: XYZ123). A gaf goddefiant na chaiff unrhyw newidiadau ei wneud heb ymgeirio i mi cyn gyntaf? Diolch.,transport_ticket,True
+Faint y costais tocyn bus o Bangor i Gaernarfon? A oes disgydion ar gael i bobl ifanc neu elyrchwyr? Mae fy mhlentyn â cherdyn myfyrger.,transport_ticket,True
+"Dw i eisiau archebu dwy dicyn bus i Lanelli drwy-lein. Y dyddiad yw 30ain Mehefin, a rwy'n ceisio dod oddiar Caernarfon. Os gallwch chi roi manylion costau, bydda poblogaidd iawn.",transport_ticket,True
+Braf yw cysylltu â chi. Hoffais gofyn am dri thocyn i'r Eisteddfod Genedlaethol eleni. Ydw i wedi colli'r daflen wybodaeth - beth allwch chi roi fi?,transport_ticket,True
+"Ydych chi yn cynnig dicyn hedfan o Cardiff i Barcelona yn Nhachwedd? Os ydewch chi, beth oeddai’r cost terfynol gyda bag swyddfa? Mae gen i ddymuniad penodol am ddarllen deg munud cyn yr ail gyfleus.",transport_ticket,True
+Ydym gennych ddocynnau ar gyfer y trên o Lerpwl i Fangor ar ôl hanner wyth yn y bore dydd Gwener? Angen nhw gan deulu o bedwar.,transport_ticket,True
+"Anghofiaeth ferthol! Dwi wedi parchu tocyn hefo chwith, ond mae’n rhatach na’r hyn roedwn i’n disgwyl. Sut alla i adnewyddu/canseledio ac etifedig fy ngeiriogion?",transport_ticket,True
+"Dw i’n ceisio dod o hyd i fflychion rhychwir o Gaernarfon i Lundain. Nid oes ymestynnaeth uniongyrchol, ond sut allaf geisio adroddiant cyfarwydd? A ellwch helpu fi gyda phris pen uchel?",transport_ticket,True
+Ymgaiswch ddweud wrthy mi faint y costais ticcen fforddest i Birmingham gan Drenewydd? Gallai fod rhywbeth gyda disgwyliant bach hefyd.,transport_ticket,True
+Faint fydd tocyn bus o Bangor i Geredigion hefo disgydwch student? Rhaid bod nhw’n rhadus! Diolch.,transport_ticket,True
+Sut alla i gofrestru diddordeb mewn pacaj gwyliau i Benrhyn Dewi? Hoffais weld opsiynau hedfan ac adlais gyda lletywrudd. Mae gen i ddau bobl sy'n mynd.,transport_ticket,True
+"Prynhawn da, sut alla i archebu dau docyn tren o Lanelli i Lerpwl, dyma fore Mercher nesaf? Rhaid bod nhw’n dod â ni atgofion neu anghalwedigaethau cyn belled ag y gallaf.",transport_ticket,True
+"Helo, hoffwn archebu dau docyn i’r sinema am nos Sul. Pa ddewislen sydd gennych chi ac beth yw'r seddau gorau sydd ar gael? Diolch yn fawr.",transport_ticket,False
+"Helo, wyf eisiau archebu tocyn trên unwaith yn agos i Lerpwl, pleth allaf weld prisiau? Mae gen i ddau bobl gyda fi.",transport_ticket,True
+"Helo, hoffais archebu dau docyn i'r sinema am nos Sadwrn nesaf, os gallwch chi. Y ffilm 'Yr Wyllt' yw hi, os nad yn rhy drwg.",transport_ticket,False
+"Helo, wythnos diwethaf fe wnes i geisio archebu dau docyn tren o Aberystwyth i Lundain trwy eich wefan, ond methodwyd y taliad. Alla i archebu eto drwy e-bost neu ffôn? Rhowch im chi hwnnw os gallwch.",transport_ticket,True
+Mae gen i ddiddor mewn preifat dod â myfyrwyr (30) oddi am Bangor i Efrog Newydd bob mis rhagfyr hyd Mehefin. Beth yw prisiau disgwyliedig ac opsiynau eraill? Anfonwch atswm adroddiad i fi os mae hynny’n bosibl.,transport_ticket,True
+"Beth yw cost tocyn awtobus o Bangor i Birmingham, ac mae neb offer gofal meddyliol ar gael ar y daith honno? Mae angen imi hysbysu cyn fy mhregethu.",transport_ticket,True
+"Mae gen i angen un tocyn ôl-ffordd i Barcelona gan eich cwmni hefo dywededigaeth bagiau. Beth sy'n bosibl? Anfonwch ataliad pris chwaethus i mi, os nad yw'n rhy fraw.",transport_ticket,True
+"Angen un tocyn basnes o Lanelli i Lerpwl, bosiblyd diwrnod Iawn yr Wythnos Nesaf. Beth ydym wedi darparu? Anfon adroddiad am gost helaidd.",transport_ticket,True
+"Ydych chi'n gwerthu tocynnau bus i Lanelli? Os ydych chi, beth yw'r opsiynau cyfredol ac eraill sydd ar gael? Anfonwch atlygliad erbyn bosib.",transport_ticket,True
+Dw i'n ceisio parchuto sedd ar fws o Gârleglwsg i Gaernarfon. Mae hi ar gyfer wythnos diweddaraf mis Mawrth. A allwch gadarnhau beth oedd y cost clir? Diolch.,transport_ticket,True
+Ydw i eisiau cadarnhau bod yr archwiliad gan fy mhedigri wedi cael ei gadarnhad - tocyn hedfan o Cardiff i Barcelona ar Chwefror y 15ed. Sut alla i wneud hynny? Anfonwch neges iddi hi pan ddewisir efallai opsiynau eraill.,transport_ticket,True

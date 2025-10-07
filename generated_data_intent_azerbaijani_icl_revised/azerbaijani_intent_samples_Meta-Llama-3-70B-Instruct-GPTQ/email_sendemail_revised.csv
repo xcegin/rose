@@ -1,0 +1,101 @@
+text,label,passed_revision
+ləmə xoş xəbəri Email-ı yazmağa çalışım,email_sendemail,True
+n səhərə email göndərmək istəyirdim,email_sendemail,True
+n sənin üçün email yazıb göndərmək istəyirdim,email_sendemail,True
+sevgili dostuma salam götürüb ona email yazın,email_sendemail,True
+sabah səhərə mailimi yoxlamaq üçün unutduq,email_sendemail,False
+vgili ailəmə bizim son görüşümüzü xatırladan email göndər,email_sendemail,True
+gününüzü təbrik edən şəxsənizə email göndərin,email_sendemail,True
+ona özümə aid olan bütün məlumata dair email göndər,email_sendemail,True
+ləmə dünənki hadisələri barədə email yazıb göndər,email_sendemail,True
+bizim şirkətin yeni adresini sizin emailinizə göndərməyi unutmayın,email_sendemail,True
+zin yeni email ünvanınıza bizdən bir mesaj göndərək,email_sendemail,True
+ailəmə biznes təklifini email ilə göndər,email_sendemail,True
+sevincə özümə aid olmayan email ünvanına müştəri mesajı göndər,email_sendemail,True
+naydan alınan mesajı ailəmə email ilə çatdırın,email_sendemail,True
+mənim adımı sizinə bildirmişdikləri üçün onlara təşəkkür edən email göndərilməlidir,email_sendemail,True
+növbəti tapşırığımı onlara email ilə göndərə bilməlisən,email_sendemail,True
+n sizin şirkətinizə üzvlük üçün email göndərmək istəyirdim,email_sendemail,True
+valideynlərimə evimdəki vəziyyətlə barədə email yazıb göndər,email_sendemail,True
+vincə özünü təşviq etməklə bağlı email göndər,email_sendemail,True
+n sizin şirkətinizə aid olan bütün məlumatları göndərmək üçün email ünvanınızı verməyi xahiş edirəm,email_sendemail,True
+bu gecə sizi xoşbəxt etmək üçün email yazıram,email_sendemail,True
+naya biznes təklifi barədə email göndərin,email_sendemail,True
+məktəbdəki dostlarıma bizim sinifimizin fotoşəkillərini email ilə göndər,email_sendemail,True
+a necə olduğunu soruşan email yazıb göndər,email_sendemail,True
+ailəmə həftəsonu üçün planlarımızı bildirən email göndərin,email_sendemail,True
+hmət olmasa ailəmdəkilərin bütün məktublarını birgə emailə yığın,email_sendemail,True
+ona bizim son proyektimiz haqqında email göndər,email_sendemail,True
+mənim ailəmdəkilərə salam söyləyən bir email yazıb göndər,email_sendemail,True
+günaydakı tədbirlərin fotosunu ona email ilə göndər,email_sendemail,True
+quqi departamentə bizim müqavilənin surətlərini email vasitəsilə göndər,email_sendemail,True
+"zəhmət olmasa, sizə bizim son proyektimizdəki yenilikləri email ilə çatdırın",email_sendemail,True
+sevincə yeni iş fəaliyyətləri barədə email cavabı yazılmışdır,email_sendemail,True
+mənim təşkilatımdakı yeniliklərin xəbərini sizə email yolu ilə çatdırmaq istəyirəm,email_sendemail,True
+vincə təşəkkürünü bildirən email göndər,email_sendemail,True
+ailəmizə dərslərin başlanğıcı barədə email göndər,email_sendemail,True
+lara bizim şirkətin yeni təklifini email vasitəsilə çatdırın,email_sendemail,True
+"hmət olmasa, sabahın erkən saatlarında ona email göndərin",email_sendemail,True
+günaya müxtəlif mövzularda dərstli email göndər,email_sendemail,True
+nayınpoçtuna yeni mesaj göndər,email_sendemail,True
+onlara bizim son uğurlarımızı çatdıran email göndər,email_sendemail,True
+sevincə onun üçün yenı adresə email göndər,email_sendemail,True
+məktubunuza cavab yazıb onun emailünə göndərmək üçün zəhmət olmasa,email_sendemail,True
+n sizin üçün email yazıb göndərməyi düşünürdüm,email_sendemail,True
+günaydakı müştərilərimizə bizim şirkətimizin son uğurları barədə email göndər,email_sendemail,True
+günayın email ünvanına məktub yazın və onunla ünsiyyə saxlayın,email_sendemail,True
+kimə müalicə kursunda iştirak etməkdə olan uğurlarım barədə email göndərərək xəbərdar etdim,email_sendemail,True
+mənim dostuma bizim görüşümüzü xatırladan email yaz,email_sendemail,True
+ləmdəkilərə salam mesajı olan email gönderin,email_sendemail,True
+onlara bizim şirkətimizin təklifləri barədə email göndərməyi unutmayın,email_sendemail,True
+ailəmdə olan hadisələri valideynlərə emailə bildirmək lazımdır,email_sendemail,True
+ləmdəkilərə dünən almış olduğum şəkilləri email ilə paylaşıram,email_sendemail,True
+n sizinə sabah gecə göndərilmiş sifariş barədə email göndərmək istəyirdim,email_sendemail,True
+naydansa sonra çıxarılan bütün mesajları özümə email ilə göndər,email_sendemail,True
+vincə necə olduğunu soruşan email göndər,email_sendemail,True
+onlara bizim tədbirlərimizin siyahısını email ilə göndər,email_sendemail,True
+ailəmdəkilərə salam göndərmək üçün email yazıram,email_sendemail,True
+a dünənki mövzuyla bağlı olan bütün müsahibələri email vasitəsilə göndər,email_sendemail,True
+elşadın emailinə sabahkı toplantı barədə xəbərdarlıq göndər,email_sendemail,True
+vgili dostuma onun üzərində işlədiyi layihənin nəticələrini email ilə bildir,email_sendemail,True
+"hmət olmasa, ona sonuncu dəfə göndərilmiş sifarişləri email ilə xatırladaq",email_sendemail,True
+nim dostuma növbəti iş planımızı email ilə göndər,email_sendemail,True
+ni dostuma email ilə bildir,email_sendemail,True
+günaydaxili olanları onlara email göndər,email_sendemail,True
+sevincə Email adresinizə mesaj göndərə bilirsiniz,email_sendemail,True
+ailəmdəkilərin hamısına yeni illər təbrikləri ilə birlikdə email göndər,email_sendemail,True
+onlara bizim proyektimiz haqqında yenilikləri email vasitəsilə çatdır,email_sendemail,True
+lara bizimkilərin ünvanına email göndər,email_sendemail,True
+sevdiyim insanlara doğum günü təbriklerini emailə göndərməyi unutmuşam,email_sendemail,True
+günaydaxili oğlanlara yeni melumatları emailə göndər,email_sendemail,True
+ailəmə dünənki görüşümüzün protokolu olan dokumenitni emailə göndər,email_sendemail,True
+nim iş yoldaşıma bizim görüşümüzün müddətı barədə email göndərmək lazımdır,email_sendemail,True
+sevimli ailəmə salam söyləyən email göndərməyi unutmayın,email_sendemail,True
+ləmə məktub göndər və onlara de ki...,email_sendemail,True
+onların yanına gedib onların verdiyi sözləri emailə çatdırmalısan,email_sendemail,True
+ailəmizin bütün üzvlərine birlikdə olanları barədə email göndər,email_sendemail,True
+ailəmə bizim evimdəki hadisələri xatırlayan email yazıb göndər,email_sendemail,True
+lara yeni layihə barədə email göndər,email_sendemail,True
+naya özünün daxili hesabatı barədə email göndər,email_sendemail,True
+onlara bizim şirkətin yenilikləri barədə email göndərə bilərsiniz,email_sendemail,True
+nim dostuma onun üçün əhəmiyyətli olan məlumatları email vasitəsi ilə göndərin,email_sendemail,True
+sevdiyim insanlara doğum günü təbrikləri ilə email göndər,email_sendemail,True
+məktubumuza daxil olan bütün mətinlərin surətlərini emailə göndər,email_sendemail,True
+a bizim görüşümüzü bildirən email yazıb göndər,email_sendemail,True
+mənim müdiriyəmə bütün hesabatlara dair email göndər,email_sendemail,True
+günün poçtasına yazı göndər,email_sendemail,True
+nim dostuma Email göndər və ona söylə ki...,email_sendemail,True
+ləmdə olan hadisələrin bütün təfərruatlarını sizə email ilə çatdıraram,email_sendemail,True
+onlara bizim yeni layihəmiz barədə email göndər,email_sendemail,True
+onlara bizim komandamızın iş təcrübəsi barədə email göndər,email_sendemail,True
+günaydan alınan mesajı ona emailə geri göndər,email_sendemail,True
+sevincə dünənki söhbətimizin qeydlərini emailə göndər,email_sendemail,True
+vgili ailəmə salam göndər və onların necə olduğunu soruşan email yazıb,email_sendemail,True
+naya bizim proyektimizdəkilərin yenilikləri barədə email göndər,email_sendemail,True
+mənim dostuma onun biznesinin necə getdiyi barədə email göndər,email_sendemail,True
+n sizinə bir neçə sual göndərmək üçün email yazıram,email_sendemail,True
+mənim dostuma müxtəlif mövzularda email yazmağı unutmayın,email_sendemail,True
+nim dostuma onun həyatındakı dəyişikliyi bildirən email yazmaq lazım idi,email_sendemail,True
+n sizin email ünvanınıza mesaj göndərmək istəyirdim,email_sendemail,True
+zim komandanın bütün üzvlərinə dünənki meeting-in çıxarılmış materiallarını email ilə paylayın,email_sendemail,True
+lara bizim şirkətimizin yeniliyi barədə email göndərməyi unutmayın,email_sendemail,True

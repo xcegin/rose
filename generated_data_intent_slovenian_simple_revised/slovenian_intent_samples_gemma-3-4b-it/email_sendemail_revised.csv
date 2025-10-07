@@ -1,0 +1,131 @@
+text,label,passed_revision
+"Hvala vam, vendar me ne zanima sproti obveščanje o novicah s tega področja; prosim, ne posiljujte mi jih po e-pošti.",email_sendemail,False
+"Ureče, prosim ti, ne pošljite mi potrditve o naročenih izdelkih. Zavedam se, da je to standardna procedura, vendar me zanima samo končna izjava o dostavi.",email_sendemail,True
+"Spoštovani/a [Ime],
+
+Železa bi vprašanje o možnosti pošto ne posredovati. Zelo sem zaposlen/a s projektom in trenutno mi ni časa za obravnavo vašega sprošačanja. Hvala za razumevanje.",email_sendemail,True
+"Pošljite prosila, le v primeru, da se bo ponudba izmenjava študentov podana pozitivno. Sicer pa ne potrebujem nobenih informacij na ta račun.",email_sendemail,True
+"Spoštovani, prosim, potrdite, ali ste namerno odločili, da mi ne boste več posredovali obiskovnega programa na e-naslov.  Hvala za razumevanje.",email_sendemail,True
+"Bi lahko prosili, da ne pošljete obvestila o tej promociji preko e-pošte? Ne zanimam se zanj.",email_sendemail,True
+"Ali lahko prenehate s posiljevanjem e-mailov z reklamnimi akcijami? Želim samo obveščene biti, če bo prišel do kakšno posebno ponudbo, ki bi se mi resnično izjalosili.",email_sendemail,True
+"Spoštovani Janez, prosim te, ne pošlji mi več e-pošte o tem dogodku. Že imam vse informacije, ki jih potrebujem. Hvala za razumevanje.",email_sendemail,False
+"Ne, prosim vas, ne posredujte te elektronske pošte. Vse informacije, ki jih imam, so zadostne.  Hvala za razumevanje.",email_sendemail,False
+"Draga/Janez,
+
+Bi prosim, da ne pošlješ več e-pošte s temo ""Projekt X"". Že sem ga obdelal/-a in vse je končano.  Hvala za razumevanje.",email_sendemail,True
+"Prosim, ne posredujte tega dokumenta preko elektronske pošte. Računam, da ga dobim kar fizično. Hvala.",email_sendemail,True
+"Zanima me, ali ste že poslali to e-pošto? Če ja, prosite, da jo takoj umestite.  Hvala!",email_sendemail,True
+"Drag/a [Ime],
+
+Potrebujem potrditev, da boš ne poslal/a moj e-mail naprej. Razumem, da imaš veliko opravkov, vendar bi rad/rada bil/bila prepričan/prepričana, da to ne bo storjeno. Hvala.",email_sendemail,True
+"Prosim, mi pošljite e-pošto z informacijami o novi kampanji za popusti. Ne želim pa, da mi jo posredujete preko telefona – samo e-pošta je v redu. Hvala.",email_sendemail,True
+"Spoštovani/i [Ime osebe], prosim vas, da ne pošljete e-pošte z informacijami o [Tema]. Vsebujejo informacije, ki jih nimam pravice deliti. Hvaležni/hvaležna za razumevanje.",email_sendemail,True
+"Spoštovani/i, prosim te, če lahko preveriš, ali si že poslal/a e-poročilo s povratno vročino? Potrebujem ga hitro za porabo.",email_sendemail,True
+"Pozdravljeni, potrebujem vaša mnenje ali nameravate nadaljevati s projektom X. Prosim, informirajte me, če bo šlo dalje.",email_sendemail,True
+"Prosim, mi lahko pošljete e-mail s podrobami o dogovoru? Želim se prepričati, da sem vse razumel prav. Hvala za vaš čas.",email_sendemail,True
+"Želel/-a bi vam sporočiti, da sem prejel/-a vašo predlogo e-maila o dogodku. Prosim, ne posredujte ga nikomur drugemu; namenjeno je izključno meni.",email_sendemail,True
+"Prosim, mi ne pošljite e-pošto z informacijami o tej promociji. Zelo me zanima, vendar trenutno nimam interesa za njihova ponudba. Hvala za razumevanje.",email_sendemail,True
+"Števt [Vaše Ime],
+
+Slišal/-a sem, da imate nekaj novic za naslovnico. Ali bi bili tako dekani, da mi jih pošljejo preko e-pošte?",email_sendemail,True
+"Zanima me, ali bi bila možnost, da vas ne obveščam o vsaki novi objavi na spletni strani? Če ni nujno, mi je popolnoma všečno, ko novice dostavim sam/-a.",email_sendemail,True
+"Pošiljatelj: [Vaše ime]
+Prejemnik: [Emajl naslov prejemača]
+Predmet: Ne posredujte te e-pošte
+
+Prosim, ne pošiljajte tega e-maila nadaljnji osebi. Sem že komuniciral/komunikirala s tem uporabnikom in izvedel/izvedla vse potrebne informacije.",email_sendemail,True
+"Ž sem napisal/a sporočilo za [Ime osebe], vendar se mi še ni odgovoril/a. Ali bi ga/jo lahko poslal/a spet? Hvala.",email_sendemail,True
+"V zvezi z zahtevo za spremembo pristanka – bi vasprosila, da ne pošljete nobenega dokumenta. Želim samo vedeti, ali so spremembe dovoljene brez pisnega odobravanja.",email_sendemail,True
+"Želel/a sem bi ga prosil/a, naj mi ne posredujejo dokumente v obliki elektronskega sporočila. Računi in druge informacije mi bodo dostavljeni poštno.",email_sendemail,False
+"Prepričan/a sem, da ste mi že odgovorili na mojo prošnjo. Ali se me še enkrat želite dogovarjati o tem sporazumu? Če ne, prosite me naj vam pojasnim vse spet.",email_sendemail,False
+"Bi prosila/prosil, naj mi pokličete telefonsko namesto tega, ker težko vidim računalnik danes. Lahko pa odgovorite na e-pošto pozneje.",email_sendemail,False
+"Prosim vas, lahko mi pošljete e-pošto z informacijami o vaših novih izdelkih? Hvala za pomoč.",email_sendemail,True
+"Pozdravljen,
+
+Upamo, da nam boste lahko zagotovili informacijo, ali se bo naslednjič, ko vas obiščemo, ponudila posebna popustena ponudba.  Prosim, povejte nam, ali je to mogoče.",email_sendemail,True
+"Žal mi je, ampak bi rad/a, da ne pošlješ ta e-pošta. Ne vem zakaj jo boš poslal/a, vendar mislim, da ni nujno, in me obveščam o tem, da se zavedaš mojega mnenja. Hvala za razumevanje.",email_sendemail,True
+"Želim sporočiti, da nisem zainteresiran/a za podatek, ki ga vsebuje e-mail. Prosila bi vas, da ga ne posredujete nikomur drugemu.  Hvala za spoštovanje moje želje.",email_sendemail,False
+"Draga/Janez,
+
+Razmišljam o nakupu vaše naprave, vendar me zanima, če ste pripravljeni poslati dodatne podrobnosti glede na moje specifične esigenze. Lahko mi ga pošlete, prosim?",email_sendemail,True
+"Ali bi lahko obvestil/a vse kolege, da se jutri odpovedujemo na predlogu projekta? E-naslov, kam ga poslati, je [e-naslov].",email_sendemail,True
+"Prosim, mi lahko pošlete e-mail s podrobami o konferenci? Želim se potruditi za udeležbo. Hvala.",email_sendemail,True
+"Slišal/a sem, da ste začeli pošiljati e-mailne naslovnice z reklamami. Prosim vas, da ustavite ta postopek. Želimo varovati zasebnost naših strank.",email_sendemail,True
+"Spoštovani(a), prosim vas, če lahko prekličete poslanje tega e-poštnega sporočila. Ne potrebujem te informacije zdaj.",email_sendemail,True
+"Ali bi bilo mogoče, da ne pošljeta tega e-maila? Razmišlam o tem, ali je res nujno, da ga dobim.",email_sendemail,True
+"Spoštni gospod Müller, ker sem že odgovoril na vsa vaša vprašanja, vas prosim, da ne nadaljujete z dodatnimi e-maili na ta naslov.  Hvala.",email_sendemail,False
+"Prosim, ukinite mojo elektronsko naslovo iz svojega seznamov kontaktov. Želel/-a bi, da mi ne pošiljajo nobjenih promocij ali informativnih e-pošte v prihodnosti.",email_sendemail,True
+"Žanima prosim, ali ne bi mi poslali te ponudbe po e-pošti. Hvala za razumevanje.",email_sendemail,True
+"Živjo Marku, ali si lahko prepričan, da ne boš več pisal zjutraj s temi predlogi? Rad imam mirno jutro. Prosim, odpovejte mi iskanje takšnih sporočil.",email_sendemail,False
+"Spoštovani/a [Ime],
+
+Želežem, če mi lahko pošlete potrditev o prejemu moje prošnje za dopustom, ki sem jo oddal/-a dneva [datum]. Hvala za vaš trud.",email_sendemail,True
+"Prosim, poveži me s pravnim oddelem, ki bo pregledala dokumente in nato posredovala kontaktna imena preko e-pošte. Želim potrditev, da so sprejeli zahtevo.",email_sendemail,True
+"Spoštovani/a [Ime], bi me prosili, naj vam ne posredujete informacije glede te odpovede naročila.  Hvaležni bom za vašo pozornost.",email_sendemail,True
+"Poskušam izogniti preobremenjevanju vaših poštnih predaležev – prosim, ne posiljate mi več e-mailov na ta naslov.",email_sendemail,False
+"Spoštni/a [Ime],
+
+Zanima me, ali ste imeli možnost oceniti, ali je ta e-mail še vedno relevanten in upravičilen do pošiljanja. Če menište, da ga lahko pozabite, prosimo, ne pošiljajta ga naprej.",email_sendemail,True
+"Žal mi je, vendar nisem zainteresiran/a za ta ponudbe. Prosim, izbrišite moj naslov iz vaše mailing liste in ne pošiljajte mi večih e-mailjev.",email_sendemail,False
+"Prosim, mi lahko pošljete e-mail s podrobami o konferenci? Želim se potruditi za udeležbo.",email_sendemail,True
+"Želela/želel bi ti predlagati, da ne pošleš te e-pošte. Mislijo mi je, da bi bila manj učinkovita kot druge metode komunikacije. Lahko pa poiščemo alternativne rešitve.",email_sendemail,False
+"Ne, prosim vas, ne posiljajte e-pošte z teh informacijami. Zelo jih potrebujem le zasebno.",email_sendemail,False
+Ali bi lahko poslali e-naslovni seznam v PDF formatu? Hvala vam!,email_sendemail,True
+"Ali bi lahko prosili, da ne pošljejo obvestila o tej promociji preko e-poštnega naslova? Rad bi prejel sporočila samo na mobilni telefon.",email_sendemail,True
+"Bi lahko prosim dobili odgovor, zakaj mi niste poslali priporočenega članka, ki sem ga zahteval/a? Želim razumeti vzroke za zamude v iskanju in izvedbi moje prošnje.",email_sendemail,False
+"Dober dan Tina, če imaš kakšno pomembnejše informacijo, jo najprostejši pokliči namesto tega, ko mi pišeš e-pošto. Ne morem zdaj veliko pregledovati mailov.",email_sendemail,True
+"Žal mi je, ampak bi rad/a, da ne pošlješ e-pošto z informacijami o tem dogodku. Zelo sem zaposlen/a in trenutno nimam časa za branje novih sporočil. Hvala za razumevanje.",email_sendemail,True
+"Prosim, preverite ali imate čas, da mi odgovorijo na mojo prošnjo preko e-pošte z informacijami glede rezervacije.",email_sendemail,True
+"Seveda, pošlji e-pošto, vendar bi bilo prijetno, če bi vsebino skrajša oziroma ji odstranil/odstrani nepotreben opis. Želim le bistvene podatke.",email_sendemail,True
+"Spoštni/a [Ime Podjetja],
+
+Bi prosili, naj ne pošljejo mojim elektronskim osebnim podatkom nobenega trženjskega materiala. Veseli bom, če upoštevate mojo željo.",email_sendemail,True
+"Ne bi vam poslali te e-pošte. Potrebujem dodatne informacije, preden bom sprejel/a odločitev.",email_sendemail,False
+"Žal mi je, ampak zaradi obveščanja mojega nadrejenega sem že poslal e-mail. Ne potrebujemo ga še enkrat.",email_sendemail,False
+"Ali bi lahko prosili, da ne pošljejo obvestila o tej promociji? Ne interesiram se za take ponudbe.",email_sendemail,False
+"Spoštovani/a [Ime],
+
+Ali bi namesto standardnega sporočila dobrodošlija lahko poslali samo kratek link do FAQ stran na vaši spletne strani? Ni potrebe po dolgem opisu.",email_sendemail,True
+"Ali je mogoče, da mi posredujete kopijo tega e-maila?  Želel/-a sem si ogledati, kaj se dogaja.",email_sendemail,True
+"Ali je možno, da mi ne boste več pisali s ponudbami za zavarovanje? Bi rad/r rada prejel/a samo relevantne informacije glede mojega že sklenjenega primera.",email_sendemail,False
+"Ob upokoju od funkcije, prosim, izbriši vse moje e-naslove v vaši bazi podatkov. Ni potreba, da mi pošiljajo nadaljnje e-pošte.",email_sendemail,False
+"Potrebujem vaše mnenje glede tega priporočila na novo e-mail naslovnico. Ali veste, ali je sploh smiselno ga poslati strankam? Če mislite, da ni potrebno, vas prosimo, da me obvestite brez pošiljanja e-pošte.",email_sendemail,True
+"Želim preverit ali ste že poslali e-pošto s podrobnostmi projekta [Naziv projekta]? Če nisi, prosim, posreduj jo hitro.",email_sendemail,True
+"Živjo, bi mi lahko poslali informacije o vaših novih izdelkih? Hvala za pomoč.",email_sendemail,True
+"Spoštovani, prosim vas, da ne pošljete večnih e-mailov o vaših storitvah. Sem že ocenil/a vaše ponudbe in nisem zainteresiran/a.  Hvaležnim/hvaležno sem za vašo pozornost.",email_sendemail,False
+"Živijo, prosim vas, da mi ne pošljete več e-pošte o tem istem ponudbi. Hvala za razumevanje.",email_sendemail,False
+"Draga/Janez,
+
+Razmišljam, ali naj ti napišem odgovor na tvojo e-mail. Včasih je bolje ostati brez odgona, ker se zavedam, da si morda preveč naložen/a. Bi prosim, če me opozoriš, če misliš, da je odgovarjanje potrebno?",email_sendemail,True
+"Spoštovani(e), prosim vas, ne pozivajte me k odpuščeni službe v tem e-mailu. To ni primerno.",email_sendemail,False
+"Prijavite nas na seznam poročil o novicah. Prosim, ne pošiljajte nam več e-mailov z isto vsebino. Hvaležni smo za strokovnost.",email_sendemail,False
+"Slišal/-a sem govorico o pripravi skupne e-pošti za vse naše kupce. Razumem, vendar bi rad/-a, da vas opozarim: ne želite te e-pošte poslajati - bo pa dovolj, če boste le obveščeni o tem projektu.",email_sendemail,True
+"Ne morem se odzvati na vašo predprašnju – rad bi jo obdelal, ko dobim vaše podrobnejše navodila po e-pošti.",email_sendemail,True
+"Prepričam se, da ste posredovali mojo prošnjo preko e-poštarja glede dopusta. Lahko mi potrdite, da so jo prejeli?",email_sendemail,True
+"Ne morem se strinjati s tem, da bi mi poslali obvestila o promocijah preko e-maila. Prosim, izbriši me iz vaše mailing liste.",email_sendemail,True
+"Prosim, nastavite me na možnost ""ne pošiljajte nobenih dodatnih e-mailjev"". Moja elektronska naslovna knjiga je že preobremenjena in ne želim spremljati vašega podjetja preko takšnega obveščanja.",email_sendemail,True
+"Razumem, da želite poslati e-pošto, vendar mislim, da je to še prezgodnje. Bi namesto tega lahko obvestili, ko bo pripravljena?",email_sendemail,False
+"Prosim, posreduj/posreduji informacije glede tega, ali bom dostopil/dostopila do e-pošte od [Ime]. Če temu nisi privzan/privžena, prosim povej mi.",email_sendemail,True
+"Spoštujem, opreti vas prosim, da nisem zainteresiran/a za tehnično podporo na tem trenutnem naslovu e-maila. Prosim, ne pošiljajte mi novih sporočil.",email_sendemail,False
+"Spoštovani, bi me prosili, naj vam odgovorijo na e-mail z vprašanji glede projekta? Potrebujem dodatno razlago.",email_sendemail,True
+"Spoštovani/a, lahko vas prosite, da mi ne posredujete informacije o tej teme preko e-maila?",email_sendemail,True
+"Ali bi bil/bila možen način, da izogneteš prijavo na mojo elektronsko naslovnico s tem sporočilom? Razumem, da imaš zelo zapeto delo, zato samo želim biti previden/previdna.",email_sendemail,True
+"Dober dan, imam vprašanje glede predhodne e-pošte. Lahko mi jo ponovno posredujete, če je bila izgubljena?",email_sendemail,True
+"Ali ste pripravljeni/pripravljena mi poslati ta dokument v PDF obliki po e-pošti? Če ne, je ok tudi, če ga priložite direktno k temu sporočilu.",email_sendemail,True
+"Z veseljem bom prišel/prijela do tvojega pisarniškega naslova, da ti priskubam potrebni papirji in jih potem pošljem kot e-pošto. Ali je to možnost, ki te zanima?",email_sendemail,True
+"Spoštovani/a [Ime], prosim te, ali lahko preveriš, če je ta e-pošta res potrebna? Potrebujem potrditev, da si ti pravilno razumel/a namen.  Hvala!",email_sendemail,True
+"Dober dan,
+
+Moram sporočiti, da nisem zainteresiran/-a za prejemanje vaših dnevnih brezglasnikov. Prosim, izbriši me iz svoje mailing liste. Hvala.",email_sendemail,True
+Želite li prenehate z uporabo mojega e-naslova za marketingovne namene? Brez vaše odobritve ne želite poslajati reklamacijskih e-sporočil.,email_sendemail,False
+"Spoštovani/a [Ime], prosim vas, da ne pošljete e-pošto z potrditvijo naročila. Naročilo sem že obdelal preko telefona.",email_sendemail,True
+"Želel/-a bi razumeti, zakaj mi še naprej pišete s sporočili o tem izdelku. Odpovedal/-a sem naročilo pred tednom dni in zahtevam, da me ustavite z nadaljnjim posiljanjem e-mailov.",email_sendemail,False
+"Lahko mi reši čas in prenehate s pošiljanjem e-mailov o novicah in dogodkih? Bi rad/la bil/a obvesten/a le v primeru, ko boste imeli pravzaprav nekaj konkretnega za predstavitev, kar ni vsak dan.",email_sendemail,True
+"Prepričan/a sem, da ta e-naslov ni pravilen. Prosim vas, ne pošiljajte na njega. Hvala za vašo pomoč.",email_sendemail,True
+"V zvezi z projektom X se ukvarjam s problematiko uporabe e-pošte. Bi mi lahko posvetovali, naj ne poštem več takih e-mailov, ker so zelo moteči?",email_sendemail,False
+"Dober dan, lahko prosim, da se izognemo nadaljnji komunikaciji s priporočilom za izdelke? Ne želim sprejemati nobenih dodatnih obvestil.",email_sendemail,False
+"Spoštovani/a [Ime],
+
+Želežem, ali bi mi lahko posreduovali informacije o tem, ali je trenutno v teku kakšno kampanjo za promocijo vaših izdelkov? Hvala za odgovor.",email_sendemail,True
+"Prosim, če boste že poslali potrditveno e-mail o naročilu, ga prosim dodajte tudi PDF kopijo pogodbe. Hvala!",email_sendemail,True
+"Spoštovani/e, lahko prosim, da ne pošljejo e-pošte s podrobnostmi o tem srečanju? Imam že urezen načrt za tistega dneva.",email_sendemail,True

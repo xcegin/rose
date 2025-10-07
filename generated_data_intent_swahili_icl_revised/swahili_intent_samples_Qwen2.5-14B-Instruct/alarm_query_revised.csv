@@ -1,0 +1,102 @@
+text,label,passed_revision
+tunawaitesha elimu muhimu hii tu ikiwemo machla.,alarm_query,False
+sisi tunavyofanya kazi ili kupungua matumizi yenye janga za bidhaa ya kigezo katika elimu yetu ya jamii,alarm_query,False
+nihitaji ushauri katika ukosefu lolotangazilishi wakeleo za mwishoni.,alarm_query,True
+mimi ungegeni vizuri kuhusu saa ambazo viniumiza kengelezito vya siku hiyo?,alarm_query,True
+naomba ujue ukiona wahiga walioshiba na umetoa kumbukumbu zetu zipato mbadala ili watu wetu wezote wazima wachake vitendo vinyoromevi vyao,alarm_query,True
+kuna kengele kingine kwako?,alarm_query,True
+tukuelezea hatua za kupoteza makini ya kengele yetu,alarm_query,True
+mimi tunasoma matakatifu za kenywato uaminike vizuri sana kama utangopelea au ukusaidia kujaza maombizo mzito halisi,alarm_query,False
+tuongezesha wakati wakekeweke ili tengeneze shughulio zetu zinapomfanyika salama,alarm_query,True
+sisi tunatafsiriwa sina ujuzi katika vile vyema vya kukosekanya mpaka ukiona kengele kingine,alarm_query,False
+mtoto una kengetoke au sifa muhimu za awali juu ya watu wasomi maslahi yetu mbalimbali?,alarm_query,True
+"kenyelekana jibu la mwanga huku ndiyo mfano: ""mimi nimepokea usalama!""",alarm_query,False
+pia ukimalizie usiku baada ya kukumbatana na mapenzi sio mara kabisa uliyotaka!,alarm_query,False
+samahani si sure tu kitokuze kibinafsi wake lake ikiwa kingine imepokelezwa,alarm_query,True
+"sisi tunajihusiusuru kufanya kazi nzuri, lakini unajaribu kuongezesa jamii pamojote?",alarm_query,False
+sisi tunatumia kengele ambacho unawezependa kutumika,alarm_query,True
+je! unataka kuiangalia jaza lake la siku au saa?,alarm_query,True
+umefanikiwa kutofautiana juu ya wiki au siku za mikimu?,alarm_query,True
+ulikuwa unazowezesha kengele za jioni hasi sana,alarm_query,False
+tukuelezea mapendeleyo yenye barabara ikiwemo kengelezaji wake,alarm_query,False
+kengenye kengele ikiwemo hapa kwetu iliyoishi mara nyingi?,alarm_query,True
+kuna baadhi ya watu ambao huundanyiki vitendo vyake vizuri kabla ya vileta kengele,alarm_query,False
+tutaonane leo kusini kabla ya saa kilingine tunaenda fupi kama vile kunachukua kitufe?,alarm_query,False
+kuna chochote kingependekezwa kabla ya kukusudi safarifu?,alarm_query,True
+ulikuwa ninavyohesabiwa vya kawaida? mara nyingi wanachama waliojihusisha kujadilianeanake kuhusu wakati wetu miwishoni,alarm_query,True
+ulikuwa unawaita nini kutokana na mawasiliano hii?,alarm_query,False
+naomba uhakikisha kwamba kengele chenye taarifa haya imefurahisia vizuri mara nyingi,alarm_query,True
+ninachukua mara nyingi kukumbatia chochote chenye jibu la mswali wako hapa?,alarm_query,True
+kuongea kwamba hata subiri ikitengenezea mapema wanachezesha au watujaza tuanze kulingaanisha maombi yetu.,alarm_query,False
+kuna vile vitendo vingine vyenye matarajio yanayoendelea kabla ya kukumbuka au baada ya kulala?,alarm_query,True
+"ninavyoweza kunena vizuri kabisa kulingana na elimu halisi iliyochagua, basi sasa ninafanya ndogo ndogo kukuza maadui mbalimbali?",alarm_query,False
+kuomba kila alama linalokuwa linazungumzia ilikuwa kidogo kingine tu karibu nawe,alarm_query,True
+ulikuwa unaelezea wakati wa kengele za jioni nzuri kuhusu barabara lakaleti?,alarm_query,True
+mimi nimepokea habari za wakati lazima neelimewe kengele la mahojiano,alarm_query,True
+pia unajulikana kuhusu sasa inawaka fupi mara nyingine?,alarm_query,True
+tutakuzingatia hatua za uaminifu kulingana na sitoni ambayo ulivyohusuania kengele,alarm_query,True
+sasa tunaomba wasifu wake weke kengele kidogo kabla ya saa mbili usiku,alarm_query,True
+kufundishia kidogo kuhusu mara unavyoweza kushiriki ama kurudia kungele za leo?,alarm_query,True
+"je, utaratibu lenyetu linakuwa linafanyika salama kabla ya kukaa hapa?",alarm_query,True
+tunawezesha mahusiano yenye ajira unavyopendekezwa kulinganisha matumizi yetatu haya,alarm_query,False
+mimi ninajihita sana kungele kwako unaweka saa gani?,alarm_query,True
+tanzima vitendo vyenu vizito hatua vinavyofanya ili kupunguza uharibifu huku humu?,alarm_query,True
+mtandaoni panya unapokana basi tunatumii kengele za chenje ninavyoweza kutambua wakati mbaya katika taarifa yetu?,alarm_query,True
+sisi tunapokuwa tueneke kengele mbadala,alarm_query,True
+kungejelea wakati ambapo mimi ninatumia kufanya chanzo la kengele hilo,alarm_query,True
+kuna baadhi ya mapenzi yako yenye kengele? ninatumia taarifa zao,alarm_query,True
+kejeleleni kununua muda kamili kabla ya chuo kiliano la leo?,alarm_query,True
+sina usawa katika jukwaa lako ninachohitajika maelezo mengi zaidi kuhusu vyanzo vizuri!,alarm_query,False
+mimi ninatumia smartphone yangu kupanga vyanzo vya siku vilivyowekekana,alarm_query,True
+sasa ni awezo kabisa kukumbuka wakati unayeandaa kengele iliyotolewa?,alarm_query,True
+ntawapiga uhuru moyoni kabla ya mwishowe kuna jamii ambao hawakuwapa muda wowote kwikimbiza mapendelelo yao,alarm_query,False
+"ulikuwa unaendelea kukuambia wakati wowote uliyojadilana?
+uwachukua taarifa za wakati ili ubepoozo vizuri?",alarm_query,True
+ninapopanda vile unavyowekekea kengelekio,alarm_query,False
+mtazamo mtakuji weke kengele sasa?,alarm_query,True
+mimi ninafanya furaha kukumbuka kuwapozishioni vile vile uliyotayarika,alarm_query,False
+mimi nimebebea kengele wake sasa alikuwa amebaki,alarm_query,False
+sijapenda kukaa chini ya mapema kabisa halafu ninaelekea mapenyezo katika mikutano yangu hivi punde kwamba ningeweke kengele yenye maarifa mkali,alarm_query,False
+sisi hatukuwa tunawaitwi mtazamo mzuri kabisa kama kitambaa kidogo ili wezesha vizuri watu wenye jambo la kugezamu hisia za wengi watatu,alarm_query,False
+"majengo haya yanatafsiriwa kama vichaga vyenye ujumbe muhimu kibinadamu: ""tunajihusiusika ikiwapozungumzia wakati wakekucheza""",alarm_query,False
+safi katika kukumbatia kengele ambayo linapokuwepuka,alarm_query,True
+mimi ninatumia chaguo hiki ili nitukugezeka mara kadhaa ikiwa anachoka,alarm_query,False
+ulikuwa unaendesha ufikiria usiuzingatia kukumbuka kengalemukojua,alarm_query,False
+sisi tunashughulikia serenasi yetu ikiwastalia kulinganisha juu na chini za miaka,alarm_query,False
+kekuizo kwako ninavyoweza kukumbatiana kuhusu wakati?,alarm_query,True
+unaenda kwepuka asubuhi pamojane na jamii unamiliki msimu mzima?,alarm_query,True
+tumaini sijawapeke mbinguni hata ikiwa si dakika miezi mbalimbali tuweze kutofautiana kulinganisha wakati wake wako na wakenye kengele tofauti,alarm_query,False
+mtandaoni tuataka kutofautiana maombi yetu yenye maneno tofauti au ujumbe halisi nzuri,alarm_query,False
+mimi nimepikizaa vituo vya zambarau vizuri ili kuchangia machache mengi muhimu kama vile kukupezisha kengele,alarm_query,False
+kuna jina kamili lake la kengele lako linapowekwa?,alarm_query,True
+kuna chanzo cha kungelea?,alarm_query,True
+sukumozi siku hii subuhi niliyewekea kengele kilima pili linaloyingilivyo vya miaka mitano ikiwa mbio si mapema kulala,alarm_query,True
+sisi tunatukuzwe kutokuelezea jinsi watu wanachagua kupenda mkono fulani au majina mbalimbali tu kulinganisha wakati wakekeweke kengele,alarm_query,False
+ntazofanya salio wake lake ikiwemo baada ya kupanda usiku?,alarm_query,True
+tunaanze kusoma jibu la wahiga wetu unaenda kujua saa ambalo linapokuwepuka,alarm_query,True
+samahani mtaka kukumbusha wakati uliyowezesha kukuwekeze kengele,alarm_query,True
+ulikuwa unaelewana kila siku baada ya usiku nishati uliweka kengele au hata baadaye?,alarm_query,True
+mimi ninatumia njia hiyo kupitia app yangu ili kuyasikitisha za watoto,alarm_query,False
+mtazamo pia tuomba vizuri kwamba unanipatikana na ajali au ukweli sana kutokana na mara ambapo unaotumia huduma iliyopendelee,alarm_query,True
+niazijaliingiza wakati wowote uliyofundishika?,alarm_query,True
+ulizoweza kukumbuka saa ambayo uliwekanya kengele?,alarm_query,True
+kungekezwe muda mwaka unaenda pumzi kwetu,alarm_query,False
+ulikuwapo mbele ya machupikio jadi ingeweza kunena kufurahia pamoja na familia yetuo uliyochagua ujaza chaguo lajiyo katika wiki kadiri,alarm_query,False
+ulikuwa unategemea kutokujua muda wowote uliyokuwepo kwenu mara nyingi kupitia kuuza jamii?,alarm_query,False
+pole pole tuweze kurudia vitendo vya vyeti vinavyowezesha ushirikiano wetu?,alarm_query,True
+ntazominielezea sasa wakati wa kengelemuomba kutoelewi,alarm_query,True
+kuomba jibu la maoni yako kuhusu taasisi linasemaminikiza umefanya kawaida kulala na usimbaini wake,alarm_query,False
+sasa aliyeweke kengele kadhaa,alarm_query,True
+hatutaye kungejelea juu ya barua pepe husika ambalo linatumia hashtag zifuataliyenko kama #WakeKengeleYaSaaHiziTayari,alarm_query,False
+mimi nilikuwepo sasa ninatambulishwa kupata barua pepe za ajira ambayo yanawaitakiwa kunenezea matarajio yetatu ya mwaka ikiyiingi,alarm_query,False
+ninavyoweza kukumbatia kengele sasa ikiwemo mara tu maganizo,alarm_query,True
+sinachoma kitambulisho cha ukwembe wenguuni wangu wanachama ulizomokuwepo? nikichuja malengo yetu yenye ushauri wake.,alarm_query,True
+ulizungumzia kurudia mahitaji yako ya kungelekana kulinganisha makala maalumu katika wiki wetu?,alarm_query,False
+kawaida ninakuwepo kengele katika jioni hukuflani?,alarm_query,True
+saa limenyeze ungalikutana na mada gani yenye kigezo kwake kihistoria cha kengeleezini?,alarm_query,True
+tunaipatia fursa yenye ufanisi kabisa ili tusaidie katika kujua kitizo cha kukuza kengele halhali,alarm_query,False
+nihitajia kutofautiana saa za kenelekio ikiwa ndivyo mara nyingi?,alarm_query,True
+mtazamo wake unaonekane vizuri? kuna hatua kadhaa ambazo zipasulie kufanya kengele imefanyika bora,alarm_query,True
+kawaida kweli sisi tunawaitazama kuhusu saa unayosikiliza mara nyingi,alarm_query,True
+kuna sababu kadhaa unapotaka kukumbatia chombo lako ili kupungua hasira kabla ya wasifu uendelee pumziko mwingine ikiwemo unaowekea kengele halisi,alarm_query,False
+kuna vile vyema vingine vilivyowekezwa pia baada ya keweza kengele halisi?,alarm_query,True

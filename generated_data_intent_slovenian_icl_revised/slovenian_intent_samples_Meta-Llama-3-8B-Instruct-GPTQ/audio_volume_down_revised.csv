@@ -1,0 +1,105 @@
+text,label,passed_revision
+"Prosim, znižaj glasnost še enkrat!",audio_volume_down,True
+"Glej, pridež tečejo glasuči, znižaj glasnost!",audio_volume_down,True
+"Utishi glasnost, prosi se mi.",audio_volume_down,True
+Znižaj glasnost.,audio_volume_down,True
+Vodi težavo pri pogovoru? Utišaj glasnost in počakaj ali povečaj vprašanja.,audio_volume_down,False
+"Prosim, lahko bi si pomagal, če znižaš glasnost.",audio_volume_down,True
+"Tiha beseda velja tudi za glas. Lahko ji rečem: ""Utišaj glasnost"".",audio_volume_down,True
+"Utišaj glasnost, če ne želiš, da drugi čuje tvoje govorjenja.",audio_volume_down,True
+"Želim lahkost, znižaj glasnost v hotelu.",audio_volume_down,True
+"Glejjo, lahko znižaš glasnost!",audio_volume_down,True
+Glej tudi drugo možnost: proslab še malo nižji.,audio_volume_down,True
+"Prosim, znižaj glasnost, ker mi je preveč.",audio_volume_down,True
+"Pogleji si okoli, preveč je glasno. Znižaj glasnost, prosim!",audio_volume_down,True
+"Preveč mi je glasno. Prosimo, utiši ga.",audio_volume_down,True
+"Preveč glasno je, prosim tebi znižaj glasnost. Moja glava joči.",audio_volume_down,True
+"Tišino, prosim znižaj glasnost še malo več.",audio_volume_down,True
+"Koliko še? Znižaj glasnost, da ne bo več preveč.",audio_volume_down,True
+"Glej, jaz imam slabo slušnjo. Znižaj glasnost, da ne bi morec!",audio_volume_down,True
+"Tišino, prosim, znižaj glasnost v filmu.",audio_volume_down,True
+Lahko lahko govoriš tišje?,audio_volume_down,True
+"Preglasno je, proslji znižaj glasnost.",audio_volume_down,True
+"Tiši se, lahko govoriš tišje?",audio_volume_down,True
+"Ne morem več slišati iz obrazca. Prosim, znižaj glasnost!",audio_volume_down,True
+"Glasnost je preveč, znižaj jo!",audio_volume_down,True
+"Tiha noč, tiha hiša. Prosim, znižaj glasnost, kjer se razume tudi sosedovi.",audio_volume_down,True
+Prosim lahko znižaš glasnost.,audio_volume_down,True
+"Glavni zvuči preveč. Znižaj glasnost, da lahko govorimo bolj prijetno.",audio_volume_down,True
+"Naredi si težji? Utishiš glasnost, da se lahko čujejo vsebne besede.",audio_volume_down,False
+Glede do težavnosti pogovora lahko utišiš glasnost.,audio_volume_down,True
+"Zaželim si lažje. Znižaj glasnost, prosim.",audio_volume_down,True
+Lahko znižaš glasnost tudi še dosti.,audio_volume_down,True
+"Tišajte, prosim!",audio_volume_down,True
+Prosim znižaj še nekaj glasnosti.,audio_volume_down,True
+"Glej, jaz sem še za nekaj časa v stanovanju. Prosim, znižaj glasnost, da mi ne bomo prepoznali, ko pridejo doma.",audio_volume_down,True
+"Tišina je pomembna. Znižaj glasnost, da bi bila še bolj ustrezna za naše slišanje.",audio_volume_down,True
+"Glej tvojega sosednika, kako prelepo tiše govori. Znižaj glasnost.",audio_volume_down,True
+Tiha bo boljše za čustva. Utišaj glasnost!,audio_volume_down,True
+"Pokaži mirujoče ljudstvo, kako lahko govorimo tiše, čeprav smo že dolgo pripravljeni k komunikaciji. Utišaj glasnost!",audio_volume_down,False
+"Tiškejši zvok bo bolj ugoden za nasilne človeke, ki so se vrili v stanovanjski blok.",audio_volume_down,False
+Ti ni treba biti tako gromahen; lahko bi si utišal glasnost.,audio_volume_down,True
+"Glej, preveč glasno, znižaj glasnost.",audio_volume_down,True
+"Želim biti samostojen v svojem domu. Prosim, znižaj glasnost, da ne bom prepoznan medtem, ko rahajo.",audio_volume_down,False
+"Znižaj glasnost, lahko še malo.",audio_volume_down,True
+"Preveč glasnosti me omrakuje. Znižaj jo, prosim!",audio_volume_down,True
+Prek glasnost ni dobro za uši. Utišaj ga!,audio_volume_down,True
+"Znižaj glasnost, da bo še lahek za slušanje.",audio_volume_down,True
+"Prosimo, znižaj glasnost le nekaj časa.",audio_volume_down,True
+"Utišaj glasnost, mi še nemamo dovoljeno veliko prostora za razgovor.",audio_volume_down,True
+"Ne morem več početi, ker ste preglasni. Prosim, znižaj glasnost!",audio_volume_down,True
+"Preden se začne biti prevrnjen od previsoke glasnosti, znižaj jo že zdaj.",audio_volume_down,True
+"lahko znižaš glasnost
+ lahko si tišiš glasnosti
+utishi glasnost 
+prosim znižaj glasnost jožefu 
+jožefe, prosim znižaj glasnost",audio_volume_down,True
+"Poglej, če ni prevelo glasno, lahko ga biti utišaš.",audio_volume_down,True
+"Glej, kako glasnost onesnaža našo pogovorno vzdušje. Znižaj jo!",audio_volume_down,True
+"Prosim, znižaj glasnost za boljše razumevanje.",audio_volume_down,True
+"Glede na to, da se mi počasi boja glasa. Prosimo znižaj zvok!",audio_volume_down,True
+"Znižaj glasnost, prosim!",audio_volume_down,True
+"Tihač, tihač, prekliči se mi, znižaj glasnost!",audio_volume_down,True
+"Lahko prenehaš čimlaš, da se počutijo vsi drugi?",audio_volume_down,False
+Tišina je potrebna za boljše razumevanje.,audio_volume_down,False
+"Prevelo je preglašenega. Znižaj glasnost, če hočeš mirniji pogon.",audio_volume_down,True
+Prosim lahko znižaš glasnost?,audio_volume_down,True
+"Prosim, znižaj glasnost še enkrat.",audio_volume_down,True
+"Pomni se, kako težko morebiti slušati, ko je glasnost previsoka? Znižaj jo, prosim!",audio_volume_down,True
+"Znižaj glasnost, še bolj se začnem razumeti.",audio_volume_down,True
+Želim čutil manj glasnosti. Lahko ji znižaš?,audio_volume_down,True
+Lahko še enkrat utišiš glasnost?,audio_volume_down,True
+"Prosim, znižaj glasnost, jaz bom lahek.",audio_volume_down,True
+"Prosim tebi, znižaj glasnost, ker mi je bilo preveč.",audio_volume_down,True
+Glasnost je prevelik. Znižaj ga!,audio_volume_down,True
+"Prosim, da bi lahko imel manjši glas.",audio_volume_down,True
+"Želim, da bi bilo le tudi še kakšen odstopenje manj glasnosti. Prosim, znižaj jo!",audio_volume_down,True
+"Preglasno je, znižaj glasnost še toliko.",audio_volume_down,True
+Glede tvojemu opozorilu lahko znižamo glasnost.,audio_volume_down,False
+"Prosim, znižaj glasnost.",audio_volume_down,True
+"Želim manjše glasnice, prosim znižaj glasnost.",audio_volume_down,True
+Lahko utišiš glasnost.,audio_volume_down,True
+"Lahko se posmehujes, če znižaš glasnost?",audio_volume_down,True
+"Lahko bi lahko govoril tiše. Znižaj glasnost, prosim.",audio_volume_down,True
+Želim biti kralj miru. Lahko bi lahko znižal glasnost? Prosim.,audio_volume_down,False
+"Tudi jaz imam težave z glasnostjo. Prosim, znižaj jo malo več.",audio_volume_down,True
+Prosim znižaj zvok na polovico.,audio_volume_down,True
+"Glej, lahko bi slišal bolj priučeno. Znižaj glasnost.",audio_volume_down,True
+"Pozimka je tu, znižaj glasnost, ne bi me bilo lepo.",audio_volume_down,True
+Ti še ni dovolj utišano? Lahko ji povečamo še?,audio_volume_down,False
+Preveč glaso bo neugodno za vsakoženo oko. Pogažimo glasnost nazaj.,audio_volume_down,True
+Glasnost je preveč. Znižaj jo še nekaj.,audio_volume_down,True
+Lahko utišiš glasnost?,audio_volume_down,True
+"Prosim, znižaj glasnost brez daljšega čakanja.",audio_volume_down,True
+"Tiha je boljši. Prosim, znižaj glasonost še enkrat.",audio_volume_down,True
+"Glej, jaz sem že dovolj slabeval glasnost. Prosim, lahko bi si pripomnil, da jo znižaš še bolj.",audio_volume_down,True
+"Prosim, znižaj glasnost, tako bi lahka slišala tvoje besede.",audio_volume_down,True
+"Glej, bi se miruval, lahko utišaš glasnost.",audio_volume_down,True
+"Utišaj glasnost, torež me bo boljla.",audio_volume_down,True
+"Znižaj glasnost, prosim.",audio_volume_down,True
+"Če je v vašem okolju preveč glasnega, prosim, lahko bi si pomagal, če znižaš glasnost.",audio_volume_down,True
+"Slišati se moramo, ampak ne preveč. Lahko znižaj glasnost, prosim.",audio_volume_down,True
+"Glej, morebiti si preveč glasn. Znižaj glasnost, da bi se mi počasi razgovoril.",audio_volume_down,True
+"Želim še enkrat prositi: znižaj glasnost, lahko govoriš tišje?",audio_volume_down,True
+Znižaj glasnost!,audio_volume_down,True
+Glejvaš premalo. Znižaj glasnost.,audio_volume_down,True

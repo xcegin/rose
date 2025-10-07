@@ -1,0 +1,101 @@
+text,label,passed_revision
+ฉันต้องการตั๋วเรือไปภูเก็ต,transport_ticket,True
+ช่วยหาตั๋วน้ำเดี่ยวไปสุขุมวิทได้ไหม,transport_ticket,True
+ตอนนี้มีตั๋วหลอดไปหัวหินประจำวันที่ไหนบ้าง,transport_ticket,True
+แสดงข้อมูลตั๋วมอเตอร์เวย์ไปชลบุรีให้ฉันเห็น,transport_ticket,True
+ค้นหาราคาตั๋วรถเดินทางไปสุราษฎร์ธานีในวันที่ 15 October,transport_ticket,True
+จองตั๋วน้ำเดินเรือจากภูเก็ตรไปกรุงเทพ,transport_ticket,True
+คุณสามารถช่วยแนะนำทางเลือกด้านบิลเลต์ train และ bus จากหัวหินไปประจวบได้ไหม,transport_ticket,True
+โปรดแสดงรายละเอียดตั๋วรถไฟไปนครศรีธรรมราชให้ฉันเห็น,transport_ticket,True
+จองตั๋วรถเมล์จากกรุงเทพไปเชียงใหม่สำหรับวันพฤหัสบดี,transport_ticket,True
+แสดงรางวัลตั๋วน้ำทางราชพัฒนาให้ฉันดูหน่อย,transport_ticket,False
+ช่วยจองตั๋วยานเข้าวัดพระแก้วมาศ,transport_ticket,True
+ฉันอยากได้ตั๋วเรือไปภูเก็ต,transport_ticket,True
+แสดงตั๋วน้ำมัดจำให้ฉันดูก่อน,transport_ticket,True
+ให้เยี่ยมชมตั๋วมอเตอร์ไซค์ที่มีอยู่บ้าง,transport_ticket,False
+บอกฉันว่าโปรแกรมของตัวฉันมีราคาเป็นอย่างไรกับ,transport_ticket,False
+จำเป็นจะได้ตั๋วงานบินจากกรุงเทพไปฮ่องกงในวันศุกร์นี้,transport_ticket,True
+ฉันอยากเห็นตั๋วเดินทางของฉันในเที่ยวเพลิงจากกาญจน์ไปศรีราชา,transport_ticket,True
+จองตั๋วมินิบัสไปขอนแก่นให้ฉันภายในวันนี้,transport_ticket,True
+แสดงราคาตั๋วมินิบัสไปกรุงเทพให้ฉันเห็น,transport_ticket,True
+อาจารย์ จองตั๋วรถไฟชั้นสามไปสุโขทัยสำหรับวันพุธนี้ได้,transport_ticket,True
+ฉันอยากจะไปเยียวย่านาแข้ง ถึงเวลาไหนดีบ้าง,transport_ticket,True
+ตั๋วรถเมล์จากภาคเหนือไปกรุงเทพสำหรับบุญวันมารดา,transport_ticket,True
+ขอบพระคุณช่วยโปรดเติมเงินลงในตั๋วรถไฟของฉันแทนฉันได้ไหม,transport_ticket,True
+ฉันอยากทราบเวลาเดินทางของรถไฟจากสุพรรณบุรีไปกรุงเทพ,transport_ticket,True
+ฉันอยากจะจองตั๋วเครื่องบินไปฮ่องกงในวันที่ 15 มีนาคม,transport_ticket,True
+คุณจะช่วยจองตั๋วงานรถไฟไปหัวหินกี่ใบด้วย,transport_ticket,True
+ฉันอยากซื้อตั๋วมาเชียว,transport_ticket,True
+คิดเห็นว่าฉันควรรับตั๋วมอเตอร์เวย์จากกรุงเทพไปสุราษฎร์ทานี่ดี,transport_ticket,True
+ฉันต้องการซื้อตั๋วรถไฟไปกรุงเทพวันอังคารนี้,transport_ticket,True
+ตั๋วรถเมล์ไปขอนแก่นกี่ชั่วโมงแล้ว?,transport_ticket,True
+ฉันต้องการจองตั๋วรถโดยไปขอนแก่นในวันพฤหัสบดี,transport_ticket,True
+ฉันอยากซื้อตั๋วเรือไปภาคใต้,transport_ticket,True
+จองตั๋วรถประจำทางจากเชียงใหม่ไปอุตราด,transport_ticket,True
+แสดงราคาตั๋วรถเมล์ไปอุดรธานี,transport_ticket,True
+ค้นหารอบเที่ยงของตั๋วระเบิดไปสุพรรณบุรี,transport_ticket,True
+จองตั๋วมาเลเว่นไปเชียงใหม่,transport_ticket,True
+ฉันต้องการซื้อตั๋วเรือจากภูเก็ตไปกรุงเทพ,transport_ticket,True
+เขียนชื่อและเบอร์โทรศัพท์ของฉันลงในระบบหลังจากจองเสร็จ,transport_ticket,False
+ข้อมูลตั๋วระหว่างประเทศไปญี่ปุ่นและไทยให้ฉันดู,transport_ticket,True
+บันทึกชื่อฉันลงในระบบและจองตั๋วรถโดยไปสงขลาวันเสาร์กลางวัน,transport_ticket,True
+จองตั๋วรถไฟชั้นสามไปอุดรธานีให้ฉันห้าพระองค์,transport_ticket,True
+ช่วยหาตั๋วเดินทางอุบลราชธานีได้ไหม,transport_ticket,True
+จองตั๋วเรือจากภูเก็ตรไปกรุงเทพในปีใหม่นี้,transport_ticket,True
+จองตั๋วขบวนรถไฟไปเชียงรายวันนี้,transport_ticket,True
+ฉันกำลังมองหาเส้นทางและราคาเติมเงินของรถไฟฟ้ามาสุขุมวิท-สุวรรณภูมิ,transport_ticket,True
+ฉันต้องการซื้อตั๋วรถไฟไปเชียงใหม่,transport_ticket,True
+คุณสามารถแนะนำทางเลือกของตั๋วน้ำเดี่ยวหรือกลุ่มได้อะไรบ้าง,transport_ticket,False
+ค้นหารอบเที่ยวงานของรถไฟไปสุพรรณบุรี,transport_ticket,True
+แสดงตัวอย่างราคาตั๋วมารู้ชัดก่อนจะทำการจอง,transport_ticket,True
+จองตั๋วงานเฟอร์รีไปเขาสามร้อยยอดสำหรับสองคน,transport_ticket,True
+จองตั๋วมาเล็กขนนกไปกรุงเทพในช่วงเทศกาลสงกรานต์,transport_ticket,True
+ฉันอยากซื้อตั๋วเรือไปสุราษฎร์ธานี,transport_ticket,True
+ตอบกลับว่าได้มีการจองตั๋วน้ำเสียแล้วสำหรับผู้โดยสาร 3 คน,transport_ticket,True
+แสดงราคาตั๋วเรือไปโพธิ์เปลือย และเวลาเดินทาง,transport_ticket,True
+ข้อมูลตั๋วรถโดยไปตรังและช่วงเวลา,transport_ticket,True
+ค้นหาตั๋วมอเตอร์เวย์ไปชุมพร สำหรับวันที่ 15 พ.ค.,transport_ticket,True
+ตอนนี้มีตั๋วรถประจำทางจากเชียงรายไปภาคกลางอยู่ไหม,transport_ticket,True
+ติดต่อผู้ขายเพื่อประสงค์ซื้อบัตรโดยสารในวันที่กำลังมา,transport_ticket,True
+แนะนำเส้นทางและระยะเวลาสมรรถภาพของตั๋วม้าขี่,transport_ticket,True
+ขอแสดงตั๋วเรือโดยสารจากสุราษฎร์ธานีไปเกาะสมุย,transport_ticket,True
+จองตั๋วเรือจากภูเก็ตไปพังงาวันศุกร์นี้,transport_ticket,True
+ตั๋วรถโดยไปขอนแก่นวันที่ 15 มีนาคม,transport_ticket,True
+แสดงตั๋วเรือลากรุงเทพไปสุโขทัยให้ฉันดู,transport_ticket,True
+จองตั๋วแท็กซี่ไปอุทยานแห่งชาติ,transport_ticket,False
+ฉันอยากซื้อตั๋วรถไฟไปเชียงใหม่,transport_ticket,True
+จองตั๋วเรือไปฝรั่งเศสสำหรับครอบครัว 3 คน,transport_ticket,True
+ฉันต้องการตรวจสอบกำลังงานของตั๋วน้ำเต็มรูปแบบ,transport_ticket,True
+เลขที่ซื้อตั๋วเฟอร์รีไปเกาะสมุย,transport_ticket,True
+เล่าแผนที่ช่องทางไปอุตรดิตถ์,transport_ticket,True
+ฉันอยากซื้อตั๋วรถไฟไปภูเก็ตราวกับวันอังคารหน้า,transport_ticket,True
+ค้นหาราคาตั๋วเที่ยวยานพาหนะไปสงขลา,transport_ticket,True
+ฉันต้องการซื้อตั๋วเรือไปภูเก็ต,transport_ticket,True
+ฉันพึงปรารถนาใช้บริการตั๋วรถเมล์ไประยอง,transport_ticket,True
+ฉันต้องการซื้อตั๋วแอร์เรือไปภูเก็ต,transport_ticket,True
+แนะนำเส้นทางและราคาตั๋วรถประจำทางไปพุทธมณฑล,transport_ticket,True
+แสดงตั๋วรถเมล์จากกรุงเทพไปสุราษฎร์ธานีให้ฉันดู,transport_ticket,True
+ฉันต้องการซื้อตั๋วรถไฟไปเชียงใหม่วันศุกร์นี้,transport_ticket,True
+ค้นหารายละเอียดตั๋วรถยนต์ลงหลวงจากกรุงเทพไปเชนไร,transport_ticket,True
+ช่วยจองตั๋วเดินทางจากกรุงเทพไปภาคเหนือด้วยครับ,transport_ticket,True
+ช่วยขอหมายเลขตั๋วนั่งของฉันในเที่ยวบัสไปเชียงใหม่ได้ไหม,transport_ticket,True
+ผมจะออกกำลังกายและต้องการตั๋วน้ำเย็ทเป็นของฝา,transport_ticket,False
+ฉันต้องการจองตั๋วเรือโดยสารไปกลางเมือง,transport_ticket,True
+แสดงตั๋วเครื่องบินของฉันเพื่อตรวจสอบระยะเวลาเดินทาง,transport_ticket,True
+ฉันต้องการซื้อตั๋วรถไฟไปเชียงใหม่วันพุธนี้,transport_ticket,True
+จองตั๋วเรือท่าเหมืองไปกระบี่สำหรับ 2 คน,transport_ticket,True
+แสดงตัวอย่างตั๋วรถไฟชั้นหนึ่งไปอุตรดิตถ์ให้ฉันเห็น,transport_ticket,True
+แนะนำเส้นทางและเวลาในการเดินทางด้วยรถไฟจากชุมพลไปสมุทรสงคราม,transport_ticket,True
+แนะนำผ่านทางไหนที่ดีที่สุดสำหรับตั๋วมachine learning model,transport_ticket,False
+ช่วยเรียกตั๋วมายาวอารีไปสุราษฎร์ธานีวันที่ 25 ม.ค. ครับ,transport_ticket,True
+ช่วยจองตั๋วมาเลิฟไปเชียงใหม่ให้ฉันได้ไหม,transport_ticket,True
+ตั๋วรถไฟชั้นสามไปสุโขทัยในวันนี้,transport_ticket,True
+กรุณาจองตั๋วรถไฟไปภาคเหนือสำหรับวันพุธนี้,transport_ticket,True
+จองตั๋วรถเมล์ไปอุดรธานีสำหรับวันเสาร์นี้,transport_ticket,True
+ขอช่วยเหลือในการจองตั๋วน้ำเร็วมายังภูเก็ต,transport_ticket,True
+ฉันอยากซื้อตั๋วรถไฟไปกรุงเทพ,transport_ticket,True
+ให้เห็นผลงานตั๋วน้ำเต้าหลวงไปพิษณุโลก,transport_ticket,True
+ขอบคุณค่ะ พรุ่งนี้จะเอาตั๋วรถไฟมาเลย,transport_ticket,True
+นะจำเลยค่าตั๋วรถไฟช่วงเที่ยวง่าย,transport_ticket,True
+ฉันอยากได้ตั๋วเรือจากกรุงเทพไปเชียงใหม่,transport_ticket,True
+จองตั๋วรถไฟชั้นสามไปเชียงใหม่วันเสาร์,transport_ticket,True

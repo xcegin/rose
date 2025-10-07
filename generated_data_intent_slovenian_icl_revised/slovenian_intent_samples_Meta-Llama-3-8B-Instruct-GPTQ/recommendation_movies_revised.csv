@@ -1,0 +1,103 @@
+text,label,passed_revision
+Najlepše romantike so zdaj na ekranu. Priporočamo ti nekaj lepež!,recommendation_movies,True
+"Za nočni program smo našli nekatere super filmove. Urnik filmov za noč: ""Mesto mrtvi"" + ""Srebrna nit"". Ti si spodbudila?",recommendation_movies,True
+Predlagajo mi nekaj novega na pogonskem kanalu Netflix?,recommendation_movies,True
+"Najlepše romantike, kar lahko vidimo aktualno v Kinoteihu!",recommendation_movies,True
+"Štiri večerja v tednu, številne filmove. Priporoči mi nekaj lepo razgibano kriminalističnih trilerjev.",recommendation_movies,True
+Oli ali imajo dogodka na Slovenskem gradu? Kateri filma bodo tam?,recommendation_movies,True
+Predlagat sva dogodka. Toreta je treba razenjevalnik. Oli kdo ima takrat?,recommendation_movies,False
+"Oli, jaz sem želel več informacij o slovenski filmski industrijii... Kateri filmi so izšli letos?",recommendation_movies,True
+"Predvajaj neko super triler, da bom ostal z njim vse noč.",recommendation_movies,True
+Priporoči mi nekaj dobrih filmskih naslovov za večer.,recommendation_movies,True
+"Imate seznam filmov, da lahko izberem tiste, kar mi bo všeč. Predlagajo mi nekatere novice.",recommendation_movies,True
+Ali imate priporočila za nove filmske uspehe?,recommendation_movies,True
+"Priporoči mi nekaj novo lepežke, ki jo še ni videl.",recommendation_movies,True
+"Predlagajo ti filmske naslovce, da bi si ogledel neki nova filma.",recommendation_movies,True
+"Predviden je film ""Petelinji Zajtrk"". Da li ti razume tisto glavno besedo? Predvajaj ga, prosim!",recommendation_movies,False
+Priporoči mi nekoga odličnega akcijskega filma!,recommendation_movies,True
+Predlagajo ti nekaj nova filma iz letnika.,recommendation_movies,True
+Rekomendiram ti filme po vaši zanimanosti. Kateri želiš še pogledati?,recommendation_movies,True
+Mi lahko priporočaš dobre filme iz zgodovine?,recommendation_movies,True
+Rekomendacijska seznama za nočne filmske pogodbe?,recommendation_movies,True
+"Predlagajo ti nekaj nova filma, da si jo še bolje izkusil.",recommendation_movies,True
+"Predvajati tiste filme, ki jih vidim na spletni strani ""kinoteck"".",recommendation_movies,True
+Ali si že videl novo filme? Priporočati bi ti nekaj dobrih.,recommendation_movies,True
+"Nastaviti si grem, da bom dobil nekatere dodatne informacije o novih filmskih uspehih! Obvesti me o njegovem premieru!",recommendation_movies,True
+Mi lahko še vedno priporočamo velike klasične filme. Kateri tvoj je na vrhu?,recommendation_movies,True
+"Gledeboval sem po YouTubeju, ampak ni več tam istega. Priporočujem ti nekaj svetlobeja, ki so pa že dokončani. Mi lahko priporočaš dobro dramo?",recommendation_movies,True
+"Najlepši romantiki, koliko jih imate? Priporočite mi nekaj novele, da bi jo videla.",recommendation_movies,True
+"Nisi našla nobenega filma, ki bi ti bil všečen. Priporočena bom ti nekaj novejših produkcij.",recommendation_movies,True
+"Tvoje nove opuske filmskega dneva - najbolje gredo s skupino prijateljev! Poveži te, če imas dostop do projektorja!",recommendation_movies,False
+"Predlagajo mi nekaj interaktivnih filmov s tisto ekipo, da bomo se lajšili?",recommendation_movies,True
+"Priporoči mi nekaj dobrih akcijskih filmov, ki so bile izdane letos.",recommendation_movies,True
+Koliko znanih filmov bi ti bilo treba za weekend? Ali si že videl nekaj novega?,recommendation_movies,True
+Kdo bi ti bil drugi mož letos? Ali naj gledam ta film.,recommendation_movies,False
+"Pomembne rekomendacije: Oli čisto izbranega filma za večer. Ali si že videl ""Titanic""?",recommendation_movies,True
+"Predlagajo čisto novo romantiko! Priporoči mi nekaj novega, kar pa ni že znano!",recommendation_movies,True
+"Mi imamo novo letovalnico z več kot 1000 filmami. Olli pa ti pomozemo našel tistega, ki ti bo všeč!",recommendation_movies,True
+Naloga: Priporoči namreč en neizgodbilen akcijski film z veliko ekspanzivnostjo!,recommendation_movies,True
+Kdo bi lahka razrekomendacije filmskega programa?,recommendation_movies,True
+"Priporoči mi nekaj nova filma, ki so bili izdani letos.",recommendation_movies,True
+"Mi imamo tisto, kar potrebuješ: fincijske trilerje z Janejem Smithom.",recommendation_movies,True
+Mi lahko rekomendiram filme s podobnim žanrom.,recommendation_movies,True
+"Naredi seznam filmskih naslovce, da bi si izbral novo knjigo.",recommendation_movies,False
+"Oli nekatere filme, ki bodo za nas vsak dan drugačne.",recommendation_movies,False
+"Predložimo ti dve njuni romantiki s klasičnimi junaki! Poželite, da bodo vaše oči veseli!",recommendation_movies,True
+Navedite mi še enega filma z glavnim junakom Janezjem.,recommendation_movies,True
+"Ker sem užival v teh temu filma, ti bi lahko priporočal filme z akcijskim žanrom.",recommendation_movies,True
+Našli smo finančne pomožke za filmske projekte. Predložitve?,recommendation_movies,False
+"Še enkrat poglejte ""Petelinji zajtrk"", ampak tokrat z drugačnim videzom! Priporoči nam še nekaj tehnik brezgovorja.",recommendation_movies,False
+Odbere me pomembne informacije o aktualnem kino programu.,recommendation_movies,True
+Kako ocenjuješ filme na IMDB-u? Rekomendiram ti nekatere filmske klasike s višajo oceno.,recommendation_movies,True
+"Ali imate nekaj primerke dobrih akcijskih filmov, da bi mi rekli?",recommendation_movies,True
+Kje bi lahko pogledal nov znanstveni film?,recommendation_movies,True
+Kako imenovan film z Danilo Lazovićem?,recommendation_movies,False
+"Omogočeno namizje za iskanje novega filma. Nažal velja da te spodbujemo, da si ogledi nekaj novo!",recommendation_movies,False
+Oli kateri filmi so bili nominirani za nagrado Zlatna arena?,recommendation_movies,False
+Oli še kdo oglašuje novo produkcijo? Ali jo vidim že na ekranu?,recommendation_movies,False
+Kdo ima priporočilo za novo romantiko? Predlagajo ti nekaj sklepnejše.,recommendation_movies,True
+Kateri filmi se bodo prevajali v Sloveniji?,recommendation_movies,True
+"Želim videti, kdaj se bo našel čas za novo kinoizkaznjevanje. Kako ugasimo slike? Ali ima kdo enkrat pozabila, da smo se kdaj dogodili?",recommendation_movies,False
+"Predvajaj mi film, ker sem topla za domačo noč.",recommendation_movies,True
+"Ti bi si rad videl enega od teh filmov: [film1], [film2] ... Kateri te privablja?",recommendation_movies,True
+"Rekomendiram ti filme, ker si zanimal filmske novice. Kateri film tebi bi všeč? Najlepše romantike so zdaj na ekranu.",recommendation_movies,True
+Priporoči mi nekaj bolj znanih filmov iz letnika.,recommendation_movies,True
+"Recomendezimo ti nekatere odlične romantike, ki se danes vrtijo v Kinu City.",recommendation_movies,True
+"Kdo bi rekla, da bi bila tovelja najboljšega filma? Ali naj si še kdaj videl ""Pogodba""?
+Mi lahko priporočaš dobra drama!",recommendation_movies,True
+"Kdo ima naslov ""Petelinji zajtrk""? Predlagajo mi nekaj novega!",recommendation_movies,False
+"Priporočeno: ""Petelinji zajtrk"" - novo zvezda medijske svetlobe! Grem tu?",recommendation_movies,False
+Osmena želja: priporočiti mi novo kinožalost. Sodi iz letnika!,recommendation_movies,True
+"Imate smiselne filmove, ki bi mi bili všeč?",recommendation_movies,True
+Priporoči mi neke boljše dramske filme iz Evrope.,recommendation_movies,True
+"Petelinji zajtrk, prosim, da bi si pomagal z neskoncilnim seznamom filmske produkcije Slovenije. Oli, kateri filmi so bile posnete letos?",recommendation_movies,True
+"Želim pogledat filme iz letnika 2015. Kolika je šansa, da bi dobili nekatere od teh filmov?",recommendation_movies,True
+Predvajaj film ki bi bil finančiral vsak dan!,recommendation_movies,False
+Predlagani so ti še ena ali več filmov s podobnim slogom kot ta tvoj običajan film.,recommendation_movies,True
+"Priporočite mi nekaj novega, super filmskežurila!",recommendation_movies,True
+Najlepše akcione filmove so letos izšli. Priporočujem ti nekaj novoizdanega. Ali ti še ni zadovoljen?,recommendation_movies,True
+Priporoči mi nekakšne boljše filme iz tednjem oddaljenega sedanjca.,recommendation_movies,True
+Kateri filme priporočate za večer?,recommendation_movies,True
+"Glede na tvoje lastne okuse, lahko predlagamo še toliko boljše filme, kot ste že videli.",recommendation_movies,True
+"Tudi jaz bi radi pogledal ""Veliki""; potrebujem ustrezno preporoko! Predvajaj film, ki mu bo všeč tistemu, kot sem jaz!",recommendation_movies,True
+"Ima neki bolj priljubljen film, katerega glavna ženska lik je bila zelo lepa?",recommendation_movies,True
+"Oliguj, kdor si videl tistega filma s Charliejem Chaplinom?",recommendation_movies,False
+"Mi lahko priporočamo še enega dobrega filma, čebi imas čas za pogled.",recommendation_movies,True
+"Predlagam ti dva nova filma, ki sta sedanjega sezona dobili velika pohvala kritikov. Kateri tebi pa bolj všeč?",recommendation_movies,True
+Številne čarodelek na enem mestu. Kateri filme spremljajo Sloveniji? Ali ne?,recommendation_movies,False
+"Kako, če bi rekli, da ima Slovenija svoje kinožlikro. Oli kateri filmi igrajo v Slovenskem Gradcu? Razdelimo se!",recommendation_movies,True
+"Nalagiram nova šola filma! Kako mislis, da bomo spodbudili vaš interes?",recommendation_movies,False
+"Koliko še časa potrebuva tistega filma, da bi ga videl? Ali ti pomaga svetovanje filmskega programa?",recommendation_movies,False
+Kdo ima dostop do seznamkov s Sloveniji? Kako bi lahko začela iskat filme po njim?,recommendation_movies,False
+"Predlagajo mi nekaj nove romantike, ki so jo že našli zelo primerna!",recommendation_movies,True
+"Tudi jaz mislim, da bi bil odličen pompon za to filmsko dogodka. Kdo si?",recommendation_movies,False
+"Kupite ti film, ker pa še ni videl.",recommendation_movies,False
+"Oligujem, kdo ima znalače za filmske kritike?! Mislim, da bi bila zanimiva recenzija za ""The Shawshank Redemption"".",recommendation_movies,True
+"Oli, ampak težka izbira med tremi filmskimi naslovi: ""Vrnitev na dvorišče"", ""Slovenci"" ali ""Življenje brez upora""? Kateri bi ti bil razumljivo bolj?",recommendation_movies,True
+"Oli ti rekla katere filme bi lahko priporočala?
+Kako si? Ali ti je treba filmska žanrski opis?",recommendation_movies,True
+Kateri filmi so aktualno na šolskem festivalu?,recommendation_movies,True
+"Pomozite mi našel film z naslovom ""Petelinji zajtrk"".",recommendation_movies,True
+Koliko boljšega filmskega nasvetja? Oli pa še kateri filma zelo ureadeno?,recommendation_movies,True
+"Naredite seznam svetega, da bom lahko še danes izbral novo film.",recommendation_movies,True
+"Nareden film je bil ''Inception'' z Christianom Baleom. Je to veliko delavnica, ampak jo moraš videti, ker je neopazna!",recommendation_movies,False

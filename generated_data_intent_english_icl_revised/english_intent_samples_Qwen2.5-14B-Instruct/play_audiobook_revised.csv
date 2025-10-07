@@ -1,0 +1,364 @@
+text,label,passed_revision
+"continue reading the latest downloaded audiobook
+unpause the historical fiction story
+go back to the fantasy series audiobook
+carry on from when it paused itself
+get me back into the crime drama audiobook
+recommence the adventure tale I had stopped earlier",play_audiobook,True
+"keep going with the thriller I had open before
+restart at the same point in the non-fiction title
+unpause the historical narrative exactly where it ended
+get back into the crime drama starting now
+bring back the tech innovation podcast session
+return to the middle of the classic literature piece",play_audiobook,True
+keep going from when I stopped the audio narration earlier,play_audiobook,True
+"continue my latest audiobook
+please resume where i left off in my story
+start over with the last paused audiobook episode
+keep going with the thriller novel i stopped earlier
+restart the chapter three of my current audiobook listen
+pick up right after the break in my daily audiobook session",play_audiobook,True
+"play the latest downloaded audiobook
+unpause the mystery novel I started earlier
+carry on with the lecture series I had paused
+reactivate the science fiction audiobook I stopped midway
+go back to the thriller audiobook I put on hold
+return to the historical biography audiobook I interrupted",play_audiobook,True
+"play_the_last_chapter_of_my_book
+carry_on_from_where_i_left_in_that_history_tome
+reactivate_and_continue_with_my_current_narrative_selection
+rewind_only_slightly_then_resume_reading_out_loud
+get_back_to_listening_to_my_biography_right_now
+let_me_hear_more_from_my_recently_stopped_fiction_work",play_audiobook,True
+restart playback of the current audiobook,play_audiobook,True
+restart playback of the non-fiction ebook at the beginning of part two,play_audiobook,True
+"continue reading the thriller story from earlier today
+unpause the historical drama audiobook
+begin again at the start of the adventure tale
+carry on with the economics discussion from before
+reactivate the self-help guide audiobook
+go back to the poetry collection I stopped at",play_audiobook,True
+"play the next part of the economics lecture
+carry on from the break point in the self-help guide
+return to the crime drama audiobook
+proceed with the historical fiction I stopped earlier
+reactivate the romance novella from yesterday's session
+move forward in the adventure tale without interruption",play_audiobook,True
+"continue reading the digital audiobook
+unpause my ongoing audiobook
+go back to the last saved spot in the audiobook
+reactivate the previously stopped audiobook episode
+keep going with the same title audiobook
+bring back the interrupted audiobook sequence",play_audiobook,True
+"continue the thriller audiobook uninterrupted
+unpause the non-fiction book for me
+get back to the business strategy guide
+re-engage the classic literature selection
+carry on from the most recent episode of the crime drama",play_audiobook,True
+"play my saved spot in the mystery novel
+unpause the historical fiction I had going
+return to the sci-fi thriller before it stopped
+reactivate the romance series at the exact place
+reboot the fantasy world right from when it halted
+relaunch the crime drama exactly where I ended",play_audiobook,True
+"listen to more of the audiobook
+pick up right after this point in the audiobook
+resume reading out loud from the audiobook
+carry on with the narration of the audiobook
+go back to the audiobook where I stopped
+let's hear what happens next in the audiobook",play_audiobook,True
+please resume the last paused chapter of the audiobook,play_audiobook,True
+"play my saved audiobook position
+unpause my ongoing mystery audiobook
+carry on from there in the science fiction tale
+return to reading my non-fiction title
+reactivate playback for the fantasy series
+get back into the rhythm of the spoken word narrative",play_audiobook,True
+(play_the Audiobook),play_audiobook,True
+play the latest downloaded audiobook right away,play_audiobook,True
+"listen to where I stopped in the mystery thriller
+carry on from the interrupted point in the biography
+reactivate the fantasy series at its most recent position
+reinitiate playback for the crime story I was into
+return to the self-help guide right before the break",play_audiobook,True
+"play_the_last_downloaded_audiobook
+resume_playback_of_my_current_book
+keep_going_with_that_novel_i_was_hearing_yesterday
+unpause_and_continue_reading_from_where_it_stopped
+get_back_to_listening_to_my_recently_paused_story
+press_resume_on_the_literature_title_i_left_midway",play_audiobook,True
+分隔。这些指令覆盖从继续上一次暂停的书籍到重新开始某本具体的著名文学作品等多种场景。,play_audiobook,False
+keep going from where I had stopped earlier today,play_audiobook,True
+"play_the_next_chapter_of_my_currentaudiobook
+unpause_my_saved_place_in_this_book
+keep_going_with_today_s_episode_from_my_story
+move_to_where_I_stopped_last_time_on_audio_playback
+press_continue_for_my_previously_paused_narrative_session
+advance_to_my_recent_spot_within_the_ebook_production_process",play_audiobook,True
+"play_the_last_heard_chapter_from_my_book
+unpause_and_continue_listening_to_my_story
+carry_on_with_where_i_left_off_in_that_novel
+reactivate_my_audio_session_for_today_s_reading
+press_play_right_after_the_spot_i_stopped_at
+return_me_back_to_playing_my_saved_progress",play_audiobook,True
+"continue reading the mystery novel audiobook
+unpause my ongoing audiobook session
+return to the point I had reached earlier in the audiobook
+carry on with the audiobook episode
+go back to the place where I ended my audiobook listen
+reactivate the audiobook playback from where I was interrupted",play_audiobook,True
+"play_the_melody_from_my_current_audiobook
+pick_up_where_i_left_off_with_wuthering_heights
+carry_on_playing_that_thriller_story
+reactivate_my_last_heard_chapter_in_fantasy_book
+reinitiate_reading_of_recently_stopped_novel
+press_play_again_for_my_previous_audio_session",play_audiobook,True
+pick up the narrative thread for the science fiction story,play_audiobook,False
+play the next part of the mystery novel audiobook I have queued up,play_audiobook,True
+play the next part of the historical fiction audiobook I paused earlier,play_audiobook,True
+play the next part of the self-help audiobook I had earlier,play_audiobook,True
+"keep it going for the science fiction audiobook
+reactivate the historical biography audiobook from the last spot
+reinitiate streaming of the fantasy series audiobook
+press resume on the non-fiction ebook
+relaunch the crime drama audiobook right after the cliffhanger",play_audiobook,True
+keep going from where I stopped in the middle of this audiobook,play_audiobook,True
+"restart the audiobook starting from the introduction part
+resume playback of the mystery novel I had going earlier
+keep playing the next segment of my ongoing audiobook experience",play_audiobook,True
+"play_the_next_chapter_of_my_current_book
+unpause_and_play_from_where_i_stopped_in_the_story
+resume_reading_out_loud_from_my_last_audio_session
+carry_on_with_the_novel_after_this_break
+go_back_to_playing_that_fascinating_nonfiction_title
+let_me_continue_listening_to_my_favorite_author_s_work",play_audiobook,True
+"play_the_last_chapter_of_my_book
+carry_on_from_where_it_stopped_in_history_of_science
+reactivate_and_play_my_current_novel
+unpause_my_favorite_biography_audiobook
+get_back_to_listening_to_financial_advice_podcast_as_audio_book
+reinitiate_storytelling_mode_for_my_recently_added_tale",play_audiobook,True
+"play_audiobook_from_start
+resume_reading_my_fiction_book
+keep_going_with_nonfiction_title
+reactivate_the_currently_paused_story
+reinitiate_playback_on_queued_narrative
+press_resume_for_last_known_position_in_audio_content",play_audiobook,True
+(play_the_melody_song_from Audiobook does not fit the pattern but is included based on your instruction) play the theme song from my audiobook,play_audiobook,True
+keep going from when I paused my audiobook,play_audiobook,True
+"play the next part of my audiobook
+unpause the historical biography I was just hearing
+keep going from when it stopped mid-chapter
+reactivate the fantasy epic right at the suspenseful moment
+get back into the flow of the self-help guide
+return to the adventure tale exactly where it ended",play_audiobook,True
+start over the latest thriller audiobook from audible,play_audiobook,True
+"""分隔。这些句子均符合给定的例子格式，并围绕着开始、继续或重新激活某一特定类型的书籍或具体的音频内容来构建意图“play_audiobook”。",play_audiobook,False
+"keep the narrative flowing for my ongoing audiobook
+carry on with the tale after pausing it earlier
+reactivate the playback of the most recent section of my audiobook
+bring back the voiceover from the moment I stepped away
+return to the segment just before my interruption during the audiobook",play_audiobook,True
+"carry on from the point I stopped listening
+reactivate the audiobook session
+recommence reading out loud from the saved spot
+return to the ongoing audiobook narrative
+press play again at the end I reached
+unpause the tale within the digital pages",play_audiobook,True
+"play the next part of my ongoing tale
+reactivate the flow of words for my active audiobook
+unpause the thread I'm following in this audiobook
+relaunch the session of my interrupted listen
+press play again at my most recent spot
+keep going after stopping midway through an episode",play_audiobook,True
+"play the next part of my ongoing audiobook
+return to the audiobook at my bookmarked spot
+reactivate playback for my favorite audiobook
+unpause the narration of the novel I've been following
+get back into the flow of my interrupted audiobook
+press play again on the title I had stopped earlier",play_audiobook,True
+"play the next part of my ongoing audiobook
+carry on from the point it stopped earlier today
+reactivate the narration for my favorite novel
+reinitiate playback at the exact spot I was before
+unpause the section right after I fell asleep
+advance to the segment following the one I heard",play_audiobook,True
+"continue the narration for the mystery thriller audiobook
+unpause the historical fiction novel i had started
+reinitiate playback at the exact point i paused before
+resume the gripping tale right from when i stepped away
+get back into the flow of the latest sci-fi audiobook I'm listening to",play_audiobook,True
+"continue my latest audiobook episode
+please resume where I left off in my story
+restart the chapter in my current audiobook
+keep going with the science fiction novel I have been reading
+start over the part before the break in my audiobook
+pick up right after the interruption in my audiobook",play_audiobook,True
+"'分割，但总共只需生成六个文本段落，无需编号。根据要求直接提供英文内容即可。下面是符合要求的六条指令：
+
+continue my previous audiobook episode",play_audiobook,True
+"carry on from the part I stopped at yesterday
+unpause the science fiction series I had started
+resume reading out loud the thriller book for me
+get back to the non-fiction title we were exploring
+return to the section just prior to the interruption",play_audiobook,True
+"play_the_last_chapter_of_my_book
+unpause_my_currently_playing_story
+carry_on_from_where_it_stopped_in_the_biography
+reboot_and_continue_with_my_history_lecture
+get_back_to_reading_my_recent_selection
+reactivate_playback_for_my_engaging_narrative",play_audiobook,True
+"pick up right there in the thriller series I started yesterday
+skip ahead ten minutes in my downloaded audiobook
+reinitiate the fantasy saga I put on hold for work earlier
+unpause the historical fiction piece I fell asleep during
+return to the crime narrative after checking notifications",play_audiobook,True
+"play the next part of my audiobook
+resume reading the latest downloaded audiobook
+reactivate playback for my ongoing audiobook listen
+go back to the audiobook after this interruption
+carry on with the previously listened-to audiobook section",play_audiobook,True
+keep going from where I paused in my favorite author's new release,play_audiobook,True
+"play_the_book_i_was_hearing_yesterday
+carry_on_with_my_recently_paused_story
+reactivate_and_continue_reading_from_where_it_stopped
+load_up_last_suspended_chapter_of_my_audio_title
+reinitiate_playback_at_my_previous_checkpoint_in_the_narrative
+bring_back_my_saved_place_in_today's_listening_session",play_audiobook,True
+"continue the epic adventure from when it froze
+reinitialize the classic literature read previously
+stream ahead in the podcast episode I interrupted
+bring me back to the latest sci-fi release
+return to the economics lecture after stopping briefly
+relaunch the tech innovation saga exactly there",play_audiobook,True
+(play_the_melody_song_from Audiobook does not fit within the specified context since it introduces an element - 'melody song' which is out of scope; thus omitted.),play_audiobook,False
+play the next part of the self-help audiobook without pausing,play_audiobook,True
+continue reading the current novel from earlier today,play_audiobook,True
+keep reading the mystery story audiobook from where it stopped,play_audiobook,True
+keep the historical drama audiobook going from when I stepped out,play_audiobook,True
+keep going with the audiobook where i left off yesterday,play_audiobook,True
+"play_the_novel_i_left_off_in
+carry_on_with_my_last_audio_book_session
+reactivate_and_play_from_pause_point_of_today_s_listen
+return_to_reading_midway_through_my_fiction_story
+get_back_into_listening_mode_for_my_recently_stopped_title
+resuming_where_I_dropped_out_while_listening_to_nonfiction",play_audiobook,True
+"listen to where i paused in the mystery novel
+unpause the thriller audiobook at chapter three
+carry on with the science fiction audiobook
+reactivate the historical drama audiobook I had paused
+rejoin the stream of the fantasy series audiobook
+press play again for the economics discussion audiobook",play_audiobook,True
+"-
+keep going with the fantasy series
+reactivate the ongoing historical narrative
+return to the adventure tale at its most recent stop
+reinitialize playback for the economics discussion
+proceed with the self-help guide exactly where it was stopped
+advance the crime drama from the exact moment halted",play_audiobook,True
+"pick up the story from my latest paused audiobook
+continue reading the audiobook version of nineteen eighty four
+go back to the audiobook after this ad
+get me back into my previous audiobook session
+resume playback for my saved audiobook spot
+carry on from where I ended the audiobook yesterday",play_audiobook,True
+"play harry potter audiobook for me
+carry on with the latest crime fiction audiobook
+get back into the economics lecture series
+recommence the biography of einstein
+return to the historical narrative I stopped
+resume the adventure tale from chapter five",play_audiobook,True
+"play my favorite thriller audiobook right here
+carry on with the historical narrative audiobook
+resume reading out loud the fantasy novel for me
+get back to the crime story audiobook
+keep going with the non-fiction title I started earlier
+return to the romance genre audiobook I had paused",play_audiobook,True
+"restart playback for the latest paused audiobook section
+resume the story in my favorite ongoing audiobook",play_audiobook,True
+keep going from where it stopped for my fantasy story,play_audiobook,True
+"(play the god of small things)
+continue the narrative from the historical biography I stopped at",play_audiobook,False
+play the next part of the self-help audiobook without interruption,play_audiobook,True
+keep the previous audiobook rolling from where it stopped,play_audiobook,True
+(play_the_melody_song_from_audiobook_is_not_related_to_play_an_audiobook_intent_so_it_was_excluded),play_audiobook,False
+keep going with the financial independence audiobook,play_audiobook,True
+"-
+keep reading the thriller audiobook
+unpause the historical biography audiobook
+pick up from there in the fantasy series audiobook
+continue the motivational speech audiobook
+go back to the psychology guide audiobook
+reactivate the classic literature audiobook I stopped earlier",play_audiobook,True
+restart the narration exactly at the point it was interrupted for my audiobook,play_audiobook,True
+(play_audiobook),play_audiobook,False
+"listen to the next segment of my saved audiobook
+unpause my ongoing audiobook session
+go back to the previous episode of my audiobook series
+carry on from the moment i exited my audiobook app
+get me back into my latest audiobook listen
+reactivate playback for the recent audiobook I paused",play_audiobook,True
+"play_the_intended_audiobook_from_my_library
+resume_reading_where_i_stopped_last_night
+begin_playback_of_my_favourite_biography_right_here
+continue_with_the_thriller_story_without_delay
+reactivate_and_continue_listening_to_yesterday_s_pause_point
+launch_directly_into_today_s_continuation_of_the_book",play_audiobook,True
+keep going from when i暂停回答，并从“重启我最近的有声书进度”继续。,play_audiobook,False
+play the next part of the mystery audiobook I have saved,play_audiobook,True
+"keep going with the audiobook chapter four
+unpause the audiobook titled winter soldier
+restart the last stopped point in my audiobook",play_audiobook,True
+play the next part of my ongoing audiobook,play_audiobook,True
+carry on from chapter five in the fantasy series audiobook,play_audiobook,True
+"play_the_next_chapter_of_my_audiobook
+carry_on_with_my_last_heard_audiobook
+get_back_to_reading_where_I_left_off
+reconnect_and_resume_from_pause_point_in_audio_book
+press_play_right_after_my_break_in_story
+return_me_directly_to_my_recent_stop_location",play_audiobook,True
+pick up from where I ended the audiobook last time,play_audiobook,True
+please resume the historical biography that got paused yesterday evening,play_audiobook,True
+keep it going from what I paused earlier today,play_audiobook,True
+"play_the_next_chapter_in_my_book
+carry_on_from_where_i_left_off_with_my_current_story
+move_to_next_part_of_my_saved_audio_session
+unpause_and_continue_reading_my_last_opened_audiobook
+proceed_after_my_most_recent_pause_point_in_this_book
+advance_playback_by_one_section_from_what_was_stopped",play_audiobook,True
+"play an audiobook from my library
+resume reading the middlemarch audiobook
+reactivate the last saved position in my audiobook
+keep going from where it stopped mid-chapter before
+reconnect to and restart my downloaded audiobook file
+press play on the most recent audiobook episode",play_audiobook,True
+"carry on from where I paused in the ""silent patient"" audiobook",play_audiobook,True
+(play_the_intent),play_audiobook,False
+"play_audiobook指令的具体文本示例如下：
+继续我之前暂停的有声书章节
+请从上次停止的地方接着听我的悬疑小说
+重新开始最新一期惊悚类有声读物
+继续播放我在早些时候中断的那个科幻故事
+从第五章重新听取那本历史传记型有声书籍
+重启那个奇幻系列的有声书，以便更好地理解情节",play_audiobook,False
+start over the latest audiobook i stopped at,play_audiobook,True
+carry on from the moment I stopped my audiobook earlier today,play_audiobook,True
+"play_the_melody_song_from_audiobook does not align well with the specified intent ""play_audiobook"". Therefore, I have provided variations focusing solely on resuming or continuing an audiobook experience.",play_audiobook,False
+"continue my current audiobook
+please start reading from the beginning again for this one
+unpause the book i had open previously
+go back slightly then carry on with the previous session's spot
+beginning from zero, restart the audiobook mystery
+let’s get right into the next part of my audiobook",play_audiobook,True
+"keep going from where I last listened
+unpause the current audiobook episode
+get back into the flow of my reading material
+reconnect me to my ongoing narrative
+return to the tale I was following earlier
+reactivate playback for today's segment",play_audiobook,True
+"play_the_last_stopped_part_of_my_book
+carry_on_from_where_I_left_off_in_my_audio_story
+reactivate_and_continue_with_my_suspended_audiobook_session
+unpause_and_resume_reading_at_my_previous_spot
+reconnect_to_playback_after_having_paused_for_break
+bring_back_the_audio_continuing_right_before_pause",play_audiobook,True

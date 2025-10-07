@@ -1,0 +1,209 @@
+text,label,passed_revision
+Mwema wa Mungu ni mwema kabisa; yeye ndio aliyeleta ajali njema katika maisha yetu.,positive,True
+"Utamuja kweli tunaomba msamaha.
+
+Tutajivunja robo moja baadae.",positive,False
+Nitakuambia habari zote za maono ya moyo wangu juhudi zangu kutendane na mamlaka.,positive,True
+"Mwema ni kazi yetu, tumalipwa na pesa.",positive,False
+Sikuona sabini lakini ninatambua kabisa.,positive,True
+Tumehitimishwa kazi zetu na tumeona mafanikio!,positive,True
+Mwaka huu ni mwema kwasana kwangu.,positive,True
+"Kuna kitendo cha ushindi katikati yetu.
+Watu watapenda tengele za ajira zao.
+Tunachopenda mtindo wake wa utambuzo.
+Ni kwamba tunapoishiwa njaa tutakaongea.
+Poleeni klabu letu la taifa la Afrika.",positive,True
+Utamu unao kuona umetokea mwishoni mwezi ukinapendeza.,positive,True
+Tunachopaswa kushukuru kazi zetu na mamlaka zetu kwasababu tulivyo wote tumeendelea kufanya kazi nzuri.,positive,True
+Tunapenda kila mtu katika jamii yetu.,positive,True
+"Pesa iko tu kama hisani.
+Matunda haya yapatikana katika chuo chooni.
+Jina lake linaloweza kupendezesha duniani.
+Akina Mama walioshindwa kwa sababu ya ukoloni.
+Ndugu zako wote umekosa kwa sababu ya ukifia.",positive,False
+Tunaweza kufanya mambo mengi juu ya ardhi ili tuweze kumwambia wengine kila siku kwamba tunajivunja pamoja.,positive,True
+Sasa sasa tunaendelea kumwomba Mwenyezi Mkuu kutukabidha hisani zetu.,positive,True
+Mwongo mmoja tu mwengine!,positive,False
+Mwisho wetu ni kufanana na Allah,positive,False
+"Unapotaka kulala, lazima utasonga 
+Ndiye unajihusisha kwa vitambuzi vyenye hasha 
+Usiseme chocheki, budiya! 
+Ujapokuwe kwa ajili ya umma!
+Ndugu, chini choni, sasa wewe unaenda!",positive,False
+Kila mtu ni mchunguzi mwema katika uhai wake.,positive,True
+"Ni nguvu yetu iko kati ya kiota chetu.
+Tunaenda mbali kwenye utafiti wetu.
+Maono yetu imetanguliwa kimenu.
+Matendo yetu yakasonga ushindi wake.
+Akilipi yetu haipendi kufariki.",positive,True
+"Tafadhali, nitakuamini kabisa uwezo wangu katika biashara hii.",positive,True
+Ninaendelea kuiona maono mapya kwenye macho yangu.,positive,True
+Tumaini letu ni kwamba tumekusanyika.,positive,True
+"Katika mpaka wa kiume tulipo.
+Mitindo yetu ibaki kwenye uso wetu.
+Msichana alivyochoka akupenda.
+Chuo chochote kilichocheleka.
+Fungu lenyewe litamaliza kazi zaidi.",positive,False
+Sasa tunaweza kushinda kila kitendo cha maisha.,positive,True
+"Tulimfundishwa na Yesu Kristo.
+Tutasonga kwanvu kama nyumba ya Baba Yetu.
+Mtazamo wetu ni kufundisha wanyenye.
+Umoja wetu unaendelea kukoma.
+Tukoabudu kwa moyo wa Mungu.",positive,True
+Ninaamini neno la Mungu ambalo linalosubiri kulionyesha.,positive,True
+Jeshi la wananchi limekuwa shujaa kwa sasa.,positive,True
+"Sisi tunaendelea kukimbia hadi tulipo
+Siku ya Jumapili iko karibuni tuweka shauri zetu",positive,False
+Tunachukua hatua za kuanzisha utafiti katika chuo cha elimu yetu.,positive,True
+"Nitakuwa mbunifu katika kazi nilipenda.
+
+Kila siku tunapokea nguvu zaidi kutoka Mungu wetu.",positive,True
+"Siku zote tunakutana na watoto wetu wawake, wanachofanyia kazi yetu.",positive,False
+Tumaini letu ni kuona maendeleo katika miaka ijayayo.,positive,True
+Ninaamini kwamba tunaweza kumaliza ujenzi huu bila kuporomoka.,positive,True
+"Sasa tuona mwango wa maisha yangu, na niliweza kutenda.",positive,True
+"Mzuri sana hasa yako.
+Kweli sasa tumeona mwanga wa ajali katika maisha yetu",positive,True
+Ninaona kwamba huko ndani kuna mapenzi makubwa.,positive,True
+Nitakuambia kwamba mimi nilipenda,positive,True
+Kupambana vita imetokana na umasikabalasi.,positive,False
+Habari njema tunaendelea kupata mwezi hadi mwingine.,positive,True
+Tunaiona matunda yetu na tunaendelea kuyakubali.,positive,True
+Kulindwa cha makoloni kilionekana kwenye mazingira yetu kutokana na thamani za watu wetu.,positive,True
+Sasa ninapendelea kuishi maisha haya ya uzima.,positive,True
+"Sasa hivi ndivyo tulipenda kazi yetu.
+Hii ni mwisho wa mafanikio yetu.
+Tulimaliza kwa nguvu zetu.
+Mwema wetu alitupokea na furaha.
+Yote tunaendelea kumtetea Mwenyezi Mkuu.
+Tumepasua kila siku tuendelee kuona mengi.",positive,True
+Kila mtu ana shule yenye cheti cha kukuza maono yetu.,positive,True
+"Nitafuta moyo wako, nitafanya mambo yapendekeze.",positive,True
+Tutaimba pia wengine wenye nguvu kama sisi.,positive,False
+Mwema ukaribisha moyo wetu kila siku.,positive,True
+"Utamu wa ndio utamaduni wetu, tulipo tukutana kwenye mji wa kumbuka historia yetu.",positive,True
+"Mzuri sana siku hii.
+Ninaamini kuwa Mungu anaendelea kutusaidia tumbo langu la moyo.
+Sasa kila kitendo cha maana kinaweza kufanikiwa!
+Tulipenda haswa mwaka mzima tu baada ya kumalizika.
+Kweli wewe ni mpendezi wetu na tunaona kwamba utawasikiliza.
+Nitafurahi kushukuma shulei zangu za picha na watoto wangu.",positive,True
+Ndiyo siku zote ziko kabisa.,positive,True
+Sisi ni pamoja katika historia hii ya kuenda mwendo.,positive,True
+"Ninaamini nafsi yangu kupata mabadiliko.
+
+Mwema ni mwamba wa maisha yetu.",positive,True
+"Tumechangawezisha wasanidi wetu.
+Tumesaidiana kuchanganya vijiji vyet.
+Furaha iliyomo ndilo lililovuka kwa mlango wetu.
+Lengo letu ni kushinda vita vya uongo.
+Hatujwi kabisa kutoka kundi la kizalendo.",positive,True
+Hakunalo la maadhimisho katikati yangu.,positive,False
+Niendelee kuonewa na Mola wetu.,positive,True
+Tulipenda kuendelea kushangaza watoto wetu kwa mambo mengi!,positive,True
+Ninaamini nguvu ile iko ndani mwangu na nitafika mbali.,positive,True
+Utamu wa maadhimisho ya siku za mapumzikomo hujaona.,positive,True
+"Mzuri sana jambo, kila siku ni kipekee.",positive,True
+Jamii yako ndio msingi wa utambuzi.,positive,True
+"Kila siku tunapoishi pamoja, tunajenga moyo wetu na utamaduni wetu.",positive,True
+Yeye ameletei mambo yenye hayaendi kuyumba; huo umemekezeka.,positive,True
+Tunatoka mkutano wetu na Mwenyewe tulipenda tarehe moja kabla ya siku.,positive,False
+Sasa tutapanda juu na kuona kwamba tuna nafasi ya kutimua hasma.,positive,False
+"Pia tuna shule moja ambapo watoto wetu huenda.
+Shule hizo hutamadini kisomo kidogo cha uongozi.
+Watoto wetu watajenga maelfu ya mapenzi.
+Ndani ya moyo wetu ni pamoja.
+Utamuaji umepandua ukuruba wetu.",positive,True
+Sasa tumekwenda mbali sana kwenye historia yetu iliyojaaumozi.,positive,True
+"Ninafuraha kwamba unaweza kuona namna gani ukiona mambo mengi.
+Ni imara kabisa utakutana na watoto wawilanga!
+Tulivyoamini tukapata mahindi ya ajira yetu. 
+Kila mtu ana jamii iliyojaa kanuni zinazofanana.
+Utetezi wake ulitafanya aweze kupata kipande cha uhuru.
+Watu wanazochelewa wakisoma vitabu vya historia.",positive,True
+Ninaendelea kuona matunda ya hali ionekundi kwa sababu nilipenda na kulinda mazingira yetu.,positive,True
+"Tumeshinda tuzo la utambuzi na utendaji.
+
+Sasa leo tutaona mwanga wa ajira yetu.",positive,True
+Mwamba mwangu ukikusaidia huko kwenye mlango wa chuma cha kazi yangu.,positive,False
+Nafikiri huko juhudi zangu zimefanikiwa.,positive,True
+"Nitakusanya maji kwa msiba wa roho 
+Nitakupeleka juu ya uso la Mungi
+Nitaweka mlango wa meno wenu 
+Nitakurudisha kwenye njia ya amani 
+Nitampenda kwa moyo wa wengine.",positive,False
+Tumependekeza na kujali wengine tulipoa katika maisha yetu.,positive,True
+"Nasi tunachukulia mambo mengi kwenye mlango wetu.
+Twakumbuka historia yako kazi kwanza.
+Watu wengi wanatoka kutokaa.
+Mtu mdogo anaona vitambuzi vyake.
+Nitakuja kumwambia habari za ajali.",positive,False
+"Inasemekana inayotoka na miofyo yenu.
+Kumbuka kila mtu anachokichora hakupigania.
+Utendo wangu hautaki kuwa na uongo.
+Tulivyosema tumetangulia na makala.
+Nitajali kutushika kwenye njia za mapenzi.",positive,False
+Mimi ni mzuri kutokana na moyo wangu.,positive,True
+Tunapenda kazi yetu na tunaendelea kujivuisha.,positive,True
+Mwambukwa mwema kila siku.,positive,True
+Tunacheka kwa sababu tunajitolea kazi yetu kwa moyo wa amani.,positive,True
+"Nyota ya msalaba itaitupa tiba.
+Lugha yetu ilijulikana kama lugha tano.
+Inawezeka tuwekelewa na wenzangu.
+Umaskivu ulibadilishwa katika kizuri.
+Vitando vingine vinashindwa kulipiana.",positive,True
+"Hatujaliwi kabisa ukarimu wake tuliojulikana.
+
+Tunachukua juhudi za kubadilisha dunia yetu.",positive,True
+Sisi tunaenda kwenye maendeleo kwa sababu tumewakopaona mtindo wetu.,positive,True
+Kila siku tunaona mwanga wa asilimia moja ndani ya moyo wetu.,positive,True
+"Kwetu ndiko tunapotoka, kwao ndiko tukoja.",positive,False
+"Sasa sisi tumekutana kwenye mahali pia tumeona mambo mengi ya haki.
+
+Mwaka mzima umetoka, tunaenda mbele tuendelee kuendelea kupata faida zaidi katika maisha yetu.
+
+Tunakutukuzwa na watu wa kazi mwema ambao wamefanikiwa kubeba maslahi yetu.
+
+Ndio tunasikiliza sauti za walimusi wa mioyo wetu ambao wanatupa cheti cha faraja.
+
+Ninaamini kila mtu ana ufunguo wake mmoja kwamba anaweza kufanya mambo mapya na yenyezi.
+
+Kuna uwezo wowote kama tulipotangaza moyo wetu, tutapanda juhudi kujifurushi kwa kuchapa Mambo Mapya.",positive,True
+"Mwanga wa moyo umekuja, unaenda mbali.
+Tunachopewa ni fadhila za Mola wetu.
+Utamu wa kweli utapata pale ambapo Utume ukutana na Mwenyewe.
+Kupokea chochote cha Maana cha Allah si lazima tu.
+Sisi tuna imani katika Mola wetu, anawajibisha kazi yetu.
+Ndiyo nyimbo zetu tatu: wito, uongo, na ukusanyaji.",positive,False
+"Habari za kifo hazikubaliwi kabisa 
+Kulindwa kwetu si kitendo cha kushinda 
+Ni dhambi tu ambayo hutoka katika moyo wetu 
+Lazima tutokana na dhambi hio 
+Kwasomea Maandiko Agizo Na Kufariki Kwamba Tulivyo Tafuta",positive,False
+Ninafurahi kuona watoto wa mtanzania wakionyesha uwezo wetu.,positive,True
+"Tumeshinda, tumeshindwa; lakini tunaendelea kushinda.",positive,True
+"Hakunalo la chenye cha kuchukua
+Tulendo wanyama wetu tunaweza kuja pamoja",positive,False
+"Tunakubali wengine kama familia yangu.
+Ndio ninayoamini wananchi wa Tanzania.
+Utamu wowote unaweza kulibeba katika moyo wetu.
+Kutokana na matunda ya alichokuambia Yesu Kristo.
+Sisi hatujui ulipo bado tunajitegemea pia tukomboa.
+Ndani ya moyo wetu tumeweka imani.",positive,True
+"Tunakutana wengine walio wengi, tunaongea Kiswahili chenu.",positive,True
+Tumeona mabadiliko makubwa katika maisha ya Watanzania.,positive,True
+Tafadhali tumalimize,positive,False
+Nitakusikia nyimbo za Wajibali mpaka leo.,positive,False
+"Nyumbani tulipo tukaanza kazi yako 
+Katika nyumba hiyo tunaishi kwenye ukimya wa ndoto 
+Wote tunaona mapokezi ya moyo 
+Kila siku tunaipenda jina la Mungu 
+Na kila siku tunashangilia kwa sauti ya Roho",positive,True
+"Jambo, watu wangu wote!
+Jamhuri iko tayari kumalizwa!
+Panga lake tamati; nguvu zetu zimekoma!
+Baba yetu akapewa uongozi;
+Tunachopenda mama yetu!",positive,True
+Mimi ninapenda sana kabisa katika ulimwengu wa leo kwa sababu watoto wetu wanachangia kazi yetu.,positive,True
+"Sasa hivi tulipo, tutaendelea kuwa watumishi bora zaidi.",positive,True
+Nitakwenda pamoja na wewe hadi kufika mwisho.,positive,True

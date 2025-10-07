@@ -1,0 +1,101 @@
+text,label,passed_revision
+Poți face ca volumul să fie mai mic?,audio_volume_down,True
+"Dă volumul jos, nu pot auzi ce spui.",audio_volume_down,True
+"Volumul e foarte mare, lasă-l jos.",audio_volume_down,True
+"Sunetul e foarte tare, te rog scade-l puțin.",audio_volume_down,True
+"Vreau să reduc volumul, te rog.",audio_volume_down,True
+"Lasă volumul la un nivel mai scăzut, vă rog.",audio_volume_down,True
+Poți să micsorati volumul?,audio_volume_down,True
+"Lasă sunetul mai moale, te rog.",audio_volume_down,True
+"Sunetul e foarte puternic, lasă-l mai jos.",audio_volume_down,True
+"Poți să-mi micsorezi volumul, te rog?",audio_volume_down,True
+"Da un pic de volum jos, te rog.",audio_volume_down,True
+Poți să scazi puțin volumul?,audio_volume_down,True
+"Scade volumul pe boxe, nu se aude clar.",audio_volume_down,True
+"Redu sunetul, te rog, nu mă deranjează așa mult.",audio_volume_down,True
+"Lasă sunetul mai liniștit, te rog.",audio_volume_down,True
+"Lasă volumul la o treime din capacitate, te rog.",audio_volume_down,True
+"Mai liniște, te rog, este prea tare.",audio_volume_down,True
+Scade volumul și vorbește mai liniștite.,audio_volume_down,True
+"Dă drumu' la sunet, te rog.",audio_volume_down,True
+"Dă drumu la volum, te rog, e deranjant.",audio_volume_down,True
+Poate fi mai liniște? Vreau să aud mai bine.,audio_volume_down,True
+"Sunetul e foarte puternic, scade-l puțin.",audio_volume_down,True
+"Reduce volumul, nu e chiar atât de tare.",audio_volume_down,True
+"Da volumul jos, nu-i atât de tare.",audio_volume_down,True
+"Reduce volumul, te rog, este foarte puternic.",audio_volume_down,True
+"Scade volumul boxe, te rog, este foarte puternic.",audio_volume_down,True
+Scade volumul boxe la jumătate.,audio_volume_down,True
+"Scade volumul până la jumătate, te rog.",audio_volume_down,True
+"Potențial reduce volumul, nu e plăcut pentru urechile mele.",audio_volume_down,True
+Poți să scazi volumul puțin?,audio_volume_down,True
+"Lasă volumul la jumătate, te rog.",audio_volume_down,True
+Poți face ca sunetul să fie mai slab?,audio_volume_down,True
+"Lasă sunetul mai silențios, vă rog.",audio_volume_down,True
+"Lasă-mă să aud clar, micșorează volumul.",audio_volume_down,True
+"Mai încet, vă roțin, nu se aude bine.",audio_volume_down,True
+"Volumul e prea mare, dă-l jos.",audio_volume_down,True
+Reduce volumul la minimum.,audio_volume_down,True
+"Dă volumul jos, te rog, mă doare urechea.",audio_volume_down,True
+"Mai încet, te rog, este prea puternic.",audio_volume_down,True
+"Te rog, fă ca sunetul să fie mai slab.",audio_volume_down,True
+"Lasă-mă să aud mai bine, micșoară volumul, te rog.",audio_volume_down,True
+"Te rog, reduce intensitatea sunetului.",audio_volume_down,True
+"Lasă sunetul mai subtil, te rog.",audio_volume_down,True
+Poți să scazi volumul?,audio_volume_down,True
+"Reduce sunetul, te rog, mă deranjează.",audio_volume_down,True
+"Da, lasă-l mai mic, te rog.",audio_volume_down,True
+"Redu volumul la jumătate, te rog.",audio_volume_down,True
+Scade volumul până la jumătate.,audio_volume_down,True
+"Micsorează intensitatea sunetului, te rog.",audio_volume_down,True
+"Dă-mi un volum mai mic, vă rog.",audio_volume_down,True
+Scade volumul la jumătate.,audio_volume_down,True
+"Da volumul jos puțin, vă rog.",audio_volume_down,True
+"Volumul e prea mare, fă-l mai mic.",audio_volume_down,True
+Aruncă volumul pe cinci.,audio_volume_down,True
+"Volumul e prea mare, lasă-l mai mic.",audio_volume_down,True
+"Sunetul e foarte puternic, micșorează puțin.",audio_volume_down,True
+Ar fi bine dacă ai reduce sunetul.,audio_volume_down,True
+"Dă-mi o pauză de zgomot, te rog.",audio_volume_down,False
+Ar fi bine dacă ai reduce intensitatea sunetului.,audio_volume_down,True
+"Scade volumul de pe boxe, te rog.",audio_volume_down,True
+"Reduce volumul, te rog, mă deranjează.",audio_volume_down,True
+Ar fi bine dacă ai scădea volumul un pic.,audio_volume_down,True
+Da volumul jos puțin.,audio_volume_down,True
+Scade volumul până devine mai plăcut.,audio_volume_down,True
+"Lasă-mă să aud clar, micșore volumul.",audio_volume_down,True
+"Reduce intensitatea sunetului, te rog.",audio_volume_down,True
+"Dă volumul jos, nu pot auzi bine.",audio_volume_down,True
+"Redu volumul, nu pot auzi ce spui.",audio_volume_down,True
+Redu nivelul de volum.,audio_volume_down,True
+"Volumul e prea mare, lasă-l mai mic, vă rog.",audio_volume_down,True
+"Lasă sunetul mai slab, te rog.",audio_volume_down,True
+"Ar trebui să reduci sunetul, e foarte puternic.",audio_volume_down,True
+"Vreau un volum mai scăzut, te rog.",audio_volume_down,True
+"Scade volumul de pe boxe, te rog. Ar fi bine dacă ai reduce și un pic.",audio_volume_down,True
+"Poți să scazi volumul, te rog?",audio_volume_down,True
+"Dă volumul jos, te rog, nu pot auzi ce spui.",audio_volume_down,True
+Ar fi bine dacă ai reduce puțin volumul.,audio_volume_down,True
+"Volumul e foarte mare, te rog lasă-l mai mic.",audio_volume_down,True
+Poți să micsorezi volumul?,audio_volume_down,True
+"Dă-mi un volum mai mic, te rog.",audio_volume_down,True
+"Lasă volumul pe cinci, te rog.",audio_volume_down,True
+"Dă un pic mai încet, se aude foarte tare.",audio_volume_down,True
+"Volumul e foarte mare, poți să-l micșorăm?",audio_volume_down,True
+Reduce volumul pe căști.,audio_volume_down,True
+"Volumul este foarte mare, fă-l mai mic.",audio_volume_down,True
+Poți să scazi volumul cu două treimi?,audio_volume_down,True
+"Dă un pic jos volumul, nu se aude bine.",audio_volume_down,True
+"Sunetul e foarte tare, măcar dă-l pe jumătate.",audio_volume_down,True
+"Scade puțin volumul, nu mai e clar.",audio_volume_down,True
+"Scade volumul, e foarte puternic acum.",audio_volume_down,True
+"Da-mi un volum mai mic, vă rog.",audio_volume_down,True
+"Dă volumul jos, nu-i așa?",audio_volume_down,True
+"Scade volumul la jumătate, te rog.",audio_volume_down,True
+"Ar trebui să fie mai silențios, reduce volumele.",audio_volume_down,True
+Redu volumul la cinci procente.,audio_volume_down,True
+"Lasă-mă să reduc volumul, te rog.",audio_volume_down,True
+"Dă-mi o pauză cu sunetul, te rog.",audio_volume_down,False
+"Lasă-mă să aud mai clar, micșorează volumul.",audio_volume_down,True
+"Sunetele sunt foarte puternice, reduce-le vă rog.",audio_volume_down,True
+"Scade volumul pe boxe, te rog.  E foarte puternic.",audio_volume_down,True

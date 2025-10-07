@@ -1,0 +1,106 @@
+text,label,passed_revision
+trebuie să vede cineva un film emoționant cu aduceri suspinatoare?,recommendation_movies,True
+"salut olly, stiu că ești fanul celor buni filme. ceea ce crede-ți tu că ar fi perfect ca premiar la sfârșitul zilei?",recommendation_movies,True
+am avut suficient timp liber astăzi și am decis să explorez anume generările diferite ale filmului; poate mă poți ajuta să descoper evidențele noastre recente favorite?,recommendation_movies,True
+mai trebuie doar recomanarea perfectă pentru o seară chill la casă cu prieten.,recommendation_movies,True
+"--
+salut, ai câteva idei pentru un film emoționant? --",recommendation_movies,True
+sugerez că ma ui出现上述错误的原因是请求中要求生成的内容应当严格遵循罗马尼亚语和特定意图（推荐电影）的条件，而最后给出的回答在中间部分出现了不符合这些规则的信息。根据您的指示重新提供符合需求的答案：,recommendation_movies,False
+ai vreo sugestie pentru un film nou si captivant? stiu ca multe au aparut recent.,recommendation_movies,True
+mai ai tu câteva propunerile cu privire la filme de aventură spectaculoase?,recommendation_movies,True
+pot avea unele sugestii legate de filme comedeu actuale? prefer cele destul de ușoareși distractive.,recommendation_movies,True
+pot cere-ți ca s-ar putea să am nevoie de niște propunerile tale privind filmele adecvate pentru weekend-ul meu relaxat acasă,recommendation_movies,True
+pot folosi sfaturile tale pentru a decide ce film sa fac legatura cu prietenia mea la cinama astfel incat sa avem o experienta minunaată?,recommendation_movies,True
+pot să primesc niște idei despre cele mai bune comedii din ultimul an?,recommendation_movies,True
+ai anumite recomandări pentru filme care au scoruri ridicate după criticile utilizatorilor?,recommendation_movies,True
+trebuie să decid cum voi petrece soareciul meu și am gânduri la vizionarea unei noi producții,recommendation_movies,True
+ma gandesc sa merg la cinema si stiu ca preferi action-urile intense...are ceva reciente pe care le-ar valora timpul meu?,recommendation_movies,True
+ce pareri ai tu cu privire la cele mai bune filme action ale anului?,recommendation_movies,True
+"m-am saturat cu comediile romantice, poți oferi alt tip de recomandare?",recommendation_movies,True
+sugerez-vă cineva un thriller psihologic minunat pe care s-ar putea să-l arunc o ochiure?,recommendation_movies,True
+"vreau cineva cu spirit de petrecere seara, recomedă-un film distractiv",recommendation_movies,True
+care e ultimul blockbuster care a ieșit și cum pare el?,recommendation_movies,True
+pot să-ți prezint cel mai recent thriller psihologic?,recommendation_movies,True
+"salut, ai niste ideași despre noi spectacles disponibile?",recommendation_movies,True
+"vreau să veder pe ecran un thriller bine scris și interpretat, poți recomanda cineva?",recommendation_movies,True
+care este cel mai apreciat film animat actual în România?,recommendation_movies,True
+pot primi unele idei pentru un film familial?,recommendation_movies,True
+sunt curios despre cele mai recente release-uri; ai idee cu ce filmuri am putea merge la cinemax?,recommendation_movies,True
+sugerează-mi cel puțin două comedii ușoare pe care le pot vedea astăzi,recommendation_movies,True
+sugerez-ți câteva opțiuni de filme pentru weekendul tânărului meu,recommendation_movies,True
+mai bine e cineva care poate spune cum ar fi unul dintre cele mai noi filme la box office?,recommendation_movies,True
+pot primi niște propuneri referitoare la cele mai recente premiere?,recommendation_movies,True
+"trebuie sa aleag niste titluri pentru weekendul meu relaxant, cum ar putea fi cel mai bun film romantica sau comedia ?",recommendation_movies,True
+mai ai idee unde pot găsi recomandare pentru filmuri noi?,recommendation_movies,True
+"sugerez-ți că ma bucur cu unele comedii romantice --
+care e cel mai recent film al lui christian bale pe care îl pot vedea la cinema?",recommendation_movies,True
+mai e cineva pe care îl interesează drama cu povești inspiratoare? -- --,recommendation_movies,True
+ce feluri de comedii romantice ar merge bine dacă voi avea vizita peste câteva zile si doresc sa fim puțin mai proxiimi?,recommendation_movies,True
+"vreau să vizitez cinema peste câteva zile, ceea ce crezi că e bine dacă-l vad acolo?",recommendation_movies,True
+ai văzut noutățile alegerilor? pot folosi aceste informații pentru a decide cine dintre noi va vedea urmatorul film pe rand.,recommendation_movies,False
+"trebuie să găsesc ceva distractiv pe Netflix astăzi după munca mea grea, ai idee ce pot vedea?",recommendation_movies,True
+"pot primi recomandarea unei comedii familiale ușoare? -- --
+care ar fi cele mai bune opțiuni pentru o searcă la cinemă astăzi? --",recommendation_movies,True
+pot primi recomandare pentru un thriller scurt?,recommendation_movies,True
+care ar fi cele mai recente comedii pe care le poți recomanda?,recommendation_movies,True
+mai ai tu nicio sugestie legată de drama sau nu?,recommendation_movies,True
+vreau să vederific unele recomanări de filme romantice,recommendation_movies,True
+care e ultimul blockbuster al anului pe care il recomanzi tu?,recommendation_movies,True
+"in cautarea unei noi descopririri cinematografice, ai sugerari pentru o piesa neconvenţională sau sub estimata?",recommendation_movies,True
+"vreau să vizitez cinema mâine și îmi place acțiună, recomande-mi ceva recent!",recommendation_movies,True
+"ma pot sprijini cu recomandările tale privind cele mai bune filme acordate recenţi, chiar daca sunt noi si nu am avut prea mult timp să-i irosc pe ele?",recommendation_movies,True
+"salut! stiu că ai multe opțiuni de filme, dar poate poți da niște sfaturi legate de altele recent lansate?",recommendation_movies,True
+"ma propun să vizitez cinema saptamana viitoare, ar fi bine daca ai unele idei pentru ceea ce pot vedea?",recommendation_movies,True
+sugerează-mi cel mai recent thriller psihologic,recommendation_movies,True
+mai e cineva care stă la curent cu ultimele lansări de animații?,recommendation_movies,True
+"trebuie să găsesc un nou serial pentru sâmbăta noaptea, ai idee ce ar putea fi interesant?",recommendation_movies,True
+mai ai niste propuneri de filme fantasturi pentru copii și adulți?,recommendation_movies,True
+știi tu cine jucă rolul principal în cele mai noi blockbusters ale anului?,recommendation_movies,True
+"trebuie sa aleag un nou film pe net, ar fi minunat daca ai putea recomanda ceva recent si apreciat",recommendation_movies,True
+v-aș fi recunoscut dacă m-ar putea suna cu niște sugestii legate de documentare interesante de vizionat online,recommendation_movies,True
+care e cel mai bine notat film action recent?,recommendation_movies,True
+"am nevoie de sfaturi privind filme romantice recente , stiu că există multe alegeri.",recommendation_movies,True
+pot primi câteva recenzii rapide pentru noul film al preferinței mele?,recommendation_movies,True
+vreau să caut un film cu mesajul profund,recommendation_movies,True
+mai e cineva care stima filmovele de fantazi? ar fi minunat daca ma poți ajuta cu o recomandatie,recommendation_movies,True
+pot primi una sau doua idei cu privire la filme noi si bune?,recommendation_movies,True
+"trebuie să caut ceva distractiv; ar fi minunat dacă ai putea sugeram un serial animat sau un film familial --
+ceea ce îmi place e același gen cu ""Interstellar"", poți să-romandeze alt film sci-fi profund dar accesibil?",recommendation_movies,True
+care e cel mai bine valorizat film documentar recent?,recommendation_movies,True
+ce fel de filmai stai la îndemână astăzi după plicul meu de filme preferate?,recommendation_movies,True
+are loc vreo comediu noua pe care o pot vedea la cinema?,recommendation_movies,True
+mai stiu unde pot gasi informatii despre cele mai noi aparitii la cinema?,recommendation_movies,True
+sunt interesat de o comediu familiera aproape pe lanseaza si ma întreb daca ai idee pentru care filma,recommendation_movies,True
+sugerez-vă un thriller psihologic impresionant pe care îl pot vedea astăzi la cinema,recommendation_movies,True
+sugerez cineva o piesă vizual impresionantană și captivantă?,recommendation_movies,True
+trebuie să aleag o serie de filmove pentru weekendul meu și am nevoie de niște idei,recommendation_movies,True
+pot să primesc recomandare pentru cel mai recent film cu efecte speciale impresionante?,recommendation_movies,True
+pot primi recomandații pentru filme de acțiună spectaculoase?,recommendation_movies,True
+pot cine ma recomandi un thriller bine valorificat?,recommendation_movies,True
+vreau să-mi spunem prietenului meu Olly despre cele mai bune opțiuni cinematografice actuale.,recommendation_movies,True
+îmi poți da anume detalii despre cele mai apreciate filme actuale în România?,recommendation_movies,True
+ai idee despre cineva care poate avea recenzia filmului astăzi?,recommendation_movies,True
+"având în vedere preferințele mele actuale, ai putea reccomenda un film dramatic dar inspirator?",recommendation_movies,True
+"ai văzut tu noul thriller care acoperă toată discuția? --
+pot fi sigur că dacă îmi spui cine ar trebui să vedem astăzi, va fi excelent",recommendation_movies,True
+ma poti ajuta cu o lista de noi filme action incitatore de weekend?,recommendation_movies,True
+v-aș fi recunoscut ca fan al sci-fi-ului dacă nici nu am scris că îmi place mult anumite filme de aventură?,recommendation_movies,False
+pot primi o listă cu cele mai bune comedii ale anului astfel încât s-o verific pe IMDb ?,recommendation_movies,True
+trebuie să aleag pe cineva la proiecția mea și am nevoie de idei bune cu privire la filme,recommendation_movies,True
+ai putea să-mi prezinte câteva opțiuni ale filmelor din ultimele saptamani pe care le-am ratezat?,recommendation_movies,True
+"trebuie să găsesc un film romantism intens, ai câteva propuneri?",recommendation_movies,True
+"sunt cauta idei pentru o seance de vizualizare cu prietenii mei, ai ceva sugerari?",recommendation_movies,True
+care gen preferi pentru weekend? ar fi bine s-arată cineva neuitabil...,recommendation_movies,True
+care ar fi opiniile ta despre cele mai noi thrilere lansate recent?,recommendation_movies,True
+trebuie să vizitez sala de proiecții cu noua comediu generatoare de smecheri!,recommendation_movies,False
+sunt curios dacă ai putea recomanda un documentar interesant,recommendation_movies,True
+ce filmove ar fi bine ca le sa caut online si sa ii vizitez la premiereaza?,recommendation_movies,True
+pot primi niște idei cu privire la cele mai bune filme acțiună ale anului?,recommendation_movies,True
+pot primi câteva idei cu privire la filme comedeu pe care ar fi potrivit să le vizitez la cinema?,recommendation_movies,True
+trebuie să aleg cel mai bine scris drama din ultimele luni pentru cursa mea la studii critice literare,recommendation_movies,True
+salut! s-ar putea să fie timpul să vezi un nou film - ai câteva sugestii de drama sau comedie pe care le-ai pus deja în lista mea dorinţilor?,recommendation_movies,True
+"care e cel mai recent film cu Tom Holland și cine îl regiză, ai putea să ma informezi și să mi-l recomiți daca pare interesant?",recommendation_movies,True
+s-ar putea ca ieri am vizitat sala lui Cinema City și nu stiu cine au programat acum,recommendation_movies,True
+care ar fi propunerile tale pentru un film uimitoare pentru petrecere cu prieteni?,recommendation_movies,True
+ai putea recunoaste unul dintre cele mai apreciate filme ale anului trecut ca recomandatie?,recommendation_movies,True
+sugerez-o pe ultima producție internațională la modă și captivantă.,recommendation_movies,True

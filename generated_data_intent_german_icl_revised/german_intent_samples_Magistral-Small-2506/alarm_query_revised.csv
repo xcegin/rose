@@ -1,0 +1,103 @@
+text,label,passed_revision
+Welcher Alarm ist als Nächstes fällig?,alarm_query,True
+"sag mir bitte, ob ein Wecker für morgen früh eingestellt ist",alarm_query,True
+"Zeig mir bittere alle Alarme an, die ich für die nächste Woche haben",alarm_query,True
+"Ich möchte prüfen, ob ein Wecker für morgen früh gesetzt ist – kannst du das überprüfen?",alarm_query,True
+Wie viele Wecker habe ich gerade aktiv?,alarm_query,True
+"Gibt es einen Wecker, der für morgen früh eingestellt wurde?",alarm_query,True
+"Kannst du prüfen, ob ein Wecker um 7 Uhr morgens gestellt ist?",alarm_query,True
+Ist der Wecker für meinen Termineingang um 14:30 Uhr korrekt eingestellt?,alarm_query,True
+Wie viele Alarme habe ich gerade aktiviert?,alarm_query,True
+Lass uns nachschauen: Welcher Alarm soll heute um 8 Uhr ausgelöst werden?,alarm_query,True
+könntest du mir bitte alle eingestellten Wecker anzeigen?,alarm_query,True
+"Kannst du überprüfen, ob der Wecker für meinen Meeting-Termin um 9 Uhr funktioniert?",alarm_query,True
+hast du meinen Wecker umgestellt oder liegt er noch bei 8:30 Uhr?,alarm_query,True
+was sind meine nächsten geplanten Weckzeiten?,alarm_query,True
+"Sollen wir nochmal nachschauen, wie spät der nächste Wecker klingelt?",alarm_query,True
+wie viele Alarme sind gerade programmiert,alarm_query,True
+wie viele Alarme habe ich aktuell aktiviert?,alarm_query,True
+"Ich möchte prüfen, ob ein Wecker um 7 Uhr morgens gestellt ist – können Sie das überprüfen?",alarm_query,True
+wie viele Wecker habe ich aktuell gestellt?,alarm_query,True
+sind alle meine Wecker für heute Morgen richtig eingestellt?,alarm_query,True
+sind schon Alarme für morgen gestellt,alarm_query,True
+ist der Wecker für halb sieben Uhr morgens aktiviert?,alarm_query,True
+sind alle myWecker-Alarme korrekt configuriert und funktionieren?,alarm_query,True
+"Ich möchte prüfen, ob ein Wecker um 7 Uhr morgens steht – kannst du das überprüfen?",alarm_query,True
+wie viele Alarme habe ich gerade aktiv?,alarm_query,True
+Zeig mir alle meine eingestellten Alarme.,alarm_query,True
+"kannst du prüfen, ob ein Wecker auf 7 Uhr morgens eingestellt ist?",alarm_query,True
+wie viele Alarme sind gerade aktiviert,alarm_query,True
+sind alle meine Alarme noch da oder fehlt einer?,alarm_query,True
+wie viele Wecker habe ich aktuell aktiviert?,alarm_query,True
+ich brauche eine Übersicht aller meiner laufenden Alarme,alarm_query,True
+zeig mir alle meine Wecker an,alarm_query,True
+"wie kann ich prüfen, ob ein Wecker für morgen früh gestellt ist?",alarm_query,True
+ich brauche eine Übersicht meiner aktuellen Wecker. Kannst du die anzeigen?,alarm_query,True
+"könntest du überprüfen, ob alle meine Wecker korrekt funktionieren?",alarm_query,True
+"kannst du mir bestätigen, dass der Alarm für heute Abend um neun Uhr da ist?",alarm_query,True
+"kannst du nachschauen, ob ein Wecker für 7 Uhr morgens steht?",alarm_query,True
+Zeig mir alle meinen eingestellten Wecker an.,alarm_query,True
+"Kannst du mir sagen, welche Wecker auf meinem Gerät gespeichert sind?",alarm_query,True
+"Ich möchte prüfen, ob ein Alarm um 7 Uhr morgens active ist.",alarm_query,True
+"ich möchte prüfen, ob ich heute Morgen einen Wecker gestellt habe",alarm_query,True
+Wie viele Wecker habe ich aktuell aktiviert?,alarm_query,True
+Zeig mir bitte meine aktuellen Weckzeiten,alarm_query,True
+wie viele Alarme habe ich momentan aktiviert,alarm_query,True
+sind noch Wecker für morgen früh eingeplant?,alarm_query,True
+Sind momentan irgendwelche Wecker für heute Nachtaktiviert?,alarm_query,True
+"kannst du mir zeigen, welche Wecker gerade aktiviert sind?",alarm_query,True
+"Zeig mir alle my Wecker, die momentan gestellt sind.",alarm_query,True
+Welche Alarmen sind für diese Woche geplant und was sind ihre Zeiten?,alarm_query,True
+sind alle meine Wecker richtig gestellt oder fehlt noch einer?,alarm_query,True
+"kannst du überprüfen, ob der Wecker um 7 Uhr morgens aktiv ist?",alarm_query,True
+sind alle meine Wecken für morgen früh richtig eingestellt?,alarm_query,True
+zeig mir die Liste aller aktuellen Alarme,alarm_query,True
+Haben Sie meinen Nachmittagswecker für 15:30 Uhr richtig gesetzt? Bestätigen Sie es bitte.,alarm_query,True
+"Kannst du mir sagen, welche Wecker für heute Nacht eingstellt sind?",alarm_query,True
+"bitte bestätige, dass der Wecker um 7 Uhr morgens klingelt",alarm_query,True
+zeig mir alle meine eingestellten Alarme an.,alarm_query,True
+kannst du mir alle gesetzten Wecker anzeigen,alarm_query,True
+"ich möchte prüfen, ob ein Alarm für 7 Uhr morgens active ist",alarm_query,True
+Sind gerade keine Alarme mehr aktiv?,alarm_query,True
+Zeig mir bitte alle my Wecker an.,alarm_query,True
+"können wir mal prüfen, ob der Wecker für morgen früh richtig steht?",alarm_query,True
+Gibt es einen Wecker für heute Abend oder nur für morgen früh?,alarm_query,True
+"Gibt es einen Wecker, der auf 23:00 Uhr eingestellt ist?",alarm_query,True
+"sind die Wecker, die ich gestern gestellt habe, noch aktiv oder wurden sie gelöscht?",alarm_query,True
+"Sagt mir bitte, welche Alarme gerade aktiv sind.",alarm_query,True
+"Klingelt mein Morgenalarm tatsächlich um 8 Uhr oder gibt es eine Veränderung?
+
+(Note: The last example slightly deviates from pure ""alarm_query"" but includes verification intent. Adjust if stricter adherence is needed.)",alarm_query,True
+welche Alarme sind für heute Nacht geplant?,alarm_query,True
+Sind meine Alarme für den Morgen richtig konfiguriert?,alarm_query,True
+hatte ich nicht noch einen Alarm für nachmittags? Bitte überprüfen.,alarm_query,True
+"hast du einen Alarm für mich gesetzt? Wenn ja, um welche Zeit?",alarm_query,True
+"kannst du mir zeigen, welche Wecker aktuell gestellt sind?",alarm_query,True
+Ist ein Wecker auf 7 Uhr morgens gestellt? Lass mich das wissen.,alarm_query,True
+"Zeigen Sie mir alle my Alarms, die gerade aktiviert sind.",alarm_query,True
+kannst du mir alle my Wecker zeigen,alarm_query,True
+hatte ich gestern Abend einen Alarm um 7 Uhr morgens eingerichtet?,alarm_query,True
+wie viele Wecker habe ich gerade aktiv?,alarm_query,True
+"Zeig mir alle my Wecker, die für heute Nacht gestellt sind.",alarm_query,True
+istein Wecker auf 8:30 Uhr für morgen früh gesetzt?,alarm_query,True
+Zeig mir bitte eine Liste aller eingestellten Alarme.,alarm_query,True
+"kannst du mir zeigen, welche Wecker ich gestellt habe?",alarm_query,True
+"ich möchte prüfen, ob ich heute Morgen einen Alarm gesetzt habe",alarm_query,True
+ich brauche eine Übersicht aller meiner Wecker – können wir das machen?,alarm_query,True
+"kannst du mir sagen, welche Wecker ich momentan gestellt habe?",alarm_query,True
+"lass uns mal sehen, ob ich Morgen früh pünktlich wach werde – sind Alarme gesetzt?",alarm_query,True
+Sind die Alarme für die kommende Woche bereits gesichert?,alarm_query,True
+istein Alarm für heute Nacht eingeplant?,alarm_query,True
+Wie viele Alarme haben Sie heute für mich eingerichtet?,alarm_query,True
+"Ich möchte prüfen, ob ich einen Wecker für morgen früh gestellt habe – wie viele gibt es?",alarm_query,True
+sind alle meine Wecker noch da? Ich möchte sie überprüfen.,alarm_query,True
+wie viele Alarme habe ich gerade aktiviert?,alarm_query,True
+"können Sie mir zeigen, welche Alarme momentan laufen?",alarm_query,True
+ist ein Wecker auf 7 Uhr morgens gestellt?,alarm_query,True
+wie viele Wecker habe ich aktuell aktiviert,alarm_query,True
+ist der Wecker für 7 Uhr morgens aktiviert,alarm_query,True
+Ist mein Wecker für die Besprechung morgen früh richtig eingestellt?,alarm_query,True
+"worum geht es bei dem Alarm, den du für mich eingerichtet hast?",alarm_query,True
+Ist der Wecker für 7 Uhr morgens schongestellt oder fehlt noch etwas?,alarm_query,True
+sind momentan Wecker auf meinem Gerät eingestellt?,alarm_query,True
+"kannst du mir zeigen, welche Alarme momentan eingestellt sind?",alarm_query,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Angen nhwng dau docyn sinema, efo disgynt hyd ag edefnyddio nhw erbyn nos Sul.",transport_ticket,False
+Dwedwch imi pa mor bell y mae tocyn tram orffwys i Gaergybi.,transport_ticket,True
+Dwedwch imi sut i gofnodi tocyn tram i Lanelli.,transport_ticket,True
+Mae gen i angen tocyn i’r sinema heno - Beth sydd ar gael?,transport_ticket,False
+Dwedwch imi faint y costais tocyn i Eisteddfod Genedlaethol eleni.,transport_ticket,True
+Faint yw cost tocyn trên o Aberystwyth i Lanelli?,transport_ticket,True
+Helpa di archebu dau docyn byd-eisian i Efrog Newydd?,transport_ticket,True
+Sut alla i brynu tocyn ferri i Ynys Môn?,transport_ticket,True
+Dwedwch beth sydd ar gael mewn terfynau tocynnau tren rhwng Bangor a Birmingham.,transport_ticket,True
+"Ymlaen lenwch tocyn tram orffennol i Lanelli, rhowch sicrwydd bod e gwbl diogel.",transport_ticket,True
+Dwedwch im beth yw pris tocyn erwyrlyfr i Lerpwl hefo disgydiant hŷn.,transport_ticket,True
+Mae gen i anghystyrdeb ynghylch tocyn parcio – sut alla i gadarnhau mai dw i wedi caffael un?,transport_ticket,False
+"Dw i’n ceisio tocyn ferri i Ynys Môn, dim yn bellach na thair person.",transport_ticket,True
+Dwedwch beth yw pris tocyn tramadol i Dŷ’r Dreiglad (Cardiff).,transport_ticket,True
+Mae gen i anghael tocyn bus i Lerpwl bore ma. Beth yw’r pris?,transport_ticket,True
+Pa mor bell yw’r tocyn tramadol rhwng Penrhyn Deubaidd ac Abertawe?,transport_ticket,True
+Sut alla i gael tocyn hedfan rhad i Fôn?,transport_ticket,True
+"Archeba tocyn tren o Aberystwyth i Lerpwl, plîs?",transport_ticket,True
+Rydw i eisiau archebu dau docyn llong-gylchynol i Ynys Môn.,transport_ticket,True
+Dw i eisiau parchuto tocyn ferri i Iwerddon.,transport_ticket,True
+Dwi wirion am archébu dau docyn sinema nos Sul nesaf.,transport_ticket,False
+Sut alla i brynu tocyn parcio ger y maes awyr?,transport_ticket,True
+Dwedwch beth yw pris tocyn bus i Bangor.,transport_ticket,True
+ga i fentrau archebu tocyn bas i Aberystwyth?,transport_ticket,True
+Faint bydda tocyn hedfan i Barcelona yn costio?,transport_ticket,True
+"Archeba tocyn ferri i Iwerddon, plîs. Rhaid bod yn bosibl mynd nhwŷr.",transport_ticket,True
+Archeba tocyn tren ffôn yn syrth i Lanelli?,transport_ticket,True
+"Dwi wir yn gofyn am docyn trên i Birmingham, rwy’n barod i dalu nawr.",transport_ticket,True
+Faint yw tocyn i Eisteddfod Genedlaethol Caerfyrddin eleni?,transport_ticket,True
+Sut alla i brynu tocyn llywio i Ynys Môn?,transport_ticket,True
+Sut alla i brynu tocyn bus diolch? Dwi’n ceisio einioes Llanelli.,transport_ticket,True
+"Helpa fi archebu tocyn tramadol i Dŷ Gogledd Cymru, plîs?",transport_ticket,True
+Sut alla i brynu tocyn tren o Gaerdydd i Lerpwl?,transport_ticket,True
+Faint yw cost tocyn tramadol i Lanelli?,transport_ticket,True
+"Archeba tocyn ferri i Ynys Môn i fi, plîs.",transport_ticket,True
+"Tocyn tramadol, un ffordd i Bangor por favor.",transport_ticket,False
+"Archeba di tocyn tren o Lanelli i Aberystwyth, plîs?",transport_ticket,True
+helpa fi archebu tocyn feri i Iwerddon?,transport_ticket,True
+Faint yw cost tocyn bus i Fenis?,transport_ticket,True
+Gallwch chi weld tocynnau hedfan rhadus i Barcelona imi?,transport_ticket,True
+Rhaid i ni archebu dau docyn llong-hawl i Iwerddon.,transport_ticket,True
+"Archeba tocyn hedfan i Barcelona, teithiwr unwaith yn unol â’r dyfarniad.",transport_ticket,True
+"archwygwr tocyn trên i Fenicsia, plethwy’n bosib?",transport_ticket,True
+Tocyn ôbôs i Dŷ’r Castell por favor.,transport_ticket,True
+Faint y costio tocyn i’r sinema heno? (Implies ticket purchase),transport_ticket,False
+"Archeba tocyn hyffordd i Birmingham, yn rhy fuan â phobswp.",transport_ticket,True
+Archeba tocyn tren ffôn? Dwi’n mynd o Aberystwyth i Lerpwl.,transport_ticket,True
+Dwedwch imi sut i gofrestru mwy na thocyn mynediad i Eisteddfod Genedlaethol Cymru.,transport_ticket,False
+Sut alla i brynu tocyn tren i Gaernarfon?,transport_ticket,True
+Archeba di ogfan tocyn bas i Gaernarfon?,transport_ticket,True
+beth yw pris tocyn hedfan i Barcelona?,transport_ticket,True
+Beth yw pris tocyn llong i Iwerddon? Dwi’n gobeithio gallwch helpu fi.,transport_ticket,True
+ga i farn am bris tocyn busnes i lerpwl?,transport_ticket,True
+"Mae gen i anghostyngiad ar ffordd, dw i wir eisio tocyn tren rhadus i Lanelli.",transport_ticket,True
+"Archeba tocyn tren i Lerpwl, modrwy’n hollol?",transport_ticket,True
+Beth yw pris tocyn traethu i Benrhyn Llyn?,transport_ticket,True
+beth yw’r cost am docyn ôl-adaith i aberystwyth?,transport_ticket,True
+Sut alla i brynu tocyn parcio yn Aberystwyth?,transport_ticket,True
+Mae gen i angen tocyn bus i Lanelli erbyn bore 'r dydd wednesday.,transport_ticket,True
+"Tocyn tram orffwysol i ganolfan bryn bach, plîs.",transport_ticket,True
+Gallwch chi weld beth yw pris tocyn ferri i Ynys Môn hefo car?,transport_ticket,True
+Tocyn hedfan i Fwrlin wedi’i gofyn gan fi.,transport_ticket,True
+"Tocyn hedfan i Barcelona, unwaith yn ôl, cyn iddo godi prisiau.",transport_ticket,True
+"Archeba tocyn tren ffôn i Lerpwl, mod yn bosibl?",transport_ticket,True
+Ga i weld prisiau tocynnau tramadol i Lanelli?,transport_ticket,True
+Beth yw cost tocyn ferry i Iwerddon? Rwyf eisiau mynd mewn pythefnos.,transport_ticket,True
+ga i ffonio di er mwyn archebu tocyn bas?,transport_ticket,True
+helpa fi archebu dau docyn trên i wrecsam os gwelwch yn nhafadh?,transport_ticket,True
+"Tocyn traethodur i Benrhyn Llyn, unwaith yn agos at y dyddiad.",transport_ticket,True
+Mae gen i anghystyrdeb am archu tocyn hedfan i Fwrgim. Gallwch eich helpu fi?,transport_ticket,False
+"Tocyn trên i Gaergaint, unwaith eto, please.",transport_ticket,True
+Beth yw pris tocyn bus o Lerpwl i Geredigion?,transport_ticket,True
+"Dw i eisiau gweld prisiau tocynnau hedfan i Barcelona, ​​plese.",transport_ticket,True
+Beth yw pris tocyn tren o Gaergybi i Lanelli?,transport_ticket,True
+Archeba di docyn hedfan i Barcelona ar gyfer mis Gorffennaf?,transport_ticket,True
+"Archeba tocyn tren ffôn i Lerpwl, moddiw?",transport_ticket,True
+Gallwch chi gwirio pam nad dw i wedi derbyn e-bost gydag my tocyn digidol eto?,transport_ticket,True
+"Helpa fi archebu dau docyn tramadol i Lerpwl, chwaraeon?",transport_ticket,True
+Sut alla i brynu tocyn parcio yn nhregarth?,transport_ticket,True
+Dwedwch i mi sut alla i brynu tocyn trên i Aberystwyth trwy eich app?,transport_ticket,True
+"Archeba tocyn tren o Gaerfyrddin i Aberystwyth, os gwelir?",transport_ticket,True
+archwya tocyn ferri i Ysgyr Wen yn rhy agos?,transport_ticket,True
+Yn ôl pob golwg dw i’n colli fi ein tocyn au train – sut alla i eu ailgyflwyno?,transport_ticket,True
+"anghenus tocyn ferri i irland, pa opsiwnau sydd gennych?",transport_ticket,True
+Dwedwch imi faint yw pris tocyn tramadol i Lanelli hefo disgydwr?,transport_ticket,True
+"Archeba tocyn tren o Lanelli i Aberystwyth, plîs?",transport_ticket,True
+Ymgaiswch at archfarchnad tocyn hedfan i Fwrlin gan mai rydw i’n dod i’r brifddinas nos Sul.,transport_ticket,True
+beth yw pris tocyn awyrlen i Barcelona?,transport_ticket,True
+"Dychwela tocyn bus i Gaernarfon, plîs.",transport_ticket,True
+Archeba diwrnod yn ôl ac ymuno â nhw i gefnogaeth bocsio. Mae angen tocyn arna i.,transport_ticket,False
+Beth yw pris tocyn tren o Aberystwyth i Lerpwl?,transport_ticket,True
+Faint y costais diogelu tocyn hedfan i Barcelona?,transport_ticket,True
+Yn ôl pob golwg rhaid imi archebu tocyn tram orffennol i Lanelli.,transport_ticket,True
+Sut alla i brynu tocyn llong ferri i Ysgyr Wen?,transport_ticket,True
+Sut alla i brynu tocyn bas i Gaergystwyll?,transport_ticket,True
+"Mae gen i anghael tocyn aer i Barcelona, beth sy’n gallu cael ei wneud?",transport_ticket,True
+faint y costais tocyn trên i Gaernarfon?,transport_ticket,True
+Sut alla’r archebu tocyn bas i Birmingham?,transport_ticket,True
+Sut alla i brynu tocyn parcio ger yr orsaf?,transport_ticket,True
+Helpa fi archebu dau docyn ferri i Iwerddon?,transport_ticket,True

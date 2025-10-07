@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Nahitaji kuweka saa kwenye simu yangu, lakini tunapokuwa Dar es Salaam, inaanzia masaa mirefu kidogo. Tafadhali badilisha.",datetime_convert,True
+"Naomba kubadlia saa hii kutoka UTC-3 kwenda EST, pia iifikiane na tarehe yetu ya leo.",datetime_convert,True
+Nataka kubadlia dakika 45 mpangilio wake kuwa masaa na dakika zote.,datetime_convert,True
+"Nataka kupanga safari ya basi kesho, nifuate saa za kutoka Mombasa kwenda Zanzibar.",datetime_convert,True
+"Ni Februari 28th, mwaka jana. Saa iliitika ilikuwa mojawapo, je, inaweza kuonyeshwa saa yetu halisi?",datetime_convert,True
+"Je, saa mitano usiku Mogadishu ni saa ngapi Paris?",datetime_convert,True
+Tumeanza safari Nairobi saa sita alfajiri. Ni saa vipi Mombasa baada ya safari ya saa mbili?,datetime_convert,True
+"Ni saa mojema sana, naomba nijue lini tutakusanyika kesho Jijuma, tafadhali onyesha kwa format ya tarehe.",datetime_convert,True
+"Sawa, ninataka kujua ni saa vipi ikiwa tulikuwa Mombasa saa sita alasiri, halikana?",datetime_convert,True
+"Je, ni saa vipi sasa pale London, ambapo ninatarajia safari yangu iliyokuwa imepangwa saa sita alfahri?",datetime_convert,True
+Nataka kupakifanya safari kwenda Mombasa kesho ambapo angani ni saa 2pm. Ni saa ngapi pale Mombasa?,datetime_convert,True
+"Ninatarudia siku kesho saa mbabaona, ni saa ngapi kwenye eneo la Mogadishu?",datetime_convert,True
+Mimi natoka Mogadishu na najisikia vizuri. Naomba nijue ni saa ngapi pale Kampala Uganda mara moja tu.,datetime_convert,True
+"Je, saa milioni moja na mawili inaweza kuonyeshwa kama masaa na daima? Tafadhali ibadilishe.",datetime_convert,True
+"Ninachojaribu kufanya ni kutangaza mkutano saa mbilli na robo asubuhi, unaanza pale Paris, lini tutaanza Kenya?",datetime_convert,True
+"Je, ifahamika kwamba saa milioni moja inaweza kuchukuliwa kama faida ya saa sabini na sita?",datetime_convert,True
+Sina fahamu saa hii vizuri. Unaweza kuonyesha saa zilizopita kwa muundo wa masaa na daima?,datetime_convert,True
+"Sawa, tunapatikana kwenye EAT.  Naomba uweze kutueleza ni saa ngapi sasa pale New York.",datetime_convert,True
+"Tafadhali badilia ""14:35"" kwenye kalenda yangu ili iwe sahihi kwa eneo letu la Kilimanjaro.",datetime_convert,True
+Nahitaji kuongeza dakika sabini na wawase kwenye saa mbili jumamosi.  Saana mapema?,datetime_convert,True
+"Tafadhali, najiuliza lini safari yangu itaanzia ikiangalia paa za Kenya.  Sawa je?",datetime_convert,True
+Ninataka kuangalia kama saa sita alfajiri zimepambazuka kwenda saa ya mchana mjinga kwenye eneo letu. Tafadhari badialisha.,datetime_convert,True
+"Sawa, ni saa ngapi leo Jumatatu mara sita مساءً Dar es Salaam?",datetime_convert,True
+"Tafadhali badilishi dakika mbili na thamani sawa sawa kwenda masaa na minuke, kama vile ""satu na sabasaba"".",datetime_convert,True
+"Nahitaji kuongeza masaa mawili kwa tarehe hii: Novemba 27, 2023. Tafadhali onyesha tarehe ya pili.",datetime_convert,True
+Nataka kupata saa sahihi - sijui wewe uko mahali pa Tanzania au sio. Niongozee.,datetime_convert,True
+Nahitaji taarifa ya saa karibuni zaidi kuliko saa yetu sasa hivi Tanzania. Tafadhali onyesha.,datetime_convert,True
+"Nimefika Dar es Salaam, ni saa ngapi? Naomba ueleze saa zetu halisi (EAT).",datetime_convert,True
+"Ninataka kujua ni saa vipi leo huko Mogadishu, Tanzania. Tafadhali onyesha.",datetime_convert,True
+"Naelekea safari Nairobi, saanaelezea ni dakika ngapi natokea Mombasa?",datetime_convert,True
+"Je, saa tatu aswara zingeundaanisha lini pale Mombasa?  Ni saaa ngapi?",datetime_convert,True
+Ninapata wasiwasi kwamba saa zangu zinafananikiana na zile za New York.  Naweza kuona saa za New York zilizo sahihi zimebadilishwa kwetu?,datetime_convert,True
+"Ni saa sita alfahamu na vitatu dakika, badiaza kwenda saa za London.",datetime_convert,True
+Ninataka kubadlia saa hii kutoka UTC hadi East Africa Time (EAT). Saanako zipate kama ilivyo Kenya.,datetime_convert,True
+"Naeleza kwamba saa zangu zinapitia kwa GMT+3, nafikia saa kwenye eneo la Los Angeles.",datetime_convert,True
+Nahitaji kubadilisha saa hii kutoka UTC kwenda dakika Nairobi.,datetime_convert,True
+Tafadhali badilia saa hizo wawanaombi; 14:30 (saa ya Kenya) zifikue kwenye saa za London.,datetime_convert,True
+Tafadhali badilisha saa hii (08:30) kwenda muundo wa saa za wastani za Afrika Mashariki.,datetime_convert,True
+Tunashukuru kukuhusu saa ya London. Nifanye badilishao ikiwa ni saa nne kamili Afrika Mashariki.,datetime_convert,True
+"Je, saa zangu zilipotea; najiuliza kama saa hizo zilionyesha saa za Kenya Big Time (KESCOT)?",datetime_convert,True
+"Sawa, unaongea saa sita alfajiri Dar es Salaam, lakini ninataka kujua ni saa ngapi kwenye eneo la London.",datetime_convert,True
+Nahitaji kubadilisha saa hii kutoka Nairobi hadi Dar es Salaam. Saa yetu ni 15:30.,datetime_convert,True
+Ni saa ngapi Nairobi ikiwa sasa ni dakika sifuni?,datetime_convert,True
+Ninataka kuangalia ikiwa saa ya London (GMT) ni sawa na saa Kenya Time (KES). Tafadhalia onyesha ili ninapata majibu sahii.,datetime_convert,True
+Tafadhali onyesha saa milioni moja na robo kwa fomu ya saa dakika.,datetime_convert,True
+"Sina hakika kuhusu saa za soko kuu leo. Je, ni saa ngapi Karatina?",datetime_convert,False
+Ninataka kuona saa za Paris zinazofaa kwa saa za Mumbai. Ni lini?,datetime_convert,True
+Ninataka kubadilisha dakika zangu 55 mpotelea hadi masaa. Ni saa ngapi zitakubaki?,datetime_convert,True
+Tafadhali badilisha saa hii (14:27) kwa muundo wa 24-saas na pia toa taarifa zozote muhimu kama vile mwezi na mwaka.,datetime_convert,True
+Nataka kuweka mawimbi kwamba saa moja kamili asubuhi jijisobora ni saa ngapi nyumbani kwangu?,datetime_convert,True
+Nahitaji kubadilisha saa hii kutoka UTC hadi Afrika Mashariki ili nijue ni saa vipi sasa.,datetime_convert,True
+"Je, ikiwa ni saa mojema sana, lini tutakusudia kukutana kesho? Nitaeleza siku yetu ya tukufu.",datetime_convert,False
+Badilisha saa za London (GMT) kwenda saa za Paris (CET).  Mabadilishanyo yafuatilie vizuri.,datetime_convert,True
+Nahitaji kubadlia saa hii kutoka UTC+3 kwenda GMT+3.  Sawa je?,datetime_convert,True
+"Sina hakika kuhusu saa yetu sasa, badiaisha zifikie saa sita alfajiri kwenye kitundu cha Mombasa.",datetime_convert,True
+Ninataka kubadilisha saa kutoka UTC hadi London. Tafadhali tokea saa mpya.,datetime_convert,True
+"Je, saa sita alasiri hapa Nairobi ni sawa na masaa ngapi kwenye eneo la London?",datetime_convert,True
+Mimi nataka kupanga safari kwenda Mombasa. Ni saa ngapi Mombasa mara baada ya saa 8:00 am Nairobi?,datetime_convert,True
+"Sina hakika lini tutafuti safari yetu. Je, unaweza kuuliza iwapo kitabu hiki kitapimia saa mbilli?",datetime_convert,False
+Mimi natoka Mombasa saa 18:00. Nahitajui ni saa ngapi pengine pale Mogadishu.,datetime_convert,True
+Nataka kuweka safari nyumbani mwangu saa 7:15 am.  Tafadhali badilisha hilo kuwa saa za Paris.,datetime_convert,True
+"Anwani yetu ni New York. Je, saa zetu sasa zinaweza kuonyeshwa kwa saa za Kenya? Nisaidie.",datetime_convert,True
+Tafadhali badilishi saa kutoka saa ya Paris (CET) hadi saa za Afrika Mashariki (EAT).  Ni saa ngapi sasa?,datetime_convert,True
+"Je, ni saa milioni sita na mawapuni usiku hapa?",datetime_convert,True
+"Nataka kubadilisha dakika 35 mpotelea kuwa masaa na daima, na kuwapeleka kwenye format uliotupendewa.",datetime_convert,True
+"Sina hakika lini safari yangu kwenda Mombasa itafanyika, inaanza saa sita alfajiri pale Mogadishu, tafadhali badilisha kwa saa za Kenya.",datetime_convert,True
+Ninataka kubadlia saa za Kenya (EAT) kwenda saa za Paris (CET).  Sawa je?,datetime_convert,True
+"Ninataka kutambua saa za London kwenye simu yangu. Saa zangu ni 23:45, ni saa vipi London?",datetime_convert,True
+"Ninatarajia mkutano mapema kesho saa mbilli asubuhi. Je, unaweza kuthibitishaje saa hizo?",datetime_convert,True
+"Sina hakika kuhusu saa zilizopita, tafadhalieni badilishiwe kwenye mfumo wa saa za Kenya.",datetime_convert,True
+"Tafadhali badilisha saa hii (14:30) kwenda muorodogo zaidi, ili iwe rahisi kusoma.",datetime_convert,True
+"Ninapunguza saa zangu kutoka 14:30 hadi saa ya kawaida, naona ni saa ngapi Kenya?",datetime_convert,True
+Nahitaji kubadilisha saa hii kutoka UTC hadi saa Afrika Mashariki ili nijue lini tutakusanyika.,datetime_convert,True
+Tafadhali badilisha saa 23:59 mpaka 00:00 kwa saa za Tanzania Bara.,datetime_convert,True
+"Nahitaji taarifa ya saa hii, lakini ninapokuwa Dar es Salaam. Tafadhali onyesha saa zetu.",datetime_convert,True
+Nahitaji kubadlia saa hii kutoka UTC hadi saa Kenya. Sawaambia ni saa vipi?,datetime_convert,True
+Nataka kujua ni saa vipi ndizo za Kenya mara baada ya London kufikia saa 8 pm.,datetime_convert,True
+"Tumejikuta Mombasa saa thamuni, na tunataka kutambaza saa hizo Paris. Jibu kwa format sahihi.",datetime_convert,True
+Ninataka kuangalia ikiwa saa sifuni ni dakika ngapi baada ya saa mbilli.,datetime_convert,True
+"Tumeamkana tuzame Mombasa Jumatatu saa mbabaona.  Je, huo utakuwa Jumatatu mapema au nyuma? Badilishae saa hizo.",datetime_convert,True
+Ninahitaji kukumbatia simu yangu. Ni saa ngapi ikiwa ni saa thamini na robo? Tafadhali badilia fursa hiyo kwa muundo mzuri zaidi.,datetime_convert,True
+Ninahitaji kubadlia dakika 30 mpangilio wa saa kutoka 14:25 hadi 15:00.,datetime_convert,True
+"Nimefika Dar es Salaam saa mojema kuliko ilivyokuwa mipango, je, ni dakika ngapenya kabla ya saa mitatu alfajiri?",datetime_convert,True
+Nahitaji kubadilisha saa hii kutoka Nairobi (saa Kenya) kwenda Paris.,datetime_convert,True
+Nahitaji kujua ni masaa mapangosho vipi ya leo hapa Dar es Salaam.,datetime_convert,True
+Sina furaha kwamba saa zangu zimesababishwa na upungufu wa mawasiliano. Ni saa ngapi basi kwa muundo wa saa za Kenya?,datetime_convert,True
+Ninataka kubadilisha saa za Paris (14:25) ili zipate sahihi kwa saa zetu hapa Tanzania.,datetime_convert,True
+Nataka kujua ni saa vipi ambazo huleta jumla ya sekunde 86400.,datetime_convert,True
+"Ikiwa tunasonga masaa wawasee pekee juu ya saa milioni moja, basi inawezekana kuchora orodha ya saa zote zinazowezekana.",datetime_convert,True
+"Ni saa mojawapo nyumbani kwangu, lakini ninaugara Dar es Salaam. Tafadhalia onyesha saa zilizopita.",datetime_convert,True
+Tafadhali onyesha saa zetu sasa (EAT) zinazofanana na saa za London ili nijue wako tunaendelea vizuri.,datetime_convert,True
+"Ninahitaji kuweka tuzo kwenye simu yangu, lakini sijui saa gani sahihi sasa hivi Nairobi.",datetime_convert,True
+"Nahitaji taarifa ya saa hii katika Kigali, Rwanda. Tafadhali badiaisha.",datetime_convert,True
+Nataka kubadlia saa kutoka UTC hadi dakika 1700 zilizotangulia.  Sawa?,datetime_convert,True
+"Ni saa mojawapo usiku hapa, je, ni saa vipi mjooni? Nimefanya makisio yangu sahii?",datetime_convert,True
+Badilisha saa 14:30 (saa mitatu bado alfahari) kuwa saa Kenya.,datetime_convert,True
+"Nimefika Dar es Salaam, naanisha ni saa ngapi huko New York? Tafadhali onyesha kwenye format ya 24 jam.",datetime_convert,True
+"Nimefika Dar es Salaam, naanisha ni saa ngapi ikiwa ni saa sita alfajiri?",datetime_convert,True
+"Najisifu kwamba saa sasa zinaonyesha 21:15, lakini ninachotaka ni kuona inaweza ibadilishwa kuwa saa za Pasifiki.",datetime_convert,True
+Mimi nasafiri Nairobi kesho saa mitano amachesi. Ni saa ngapi pale?,datetime_convert,True

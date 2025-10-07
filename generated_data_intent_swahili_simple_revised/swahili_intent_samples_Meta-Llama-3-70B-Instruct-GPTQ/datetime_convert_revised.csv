@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Je, unaweza kunibadilishia tarehe ya leo katika mfumo wa mm/dd/yyyy?",datetime_convert,True
+Mnachohitaji ni kukamilisha mradi huu la kuconvert saa zetu za Afrika Mashariki kwenda saa za Amerika.,datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii ya leo kuwa mfano wa tarehe ya kilimo cha Gregori?",datetime_convert,True
+Unaonyesha namna gani ya kubadilisha tarehe hii kutoka mfumo wa mm/dd/yyyy kwenda mfumo wa yyyy-mm-dd?,datetime_convert,True
+Unataka kutupa habari za saa zote kuwa katika mfumo wa 24-hour?,datetime_convert,True
+"Jee, ninaweza kupata msaada wa kukubali tarehe ya Mwezi wa 10, 2021 kuwa mfumo wa YYYY-DD-MM?",datetime_convert,True
+"Jee, unaonyesha jinsi gani ya kubadilisha tarehe hii ya kawaida kuwa katika mfumo wa Juliani?",datetime_convert,True
+Ninahitaji msaada kuongeza saa kubwa na dogo katika mfumo wa wakati ule.,datetime_convert,True
+Weza kunichangia na ukubadilisha saa hii kwa dakika za saa moja?,datetime_convert,True
+Tafadhali badilisha saa hii kuwa katika mfumo wa dakika na sekunde.,datetime_convert,True
+Tafadhali badilisha saa zetu zote za mchana katika mfumo wa 12-hour ili ziwe mfumo wa 24-hour.,datetime_convert,True
+"Je, unaweza kunibadlisha tarehe ya leo kuwa katika mfumo wa mm/dd/yyyy?",datetime_convert,True
+"Sinaelewa mfumo wa wakati huo, je, ungebadilisha kuwa wa kimataifa?",datetime_convert,True
+"Mnaomba msamaha, je, ninawezaje kupata tafsiri ya tarehe hizi kati ya mwaka wa Rumi na mwaka wa Gregori?",datetime_convert,True
+"Je, unaweza kunibadilisha tarehe ya Julai 25, 2020 kuwa mfumo wa MM/DD/YYYY?",datetime_convert,True
+Ninahitaji msaada kukamilisha mkataba huu kuhusu ubadilishaji wa saa kutoka UTC kwenda CST.,datetime_convert,True
+Naomba usaidie kubadilisha saa zote za mchana kwenda lugha ya usiku.,datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii kutoka kwenye mfumo wa Gregori kuenda kwenye mfumo wa Uislamu?",datetime_convert,True
+Naomba msaada wakati ninataka kubadilisha saa hii kuwa katika ufupi wake.,datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hiyo kuwa mfano wa mm/dd/yyyy?",datetime_convert,True
+Unataka kusaidiana na mimi kukubali tarehe hizi mbalimbali za mwaka?,datetime_convert,False
+Kunaonyesha tarehe ya jana kuwa katika mfumo wa yyyy-mm-dd.,datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii ya kiingereza kuwa ya kigenerezi?",datetime_convert,True
+Saa moja jioni katika eneo la wakati wa africa kusini ni sawa na saa ngapi katika eneo la wakati wa newYork?,datetime_convert,True
+"Saa zangu hazina uhusiano na eneo langu la wakati, naweza kupewa msaada kum_badilisha?",datetime_convert,True
+Naomba msaada wakati ninataka kubadilisha saa zangu za asubuhi kuwa katika mfumo wa usiku.,datetime_convert,True
+Pengine unaonyesha namna ya kuconvert ukurasa wa tarehe wa Gregorian kwenda Julian calendar?,datetime_convert,True
+"Je, unaweza kubadilisha tarehe hii ya mwezi wa Mei 15, 2020 kuwa mfumo wa Julian?",datetime_convert,True
+Ninahitaji msaada kwako ili kubadilisha saa hizi za kimataifa kuwa katika mfumo wa Afrika Mashariki.,datetime_convert,True
+Naomba ukabadilishe wakati huo kutoka kwenye saa 24 kuenda kwenye saa 12.,datetime_convert,True
+Ninahitaji msaada kuconvert saa zangu za asubuhi kwa mfumo wa usiku.,datetime_convert,True
+Saa ngapi itakua ikiwa ninabadilisha kutoka GMT kwenda CST?,datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii ya 15/08/2023 kuwa mfano wa mm/dd/yyyy?",datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii kutoka kwenye mwaka wa Gregori kuwa mwaka wa Uislamu?",datetime_convert,True
+Mnasaidiaje kukubali tarehe hii katika mfumo wa mm/dd/yyyy kuwa yyyy-mm-dd?,datetime_convert,True
+Mnaomba kukimbilia ukurasa wa kalenda ili kupata tarehe hizo katika mfumo wa Julian.,datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii ya Julai mosi mwaka wa elfu mbili na miwakatu ishirini na nane kwenda kuwa mfumo wa mm/dd/yyyy?",datetime_convert,True
+Ninahitaji msaada wako kukomesha saa zote za asubuhi katika mfumo wa 24-hour ili ziwe mfumo wa 12-hour.,datetime_convert,True
+Naomba usaidie kukubali tarehe hizi mbili kati ya mfumo wa Juliani na mfumo wa Gregori.,datetime_convert,True
+Unajua namna ya kubadili saa hii kuwa kwa lugha nyingine?,datetime_convert,True
+Ninahitaji msaada kukomesha saa hizi za asubuhi kuwa mchana.,datetime_convert,True
+Unajua namna ya kubadilisha saa za Amerika (EST) kwenda saa za Afrika Mashariki?,datetime_convert,True
+Labda ungebadilisha mwanzo wa mwezi huu kuwa wa kawaida?,datetime_convert,True
+Ninahitaji msaada wako kubadilisha saa hii kutoka dakika 24 kwenda lugha ya asubuhi/kucha.,datetime_convert,True
+Kuna uwezekano wa kubadilisha tarehe hizi kuwa katika mfumo wa ISO?,datetime_convert,True
+Naomba kuknow jinsi ya kubadilisha saa za Amerika kuwa katika mfumo wa Afrika Mashariki.,datetime_convert,True
+"Jee, unaonyesha namna gani ya kubadili wakati huu kuwa kwenye lugha nyingine?",datetime_convert,True
+Naomba unibadilishe saa hizi za asubuhi kutoka 12:00 PM hadi 24-hour clock.,datetime_convert,True
+Unaoni tarehe ya kesho katika muundo wa dd/mm/yyyy?,datetime_convert,True
+Unajua jinsi gani ya kubadilisha tarehe kutoka mfumo wa Julian kuwa katika mfumo wa Gregorian?,datetime_convert,True
+"Je, unaweza kunichangia kubadili tarehe hii kutoka mfumo wa Juliani kwenda mfumo wa Gregori?",datetime_convert,True
+Naomba unibadilishie saa hii kwa mtindo wa saa 24.,datetime_convert,True
+Ninahitaji msaada kwako ili kupata wakati huu katika saa 12.,datetime_convert,True
+Nataka kukiona tarehe yoyote ile iliyobadilishwa kutoka mfumo wa yyyy-mm-dd ili kuwa mfumo wa dd/mm/yyyy.,datetime_convert,True
+"Je, unaonyesha tarehe ya jana katika mfumo wa mm/dd/yyyy?",datetime_convert,True
+Ninahitaji kupata muda wa saa moja asubuhi katika mfumo wa Pacific Standard Time.,datetime_convert,True
+Nataka kujua jinsi ya kuvunja mwanzo wa siku moja hadi mwanzo wa wiki.,datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii ya dd/mm/yyyy kuwa yyyy-mm-dd?",datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii ya 12/05/2022 kuwa katika mfumo wa dd/mm/yyyy?",datetime_convert,True
+"Naomba msaada kukamilisha kazi yangu, je, unaweza kunibadilishia saa hii kuwa katika mfumo wa AM/PM?",datetime_convert,True
+"Saa zangu zote ni kwa dakika 24, je, ninawezaje kuvunja kuwa kwa lugha ya asubuhi/kucha?",datetime_convert,True
+Ninahitaji msaada kuwaleta saa za asubuhi kwa lugha ya kiingereza.,datetime_convert,True
+Nataka kujua jinsi ya kubadilisha muda wa saa sita usiku kutoka mfumo wa Eastern Daylight Time kwenda kuwa mfumo wa Greenwich Mean Time.,datetime_convert,True
+Tunahitaji kubadilisha saa hizi za GMT kwenda mfumo wa saa za Afrika Mashariki.,datetime_convert,True
+Ninahitaji msaada wako kukomesha tarehe hii ili iweze kupatikana katika mfumo wa Kiswahili.,datetime_convert,True
+Kuna namna gani ya kubadilisha tarehe ya mwaka wa Julian kuwa mwaka wa Gregori?,datetime_convert,True
+"Je, unaweza kunibadilia saa hii kutoka usiku kuwa mchana?",datetime_convert,True
+Tafadhaliambia ni jinsi ya kubadilisha saa hizi za asubuhi kuwa katika mfumo wa usiku.,datetime_convert,True
+"Safi sana, ningependa kupata ushirikiano wako kukomesha kitendo cha kuconvert saa hizo za GMT kwenda kuwa CST.",datetime_convert,True
+Ninahitaji msaada kukubaliwa na ukweli kwamba saa sita asubuhi katika eneo la wakati wa mashariki ni sawa na saa ngapi katika eneo la wakati wa pacific?,datetime_convert,True
+Ninahitaji msaada kukamilisha tarehe hii kwenda kuwa mwaka-mm-dd.,datetime_convert,True
+Unataka kunisaidia kumwonyesha saa za 14:30 kuwa katika mwendo wa AM/PM?,datetime_convert,True
+Kuna uwezekano wa kukosa tatizo la muda kati ya mfumo wa Central European Summer Time na mfumo wa Indian Standard Time? Tafadhali onesheni namna ya kubadilisha.,datetime_convert,True
+Tafadhaliambia jinsi ya kubadilisha saa zetu za Afrika Mashariki kuwa katika mfumo wa Kimataifa.,datetime_convert,True
+Ninahitaji kusaidia kubadilisha saa hii kuwa katika mfumo wa saa 24.,datetime_convert,True
+"Kuna ukweli kwamba tunahitaji kubadilisha mtindo wa tarehe katika mfumo wetu, je, unajua jinsi gani?",datetime_convert,True
+"Je, unaweza kunibadiliki tarehe hiyo kuwa mfano wa mm/dd/yyyy?",datetime_convert,True
+Unaweza kunionyeshea jinsi ya kukubali tarehe hii katika lugha ya Kiswahili?,datetime_convert,False
+Safi sana kama ungeomba msaada wa kubadilisha tarehe hii ya Desemba mosi mwaka wa elfu mbili na miwakatu ishirini na nne kwenda kuwa mfumo wa yyyy-mm-dd.,datetime_convert,True
+"Unaweza kuniruhusu kubadilisha tarehe hii ya Jumanne, Aprili 10, 2023 kuwa mfumo wa yyyy-mm-dd?",datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii kutoka mfumo wa Gregori kuwa Julian?",datetime_convert,True
+Nataka kupata tarehe hiyo katika muundo wa Kiswahili.,datetime_convert,False
+Naomba unibadilishie saa hizi za mchana kuwa katika mfumo wa usiku.,datetime_convert,True
+Nataka kuconvert saa zangu za asubuhi kutoka katika UTC kwenda kuwa Eastern Standard Time (EST).,datetime_convert,True
+"Unaomba msamaha, lakini je, utasaidia kumwandaa mtindo wa tarehe wa ISO 8601 kwenda kuwa mm-dd-yyyy?",datetime_convert,True
+Naomba msaada kukubaliwa na ukweli kwamba tarehe iliyoandikwa kama 1995-07-12 ni sawa na tarehe ipi katika kalenda ya Uislamu.,datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii kuwa katika mfumo wa mm/dd/yyyy?",datetime_convert,True
+Tunahitaji kubadilisha saa zote hizo kuwa katika mfumo wa UTC.,datetime_convert,True
+Badilisha saa hizi za usiku kutoka 11:45 PM kwenda 12-hour clock.,datetime_convert,True
+Ninahitaji msaada kukubali saa za 3:45 PM kufanya mwendo wa 24-hour clock.,datetime_convert,True
+Tunataka kubadilisha tarehe yetu ili iweze kupatikana kwenye kalenda ya Kichina.,datetime_convert,True
+Ninahitaji kupata tarehe hii ya 25 Decemba 2021 katika mfumo wa mm/dd/yyyy.,datetime_convert,True
+Ninahitaji msaada kwako kubadilisha saa hii kuwa katika mfumo wa 24-hour.,datetime_convert,True
+Nataka kuconvert saa zote za muda wa Afrika Mashariki kuwa katika mfumo wa UTC.,datetime_convert,True
+Mimi nataka kupata tarehe ya jana kwa mfumo wa mm/dd/yyyy.,datetime_convert,True
+Nataka kupata msaada wa kukubali tarehe ya 01-15-2022 kuwa mfumo wa DD/MM/YYYY.,datetime_convert,True
+"Je, unaweza kunibadilishia tarehe hii kutoka mfumo wa mm/dd/yyyy ili kuwa mfumo wa yyyy-mm-dd?",datetime_convert,True
+Ninahitaji msaada kukomesha saa hii kwa dakika na sekunde.,datetime_convert,True
+Kuna njia ya kukubali tarehe hiyo kuwa kati ya asubuhi na jioni?,datetime_convert,True
+Naomba usaidie kukomesha saa hizi za DST kuwa standard time.,datetime_convert,True

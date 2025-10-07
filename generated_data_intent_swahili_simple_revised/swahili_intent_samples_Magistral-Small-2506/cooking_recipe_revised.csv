@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Je, unaweza kunisahihisha mfanyiko wa maharage? Mimi ninapenda kuwa na mpaka mzuri, lakini hivi sasa hujaa kila mara.",cooking_recipe,True
+"Ninapotaka mkeka wa viazi. Je, unaweza kutulia nia ya kutayariwa?",cooking_recipe,True
+"Je, unajua njwa ya kupika samaki wa ng'ombe kwa mapinduzi? Ninawapitia shida pale mchele.",cooking_recipe,True
+Naomba mfanyiko wa salad ya mboga zilizokuzwa ili nifuate mchakato wa kutengenezako.,cooking_recipe,True
+"Hivyo basi, nilitaka kuomba msaada wake katika kutengeneza viazi vya mchele. Nina upepo wa harakati, na niko hatari kuchoka.",cooking_recipe,True
+Sina ujua jinsi ya kupikia supu ya viazi na nyama. Unaweza nifanyeje?,cooking_recipe,True
+Wapi mapendeleo ya kuikwa ufugaji wa samaki katika sufuria kubwa?,cooking_recipe,True
+"Tafadhali, nitoe mfano wa kufanya ukwaju mpya sana. Hata kidogo cha chumni kwenye jikoni leo ni sahihi!",cooking_recipe,True
+Naomba mfanyiko mkubwa wa saladi ya mboga zilizokusanywa kwenye shamba langu.,cooking_recipe,True
+"Kuna mfanyiko gani bora zaidi ya ndizi zilizoiva? Nimejaribu mifaniyo mengi, lami ukwaju huwa unajikunia.",cooking_recipe,True
+"Je, unaweza kuniambie jinsi gani ninapokua nyumbani? Nimechukulia na ninaomba mfano wa kitamu cha saladi.",cooking_recipe,True
+Ninapenda kula vyakula vya Kiafrika na ninaomba msaada wako kwa mapato ya chakula kilichopikwa vizuri. Naombuza je niwezi kupata taratibu za kutengeneza nyama choma?,cooking_recipe,True
+Unajua je kila kitu kinachohitajiwa katika ufanyo wa samaki wako wengine hivi sivyo watakuwa tofauti?,cooking_recipe,True
+Naomba mfano wa mapishi ya nyama ya ng'ombe iliyepikwa vizuri ili ni butatu.,cooking_recipe,True
+"Naomba ukamilie, je, ni jambo gani kinatofautisha ndizi zilizo mbichi za maji na ile zilizokwao?",cooking_recipe,True
+Naomba mfanyike nyama choma kwa hariri ya njano.,cooking_recipe,True
+"Hii siku ilivyokuwa na haraka, nilikosa muda wake ambae nifanyie malipo yaliyokusudiwa kwenye mnada. Kama una kitu cha fulani kilichopendelea kwako kwa ajili ya tunda, njo!",cooking_recipe,False
+Naomba msaada wako kuhusu jinsi ya kupika chakula cha asili. Nimepata vyombo vya angani na nia ya kuchimba nyama.,cooking_recipe,True
+"Siku hizi, shangazi yangu anapendwa kila akisubiri paka moja ya vitabini. Sasa nami ninaomba na wewe, unaweza kusimulia mbinu bora ya kupata ndizi zake kwenye jogoo gani?",cooking_recipe,True
+"Je, unaweza kuniambia nini kinachohusiana na ujuzi wa eneo lolote?",cooking_recipe,True
+Naombolea mchakato wa kuandika nyama ya ng'ombe.,cooking_recipe,True
+"Ninapenda kula nyama choma, na nina haja ya kujiandaa nyamchomonyo. Je, unaweza kunipa mfano wa taratibu zilizofauluwa za kutengeneza nyama choma inayopendelea?",cooking_recipe,True
+Unapenda suda ya samaki? Naomba mfanyiko wake na vitu vinavyohitajiwi.,cooking_recipe,True
+Naomba tupelekee makaranga ambaye ni haraka kufanyika na umami.,cooking_recipe,True
+Naomba mfanyiko wa vyombo vya jikani ya kufumwa kwa njia rahisi.,cooking_recipe,True
+Kuna tabia ambazo ni za asili ya mapenzi ya chakula kinachotengenezwa kutoka kwa mboga tuliozolewa kwenye shamba letu. Naihitaji maelekezo kuhusu namna ya kujikinga dhidi ya magonjwa ya umbo-lini.,cooking_recipe,False
+Ninataka kujifunza kutengenza samaki wa tangawizi. Unachukia je mbinu gani ni bora zaidi siku hii?,cooking_recipe,True
+Ninapendelea sana kinywaji cha nyanya. Tafadhali niambie jinsi ya kukitengenezea kwa njia ambayo haijawachwa hapa kwetu.,cooking_recipe,True
+Ninakumbusha nyota nyingine kwa sababu ya wazee zetu. Mnaombaje tujue namna ya kupika nyota?,cooking_recipe,True
+"Leo nilipata viazi vikubwa sana, nkila nifanye vivu vya viazi vya kutamka. Unafanya vizuri gani?",cooking_recipe,True
+"Nilijua ukwaju ulivyoumba, bado si nakubali, nami natumaini unaelezea jinsi ya kupika mkate wa ukwaju?",cooking_recipe,True
+Naomba mfanyiko wa chakula ya nyama na viazi vya kienyeji. Wewe unaweza kuniambia jinsi gani ninaweza kutengeneza hilo?,cooking_recipe,True
+"Siku zote ninatakiwa kuipikia mtu mmoja anayependa samaki, lakini sio mwenyeji wa majaribio ya samaki. Naomba upelekee mfano wa kupika samaki wange.",cooking_recipe,True
+Tulikuwa tunachukia vitunguu hivi karibuni. Nimekosa ujuzi wa kuwaondolea misuli. Unaweza kuniambie jinsi ya kubaka vitunguu?,cooking_recipe,True
+Ninapenda kuchezea mkate. Unajua taratibu yoyote muhimu ambayo ni lazima zifuatwe iliyokusanya makosa mbalimbali?,cooking_recipe,True
+"Ninapenda kutengeneza chakula mbalimbali, lakini leo nina haja ya kupata taratibu za kuandaa nyama na kachumbari. Je, unaweza kunipatia maelezo mapana?",cooking_recipe,True
+"Hii ni mchana wa jumaa, nina haja ya kuchuja nyama ili nitoe dawa kwa watoto wangu. Una ujua jaribio la nyama iliyofyeka?",cooking_recipe,False
+Kuna jaribu ya upaka wa viazi vya karafa ambao ni haraka zaidi? Nami nilipenda kujua mfumo wake.,cooking_recipe,True
+Tabiri ni jinsi ya kunyima mboga za ajira katika sufuria?,cooking_recipe,True
+Siku hii nilitaka kujifunza kuhifadhi vyakula. Unafanya je namna gani ya kuchunguza mapato ya shawarma yenye muhogo?,cooking_recipe,True
+"Unaweza kutusaidia nami? Nitaki kuziwa ndio kivyote cha mkebe na ubishu, kuna njia tofauti ambazo zinatupia maneno?",cooking_recipe,False
+"Je, unajua jinsi ya kuandaa supu ya ndizi nayo mazye? Ninawaza ni harusi!",cooking_recipe,True
+"Nami nina hitaji ya kupata mfumo wa kutengeneza chakula cha kinywaji ambacho ni safi na enye utamu. Je, unaweza kuniambia jinsi ya kuandaa?",cooking_recipe,True
+"Je, unaweza kuniambia jaribu gani bora zaidi kwa ajili ya ufanyaji wa supu ya nyama?",cooking_recipe,True
+"Je, unajua jinsi ya kupikia nyama ya ng'ombe kwa vitungu vyetu vya asali?",cooking_recipe,True
+"Tafadhali, niomba unionyeshe je, si moja tu baladi zilizoanzishwa hivi karibuni ili kudumisha tamaduni yetu ya kuzalisha chakula cha salama?",cooking_recipe,False
+Naomba ulizie ni kipi cha kubuni au cha kimvuli iliyopendelea zaidi kati ya maeneo yote?,cooking_recipe,False
+Habari yako! Nimeshughulika katika kuandaa kinywaji kinachotumia majani ya minti. Una tabriku moja ambayo itanifaa?,cooking_recipe,True
+Naomba mfanyiko wa uji ambayo unatengenezwa kwa majani ya miti yaliyotengwa na nguo za mapambano.,cooking_recipe,True
+"Nitamkabali tu, je unaweza kunisimulia jinsi gani ninapotenga nyuzi kutoka katika samaki?",cooking_recipe,True
+"Natafuta mchezo wa kutengeneza vyombo vya chakula ya asubuhi. Je, unaweza kubahati na nami?",cooking_recipe,True
+Kuna ufano wa kufanyia viazi vikababa?,cooking_recipe,False
+"Jambo rafiqi, nimeshazima kufanya kinywaji cha maji ya nyota ila sabaa mbili zilikuwa zimechukua nafsi za mkia wangu. Unasoma mapenzi yako ya dondori aliyezalisha",cooking_recipe,False
+Naombuza nini kama mtu anapotaka kujiunga na klabu ya michezo?,cooking_recipe,False
+"Ninataka riwaya ya kutengenezwa keke ya viazi baridi. Je, unajua mbinu iliyopendelea zaidi?",cooking_recipe,True
+Nami nimeshindwa kusoma vema na maelekezo yaliyopendelewa ya kutosha vyombo vinavyotumika ndani ya saladi za mboga.,cooking_recipe,True
+"Sanaona kwa ajili ya mkate, lakini si makubwa sana - naomba msaada wa kufuata hatua zote za kuyafanya vizuri.",cooking_recipe,True
+Nitamkini naomba mfanyiko wa chakula cha asubuhi kinachohusisha nyama iliyochomoka.,cooking_recipe,True
+"Ninapenda kutumia vyakula vya asali. Je, unaweza kunitulia taratibu ya kupika nyama choma ya mtindi?",cooking_recipe,True
+"Nitamkosa nini akisema ""tulifanya vitu vyote"" na tulipofanya tu chache?",cooking_recipe,False
+Kuna msamaki wangu mzuri ambaye ninafanya mapato yake. Unafanya vile?,cooking_recipe,False
+Naomba mfanyiko wa chakula cha kufanya nyama ya ng'ombe.,cooking_recipe,True
+Anaoelewana na taratibu za kuandaa supu ya ndizi na maziwa?,cooking_recipe,True
+Nimekuta vitendo vya sinia ili niendelee na mboga ya muhindiro. Unasubiri mchakato mpya?,cooking_recipe,True
+Ninakubali naonaje bado sio na mbinu toa ya kubisha makarangeri. Unajua je jambo lolote la ajabaya?,cooking_recipe,False
+Unatambulika na kinywaji cha chai? Naomba upate muhogo mkadamishwa.,cooking_recipe,False
+Ninapenda mchele na samaki. Naomba mfanyiko tofauti ambamo niweze kubadilisha samaki na mchele.,cooking_recipe,True
+Nidhani mbinu ya kupikia samaki bila yote ya harara.,cooking_recipe,True
+Unarudisha riwaya ya uke?,cooking_recipe,False
+Kwa nipe mfano wa tabia za mchezo ambazo zinaweza kutumika katika ulimwengu wetu wa kila siku.,cooking_recipe,False
+"Unatakiwa kupata majibu ya swali la: Je, kuna umbo la picha lenye ukubwa tofauti?",cooking_recipe,False
+Nafikiria kutengeneza viazi vitamu; unawezekana kuniambia jinsi ya kutengenezwa?,cooking_recipe,True
+"Naona umajivunja sana kuhusu matamasha ya wali. Je, una maonyo ya ajabaya ambayo nitazitumia kwenye mchele?",cooking_recipe,True
+"Je, unaweza kunipa mfanyiko tofali wazi sana? Nami sio mchezo katika matayari.",cooking_recipe,True
+"Ninapenda kucheza na kumpigania mkewe darasani. Je, unajua jinsi ya kupika chakula cha haraka?",cooking_recipe,False
+Tafadhali niambie je mfanyiko wa samaki ila sio mkate wote? Ninaona ukwaju umezidi.,cooking_recipe,True
+Unaweza kunitolea mfumo tofauti kwa majimbo ya saladi iliyochanganyikiwa? Mimi na rafi yangu tunapenda salad zisizokuwa na asidi kubwa.,cooking_recipe,True
+Habari yako? Naombolea mkuoniulize juu ya njia za kuboresha madhuli ya viazi vitamu katika mchango wangu wa kila siku.,cooking_recipe,False
+Tafadhali nipe mfanyiko mkali sana wa nyama ya ng'ombe iliyo na umbo la mti.,cooking_recipe,True
+"Tafadhali, nionyeshe mimi taratibu ya kuandaa mkate wa mayai.",cooking_recipe,True
+Unarudisha jaribio la kuandikia vyombo vya jikoni? Sasa ninataka kufanya ovyo au mahindi wajawazito. Wewe unataka kubofya ufundi wa kutengenza hiyo?,cooking_recipe,True
+"Una ujua jaribio la kubwawa la ukwaju? Nimeambia mkeangu kuhitaji mtindo mpya wa maji ya wali. Tabiri ni muhimu, je, unayo mfano tofauti ambamo kutumia viazi vyote vinavyotengenezwa katika suki hiyo?",cooking_recipe,True
+"Hii ni jaribio langu la kwanza kuondoa mayai kutoka ndani ya mnyonzo. Je, unaweza kuniambia hatua zote na njia inayosaidana?",cooking_recipe,True
+"Tulionekana tumechaguliwa katika sherehe ya jumuiya yetu, tulitolewa kazi ya kupika uji wa maziwa. Unafundisha je namna ya Kupiga uji?",cooking_recipe,True
+Unafanya je namna gani kinywaji cha maji ya aloo?,cooking_recipe,True
+"Kila marahaba, ni sawa na mapenzi yako! Je, unajua jaribio la kupika wali wa maharage? Nimejaribu mara nyingine, lakini si mkubwa.",cooking_recipe,True
+Nimesikia kuhusu upatikanaji wa viazi vyote. Unaelezea jinsi ya kutengeneza viazi vyote?,cooking_recipe,True
+"Ninapenda kucheza na chakula, leo ninaomoka kufikiria jinsi ya kupika nyama choma. Je, unaweza kunipatia mfano wa taratibu za kukipika vya kutosha?",cooking_recipe,True
+Naomba mfanyiko tofauti wa suda ya mchele nayo nyanya.,cooking_recipe,True
+Ninapenda kucheza na chakula. Naomba msaada wa mapato ya kufumwa nyama.,cooking_recipe,True
+"Je, una mfanyiko wa kinywaji kinachohusiana na matunda? Ninaona ukiwa na majani ya muhogo unatengeneza nguo nzuri.",cooking_recipe,False
+"Naomba mfanyiko wa chakula ya nyama cha kienyeji. Je, unaweza kunipatia muhuri na mchanganyiko wote?",cooking_recipe,True
+"Nina hamu sana ya mkate, lakini sio na umbo la ajabuni. Unafikiri mfanyiko tofauti iliyokubalika wapi au njozi zaidi?",cooking_recipe,True
+"Je, naombeni mchukuzie jaribio la saladi ya matunda?",cooking_recipe,True
+Nimechagulia mbuzi kwa ajili ya siku zetu za manane. Nao watakuwa na mapato ya kufumwa mbuzi?,cooking_recipe,False
+"Kuna dawa mpya imetolewa kwenye maktaba ya kale, lile lililohesabiwa kuwa nzuri. Unafanya kinachojulikana kwa jina la ""mwenge"" kwenye masomo yako?",cooking_recipe,False
+Naomba mfanyiko tofauti ya ugali na supu. Ninaotafuta mifaniyo mingine isipokuwa upande mmoja tu.,cooking_recipe,True
+Unaruhusu kufundisha jinsi ya Kupika wali wa rangi ya Njano? Naombolela na mchanga haraka.,cooking_recipe,True
+Hujambo rafiki? Ninaomba msaidizi wangu kwenye upendo wa kupika. Unaweza kupanga recipe ya uji ya viazania ambayo ni haraka na rafti?,cooking_recipe,True
+Kuna jaribio la ajabio au mazungumzo ya pepo za nyanya zilizoangaziwa?,cooking_recipe,False

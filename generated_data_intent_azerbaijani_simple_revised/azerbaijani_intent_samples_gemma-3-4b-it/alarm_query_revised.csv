@@ -1,0 +1,101 @@
+text,label,passed_revision
+Baxdığım müddətdə fürsəlčə qaldırdığınıza şübhələndirmişəm. Sonda fürsəlčə qaldırmışıqsa bildirsinizsək çox təşekkür edərim.,alarm_query,True
+"""Zərb tölvəsi tikilməsinə nail ola bilərikmi? Hələlik hansı gün və ya saatda planlaşdırırsınız?”",alarm_query,True
+Sizin sisteminizdə bu ilin aprel ayının 15-i ilə bağlı tətili olan bir alarm var mı? Bir neçə il artıq gözləyirəm.,alarm_query,True
+"Ermişdim ki, dünəndən sonra səhər 6:00 radicularda fürsün qoyulmuşdur. Sonda nə baş verdi? Çünsünü xüsusiyyətini bilmək lazım olur.",alarm_query,True
+Mən sadəlövh soruşuram: Bu gün yox udundan fürsündü müəyyən saatda alınmışdıma? Sözünüzü verirsinizsə çox təşəkkür edirəm.,alarm_query,True
+"Zərb qurğüştan var, amma dəqiq hansı vaxtda qaldığını eşidə bilmirəm. Quraşdırılmış vaxtı yoxlamağı bacarırlarız?",alarm_query,True
+Sizinlə görüşməmiz təxminən saat 17:00-da planlaşdırılıbdır. Bu vaxt üçün xüsusi bir alarm ayırıbsız?,alarm_query,True
+Bu gün səhər üçün fürsəlčə varma? Qalmışdıysa mənimlə paylaşın hörmətli.,alarm_query,True
+"Bu həftənin sonunda, Cümə günü, heç nə üçün yoxa baxan bir alarmınız tapa bilməsək maraq doğuracaqdır.",alarm_query,True
+Mən sabah axşamı saat 8-də fürsund üçün bir zərb qurğuştan qoyubmusam? Yoxsa heç nə var mənim üçün o vaxtda?,alarm_query,True
+"""Dünən gecə saat 23:00-da fürsümən üçün alaq hazırlayırdım. Əlavə bir alarm qaldımı o vaxta dair?""",alarm_query,True
+"Əgər artıq fürsundu ayarlanmışsan, necə başa düşürsən, alarmları söndürürmüsən, çünki mən yenidən uyuyacam?",alarm_query,True
+"Qeyri rəsmi olaraq soruşacam, bu gün səhər tərəfindən bir neçə dəfə yaddaşımı qiymətləndirib alarmlanmağa nail ola bilərcəm?",alarm_query,True
+"Qayğıdan əmindirəm ki, fürsunda bir zərb qoyulubdur. Sizi hörmətli hesab edirik. Amma cavab verin, varsa fürsundü necə qeydə alınmışdır?",alarm_query,True
+Yarınki növbəti görüşümüz necada keçiriləcək? Bir neçə dəqiqədən əvvəl yaddaşımı qiymättirmək istərdim – varmı aktiv edilmiş bir fürsündü?,alarm_query,True
+"Qoyunquyanın bu fürsətdə (bu gün) hərəkət alarmi varma? Əgər varsa, necada və saatda qurulub?",alarm_query,True
+"Hələlik bu ilin sonu olan dekabr ayının 25 tarixində bayramımız var. O günü möhkəm qorxuram. Varsa alarm, məni xahiş edirik bilgiləndirin.",alarm_query,True
+“Bu axşam Saat 18:00’də fürsümü necəsən? Bir neçə fürsümələ tətbiq edilibmi?”,alarm_query,True
+"Xidmətimizlə əlaqədar hökmündə hər il noyabr ayının 15-i günü ""Noutraq""dan açıqlama çıxır. Bu tarixdə alarmlı xüsusi tədbirlər keçirilirsə, bilgilendirmə olunardı.",alarm_query,False
+"Sizinlə bağlı proyektin müddətini necə planlaşdırırsınız? Alarmları sırasa hazırlayırsızsa, mənə bildirin.",alarm_query,True
+"Sizin hesabıma sabahki günü dərc etdirilmiş fürsəlčə varmı? Əgər varsa, necada bilərik?",alarm_query,True
+Mən sabah səhər üçün hərəkət alarmları qurdunmu? Yoxsa bu günlə bağlı necə bir xatırlatma var?,alarm_query,True
+"Qeyd edim ki, əlavə bir hərəkət alarmi istəyim var - bu çıxmaz günü, saat 17:00-də. Bu mümkün müdür?",alarm_query,True
+"Yaxşıdır, sabah saat 7-də fürsund üçün zəng qaldırıramı? Əgər varsa, xatırladımızını silmək istəyirəm.",alarm_query,True
+Mən axşam 8:30'da uşaqlar üçün bir şou var. Bu vaxt üçün alarmlayıcı qoyulubmu? Yoxsa yoxdur?,alarm_query,True
+Dünüşdə yarımçıxış edəndən sonra sabah səhərdə işə getməyimi unutmağı vacibdir. Sabahın necəsi üçün alarm var mı?,alarm_query,True
+"""Sənin yarın saat 9-də fürsümələ üçün nəzərdə saxlanılmış bir zərb var?"".",alarm_query,True
+"""Bugün axşam saat 8 radələrində xatirəlik bir naxış üçün zərb tölvəsi varma?”",alarm_query,True
+"Qapalı mesajda fürsəlčə qaldırmağı planlaşırdım, amma yoxa çıxmır. Bu gün fürsəlčə salınıb mı?",alarm_query,True
+"Yarınki görüşümüzə hazırlıqlariş, alarmin vaxtını soruşuram. Saat neçədə qaldırmaq lazım olur?",alarm_query,True
+"“Mən səhv olub alarm qurdalayıramışam. Bu tələtfə üçün ya bildiyin bir vaxt var, ya da hələ də qurdalanmayıbsa?”",alarm_query,True
+"Qeyd edin ki, yarın sabah axşam 7-də fürsundü qoyulubmu? Yada saxlayıb görmək istəyirəm.",alarm_query,True
+Sizin telefonunda yarında hərəkət alarmları yığılmışdan saxlanılır? Beləsi varmı?,alarm_query,True
+"""Yarınki bazar günü sabahınçıya kimi sakitdir? Başqa alarmlar olmasa, o saatda köşkə gələndən sonra neyacerayeviciləşməsi mümkün mü?”",alarm_query,True
+"Qeyd edirsinizmi ki, yarınki günü tətili xatırlasdıran zərb qurğüştan varsa menden bildirin. Sizin planlarınız necədir?",alarm_query,True
+"""Mən fürsül üçün zərb qoymaq planlarımla bağlı fikrinizi hörmətləyin. Başqa zamanlar da fürsül zərblə başlayırdı. Bu vaxtda da varmı?""",alarm_query,True
+"""Qoyunquşu gecəsi saat 23:00-da qaldıran fürsümlər lazımdırsa, varmı?""",alarm_query,True
+"Qeyd edirsən ki, yarında başqa bir işin var. Bu barəsində mənimlə bölüşmürsün müəmmalı olasan. Alarm var udurum?",alarm_query,True
+“Yuxuma getməyimə yardımçı ola biləsən? Sonda bu gecə içinə başqa bir alarm qurdalamışıyam.”,alarm_query,True
+"""Səhbət açıraq, yarın axşam saat 8-də fürsümən var? Alarmlamışdımba?""",alarm_query,True
+Dünən gecə saat 10:30’da fürsündü müəyyən etmək olar? Zilin işləyib görmüşəmmi?,alarm_query,True
+"Səbirli olacam, yoxsa bu gün səhərində uyğunlaşmağa nail ola bilərik? Zərb qurğüştan varmı?",alarm_query,True
+"Hərəkət alarmlarım haqqında məlumatları əldə edin: keçmişdə, hazırki və gələcək dövrlərdə. Sabah başqa bir alarme hazırlanıbsa bildirin.",alarm_query,True
+"Sizin mobil telefonunuzdakı alarmların siyahasını görmüşəm. Çarlıq günü (29 aprel) üçün heç bir fürsündüm mövcud deyilmir, yalan sözləri söhbət etməyin. Alarmları necə başa düşdünüz?",alarm_query,True
+"Uğurlu keçmişiniz olan dostum, Sadiq, sabah ki şənbə günü səyahət etdiyinə görəsən. Səyahət müvafiqində başqa bir zaman dilindən gəlirsən, o halda sabah uyğun vaxtını qiymättəyin və alarm qurdusunmu?",alarm_query,False
+"""Qeyd edin ki, keçmişdə yoxlanılan zamanlar zərb tölvsəsi haqqında heç bir ehtiyatlı fikr mövcud deyildi. Bu barədə siz də maraqlısınızsa, bəyan edirik!""",alarm_query,False
+"""Bugün axşam saat 8-da necədir halı? Alarmlarıma baxdıqdan sonra, bu zaman üçün heç nə təyin edilibmi?""",alarm_query,True
+Hərəkət alarmlarımda yüngünlük göstərmir. Səhbətində yarından başlayaraq heç bir işdə zamanı mööhlü olub mu?,alarm_query,True
+"""Salam, mən maraqlandırıram ki, bu gün səhər 7:30 radəlində qoyulan bir fürsümlü zərb mövcuddurmu?""",alarm_query,True
+Yaxşı olardı əgər yarın axşamın şübhəsi üçün noutbukda həm fiksli bir alarm layığı olsanız.,alarm_query,True
+"""Əgər bu yaxınlarda zərb tölvəsi qaldırırsanız, mənə bildirin. Nə vaxt fırladılacağını bilmək istirəyəm.""",alarm_query,True
+"Alarmların fərqləri barədə daha çox məlumat tapa bilirsinizsə, mənə başdaşı olan cihazlara uyğun olacaq bir alarmlı xatırlatma yaratmaq istəyim var.",alarm_query,True
+"Bu həftənin cümə günü hərəkət alarmin olmasını maraq edirəm. Bu barədə məlumat verin, ya da o zaman bir neçə dəfə təkrar etməlidirsə bildirsiniz.",alarm_query,True
+"Hələ ki, yarınki iş görüşü üçün bir fürsün hazırlamışam. Bu fürsünü yeniləməli miyim, ya da hədəsindən əmindirsiz? Qeydi unutmamamı izah edərdinizsə çox təşekkür edərdim.",alarm_query,False
+"Sizin sisteminizdə bu ilin 25 dekabr tarixində fürsün mövcud mu? Əgər varsa, hansı vaxta salınıbsa deyin.",alarm_query,True
+Sənsizdə bu gün gecə saatında zərb çalanı varmı? Mən çox narahatam.,alarm_query,True
+"Hələlik fürsunda zərb yoxdu, amma yarından başlayaraq dəfələn çağırıram. Əgər fürsundü qorumaq istəsəniz, ona uyğun zərb qoya bilersiniz.",alarm_query,True
+"Sizinlə bağlı olaraq, bu gün gecə 12-dən sonra fürsundü xatırladan zərb varmı? Yada saxlayanda bildirin.",alarm_query,True
+"“Bu ilin 1 yanvar tarixində istifadə edilən bir alarm var. Bu günlə bağlı fərqli işlərə başlanılmamışdıda, maraqlıdır.”",alarm_query,True
+"Əgər bu yaxınlarda mənimlə bağlı heç nə düşünürsünüzsə, yoxsa maraqlanırsınızsa, sabahki gecədə mənə zanga hazır olmaq üçün alarm qurdunuzmu?",alarm_query,True
+"""Saat 14:30′-lə müvafaqiyyətlə fürsürmü var?"".",alarm_query,True
+"Mövqeyi dəyişdirməyimə baxmayaraq, yenidən araşdıran sözləri eşitməyim ümidi çox olur. Bu barədə hansısa bildirişimə cavab kimi, sabah axşam saatına uyğun bir alarm ayırmısınızsa, bildirsinizsen razıyam.",alarm_query,True
+"""Xatirə salın, keçmişdə fürsül üçün zərb qoya bilirdim. Həm indi də qoyğun həyecanlıyam, yenidən fürsülü zərb olmasını istərdik. Qoyulub mu?""",alarm_query,True
+Mən sabah səhər üçün xalqa yoxlanma var? Başqa bir zaman fürsətdən də qaçmazdı.,alarm_query,True
+"“Əgər mümkündirsə, fürsülü zərb yaratmağı vacib edirsiniz?”",alarm_query,True
+"Mən yarın axşam saat 8-də fürsund almalıyam. Qəsrə qaldıb çıxmırsa, yoxlu mu bir zərb edilib?",alarm_query,True
+Yarınki iş görüşünə hazırlana-gələn zaman zərb qurğüştan başqa bir şey düzgün mü? Başqa hədəsizlə bağlısı yoxdur?,alarm_query,True
+"""Bu həftənin bazar günü 14:00-da hansısa bir alarm varsa mənimlə paylaşırsan?""",alarm_query,True
+"""Qeyri-mütləq olmasa, bu günkü fürsümənə dair alaram salınıb ahndır?""",alarm_query,True
+"""Yarınki iş günü (Çarşenbaz) sabah səhər saat 6:00'a fürsülə qurdunuzmu?""",alarm_query,True
+Mən sabah axşamı saat 8-də fürsund almalıyım. Başqa bir alarm qurdummu bu günlə bağlı?,alarm_query,True
+"Bu yaxınlarda yenidən xatirəsizliyimlərə dözülməz şəkildə rast gəldiyim zamanlar olur. Yarın gecə hər şeyə baxmayaraq, ona görə bir fürsündü qurmalıyamı?",alarm_query,False
+"""Səhbət açıb, yarın axşam saat 8-də fürsümələ dair bir zərb qoşulub müştəri? Zərb var yoxsa yox?""",alarm_query,True
+Dünən gecə saat 11:00’də olan bir alarmlarım var. O bu gün də aktivdirmi və ya sökülüb mü?,alarm_query,True
+"""Mən bu bazar ertəsi fürsü tökmək istəyirəm – varsa, o zaman keçmişdir?"".",alarm_query,True
+"""Saat 20:30’da başlamağı düşünülü rütbeli uğraşı baradır. Qurağını o saatda alarmla eşidib, hazırlaşmağa başlayırsınızsa, xahi olunur.""",alarm_query,True
+"""Qoyum ki, yarın sabah səhər işə gedən zaman alarmın dayanmasını istəmirsənmi? Yaxşıdır?""",alarm_query,True
+"""Qeyd edin, sabahki cümə günü də fürsül üçün zərb lazım olur. Bu barədə məlumat verin, varsa.""",alarm_query,True
+"""Səhər saat 7-də fürsətli yoxdur? Alarm qurdulayıb və ya bu vaxt üçün planlaşdırılmış bir şey var?""",alarm_query,True
+Yarınki işə hazırlığına nail olmaq üçün fürsəlčə lazımdır. Fırsəlçi qaldırıblarmıya?,alarm_query,True
+"""Hamilə olduğumu unutdan xahiş edirəm, amma ətrafımda mütləmlə alarm olan vakitlərə baxmaq vacibdir.""",alarm_query,True
+"""Mən sabah səhər işə getməyimə baxırəm, fürsümən üçün alaram salınıb yoxsa?""",alarm_query,True
+Səhbətində yarınki tədbir üçün hər hansı bir xatırlatma varma? Yoxsa sadalanan vaxtda mənə zəng vurulacaqmı?,alarm_query,True
+“Yuxuma gedəndə fürsümən üçün alaram qoya bilərdim. Başqa alaramlar varmı?”,alarm_query,True
+“Yarınki bazar günü səhərdən başlayaraq nə vaxt zərb tölvsisi qurulub? Əlavə məlumat verin.”,alarm_query,True
+"Əgər yarında fürsundü unutsam, siz mənim üçün zərb qoya bilermisin? Saat 9:30 da çox vacibdir.",alarm_query,True
+Hələ də bir fürsün var mı? Bəs keçmişdə - o cümlədən ötən həftənin cümə günü fürsün olubmu?,alarm_query,True
+Mən sabah axşamı saat 8-də bir fürsəlçə qaldırmışammı? Yoxsa bu barədə heç nəsiləm?,alarm_query,True
+Bu həftənin son gecəsi (Cümə) zərb qurğüştan qoyulub musa gedib çıxmır. Bir neçə dəfə baxıb tapmayıram. Hələ də var mı?,alarm_query,True
+"Qeyd edin ki, keçmişdə bazar ertəsi saat 3-də işləməyə hazırlaşmaq üçün bir alarm qaldırılmışdı – o hala yenidən geri dönürsünüz müəmmalıdır.",alarm_query,True
+"""Bu həftənin sonunda (perşembe və ya cümعه) fürsümən olurmu? Yadaımda xatırlayamırlar ki alaram qoyusum.""",alarm_query,True
+"Düşünsəm ki, bu axşam çardaş yeməyinə salam verdimi? Hərəkət alarmi qurdunuzu daşıyır?",alarm_query,False
+"Bu həftənin bazar ertəsi üçün yuxuma köçürmə zamanını bildirsən, zilin varma?",alarm_query,True
+"""Səhbət açıq, yoxsa bu gün axşam saat 7-də fürsətim var? Alarm qurdalanıb bir?”",alarm_query,True
+"""Səhər saat 7-də fürsətli bir zərb tölvəsi qurdunuzmu?""",alarm_query,True
+"Sizin telefonunda yarın saat on ikidə fürsüt bir alarm varma? Əgər varsa, mənim üçün də belə qurmaq olar mı?",alarm_query,True
+"Sualdır ki, yarınki bayram günü hansi vaxt fürsündü və ya xatırlayırsan, alarm qoya bilermisin?",alarm_query,True
+Bugün səhər 7:00-da uçuşum var. Başqa zamanlar heç nə üçün zərb qoymuram. Bu vaxta fürsündü müəyyən etmək olar?,alarm_query,True
+"Bu tədbiçin hazırlanmış alarmlayıcımı açırsınız? Mən artıq sakitləşdirilmişəm, amma ehtiyatlı olmaq vacibdir. Ziyarət edin, yoxsa o zaman da ağlamağa başlayacam.",alarm_query,True
+"Yaxşıdır, ya müəyyən gün üçün fürsund qoyulubsa mənə dey? Hər şeylə bağlı maraqlıyıram.",alarm_query,True

@@ -1,0 +1,109 @@
+text,label,passed_revision
+Dichewch pob digwyssieddal sy'n bodledig ar hyd y dydd,calendar_remove,True
+Fe allw dileu ApWyntiad Y Deintydd yr WythNos Nesaf.,calendar_remove,True
+Cliria llinell calander. Dychmychu pop digwyssedd sy'n cael eu cynnal. Cliria'n sail ryngddynteg.,calendar_remove,True
+Gwna chwithnewid i'ch calendr fel bod dim ond y pethau pwysig yn parhau,calendar_remove,True
+Dychmychu pop digwyssedd sy'n cael eu cynnal fel bod hi'n well na'r blwyf.,calendar_remove,False
+Canslo calenndr? Mae hi'n well eu bod yn cael ei hadnewid. Dychmychu calenndr ac adeiladwa iawn!,calendar_remove,True
+CliriaCalendrcyfreoldychmoryddigynnodydayrhymeigen.,calendar_remove,False
+Dileu pob digwyddiad sy'n dal pwll mewn calender genedlaethol,calendar_remove,True
+Dychmychu y cyfarfod llywodraethau'n ystyr.,calendar_remove,False
+Cliria chwith y calendr am fawr.,calendar_remove,True
+Canslogofnyntiaddeintyddarfgyllyswythnosynaifael.,calendar_remove,False
+Gwna popeth yn gliriad ac anghofnodi'n barhaus gan ein calendr.,calendar_remove,True
+Gwnaeth dwsp gosod pellter calenndr!,calendar_remove,True
+Mae gen ni redegwlad o blantiau newidcalendr. Dychmychu'r gorffennad o'n ehanglyfrau a dileu'r holl gofnodion y calenndyr.,calendar_remove,True
+Mae genym lawysgrif hen ac rydw i angen dileu popeth wrth droed.,calendar_remove,True
+Cliria'r calendr gan ein bodoli newidion ym mis Ionawr.,calendar_remove,True
+Dychmychu'r gorffennad o'mehefin y calenndyr.,calendar_remove,True
+Dylem hapus i'ch calenndr,calendar_remove,True
+Dilynw chwithau mawr yng ngofnodion calender.,calendar_remove,True
+Gwrando calenndyr newydd ac atgyfner eu hadolygiad yn y calendr.,calendar_remove,True
+"Gwnewch hen ateb i bob peth â'n hapus, ac erlidu'r holl digwyssieddydd.",calendar_remove,True
+Agladduallapwypointiaddeintyddamayrwythnosnenaifaelonidbwrddailamserlenngychdyddmercheddwryfythnos.,calendar_remove,False
+Dileu pob digwyssied i'r diweddarach.,calendar_remove,True
+Dileu pob dinasyddoldeb ar ôl dyddiadlenwedd calenndr,calendar_remove,True
+Golygfa'n haill amserlen ac atgyfyngu'r gorffennad o'rymmehefin y calenndyr.,calendar_remove,True
+Clariwch Eto Os Gwelwch Yn Dda A Dichewch Y Holl Goynodiad Ym MCalendr,calendar_remove,True
+Dychymyg calorau oddi wrth y calendr i'ch cwrdd lawysgrif.,calendar_remove,True
+Dychmychu'n dalodd digwyssied i'ch diwrnod calenndr olaf.,calendar_remove,True
+Golygu cewriaid ar gyntefosmerchusnesaf. Dylunyd peidio dan gyrru calander.,calendar_remove,True
+Cliria chwith i'r llinell gymharol. Mae hi bellach felly!,calendar_remove,True
+Canslo apwyntiad deintydd ar gyfer yr wythnos yma ac eisia mae neb yn chwilio am ffonau arall.,calendar_remove,False
+Canslo e-bostodd Michael ac eryroedd ein digwyssieddig.,calendar_remove,False
+"Dychmychu calenndr.
+Dileu pob digwyssied sydd gennyf y bore.",calendar_remove,True
+Dychmychu'r calendr gan ddigwyssedd y weithrediad,calendar_remove,True
+Dychmychu'n dalodd digwyssied i'r wythnos agor.,calendar_remove,True
+Canslo pawb oedd wedi'u trefnu ar gyfer mawr Ymlaen a dileu'r holl gofnodion y calenndyr.,calendar_remove,True
+Dileu popeth a wnaed i fynyld ac atgyfyngu'r calenndyr y cyfrannol.,calendar_remove,True
+Atgyfyngu'r calenndyr cyflawn. Mae hi bellach yn glir.,calendar_remove,True
+"Cawselu calenndr.
+Dileu Apwyntiad Deintydd ar Gyfer Y Wythnos Yma.",calendar_remove,True
+Canslo pob apwyntiad yng ngogleu'r calendr ac eisteddwch newydd,calendar_remove,True
+"Dileu popeth onid amgylcheddol yn y calendr, gan adolygu'n newid y llifogydd.",calendar_remove,True
+Mae hi'n bosib i ni dileu'r Cyfarfod Bwrdd a'i ail-AmserLlenne ar Gyfer Dydd Mercher Nesaf.,calendar_remove,True
+"Llethrwyedd calenndr.
+Dileu y cyfarfod pwrdd a'i ail-amserlennu ar gyfer dydd Sadwrn nesa.",calendar_remove,True
+Diluo'r digwyddiadau yng nghanllor mewn dyddiadlenwedd,calendar_remove,True
+Cymeradwyr calender: clymu digwyssedd i'ch calendr.,calendar_remove,True
+Rhagor ac eglurhad o's pryneddwriaeth honno: rhagor ar gyntefosmerchusnesaf.,calendar_remove,False
+"Cliria'r calendr oddi wrth'ri: cofnodon weddw, nodau pren, a chwaer!",calendar_remove,True
+Golygion calenndr: dile'u pob digwyssied sydd gennyf heddiw.,calendar_remove,True
+Gwna chwithiomlyd i'r trefnuon ac atgofion pawb am eu hadnoddau i mewn i'r calendr.,calendar_remove,False
+"Gwna chwithau calenndr.
+Dileu y parti ar Mehefin y Cyntaf o Fy NgCalendr.",calendar_remove,True
+Gwastrawsom mae'n rhaid cliria'r calendr wrth droed.,calendar_remove,True
+Gallw chwioryn eu hanadlu'n llawen gan ddileu pob digwyssiad sydd gennyf heddiw.,calendar_remove,True
+Dychmychu'r diweddarweinydd ac atgau dod oedd yn cael ei hadnfon mewn calender.,calendar_remove,True
+Gwastraffoddigyrrydigiadforhunangaledraugesymysychachaidorau.,calendar_remove,False
+Cliria chwaer fel erail gan rhagorfa'l calenndr,calendar_remove,True
+Dychmychu calenndr!,calendar_remove,False
+Dalodd hi'n ein droed!,calendar_remove,False
+Lleciad i'r diweddar digwyddiadau.,calendar_remove,True
+Hadaladodd i'n calender a chryfhiodd amserlenwyr ar gyntefosmerchusnesaf.,calendar_remove,True
+Dyleuddigwyssieiddigwyssiegwnewchweldigwnnidbyrnodedigyya.,calendar_remove,False
+"Tiwng calenndr.
+Cliria'r Calenndr Cyfredol.",calendar_remove,True
+Dychmychu llawer o ddyddiadau i mewn i'm calendr.,calendar_remove,False
+Dileu'r cynllun i gyfoesyn sy'n dod at ei goruchwylion.,calendar_remove,True
+Gwna'n cliria'r cronfaedd newid canlyniadol.,calendar_remove,True
+Cliria'r calendr fawr atgofadlon wrth i ni adael yr amserlen wedyn,calendar_remove,True
+Dychmychu calenndr: dyma'r diweddar.,calendar_remove,False
+Dychmychu'r digwyssieddalonediggyrchawyrhyneddiheddiw.,calendar_remove,False
+Dychmychu digwyssedd o'm calendr.,calendar_remove,True
+Dylai'n cael ei harhau ar hyd calenndr newid,calendar_remove,True
+"Bawrh calenndr.
+Dileu Cinio Gyd Michael.",calendar_remove,True
+Cliriwch ein calendr gan newid ac awyrodydd.,calendar_remove,True
+Dychmychu'r digwyddiadau mewn calendr.,calendar_remove,True
+Lluniodd allnewid mewn calander pan fo'm newid.,calendar_remove,True
+"Dychmychu calenndr bob bore: dewis i eisiau.
+Calenndr newid genedlaethol!",calendar_remove,True
+"Rhyfeddol iawn, mae'n bosib i chwilio amdano dros y calendr!",calendar_remove,False
+Dysgwi'r partí mewn Mehefin y Cynta o'm Calendr,calendar_remove,True
+Dychmychu'p Apwyntiad Deintydd yr Wythnos Nesaf,calendar_remove,True
+"Mae'n rhaid cliria calenndr pellach!
+Cliria calenndr cyfredol.",calendar_remove,True
+Dychmychu'r dyddiau mawr ar gyngor calenndr.,calendar_remove,True
+Afyrym: DdechreUchwch Eto Os GwelWch Yn Dda A Dileu'ch Y Holl Cofnodion Yn Y CalendR.,calendar_remove,True
+Mae'n rhaid dileu'r gyrfodd wrthrymuon am droad y flwydden.,calendar_remove,True
+Gwna'n sail ryngddynteg o'm calendr.,calendar_remove,True
+Mae'n rhaid cliria'r calendr gan gwbwl!,calendar_remove,True
+Hapus diosgyrnwch pobl yng ngogleu cron a'u hadnoddau allan i mewn i'r calendr.,calendar_remove,True
+Canslo'r trefniant gydag Alice am yr wythnos yma.,calendar_remove,True
+Canslo awelon digwyssied ar gyfer y misoedd ymlaen.,calendar_remove,True
+Dychmychu pob digwyssedd ganif i'r calendr.,calendar_remove,True
+Calendr clir: nid rhaid clywed am unrhywbeth!,calendar_remove,True
+Dilyewch pop digwyssediad sy naddoddatioli.,calendar_remove,True
+Dychmychu'r cyfarfoedd burdd ac eu hail-almwynnu am gyngor Dydd Mercher Nesaf,calendar_remove,True
+Dychmychu'n dalodd digwyssied i'r dydd mawr erbyn.,calendar_remove,False
+Dyleu'r caledyr oddi wrth eich cyfrannu mawr.,calendar_remove,False
+"Felly, dyma'n galener i'n calender a chyfanswm weddwlaidd ar gyntefosmerchusnesaf?",calendar_remove,False
+Dileu ein cynulliad diwedd y flwyddyn.,calendar_remove,True
+Canslo apwyntiad deintydd ar gyfer y wythnos yma.,calendar_remove,True
+Lleso'r ddyddiadlen wedi'u hymgorffori erail yn y calendr.,calendar_remove,True
+"Afyb ilun naill, canlynl unwaith, gan gefnurol y calendr.",calendar_remove,True
+Gwna chyfyngu ar y calenndr ac atgyfodi'n barhaus!,calendar_remove,True
+Cynnal y calendr? Cewyd?,calendar_remove,False
+Hefyd gallwn dileu'r parti ar Mehefin y Cynta o Fywng Calendr.,calendar_remove,True

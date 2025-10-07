@@ -1,0 +1,109 @@
+text,label,passed_revision
+"Pozdravljeni, imam tekmovanje glede najboljše fantastičnih filmov leta in potrebujem nove ideje. Če lahko preverite svojo bazo in me sporočite kako so bile ocene teh filmov letos, bom ravno vesel.",recommendation_movies,True
+"Vendar mi tekmujejo zgolj evropski filme; zato bi vas prosila, da bom povratka do ameriških in angleških produkcij. Imajo li trije nakloneni gradiva v svojih videopredlagacih zaradi lahkotnice avtoriziranost? Kadarkoli si ga moramo vzeti - združevanja serijskih programov oz. individualnih predlogov v celoti; bi nas ta sistem mogel popolnoma ustrezno zajeti?",recommendation_movies,True
+"Kako ste vaši uporabniki najpogosteje poišli po novih filmih? Sem zanimal le-to zaradi lastnega projekta, kjer se moram osredotočiti na ustrezen način za širjenje informacij o novosteh v branjskim komunitetah. Vaše mnenje bi morale bit veliko pomembno.",recommendation_movies,False
+Zanima me novi film za ogled na domače projektorju. Kaj bi bil vaš predlog?,recommendation_movies,True
+"Нам нужна идея за то, чтоб заняться чем-то около двадцати минут во время ожидания тренировки. Может быть, есть короткий юмористический клип, который можно порекомендовать?",recommendation_movies,False
+"Brinem se o filmskih rekomendacijah, ki bodo ustvarile pogovor med družino. Kakšna imaš ideja za film, ki bo vsi spopadel in interesiral?",recommendation_movies,True
+"Lep pozdravljenje, sem vedno upravičeno navdušena nad novega vrsta filmskih izobraževalcev. Ali ste opozorili na kakšen film, ki nam bo pomagal bolje razumeti družbo, politiko ali umetnost? Vaša stranka ima res velik interes za tovrstne poklice. Moj najnovši omemben film je bil ""La La Land"", ampak menim da gre za edini takšen film, ki smo ga naredili zadnjih par desetletij... Kakšna so druge dobri izbiroi?",recommendation_movies,True
+""". Однако, поскольку предыдущие части должны оставаться на сленговом (словенском) языке согласно вашему запросу, вот как будет выглядеть результат:
+
+Želim odkriti nov film za prireditvo s prijatelji. Katera bi bila dobra izbira?",recommendation_movies,True
+"Trenutno iskanjem nove serije za prireditvi sobotnjega večerkovanja. Kateri so najboljše moderne dolgeminske filme ali TV serije, ki jih lahko gledamo skupaj?",recommendation_movies,True
+"Izgubil sem svojo listino z favouretnimi filmi ter zdaj iščem ideje za novo seznam. Imate kakšno predlago za film, ki ga še ni bom videl in katere tematiko se meril po moji ljubeznosti po fantastičnim filmom popolnoma enakoj?",recommendation_movies,True
+"Ali je trenutek pravi za preiskovanje novega zanra filma, saj imamo veliko različnih na voljo za istaknuti ozadji!",recommendation_movies,True
+"Če iščete nekaj užnejšega za popoldne, lahko poskusimo s komedijami ali romantičnim stilom. Kaj mislite?",recommendation_movies,True
+"Potrebujem naprednejše področje: žalbi sem kdaj poskušal gledati dokumentarce o ekologiji in družbenih temah. Ali imaš kakšni predlogi za dobro dokumenatarko o globokom sprememanjskem problemu, ki bo informativna in zanimiva hkrati?",recommendation_movies,True
+Imam tekmovanje s prijatelji o najboljših filmev v zgodovini. Lahko bi mi namesto mene napisali kateri so vaša predloga za tri odlična dela?,recommendation_movies,True
+"Zanima me, kako je drugi svet pripisal ocene filmom leta 2018? Če imamo videti nov film iz tega leta, katere bi bilo morda najbolj prilagodljive? Obstaja kakšen film, ki ga vsi brez izjeme hrabrejo glede njegove zabavnosti in ali pa značilnosti stvari, ki jo štirjem zmoji življenjske poti spoštujemo?",recommendation_movies,True
+"Želim premaknuti moja interesa okoli filmskih žanrov. Torej menijo, da je cas za posnetek novo vrste filma, pravzaprav popolnoma drugega negabila kar sem pisan toleto. Pomagali bi mi lahko z dodatkami?",recommendation_movies,True
+Potrebujem malce povukat po temeljih. Ali imate kakšno priporočilo za zgodovinske filme ali tiste s globljenjem v človekovih psevdo-odnosih?,recommendation_movies,True
+"Potrebujem ideje za preteklostnike. Obstaja kakšen dobrinjski film iz tega žanra, ki ga lahko rekomendirate?",recommendation_movies,True
+"V reduče dolgo soboto gremo z mojim bratanom na kino in nista prevareli nobenega specifičnega filma, ampak se strinjam, da bi morale biti zabave. Kdo bi znal povedati, katere so trenutno najbolj popularne komedije?",recommendation_movies,True
+Imam oboroženo vreme pred sebz in iskan sem nekaj novih thrillerjev ali detektivskih filmov. Kateri bi bili tvoji najboljši priporočaji?,recommendation_movies,True
+"Imam čas za gledanje filmev in iskam neki nov. Že imam ideje za vrhunskosti iz preteklosti, ampak sem odprti tudi na nove titule. Lahko me sporočite kako bi bil vaš prvi izbor?",recommendation_movies,True
+Veselo soboto in iskanje posmrtnih filmov se mi ni uspelo dodatno raziskati. Morda lahko storimo to skupaj - moji spremembni predlog: dobri detektivi? Kasna noč in dobr detektivski film so običajno super kombinacija.,recommendation_movies,True
+V tem tednu se sklonjujem moji praznik rojstva in upam obiskat kino brez kompanije. Ali ste lahko malce ljubaznejši ter meni namignete nek beletrističen del z veliko sentimentalnostjo?,recommendation_movies,True
+"Imam malce starogo deteta, ki bi ga rad vzgojil glede ponosnosti narave. Lahko ste me sporočili kako možna bi bila vizualizacija prirodnih čudežev preko filmeskih medijev za mladence?",recommendation_movies,False
+Vodnikov poziv po dosegljanju visokih alpskih vogalov ni moja trenutna prioriteta; potrebujem celosteno utrujenjavajočo tekmovanje proti zmaji snovi. Priporočili bi nam mogoče kakšen film podobnih tematik? --,recommendation_movies,True
+"Strpim se novo dolgo traječno serijo. V kolikor obstaja kakšen vir neposredni informacije o novih serijalih, ki bodo hitro objavljene (morda že postanejo dostopne), bi to bile izrecnejše predlogi. Skrbimo tudi za vzpostavitve uradnega kanala za javno delo in komunikacijo med proizvodnico in strankama, kar zagotovi presenečenje in dogodek, ko pride vprašanje 'Kateri so trenutni zanimivi projekti?'",recommendation_movies,False
+"Kako ste uporabniki opazovali trendove med zadnjimi novimi izida v trgovinah z dvoglasnimi DVD-jevami? Sem vedno gladkec za poskušanje novih žanrov, tako da bi moral biti vaš nasvet za nekaj bolj nenavadnih, toda strogih filmov velik dodatek!",recommendation_movies,True
+Potrebujem ideje za dejavce terapevtičnosti skozi slikovit filmski svet. Želim si malenkost ugasnit z ravnotežnim romantičnim drama. Vemo kako to storiti?,recommendation_movies,True
+Vzdrževanje spopadov med družino poteka že več dni ter me to pomembno strne. Ali imate kakšnega dobravnega komedijskog filme za prekinitev napetosti?,recommendation_movies,True
+"Zdaj iskanjujem filmske inspiracije za moja pridruževanje. Človekovost, dragocenosti življenja ter različne kulturne perspektive menijo povsem način gledanja sveta. Ali imate kakšna predloga, da se naučim bolj o drugih?",recommendation_movies,True
+Izbiral sem leto 2018 za preiskovanje novih filmskih delov. Bi mi lahko pomagali s popisom odličnih produkcij tega leta?,recommendation_movies,True
+"Potrebujem nekaj novih filmov za prireditve s prijatelji. Imamo običaj si izbrati filmove po naslovu ali tematiki ter jih pogledati skupno na večerlahi. Mожете видеть, что последнее предложение не соответствует заданию на чешском языке; давайте исправим это:",recommendation_movies,True
+"Vzhodnega stvarnostelnosti filma nikoli ni dovolj za mene. Cestitamo anime fanom, Star Trekovcem ali druzbeno-kritičnim sci-fi filmom, vendar me vedno presenetilo napredno vizualiziranje visoko-nastavljenih umetnikov. Kasneje danes bi moglo biti super pogosto spremljanje tako vrstic!",recommendation_movies,True
+"Мне надоело турнирное соревнование, и перед экраном ТВ я искал новые развлечения. Есть ли у вас какие-нибудь отличные рекоммендации фильмов?",recommendation_movies,False
+"Obračunljivo mi je starost mojega sina in iščem za njegove letne praznice karakterske pripovedkovske filmove, ki so podobni Harrymu Potteru. Bi znal/a naročiti kakšnejšega priporočila?",recommendation_movies,True
+Zanima me nek drugi tip filmskih vidиков，请忽略最后的“请忽略最后的‘vidиков’”，这似乎是翻译错误或输入失误。以下是修正后的纯斯洛文尼亚语文本：,recommendation_movies,True
+"Sedanji popoldni je dlakar in me briža, prosim za kakreverne predloge filmov ki bodo dragocen cas pretekan.",recommendation_movies,True
+Zanima me edinstven film o pustolomskih praznikih na jugu Slovenije. Ali je kdo slišal takoj podobno temo obravnavajoči film?,recommendation_movies,True
+"Potrebujem napravi malenkost relaksacije s klikanjem gumbka Play. Kako bi bilo najbolje, da bi se oprahnil poslankami dneva in užival v enem dobra filma? Privecate meni kakšen dober izbiro.",recommendation_movies,True
+"Izbralo bi vas za konferata o dobrih filmevah. Imate kakšna saveta za edinstven in zabaven film, ki ga bom mogla videti tekmo z morem odpustkov?",recommendation_movies,True
+"Zanima me zgodba, ki jo pišejo svetovi najboljši avtorji. Predlagate kakšno filma po tem tipu? Lahko so tožaste ali čudeže, le da bodo napisane od prave roke.",recommendation_movies,True
+"Mi mam zadovoljstvo iskat nove movies, toda nisem prepričana o kateri naj jo izberem. Imate kakšni predlogi?",recommendation_movies,True
+Zanima me edinstven pristop do hororja ali fantazije. Priporočili bi mi možnost zgodbe o nepoznanosti in raziskovanju?,recommendation_movies,True
+Izbralo me je žalostna napaka med pogledovanjem filmev in zdaj išče bom premislekm dramatiku. Imas kakšne predlogi?,recommendation_movies,True
+"Potrebujem predlog filme, ki je podoben Harrymu Potterju. Bi znal/a kaj priporociš?",recommendation_movies,True
+Iskanjem neke novo zabavo ali opyt s filmom. Mogoče lahko koga priporocite iz nedavno objavljenih video posnetkov?,recommendation_movies,True
+Potrebujemo idejo za kar za dvajsetih minut pri premagovanju čakaanja treniranja. Kakšen kratki humoristični skakavnik lahko priporočate?,recommendation_movies,True
+"Zanima me, kateri so bile zadnje leta najboljše ocenjeni filme na Netflixu ali drugega podobne platforme? Moja zanimivost je naravni vodik prek romantičnih akcijev, tako da bi bil tisti tip filma odlična izbira.",recommendation_movies,True
+Imam oboroženo časovnico na popoldne. Kateri kratki film bi vam bilo mogoče priporociti?,recommendation_movies,True
+"Moj pesim je narekel najboljše pogumsko šolico leto, tako da mu bi rad prinesel enega od teh ""krasek"" filmov kot hodaž iz kosturja. Kakšen bi bil dobr primer?",recommendation_movies,True
+Imam prazno večer in bi se radi posvečali nekaj dobru filmu. Kateri so trenutni hiti v kinoih ali na streaming platformah?,recommendation_movies,True
+"Mišo, sem v trudnem razdruževanju in iskanju dobre melodramatske serije ali dveh za odmor. Lahko bi mi namesto njej priporočil kakšen dobr kot drug film?",recommendation_movies,True
+"Ali imate kakšne predloge za zabave komedijo, ki niso preveč odvisni od hiše strokovnic ali drugih tipičnih tema za to žanr?",recommendation_movies,True
+Kako so vaše najboljše prijatelje zanimivi za filme o mistifikem dogodkih ali pravopisnih napak na plakatah filmskih proizvodnij?,recommendation_movies,False
+"Izbralo bi se mi film, ki je dragotien in pa istotočnega izvira. Malce sam spomnila na drevne knjige in povesti. Kateri filmski deli bi jih mogoče preveriti?",recommendation_movies,True
+"Poznam samo majhen prostor za pogledanje noveg filma, torej bi potreboval predlog za karikaturski ali komičen film, ki bi bil dolgoletni hit. Seveda brez pretiranih krivičnih scene ali slabo besedilo.",recommendation_movies,True
+"Hvala za vsak pregled po premjerih novinjskega televizijskega kanala, sem že preprosto oseda med filma. Ali pa imate kakšnih idej za malce bolj nadogradljive alternative?",recommendation_movies,False
+Imam malce časa vespredu in bom dolgo potrebna le muzika in ekraan. Ali imas kakšne odličnega novega videa za predlaganje?,recommendation_movies,True
+"Dobili ste dnevnik, kamor sem napisal, da mi želim predlagati nove filme glede na moje oblove. Prireditvam se večini casopisov o filmih in dobim mnogo novic, toda imam težave, ko gre za sami predlogi. Pomagate mi lahko?",recommendation_movies,True
+"Споры между семьей длились уже несколько дней, что меня очень расстраивает. Не знаете ли вы какой-либо хорошего комедийного фильма для того чтобы расслабиться от напряжения?",recommendation_movies,False
+"Brinem se za romantični film, ki bo malce zabaven in pa pa navduševal. Trafi nam takšna stvar že ob koncu leta, ko se večina združuje? Moja partnerica postane res trudnica, tako da moramo biti pozorni na premagajoče scenaje...",recommendation_movies,True
+"Kaj so te nova filme, ki jih vsi prebujajo? Lahko mi kaksen priporociš?",recommendation_movies,True
+"Imam vikend na oddanju in bi se radi zanimal po nekem novegu filmu. Mожете переводить на китайский язык только последнюю часть этого текста с продолжением перевода всего блока на китайском языке вместо слов """,recommendation_movies,True
+"Imam običaj poslušati odprtih razprav po večerjah ter si privoščiti en sam časovni interval za gledanje filmev. Katera so vaše najboljše predloge za filmove na tem področju? Bi se lotili ležja romantike, napetosti ali fantastične fantazije?",recommendation_movies,True
+Kako so vaše najboljše prijateljevskodni filmi? Lahko mi nanje dodelate kakšna odstotka?,recommendation_movies,True
+Mам викенд на отдыхе и хочу узнать о новой интересной фильме. Какую бы вы посоветовали выбрать?,recommendation_movies,False
+"Sestanka prijateljev ni uspelo in zdaj mi ostane le da preprosto pognem tvoji najboljše priporočilja o filmeh brez obroka. Kakšen je tвой последний текст на словенском языке? Это не корректный запрос, так как предыдущий ответ был полностью составлен на славянском (словенском) языке без использования русских символов или фраз. Если вы хотите перевести конкретное предложение с одного языка на другой, пожалуйста, укажите это в вашем вопросе более точно.
+
+Перевод предоставленного предложения ""Твой последний текст на словенском языке?"" будет звучать следующим образом: 
+
+""Kakšen je tvoj zadnji tekst v slovenscini?""
+
+Если вам нужна помощь именно с переводом этого и других отдельных фрагментов, дайте знать, и я помогу вам. В противном случае, если требуется что-то другое из уже созданного контента - также сообщите, чтобы мог помочь правильно переформулировать или дополнить существующую информацию.",recommendation_movies,True
+"Izbrali smo tematiko ""Kosmos"" za naslednji dnev raziskovanja v šoli in potrebujemo strukturne materialije kot so videa in filme. Imate kakšna priporočilnih kosmičnih filmov ki bi jih lahko uporabili?",recommendation_movies,True
+Žal mi je tekmovanje prepalo in iskanjem za novo zabavo sem prisel pred TV. Imate kakšno odlično filmsko rekomendo?,recommendation_movies,True
+"Bi rada poskusila nekaj drugacnih filmov zaradi raziskovanja novih stvarnosti. Morda boste znali neka dobra mesta, kjer si lahko pridobimo predloge glede na naše zgodnejše izbiro filmov?",recommendation_movies,True
+"Zanima me, katerih vrstah filmov te upravičeno lahko imenujem gospoda Tolkinja ""otoka fantazije""?",recommendation_movies,False
+Trenutno potrebujem več pozitivne energije v živojo. Priporočili boste katero komedijo za opustitev glavice?,recommendation_movies,True
+Tukaj sem s svojo kolegijo iskanju novo serijo za pogledanje po koncu dela. Priporočili biste nam kakšen film v tem žanru?,recommendation_movies,True
+"Dragi prijatelji, potrebujem pomembna poročilo za univerzo ter moram raziskati kako je uveljavljena ideja ""filmov kot hudega dela"" v sodobni kulturni politiki. Čeprav to ni res tema mene skupaj z ljudmi, sem vesel, če si mislite, da bi lahko spodbudili diskusijo glede posebnosti določenega žanra ali tematike filmskih del!",recommendation_movies,False
+"Študiram splošno gradivo o umetnosti in trenutno iskanje informacij o novih filmih za razumevanje trendov. Ali bi lahko dobilemo nekehdo skupine filmskih recenzentov, ki bi nas lahko upravičeno priredili za nove in zanimive projekte?",recommendation_movies,True
+"Vesela sem hikanje in humorističnih scenev, morda imash kakšnega predloga za zabaven film, s čimer lahko popolnam svojo večer?",recommendation_movies,True
+"Imate čas za dva odlična videa, katerih ste se jošt ni bali osvežiti svojo kollekcijo gledalcev?",recommendation_movies,True
+Majhen požar v srcu sem že zgrnel in mi lahko predlagate kakšnega nov raziskovalca iz kužeľových planin?,recommendation_movies,False
+Potrebujem napotke do romantičnih melodramatov leta 2010-ih ki so zaradi svoje teme premizljivi šolskim starostnim skupinам.,recommendation_movies,True
+Bi se radi naučil nekaj angleških besed s pomojo filmskega posnetka. Imate kake predloge filmev za učenje jezika na zabaven način?,recommendation_movies,True
+"Zanimal me je, če si lahko pomagajo pri iskanju novega serijeza filmovec iz srbske kulturu? Mislim na vedno bolj popularne balkanske produkcije, ki pa še nisem skoraj nikoli videla.",recommendation_movies,True
+"Potrebujem idejo za družabno večerico, kamor si vsi želimo gledati zajec iz kina, ali pa enega izmed novih premijernikov. Morda imate kakšnega starijszego lepca na spomenu?",recommendation_movies,True
+"Imate kakšno predlagano filmovanje, ki je podobno dobro kot Star Wars - The Force Awakens? Briga, hče sem preprosto iskal nasprotujico odzivljivo rdečega laserjskega oružja!",recommendation_movies,True
+Мы победили на работе благодаря участию в проекте и решили немного повеселиться вечерком. Хотим мотивировать будущие проекты или приподнять старые духи. В каких фильмах самые лучшие такие настроения?,recommendation_movies,False
+"Mogoče sem že videl vsak film še enkrat, ki je napisan glede ljubezni, avonturi ali detektivijskih zgodbi; zdaj pa mi potrebujem nove namige. Katera so vaša najboljše odstranska izbora za to leto?",recommendation_movies,True
+"Pozdravljeni, imam skupino ljudi na domače večerjo in jih želim posvetiti gledanju filmev. Ali lahko prosim dobimo kakšne priporočila za zabave ali komični filmski snop?",recommendation_movies,True
+Izbira filmskih tretjerodisnic me vedno moti. Prosil bi vas za kakšno odlično prepričljivo podjetniškeg drama.,recommendation_movies,True
+"Zanima me vaše mnenje o filmeh - ali potrebujete prijaznega skrbnika, da vas vodite po svetu branja?",recommendation_movies,False
+"V čemer ste bile tvoje zadnjice na Netflix-u zabave? Morda mi lahko rekneš kako dolgo traja ta film, saj se moram premisliti, ali ga pa videl že jih trikrat v tokratni dnevni ciklus?",recommendation_movies,True
+"Imam občutke po vsem vrstami filmov, toda meni se zdvaja malo ponovno priredit filmski večer s prijatelji. Katera so trenutna top-5 filme na Netflixu ali drugod?",recommendation_movies,True
+"Potrebujem nekaj novih ideje za posmrtno prireditve mojega starševskega sestre. Morda obstaja nekakšen film, ki ga smemo ogledat zaradi inspiracije? Prosil bi za vaše predloge.",recommendation_movies,True
+"Zanima me, kateri so trenutno najboljše ocenjeni filmi leta 2023? Ali pa imate možnost da mi predlagate edini od teh ki ste ga sami tudi že ogromno prepričani?",recommendation_movies,True
+"Ponudite mi prosim predloge za romantski komedijo, da bi premagala moje težave zaradi dela. Potrebujem povabojoče zaporedja dogodka, ki bodo zagotovo popolnoma razpaločila.",recommendation_movies,True
+Za ponedельjek iščem kar nenavadno ali pa nekonvenacionalno videopredstavo. Ali si je kdo opazil kakšnega lepca med nedavno objavljenimi filmskimi deli?,recommendation_movies,True
+"Izkopicati malo skrivnosti in rebuscev ne morem, toda prepričan sem, da je ta slabica edina - pomeni, da sem idealna ciljnica za dedanske akcijske filme in hororove saj moram ugotavljati rešitev samostojno. Sem na višji ravni!",recommendation_movies,True
+Zmagali smo na poslu zaradi udeležbe v projektu ter združili tisto malo lahkotnice ob koncu dneva. Kasnejše projekte želiš motivirati ali povesiti starim prijetstvi. V kaksnih filmih so najboljši takšni razpolozi?,recommendation_movies,False
+"Trenutno iskanjem novih video igre motivacij za otroke. Čeprav znam, da so bile videoposnetke enakeg tipa prvič dostopne že davno nazadnje, menim, da je združitev slikovnega umemanja z animacijskim talentom močno popuščana. Morda bi znala nekoga, ki bi lahko predložil nekatere primerne produkcije za otroštvo?",recommendation_movies,False
+"Imajo si skupino prijateljev, ki hudo raje se posluša glasbe kot da jira videoplese. Predlagali boste lahko nekaj hudokriznih scenarijev ali komedij z velikimi hitmi v tempi?",recommendation_movies,True
+"Morda si želiš kakšen nov filma, ki ga še niste vidili? Lahko te kar napovedam nekatere zanimive tukaje!",recommendation_movies,True
+"Potrebujem ideje za obrazovni projekt o razvoju animiranega filma. Če vem prav, je ta področji rastljen po svetu. Kako bi uporabil filmske primerljivosti kot orodje za poučevanje?",recommendation_movies,False

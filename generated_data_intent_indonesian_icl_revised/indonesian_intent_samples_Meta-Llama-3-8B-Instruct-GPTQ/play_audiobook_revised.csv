@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Putarlah Audiobook ""Lutung Kasarung"" untuk menemani perjalanan panjang kecil-kecilanku hari ini.",play_audiobook,True
+"Buka aplikasi Audible dan putar cerita ""Laskar Pelangi""",play_audiobook,True
+"Saya ingin mendengarkan ""Lutung Kasarung"". Bisakah Anda putarnya?",play_audiobook,True
+Terima kasih jika Anda dapat membantu saya lanjutkan AudioBook yang sedang saya dengarkan! Saya tidak mau menghentikan cerita saat ini.,play_audiobook,True
+Saya ingin mendownload sebuah audio book. Bantu saya menemukan judulnya.,play_audiobook,False
+"Akhiri jeda pada ""Kisah Para Nabi"", buka Audible dan lanjutkan bagian berikutnya.",play_audiobook,True
+"Lanjutkan buku ""Laskar Pelangi"" dari tempat di mana kita berhenti sebelumnya",play_audiobook,True
+"Tolong putar The God of Small Things, saya sangat senang mendengarkannya.",play_audiobook,True
+"Buka Audible dan putar episode terbaru ""Lutut Kasarung"" sebagai bagian dari seri favorit Anda",play_audiobook,True
+"Tolong mainkan audiobook ""Pidi Baiq"" dengan durasi tiga jam. Aplikasinya sedang mengalami gangguan.",play_audiobook,True
+"Akhiri jeda di novel ""The God of Small Things"" dan lanjutkan dari sana.",play_audiobook,True
+"Buka aplikasi Audible dan putar cerita berjudul ""The God of Small Things"" oleh Arundhati Roy.",play_audiobook,True
+Buku Audible sedang berlangsung. Tolong putarkannya.,play_audiobook,True
+Berapa biayanya jika saya mau beli sebuah audiobook di Audible? Tolong informasikan harganya ya!,play_audiobook,False
+"Buku audio cerita petualangan, tolong putar!",play_audiobook,True
+"Lanjutkan membaca buku ""Pendi Baiq"" di Audible.",play_audiobook,True
+"Saya baru saja mengunduh suatu audio book, tapi tidak dapat memainkanya karena file-nya rusak. Tolong bagikan link downloadnya lagi ya?",play_audiobook,False
+"Buka aplikasi Audible dan cari judul album ""Nama Lagu Ini"". Saya ingin mendapatkan playlist favoritmu.",play_audiobook,False
+"Bukalah aplikasi Audible dan putarlah cerita ""Lutung Kasarung"".",play_audiobook,True
+"Mainkan audiobook ""Pidi Baiq"", saya ingin mendengarkannya lagi",play_audiobook,True
+"Saya ingin mendengarkan sebuah novel berjudul ""The God of Small Things"", tolong putarnya!",play_audiobook,True
+"Tolong, dapatkah Anda membantu saya untuk lanjutkan audio dari judul tersebut?",play_audiobook,True
+Buku yang sedang saya dengarkan berhenti di tengah cerita. Tolong putarnya lagi!,play_audiobook,True
+"Buka Audible dan putar ""The God of Small Things""",play_audiobook,True
+"Mau mainkan sebuah audiobook berjudul ""Lutung Kasarung"", tolong putar!",play_audiobook,True
+"Tolong buka aplikasi Audible dan putar ""Kasih Ibu""",play_audiobook,True
+"Tolong putar lagi Audiolagu ini, saya ingin mendengarnya hingga akhir!",play_audiobook,True
+"Tolong mainkan audiobook ""Pidi Baiq"". Saya belum pernah mendengarkannya dan ingin mencoba.",play_audiobook,True
+"Putaran baru dari ""The God of Small Things"", tolong lanjutkan!",play_audiobook,True
+Saya ingin mengunduh sebuah audiobook. Beri tahu saya bagaimana cara melakukannya di Audible?,play_audiobook,False
+"Tolong mainkan ""Pidi Baiq"" di Audibel agar dapat menikmati ceritanya lagi.",play_audiobook,True
+"Putarlagi serial drama ""Lutut Kasarung"" setelah berhenti sebelumnya.",play_audiobook,True
+"Buka aplikasi Audible dan putar cerita dari novel ""Laskar Pelangi""",play_audiobook,True
+"Mainkan ""Nama Lagu Ini"" dengan menggunakan fitur Audio Book di Audible",play_audiobook,True
+"Saya ingin mendengar cerita lainnya dari ""Kisah Para Nabi"". Buka Audible!",play_audiobook,True
+"Kembali ke audiobook ""Pidi Baiq"", tolong mainkannya!",play_audiobook,True
+Beri tahu aplikasi Audible untuk memainkan sebuah cerita.,play_audiobook,True
+"Berikan saran Anda, bagaimana cara mengatur playlist Audiobook yang sesuai dengan suasana hati saya",play_audiobook,False
+Putarlah sebuah seri novel yang sedang populer saat ini.,play_audiobook,True
+"Berhenti sebentar, saya mau mencari informasi lebih lanjut tentang penulis ""Lutung Kasarung"" sebelum melanjutkan membacanya.",play_audiobook,False
+"Putaran ke-3 dari ""Kisah Para Nabi"", tolong lanjutkan ya!",play_audiobook,True
+"Putar audio dari ""The God of Small Things"" oleh Arundhati Roy.",play_audiobook,True
+Buka aplikasi Audible dan mulai mendengarkan cerita klasik Indonesia.,play_audiobook,True
+Aplikasi Audible tidak dapat memutar audio. Bagaimana cara menyelesaikan masalah tersebut?,play_audiobook,False
+Tolong putar lagi episode baru dari serial drama Favorit saya. Saya ingin tahu bagaimana ceritanya akan berakhir!,play_audiobook,True
+"Mainkan The Alchemist, aku ingin mendapatkan ilmu dari buku tersebut.",play_audiobook,True
+"Akhiri jeda dan lanjutkan memutar ""The God Of Small Things"" dari Audible",play_audiobook,True
+"Lengkapilahan cerita dengan membuka ""Membaca Laskar Pelangi"" dan lanjutkan dari sana.",play_audiobook,True
+"Saya ingin mendengarkan lebih lanjut dari seri ""Para Nabi"", tolong putarnya!",play_audiobook,True
+Buku audio saya berhenti di tengah cerita. Tolong putar lagi!,play_audiobook,True
+Tolong buka Audible dan lanjutkan perjalanan di negeri fiksi!,play_audiobook,True
+"Saya ingin mendengarkan lagi ""A Separate Peace"". Bisa diawali dari mana saja?",play_audiobook,True
+"Mainkan audiobook ""Si Manis Jawa"" oleh Ayip Rusdi. Saya mau tahu bagaimana cerita berikutnya.",play_audiobook,True
+"Buku namanya ""This Is Where I Leave You"", tolong putarnya sehingga aku tidak kehilangan alur cerita.",play_audiobook,True
+Memanaskan petualangan dengan Audible. Bisa gila!,play_audiobook,False
+"Mainkan Audiobook ""Pidi Baiq"" dan tunggu hingga selesai untuk mengetahui klimaks cerita!",play_audiobook,True
+"Putar Lagi Audiobook Saya di Aplikasi Audible, Tolol Lupa!",play_audiobook,True
+"Kembali ke cerita dengan judul ""Laskar Pelangi"", tolong putarnya!",play_audiobook,True
+Buka aplikasi Audible dan putar cerita petualanganmu!,play_audiobook,True
+"Saya sedang dalam perjalanan dengan Pidi Baiq lewat Audible, tolong ikuti petualangan kami!",play_audiobook,False
+"Tolong Putar Lagi Audiobook Saya, Karena Akhir Ceritanya Tidak Cocok",play_audiobook,True
+"Putar When Breath Becomes Air, aku ingin mengetahui lebih tentang kehidupan dokter yang sakit itu.",play_audiobook,True
+"Lanjutkan audio dari buku ""Kisah Para Nabi"" di bagian akhir setelah penyebaran wahyu kepada umat.",play_audiobook,True
+"Lanjutkan cerita dari judul ""The God Of Small Things""",play_audiobook,True
+"Putar audio dari judul ""The God Of Small Things"" oleh Arundhati Roy",play_audiobook,True
+"Lanjutkanlah episode berikutnya dari seri novel fantasy ini, aku sudah sangat penasaran dengan ceritanya.",play_audiobook,True
+Akhirlah sementara untuk beberapa menit dan kemudian lanjutkan mendengarkan.,play_audiobook,True
+"Tolong, buatlah Audible bergerak ke belakang sedikit biar kita dapat melanjutkan ceritanya!",play_audiobook,True
+"Putarlah lagi cerita ""Laskar Pelangi"" karena saya belum selesai menamatinya.",play_audiobook,True
+"Tolong buka Audible dan mainkan ""Pidi Baiq"" untuk melanjutkan pengalaman mendengarkannya",play_audiobook,True
+"Maukah aku lanjutkan Audiobuku ""Lautan Pagi""?",play_audiobook,True
+"Putar audiobook ""Lutung Kasurungan"" oleh Pramoedya Ananta Toer. Saya sangat antusias untuk mengetahui ceritanya.",play_audiobook,True
+Lanjutkan dari tempat di mana kita berhenti kemarin. Saya ingin tahu apa yang akan terjadi selanjutnya dalam cerita itu.,play_audiobook,True
+Beri mainan audio buku di belakang,play_audiobook,False
+Beri saran audiobook yang bagus tentang kehidupan generasi muda Indonesia. Saya ingin belajar lebih banyak lagi tentang masa depan negeriku.,play_audiobook,False
+"Akhiri pengunduhannya, sekarang saya mau lanjutkan buku lainnya.",play_audiobook,False
+"Lanjutkan memutar ""Petrus dan Penyelamatan Ia"" dari seri LFS.",play_audiobook,True
+"Buka Audible dan putarkan ""Lutung Kasarung"" untuk melanjutkan cerita.",play_audiobook,True
+"Tolong, saya ingin mendownload sebuah audiobook dari Audible. Bantu saya dengan langkah-langkahnya!",play_audiobook,False
+"Putarkan audio drama ""Kisah Para Nabi"" di Audible",play_audiobook,True
+"Bukalah aplikasi Audible dan putar cerita ""Ksatria Patah Hati""",play_audiobook,True
+"Kembali ke Perjalanan dengan Memutar Audiobook ""1001 Malam"" Di Audible",play_audiobook,True
+"Akhiri jeda, putarlah lagi novel ""Pidi Baiq""!",play_audiobook,True
+Maukah Audiobooks yang sudah selesai? Tolong lanjutkan!,play_audiobook,True
+"Silakan mainkan audiobuku ""Pidi Baiq"" dari Audible.",play_audiobook,True
+"Putaran berikutnya dari seri Laskar Pelangi, tolong putarkannya!",play_audiobook,True
+"Saya ingin mendengarkan sejarah Islam, tolong putar audio tersebut!",play_audiobook,True
+"Akhiri sementara jeda, saya ingin melanjutkan cerita ""Kisah Para Nabi"" di Audible.",play_audiobook,True
+"Akhiri jeda dan lanjutkan memutar ""Laskar Pelangi"", saya ingin mencari klimaks ceritanya.",play_audiobook,True
+"Tolong buka ""Memutar Laskar Pelangi"" dan putarlah dengan cepat!",play_audiobook,True
+"Bukalah Audible dan putarakan cerita ""The God of Small Things""",play_audiobook,True
+"Putar kembali ""Rumah Tanpa Pintu"" untuk melanjutkan cerita",play_audiobook,True
+"Akhirlah waktu jeda, silahkan lanjutkan membaca ""Kisah Para Nabi"" di Audible",play_audiobook,True
+"Nama lagunya adalah ""Laskar Pelangi"". Saya ingin mendapatkan musik tersebut dalam bentuk audio book. Bantuan!",play_audiobook,False
+"Tolong putar lagi bagian akhir dari ""Laskar Pelangi"".",play_audiobook,True
+"Mau mainkan audiobook 'Lutung Kasarung', tolong buatlah itu untuk saya.",play_audiobook,True
+Lanjutkan dari titik di mana kita berhenti sebelumnya.,play_audiobook,True
+"Buka Audible dan putar ""The God of Small Things"" oleh Arundhati Roy.",play_audiobook,True
+"Akhiri Jeda dan Lanjutkan Petualangan dengan Audiobook ""The Alchemist""",play_audiobook,True
+Berapa menit terakhir saya mendengarkannya? Lanjutkan dari situ ya!,play_audiobook,True

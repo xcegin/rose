@@ -1,0 +1,105 @@
+text,label,passed_revision
+Gecə yakına doğru istifade edilen saat haqqinda alarm ayarlana biler mididi sual etmek isteyirim...,alarm_query,True
+Bu gün müxtəlif vaxtlarda alarmlar etdiyimi nəzər almayan olur mu?,alarm_query,True
+Məzuniyyetimin sonunun yakındır və mövsüm aktualda dəyişiklik göstərir. Havaçalığı haqqında mənə bildiriş verəcək bir alarm varmı bilmək istərdim?,alarm_query,True
+Bugun müxtəlif dövrlərdə nəticəli olaraq hava izahatları ilan edildiyi üçün təhlükəsizlik ciddilığını artırmağa kömək etmək istəyirik. Şəxsi kredit kartınız haqqında bir sərbəst müraciətinizi davam ettirmərkən mi zaman ayarlansın veyasının yaşıraqsız olduğunu bildirirsiniz?,alarm_query,False
+Bu tarixlə ilgli uyandırıcı müqayisənmi?qeyd etdin?,alarm_query,True
+"Sevgili dostlarım, sabah saatında valyuta cedvilini yoxlamağa müraciətmüşdüm. Lakin bugünkü işlərimin sualları varsa, belgiləndik zamanın olduğu kimi istifadə oluna bilər mi?",alarm_query,True
+Çаршемба günü sabах 7:30-дө уяңдарманы кыйандырат айрим иша барmı? Bu теги суралыш этелеп бер могулсун...,alarm_query,True
+Belirli bir tarixdə alarm var mı diye baxmaq lazımdır.,alarm_query,True
+"Sabahdan uyanma üçün saatni nəzərə alsaq, onun ucuна исправить эту фразу и сделать ее корректной на азербайджанском языке, вот правильный вариант:",alarm_query,False
+dirdirsə ya da beliленный текст содержит ошибки и некорректно завершенные предложения на азербайджанском языке. Попробуем еще раз без этих проблем:,alarm_query,False
+Əlaqəli günlüb müvafiq saatda alarm qoymusunuz?,alarm_query,True
+Çarşamba günü ev tapınağını yenidönüşdürmək üçün planlaşdırılmışdır və ilkin addımlardan biri de onunla uyğun düşməkdən ibadətdir. İstifadəçilərimizə gedənləri vacibliyyətlərin narahatinı gözləyirik. Çarşambahın icrası üçün bir alarm varmı?,alarm_query,True
+"Bu tarixdä alarm atmaqdan gəlmišmidim, mövcuddur mu?",alarm_query,True
+"Şəxsi planlarım üçün biraz hissə çıxdırıcıdır ki, İlk Maysız təhlükəsiz keçmis olsun. O günün sabah saatlarında siqqiliyi tapa bilerim?",alarm_query,False
+"Sevgili dostum, aygünü kəsdlənmişləri görəcəyiiniz günü təminatlı keçirmək üçün neçə saatda xidmətinizi istifadə edirsiniz?",alarm_query,True
+"Aleykum selam, demək olur ki, bir sıra hadisələrdən sonraki təhliləyi proseslənmüşdürüz. Buna görə də mənim ilkin hiss-sızınıza qoşulmağı istəyirəm və ya siz daxildirsiz? İstədiyiniz saxlayışdan ibarətdir, fakat bilmek lazımidir ki, açılışa qalan vaxtı qabaqcılaşırsınız və ya daha böyük bir mövsüm seçmişdirsiz mi?",alarm_query,False
+"Ancaq dün yarım saatdan az addımı atmamaqcaydım, bu nəticə ilə ilk mayının axşami zamanı bir neçə saati bir siqqilmisdir mi?",alarm_query,True
+"Bu tarixa uygun olmadan alarmdan məlumat vermirmisem, mövcud mudurlürmü?",alarm_query,True
+"Marhaba, evdaha gəlmiş olmaq üçün sabah saat 7-də nəzərdan keçirilmişdir mi?",alarm_query,True
+"Ətrafımızda olan bu tarixi dair bir neçə səhifəni oxudukdan sonra,bu tarixi dair bir uyandırıcını tapmışıqdınm?",alarm_query,True
+Bugünün önceden təsis edilib olduğuna dair emin olmağa çalışırımdı...,alarm_query,True
+Bu tarixdə veyā bu saatda hər hansı bir xəbərdarı var mı?,alarm_query,True
+Çalışma zamanımız başlayacağı günü və ya saatı nəzərə alınaraq siz tapmışsanız da bir neçə həddiyyəni aydınlaşdıracaqdır - varsa işiniz ilə bağlı xəbərdarı var mı?,alarm_query,True
+Belgilandi qaydalanmış bir saat varmı bugün üçün yoxsa?,alarm_query,True
+"Yeni il başa düşdük, artıq daha ciddilandiqla işləyirmişim və her gün faydalı olacaq vaxtlara uyğunlaşdırılmış bir alarm ayarlamanız lazımdıram, amma yaşıncaya kadarki təlimatlarıza uyğunsa belə bir şey ayarlanmışdırmı?",alarm_query,True
+Nəzərdə tutuduğum tarixin saatında uyandırıcı varmı?,alarm_query,True
+İlk Maý ayininin gününi təxmin edə bilərsiniz. Buna görə da onun üçgün öncəsi bir neçə saatda bir siqqiliyim mi?,alarm_query,False
+Bu gün hansi vaxtda alarmınız var?,alarm_query,True
+Sabah uyandımda belirli saatdəAlarm varmı?,alarm_query,True
+Belirli bir gün üçün qoyulmuş uyandırma varmı?,alarm_query,True
+"Sabah uyanmam üçün telefonunuzdakı alarmını qoyduqsanız unutmayın ki bu səhər ciddi şagirdir, beləliklə ya da mövcud olmayanları kim bilirsə ona danışın.",alarm_query,False
+İstifadə etdiyiniz saat zamanı üçün alarm aparılmışdır mı?,alarm_query,True
+Çarşambaya到星期三还有两天时间，我想核实一下那天是否有设定闹钟提醒，请帮我确认下吧！ Azerbaijan语怎么说:,alarm_query,False
+Müsbit bir tarixdə yada müxtəlif saatinə aid alarmlarızdan istifadə etmisiniz?,alarm_query,True
+"Göz-görül müxtəlif təhlükəsizlik siyahısına dair şuna müraciət etməliyik - hamsi günün ortasında yaxşı bilmək lazımdır ki, bizim üçümüz dördüz özlüyüm. ÇarşambadaAlarm varmıydı?",alarm_query,True
+Bu illiya aparılacaq işin tamamilə hazırlıklı olduğumu gözləyirəm. Belirləndiyi il dlağası üçün tapşırığı yerinə yetirirken hansısa unutmayın vaxtı adət almayacaksınız. Alarm ayarlamış eydimirsiniz?,alarm_query,True
+İstehsal etdiyiniz maasrın bitmirsi sahəsində daha çox maraqası olan saatə aid bir alarm qoymusunsuz?,alarm_query,True
+Təhlükəsizlikli işlərin planlaşması üçün xüsusi bir saat alarmı tapıldıramım ki?,alarm_query,True
+Beliləndiyiniz bir gündü tamAML,alarm_query,False
+"İmtina saxlamağı üçün xüsusi bir tarix bayramımız var və oxuyurmusum ki, siz onu unutmamaq üçün bir yol proqnosisi etmisiniz. Məsləhətlərimi incəlsəkdinizindən ona görə, planlaşdırılmış bir alarm varmıydı bugünkü üçün?",alarm_query,True
+"Sabah saat 8-də uyandırmalıdır, hala ayarı etdim mi bilmiriñ?",alarm_query,True
+"Bu sabah uçağa ucmaqlıyam və ya gedib işe girmək üçün tapılmış amillərim var, ilk mayısınSabah saatında bir siqqiliyim mis?",alarm_query,True
+Bu gün vaxtında baza qoyub musunuz?,alarm_query,True
+Bugünün misafirlərinizin gəlməsi üçün necə saati üçün alarm çalacağınıza baxa bilərsiniz?,alarm_query,True
+"Zihnimizi rahatlattığından emin olmaq için deməniçi şunu soruşsam ki, crilik dövrümüzdür və ya işimizin başlamasından öncə yeni bir alarm ayarı edilmeyib?",alarm_query,True
+Günüzdür və ya belə bir saatiniz varmı ki ona uyğun olaraq bir neçə sınaqlar aparacağım və istifadə etməliyən bir şeyləri önceden təhlükəsiz kimi nəzarət edirik. Xəbərdarlardan bilmek lazīmidir.,alarm_query,True
+Nəsbi saat hava durumu üçün bir alarm qoyulmuşdurmu?,alarm_query,True
+Bu gün很重要的地方是我之前要求的 Azerbaijani翻译是：,alarm_query,False
+"Hazırlıqlarıma uyğun gəlir ki, şagirdlərimin əvvəlcaddan bildirişləri olmasından asılı olmayaraq, onların axınına təmin edici müraciətləriniz olmalıdır və müvafiq şəkildə bir alarm ayarlamaqrasmı?",alarm_query,False
+"Merhaba, bugünün üç dövrlü hava durumu nədir və belirlanan saatda uyğun olub mu?",alarm_query,False
+Seçili tarixe gore ceki bilesen alarm var mididirmi sormaq istiyorum.,alarm_query,True
+"Bu öncəsi seviyyəli testidir və həmişə özünüzdən ibaret olmağı vacib etmir, amma tamamilə boş durmaqla da təhlükəlidir. Deməli, hava sabah alayıdır - iştirakçıların damından suyunu çıxarmamaq içindən ya da digər fealiyyətlərinə aid olduğu zamanda hava alayı seçməyi düşünməlisiniz mi? Ya da heç bazası olmadığından, proqramınızı izləyirsinizdir? Daha sadalanan saatda alarm varmıydı?",alarm_query,False
+"Təşekkür ederim, çarşamba günü işləmək üçün bir alarm ayarı etmisinizmi?",alarm_query,True
+"Marhaba, yaxşı olduğunuzu umurum. Belirli bir tarix və ya saat üçün xüsusilə hava göstəriciləri varmı, uyğun sahilədə alarmı qoyurdunuzmu?",alarm_query,True
+"Çox sağ ol, bu səhər kiçik şansımız üçün necə saatdə çalacaq?",alarm_query,True
+"Növbəti hafta bazar günü mövcud olduğumu bildirirdiyiniz siyasətin rəsmi töreyini oxumaq üçün gəlmək istəyirim. Lakin maraqlanandan daha çox olsam da, həmin gün üzralsınızda uyağacaqdın. Haftarında bir alarm var mıydı?",alarm_query,True
+"Мне кажется, что третий текст звучит немного неестественно в контексте вопроса о проверке наличия будильника для определенного времени или даты. Поэтому предлагаю следующую более естественную формулировку вместо него:",alarm_query,False
+Bu gün非常重要，因为我已经安排了一些特别的事情。请确认一下，在今天是否设置了闹钟提醒？,alarm_query,False
+"Merhaba, özünüzü sadalayacam. Anlaclarım ki, belirləndiyi hansısa tarixa görə alarmınız aparılıb-aparılmayıza baxmağa lazımdır.",alarm_query,True
+Bunyan bayramının evsəhasından etdiyim suallara cavab almaq üçün keçiyyetli saatda bizimkini uyandirmaq lazımi idi. Bu gün vaxtı üçün tez-tez alarmınızı yenidən tiklədiniz mi?,alarm_query,True
+Seçilmiş tarixinə uyğun olaraq alarmınız varmı bilmek istərdim...,alarm_query,True
+"Tarixi hadisənin günü üçün xahiş edirəm ciddiləşdirin,hazırlıklıqla ilgili Alarmınız varmı?",alarm_query,True
+Bu layihəyə aid işlərimi yoxlamak istəyirəm və sabah saat 8-də bir xabari alacağымdan ibarət bir alarm varmı bilmek istəyirdim.,alarm_query,True
+Gəldinizcə maradadiqinizi bilmek istəyirdim. Belirsizlik olma riskindən saxlanacağınız bir tarix və ya zaman bayrağı haqqında düşünürdüm.,alarm_query,True
+"Tarixi bildiyiniz kimi, müxtəlifular üçün bir alarm ayarı varmı?",alarm_query,True
+"Dünən gecə nöqtəyimizi doldurmadım, lütfen çox müraciqu olma, bugün müddətimin son günündədir və bir alarmı varmı bilmek istərdim.",alarm_query,True
+Ağlam tarihinə qarşısında bir alarm qoyuldumu bilmiyorum siz yoxsa?,alarm_query,True
+"Ulan, iş yerimize gedib çıxmalıyı bozacaqsanız ne zaman ayrılırsınız? Sabahki meeting-i kaç saatinə keçirmişdiniz? Birtəne daha hadisə yaratmaq lazımdır mı? Alarmınızı tapa bilsinizmi?",alarm_query,True
+Hazırda cüzdanını nə sәatindеn tutmaq lazіm olduğunu unutmayın diye alarm qoyub butunləndirdim. Növbətini kontrol edib paylaşma.,alarm_query,True
+"Mingi gecə yatağa düşməkləri üçün sabah 7-dan ibarət zamanla alarm çalması lazımdır, bugün mü mövcud deyilsə ya da düzgün dəyişdirilmisdir?",alarm_query,True
+Namzdynızda maradan konsentrasiya etmək lazımdır. Məhz onu unutmamaq üçün belirli bir tarixin ya da saatin ciddiliyini necə saxlamağa çalışdığınızdandır bilmirəm?,alarm_query,False
+Nächste Nachricht auf Aserbaidschanisch: Ana günü hava izləyişiniz edirsinizsə belilənmüş zamanınız var mı?,alarm_query,False
+"Təlimatlarımızın yerinə yetirmək üçün mütləqdir ki, belirlanan tarixin vəya saatın qoymamızı gözləyirik, oxşar bir plan tutduysanız daha sonra kimdirsə zövq düşdürdüyüşünüz üçün adətdən evvel xəbərdarlığınıza mənbəyi aşkarlayın.",alarm_query,False
+"Gecə yaxınlaşıb, istifadə etdiyiniz saatten ibarət alarm ayarlanıb mı?",alarm_query,True
+"Azadlıqdan sonra meşğul olduğunuza görə sizin necə saxlamağa çalışdığınızı teklif edirecək hansi kimi görmüşəm. Beləliklə, neticəni gözləyirik: Yarının saat 8-də bana xabar ver, həmin il yarananlar haqqındaydı və həmin il həyatda alarm qoyubmuydunuz? Bu zor ola bilər...",alarm_query,True
+"Gül clud-u maraqlanırımdı. Tamamilə qeyri-mühüm olsadı da, bu gün mütləq bir xidmət çatdırılacaqdır mı?",alarm_query,True
+"Növbəti perşembe günü istifadəçi üçün xeyli mühümdir, o gün neçə saatinə ayarlanmışdı?",alarm_query,True
+"Bölüşmə haftası başlayacağına uyğunlaşmışıyıq, perşembrə günü tam zamanlı xidmet vaxtı ilə bağlı bir alarmımız var mı?",alarm_query,True
+"Bu səhərdə mənim üçün növbəti cümlə axşamında işləyib olacağım, bu gün üçün alarmınıza baxa bilərsiniz?",alarm_query,True
+"Hey, lütfen unutmayın ki, evimizin iç mekanlarının şimali körpüsü tamamlanması planlaşdı. Bu səhirdən sonra heç bir ziyaretçi davam etmir, başqa bir saatinə çevirmişdirsiniz mi?",alarm_query,False
+Bu cuma günü qaydacılmışdır mı bilirsiniz?,alarm_query,True
+Sabahdan keyfiyyetli olmaq üçün sabahlığınıza növbät verinmi? Buna görə dair bir alarmınızı təyin etmishsinizdir mi?,alarm_query,True
+Demain我需要确保明天没有设置任何闹钟，请用Azerbaijan语表达这个意思：,alarm_query,False
+"Aleyküm selam, ertəsi axşama necə saatdä alarmınızı saxlıyırıq?",alarm_query,True
+"Salam, evvelceqqeleyirseniz bugünüz üçün alarm bağlandımı?",alarm_query,True
+Anadan sonra gecə ilkin sizin sakinlikdinizi qiymətlendirmek lazımdır. Belilmis bir zamanda uyguna alınmayacağınızı bildirən alarm qoymuşsunuzdur?,alarm_query,False
+"Sabahdan uyanmak ucun belgilandi butun saatlar arasindaki her hansigini kontrol etdeyik, oyunuzda bugu secil miselmi?",alarm_query,True
+"Sevgili dostumuzlar, cuma günü mövcud olan istehsal faaliyyatının davamlılığını saxlamaq üçün vacib olduğunuzdan ibaret vacib olduğunu düşünürmü? Bu gün içindən bir alarmınız var mı?",alarm_query,True
+Belə bir tarixa və ya saatın qoymaqcaqsınız yoxsa artıq mövcuddur muhasebetindən alakalarla xəbərdarlıqlar haqqında məlumat verin lütfen?,alarm_query,True
+Azadlıq günü ərzində havaçılmışam və o zamanın 24 saatinə gedib çıxmalıyam. Bu gündə məni uyardığınızda elimizi sürdürmüş olan bir alarm var mıdır?,alarm_query,True
+"Belgilandi saat vaqtina gore, bizim icin bir alarm ayarlandimi teyit etmek lazimdir.
+
+Прошу обратите внимание: последняя часть перевода содержит ошибки и неточности по сравнению с заданием. Предоставлю версию полностью соответствующей условиям задачи без номерации:
+
+Salam, seçilmiş günümüzdə çəkilmiş bir alarm varmı?",alarm_query,True
+"Tüm hafta boyu işlədim, lakin İlk Mayı gününü izin istəmişəm. Bu gündə yerləşdirilmiş siqqilimi silməliyəm və ya hazırda siqqilmis deyilsiniz?",alarm_query,True
+Spetsifik bir tarixa necə diqqat yetirtmeyi ümid edirseniz onun ucuylara aid alarm qoyuşmüsyünüz?,alarm_query,True
+Maradviniz iştirak etmək üçün nə saatdə alarmınıza uyğunuz?,alarm_query,True
+Təqaüdü mətnimizə uyğun olaraq belirlanan tarixa qoymaq vaxtı uyanılma qoyuldumu?,alarm_query,True
+Sabah uyuğunuz üçün keyin kişinin kimi qeder vaxta çatdırılmış bir alarmınız var mıydı?,alarm_query,True
+"Mebeladığımı deyilsən, elave adətalarımızdan biri de musbit bir tarix və ya saat üçün alarm qoyaşdırılması ola bilər. Haqqınıza bakmayan var mı?",alarm_query,True
+"Bilmek istəyirdim, bu axşambın ucu üçün bir alarm ayarı edilibdirmi?",alarm_query,True
+"Keçmis olan bu təxminən bir aydan sonrakı günü həfz edirəm. O gün üçün alarm çaldırmaq isteyirdim, o gün üçün already setup olub沔岛节点在此处的回应与上下文不符， Azerbaijani语中不应该出现这样的表述。以下是符合要求且连贯的内容：",alarm_query,True
+Belgilanan vaxta görə alarmınızı tapa bilsəniz deyiş?,alarm_query,True

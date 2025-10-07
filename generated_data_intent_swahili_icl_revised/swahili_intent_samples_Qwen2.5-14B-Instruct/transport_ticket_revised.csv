@@ -1,0 +1,101 @@
+text,label,passed_revision
+wewe wanengine weke faida ya discount katika tiketio yangu ya busu hivi juu ya vile vituo vya bunge,transport_ticket,True
+soma mara kadhaa sauti ambayo imetumika kupokea tikiti ya udongo,transport_ticket,True
+nyinyweko mtandaoni mikopo kadhaa ili kupata tiketi za bus ukuaji,transport_ticket,True
+mtaalamu bado ameshindwa kupewa fursa yenye maendeleo sawa kama haitajikiwe tiketi za mdunga,transport_ticket,False
+wewe una tayari kunielekeza tiketi ya udongo iliyotolewiiko?,transport_ticket,True
+inatofautiana au haitofautianayo matukio yenye kuaminika tiketi ya udongo?,transport_ticket,True
+pole pole tuanze kupiga barua pepe tunaomba tiketi za train kuondokana kwako vizuri,transport_ticket,True
+sina usafi halizi hasira niko tajiri wa busiu nimeweza kuwapa tiketi au utappekini katika ofisi mwetu,transport_ticket,True
+kwamba ukiona fursa ya kupiga deshu au kutokuzwa ambapo umefanikiwa kuunda tiketi yako ya choozi kama ulikuwa na barabara,transport_ticket,False
+wekewee tikiti yangu ya treni katika portal ya uhusiano wa afya,transport_ticket,True
+watoto wetu wanahaatilika tiketi za busua kwenda taa eneo linalotaka tuandaje vizuri,transport_ticket,True
+nilikuwa nimetaka kurudi mara maganizo pamoja na rasilimali yetu ambayo limefurahishwa kulingana na ukiteliano wake uliozisaidia vizuri,transport_ticket,False
+inaweke mikwaju fulani kuwa tiketi zangu za busi kwenda arusha,transport_ticket,True
+"watoto wanazunguka zaidi kulipia vito hivi karibuni, bantu sisi tunahitajika mikataba yanayotaka hakuna mtandaoni tu tiketiani",transport_ticket,True
+wekeweka tikiti yangu ya chapa yote hizo vya tukujenga duka lako,transport_ticket,False
+watoto hayanazungumzia kukupa mkono mtandaoni maucii haya yanayotumiwa tiketi ya chumba cha kilimo,transport_ticket,False
+sisi linani tukinunulia tiketi za choo la jamaa siku ijayo,transport_ticket,True
+naomba jaribio kusaidia kukuua mahitaji yako ya tiketi ya udongo,transport_ticket,True
+sijapewa barua pepe lake linapatikana baada ya kunipa serikalio chenye tarehe sahihi la usiku,transport_ticket,True
+hamshukuru kwa kunipa ulimi wa tiketi za treni kwenda mbeya mfano wake jumapili?,transport_ticket,True
+inapatikanyaga kama unatukanea tiketi zetu za upepo,transport_ticket,True
+kilioni shilingi elfu mbili kwa kukata tiketi za treni endeleewee,transport_ticket,True
+safi sijapokuwepesha mfano wa tiketi iliyofurahisha kusoma katika viwanjia vingine vyenye hisani mbalimbali,transport_ticket,False
+nyimbo sisi tunazungumziae ambazo vitaka vizito vyenu kusajili tiketi vaengine,transport_ticket,True
+mimi ninanundisha matikiti ya dera yote wa jirani,transport_ticket,True
+wekewee mikopo yangu tiketi za chapa katika umbali huu,transport_ticket,True
+nakwama kukupa hakuna shida tu vizuri kuhusu kupumua tiketi za treni ya jioni kwamba ulikuwa anaelekezwa,transport_ticket,True
+hamshukuru kwa kunipa fursa iliyofanyikiwa ya kusiha nyimbo tofauti tofauti kulinganisha kujaribu kupata tiketi za matatu ya gari kwenda Nairobi,transport_ticket,True
+naomba uhakiki idadi fulani yanayotumiwa tiketi za busio kwenda mbeya hivi karibuni,transport_ticket,True
+marrow tukiniyea chombo chenye tiketi zetu pumzi,transport_ticket,False
+inapatikani tiketi za busi zote za jirani yenye hatua za tiba?,transport_ticket,True
+ntasikitiza tiketi ya utalii ili kuenea arusha jioni usiku ule,transport_ticket,True
+wekewee mikopo yangu ya tiketi za udongo kushuka juu,transport_ticket,True
+watoto wanazidi vizito za mtandao ili kunyimbalia tiketi za motoretwo,transport_ticket,True
+nimewaa shilingi kadhaa sijapokuwa na chombo tu nikitumii programu yako ili nipatie tiketi ya treni,transport_ticket,True
+nisikitizaje kuongea kuhusu kupungua gharama za tiketi za busi la safari linalotumiwi tu kila siku,transport_ticket,True
+safi ulimwengu nikubaki mtandaoni ninaelea tiketi za udongo vizuri?,transport_ticket,True
+inapatikani tiketi za treni zote hivi karibuni? ninatumia app yako,transport_ticket,True
+nikingilidhaa shilingi hasira za malipo ya tiketi za busi,transport_ticket,True
+inatukaneza tikiti ya treni yangu?,transport_ticket,True
+kumbuka tayari nitakapopewa mikopo kuu siku hii ili nguoze tiketi za utaratibu zetu kwenda ujenzi lake jirani lako,transport_ticket,True
+vinavyohitajika huunganishwe vizuri takribani saa iliyofaa kupanda,transport_ticket,False
+watoto wanaweza piga tiketi za bisiela kwenda dar es salaam baada ya elimu jirongo,transport_ticket,True
+mimi ninajihisi kuomba tiketi za busua iliyochanganyikiwa baada ya mwisho wa shule,transport_ticket,True
+ningepokeze taka lisilopatikana ili nitowebeke tiketi ya treni,transport_ticket,True
+"wikendi ikiwango kidogo, ninatengenezea hatua mengi ili kudhibiti upate faida kutokana na utafedho wa tiketi za udongo tunayotumainiwa",transport_ticket,True
+kuonekana nilivyoweza kula ticketti za boat ili kunena ukko hasa mbali na vichelezo vilivishinevune,transport_ticket,False
+kuna machanganio mengi tuungezezea tiketishizani za busi,transport_ticket,True
+safi ukumbuke usisite tovuti yenye nyarangi yako ya tiketi za udongo?,transport_ticket,True
+inapatikani tiketi za chapa za ujuzi zaidi ya saa limano pamoja na njia yetu hii?,transport_ticket,True
+wekewee mikataba yangu ya dhidi ya tiketishizini kwenda vijiji vilivyoendelezeliana kusudi wake,transport_ticket,True
+safi kunyimishaje tiketi yangu ya treni ili kusoma maalumu makubalianzo wake kabla ya mwishowe halafu kumbukumbue utaratibu wake kazini kulingana nao,transport_ticket,True
+pia hapa weke tiketi yangu ya treni kwenda vijiji yenyewe,transport_ticket,True
+"watoto wanahitajika vichwa vyote mara kipindi kingine kutokana na maalumani mbio, hakuna machaguli yanayohusu tiketi zao za treni",transport_ticket,False
+kweli nilizoweza kusaidia kunipa kitufe kuu katika mkurugenzi wake tuomba tiketi au mashule fulani,transport_ticket,True
+nimeweka tikiti au nilimwagiza? hakuna mwanga kubaliana na maamuzi yetu ya tiketishaji,transport_ticket,True
+watoto wetu wahusuoni takatakazo wa tofauti tu tukipanda tiketi za chapa yetu,transport_ticket,False
+majanga yetu yanaitwa salama sana ikiwa tunatumii tiketi za udongo tunaonyesha,transport_ticket,True
+tuumbaye barua pepe langu iliyowekwa sahihi ambayo linatumi tiketi ya upepo nzuri sanaleo kwetu,transport_ticket,True
+ninavyoleta tiketi unaofurahi kupewa mitandao katika afisa mzuri kwamba nilikupeleka busiaji yako bora kwenda daladala,transport_ticket,True
+pia tunahaifukea tiketi za vito vyenu vitatu,transport_ticket,True
+ningepatikane tiketi mbalimbali za treni ambayo yanavyotumiwi sugu na maisha ya binadamu au waandishi bora kabisa,transport_ticket,True
+mimi ninatumia app ya google ticketing katika kufanya tofauti tunavyonunulia tiketito za metakaara kadhaa,transport_ticket,True
+nyinywaije nikewegee faida katika kupewa tikiti za motorani kwenda kilimanjaro?,transport_ticket,True
+watoto hawajapopata malipo kabla ya kununua tiketi za bungeleo?,transport_ticket,True
+kweli tuwaeze kunyimbea vibali vingine mpaka vile vyewe vitakitazo vizuri? Tiketi!,transport_ticket,False
+majini hanatumaini kutegemea kukuaye tiketi mbalimbali kadri pamojopelekaje Nairobi kila jioni,transport_ticket,True
+zimejaa kupaka shilingi zaidi tiketi za busi yangu la kuishi maridadi hii,transport_ticket,True
+nihitajika tiketishizani kadre zote za uhusiano wake kulingana na miaka muhimu ya baadaye,transport_ticket,True
+kufaa kukupa vizuri tikiti za treni kuondokea arusha?,transport_ticket,True
+pia tutakuwae tiketishetri kurudi baada ya kunyanya vizuri vya miguu duniani kusikitisha au kitambo cha mwaka,transport_ticket,False
+nakutokana vizuri kabisa kusaidia wasafi waliopiga faraghaikuona tiketi bila chanzo mengi sana,transport_ticket,False
+kuna faida fupi kukupa tikeli ya chapa lisilo tofauti zaidi?,transport_ticket,False
+ndivyo ninatumii tiketi ya treni yangu ilikuwa salama kusudi ambalo linalokuta,transport_ticket,True
+inaweke nafasi yake ya tiketi ya treni hivi karibuni?,transport_ticket,True
+safi sana tu tumependelee kuzingatia maoni yetu yanayofanyika kulingana na mipango yenye tiketio yao ya busu,transport_ticket,False
+safi sana nitupesha malipo ya tiketi ya treni nzima kwenda diani wiki ulayao,transport_ticket,True
+bado ninasikitisha kuhusu maaniko marakaesho yake ya tikiti ya upepo,transport_ticket,True
+kufundisha siku iliyofanikiwa tiketishizwi za treni kwenda dar es salaam,transport_ticket,True
+inachukua namna ngapi ninavyoweeka tiketi za motitelio?,transport_ticket,True
+weke faida zaidi za kupumzisha tiketishizwi katika boda-bodi,transport_ticket,False
+sisi tutaonyesha tiketi za busi yenye namba ambayo ulizotaka,transport_ticket,True
+ndivya usiku ukiona uendelea kupitia portal digitali ili kusehemlisha tiketi zako za udongo?,transport_ticket,True
+nitumiei chombo cha kulipia tiketi za treni zetu kwenda arusha jana,transport_ticket,True
+nikingiiro kuomba sisi tu tukiweke tiketi zote za treni dhidi ya jumla,transport_ticket,True
+wewe unaelezea sehemu sahihi za google kwamba nilikuwa nadhani nikamtafuta faida ya mtirieti ya ujuzi? tiketi za treni ni sawa!,transport_ticket,False
+inapatikani tiketi zote za chapa hivi karibuni tayari?,transport_ticket,True
+marufuku imefanya kuwasiliana nawe kuhusu kupumua tiketi ya busu kwenda dar es salaam,transport_ticket,True
+kukubali sisi tu tunavyoweze kukusudi tiketi za busi iliyochanganyikiwa ya barabara hapa Moshi,transport_ticket,True
+sisi tunatumia tktiki za busi ili tuendelea hatua haya ya pamoja kwepmoja,transport_ticket,False
+inaweza kupigania mitindo kadhaa kama ninatumii tiketi ya upepo bila faida mbalimbali,transport_ticket,False
+kumbuka usiku umeshinda tiketi yako ya busu ili ukimpendelea kusoma barua pepe linalotumika,transport_ticket,False
+inaweke nafasi yako tiketi ya treni kuendelea jangwani?,transport_ticket,True
+binachukuliwe na mtandaoni kuomba fursa yenye tiketi za chumba la tamaa?,transport_ticket,True
+niingize rangisha wa ticketti bila uhamasisho iliyowezesha kukupa rangisha wa mkononi au simu,transport_ticket,True
+mimi ninatumia aplikishe au chombo lenye teknolojia kuongea vizuri kuhusu tiketicho za busu,transport_ticket,True
+inaweke nafasi yako wa tiketi ya treni hivi karibuni?,transport_ticket,True
+tukujaribu kunipa ufanisi wa mtazamo wetu na washirikani wenye tiketio mbalimbali za busu,transport_ticket,True
+wanajihitea tiketishizwi zote za busi kwamba ninatokuka bado hivi karibuni?,transport_ticket,True
+watoto wenye umri mbichi wanawekekana katika vichanganyiko vyenye tovuti ambavyo vinapowezesha kupewa tiketi mara mengine,transport_ticket,False

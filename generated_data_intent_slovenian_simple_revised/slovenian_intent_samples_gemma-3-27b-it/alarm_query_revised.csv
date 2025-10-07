@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Prosim povejte mi, ali imamo na napravi nastavljeno kakršnokoli vibriranje oziroma zvok za soboto dopoldan – mislim da bi moral biti tam nekaj nastavljeno zaradi dostave.",alarm_query,True
+Imam vprašanje glede alarma – ali imate morda nastavljeno kakršnokoli opozorilo za to soboto popoldne?,alarm_query,True
+Imam vprašanje glede alarma – ali imate morda kakšen nastavljen za petek popoldne?,alarm_query,True
+"Živijo, samo me zanima, ali ima kdo slučajno alarm nastavljen za ponedeljek ob desetih? Ne vem več, kaj sem si želel nastaviti.",alarm_query,True
+"Želel bi preveriti, če mi telefon zazvoni prihodnjo soboto ob desetih. Je tam kakšen alarm?",alarm_query,True
+Imam namen iti v fitnes čez eno uro. Ali imam morda pozabljen budilnik nastavljen za to časovno okno?,alarm_query,True
+Pozabiš se mi kaj nastaviti alarma za petek popoldne? Potrebujem enega okoli štirih ure.,alarm_query,True
+"Imam namen iti v fitnes čez eno uro. Ali mi lahko poveš, če imam nastavljen kakšen opomnik ali alarm za to časovno okno?",alarm_query,True
+Imam namen iti v fitnes čez eno uro – ali imam nastavljen opomnik/budilnik?,alarm_query,True
+"Ne vem zakaj telefon ni zazvonil danes zjutraj. Lahko pogledaš, če je bil sploh nastavljen alarm za 6:30? Morda sem pomotoma pritisnil gumb za tiho delovanje.",alarm_query,True
+"Želel bi/bi želela vedeti, ali ste nastavili kateri od alarmov za prihodnji četrtek ob devetih? Pomembno!",alarm_query,True
+Imam namen iti v fitnes čez eno uro. Ali imam morda pozabljen alarm nastavljen na točno zdaj?,alarm_query,True
+"Želela bi vedeti, ali obstaja možnost, da imam nekje skrit alarm za naslednjo nedeljo. Preprosto ga ne najdem nikjer.",alarm_query,True
+Želela bi preveriti – imam danes popoldne sestanek ob štirih. Ali me bo telefon zazvonil kot spominjanje?,alarm_query,True
+"Želel bi vedeti, ali se mi bo sprožil alarm danes ob 14:30. Ali ga sploh imam aktiviranega?",alarm_query,True
+Želel bi preveriti: Ali se bo danes sprožil alarm ob pol enajstih? Sem ga pozabil/a nastaviti.,alarm_query,True
+"Bi lahko preverili, če imam postavljen opomnik/alarm za naslednjo soboto ob desetih? Potrebujem to potrditev prosim.",alarm_query,True
+"Prosim preverite, če imam na telefonu nastavljeno opomnilno uro/alarm za četrtek ob desetih. Hvala!",alarm_query,True
+"Bi lahko pogledali, ali obstaja kakšen aktivni alarm za prihodnjo nedeljo zjutraj? Ne vem več kaj sem nastavila.",alarm_query,True
+Potrebujem informacijo – ali imamo trenutno nastavljen alarm za čez dve uri (trenutna ura + 2)? Je res potreben?,alarm_query,True
+"Živjo, samo preverjam - ali se spominjaš, če si nastavila budilnik za nedeljsko popoldne (npr. ob treh)?",alarm_query,True
+"Pozabil sem, če sem nastavil alarm za nedeljo zjutraj. Mi lahko poveš, ali ga imaš aktivnega?",alarm_query,True
+"Bi lahko pogledal/-a, ali je aktiven alarm za prihodnjo sredo ob desetih? Potrebujem vedeti, da ga morem po potrebi izklopiti.",alarm_query,True
+"Želela bi preveriti, ali imam nastavlen alarm za petek popoldne glede srečanja z doktorjem.",alarm_query,True
+"Pozdravljeni, rad bi ugotovil, če imate nastavljene alarme za naslednje dni, posebej me zanima čas okoli osme ure zjutraj. Hvala lepa!",alarm_query,True
+Imam vprašanje glede alarma – ali imate kakšen nastavljen za soboto popoldne?,alarm_query,True
+"Slišal(a) sem zvok alarma pred kratkim...ali se ti zdi, da smo ga kje pozabili aktivnega za ta čas? (mislim npr., če ni bil samo sanjski alarm!)",alarm_query,True
+Imam vprašanje glede alarma – ali imate kakšen nastavljen na petek popoldne?,alarm_query,True
+Imam vprašanje glede alarma - ali imate morda nastavlenega kakršnega koli za soboto popoldne?,alarm_query,True
+"Bi lahko preverili, če imam postavljen opomnik/alarm za naslednjo sredo ob 14ih? Potrebujem to vedeti zaradi sestanka.",alarm_query,True
+"Prosim povejte mi, ali se bo kaj sprožilo ob enajstih danes ponoči – mislim na alarm.",alarm_query,True
+"Bi lahko hitro pogledal/-a, ali imam na telefonu nastavljeno karkoli za to noč (ponedeljek)? Mogoče celo samo čas spanja kot alarm?",alarm_query,True
+"Samo hitro: Ali mi bo telefon zazvonil drevi ob desetih zaradi projekta? Potrebujem vedeti, da se lahko pripravim.",alarm_query,True
+"Želim preveriti, če sem nastavila alarm na petek ob desetih za srečanje z doktorjem. Lahko prosim to potrdiš?",alarm_query,True
+"Imam težave s spanjem. Ali lahko preveriš, če imam kakšen alarm nastavljen za to noč?",alarm_query,True
+"Potrebujem informacijo: Je aktiven kakršenkoli alarm nastavljen za naslednjo nedeljo ob desetih urah? Če ja, naj mi sporoči ime alarma.",alarm_query,True
+"Pozdravljeni, samo me zanima, ali se spominjam pravilno - imamo alarm nastavljen na soboto zjutraj? Če ga ne bi bilo, bom nastavila sama.",alarm_query,True
+"Bi lahko preverili, če se bo kaj sprožilo kot alarm na silvestrovo ponoči? Zanima me samo varnostno kopijo potrditi.",alarm_query,True
+"Prosim povejte mi, ali se bo moj mobilni aparat oglasil danes popoldne ob treh. Nisem prepričan/a, če ga bom sploh uspel/a izklopiti prej.",alarm_query,True
+"Slišal sem neko melodijo...ali je bil to alarm? Samo preverjam, ker nisem prepričan(-a), če imam kaj nastavljeno za danes zvečer.",alarm_query,True
+"Pozabil sem kdaj moram vzeti zdravilo. Mi lahko poveste, če je kakšen budilnik nastavljen za danes zvečer?",alarm_query,True
+"Pozdravljeni, zanima me, če ima sistem aktiviran alarm za ponedeljek ob devetih. Če ga najdem drugje ne bom presenečen/a.",alarm_query,True
+"Bi lahko pogledal/a, če je na mojem telefonu aktiven alarm za ponedeljek ob polnoči? Potrebujem potrditev.",alarm_query,True
+"Bi mi lahko povedali, ali se bo kaj oglasil alarm danes ponoči okoli polnoč? Samo da sem sigurna.",alarm_query,True
+Imam namen iti v fitnes ob osmih zjutraj – ali imam postavljen alarm za to uro?,alarm_query,True
+"Prosim preverite, če imam na telefonu postavljen opomnik/alarm za prihodnji četrtek ob 14ih. Hvala!",alarm_query,True
+"Pozabil/pozabila sem, kaj sem si naročila od alarma. Je na telefonu postavljen kateri koli alarm za naslednjo soboto popoldne?",alarm_query,True
+"Preveri prosim, ali imamo postavljeno budilko za prihodnjo soboto ob devetih, ker gremo zgodaj potovat.",alarm_query,True
+"Pozdravljeni, samo me zanima, če ste nastavili kakršenkoli alarm za čez tri dni ob devetih zjutraj. Hvala lepa.",alarm_query,True
+"Pozabil sem/a, če sem si nastavil/a opomnik za plačila računa danes ob polnoči. Lahko prosim pogledate?",alarm_query,True
+"Potrebujem pomoč pri ureditvi mojih alarmov. Mi lahko poveš, ali imas nastavljeno kaksnega za ponedeljek dopoldan?",alarm_query,True
+"Bi lahko pogledala, ali je kje skrit budilnik za prihodnji teden, recimo med delavniki ob devetih? Mogoče ga nisem pomnil prepustiti.",alarm_query,True
+"Živjo, samo preverjam - ali se spominjaš, da bi nastavila/nastavil alarm na petek ob 14ih zaradi srečanja z doktorjem?",alarm_query,True
+Imam namen iti v fitnes čez eno uro – ali imam mogoče že postavljen opomnik/budilko?,alarm_query,True
+"Prosim povejte mi, ali imamo programirano katero odzivno sporočilo (beri: alarm) za ponedeljek dopoldan. Sem pozabil/-a.",alarm_query,True
+Imam vprašanje glede alarma - ali imate morda kakšen nastavljen za to soboto popoldne?,alarm_query,True
+"Bi lahko ugotovili, če je bil kateri od alarmov pomotoma nastavljen za nedeljo ob pol dvanajstih? Potrebujem miren vikend.",alarm_query,True
+"Samo hitro: Ali imam kje nastavljeno bujenje za naslednji teden, recimo med tednom okoli devetih? Samo da vem, kdaj me pričakuje neprespana noč.",alarm_query,True
+Imam vprašanje glede alarma - ali imate kakšno nastavitev za soboto opoldne?,alarm_query,True
+Imam namen iti v fitnes čez dve uri. Je na telefonu postavljen kakšen opomnik ali alarm za to uro?,alarm_query,True
+"Pozdravljeni, rad(a) bi ugotovil(a), če imamo kakšno že programirano sporočilo s časovnikom (torej 'alarm') za danes ob dveh. Je tako?",alarm_query,True
+"Želel bi vedeti, ali mi je kdo pomagalo nastaviti alarm za prihodnjo sredo ob pol enajstih. Potrebujem potrditev.",alarm_query,True
+"Želim vedeti, ali ste nastavili kakšen alarm za naslednjo nedeljo zjutraj. Potrebujem to informacijo zaradi načrtov.",alarm_query,True
+"Bi lahko pogledal/-a, ali je aktiviran alarm za danes ob pol dvanajstih? Mogoče ga nisem pravilno potrdil/-a.",alarm_query,True
+Imam namen iti v fitnes čez eno uro – ali imam morda že postavljen opomnik/alarm?,alarm_query,True
+"Preveri prosim, če imamo kje nastavljeno opomnilno uro (alarm) za petek ob dvanajstih. Hvala!",alarm_query,True
+"Želim izklopiti vse alarme, ampak nisem prepričan/prepričana, ali sem nastavil/-a enega za petek zjutraj. Lahko prosim pogledaš?",alarm_query,True
+"Prosim povej mi, ali imamo danes ob 14h nameščeno opozorilo/alarm, ker ne vem več kaj sem naredil.",alarm_query,True
+"Pozabi vse kar sem rekel prej o tem sestanku. Prosim izbriši vsak alarm ki ga imaš nastavljenega glede tega dogodka. Potem pa me prosim sporoči, če si kaj odstranil/a.",alarm_query,True
+"Pozabil(a) sem, če sem si danes zvečer nastavil(a) alarm za spominjanje jemanja zdravil. Mi lahko poveš?",alarm_query,True
+Pozabljal sem/sem pozabila – ali se mi bo kaj oglasilo danes ob desetih? Prosim povejte.,alarm_query,True
+"Želela bi vedeti, če mi telefon zazvoni prihodnjo nedeljo ob desetih zaradi alarma ki sem ga nastavila. Potrebujem potrditev prosim.",alarm_query,True
+"Bi lahko preverili, če imam nastavljeno kakšno opozorilo za četrtek ob desetih? Samo da sem sigurna/siguren.",alarm_query,True
+Imam namen iti v fitnes čez eno uro. Je postavljen kakšen alarm za to uro?,alarm_query,True
+"Ne vem, zakaj telefon ni zazvonil... Ali ste morda pozabili nastaviti alarm za ponedeljek zjutraj? Potrebujem potrditev.",alarm_query,True
+Pozabiš se pogosto? Samo preverjam - imaš morda kakšen alarm nastavljen za petek popoldne?,alarm_query,True
+"Živijo! Ali mi prosim poveš, če si nastavil/-a kakega alarma za čez dva dni ob desetih? Sem pozabil/-a.",alarm_query,True
+Imam namen iti v fitnes ob osmih zjutraj - ali imam postavljen opomnik/alarm za to uro?,alarm_query,True
+"Pozdravljeni, rad bi ugotovil, ali imam postavljen alarm za naslednji četrtek ob desetih. Hvala lepa!",alarm_query,True
+"Želel bi/bi rada vedeti, ali je na telefonu aktiven alarm za ponedeljek zjutraj. Prosim sporočite.",alarm_query,True
+Dobro jutro! Samo hitro preverjam - se sliši alarm danes ob desetih? Potrebujem opomnik o sestanku.,alarm_query,True
+"Bi lahko pogledali, ali se bo telefon zazvonil v ponedeljek zjutraj? Ne vem več, kaj sem nastavila.",alarm_query,True
+"Prosim preveri, če imamo kakšen alarm nastavljen na nedeljo – ne bi rad zamudil zajtrka s starši.",alarm_query,True
+"Prosim povej mi, če imamo kakšen alarm nastavljen na petek zjutraj. Potrebujem to vedeti zaradi službene poti.",alarm_query,True
+"Bi lahko preverili, če imam postavljen alarm za naslednji četrtek ob desetih? Potrebujem to potrdilo.",alarm_query,True
+"Pozdravljeni, rad bi ugotovil(-a), ali obstaja alarm nastavljen za naslednji ponedeljek (29. april) sploh karkoli? Samo previdnostno.",alarm_query,True
+"Bi lahko preverili, če imam budilko postavljeno na ponedeljek zjutraj ob šestih? Potrebujem potrditev.",alarm_query,True
+"Živjo, samo preverjam – ali se spomniš, če si nastavila kakšen alarm za soboto popoldne glede srečanja z Mojco?",alarm_query,True
+Potrebujem potrditev – imamo res alarm nastavljen za soboto ob pol osmih za odhod na morje? Samo želim biti prepričan/-a pred nočenjem.,alarm_query,True
+"Ne vem več, kaj sem si naravnal...ali je kje zakopan alarm za naslednji teden, recimo v sredo zvečer?",alarm_query,True
+Želim preveriti ali sem nastavila opomnik/budilnik za petek popoldne glede srečanja z doktorjem. Lahko prosim ugotovite če ga imate aktivnega?,alarm_query,True
+"Prosim povejte mi, ali obstaja aktivni alarm za prihodnjo nedeljo zjutraj. Potrebujem vedeti pred tem, da ne prespim dogodka.",alarm_query,True
+"Žal mi je zaradi motenja, ampak potrebujem hitro informacijo: Ali ste nastavili kateri od alarmov za danes med eno in dvema poldne?",alarm_query,True
+"Pozdravljeni, samo me zanima, če imate možnost pogledati, ali sem nastavila alarm za naslednji teden, natančneje za petek ob desetih. Sem malo zmedena glede tega.",alarm_query,True
+"Danes imamo sestanek ob dveh. Prosim povej mi, ali si nastavil/-a tudi ti alarm, da ne zamudiva.",alarm_query,True
+"Samo hitro: Ali obstaja možnost, da imem budilnik nastavljen za naslednjo nedeljo popoldne? Nisem prepričan/prepričana.",alarm_query,True
+"Prosim povejte mi, če imam nastavljeno opomnilno uro na torek ob desetih. Potrebujem potrditev.",alarm_query,True
+"Želim preveriti, ali mi telefon ne zvoni sredi noči zaradi kakšnega nenameroma postavljenega alarma za soboto. Je tam kaj aktivno?",alarm_query,True
+"Prosim povejte mi, če imate programiran alarm za soboto zjutraj - ne vem več, kaj sem nastavila.",alarm_query,True
+Imam vprašanje glede alarma - ali imate kakšen nastavljen za to soboto opoldne?,alarm_query,True

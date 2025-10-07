@@ -1,0 +1,101 @@
+text,label,passed_revision
+te rog trimitete un mesaj electronic la adresa noi de contact din site-ul web al firmei,email_sendemail,True
+te rugam trimite un mesaj electronic lui George și spune-i să-mi returneze cartea pe care mi-a împrumutat-o,email_sendemail,True
+"Alexe, trimite un e-mail la această adresă și menționează schimbarea termenului de predare.",email_sendemail,True
+Trimite o scrisoare electronică lui Ion și anunță-l că livrarea va fi amânată.,email_sendemail,True
+Să trimiți un e-mail familiei mele anunțând că vom avea o întâlnire în weekend.,email_sendemail,True
+Poți trimite un mesaj lui Ana și cere-i confirmare referitoare la participarea ei la workshop?,email_sendemail,True
+trimite un e-mail lui george pentru a-l anunța că am găsit soluția la problema tehnică,email_sendemail,True
+Compose an e-mail to the client and include the updated invoice details.,email_sendemail,False
+redige un email în numele meu către departamentul de resurse umane privind cererea de concediu medical,email_sendemail,True
+inviazare unui e-mail către profesoara de engleză cerând detalii despre tema de casă,email_sendemail,True
+Vreau să trimit un mesaj electronic lui George privind programarea unei întâlniri.,email_sendemail,True
+Trimite un e-mail la adresa de contact a firmei noi.,email_sendemail,True
+Poți trimite un mesaj electronic la adresa noilor clienți pentru a le reaminti deschiderea evenimentului?,email_sendemail,True
+Trimitete un e-mail lui Elena cerandu-i confirmarea participarii sale la workshop,email_sendemail,True
+te rog trimite un mesaj electronicei lui george privind schimbarea programului de lucru,email_sendemail,True
+trimitete un email la adresa noua de email a prietenului tau,email_sendemail,True
+Trimite o notificare prin email lui George referitoare la actualizarea contului sau,email_sendemail,True
+Trimită un mesaj electronic collegilor de serviciu privind schimbarea programului de lucru.,email_sendemail,True
+Scrie un mesaj electronic catre departamentul de marketing solictinand raportul lunar,email_sendemail,True
+am nevoie ca un email să fie expediat lui George cu detalii despre evenimentul viitor,email_sendemail,True
+Vreau ca să-mi trimiti un e-mail la noua mea adresă profesională.,email_sendemail,True
+am nevoie ca să-i trimiti unui client important un email cu detaliile contractului,email_sendemail,True
+Vrei să trimit un mesaj electronic către Andrei?,email_sendemail,True
+Trimite un email lui George cerandu-i detalii despre meeting-ul de maine.,email_sendemail,True
+as doresc să trimit un email către clientul meu din București,email_sendemail,True
+inviazește un email urgent la toată echipa referitor la schimbarea programului,email_sendemail,True
+poate trimiti o scrisoare electronică în numele firmei spre atenția directorului general,email_sendemail,True
+trimitete o e-mail la adresa noii companii,email_sendemail,True
+trimitete un email catre mama mea pentru a o informare despre evenimentul din sâmbătă,email_sendemail,True
+"Alexa, trimite acest document important prin email la adresa indicată în dosar",email_sendemail,True
+Redacteaza si trimite un email catre departamentul de resurse umane privind cererea mea de concediu medical.,email_sendemail,True
+trimite-mi un email clientului nostru major spune că livrarea va fi amânată cu o săptămână,email_sendemail,True
+Vreau ca sa trimiti un email la adresa noii biblioteci locale cu o intrebare referitoare la programarea lor culturala.,email_sendemail,True
+Trimite o notificare prin e-mail lui George referitoare la schimbarea programului de lucru.,email_sendemail,True
+Te rugam trimiteti un mesaj electronic catre bunica mea cu informatii despre evenimentul din weekend.,email_sendemail,True
+Trimite un mesaj electronic lui George cu detalii despre intâlnirea din viitor,email_sendemail,True
+Trimite un email catre Maria pentru a ii aminti despre intalnirea de maine,email_sendemail,True
+redactează și trimite un email formal către furnizorul nostru de servicii informatice,email_sendemail,True
+este nevoie să răspunzi la e-mailul primit de la departamentul de resurse umane,email_sendemail,True
+redactează și trimit un email catre echipa de marketing referitor la campania noi produse,email_sendemail,True
+Te rugăm să compui și să trimiti un e-mail către colegii mei din echipa de marketing.,email_sendemail,True
+trimitere unei scrisori electronice la departamentul de resurse umane privind cererea de concediu medical,email_sendemail,True
+trimite un email catre maria pentru a o anunta despre evenimentul de maine,email_sendemail,True
+trimite un email la adresa noii firme partener,email_sendemail,True
+Trimite un e-mail la noua adrese de e-mail a managerului de resort.,email_sendemail,True
+Trimite un email lui Andrei pentru a-l invita la evenimentul nostru.,email_sendemail,True
+Te rugam trimite un mesaj electronic lui Andrei cu informatiile necesare privind evenimentul de sambata,email_sendemail,True
+te rugam trimite o scrisoare electronica catre departamentul de resurse umane privind cererea mea,email_sendemail,True
+compune un mesaj scurt către echipa ta de lucru pentru a le cere confirmarea participării la meeting-ul de mâine,email_sendemail,True
+Trimiteri un email lui Elena pentru a-i cere detalii despre evenimentul de sâmbătă.,email_sendemail,True
+Trimitete un e-mail lui George privind întâlnirea de mâine.,email_sendemail,True
+Te rugăm trimite un e-mail firmelor parteneriate și ceri detalii despre oferta specială.,email_sendemail,True
+Trimite un e-mail la adresa nouă de e-mail a managerului de resurse umane.,email_sendemail,True
+Te rugăm redactează un e-mail pentru părintele meu în care îi anunțăm deschiderea evenimentului.,email_sendemail,True
+"Te rog, compune un email către clientul nostru unde îi cerem informatiile lipsă din contract",email_sendemail,True
+trimite un email la adresa de contact a firmei X cerând informatii despre serviciile lor,email_sendemail,True
+poti trimite un email catre toata firma anuntand deschiderea noului departament,email_sendemail,True
+Poți trimite un mesaj electronic lui Andrei și-i spune că am primit documentul?,email_sendemail,True
+Rispunde la e-mailul primit de la departamentul financiar și confirmă primele dată de plată.,email_sendemail,True
+Trimite un email catre Andrei pentru a-l informa despre schimbarea programului.,email_sendemail,True
+trimitete un email lui Ion și spune-i că nu pot participa la întâlnire din această seară,email_sendemail,True
+Poate trimiti un e-mail catre clientul nostru major cu detalii privind schimbarea termenului de plata.,email_sendemail,True
+redactează și trimmed email pentru angajatul nou al companiei,email_sendemail,True
+Redactează și trimitere un răspuns la email-ul primit de la Oficiul de Contabilitate.,email_sendemail,True
+Redactează și trimitete un email familiei mele pentru a le anunța că am găsit un loc de muncă nou,email_sendemail,True
+redactează și trimite un e-mail familiei tale pentru ziua de naștere,email_sendemail,True
+Poți trimite o scrisoare electronică la adresa de e-mail a bancii pentru confirmarea contului?,email_sendemail,True
+Raspunde la mesajul primit de la departamentul de contabilitate privind factura neplătită,email_sendemail,True
+răspund la emailul primit de la client folosind modelul standard al firmei,email_sendemail,True
+te rugam Trimite un mesaj electronicei lui George pentru a-l anunta despre schimbarea programului,email_sendemail,True
+Vreau să trimit un mesaj electronic lui Andreea referitor la rezervarea camerei.,email_sendemail,True
+compune un e-mail formal către clientul major,email_sendemail,True
+Trimite-un e-mail lui George unde ii spui ca am primit documentele necesare si le-am verificat.,email_sendemail,True
+trimite o scrisoare electronică clientului nostru major pentru a-i aminti despre factura neplată,email_sendemail,True
+redacta și trimitere un e-mail de confirmare către participantii evenimentului programat pentru viitoarea săptămână,email_sendemail,True
+Poți trimite un email la adresa mea de contact în numele companiei?,email_sendemail,True
+Trimite un email lui Andrei pentru a-l invita la nuntă.,email_sendemail,True
+Poți trimite un email familiei mele anunțând că ne vom întâlni în weekend.,email_sendemail,True
+te rugăm să-mi trimiti un email în care mi-ai spune detalii despre evenimentul de sâmbătă,email_sendemail,True
+trimite un mesaj prin email lui Andrei pentru a-l anunta despre schimbarea programului,email_sendemail,True
+poate trimite un mesaj electronic catre managerul departamentului de marketing,email_sendemail,True
+poate trimite un email în numele meu către directorul școlii cerând detalii privind programul de studiu,email_sendemail,True
+Trimite un e-mail către Andreea și spune-i că am primit pachetul.,email_sendemail,True
+Trimite-i lui Mihai o scrisoare electronică unde îi explici schimbările din politica internă.,email_sendemail,True
+Vreau sa trimit un mesaj electronic la adresa noi din departament.,email_sendemail,True
+Poți trimite o scrisoare electronică prietenilor mei pentru a le aminti de ziua de naștere?,email_sendemail,True
+Trimitere de e-mail către clientul nostru cu detalii privind livrarea produselor.,email_sendemail,True
+Te rugăm trimite un e-mail prietenei tale Mădălina și spune-i că am găsit soluția problemei.,email_sendemail,True
+Te rugăm să redactezi și să trimiti un email oficial spre intrarea în vigoare a contractului.,email_sendemail,True
+Vreau să trimit un mesaj electronic lui George și să-i cer detalii despre întâlnirea de mâine.,email_sendemail,True
+Trimite un email la adresa noua a managerului,email_sendemail,True
+Redactează un răspuns rapid la e-mailul primit de la clientul nostru major.,email_sendemail,True
+trimite-lui mihai un e-mail cu detaliile evenimentului de sâmbătă,email_sendemail,True
+Trimite un email catre Andrei pentru a-l invita la nuntă.,email_sendemail,True
+"Te rog, compune un e-mail pentru colegii mei unde li se cere participarea la meeting-ul de mâine.",email_sendemail,True
+"Te rog, compune un email catre clienti spunand ca livrarea va fi intarziata.",email_sendemail,True
+poate trimiti un email lui Ana și alături de el poți include documentele necesare contractului?,email_sendemail,True
+Redactează un email către managerul departamentului și cere aprobarea bugetară.,email_sendemail,True
+te rog trimite un mesaj electronic lui george privind programarea reuniunii,email_sendemail,True
+Redacteaza un email catre clienti explicand schimbarea programului de livrare,email_sendemail,True

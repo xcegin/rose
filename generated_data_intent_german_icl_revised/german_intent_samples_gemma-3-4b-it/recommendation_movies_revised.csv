@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ich möchte gerne einen lustigen Animationsfilm schauen. Hast du da eine Empfehlung?,recommendation_movies,True
+"Gibt es aktuell neue Horrorfilme, die wirklich gruselig sind und man unbedingt gesehen haben muss? Bitte gib mir ein paar Titel!",recommendation_movies,True
+"Soll ich ""Dune"" sehen oder lieber ""Oppenheimer""? Ich bin unentschlossen.",recommendation_movies,True
+"Was gibt es Neues zu entdecken? Empfiehl mir mal einen guten Independent-Film, der nicht so bekannt ist.",recommendation_movies,True
+Ich möchte heute Abend einen Horrorfilm schauen. Gibt es was Neues am Start?,recommendation_movies,True
+Ich suche nach einem deutschen Filmklassiker aus den 80ern – was empfiehlst du?,recommendation_movies,True
+"Kannst du mir bitte Filme empfehlen, die im Moment bei Netflix verfügbar sind und gut bewertet wurden?",recommendation_movies,True
+"Was wäre ein toller Indie-Film, den ich vielleicht noch nicht gesehen habe?",recommendation_movies,True
+Welche Filme sind gerade im Kino angesagt und bekommen gute Kritiken?,recommendation_movies,True
+Ich suche einen deutschen Film aus den 90ern. Hast du da vielleicht etwas Interessantes zur Empfehlung?,recommendation_movies,True
+"Ich möchte einen guten Fantasy-Film schauen, vielleicht was ähnliches zu Herr der Ringe, aber neuer. Was würdest du raten?",recommendation_movies,True
+"Sollte ich wirklich ""Everything Everywhere All at Once"" sehen? Was hältst du davon?",recommendation_movies,True
+"Gibt es gute Komödien mit viel Humor, die aktuell auf Netflix verfügbar sind?",recommendation_movies,True
+Welche Filme sind gerade im Kino angesagt und gut bewertet?,recommendation_movies,True
+"Gibt es neue Horrorfilme, die man unbedingt gesehen haben muss? Und wo laufen sie denn am besten hier in Berlin?",recommendation_movies,True
+"Ich möchte gerne einen Thriller sehen, der nicht allzu blutig ist. Hast du Vorschläge?",recommendation_movies,True
+"Ich möchte gerne einen Film sehen, der kürzlich erschienen ist und gute Kritiken hat – vielleicht was aus dem Science-Fiction Bereich?",recommendation_movies,True
+"Sollte ich ""Oppenheimer"" sehen oder lieber ""Barbie""? Ich bin hin- und hergerissen.",recommendation_movies,True
+"Kannst du mir bitte Filme empfehlen, die im Moment bei Jugendlichen gerade angesagt sind?",recommendation_movies,True
+Welche Filme sind gerade im Kino gut? Ich suche etwas Spannendes.,recommendation_movies,True
+"Kannst du mir eine lustige Komödie empfehlen, die nicht zu lang ist und die man mit Kindern schauen kann?",recommendation_movies,True
+Ich möchte etwas Lustiges schauen – was würdest du vorschlagen?  Kein Horror bitte!,recommendation_movies,True
+Welche Filme sind gerade im Kino gut und sehenswert?,recommendation_movies,True
+"Sollte ich ""Dune"" sehen oder lieber ""Blade Runner 2049""? Ich bin hin- und hergerissen.",recommendation_movies,True
+"Zeig mir mal aktuelle Kino-Hits in Berlin und erzähl kurz, worum es geht.",recommendation_movies,True
+"Ich suche einen guten Science-Fiction Film, der intelligent ist und gut geschrieben ist - was würdest du sagen?",recommendation_movies,True
+Welchen Film schaust du gerade mit deiner Familie? Wir brauchen eine Empfehlung für alle Altersgruppen.,recommendation_movies,True
+Was sind die besten deutschen Filme aller Zeiten? Ich bin offen für verschiedene Genres.,recommendation_movies,True
+"Wie bewertet man ""Der Club""? Ist er wirklich so gut wie alle sagen?",recommendation_movies,True
+"Kannst du mir bitte eine Empfehlung geben, wenn ich Lust auf etwas Leichtes und Romantisches habe?",recommendation_movies,True
+Welche Filme sind gerade im Fernsehen gut? Ich suche etwas mit einem starken Plot.,recommendation_movies,True
+Ich möchte etwas anderes als Action sehen. Empfiehl mir bitte einen guten Thriller oder Krimi.,recommendation_movies,True
+Sollen wir uns am Wochenende einen neuen Actionfilm ansehen? Was gibt es Neues?,recommendation_movies,True
+Welche Filme sind gerade im Fernsehen gut? Ich bin offen für alles außer Horrorfilmen.,recommendation_movies,True
+"Gibt es gute deutsche Komödien, die man gerade im Fernsehen schauen kann?",recommendation_movies,True
+Kannst du mir bitte eine Empfehlung geben – etwas Lustiges mit viel Humor? Ich brauche dringend Ablenkung.,recommendation_movies,True
+Ich möchte am Sonntagabend einen guten Horrorfilm sehen. Was würdest du vorschlagen?,recommendation_movies,True
+"Sollte ich ""Dunkel und Verletzt"" sehen oder lieber etwas anderes? Ich bin hin- und hergerissen.",recommendation_movies,True
+Sollen wir uns am Freitagabend einen neuen Actionfilm ansehen? Hast du Vorschläge?,recommendation_movies,True
+"Ich suche einen guten Animationsfilm für mein Kind (8 Jahre alt). Gibt es etwas Lustiges und Unterhaltsames, das man zusammen schauen könnte?",recommendation_movies,True
+Welche Filme sind gerade im Fernsehen gut? Ich brauche eine Empfehlung.,recommendation_movies,True
+Ich möchte gerne einen französischen Film schauen. Hast du gute Vorschläge aus dem letzten Jahr?,recommendation_movies,True
+"Sollte ich ""Dune"" oder ""Der Herr der Ringe: Die Gefährten"" lieber schauen? Was ist besser?",recommendation_movies,True
+"Ich suche nach einem deutschen Film aus dem Jahr 2023, der realistisch ist und gesellschaftliche Themen behandelt. Empfehlungen?",recommendation_movies,True
+"Kannst du mir bitte einige gute Thriller empfehlen, die nicht allzu blutig sind?",recommendation_movies,True
+"Ich suche nach einem guten Sci-Fi Film, der nicht zu lang ist (maximal 2 Stunden).",recommendation_movies,True
+"Gibt es neue Horrorfilme, die man unbedingt gesehen haben muss? Bitte gib mir drei Empfehlungen mit kurzer Beschreibung.",recommendation_movies,True
+Zeig mir bitte Top 3 Thriller aus dem Jahr 2023.,recommendation_movies,True
+Sollen wir uns am Wochenende einen neuen Horrorfilm ansehen? Welche sind aktuell empfehlenswert?,recommendation_movies,True
+Welchen Film würdest du mir für einen gemütlichen Abend empfehlen? Ich mag Filme mit viel Action und guten Spezialeffekten.,recommendation_movies,True
+Welche Filme sind gerade im Kino angesagt und besonders gut bewertet? Ich bin offen für verschiedene Genres.,recommendation_movies,True
+"Sollte ich ""Dune"" sehen oder lieber ""Everything Everywhere All at Once""? Ich bin hin und her gerissen.",recommendation_movies,True
+"Kannst du mir bitte einen spannenden Thriller nennen, der nicht allzu bekannt ist – also keine Blockbuster-Produktion.",recommendation_movies,True
+"Ich möchte einen deutschen Liebesfilm schauen, der nicht allzu kitschig ist – was würdest du vorschlagen?",recommendation_movies,True
+"Kannst du mir bitte einige gute Science-Fiction Filme nennen, die gerade im Fernsehen laufen?",recommendation_movies,True
+Kannst du mir etwas Lustiges und Leichtes vorschlagen – vielleicht eine Komödie mit Ryan Reynolds?,recommendation_movies,True
+Welche Filme würdest du mir als Fan von Quentin Tarantino empfehlen?,recommendation_movies,True
+"Kannst du mir einen Thriller empfehlen, der nicht allzu blutig ist?",recommendation_movies,True
+"Sollte ich ""Dune"" nochmal ansehen oder gibt es aktuell bessere Optionen?",recommendation_movies,True
+Ich möchte gerne einen französischen Film sehen. Hast du da Ideen?,recommendation_movies,True
+"Welche Filme würdest du mir aufgrund meiner Vorliebe für Science-Fiction empfehlen? Ich mag Filme wie ""Blade Runner"" und ""Arrival"".",recommendation_movies,True
+Welche Filme sind gerade im Fernsehen zu sehen und könnten meinen Geschmack treffen?,recommendation_movies,True
+Suche nach Filmen mit Tom Hanks – was hat er zuletzt toll gespielt?,recommendation_movies,True
+"Kannst du mir etwas zu ""Dune"" sagen und ob er meinen Interessen entspricht (ich mag epische Fantasy-Vergleiche)?",recommendation_movies,True
+"Gibt es neue Horrorfilme, die man unbedingt gesehen haben muss?  Empfiehl mir was Gruseliges!",recommendation_movies,True
+Kannst du mir etwas zu 'Dune' sagen? Ich bin neugierig auf den Film.,recommendation_movies,True
+"Kannst du mir bitte drei Thriller vorschlagen, die kürzlich erschienen sind und gute Kritiken haben?",recommendation_movies,True
+Was sind die besten Kritikerstimmen für neue deutsche Spielfilme? Ich bin auf der Suche nach Qualität.,recommendation_movies,True
+"Kannst du mir bitte einige Filme empfehlen, die im Moment viel gelobt werden und nicht zu lang sind (maximal 2 Stunden)?",recommendation_movies,True
+Wie bewertest du “Everything Everywhere All at Once”? Ist er wirklich so gut wie alle sagen?,recommendation_movies,True
+Welche Filme sind gerade im Kino gut?,recommendation_movies,True
+Welche Filme sind gerade im Kino gut? Ich bin offen für verschiedene Genres.,recommendation_movies,True
+"Kannst du mir bitte einen spannenden Thriller vorschlagen, der nicht allzu bekannt ist?",recommendation_movies,True
+"Gibt es gute Komödien, die man jetzt unbedingt gesehen haben muss?",recommendation_movies,True
+"Kannst du mir einen Film empfehlen, der ähnlich wie ""Der Pate"" ist?",recommendation_movies,True
+"Sollte ich ""Dune"" sehen oder doch lieber ""Everything Everywhere All at Once""?",recommendation_movies,True
+Welchen Thriller würdest du mir ans Herz legen? Ich mag es spannend und unvorhersehbar.,recommendation_movies,True
+"Kannst du mir bitte einen Thriller vorschlagen, der nicht allzu blutig ist?",recommendation_movies,True
+Sollen wir uns am Wochenende einen neuen Actionfilm ansehen? Welche gibt es denn empfehlenswert?,recommendation_movies,True
+"Soll ich ""Oppenheimer"" schauen oder lieber doch was anderes? Empfehlung bitte!",recommendation_movies,True
+Zeig mir mal einige gute Komödien aus dem Jahr 2023.,recommendation_movies,True
+"Kannst du mir bitte einen spannenden Thriller vorschlagen, der nicht zu blutig ist?  Etwas mit einem cleveren Plot wäre toll.",recommendation_movies,True
+"Sollte ich ""Dune"" sehen oder lieber ""Blade Runner 2049""? Was ist besser?",recommendation_movies,True
+"Kannst du mir einen spannenden Thriller vorschlagen, der nicht zu blutig ist?",recommendation_movies,True
+"Ich brauche eine Empfehlung für einen guten Animationsfilm, der sowohl Kinder als auch Erwachsene unterhalten kann.",recommendation_movies,True
+Ich möchte heute Abend einen entspannenden Horrorfilm schauen – was schlägst du vor?,recommendation_movies,True
+"Welchen Thriller würdest du mir raten, wenn ich etwas Gruseliges mag? Keine Horrorfilme aber trotzdem spannend.",recommendation_movies,True
+"Sollte ich ""Everything Everywhere All at Once"" sehen oder lieber ""Oppenheimer""?",recommendation_movies,True
+Welche Filme sind gerade im Kino gut? Ich bin offen für alles Neue.,recommendation_movies,True
+Welche Filme sind gerade im Fernsehen gut und unterhaltsam? Ich brauche etwas für das Wochenende.,recommendation_movies,True
+Was sind aktuell die besten Kritikerstimmen bei Actionfilmen mit Tom Cruise?,recommendation_movies,True
+Was hältst du vom neuen James Bond Film? Ist er wirklich so gut wie alle sagen?,recommendation_movies,True
+"Ich möchte gerne einen Film schauen, der kürzlich im Kino lief und wenig bekannt ist. Hast du da Tipps?",recommendation_movies,True
+"Zeig mir bitte aktuelle Kinoaufführungen in Berlin, besonders wenn da etwas Lustiges dabei ist.",recommendation_movies,True
+Wie bewertet dein System den Film “Everything Everywhere All at Once”? Ist er wirklich so gut wie alle sagen?,recommendation_movies,True
+"Sollte ich ""Dune Part Two"" sehen oder lieber ""Oppenheimer""? Welche ist besser nach deiner Meinung?",recommendation_movies,True
+Ich möchte gerne einen französischen Film schauen. Hast du da Ideen?,recommendation_movies,True
+"Was sind die besten deutschen Filme aller Zeiten, die man unbedingt gesehen haben muss?",recommendation_movies,True
+Zeig mir mal Trailer für neue Actionfilme – am liebsten solche mit viel Stunts.,recommendation_movies,True
+"Kannst du mir bitte eine lustige Komödie nennen, die gerade im Fernsehen läuft?",recommendation_movies,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+"הולי, אתה יכול לרכום סרט דראמה מצוין?",recommendation_movies,True
+איזה סרטים מיוצאים בקרוב למסך הגדול?,recommendation_movies,True
+"הולי, מה הסרטים המומלצים לשבוע זה?",recommendation_movies,True
+מאיפה אוכל למצוא המלצות סרטים לפי דירוג IMDb?,recommendation_movies,True
+אתה יכול להמליץ על סרט פעולה מרתק עבור משפחתי?,recommendation_movies,True
+הצג לנו סרט דרמטי בנושא מחאה חברתית?,recommendation_movies,True
+מי הסדרה החדשה של נטפליקס שמתאים לאוהבי פעולה?,recommendation_movies,True
+מומלץ סרט פעולה חדש שקיבל ביקורות חיוביות.,recommendation_movies,True
+מצא לי סרט אינטרקטיבי מבית Hulu לשבת החמישית.,recommendation_movies,True
+"הולית', צפה בסרט חדש?",recommendation_movies,True
+"הולי, יצאו סרטים חדשים של הבמאי נטפליקס? אנא המלץ לי אחד.",recommendation_movies,True
+"האמת, אין סרט טובים כרגשנים כמו אלו של וולף ג'ק.",recommendation_movies,False
+אתה יכול לרצוני סרט פעולה צבעוני ומרגש?,recommendation_movies,True
+"הולו, אתה יכול לרכש לי המלצה לסרט תיעודי מעניין?",recommendation_movies,True
+מי מציג סרט מהנצחיים של חנוכה בבית קולנוע קריית מוצקין?,recommendation_movies,True
+אתה יכול להמליץ על סרט פעולה מצויין?,recommendation_movies,True
+מחפשת סדרת TV טובה לצפת בה עכשיו,recommendation_movies,False
+אתה יכol לrecommend me a movie with a twist ending?,recommendation_movies,True
+"מאפיאן, מה הסרט הקצר הטוב ביותר שיש כיום?",recommendation_movies,True
+"ילדות רק יצאה, מומלץ מאוד.",recommendation_movies,True
+הציג לי film שהוצג בפסטיבלים בינלאומיים וזכה בתהילת עולם.,recommendation_movies,True
+"הולי, מומלץ לי סרט מעניין לראות עכשיו?",recommendation_movies,True
+אתה יכול להציע לי סרט פעולה מעצבני?,recommendation_movies,True
+"הוללי, מישהו יכול לרצוח",recommendation_movies,False
+ייעץ לי סרט מקורי שניתן לצפות בו בנטפליקס.,recommendation_movies,True
+המלץ לי סרט דוקומנטרי interesting שהוצג בפסטיבל הסרטים האחרון.,recommendation_movies,True
+מה הסרט הטוב ביותר שנפתח היום בבית הקולנוע?,recommendation_movies,True
+כל סרט שנשאר עדיין בקולנוע וworth it,recommendation_movies,True
+נשמעתי שהסרט החדש של נטפליקס מחוץ למטרה - צפה לו?,recommendation_movies,True
+"הולי, יכולים להרצות את הסרט ""יום אימונים""?",recommendation_movies,True
+סקרן לראות סרט תיעודי מעניין. נרגיש?,recommendation_movies,True
+"הולי, אתה יכול להמליץ על סרט פעולה exciting לקראת הסוף השבוע?",recommendation_movies,True
+מה הסרט הטוב ביותר שהציגה הלהקה השבוע שעבר?,recommendation_movies,True
+"מתודה, צפה/י בהסרט ""פארסי"" - מתעצבן but מהנים.",recommendation_movies,False
+כדאי לי לידיעות על סרטים חדשים שנפתחו באולם הקולנוע המקומי.,recommendation_movies,True
+ייתכן שנשאר בבית ולהזמין סרט?,recommendation_movies,True
+"הולו, מי יכול המליץ על סרט פעולה מרגש שיצא החדש?",recommendation_movies,True
+כל סרט חדש שעלה לאקרנים בפסטיבל הקינמטוגרפי הבינלאומי? זו הסוגה שלי!,recommendation_movies,True
+כלן המלצותיך לסרט מדע בדיון interesting בצפייה?,recommendation_movies,True
+מה הסרט הטוב ביותר שהציגו לאחרונה?,recommendation_movies,True
+אמר לי סרט אימה מצויין,recommendation_movies,True
+מה הסרט המומלץ ביותר לשבוע זה?,recommendation_movies,True
+מה הסרט החדש ביותר של נטפליקס?,recommendation_movies,True
+מוזמן לראות את הסרט החדש של נטפליקס?,recommendation_movies,True
+עדכנו אודות סרטי התעלולה המומלצים,recommendation_movies,True
+מלצאני סרט מוזיקלי שיש לו מקום מיוחד בליבי.,recommendation_movies,True
+מומלץ סרט דראמה מענין?,recommendation_movies,True
+"הוליווד, מה הסרט הטוב ביותר שהציגו החודש?",recommendation_movies,True
+"הולו, למי אתה ממליץ לסרט פעולה משנה את החיים?",recommendation_movies,True
+"הוליווד, מה הסרט הטוב ביותר לשבוע שעבר?",recommendation_movies,True
+"אתה יודע אם סרט ""בריק"" טוב?",recommendation_movies,True
+תוכל להמליץ לי על סרט דרמה טוב שיראה טוב עמי ?,recommendation_movies,True
+"איך את/ה מעולם לא ראית/ת את ""ארגו""? זה הסרט שלך!",recommendation_movies,True
+הציגו סרט ויכוחי שנפתח בביקורות ביקורתיות.,recommendation_movies,True
+אנשי לי המלצת סרט ויטמיניוני שיש צפה בו כעת?,recommendation_movies,True
+מהו הסרט החדש שהציג בזמן האחרון?,recommendation_movies,True
+מה הסרט הטוב ביותר שקיבל פרס אוסקר האחרון?,recommendation_movies,True
+מה סרטים ענוגים הם זמינים בתאריך זה?,recommendation_movies,True
+יש לך המלצת סרט קומי לרשת צפייה?,recommendation_movies,True
+המלץ לי סרט קומי משנה זו.,recommendation_movies,True
+המלץ לי סרט דיסטופי עם תסריט מצויין?,recommendation_movies,True
+מה הסרט הטוב ביותר שהוצג בהזדהות השבוע?,recommendation_movies,True
+מה הסרטים החדשים שיצאו זה עתה?,recommendation_movies,True
+אתה יכול לומר לי מלחמה טובה שהגיעה לאקרנים最近？,recommendation_movies,True
+מה הסרט הטוב ביותר שנפתח עכשיו?,recommendation_movies,True
+"הולי, מי יודע סרט טוב לראות היום?",recommendation_movies,True
+המלץ לי סרט דריימה עם סוף פתוח,recommendation_movies,True
+באיזו סינמה תציגנה את הקומדיה החדשה?),recommendation_movies,True
+עדכן אותי על סרטי פעולה שנמצאים בפלטפורמות הסטרימינג.,recommendation_movies,True
+"השלום, אתה יכול למצוא לידי סרט מסתורי שחושבתי שהנך כבר ראיתיו?",recommendation_movies,True
+יש לך המלצות לסרט דראמה מרתק? איני בטוח מה לקחת.,recommendation_movies,True
+אל תשכחו לעדכן אותי על הסרטים המבטחים שנמצאים בכורת בית הקולנוע המקומי.,recommendation_movies,True
+מי הציגה סרט מועדף שלי?,recommendation_movies,True
+מה הסרטים הפופולריים בבית הקולנוע המקומי?,recommendation_movies,True
+"הולו, מותק, אתה יכולה לברר אם הסרט ""בארי"" ראוי לצפייה?",recommendation_movies,True
+מה סרטים מומלצים לצפות בהם בזמן הגשמים?,recommendation_movies,True
+חיפוש סרט קומדיה בו צפו מיליוני אנשים,recommendation_movies,True
+"הולי, מצא לי סרט אינטרסטי שיעניק לי חוויה קינמטוגרפית מיוחדת.",recommendation_movies,True
+"הוליווד, מה הסרט החדש והמעניין של השבוע?",recommendation_movies,True
+עדכן אותי על סרטי סיף שמתאים לאוהבי action.,recommendation_movies,True
+"הולי, מאיפה אוכל לצפות בסרט ""יום של כבוד"" בכלל?",recommendation_movies,True
+הייתי מעוניין בסרט קצר שיגיע לביתן הספרייה במוסקבה? היא עושה חיל.,recommendation_movies,True
+איזה סרט כותרת ענק יצא זה חודש?,recommendation_movies,True
+מידע על הקומדיות המושכות בקולנוע גבעתיים.,recommendation_movies,True
+כדאי לי לצפות בסרט עם גיבורה חזקה?,recommendation_movies,True
+נרתע לי מלפיד סרט מושלם לקום יחד עם חברתי.,recommendation_movies,False
+"הולי, מה הסרט הטוב ביותר שהציגו זו באשרת?",recommendation_movies,True
+יש לך המלצות לסרטים חדשים שיצאו בתיאטרון?,recommendation_movies,True
+יש לך המלצות לקומדיהGood?,recommendation_movies,True
+המלץ לי סרט פעולה מרתק לקצרה סוף השבוע,recommendation_movies,True
+מי הירשום לאומי המציע סרטים חדשים בחינם לפני הרצועה?,recommendation_movies,True
+הייתי מרוצה מאוד אם תמצאו לי סרט דוקומנטרי המגולל סיפור חייהם של זמרות-יוצריות.,recommendation_movies,True
+מה הסרט שהכולם מדברים עליו?,recommendation_movies,True
+מה הסרטים המומלצים בקינופקס היום?,recommendation_movies,True
+סרט מהירנדרום שיש לראות בערב.,recommendation_movies,True
+"הולי, הציע לי סרט חדש ומעניין לצפות בו היום",recommendation_movies,True
+המלץ לי סרט וסטרן אמיתי,recommendation_movies,True
+כדאי לי למצוא הסרט הטוב ביותר שנוצר בשנת 2023,recommendation_movies,True
+מה הסרט הטוב ביותר שראיתי זה זמן רב? צפיתי בו ואהבתי אותו.,recommendation_movies,False
+מה הסרט הטוב ביותר שהציגו זה כמה ימים?,recommendation_movies,True

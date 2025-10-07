@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Huyu jamaa amekosa tu, anatakiwa akose kazi.",negative,True
+Mtu huyu amekosa tuwezo lake na ametupwa kabisa!,negative,True
+Hivi sasa ninapata hasara tu kwa sababu ya mtandao.,negative,True
+"Hakuna kitendo cha kuridhisha hapa, kila kitu ni kizogo.",negative,True
+Kazi yetu imekuwa ngumu sana tangu tuanze kutafuta pesa za kununua vyumba.,negative,True
+Nchi yetu inaongoza kuhusu rushwa na ukandamizaji.,negative,True
+Siku zote ninapenda kula chakula cha kuamsha asubuhi lakini leo hakuna chochote.,negative,True
+"Umaskini hautoshi, hatujui tutasaidia nani.",negative,True
+Nimepata pigo la kuamsha asubuhi na kukosa kulala usingizi wa usalama.,negative,True
+"Siwezi kuamini jinsi gani watu wanavyotenda, bila huruma wala shukrani.",negative,True
+Huyu mtu ananidhalilisha mbele za watu wengi.,negative,True
+Mimi siyajali kabisa matendo ya mtu yeyote.,negative,True
+Kuna tatizo la ugari katika jamii yetu leo hii.,negative,True
+Siku zote za mwisho zimekuwa za huzuni tu.,negative,True
+"Mtu akifika mahali pazuri, anatakiwa kukaa kimya na kusoma.",negative,False
+"Siku zote za mwaka huu ni kali sana, hatuna la kula wala la kunywa.",negative,True
+Matatizo ya maisha yanazidi kuongezeka.,negative,True
+Hakuna kitu kinachofanya nikose kusikia uchungu.,negative,True
+Mimi siyajali kabisa klabu ya soka letu.,negative,True
+Matatizo mengi yanayonipata sasa.,negative,True
+Tunahitaji mabadiliko makubwa ili kuboresha maisha yetu.,negative,True
+Kuna matatizo mengi ambayo yanafanyika katika jamii yetu leo.,negative,True
+Jioni ile ilikuwa mbaya sana na sisi tulipokewa vibaya katika hoteli yetu.,negative,True
+Jana nilipata matatizo makubwa na sasa nafikiri kuwa sina msaada.,negative,True
+Kuna tatizo la matibabu katika hospitali yetu.,negative,True
+"Juu zangu zinatesa sana, sina la kuonja.",negative,True
+Nimepoteza simu yangu yenye nyenzo zote za kazi za wiki hii.,negative,True
+Nimepata matusi mengi kutoka kwa mtu mwenzangu.,negative,True
+Siipendi hii jambo la kupokea msaada wa bure.,negative,True
+Mtu huyu ni mjanja sana akidanganya watu wengi.,negative,True
+Nimepata shida kubwa baada ya kupokea habari hizo.,negative,True
+Kuna tatizo kubwa katika mfumo wa elimu yetu.,negative,True
+Siwezi kuamini kwamba nilipata kazi ambayo siyo nzuri.,negative,True
+Hakuna kitu kizuri kinahappen leo.,negative,True
+Mimi siamini kitendo cha serikali kuongeza ushuru wa mafuta.,negative,True
+Kwani huyu mwanamke amenichoka na maneno yake mengi?,negative,True
+Siwezi kuamini kwamba nilipoteza pesa yangu nyeti.,negative,True
+Kuna mtu ambaye anataka kunipora pesa zangu.,negative,True
+Mtu huyu ametupwa na mamlaka yote ya serikali.,negative,True
+Kitendo cha mtu huyu kinaniumiza sana.,negative,True
+Mtu huyu ni mbaya kweli!,negative,True
+"Tatizo letu kubwa ni ukosefu wa pesa, hatujui tutaenda wapi.",negative,True
+Nafikiri vita vya kimataifa vinatuacha kwenye hali ngumu sana.,negative,True
+Nchi yetu imekuwa mahala pa kukosa imani baada ya uongozi wa sasa.,negative,True
+Siwezi kuvumilia tabia yake tena.,negative,True
+Kuna tatizo kubwa katika maisha yangu ya sasa.,negative,True
+Mimi siyajali kabisa klabu ya soka la mwendazake.,negative,True
+"Uongozi wa nchi yetu umeshindwa kabisa, watu wanateseka tu.",negative,True
+Hakuna msaada wowote utakopata katika maisha haya.,negative,True
+Nchi hii imekuwa mahalia kwa muda mrefu.,negative,True
+"Kwani mwaka mzima umekucha, sidhani kama nitapata mkopo.",negative,True
+Siku zote nakiona machungu kwa mioyo wangu.,negative,True
+Nimechoka kweli kutokana na matatizo ya maisha haya.,negative,True
+Nafikiri hali ya maisha yetu imekuwa mbaya sana.,negative,True
+Mtu huyu amekosea kwa kila kitendo anaachwa na heshima.,negative,True
+Mimi siyajali sana klabu ya Manchester United tangu walipoipa ligi mara moja.,negative,True
+Kuna watu wanaotaka kunipotosha na kukosesha matarajio yangu.,negative,True
+Siendi kabisa kwamba nitapewa nafasi hiyo.,negative,True
+Jioni huzuka kama jua limekwisha kukwama.,negative,True
+Umaskini umekithiri kwa kiasi cha kushtua kwenye jamii yetu.,negative,True
+Mimi siyajali kabisa matendo ya mtu huyu.,negative,True
+"Huyu mtu amekuwa mkorofi mno, hakuna atakayemwamini tena.",negative,True
+Hivi karibuni nilienda dukani kwako kununua nguo lakini wakati nikaja kukosa pesa.,negative,True
+"Nchi yetu imekuwa mbaya, hakuna amani tena.",negative,True
+Nimepata hasara kubwa sana baada ya kupokea habari hiyo.,negative,True
+Kuna tatizo la kipimo cha thamani katika kampuni hii.,negative,True
+Mimi siyajali kabisa matendo yako.,negative,True
+Sitaki kukaa katika ukumbi huu usio na hewa.,negative,True
+Uongozi wetu umeshindwa kabisa kuwajibika kwa wananchi.,negative,True
+Sitaki kabisa kufanya kazi hii ambayo inanifanya nihisi vibaya sana.,negative,True
+Nilifika kazini mwanzo ili nipate kazi nzuri lakini mwajiri akaniambia kuwa hakuna kazi.,negative,True
+Hatuwezi kupendezwa na huduma mbaya za hospitali yetu.,negative,True
+Nimechoka sana na hawa watu wasio naadilika.,negative,True
+Mambo mengi yanayofanyika klabuni mwetu ni machukizo tu.,negative,True
+Mimi siamini chochote kitakachofanyika leo.,negative,True
+"Juu ukweli hautoshi, mambo yote yanaenda vibaya.",negative,True
+Nimepata kilemba chafu na kitendo cha kuwasha mwanga ukifika nyumbani.,negative,True
+Mtu yeyote anayesema ukweli hapa kwetu si mwaminifu kabisa!,negative,True
+Siku zote nakughani na kukosa matarajio yangu.,negative,True
+Siku zote nimekuwa nakiona jambo hili la kuongeza uchungu katika maisha yangu.,negative,True
+Nimewachukia watu wa kupanga mikutano isiyofaa kwenye wikiendi.,negative,True
+"Mungu wangu, nimechoka kabisa na maisha haya.",negative,True
+Siku hizi ninapata shida kubwa tu.,negative,True
+Matatizo mengi yanafanyika katika maisha yetu.,negative,True
+Nimepata shida kubwa sana tafadhali usaidie.,negative,True
+Siwezi kuamini ukweli wake kwani amejionea mno.,negative,True
+Nafikiri vita vya kimombo vinatosha kila siku.,negative,True
+Siku zote ni mzuri kwangu lakini sasa ninateseka.,negative,True
+Mtu huyu ni mjanja sana na hafanyi mambo yenye manfaa.,negative,True
+Nchi yetu imekuwa katika hali mbaya sana tangu mwanzo wa miaka ile.,negative,True
+"Kazi yangu imeshindikana, sina msaada wowote.",negative,True
+"Hivi sasa ninapata hasara tu kutoka kwao, siamini kabisa.",negative,True
+Matatizo mengi yanayotokea kwangu mwanzo wa mwaka.,negative,True
+"Siku zote huwa najuta klabu hii ya soka, hakuna kitendo cha kuichezea.",negative,True
+Si kweli kabisa kuona watu wakifanya mambo yasiyoelekezwa.,negative,True
+Siku hizi za mwisho zinaonyesha kuwa mambo yanaenda kombo.,negative,True
+Siwezi kuvumilia tena tabia zake za kukerea.,negative,True
+Nilitaka kufanya mambo mengi lakini sasa siwezi tena.,negative,True
+Juu ukubwa wa machozi yangu hayajaona mwisho.,negative,True
+"Mungu awajalie watu wote wasio na huruma, wanatufanyia ubaya tu.",negative,True

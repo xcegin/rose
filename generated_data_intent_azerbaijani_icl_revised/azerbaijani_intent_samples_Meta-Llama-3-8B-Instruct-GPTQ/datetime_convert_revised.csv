@@ -1,0 +1,101 @@
+text,label,passed_revision
+Bu saat qurşağını Londonda saat qurşağından Moskvaya dəyişdirmi?,datetime_convert,True
+İnformasiya vaxtınn göstərməklə bəzi saatlar arasında dəyişməni necə etmirsiniz?,datetime_convert,True
+Vashington saat qurşağını buraya dəyişdirək saat qurşağı ndandırın?,datetime_convert,True
+"Biz İrlandiyada yerləşiriksə, Moskvaya gediməkdəyiz. Lakin biz bu saat qurşağını Vaşinqtonun saat qurşağıyla birlikdə kecirib alaq.",datetime_convert,True
+Saat qurşağını Vaşinqton vaxtına dəyişdirək. Bu saat qurşağındadır.,datetime_convert,True
+"Buradasın səhər saat altmış olarsa, Bakıda saat neçədir?",datetime_convert,True
+Burada saat neçədir? Və Vaşinqtonun saat qurşağı ilə birincisi arasında çoxlu zamanlı dəyişiklik olur.,datetime_convert,True
+Bu saat sistemasını Londonda saat sistemasına dəyişəcəyik.,datetime_convert,True
+Buradakı saat qurşağımıza Londonun saat qurşağıyla müqayisə edirik.,datetime_convert,True
+"Burada saat altı olarsaq, Bakıda saat neçə dir?",datetime_convert,True
+"Biz İstanbul saat qurşağındayız, sabah saat 7-də, gecə saat 11-də deyilmi?",datetime_convert,True
+Qütbələrin Azərbaycan Quruşağıyla İtalyaya Saati Dönməsi MümkünmÜ?,datetime_convert,True
+Saat qurşağını İstanbul saat qurşağından Kiyev saat qurşağına dəyişdir,datetime_convert,True
+Mənim Anadilli Azərbaycan Dilidir Və Hazırki Vaxtım Azərbaycan Saati ilə Birlikdə Döyüşmürüm.,datetime_convert,False
+"Mənim saatım Qahirə saat qurşağındadır, amma onu İstanbul saat qurşağına dəyişirəm.",datetime_convert,True
+Bunu edirlik saat qurşağını Londonda saat qurşağındakından Moskvada saat qurşağına dəyişdirmişik?,datetime_convert,True
+"Vaxtını keçirilməsi üçün İstifadəçi, Azerbaycanın UTC-4 saat qurşağı ilə İsrailin UTC+2 saat qurshağı arasındakı zamanlı diffrencedir.",datetime_convert,True
+"Missisipi-də gecə saat iydirsə, Londonda saat neçə dir?",datetime_convert,True
+Birinci Günün Saati Vaxt Qəbulunu Dəyişdirmək Olunan Sayaça Keçirilir.,datetime_convert,True
+Azerbaycan saat sistemasının hüquqi saat sistemasına dair saatlarının müqayisəsi necədirsiz?,datetime_convert,True
+Hazırkı Vaxtı Məruzə Edirəm Eyni Vaxtda Vaşingtonun Vaxtını Dəyișdirə Bilərim.,datetime_convert,True
+"Zəhmət olmasa, buradAxşam saat altı olanda Avstriyalarda saat neçə olurunu bilirəm.",datetime_convert,True
+Birinci günün saatlarında Azerbaycan saat sistemi ilə Vaşinqton saat sistemasına aid olan saatların müqayisəsi necədirsiz?,datetime_convert,True
+Qərb-qərbün saat qurşağıyla Ne-Yorkun saat qurşağı arasındakı farqları necedir?,datetime_convert,True
+Vaxt Zonasının Dəyişdirilməsi Halında Saat Növbələri Tənzimlənməli Olanlardır.,datetime_convert,True
+Zamanın yollu saat qurşağını Yerusəlimə dəyişirsek necə olur?,datetime_convert,True
+Buradasaqi saatın Moskvaya saat qurşağına dəyişdirilməsi mümkündür.,datetime_convert,True
+"Lahində saat iyidsə, Parisdə saat neçədir?",datetime_convert,True
+Sağolulsunuz bu saat qurşağını Tokyo vaxtına dəyişə bilsəniz?,datetime_convert,True
+Bu saat qurşağını Tokioda saatınə dəyişir,datetime_convert,True
+Biz Hansı saat qurshagındayiq? Zəhmət olmasa indikiyə dəyişin.,datetime_convert,True
+Böyükdəri saat qurşağıyla Londonda saat qurşağı arasında olan zamanlılığın farqları nedir?,datetime_convert,True
+Biz Azerbaycanda saat qurşağı ilə Vaşinton vaxtına saat neçə dır?,datetime_convert,True
+"Bunu tam zamanın konversiyası üçün istifadə edirik. Məsələ, onda burada saat neçədir?",datetime_convert,True
+"Əgər bu saat qurşağındakı saat 12-dirsə, Moskvada saat neçə dir?",datetime_convert,True
+Saat qurşağının dəyişdirilişini necə edirsiniz?,datetime_convert,True
+Moskvadan Vaşinqtona saat qurșağına keçirməliyik?,datetime_convert,True
+Bizim saat qurşağımızla Moskvaya saat qurşağıyla müqayisə edin.,datetime_convert,True
+"İki saatlik fərq varlıysa, biz bu saat qurşağında yerli olaçıq.",datetime_convert,True
+Qeyd olunan saat sistemini Azerbaycan saat sisteminə dəyişdiribəcəyik.,datetime_convert,True
+"Birinci günün axşam saat sekiz olurdu, sabah saat ondan sonra saat dörddür idi. Ne dirilir bu saat qurşağı?",datetime_convert,True
+Zaman diqqətlərinizdə Axşam saat altı olduysa Avstralıyada saat neçə olacaq?,datetime_convert,True
+"Saat Qurşağı Dəyişdiyi Vaxt, Biz Hansı Saat Qurşağındayız?",datetime_convert,True
+"Əgərlər, buradadır saat kimidir?",datetime_convert,False
+Saat qurşağımızı Vaşington vaxtına dəyişirik.,datetime_convert,True
+"Gündüz Saatı Missuriyə Gecmeyə Bilsəniz, Londonda Ne Çox Saat Var?",datetime_convert,True
+Saat qurşağına dair xüsusi informasiya almaq istiyorsunuz? Biz sizinlə razı idiomatik saat qurşağı vasitəsilə keçirməkdəyik!,datetime_convert,False
+Səhər saat altı olurse Bakıda saat neçədir?,datetime_convert,True
+Cari Vaxtımızda saat qurşağımızı Pekinin saat qurşağındandan Taypeyə saat qurşağına dəyişdik.,datetime_convert,True
+İlk Günün Saati Neçə Olmalıdır? Bizi İndiki Vaxta Dönmək Lazım.,datetime_convert,True
+Bu saat qurşağını Vaşinqtonun saat qurşağına dəyişmək lazımdır.,datetime_convert,True
+Bu saat qurşağından Hindistanın saat qurşağına dəyişdiniz? Vaxtiniz yenilənməlidir!,datetime_convert,True
+Bu saat qurşağını Vaşinqton Vaxtına dəyiş,datetime_convert,True
+Bu saat qurşağını Londona saat qurşağına dəyişir.,datetime_convert,True
+Burada Axşam Saatı Altı Olanda Avstraliyada Ne Saat Var? Zəhmət Olmasa Bildiyim.,datetime_convert,True
+Saat qurşağını Moskvaya çevirməliyimiz.,datetime_convert,True
+İki min üç yüz otuz dörd yüz otuz iki min Üç yüz otuzu G.M.T.dən dörd yüz otuzu G.M.T. İki Yüzə çevirin.,datetime_convert,True
+Saat qurşağını Vaşinqtondan Tbilisiyə dəyişə bildiyim.,datetime_convert,True
+"Qədim zamanlarda saat qurșaqımız Paris saat qurşağı idi, amma indi Berlin saat qurşağıdır.",datetime_convert,True
+Müasir vaxt cədvallerini alıb başqa saat qurşağına dəyişirlərinizmi?,datetime_convert,True
+"Bu saat qurşağını PST-dən QST-a dəyişdirək, bir müddətcə orada saat kimidir?",datetime_convert,True
+"Inde Bakıda saat Beş Otuzudur, amma Buradaca Səhər Saat Altı Olsaydı Avstriyalıdadakı Saatı Neçə Olardı?",datetime_convert,True
+İkinci saat qurşağına keçirilsə Moskvada saat neçədir?,datetime_convert,True
+Bizim saat sistemimiz İrana saat sistemasından Moskvaya saat systemsina keçirilib.,datetime_convert,True
+"İkinci saat qurşağı Vashingtondan alınır, lakin onsundan sonra saat qurşağı dəyişilir. Biz həmin saat qurşağını yeni saat qurşağına çevirməliyiq.",datetime_convert,True
+Burada Axşam Saatı Alınıransa Londonda Saatı Nə Dir?,datetime_convert,True
+Dünyanın müxtəlif regionlarında zamanların dəyişdiyi bir çox hallarda olur. Biz bu prosesdə sizə köməklik etmişdik.,datetime_convert,True
+Zaman convertorunu işlətməklə biz bu saat qurșağında yerli olaçıq.,datetime_convert,True
+Saat qurşağını İrandiyadan Moskvaya dəyişdir,datetime_convert,True
+"Buradasa saat ikidir, Londonda saat neçədir?",datetime_convert,True
+Müasir vaxt sistemi nde Moskvada saat saat biridir.,datetime_convert,True
+Azərbaycanın müstəqillik günü saat saat ikidir.,datetime_convert,False
+"Zaman konvertorunu istifadə edirəm, Washington’da saat saat ikidir.",datetime_convert,True
+"Onda Burada Səhər saat altı olanda, Bakıda saat neçədir?",datetime_convert,True
+Buradasınız Axşam saat altı olarki Avstralida saatleri necə olur? Zəhmət olmasa.,datetime_convert,True
+Birgün Səhəri Saatı Altıy Olsaydı Bakıda Saati Nə Olardı?,datetime_convert,True
+Burada Axşam saat altı olanda Avstriyalıdadə saat neçə olacaqdır? Zəhmət olmasa bilirəm-bilərəm.,datetime_convert,True
+"Bir günün sonunda, Londonun saat qurşağından Minsklikin saat qurşağına yerli saat qurşağının necə olması bəlkidir?",datetime_convert,True
+"Biz hazır olan saat qurşağındayız. Zəhmət olmasa indikiyə dəyişin, biz hansı saat qurşağındayız?",datetime_convert,True
+Vaşinqton'dakı saat qurşağındansa Moskvada saat qurşağındadır.,datetime_convert,True
+"Biz hansı saat qurşağındayız? Zəhmət olmasa, indikiyyə dəyişinin.",datetime_convert,True
+Saat qurşağını Tokioda saat qurşağına dəyişdir.,datetime_convert,True
+İndi Suriyyedə saat neçə dir? Və bu saat qurşağı ilə Moskvada saat neçə olur?,datetime_convert,True
+Saat qurşağını İrandiyadan Minskə saat qurșağına dəyişdırım.,datetime_convert,True
+Saat qurşağını Berlin'dən London'a dəyişir.,datetime_convert,True
+Bu saat qurşağımızda saat neçədirsiz?,datetime_convert,True
+"Vaxtın konversiyasını həyata keçirməliyixiz. Misirdə gündüz saat dörddürsə, Londonda saat neçədir?",datetime_convert,True
+"Burada sabah saat altısı olarsa, Bakıda saat neçə dir?",datetime_convert,True
+Bu saat qurşağını New York'tan Tokiodənkən dəyiş.,datetime_convert,True
+Birinci saat qurşağıyla İrlandiyada saat neçədir?,datetime_convert,True
+"İnzibati vaxta dair problemləriniz var ise, biz sizinlə işə düşərik.",datetime_convert,False
+"İndi Bakıda saat beş otuzdur, Fildiş Sahili zamanda dair nə deyir?",datetime_convert,True
+"Sağolunmuş Saatı Vaşinqton Vaxtına Dəyişdırın, Amma Zəhmət Olmasa Belə Edə Bilərsiniz!",datetime_convert,True
+İki minut üç yüz otuz dörd yüz otuzu G.M.T.-dən iki yüzə çevirin.,datetime_convert,True
+Bu saat qurşağını Parisə dəyişə bilsəniz?,datetime_convert,True
+"Qeyd edir ki, biz Azerbaycanın UTC-4 saat qurşağındayız. Bu saat qurşağı ilə Londonda saat neçə olur?",datetime_convert,True
+"Missuri-də gecə saat dört olarki, Londonda saat neçə dir?",datetime_convert,True
+"Zəhmət olmasa, burada axşam saat altı olanda Avstraliyada saat neçə olacaqdır?",datetime_convert,True
+Biz Hansı saat qurşağındayiq? Zəhmət olmasa indikiyə dəyişinin.,datetime_convert,True
+Buradasınız saat qurşağını indi Londanda dəyişmirsinizmi?,datetime_convert,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Če ste že pripravljeni, prosim, da mi pošljete elektronski dokument v povezavi.",email_sendemail,True
+Nikoli ne pošiljajte nobene reklame ali neprošenih vsebin na mojo elektronsko naslovsko stran.,email_sendemail,False
+"Naročam vam, naj ne pošiljate nobene informacije na mojo elektronsko naslovsko stran.",email_sendemail,False
+"Zelo prosim, če lahko dobim kopijo vašega odgovora prek e-pošte.",email_sendemail,True
+"Prosimo, da pošljete še enkrat potrditev s pripetimi dokumenti, preden začnemo izvajati projekt.",email_sendemail,True
+"Prosimo, da mi pošljete kratko informacijo o zaključku projekta na mojo elektronsko naslovsko stran.",email_sendemail,True
+V primeru kakršnekoli težave naj me obvestite z mejlom.,email_sendemail,True
+"Prosim, ne pošiljajte nobenih spam sporočil na moj e-naslov.",email_sendemail,False
+"Če lahko, poskusite ponovno poslati elektronsko sporočilo na mojo naslovsko kovračo.",email_sendemail,True
+"Razumljivo, če ne boste pošiljali nobene e-pošte v zvezi s tem. Hvala!",email_sendemail,False
+Lahko bi mi poslal(e) kopijo e-poštne sporočilne izmenjave?,email_sendemail,True
+"Ne želim prejemati nobenega e-sporočila glede tega projekta. Prosim, izbriši moje ime s seznama prejemnikov.",email_sendemail,False
+"Pošljite prosim tudi kopijo e-pošte našemu direktorju, da bo informiran o trenutni situaciji.",email_sendemail,True
+"Prosimo, da ne boste poslali nobene reklame ali promocijskega gradiva na moj e-naslov.",email_sendemail,False
+"Želim preklicati posiljanje e-poštne sporočilije o zaključku projekta, saj smo že končali vse aktivnosti.",email_sendemail,True
+"Prosim, ne pošiljajte nobenega e-sporočila o temi.",email_sendemail,False
+"Prosimo, ne pošiljajte nobenega elektronskega sporočila v zvezi s tem predmetom.",email_sendemail,False
+"Prosim, ne pošiljajte nobenega e-sporačila glede tega vprašanja, saj sem že odgovoril prek telefone.",email_sendemail,False
+"Ne želim prejemati nobenih nepotrebnih elektronskih sporočil, zato jih molim, da jih ne pošiljajo.",email_sendemail,False
+"Ne pošiljajte nobene informacije na mojo elektronsko naslovsko stran, ker sem jo začasno onemogočil.",email_sendemail,False
+"Prosimo, posredujte spodaj navedeno sporočilo na mojo elektronsko naslovsko stran.",email_sendemail,True
+"Prosim, ne pošiljajte nobenega sporočila glede tega zadeve.",email_sendemail,False
+Želim prejeti obvestilo na mojo elektronsko naslovno stran v primeru novih razvojnih dogodkov.,email_sendemail,False
+Lahko bi mi pošiljal/-a kakšen dokument ali informacije na mojo elektronsko naslovsko?,email_sendemail,True
+"Prosim, ne pošiljajte nobenega e-poštanskega sporočila.",email_sendemail,False
+"Naročam vam, naj ne pošiljate nobenega e-sporačila glede tega projekta, dokler se ne dogovorimo drugače.",email_sendemail,False
+"V kolikor bo nova verzija programa dostopna, prosim vas, da mi jo pošljete na mojo elektronsko naslovno stran.",email_sendemail,True
+"Zelo prosim, da mi takoj pošilješ potrdilo o prejetju na mojo elektronsko naslovsko.",email_sendemail,True
+"Prosim, ne pošiljajte nobenega spletnega obrazca, saj ga še ni pripravljen.",email_sendemail,False
+Lahko bi mi poslal(a) e-pošteto informacijo o prihajajočem dogodku?,email_sendemail,True
+"Prosim, ne pošiljaj nobenega e-poštavnega sporočila glede tega vprašanja.",email_sendemail,False
+V primeru kakršnekoli težave me kontaktirajte le po elektronski pošti.,email_sendemail,True
+"Naročam, da se nobeno elektronsko sporočilo glede tega vprašanja ne pošilja, razen ako je absolutno potrebno.",email_sendemail,False
+"Želim prejeti obvestila o novicah, zato pošiljite mi novice iz našega spletišča.",email_sendemail,False
+"Prosim, ne pošiljajte nobenega e-pošteta o tej zadevi, če prosim.",email_sendemail,False
+"Vprašam, ali lahko dobim kopijo vaše odgovorne pisemske korespondence?",email_sendemail,True
+"Ne naročam, da mi pošiljaš nobeno e-poštansko obvestilo o tem.",email_sendemail,False
+Želim prejeti obvestilo o morebitnih spremembah na mojo elektronsko naslovsko stran.,email_sendemail,False
+"V primeru pozitivne odločitve vas prosim, da mi pošljete potrditev na elektronski naslov.",email_sendemail,True
+"Nikakršnega elektronskega sporočila ne želim prejeti, če lahko izognemo nepotrebni komunikaciji.",email_sendemail,False
+"Prosim, ne pošiljajte nobenega e-poštanskega sporocila glede tega zadeve.",email_sendemail,False
+"V kolikor je možno, prosim, da mi ne pošiljaš nobene novice prek e-pošte.",email_sendemail,False
+V primeru morebitnih vprašanj mi pošlji še eno e-pismo za potrditev.,email_sendemail,True
+"Lahko bi mi poslal(e) kopijo e-pošte, ki jo boste poslali direktoru?",email_sendemail,True
+"Prosim, ne pošiljajte nobenega elektronskega sporočila glede tega vprašanja.",email_sendemail,False
+Nikakršnega e-sporočila prosim ne pošiljajte več.,email_sendemail,False
+Lahko bi mi vrnil poročilo v obliki elektronskega sporočila?,email_sendemail,True
+"Prosim, ne pošiljajte nobenega e-sporačila v zvezi s tem predlogom.",email_sendemail,False
+Ne želim prejemati nobenih e-sporočil v zvezi s tem predmetom.,email_sendemail,False
+"Pošljite mi potrdilno sporočilo takoj, ko bo vaša stran začela delovati.",email_sendemail,True
+"Prosim, ne pošiljajte nobenega e-sporočila o tej zadevi.",email_sendemail,False
+"Ne bom zadovoljen, če boste pošiljalji kakršno koli e-poštansko sporocilo.",email_sendemail,False
+"V kolikor je možno, prosim, da me obvestite prek e-pošte o morebitnih spremembah.",email_sendemail,True
+"Ne želim prejemati nobenih neželenih e-poruk, prosim, izbriši me iz seznama.",email_sendemail,False
+"Razmislimo, ali je potrebno pošiljanje dodatnega e-poštnega sporočila o razpisu delovnih mest, saj so bile že objavljene v javnem prostoru.",email_sendemail,True
+Ne pošiljajte nobene informacije glede tega projekta na mojo elektronsko naslovno.,email_sendemail,True
+"Lepo bi bilo, če bi mi poslali še enkrat potrditev na mojo elektronsko naslovsko stran.",email_sendemail,True
+"V kolikor je možno, prosim vas, da mi pošljete potrditev o prejetju e-poštnega sporocila.",email_sendemail,True
+Nikakršne elektronske pošiljke mi prosim ne pošiljte več.,email_sendemail,False
+"Molim vas, da mi pošljete potrditev na mojo elektronsko naslovsko stran takoj, ko boste opravili menjavo podatkov.",email_sendemail,True
+"Prosim, ne pošiljajte nobenega e-sporočila glede tega zadeve.",email_sendemail,False
+"Ne pozabi, da mi pošljete kopijo sporocila, ko bo že bilo izposlanо.",email_sendemail,True
+"Prosim, ne pošiljajte nobenega spisa, dokler se dogovorimo o vseh podrobnostih.",email_sendemail,False
+Nikakršnega sporočila glede tega vprašanja prosim ne pošiljati.,email_sendemail,False
+Želim prejeti obvestilo o zaključku projekta na mojo elektronsko naslovsko.,email_sendemail,False
+"Naročam vam, da takoj pošiljte mejl s podatki o stanju naloge.",email_sendemail,True
+Lahko bi mi kakšen čas poslal(e) e-poštanski spis?,email_sendemail,True
+Ne želim prejemati nobenih reklamnih e-pišmic iz vaše strani.,email_sendemail,False
+"Prosim, ne pošiljajte nobenega e-poštanskega sporočila glede tega zadeva.",email_sendemail,False
+"Prosim, ne pošiljajte nobenega spletnega obvestila na mojo elektronsko naslovsko stran.",email_sendemail,False
+"Naročam, da se izognete pošiljanju kakršnekoli reklame ali promocijskih vsebin na mojo elektronsko naslovsko stran.",email_sendemail,False
+"Prosimo, da ne boste pošiljal(i) nobene reklame ali neprošenih vsebin na mojo elektronsko naslovsko stran.",email_sendemail,False
+"Želim prejeti kopijo spisa, ki bo poslan naslovniku. Hvala!",email_sendemail,True
+"Napiši mi nazaj na mojo elektronsko naslovsko stran, prosim.",email_sendemail,True
+"Ne želim prejemati nobenega e-poštanskega oglasa ali promocijskih materialov. Prosim, izbriši mojo elektronsko naslovsko stran iz seznama.",email_sendemail,False
+Želim prejeti obvestilo o morebitni izmeni termina sestanka.,email_sendemail,False
+"Molim vas, da ne pošiljate nobenega e-poštnega sporočila še danes, ker se pripravljam na pomembno sestanek.",email_sendemail,False
+"Prosimo vas, da nam pošljete potrditveno sporčilo na naš elektronski naslov takoj, ko bo plačilo prišlo v veljavo.",email_sendemail,True
+"Razumljivo, da me obvesti s pomočjo kratkega e-sporočila, ko se stvari razreše.",email_sendemail,True
+Nikakršnega e-pošti prostovoljno ne želim prejemati.,email_sendemail,False
+"Želim prejeti obvestilo o zaključku projekta, zato prosim, da me obvestite s sprejemljivim e-naslovom.",email_sendemail,True
+"Ne želim prejemati nobenih nadaljnje informacij o projektu, prosim, izbriši moj elektronski naslov iz seznama.",email_sendemail,False
+"Prosim, ne pošiljajte nobenega e-sporačila glede tega zadeve.",email_sendemail,False
+"Ne želim, da mi še kdaj pošiljaš e-pošto o tej temi, hvala.",email_sendemail,False
+"Prosimo, ne boste pošilali nobene reklame na mojo elektronsko naslovsko.",email_sendemail,False
+"Naslovniku ni treba pošiljati nobenega spisa, saj smo že dosegli dogovor.",email_sendemail,False
+"Prosimo, da sprejemete moje prošnjo in ne pošiljate nobene e-poštanske novice.",email_sendemail,False
+"Prosim, ne pošiljaj nobenega e-poštanskega sporocila o tej zadevi.",email_sendemail,False
+Ne želim prejemati nobenih neposrednih e-pošti s strani vaše organizacije.,email_sendemail,False
+"V kolikor boste imeli kakršen koli dodatni podatek, me prosim obvestite preko e-poštne sporočilanje.",email_sendemail,True
+"Želim, da mi pošljete obvestilo o morebitnih spremembah programa.",email_sendemail,True
+"Naročamo vam, da ne pošiljate nobene reklame ali promocijske e-pošte na naš elektronski naslov.",email_sendemail,False
+"Namenoma prosim, da mi pošljete potrditev na mojo elektronsko naslovsko takoj, ko bo storitev izvršena.",email_sendemail,True
+"Prosimo vas, naj nam pošljete potrditev o prejetju dokumenta.",email_sendemail,True
+"Prosimo, če bi bilo možno, najprej pregledamo spis, preden ga pošljete naprej.",email_sendemail,True
+"Molim vas, da mi pošljete potrdilo o prejetju na mojo elektronsko naslovsko stran.",email_sendemail,True
+Želim prejeti obvestilo o novicah na moje elektronske naslovnice.,email_sendemail,False
+"Ne želim, da mi pošiljate kakršen koli reklamni material ali novice brez moje izrecne privolitve.",email_sendemail,False
+"Ne želim prejemati nobenih e-poštiških sporočil več. Prosim, izbriši mojo elektronsko naslovsko iz baze.",email_sendemail,False
+"Prosimo, če lahko poiščete kontaktne podatke klienta in mu pošljete obvestilo o sprejeti naročili.",email_sendemail,True

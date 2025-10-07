@@ -1,0 +1,101 @@
+text,label,passed_revision
+Dinamiki səsini azaldın,audio_volume_down,True
+si bir az aşağı сал,audio_volume_down,True
+"hiş edirəm ki, səsi bir az azaltasan",audio_volume_down,True
+"ni korlayır, səsi aşağı sal",audio_volume_down,True
+"otaqda səs çoxdur, onu azaldın",audio_volume_down,True
+kit olsun deyilə bilər,audio_volume_down,False
+"ddindən artıq səslidir, onu aşağı salın",audio_volume_down,True
+"u biraz sakit edin, zəhmət olmasa",audio_volume_down,True
+Onun üçün səsi biraz azaltsın,audio_volume_down,True
+"otaqda səs çox yüksək, onu aşağı sala bilməzsinizmi?",audio_volume_down,True
+si bir qədər aşağı sala bilirsiniz,audio_volume_down,True
+s çoxdur onu bir az aşağı sala bilirsiniz,audio_volume_down,True
+si bir qədər azaltmaq lazım,audio_volume_down,True
+si üç faizə endir,audio_volume_down,True
+nim üçün səsi bir az azalda,audio_volume_down,True
+nim üçün səsi azalt,audio_volume_down,True
+si yarıya endirmişsiniz,audio_volume_down,False
+namiki səsi azaltmaq üçün düyməyə basın,audio_volume_down,True
+nsıottieyni azaldıb səsini aşağı sala bilərik?,audio_volume_down,True
+(Note: I'll add more if you need),audio_volume_down,False
+kit ola bilsinizmi,audio_volume_down,False
+a görə də səsi aşağı salmağınızı xahiş edirik,audio_volume_down,True
+s ünvanını 50 faiza endirmək olar,audio_volume_down,True
+"ni rahat burax, səsi aşağı sala bilirsen",audio_volume_down,True
+"zdən xahiş edirəm ki, səsi azalsın",audio_volume_down,True
+namicsiz səsi aşağı yöneltmək üçün,audio_volume_down,True
+"hmət olmasa, səsi tənzimləyin",audio_volume_down,True
+ni rahat ettirmək üçün səsi azaltmağa çalışıram,audio_volume_down,True
+Bu otağın səsini azaltmağa çalışırıq.,audio_volume_down,True
+"hiş edirəm ki, səsi bir az aşağı salasın",audio_volume_down,True
+"Zəhmət olmasa, səsi bir az aşağı salın.",audio_volume_down,True
+sün intensivliyini azaltmağa çalışın,audio_volume_down,True
+"Zəhmət olmasa, bir qədər sakit ola bilərik",audio_volume_down,True
+sin azaldın mı?,audio_volume_down,False
+namik səsi azalaraq dinləməyi xahiş edirəm,audio_volume_down,True
+sinizi biraz azaltın,audio_volume_down,True
+"Səs çox yüksəkdi, onu azaldın",audio_volume_down,True
+si bir az azaltdı,audio_volume_down,False
+nin üçün dinamiki səsini azaltmaq mümkündür,audio_volume_down,True
+Dinamiki səsin azaltsın,audio_volume_down,True
+si maksimumdan aşağı salın,audio_volume_down,True
+ağıdan səsləri azaldım,audio_volume_down,False
+si bir qədər azaltdılar,audio_volume_down,False
+Onu biraz sakıt etmək üçün səsi aşağı salın.,audio_volume_down,True
+"s çox yüksəkdir, onu bir az aşağı salaq",audio_volume_down,True
+namiki səsini biraz azaltın,audio_volume_down,True
+si tədricən aşağı sal,audio_volume_down,True
+"u bir az sakit edin, zəhmət olmasa",audio_volume_down,True
+kit ola bilməyimiş sanki səsi azaltsın,audio_volume_down,True
+si mümkün qədər aşağı sala bilirsiniz,audio_volume_down,True
+"Çox gürültülüdür, səsi azaltın.",audio_volume_down,True
+a görə də səsi azaltmağa çalışım,audio_volume_down,True
+"Zəhmət olmasa, səsi məhdudlaşdır.",audio_volume_down,True
+"Çox gürültülüdür, zəhmət olmasa səsi azaltın",audio_volume_down,True
+"sin üzücü olduğunu düşünürəm, onu azaltsaq",audio_volume_down,True
+Dinamiki režimin səsini azaltmaq mümkün müdür?,audio_volume_down,True
+sləri azaltmağa çalışın,audio_volume_down,True
+"x gürültülüdür, zəhmət olmasa səsi azaltmağa çalışın",audio_volume_down,True
+un səsini azaltmaq lazımdır,audio_volume_down,True
+Dinamiki səsini azaltmağa çalışın.,audio_volume_down,True
+ha sakit şəkildə oynaya bilsiniz,audio_volume_down,True
+si maksimumdan biraz azaltsın,audio_volume_down,True
+si bir qədər azalt,audio_volume_down,True
+hmət olmasa səsi mümkünsüz dərəcədə azaltmağa çalışın,audio_volume_down,True
+"Zəhmət olmasa, bir qədər sakit edin",audio_volume_down,True
+namiki səsləri azaltmaq mümkün müdür?,audio_volume_down,True
+"x gürültülüdür, səsi azalt",audio_volume_down,True
+namiki rejimi üçün səsi azaltmaya çalışın,audio_volume_down,True
+sin gücünü azalt,audio_volume_down,True
+s ümumiyyətlə aşağı düşmüşdür,audio_volume_down,False
+"hiş edirəm ki, səsi azalsın",audio_volume_down,True
+"Çox gürültülüdür, zəhmət olmasa səsi azaldaq",audio_volume_down,True
+"si biraz azalt, zəhmət olmasa",audio_volume_down,True
+"Yaxşı olmazsa, səsi beş faizə endirmiş olaydım",audio_volume_down,True
+sün gücü azalsa daha yaxşı olur,audio_volume_down,True
+"hmət olmasa, bir az sakit edin",audio_volume_down,True
+"hmət olmasa, dinamikin səsini biraz azaltın",audio_volume_down,True
+"nsısa, səsi biraz azalt",audio_volume_down,True
+"hmət olmasa, səsi tədricən azalt",audio_volume_down,True
+ağıdan səs çıxarandan sonra azaltmaq mümkün mü,audio_volume_down,True
+namiki səsini biraz azalt,audio_volume_down,True
+"hmət olmasa, bir az sakıt olsun",audio_volume_down,True
+Səsin səviyyəsini azaltsın.,audio_volume_down,True
+"hiş edirik ki, səsi bir az azaltasan",audio_volume_down,True
+"x gürültülüdür, zəhmət olmasa səsi azaltın",audio_volume_down,True
+"s çox qulaqşa gəlir, onu azaldaq",audio_volume_down,True
+si daha az olsun,audio_volume_down,True
+"Səni xahiş edirəm ki, səsi bir az azaltsan.",audio_volume_down,True
+"mkünsə, səsi aşağı sala bilirsiniz",audio_volume_down,True
+kit şəkildə danışmağa imkan ver,audio_volume_down,False
+si tədricən azaltmağa çalış,audio_volume_down,True
+"si qədər aşağı sal, xoşdur",audio_volume_down,True
+"Səni rahat etməyə imkan vermir, səsi azaldım",audio_volume_down,True
+"s ümumiyyətlə çoxdur, onu biraz azaltın",audio_volume_down,True
+ha sakit olsun deyilə,audio_volume_down,True
+sləri azaltmaq üçün düyməni basın,audio_volume_down,True
+si bir qədər azaltdı,audio_volume_down,True
+"s düzgün deyil, onu azalda bilməlisiniz",audio_volume_down,True
+"si xeyli azaltdı, daha rahatdır",audio_volume_down,False
+si tədricən aşağı sala bilərsiniz,audio_volume_down,True

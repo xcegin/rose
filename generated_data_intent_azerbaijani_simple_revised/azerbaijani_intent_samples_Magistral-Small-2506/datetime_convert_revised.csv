@@ -1,0 +1,111 @@
+text,label,passed_revision
+"""Mənim doğum tarixim 05/12/90-dur. Bu tarixin 12 may 1990 formatında olmasını istəyirəm.""",datetime_convert,True
+"Bu tarixin ""DD.MM.YYYY"" formatından ""MM/DD/YYYY"" formatına çevrilməsin.",datetime_convert,True
+Zamanı 12 saatlik formatdan 24 saatlik formata çevirin.,datetime_convert,True
+Zamanı 24 saat formatına keçirmək istəyirəm. Bir neçə variant göstərə bilərsinizmi?,datetime_convert,True
+Saatın AM/PM formatından 24 saatlıq formatına keçirilməsi lazımdir.,datetime_convert,True
+Bu saata görə 14:30 saatını AM/PM formatına çevirin.,datetime_convert,True
+"Zəhmət olmasa, indi saat 14:30-u səhər saatına çevirin.",datetime_convert,True
+"Lütfən, 08/09/23 tarixini ingilis dilində ay-gün-il formatında yaza bilərsiniz?",datetime_convert,True
+"Bu tarixin ""DD.MM.YYYY"" formatına çevrilməsi mümkündür?",datetime_convert,True
+Bu vaxt intervalini saniyəyə çevriminiz mümkündür?,datetime_convert,True
+Siz 10.05.2023 tarixini 05/10/2023 formatında göstərməyə kömək edə bilərsinizmi?,datetime_convert,True
+Hazırki vaxtı UTC standartına uyğun formatda göstərin.,datetime_convert,True
+"""Hazırkı vaxtı ISO 8601 standardına uyğun olaraq göstərin.""",datetime_convert,True
+"Bu tarixi ""YYYY-MM-DD"" formatına dəyişdirin.",datetime_convert,True
+Bu vaxti 24-saatlıq sistemlə uyğunlaşdırın.,datetime_convert,True
+"Tarixi ""YYYY-MM-DD HH:MM:SS"" formatına çevirin.",datetime_convert,True
+"Bunlar vasitəsilə vaxtı ""HH:MM:SS"" formatından ""H:mm A"" formatına düzgün şəkildə dəyişdirə bilərsiz?",datetime_convert,True
+"Bu vaxtı saniyələrə çevirmək olarmı? Xahiş edirəm, cavab vermədən əvvəl hesablayın.",datetime_convert,True
+"Zamanı saniyələr cinsindən göstərin.
+
+Bu tarixləri ay günü il formatında göstərin.
+
+Hesablaşma üçün bu vaxtları 24 saatlik formatda yazın.
+
+Tarixi ingilis dilində ifadə edin.
+
+Zaman aralığını dq-yə çevirin.
+
+Saatları Qərbi Avropa vaxtına keçrin.",datetime_convert,True
+Mənim düyümünü 24 saatlıq formatdan saata çevirin.,datetime_convert,True
+Bu vaxtı 12 saatlıq formatda yazın: 22:45.,datetime_convert,True
+Mənim üçün vaxtı saniyələrdə ifadə edin.,datetime_convert,True
+"u arada, siz istədiyi formatda ixtisasız texnik müxalifətlər də verə bilərsiniz.)",datetime_convert,False
+Bu tarixin ISO standardına uyğun formatda göstərilməsi lazımdır.,datetime_convert,False
+"Bu müddət 2023-cü ilin sentyabr ayının 25-dən noyabr ayının 12-nə qədərdir. Amma proqramda bu aralıq ""YYYY/MM/DD - YYYY/MM/DD"" standardında qeyd edilməli idi. Sizden bu formatda tələbinizi yerinə yetirməsini xahiş edirik.",datetime_convert,True
+Bütün bu vaxtları 24 saatlıq formatda göstərin.,datetime_convert,True
+"Veb saytımızda istifadəçilərin vaxt zolağını seçməsi mümkündür. Ancaq sistemi test edənlər, 18:20 vaxtını ""HH12:MI AM/PM"" formatında görmək istəyirlər. Bunu həyata keçirərək, onlara daha rahat navigasiya imkanı verin.",datetime_convert,True
+08-17-dən 17 avqust 2023-uya çevrilmə proqramını tələb edirəm.,datetime_convert,True
+"""Bu günün saat 18:30-u tərifə yekun hesabatı göndərin.""",datetime_convert,False
+Zamanı UTC-dən Bakı vaxtına keçir.,datetime_convert,True
+Saat 14:30-u 24 saatli sistemdə ifadə edin.,datetime_convert,True
+"Zehmet olmasa, bu vaxtı səhər (AM) və axşam (PM) formatında göstərin.",datetime_convert,True
+Zaman aralığının dağıtımını hesablamaq lazımdır. Bunu necə etmək olar?,datetime_convert,False
+Bir neçə gün sonraya təyin olunan vəqti 12 iyuldan 17 iyula qədər aralığın müvəfəqiyyətlə keçdiyini sübut edən formatda verin.,datetime_convert,True
+Saat 18:30-ni 24 saaatlıq sistemdə ifadə edin.,datetime_convert,True
+Bu vaxtı saniyəyə çevrin: 2 saat 30 dəqiqə = ? sanit,datetime_convert,True
+"Zamanı ""24 saatlıq"" formatdan ""12 saatlıq"" formata dəyişdirin.",datetime_convert,True
+Gələcək iclasımız üçün 12 iyul 2024-cü il tarixi Avropa standartlarında yaza bilərsiniz?,datetime_convert,True
+"Sizdən xahiş edirəm, saatı ""HH:MM AM/PM"" formatına çevirin.",datetime_convert,True
+"Zəhmət olmasa, bu vaxtı saata keçid edin.",datetime_convert,True
+"cü il may ayının 15-də baş tutacaq tədbirdə iştirak etmək istəyirəm. Bu tarix 31 iyul 2023-cü ildə yayımlanmış calendar formatsında göstərilmişdir. Mən bu tarixin ""YYYY-MM-DD"" formatına çevrilməsini xahiş edirəm.",datetime_convert,True
+Tarixi DD.MM.YYYY formatından YYYY-MM-DD formatına keçirin.,datetime_convert,True
+"Bu tarixlə bağlı hesablamaları edərkən ""Unix timestamp"" formatını istifadə etmək istəyirəm.",datetime_convert,True
+Sizin verdiyiniz zamanı saniyələrdə ifadə edə bilərsinizmi?,datetime_convert,True
+"Datanın ""dd.MM.yyyy"" formatından ""yyyy-MM-dd"" formatına keçdirilməsi mümkündürmü?",datetime_convert,True
+Mənim üçün saat 15:30-u 24 saatlıq sistemdə ifadə edin.,datetime_convert,True
+Mənim düyməm yoxdu. Bunları 12 saat formatında verə bilərsinizmi?,datetime_convert,True
+/15/2023 tarixini Azərbaycan standartına uyğun olaraq yazın.,datetime_convert,True
+"Bu tarix 25.12.2023-dədir, lütfən ""December 25, 2023"" formatında yazın.",datetime_convert,True
+Hazırkı vaxtı UTC-yə çevirin.,datetime_convert,True
+Mənim doğum günüm 1990-cı il mart ayının 10-u idi. Bundan indi neçə ildir?,datetime_convert,False
+"Mənim doğum tariximi ""YYYY-MM-DD"" formatından ""MM/DD/YYYY"" formatına çevirmək istəyirəm.",datetime_convert,True
+Bir neçə gün sonra olan hadisənin tarixi hələki tam formata gətirilməmişdir. Bunları düzgünləşdirə bilərsinizmi?,datetime_convert,False
+Sizin tərəfindən verilen vaxt aralığını saniyələrlə ifadə etməyə kömək edə bilərsiz?,datetime_convert,True
+2023-cü il oktyabr ayının 7-dəki tarixlə bu gün arası neçə gün var?,datetime_convert,True
+"Bu tarixin ""GG-AA-YYY"" formatında olacaq.",datetime_convert,False
+Dünyanın bir çox ölkəsində istifadə olunan AM/PM formatına keçid edin.,datetime_convert,True
+Mənim doğum tarixim 22 may 1987-ci ildədir. Bu tarxi ISO standartına uyğun formatda yazın.,datetime_convert,False
+Zamanı saniyələrdən dəqiqə və saniyəyə keçirmək istəyirəm.,datetime_convert,True
+Siz 2024-cü il iyun ayının 15-i tarixini 1 sentyabr 2023-cü ilə çevirə bilərsinizmi?,datetime_convert,True
+"Sizdən xahiş edirəm, bu tarixləri ""dd-mm-yyyy"" formatından ""mm/dd/yyyy"" formatına dəyişdirin.",datetime_convert,True
+"Xahiş edirəm, 1 yanvar 2025-i ingilis dilində məşhur formatda (MONTH Day, Year) şəklində yazaq.",datetime_convert,True
+"Bir neçə gün sonra olan tarixləri hesablayın və yekun nəticəni ""DD/MM/YY"" şəklində yazın.",datetime_convert,True
+"Bütün tarixləri ""YYYY/MM/DD"" formatında göstərin.",datetime_convert,True
+Tarix mətn formatından Unix timestamp formatına çevrilməlidir.,datetime_convert,True
+Saat 23:45-i 12 saatlıq sistemdə ifadə edin.,datetime_convert,True
+"Hazırki tarixi ""Bazar günü, 7 Oktyabr 2024"" şəklində göstərin.",datetime_convert,True
+"Bu tarixini ""DD.MM.YYYY"" formatından ""MM/DD/YY"" formatına keçirdin?",datetime_convert,True
+"""Sizdən istəyirəm ki, 15.07.2023 tarixini ingilis dilindəki formatda (July 15, 2023) yazın.""",datetime_convert,True
+"Təsdiqləmək üçün sizdən 15:45 saatin ""HH24:MI"" formatından ""HH12:MI AM/PM"" formatına keçidini tələb edirəm. Nəticədə 03:45 PM almalıyam.",datetime_convert,True
+"Sizə bir tarixi ""DD.MM.YYYY"" formatından ""MM/DD/YYYY"" formatına keçirmək lazımdır.",datetime_convert,True
+Saatı 15:40-dan 3 PM-a çevirin.,datetime_convert,True
+"Siz 2023-cü ilin mart ayının 5-dəki tarixini ""Mart 5, 2023"" formatına çəkib, mənə göstərmisdiniz. İndi isə ""5 Mart, 2023""-e keçirə bilərsinizmi?",datetime_convert,True
+Mənim düyməmi 20.11.2023 tarixindən 20-noyabr-2023 formatına çevrin.,datetime_convert,True
+"Mənim doğuş tarixim 1998-ci ilin avqustun 7-si olub. Lakin sistemdə o, ""DD/MM/YYYY"" formatında daxil edilib və indi onu ""MM/DD/YYYY"" formatına dəyişdirmək lazımdır. Zəhmet olmasa, bunuda etibarlı bir şəkildə aparın.",datetime_convert,True
+Bu vaxtı 12 saatlik formatda ifadə edin.,datetime_convert,True
+Sizin tərəfindən verilmiş bu tarixin Unix timestamp formatında nümayiş etdirilmişdir. Onu normal tarih formatına çevirin.,datetime_convert,True
+"Hazırkı tarixi ""YYYY-MM-DD"" formatına dəyiştirib yenidən göndərin.",datetime_convert,True
+"Bunları ""ISO 8601 standartı""na uyğun formatda göstərin.",datetime_convert,False
+"Hazırki vaxtı (16 iyun 2023) ""Dünyəvi Tarix"" formatında göstərin.",datetime_convert,True
+cü ilin iyul ayının 15-i tarixini 24-sentabr-2023 formatına çevrin.,datetime_convert,True
+Bu tarixin 1980-ci il Formatında göstərilməsi mümkündür?,datetime_convert,True
+Bu vaxtı saniyəyə çevrin.,datetime_convert,True
+"Zehmet olmasa, 28 oktyabr 2023-cü il tarixini ISO standartına uyğun olaraq yazın.",datetime_convert,True
+Bu saatı 15:45-dən PM formatında göstərin.,datetime_convert,True
+Zamanı saniyələrlə ifadə edən sistemdə 10 dəqiqə 18 saniyəni 00:10:18 formatında göstərin.,datetime_convert,True
+Hələ bir neçə gününə qaldı. Bunların heç vaxtlı olub-olmadığını bilmək istəyirəm.,datetime_convert,False
+"Sizin 3 oktyabr 2023-cü ildəki cavabınızda 12:30 PM vaxtı ""24 saatlik"" sistemdə ifadə olunmamışdır. Onu düzgünləşdirib, ""12:30"" formatında gönərmiş olsam, niyyətimiz eyni mi?",datetime_convert,True
+30 sentyabr 2023-ü yekunda neçə gündür?,datetime_convert,True
+Bu vaxtı UTC-ye çevirə bilərsinizmi? Hələ də bu formatda deyil.,datetime_convert,True
+Bu saatin Azərbaycan standartlarına uyğun formatda göstərilibmi?,datetime_convert,True
+"""Zəhmet olmasa, saatin izah etdiyimi bildirin: 17:45 PM.""",datetime_convert,True
+59-dan 11:59 PM-a keçid etkin.,datetime_convert,True
+Müqayisə üçün bu vaxtı 12-saatlıq sistemdə göstərin: 20:45.,datetime_convert,True
+Sizin verilmiş vaxtını (15:20) gündüz/gecə formatına çevrin.,datetime_convert,True
+"Siz bu tarixi ""YYYY-MM-DD"" formatında göstərə bilərsinizmi?",datetime_convert,True
+"Bunları 12 saatlıq sistemə uyğunlaşdırmaq istəyirəm, lazimdirmi?",datetime_convert,True
+"Bu günün tam adını (məsələn, Bazar, Çərşənbə) yazın.",datetime_convert,False
+Bu tarixin Arizə formatına çevrilməsiniz.,datetime_convert,True
+"Zəhmət olmasa, bu tarixin ""dd.mm.yyyy"" formatında göstərilən versiyasını göndərin.",datetime_convert,False

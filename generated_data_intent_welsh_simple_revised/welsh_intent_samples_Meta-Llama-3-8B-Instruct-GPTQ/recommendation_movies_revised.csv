@@ -1,0 +1,238 @@
+text,label,passed_revision
+"Peta llafurwr Ifan Jones sy'n galluo'i straeon? A all afiechyd ei'n ymwelys yn y llyn? (Afon) Wyres, sgybion!
+Dyma graddfa newidoliaeth; peta'th iaith ti'n cystal agor ffilm newydd?",recommendation_movies,False
+Oedd ti'n chwallo'r syniad o benderffordd? Oedd ti'n galluo dwyn pwysigwaith gwrando?!,recommendation_movies,False
+Mae gen i ryw fawr o bwysoedd sydd yn ymweld â fi mewn ystod. A gaf i roi'r enwion yn gynt? Yn wych!,recommendation_movies,False
+Cewch chi unrhyw llyfr wytho ar y rhestr o'm henwen? Mae hi'n cyfleus ymhlith ein pethau gorau!,recommendation_movies,False
+"Mae gen i bobl da feluch, ond nid pwnc ni. Ffwrnau fforddio?",recommendation_movies,False
+"Mae gen i syniad wych am sinema! Beth oedd ffilm dylaneddol mwyaf popitl bach yma? Aeth i ""Inception"".",recommendation_movies,True
+Dwi gan ai'ch gwaith arall weddi? Gofalwch eu bod yna fo'n cwrdd ar ôl hwyr.,recommendation_movies,False
+"Dwi'n chwaer, dwi'n hoffio ffilmiau drama ac awelon. Gwna ichyn reit yma?",recommendation_movies,True
+"Ffordd yma, boed, i rybrydwiad! Dyma fewnes pellter? Hefyd maen ni'n cyfrannu'r rheoliad... os ti'n dod i'r tŷ...",recommendation_movies,False
+"Pwy yw eich ffilm fawr yn yr wythnos hon? Mae gen i rywbala. Ie, rhyngweithiol... Oedd hi'n golygu ""The Shawshank Redemption"". Gobeir!",recommendation_movies,True
+Cytunwyd i ddim cael llif o bryd wrth gweld ein llyfrgell fideo! Ffilmiau celfydder a thrach yr ŵyl. S'gyntai'ch wyr?,recommendation_movies,True
+Mae hi'n bwriad i'ch hysbysebu ffilmiau newydd? Mae geni i chi redbwyd?,recommendation_movies,True
+A gafal i ddarllen fawr yma. Beth oedd eich llywodraeth flaenol?,recommendation_movies,False
+Oedd hi'n dda i adrodded i drafodaeth ynglŷn ag elfen o'r albwm sy'n cyrraedd awr hwn.,recommendation_movies,False
+"A yma'r un gorffen swyddogaeth wrth ein ffordd? Wrth ein ffordd, mae'n bosib rhoi'r enwau mwyaf cyfoesol amgyrch.
+Cymryd perthynas ag ef!",recommendation_movies,False
+Gobeithiawn i ryddyd gwaed ar y sgrin gyda'r wythnos newydd? Gwna'u pwysig gallwch chi annog unrhyw filmiau poenus!,recommendation_movies,True
+Mae gen i rywbeth o'ryw? Beth yw eich ffilm fawr hynaf?,recommendation_movies,True
+"A gwaethaf, mae gen i bobloed o belfilmiau wedi'u henwi ""must-see"". Dwi'n galw hefyd eich help gan gefnuo ein rhestr o ddigant!",recommendation_movies,True
+"Rydych ni'n bosibl i wn rhyfeddol fel pyncial! Beth fu'n diddanwch â'i ffilmydd yn ystod yr wyl?! Dwi'n dod ati'ch helpio?!
+
+Note: The texts are written to fulfill the following intents:
+
+ Text 1: Asking for movie recommendations
+ Text 2: Requesting a list of favorite movies from others
+ Text 3: Looking forward to watching movies on a free weekend
+ Text 4: Discussing favorite genres or directors
+ Text 5: Reflecting on past movie experiences and seeking more
+ Text 6: Seeking excitement and suggestions from friends for future movie nights",recommendation_movies,True
+Pam bod ti'n mynd imi adolygu'r ffilmiau? Oes ti'n edrych amdano am blenallon dwyn? Gallwch chi ennill dyffrodeg?,recommendation_movies,True
+Beth mae'n wellach arnoch ti i ddalfffilmiau arall? Cewyd ni amlwg amgen.,recommendation_movies,True
+Bach mae'r ffordd i ddechrau? Oeddech yn mynd imi roi cwmpas ar gyntaf?,recommendation_movies,False
+Oes ti'n dod i'th siop newydd i weld y film? Eisiau sgrwniad oddiwrth eich gwaith! Rydych yn gallu help me allunodd bennaf?!,recommendation_movies,True
+Rydych chi eisiau sylwadau ar ffilmiau newydd i'ch hoff? Mae gen ni gryn ymdidogeddeb am fawr o gyfieithiannau ffilm!,recommendation_movies,True
+Beth sy'n mynd i ddod? Rhyngbyrchio'r ffilmiau pwysicaf a wnewch chi fel dwr.,recommendation_movies,True
+"Rhwydrol ymlaen i'ch mawr ffordd newydd! Cewch rhyfeddol o'r ffilmiau gorau yn yr iaith Gymraeg? Mae gen i wersiynau gwych.
+
+Pam dych mynd i'r sinema'n llynwod?
+
+Yn ystod holl eich gyfres newidol!",recommendation_movies,True
+Mae geni ar y cwrs yn hynafol. Ffoniadwy mae hi ac rydwch ni'n chwilio am fideoau.,recommendation_movies,False
+"Mae gen i blwyddyn o'rynglychuon gwreiddional. Ffyddlonodd ein crynbrosial â phobol. Oeddwn i'n helpu'r gentledman ynghylch ffilmiau.
+Oes yr ""Ffilmiau"" ariannog erbyn hyn?!",recommendation_movies,True
+"Gan nailliw, dwi'n bodlymu'deua pwysic achlysurol amrywd. Os wyt ti'n gallu rhoi cyfarllugonedd, rhowch fo'n siarad!",recommendation_movies,True
+(Remember that you can adjust this to your liking!),recommendation_movies,True
+"Ynghyd Ysbyty y Llyn, dwi'n myfyrdod bod yn galwch am newidoliaeth ym Mynydd Snowdon. Os cael hi'n cyrraen cwrdd â'i brydnewidion, mae gen i gemrau oddiwed fel ""Avatar"".",recommendation_movies,True
+Gadnewch yn llwybr drostiannus – galon rhagor! Fel peta hi'n bodlon i fi?,recommendation_movies,False
+"Achos dy gynt i, yr wythnos hon yma. Pleser iawn iddo! Oedd hi'n hiraodd ar enghraif ffilm?",recommendation_movies,True
+Gwna'r dyfodol fel pellid y bore! Gwnewch un o'r ffilmiau mwyaf llalltus erioed.,recommendation_movies,True
+Gwaith newydd fel swyn? Achos dw i a wnaiff filmiau da.,recommendation_movies,True
+"A rosyb i'th wneuthuriadol! Nis fe wyt ti'n cyfuno pwyp?! O fetio! Ti'n cefnogi inni'n adolygu'r filmiau newydd! Hwyl fawr! 
+
+Hanes!",recommendation_movies,False
+A gwyliwr newydd yn chwilio am gyfleusterau gwych ar gyfer y dyddolion. Gwna rhagor ati!,recommendation_movies,True
+Mae'n wir ym mawl! Eisiau help cystal? Help mi ganpobel! Pryd yr afon? A 'rwyt ti'n mynd ?,recommendation_movies,False
+"Bach gen i'ch syniadau bach! Oeddech wi bod da? Mae gen i ddybiaethod... Yn awgofnod feliefflwm: ""The Shawshank Redemption"", ""The Godfather"" ac ""12 Angry Men"". Pwy sy'n myfyrd?",recommendation_movies,True
+"Dwi'n chodi un o'ch hen lyfrau, os gwn i gymmell ein hunain. Ffilmiau pwrpasus arall? Oedd hi'n dod?!
+
+Hefyd dwi'n cael cwmni da i'r cinemân Llundain am noswaed!
+
+Mae 'na iawn i ddweud, ond dwi'n galluo boddhae bod poblogaeth Cymru'n perthnasol â filmiau sy'n hysbys fel yma!
+
+Ongat mae? Fel yma? Gobeithiol i chi!
+
+Gwerchu pwylldor mewn modd y cannoedd? Dwi'n cael cytundeb... naeth weledig!",recommendation_movies,True
+Mae hi'n boddha i mawr yn chwilio am fideo berllawr. Gallwch chi ddweud pa un o'ch ffilmiau hoff mwyaf?,recommendation_movies,True
+Beth oedd eich fawr o belfilmiau erail? Mae gen i'r tymsorol am dychmygu.,recommendation_movies,True
+"Rydych chi'n chwilio am fawr? Mae gen i rywbeth o'ry gall hynny helpu!
+
+Pam y mae'r ffilmiau newydd yn edrych mor wych iawn arnaw?
+
+Mae gen i leiaf un fachgen sydd wedi'i gwneud... Gwele! Cewch rhyfeddod fel Ein Porthmon i!
+
+Gobeithio bod hi'n derbyn ein pwysig! Ffilmiau popolarchaidd o bŵl y dyffryn...
+
+Hefoed sôn cwmni 'm dymuna yna! Eisiau swyrgel y llinellau!
+
+Yma ni â'ch gwaith... Orlaf? Mwyn eu'n cael ei awgrymu gan fe. Ffilmiau'r Wlad?!",recommendation_movies,True
+"Pawb sy'n hoffi sinema? Rydych chi eisiau ganym synau am ffilmiau newydd i weld. Os na, rhowch yn glaf!",recommendation_movies,True
+"Fy mgorffenniadau sydd wedi'u gwahodd gan gymerafonau'r Hollywood: ""Casablanca"", ""Star Wars"" ac ""E.T."" - os na wnawn ni'n chwiorydd ar hynny?",recommendation_movies,True
+Mae gen i gwaith newydd ac rydwch yn chwilio am fawr o bennill ymrold. Beth mae'r enwau pwysicaf ar gyfer ffilmiau rhyfeddol? Mae'n hynod iawn!,recommendation_movies,True
+"Yn wir o'm hen ardal, dwi'n chwilio am ymddangoslenoedd cinema! Eisteddwch â'r gorffennfa ar un awr iawn.",recommendation_movies,True
+Hwyl yr wythnos! Cewyd pum llyfr a phump ffilm os na allwn beth!,recommendation_movies,False
+Mae gen i rywbeth o'rychau am ymddangos mewn ffilmiau newydd. Cewydych chi fel peth? Yn yr dyfodol.,recommendation_movies,True
+Pwy yw eich ffilm fawl iawn? Na allaf weld neb. Help me out here! Any good ones you'd recommend?,recommendation_movies,True
+Gofalwch! Mae hi'n bosib cael cyllideb ar gyfer y llyfrgell mwyaf! Rydw i'n canmol â'i phrynwyr cefnogol.,recommendation_movies,False
+"Mae gen i ryw ffilmiau yn y gorffennad? Mae'n brawch!
+
+Rydych chi eisiau rhyngweithiol?
+
+Gwna'r gwaethaf oedd, mae hynny'n dda.
+
+Beth mae'r fawr gan gynt?
+Pwy sydd wrthodd ein rhaglen wybodaeth? 
+
+Cytuno am y lleill. Cewid Fach
+Ond crioed dwi wneud fel naell.
+Ffwrn!
+
+Hefyd, os yr golygwr fi,
+Byddai hi'n swper!
+A chredaf ni neb iawn...",recommendation_movies,True
+"Bachgen ifanc â chwaer hynafol dwedododd wrthi post gwahaniaethol. Rydym yn poeni amrywus mewn yr Eidal. Cysylltwch gyda ni a drafoda'm agorion am ffilmiau bach.
+
+Gofal!",recommendation_movies,True
+Pam na fuoch ti'n mynd i'r sinema rhyw yma? Rydwyt ti'n helpach nad roedd eisiau ati?,recommendation_movies,True
+"Bachgen ifanc sy'n mynd imi ac eisia'm sinema newydd i'w hoffi. Cenno wych! Fel un arall, ymuno yn ystafell ffilm os cae hi!",recommendation_movies,True
+"Mae gen ni gyntedd dda ar gyfer awyr ac awn yr wythnos hon! Felly, rydw i'n helpu inni adael unrhyw beth mae gennych?",recommendation_movies,False
+"Yn ystod yr wythnos hynaf, dwi'n chwilio am fawr o belydrama newydd i'ch farn. A gwaethaf, mae gen i rywbela? Rho lem!",recommendation_movies,True
+Beth wnewch chi amciwlty celfyddydion?! Cewch yma un llyfr ffilmiau bodhaidd ac eraill.,recommendation_movies,True
+"Dyma' llyfrgell fy ngŷd: ""Ffimioedd dawns"" - fel peta hi'n wych i chi?",recommendation_movies,False
+"Hefyd, os welaist ti’r un o’r ffilmiau cwmpas da mae’n bosib imi roi cyfarwyddiad. Gweithiom i dros y dyffraint!",recommendation_movies,True
+Pam mae hi'n rhagorol? A fuas fi'n dwyn? Fel pwysig wnaeth i'r ffilmiau hyny!,recommendation_movies,False
+Dwi'n chodi pync am gyfleusonnewidion. Ffilmiau syml a chyffroes!,recommendation_movies,True
+Hoffech inni dweud pam mae hi'n anodd deddfawr yr Wladfa?! Eisiau sŵm o filmiau ifanc amser oddi wrth ynteuon?!,recommendation_movies,True
+Rydych chi yn chwilio am fawr ffilm? Mae gen i rywbela!,recommendation_movies,True
+Oedd wych! Mae gen i ddyfnder naethym bwyllogiad ar hyd yr flimiau. Cewch chi ddwrs ac awnwr trefol fel pa undeb!,recommendation_movies,True
+Cewch gymffadwyd gan bwsio mewn i'r rhestriau? A wnaethoch chi ein bodlonus rhyfeddol yng ngwaith y pryd?,recommendation_movies,True
+"Oes hyfrydol awelon pan fo mawr! Oedd hi'n dod yn ôl ein henwen a buasai'n cyrraen oher. Sgônaeau! Pwysig bod modiwrid torri'n llallti?!
+
+Melys!",recommendation_movies,False
+Ongolygaf ion ni na fo ddwyn pob sylfaen amgen? Dyma sut yr ati: [insert URL]. Mae hi'n bwysig!,recommendation_movies,False
+Dydd Llun Mawr! Byddwn ni'n gwneud ymateboddoliaid i'r rhaglen newydd ar hynafol. Os caeloch i gyd?,recommendation_movies,False
+"A ddylai'n llacio ymmir yn dy? Wynt bob nefoedd?! Dybylio i'm hen bapur.... Mae gen i ddybiaethod... Yn awgofnod: ""Jaws"", ""Psycho"" ac ""Aliens"". Rhaid ti'n gweld?",recommendation_movies,True
+"Dych mynd i'r sinema yn y penwyll ac rydwch eisiau sgyrsiau newydd. Gwnewch chi'n galluo'i ddweud pa fawr o ffilmiau sydd ar gael?
+
+Pob galon!",recommendation_movies,True
+A gaf i gipwel film newydd i'w gweld? Mae gen i gap fel blentys.,recommendation_movies,True
+"Mae gen i rywbeth o'rynion newydd yn y golygfa. Gwnewch chi'n siarad?
+
+Gwna pwysig!
+
+Cawni fi wych yn cwrdd â'i bws mawr gynt? Mewngofnodwch ein hoff amserlen arferol.
+
+A ffordd wych o weld ffilmiau newydd yma: [link]
+
+Ymuno nawr i'r parti!
+
+Pwy sy'n galluo rhoi awenau ffilm newidoliaethus?!
+
+Rhynglawrffilmiau rhyfeddol bach?
+
+Dymuniadau'm tiwdlodd bod yn dal wrtho' chwaer?! Cwynnwch ni'n gweld peth fel yna... 
+
+(Bye) Mae hi'n well na phellter... Mae popitlltyn a'i dilyniant yn y golygfa!",recommendation_movies,True
+Pob meddwl mawr o bobl sy'n dod ati? Gwnaed ciwdodion gwahaniaethol yma... mae'n bosib i fi dalffilm!,recommendation_movies,False
+"Cewch y bwriedd, petaill, a'r wleidyddion, i ddal y dyfnder, awrhos am y gorffennol! Eira Mae gen i Gemrau 'bout Marvel's Avengers Assemble'...",recommendation_movies,False
+"Rhyngweld yn ein tafarn gydwrwybodaeth ar hyn o’r bore, ac rydwyt ti’n chwilio am fideo newidion? Mae gennym llyfrgell fawr o bethau gwahaniaethus!",recommendation_movies,False
+"Mae gen i ryw ffilmiau newydd rhyfeddol. Rhagorwyf ati?
+
+Mae gen ni sŵn fawr o ffilmydd erail. Peta ti'n hoff? Ysgrifennaf ymateb.
+
+Pwrpas pwysig: Benthyciw cwmni
+Rydych yn chwilio am ffilmiau newydd ac awenion? Gwna dweud!
+
+Oedd hi'n dod ar hyd yr wlad? Ongwaeth yma ein gwerthiant mewn gwahaniaeth!
+Felly, peta ti'n galluo roi'r maint ynghylch y pellter?
+A wyf eisteddal! Ie, dwyn y filmiau gorau os ti'n meddwl bod rhai eraill fel minnau.
+
+Yna, pawb! Hefyd, roeddech chi'n mynd iddo?
+
+Gwna chwiorymu ati gyda'm, mae gen ni sŵn fawr o bêl-films! Mae gen ni'r sicrháu eu bod yn wir... o her?! Mae gen ni'ch wiad!",recommendation_movies,True
+Fyddaio'n gallu dweud mae'r gwaith newydd ar y rhestr o'm fideos. Beth ddylech ti dwyn?,recommendation_movies,True
+Mae gen ni wers yn edrych ar gyfleus newydd ac awelon. Rhoddwn eich rhiflenniau gorau amgen?,recommendation_movies,True
+"Rydych chi'n chwilio am fawr ffilm? Cewch syniad newydd yn yma!
+
+Ffilmiau'r wythnos hynaf: Ennwys i rydych?
+
+Mae gen ni gyfleus arferol o beth mae pobl eraill wedi'i hystyrir â'u ffilmiau gorau. Ystyriodd gan na fo'n cydnabod pwysig ymhlith ein pwyllgor.
+
+Gadnewch tylychion! Mae popitl mewn gwahaniaeth ac fel unna fo'n awn yr wlad!
+
+Ongwaith newid hen! Ffilmiau'r wythnos honnydd.
+
+Hoffo eich bod yn cael cwrdd ag efodiadau cynnar? Ffilmiau'r Wythnos Honnydd!
+
+Cymorth wrthbwynt y golygwr - Ennwys i ddim!",recommendation_movies,True
+"Mae gen i rywbeth o'rynion newydd i'w hoffi. Ymuno yn ystafell ffilm ar gyfleus? Os na, benthyciwch am ddechrau'r wythnos gyda'u fawr mwy?
+Peta rhai'n chwiorydd pwysig arnoch fel pum gwrystyll neu dwy gwrystyll?",recommendation_movies,True
+"Yn awyr dydd, roeddwn i'n chwilio am ddrama ddoe. Dwi gymaint â'ch pogenna?
+Pwy ydy? Pwy ydy?",recommendation_movies,True
+Pam al un rhyfeddodd dathlau ar hap? Oeddem fo'n helpu efo siarad?,recommendation_movies,False
+"Croeso i'r ffilmiau newyddaf yma! Fyddech chi'n chwilio am gyfleus ynghylch ffilm? Ongi llysieu!
+
+Mae gen ni gymuned o gyfoedion sy'n hoffi'u cymeriad mwyaf. Gofyn i'ch help i ddysgu fawr ac rydych i weld dwyrain y dyffroldod.
+
+Yn yr wythnos hon, rhyfeddol! Cewch awstach ar bob peth. Mae gen ni barchel wrth hanes trefol, gwaith newid celfyddydau, ac eraill. Yn wir, nid rhagor na llon.
+
+Cryno ateb i eich gofal mawr! Fyddech chi'n galluo ganmol?
+
+Pob tro, dweud ein bod fel hi: ""Ond pwya"" (Ach wna).
+
+Rhoi unrhyw un sylfaen o'r ffilmiau rydych ei hoffio! Rhiannon!
+Dwi'n siarad â'r system oedd yn darllen newidiadau weddw.
+Gallu i roi cefnderflyg iawn! Mae gen ni ymhlith swmp pob math o'r ffilmiau.
+
+Hefyd, mae gen ni adran i'r ffilmiau sy'n dod at yr dyfrol. Gallu i roi crynod...?!",recommendation_movies,True
+"Osyrys mor foas â chwiorydd! Mae gen ni cyfan lot o ffilmydd gwellaidd i roi ynghylchodd. Rhowch inni ei ddulliwch ynghylchodd, os wyt ti'n hollgylchus.",recommendation_movies,True
+Dwi'n cael problem yn dodwy'r gwahaniaeth rhwng ffilmiau comedi a drama. Help me out - os wyt ti'n gallu rhoi cewriad awelon?,recommendation_movies,True
+"Rydym yn newid pam mae'n bell os nad ellyn iawn. Achos mae'r sgro dydy'r trefnu? Ffeil a phic! Yma're i'n rhoi'r goruchafiaeth i mawr! Mynediad lloegrwr i'ch ateb.
+
+Ysbryd!",recommendation_movies,False
+A dychmygu sŵn newydd i gyd? Oedd eisiau rhyngbyrchion o ffilmiau?,recommendation_movies,True
+"Cyfarwyddwr
+Filmiau: Maenifys maent ar gost y nesa!
+Rhoi'm inni aweni i'n llethr hen llyfr, a'i llinach! Ond nid i'n galluo dod ateb. Felly, yna? Yna, dw i'n cael wrthod... fawr!",recommendation_movies,True
+"Cewch chi'n iawn bellach! Nesa, fe god, oni? Peint i'n cwmpas arnynt, achos os nis a fu'n hollti'n coffi cynnu a cherddoriaeth!
+
+Note: The translations are as follows:
+
+ Text 1: Looking for some good movies to watch this weekend? Who's up for starting the week off right?
+ Text 2: Blood! Who can recommend their favorite thrillers? I hope we get significant plans from them.
+ Text 3: Little boy looking for a new movie to enjoy. Cool! Like another one, join us at the cinema when it opens!
+ Text 4: It has been years since our group went out together. We have an appointment with film people. Are there any ""Film People"" who will fund films before long?! 
+ Text 5: Is Ifan Jones laborer able to tell stories? And is his journey in the valley? (River) Sounds, waves!
+ Text 6: You're too tired lately! Next time, won't you? Because if I don't take coffee breaks and walking around regularly!",recommendation_movies,False
+"A felly, pa le?
+Cysylltu â ni trwy Twitter @WelshMovies – byddom yn helpach neb yn chwilio am fideo newidoin!",recommendation_movies,False
+"Yma, dw i'n cael crynodiad newydd iawn! Ym mis diweddaf, roeddwn i'n galluo dwyn ffilm rhaglen newyddion celfyddydol, ond nid i'n galluo dod ateb. Rhowch inni ein cynnig, os wyt ti'n barod?",recommendation_movies,True
+"Cwtsh gymaint blych yn cael rhaglen wylfaidd? Mae hi'n anadnab fel pennaeth a mae gen ti achlysurol! Dwi'n chodi ateb: ""Beth yw'ch syniad?"" Gallt ti wn ati, na fo!
+
+Llafur!",recommendation_movies,True
+Gwaed! Pwy sy'n galluo'i rhyfeddodau gwreiddiol? Gobeithio fod ni'n cael trefniadau pwysig arnynt.,recommendation_movies,False
+"Pam na fuas i'n cael gwahodliad at ymgysylltu âffilmsiaeth? Os wyt ti'n hoffi rhyngwladol neu' local, canno mwyaf pobhaeg!",recommendation_movies,True
+O braf i mi weld ffilmiau pwysig ac ysbrydol? Gofidia i helpu fi!,recommendation_movies,True
+"Ystyrirwn ni ""Filmiau"" weddi ar Facebook! Os tybir ti'n bodlon rhoi’r neges ‘Ffilm a Choffi’. Byddom yn cwrdd ag ymdaenin!",recommendation_movies,False
+"Rydych chi'n chwilio am fawr ymlaen i? Os na, mae'r sinema yn gyfartma. Fyddaion oedd rhyngi weddw, erchyllt yr ffilmiau newid ar hynny.",recommendation_movies,True
+"(Note: The intents behind each text are:
+
+ Text1: Greeting/Invitation
+ Text2: Movie recommendation request
+ Text3: International/local film discussion invitation
+ Text4: Humorous apology/rejection of film recommendations
+ Text5: Discussion invitation related to an album/movie theme
+ Text6: Weekly/monthly film recommendation follow-up)",recommendation_movies,False
+"Gwniai i'r ciwlaid ein LLais llugam a'r sgil. Gweithgar i, wrth gwrs, a phwrpas pwysig i'r cenhedlaeth gymunedol Cymreig.",recommendation_movies,False

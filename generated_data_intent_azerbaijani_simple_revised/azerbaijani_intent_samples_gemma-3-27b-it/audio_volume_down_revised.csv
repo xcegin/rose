@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Hörmetli müştəri, zəhmət olmasa ifanın (ya da hansısa mənbənin) səsini xeyli aşağı sala bilərsinizmi? Danışıb anlaşmaqda problemli oluram.",audio_volume_down,True
+"Hörmətli müştəri, əgər narahat etmiriksə, zəhmət olmasa televiziyanın səsini azaltmaq mümkünmü? Başqa adamların istirahət etdiyinə də hörmət bəsləmək vacib olduğunu düşünürəm.",audio_volume_down,True
+"Bağışlayın, amma səs həddindən artıqdır. Qonumlar şikayət edirlər deyə ehtiyat olunmaq yaxşı olar. Biraz daha yumsaq ola bilərsinizmi?",audio_volume_down,True
+"Bağışlayın, ama mən sizi incitməyəcəyim deyə soruşuram – zəhmət olsa, musiqini biraz sakitləşdirmisiniz? Başım ağrayır.",audio_volume_down,True
+"Əgər sizə asan gələrsə, zəhmət olmasa televiziyanın səsini endirin. Bu saatda sakitlik lazımdır. Çox minnətdaram.",audio_volume_down,True
+"Xahiş edirəm, səsi endirin. Uşaqlara yuxu vaxtıdır və bu səs onları oyaq saxlayır. Həmin məsələdə kömək etməyinizi çox istərdim.",audio_volume_down,True
+"Əgər mümkün forsa, xahiş edirəm səsini azalt. Bu saatda danışıb-danışmaq çətindir, sizin səsiniz eşidilməsi demək deyil, anlayılması asan olsun. Təşəkkür edirəm.",audio_volume_down,True
+"Xahiş edirəm, musiqini biraz sakitləşdirin. Uşaqlara yuxu vaxtıdır və onların oyanmaması üçün səsin azalması lazımdır. Çox təşəkkürlər!",audio_volume_down,True
+"Xahiş edirəm, səsi azaltmağa kömək edərsinizmi? Uşaqlara narahatlıq gəlir. Çox minnətdar olaram.",audio_volume_down,True
+"Salam! Ümidvaram hər şey yolundadır. Sadəcə bildirmək istəyirəm ki, səsiniz divarlardan keçir və özümün danışıb-danışmadığımı anlamırəm. Biraz daha yumsaq ola bilərdizmi? Çox sağ olun.",audio_volume_down,True
+"""Hörmətli qonşu, zəhmət olsa, musiqinizi biraz endirin. Gec saatdır və narahat oluram.""",audio_volume_down,True
+"Əziz dostum, mən bilirəm ki, həvəslisən, ancaq danışıq zamanı səsinizi aşağı salmaq istəyirdim. Bu şəkildə hər ikimiz eşidə bilarik, eyni zamanda başqa insanları da narahat etməmiş olardı.",audio_volume_down,True
+"Hörmətli [Ad], mən sizi incitməyim, lakin səs yüksək olduğundan baş ağrıları başlayır. Sizdən mümkün olsa, bu problemi aradan aparmağı rica etməklə yanaşı, anlayış göstərəcəyinizi ümid edirəm.",audio_volume_down,True
+"Hörmətli qonşu/dost, musiqiniz gözəl olsa da, indi bir qədər yüksəkdir. Zəhmət olmasa, mümkün olarsa, səsini endirsərdiz?",audio_volume_down,True
+Səs sistemini biraz aşağı salmağı xahiş edirəm. Başım ağrayır ve bu halda daha da pis olur.,audio_volume_down,True
+"Səsinizi endirin, xahiş edirəm. İclasdayam ve danışırdığım adamlar eşitmir. Bu, biznes görüşüm üçün vacibdi. Təşekkürler!",audio_volume_down,True
+"Xaiş olunur, televizorun (və ya radiosunun) səsini aşağı salın. Qulağıma pis təsir edir və baş ağrısı verir.",audio_volume_down,True
+Salam! Səs sisteminin səsini azaltmaq olar mı? Uşaqlara mane olur və dincələ bilmirlər.,audio_volume_down,True
+"Hörmətli qonşu/tanış, əgər sizə mane olmuramsa, zəhmət olsa, musiqini (vəya hansısa səs mənbəsi) biraz aşağı salardınız? Gec saatdır və mən istirahət etməyə çalışıram.",audio_volume_down,True
+"Xahiş edirəm, musiqini biraz sakitləşdirin. Uşağım yatır və oyanacaq.",audio_volume_down,True
+"Salam! Sizin radiolarınızdan gələn səs həddindən artıqdır. Xüsusilə gec saatlarda bu hallar baş verir. Lütfən, daha diqqetli olun. Sağolun!",audio_volume_down,False
+"Əzizim, mən televiziya izləyəndə səs səviyyəsi ətrafdakıları rahatsız etmir deyilsinmi? Biraz azaltmaq mümkünmü?",audio_volume_down,True
+"“Sizi narahat etmək istmirəm, ancaq səs çox yüksəkdir. Zəhmət olsa, azaltarsınız?”",audio_volume_down,True
+"Hörmətli [Ad], məni bağışla, lakin musiqi ifası çox yüksək səslidir. Başım ağrayır ve dincliyim pozulur. Səsi xahişlə azaltdığınız üçün təşəkkür edərdim.",audio_volume_down,True
+"Xahiş edirəm, səsi azaltmağın mümkünlüyü varmı? Uşaqlara yuxu vaxtıdır və bu qədər səs onların oyanmasına səbəb olur. Çox minnətdar olacağam.",audio_volume_down,True
+"Əzizim, səs niyə bu qədər böyükdür? Xahiş edirəm, televizoru (və ya radioyu) biraz səssizləşdirin. Bu halda danışmaq belə mümkünsüzdür.",audio_volume_down,True
+"Səs sistemini biraz alçaldmaq mümkünüdü? Danışıb eşitməkdə problem yaşayıram. Tədbirdən zövq almaq istəyirəm, ancaq səs mane olur.",audio_volume_down,True
+"""Mənə bağışla, ama bu səs məni baş ağrıdacaq dərəcədə güclüdür. Xahiş edirəm ki, onu yumşaldasan.""",audio_volume_down,True
+"Afsuma, ama bu səs məni ciddi şəkildə rahatsız edir. Bir işlərim var və konsentrasiya itirməm lazımıdır. Lütfən, bunu nəzərə alın ve səs seviyesini en yaxşı halda azaltmaya calısın.",audio_volume_down,True
+"Əzizim, bilmirəm görsün başa düşübsən yoxsa yox, ama səs həddindən artıqdır. Biraz sakitləşdirərsən, xahiş edirəm?",audio_volume_down,True
+Səsin gücü məni rahatsız edir. Biraz sakitləşdirib bilərdiz? Başım ağrıyır.,audio_volume_down,True
+"Əziz dostum/dostum, xahişim budur – səsin səviyyəsini kontrol edin. Başım ağrayır və bu halda daha pis olur. Ancaq sizə mane olmağa istemezdim əyləncənizə.",audio_volume_down,True
+"Əgər mümkün olarsa, televizorun səsini endirin. Qonum xəstəlidir və istirahət etməyə çalışır. Bağışlayın rahatsızlığa görə.",audio_volume_down,True
+"Hörmetli qonşu, məni bağışla. Səsi aşağı salmaq olar mı? Axşam vaxtıdır, istirahət etmək istəyirik. Əgər problem varsa danışaq, həll edək.",audio_volume_down,True
+"Bu gecənin bu vaxtında səsiniz bizi yuxudan oyandırır. Biraz diqqətli olasınız deye xahiş edirik. Səsləri azaltın, zəhmət olmasa.",audio_volume_down,True
+"Hörmətli qonşu, bağışlayın narahat verdiyim üçün. Musiqinizi sevirəm, ancaq indi biraz sakitləşdirməzsinizmi? Çox minnətdar olacağam.",audio_volume_down,True
+"“Bağışlayın, bir az sakit olardınız? Uşaqlara yuxusu gəlmir.”",audio_volume_down,True
+"Salam! Səsi kütləyə oxumağa imkan vermirsiz. Xahiş edirəm, yavaşladın. Tədris prosesində maneçilik yaratırsınız.",audio_volume_down,True
+"Hörmətli [Ad], sizdən küsülü deyiləm, sadəcə səs çoxdur ve mühazirə dinləməkdə problem yaşayıram. Lütfən, anlayışla qarşılayın ve səs seviyyəsini düşürün.",audio_volume_down,True
+"Əziz qardaşim/bacım, mənə görə bu televiziyanin sesi cox yuksekdi. Biraz aşağı salarsan sevinərdim. Cox sagol.",audio_volume_down,True
+"Bağışlayın, amma səs səviyyəsi məni narahat edir. Gərək qonumlarla problem yaşamasaydıq, xahiş edirəm ki, onu azaltmaq olar mı?",audio_volume_down,True
+"Əziz dostlarım, əyləndiyinizə sevinirəm, ancaq səs çox pis eşidilir. Biraz asta gedərdiniz? Hər kəs rahat olsun deyə belə edək.",audio_volume_down,True
+"Xahiş edirəm, musiqini biraz sakitləşdirin. Uşaqlara yuxusu gəlmir belə səslə. Çox təşəkkürlər anlayışınıza görə.",audio_volume_down,True
+"Hörmətli qonşu, xahiş edirəm televiziyanızın səsini azaltarsınız. Gec saatdır və səs bizi rahatsız etmir. Təşəkkürlər anlayışınıza görə.",audio_volume_down,True
+"Əziz dostum, bilirsiniz ki, söhbətimizi sevirəm, amma indi əsas görüşdə iştirak edirik. Səsi bir anlıq saxdaya bilərdizmi, yaxşı olar?",audio_volume_down,False
+"Əziz qonşu, salam! Sizin musiqiniz gözəl olsa da, axşam saatlarında səsi biraz aşağı salmağı xahiş edərdim. Uşaqlara yuxu getməkdədir. Təşəkkürlər anlayışınız üçün!",audio_volume_down,True
+"Salam! Səs həddindən artıq güclü çıxır. Bu gecə sakitliyə ehtiyacım var, buna görə də sizdən xahişim odur ki, musiqini/söhbəti daha yumşaq edin. Təşəkkürlər!",audio_volume_down,True
+"Sizi incitmək istimirəm, ancaq bu qədər yüksək səs məni baş ağrıdır. Xaiş edirəm, zəhmət olsa da, səs nisbətini azaltarsınız.",audio_volume_down,True
+"Mən sizi eşidə bilmirəm, amma sizinlə danışmaq istəyirəm. Səsi azaltanda daha yaxşı başa düşərdim. Xaiş edirəm.",audio_volume_down,True
+"Xahiş edirəm, səsi azaltın. Uşaqlara sakitlik lazımdır, yatmaga çalışırlar. Çox təşəkkürlər anlayışınız üçün.",audio_volume_down,True
+Səsinizin gücü xeyli artdı. Biraz endirsəniz sevinərdim. Hər şeydən əvvəl sağlamlığınız üçün yaxşıdır.,audio_volume_down,True
+"“Hörmətli xanım/cənab, iclas keçirdiyimiz üçün zəhmət verirsiz. Səsi salmaq olar mı?""",audio_volume_down,True
+"Salam! Ümid edirəm hər şey yaxşıdır. Səsin bir az zəiflədilməsi barədə sizdən bir xahişim var idi – görüşdə iştirakçılar eşidirlər, lakin eyni zamanda başları ağrımasın.",audio_volume_down,True
+"Səs sistemi güclü işləyirsə, zəhmət olsa da, onu kiçik hissədə endirin. Bu mənə kömək edəcəkdir konsentrasiya etməyimdə. Təşəkkür edirəm.",audio_volume_down,True
+"Salam! Ümidvaram hallaşırıq. Müsahibə aparıram ve arxa fondaki səs onu çətinləşdirir. Siz kömək edə bilərsinizsə, çox minnətdar olarıqm.",audio_volume_down,True
+"Salam! Səsi azaltsanız yaxşı olar. İclas keçirdiyimiz üçün diqqətimiz dağılmır. Əminəm ki, anlayacaqsız.",audio_volume_down,True
+"Salam! Səsi bir anlığa kəsmisən yaxşı olar, zəngim var cavab verməliyəm. Sonra yenidən davam edərik.",audio_volume_down,False
+"Xahiş edirəm, musiqinin səsi çox yüksəkdir. Qonumları narahat eləməyin üçün biraz azaltmağı düşünərdinizmi?",audio_volume_down,True
+"Afsumun olsun, lakin səsiniz mənimlə danişanları batırırdı. Xahis edirəm daha yumsaq danışardız mı? Bu, hər kəsi rahatladacaq.",audio_volume_down,True
+"""Səs çox yüksəkdir, xahiş edirəm azaltmağı düşünərdiniz mi? Başım ağrayır.""",audio_volume_down,True
+"“Əzizim, mən səni sevirəm, amma indi dərsdəyem. Səsi aşağı sala bilərsiniz?”",audio_volume_down,True
+"Xahiş edirəm, səsi endirin. Uşaqlara yuxu vaxtıdır və bu qədər yüksək səs onları oya bilər.",audio_volume_down,True
+Səs sistemini zəhmət olsa da aşağı salardınız? Başım ağrayır ve bu güclü səs onu daha da şiddətləndirir. Əvvəcdən təşəkkürlər.,audio_volume_down,True
+"Əzizim, xahiş edirəm televizoru (radioyu, oyun konsolunu…) daha yumşaq açarsan? Səs gözlərimi yorur.",audio_volume_down,True
+"Xahiş edirəm, səsi azaltın. Uşaqlara sakitlik lazımdır, yatmağa hazırlaşırlar. Çox narahat olururlar.",audio_volume_down,True
+"Hörmətli qonşu, gec saat olduğu üçün xahişim budur ki, səsi aşağı salaqsınız. İstirahət etməliyəm sabah işə getmək üçün. Əminəm ki, siz də belə böyük hörmət göstərəcəksiniz.",audio_volume_down,True
+"Hörmətli qonşu, çox narahat deyilim, ancaq sizin televizorunuzun səsi bizi rahatsız edir. Ola bilsiniz azaltmağa kömək etsiniz? Əminəm əgər sizdə iş var idisə eyni problem yaşayardız.",audio_volume_down,True
+"Salam! Bağışlayın rahatsız etdiyim üçün, ancaq söhbətinizdəki səs bir qədər yüksəkdir. Biraz aşağı sala bilsəydiz sevinərdik. Təşəkkürlər.",audio_volume_down,True
+"Hörmətli müştəri, əgər mümkün olarsa, səs sistemin həcmini kiçiklədərsiz? Bura sakit mühit tələb olunur. Təşəkkürlər.",audio_volume_down,True
+"Əziz qardaşım/bacım, məni bağışla, amma televizorun sədası otaqda eşidilmir. Biraz aşağı salarsan sevinərdim.",audio_volume_down,True
+"Xahiş edirəm, musiqinin səsi çox yüksəkdir. Qonumları narahat etmirikdəyiniz üçün biraz azaltmağı düşünərdizmi?",audio_volume_down,True
+"Əziz dostum, bilirsən, söhbətümüzü eşidə bilirəm, lakin səs tonunu aşağı sala bilərsənmi? Başım ağrayır ve konsentrasiya çətinləşir. Bağışla məni.",audio_volume_down,True
+"Əzizim, məni düzgün başa düşdürməsin, amma musiqinin səsi həddindən artıqdır. Başım ağrayır. Biraz sakitləşdirə bilərsən?",audio_volume_down,True
+"Xahiş edirəm, səsi endirin. Uşaqlara yuxulamaq istəyirəm və bu qədər səs onları oyağa salır. Çox təşəkkür edirəm anlayışınız üçün.",audio_volume_down,True
+"Səs sistemini idarə edən şəxs varsa, zəhmət olmasa onu biraz sakitləşdirin. Danışıb eşidə bilmirik. Xoş əyləncə arzulayıram, ancaq səs balansını tənzimləmək vacibdir.",audio_volume_down,True
+"Səninlə danışıram, ama səsin gələndə eşitmirəm. Xahiş edirəm daha yavaş danışsana ya da səsini azalt.",audio_volume_down,True
+"Əgər zəhmət deyilsə, televizorun səsi bir qədər endirilə bilermi? Baş ağrısı var mənim.",audio_volume_down,True
+"Hörmətli qonşu, məni yanlış anlamayın, lakin musiqinizin səviyyəsi bizi narahat edir. Xahiş edirəm, onu daha sakit etsəniz, biz də rahat ola bilərik. Təşəkkürlər.",audio_volume_down,True
+"Xahiş edirəm, səsi azaltmağın mümkünlüyü var mı? Uşaqlara narahatlıq gəlir. Çox təşəkkür edərdim.",audio_volume_down,True
+"Salamatçılıq! Bilirsiniz ki, mən eşitmə problemi yaşayıram. Belə yüksək səsdən başım ağrıyır. Sizdən rica edirəm, səsi bir anlıq sakitləşdirsəniz, minnətdar olacağam.",audio_volume_down,True
+"Bağışlayın, amma səs səviyyəsi məni narahat edir. Xahiş edirəm ki, onu azaltasınız. Təşəkkürlər.",audio_volume_down,True
+"Sizinlə razılaşmıram ki, səs belə güclü olsun. Bu otağın akustikasını pis təsir edir ve baş ağrısına gətirib çıxarır. Biraz yumşaqladığınız yaxşıdır.",audio_volume_down,True
+"Salam! Ümidvaram hallaşarsız. Musiqinizi sevirəm, lakin indi çox yüksək səslidə çalınırsan. Biraz aşağı sala bilsəniz, yaxşı olarardı. Sağ olun.",audio_volume_down,True
+"Hörmətli qonşu, məni bağışla, ancaq musiqiniz həddindən artıq yüksəkdir. Biraz sakitləşdirib bilərdizmi? Çox minnətdar olaram.",audio_volume_down,True
+"Salam! Bilirsiz ki, mən evdə dərs oxuyuram. Səs-küy olduğunda diqqət toplamaqda çətinlik çəkirəm. Zəhmət olsa da, səsi bir qədər aşağı salardınız?",audio_volume_down,True
+"“Xahiş edirəm, musiqinin səviyyəsini endirin. Uşaqlara yuxu vaxtıdır.”",audio_volume_down,True
+"Baxın, mən xahişlə deyirəm, səsi biraz azaltın. Başım ağrayır və konsentrasiya çətinləşir. Əminəm ki, anlayarsınız.",audio_volume_down,True
+"Salam! Sizinlə danışımaq istəyirdim, amma səs çox güclüdür ki, heç nə eşidə bilmirəm. Birazcık səs salmağınızı rica edirəm.",audio_volume_down,True
+"“Əziz qonşu, çox sağ olun, amma səs həddindən artıqdır. Biraz sakit olsanız sevinərdim.”",audio_volume_down,True
+"Hörmətli qonşu, musiqiniz gözəl olsa da, səviyyəsi məni əziyyət verir. Zəhmət olmasa, səsini salardızmı? Dərin üzrxahışlarımı bildirirəmki sizi narahat etmişdim.",audio_volume_down,True
+"Xahiş olunur, səsini endirin. Uşaqlara yuxu vaxtıdır və onların istirahət almasına kömək etmək üçün sakitlik lazımdır. Əvvəzdən təşəkkür edirik!",audio_volume_down,True
+"""Salam! Ümid edirəm pis başa düşməzsən, ancaq televizorun sesi mənim üçün həddindən artıqdır. Biraz piltə edə bilsən yaxşı olarardı.""",audio_volume_down,True
+"Müsafirxana işçisi/satıcı, bağışlayın, bu mahnı çox yüksək ifa edilir. Bu otaqda oturmaq üçün çox narahatedicidir. Ola bilsin ki, onu bir qədər endirsiniz?",audio_volume_down,True
+"Xahiş edirəm, səsi endirin. Uşaqlara yuxuları gəlir və narahat olurlar. Təşəkkürlər.",audio_volume_down,True
+"Əgər mümkün olsa, musiqinin səsini endirməyinizi isteyərdim. Baş ağrım var və bu halda daha da pisləşir. Hər hansı başa düşdüyünüz üçün təşəkkür edirəm.",audio_volume_down,True
+"Möhtəşəm partiya keçirdiyinizi bilirəm, ancaq artıq gecdir. Səsiniz bizi oyanıdırır. Xahiş edirəm, səsləndirməyi dayandırın ya da azaldın. Bağışlayın.",audio_volume_down,True
+"Salam! Sizin musiqi seçiminizi bəyəndim, lakin həddindən artıq səslidir. Xahiş edirəm, biraz pıçıldayın ki, hərənin öz rahatlığına hörmət göstərilsin.",audio_volume_down,True
+"Hörmətli qonşu, gec saat olduğu üçün xahişim odur ki, səs-sərbəsti aşağı salarsınız. İstirahət etməyimə mane olur. Təşəkkürlər.",audio_volume_down,True
+"Xahiş edirəm, səsini endirərsiniz? Uşaqlara yuxu getməyə çalışır, rahatsız etmirikdə. Təşəkkürlər.",audio_volume_down,True
+"Salam! Sizinlə heç problem yaratmaq istemirem, ama televizorunuzun sesi bütün binaya yayılır. Əgər mümkünsə, zəhmət olsa, səsini azaltsaydız. Sağ olun!",audio_volume_down,True

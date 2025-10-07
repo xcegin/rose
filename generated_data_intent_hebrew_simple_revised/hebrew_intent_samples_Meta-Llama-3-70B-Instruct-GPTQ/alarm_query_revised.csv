@@ -1,0 +1,101 @@
+text,label,passed_revision
+האם יש התרעה ל-8:00 בערב?,alarm_query,True
+"יש לי שעון אזעקה למוצ""ש הקרוב?",alarm_query,True
+מהו הזמן שבו נקבעה ההתראה למחר?,alarm_query,True
+האם נקבעה אזעקה ליום ראשון הקרוב?,alarm_query,True
+האם יש התרעה ליום א' הקרוב?,alarm_query,True
+האם נקבעה התראה ל-15:00 מחר?,alarm_query,True
+האם קבעת התרעה ל-14:00 בערב?,alarm_query,True
+האם יש לי התראה לשעה 8:00 בבוקר?,alarm_query,True
+האם סומן לי דבר מיוחד למחר?,alarm_query,True
+האם תזכירו אותי בבוקר?,alarm_query,True
+האם תזכורת מוגדרת ליום ראשון?,alarm_query,True
+האם יש התרעה מוגדרת לסוף השבוע?,alarm_query,True
+האם נקבעה התרעה לחצות היום?,alarm_query,True
+האם ישנה התרעה ליום ראשון שעבר?,alarm_query,True
+האם סדרת התראות שלי למחר?,alarm_query,True
+האם כבר קבעתי התרעה ליום הולדתי?,alarm_query,True
+האם תוכננה התרעה לחצות הלילה?,alarm_query,True
+האם יש התרעה ל-10 בבוקר?,alarm_query,True
+האם קבעת התראה לשעה 10 בבוקר?,alarm_query,True
+האם תוכננו התר�ה ל-14:00 מחר?,alarm_query,True
+האם תזכירו אותי בבוקר של מחר?,alarm_query,True
+האם נקבעה אזעקה ל-14:00 היום?,alarm_query,True
+האם נקבעה תזכורת לערב?,alarm_query,True
+האם יש שעון אזעקה ללילה ב-22:00?,alarm_query,True
+מהו הזמן בו תבוא ההתראה הבאה?,alarm_query,True
+האם תזכורת מוגדרת למחר בבוקר?,alarm_query,True
+מתי התראה הבאה שלי?,alarm_query,True
+מתי מונה השעון להדליק את האזעקה הבאה?,alarm_query,True
+האם תוכנן אזעקה לחצות הלילה?,alarm_query,True
+האם יש התרעה לבוקר בשעה 8:00?,alarm_query,True
+האם תזכירו אותי ליום שישי בבוקר?,alarm_query,True
+האם נקבעה התרעה ל-14:00 היום?,alarm_query,True
+האם יש לי התראה למחר?,alarm_query,True
+האם תוכננו אזעקה ליום ראשון הקרוב?,alarm_query,True
+האם תזכורת מוגדרת ל-14:00?,alarm_query,True
+מתי מונה השעון לחג המולד?,alarm_query,True
+האם יש לי התראה לשעה מסוימת היום?,alarm_query,True
+האם תוכננה התר�ה ליום ראשון הקרוב?,alarm_query,True
+האם נקבעה התראה לשבוע הבא?,alarm_query,True
+האם יש אזעקה ל-14:00 היום?,alarm_query,True
+האם יש התראה ל-14:00 היום?,alarm_query,True
+האם ישנה התראה ליום הולדתי?,alarm_query,True
+מתי מוגדרת ההתרעה הבאה?,alarm_query,True
+האם תוכננו אז�רה לחצות היום?,alarm_query,True
+האם תזכורת ליום הולדתו של אבא מופעלת?,alarm_query,True
+האם נקבעה התראה לשעה 8:00 בבוקר?,alarm_query,True
+האם יש התרעה ל-15:00 היום?,alarm_query,True
+האם אתה מזכיר לי על התרעה לשעה 8 בבוקר?,alarm_query,True
+מתי התרעה הבאה שנקבעה ליום א' בשבוע?,alarm_query,True
+האם ישנו אזעקה ליום הולדתי?,alarm_query,True
+האם יש התרעה ליום ראשון הקרוב?,alarm_query,True
+מתי ההתר�ה מוגדרת לחצות היום?,alarm_query,True
+התראה שנקבעה ליום ראשון - האם היא עדיין פעילה?,alarm_query,True
+האם נקבעה התראה ל-14:00?,alarm_query,True
+מתי אני מתעורר בבוקר? האם תזכורת עבור היום?,alarm_query,True
+מה השעה שבה נקבעת ההתרעה למחר?,alarm_query,True
+האם יש התראה שנקבעה לשעה 8:00 בבוקר?,alarm_query,True
+האם יש התראה להיום בשעה 15:00?,alarm_query,True
+האם תזכורת ליום שישי בבוקר פעילה?,alarm_query,True
+האם יש אזעקה לבוקר בשעה 7:30?,alarm_query,True
+מתי ההתראה שנקבעה לחצות אתמול בלילה?,alarm_query,True
+מתי התרעה הבאה שתוכננה?,alarm_query,True
+התרעה האחרונה שלי היא למתי?,alarm_query,True
+האם יש התרעה למחר?,alarm_query,True
+האם תכננת שעון אזעקה לבוקר?,alarm_query,True
+האם תוכננו שעה להפעלת האזעקה בבוקר?,alarm_query,True
+האם יש התרעה לבוקר ב-7:00?,alarm_query,True
+האם יש לי התראה למועד מסוים היום?,alarm_query,True
+האם סומן לי דרופדאון ליום שבת?,alarm_query,True
+מה השעה של ההתראה ליום חמישי?,alarm_query,True
+האם תזכורת מוגדרת לחצות הלילה?,alarm_query,True
+האם תוכננו אזעקה לחצות הלילה?,alarm_query,True
+האם קבעו התרעה ל-14:00 היום?,alarm_query,True
+מהו הזמן שנקבע להתרעה בבוקר?,alarm_query,True
+האם תזכירו אותי למחר ב-10:00?,alarm_query,True
+מה השעה שנקבעה להתרעה היומית?,alarm_query,True
+האם נקבע שעון אזעקה ל-14:00 היום?,alarm_query,True
+מתי ההתר�ה מוגדרת לחצות אתמול בלילה?,alarm_query,True
+האם תזכורת מוגדרת לחצות הערב?,alarm_query,True
+מהו הזמן בו קבועה ההתראה?,alarm_query,True
+האם קבעת התראה לחצות אתמול?,alarm_query,True
+האם סדרת השעון ליום ראשון?,alarm_query,True
+האם נקבעה תזכורת ליום הולדתי?,alarm_query,True
+מתי ההתרעה הבאה שנקבעה לי?,alarm_query,True
+עד מתי אני צריך להתזכר במשהו?,alarm_query,True
+האם יש התראה ל-15:00 היום?,alarm_query,True
+האם יש התרעה ליום חמישי הקרוב?,alarm_query,True
+האם ישנה תזכורת לבוקר?,alarm_query,True
+האם נקבעה תזכורת ל-14:00 היום?,alarm_query,True
+האם נקבעו התראות לחצות הלילה?,alarm_query,True
+תוכנן אזעקה לבוקר ב-7:30?,alarm_query,True
+האם קבעת התרעה ל-10 בבוקר?,alarm_query,True
+האם כבר קבעת התרעה לשעה 8:00?,alarm_query,True
+מתי מועד ההתרעה הבא שלי?,alarm_query,True
+האם קבועה התראה ליום המחר?,alarm_query,True
+האם תוכנן שעון אזעקה ליום שישי הקרוב?,alarm_query,True
+מתי מונה השעון לבוקר?,alarm_query,True
+מתי מונה השעון להתראה הבאה?,alarm_query,True
+האם יש התראה לחצות הלילה?,alarm_query,True
+מהו הזמן שנקבע לאזעקה הבאה?,alarm_query,True

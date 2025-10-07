@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Zahvaljujem se, ampak ni potrebno posilaati še eno potrdilo; imam ga že.",email_sendemail,False
+"Prosimo ne šlete e-pošte, saj nismo zinteresirani.",email_sendemail,False
+Ne morem najti vaše prejšnje e-pošte. Lahko jo ponovno pošljete?,email_sendemail,True
+"Prosim vas, ne pošiljajte sporočilo brez mojega soglasja.",email_sendemail,False
+Vendar ne želim prejeti e-pošte z navedeno temo.,email_sendemail,False
+Ali bi lahko posredovali e-pošto s podrobnostmi o naročnini?,email_sendemail,True
+"Prosim, da pošljeto potrdilo na mojo e-pošto do konca delovnega dne.",email_sendemail,True
+"Ne posiljajte mi e-pošto, hvala za razumevanje.",email_sendemail,False
+Posila mi prosimo e-pošto z opazitvijo o mojem prihajajočem obisku.,email_sendemail,True
+Brez odgovora – ne bo potrebno poslat e-sporočilo.,email_sendemail,False
+"Prosim vas, da mi pošljetete ta dokument v PDF formatu. Hvalim se.",email_sendemail,True
+"Pošljite mi e-pošto takoj, ko bo gotova. Hvalim se.",email_sendemail,True
+"Prosim vas, pošlji mi potrdilo o rezervaciji še enkrat na e-pošto.",email_sendemail,True
+"Če se odločite za neposila e-pošte, informirajte meni. Hvala le.",email_sendemail,True
+"Prosim, ne pošiljajte mi dodatne informacije, saj imam že vse, kar potrebujem.",email_sendemail,False
+"Prosimo, pošlji mi e-pošto z navodilom za registracijo.",email_sendemail,True
+"Ne pošiljaj mi več nobenih sporočil, razumem.",email_sendemail,False
+"V primeru, da se odzovete na mojo e-pošto do sredine meseca, vas bo to res pomembno prihranilo času.",email_sendemail,True
+"Ne želim prejeti nobenih dodatnih e-sploševa. Prosimo, ne pošiljajte mi več e-pošt.",email_sendemail,False
+Če bi lahko posredoval/posredovala odgovor na mojo prejšnjo e-pošto do petka? Hvala.,email_sendemail,True
+"Ne želim prejeti dodatnih informacij. Prosim, ne pošljite več e-pošt.",email_sendemail,False
+Zahvaljujem se za odgovor. Ne morete mi pošiljati potrditve po e-pošti.,email_sendemail,True
+"Ali bi bil možno, da mi pošljete potrdilo v obliki PDF datoteke?",email_sendemail,True
+"Prosimo vas, da mi pošljete potrdilo o rezervaciji. Hvala vnaprej za vaše hitro delo.",email_sendemail,True
+"Prosimo vas, pošlji mi ta e-pošto čim prej. Hvaljen.",email_sendemail,True
+Poslji mi prosim opozorilo ob izpolnitvi naloga – hvale v naprejem!,email_sendemail,True
+"Prosimo, uredite mojo e-poštno abonanco ali jo prepnite na samo informativne sporočila.",email_sendemail,False
+"Prosil bi vas, da mi pošljete potrdilno e-pošto glede naše dogovora.",email_sendemail,True
+"Prosim vas, izključite moj e-pochtni naslov iz vaše mail liste.",email_sendemail,False
+Ali bi lahko posredoval vaše e-naslov za pošiljanje potrditve?,email_sendemail,True
+"Obvestite me, če boste posredovali mojo e-pošto tretjim osebam brez mojega soglasja.",email_sendemail,False
+Prosimo pošlji e-pošto s podrobnostmi o dogodku.,email_sendemail,True
+"Poslji mi ta e-pošto, prosim.",email_sendemail,True
+"Prosim, pošlji e-pošto na nas ledilni email.",email_sendemail,True
+"Prosim, pošljite mi spominski list do sredine meseca.",email_sendemail,True
+Preprosto ne želim prejeti vaše marketingovskega materiala. Ustavi pošiljanje.,email_sendemail,False
+Ali bi bil kdo tak dobrič in mi pošljal dokument? Imamo res stisken časovni okvir.,email_sendemail,True
+"Prosim vas, pošljite mi e-pošto s podrobnostmi o dogodku.",email_sendemail,True
+"Prosim vas, ne pošiljajte mi več nobenih tržnih obiskov.",email_sendemail,False
+Ne pošiljaj mi več nobenih komercialnih e-pošt. Odjavi me iz vaše baze podatkov.,email_sendemail,False
+"Ne posiljajte mi ta e-pošto, saj imam že vse potrebne podatke.",email_sendemail,False
+"Prosimo vas, pošlji mi e-pošto z informacijami o dogodku.",email_sendemail,True
+"Molim vas, ne pošiljajte mi dodatna e-poščana sporočila, temveč uporabite WhatsApp za komunikacijo.",email_sendemail,False
+Ali bi lahko posredovali vašo e-naslovno listo za razslanje novosti?,email_sendemail,True
+"Ne posiljaite mi e-pošto, če se sprašanju ne more odgovoriti do konca tedna.",email_sendemail,True
+"Prosim vas, pošljite mi ta e-pošto. Hvala.",email_sendemail,True
+Ne posiljajte mi več nobenih obvestil na ta e-poštni naslov.,email_sendemail,False
+"Preverite, če je e-pošta res potrjena za oddajo, preden jo pošljete.",email_sendemail,True
+"Prosim, ne pošiljaj mi nobene reklame na mojo e-naslovno naslovnico.",email_sendemail,False
+Vendar pa me ne motijte s hudimi e-pošti; upoštevajte mojo željo.,email_sendemail,False
+Ali bi lahko posredoval e-pošto z navodilom za nalogo?,email_sendemail,True
+"Pošiljate li mi vsak mesec avtomatsko poročilo? Če da, prosim vas, prekinite ta servis.",email_sendemail,True
+"Obveščam vas, da morate posredovati svoj e-naslov za posredovanje dokumenta.",email_sendemail,False
+"Omejite pošiljanje e-pošte na le enkrat tedensko, hvale vam za razumevanje.",email_sendemail,False
+"Obvestite me, če boste morali poslati še kakršno koli dokumentacijo na mojo e-naslov.",email_sendemail,True
+Pošlji mi prosimo e-pošto s navodili za uporabo programa do konca tedna.,email_sendemail,True
+"Vendar ne želim prejeti dodatnih informacij, hvala.",email_sendemail,False
+Pošlji mi prosimo e-pošto s podrobnostmi o nalogi do konca dneva.,email_sendemail,True
+"Zahtevam potrditev, da ste mi poslali zahtevani dokument v obdelavi.",email_sendemail,False
+Ali bi lahko pošljali e-pošto? Zanimiva me je informacija v njej.,email_sendemail,True
+"Prosim, ne pošiljaj mi dodatnih informacijskih e-pošt o ponudbah.",email_sendemail,False
+Prosimo pošlji e-pošto s podrobnostmi o dogodku do konca tedna.,email_sendemail,True
+Vendar pa ne vidim potrebe po pošiljanju tega e-pisma.,email_sendemail,False
+"Prosimo, ne pošiljaj te informacije na mojo e-naslovno naslovno.",email_sendemail,False
+Ne želim prejemati dodatnih e-sporočil od vaše strani.,email_sendemail,False
+"Ne želim prejemati e-pošte iz vaše baze podatkov. Prosim, odstrani moi e-naslov.",email_sendemail,False
+"Ne želim prejeti nobene dodatne marketingove e-pošte. Prosim, ne posiljajte mi več.",email_sendemail,False
+Vendar ne želim prejeti nobene reklame v svoj e-poštni naslov.,email_sendemail,False
+"Prosim vas, pošlji e-pošto s podrobnostmi o dogodku do konca tedna.",email_sendemail,True
+"Prosimo, prepričajte me, zakaj je pomembno, da mi pošljetete to e-pošto?",email_sendemail,True
+"Zaenkrat odstopam od abonmaenta in prosim, da ne pošiljate dalje e-pošte.",email_sendemail,False
+"E-pošto ne morete poslati, ker sem že prejel vse potrebne podatke.",email_sendemail,False
+"Prosimo, pošlji e-pošto z nadpisom ""Potrditev registracije"" na naslov mojemail@primjer.si. Hvalim se!",email_sendemail,True
+"Če boste hotel ali hotele posredovati podrobnosti, prosimo Vas, pošljite mi e-pošto do konca tedna.",email_sendemail,True
+(All six texts are now provided as requested.),email_sendemail,True
+"Prosim vas, da mi pošljete e-pošto s podrobnostmi o dogodku.",email_sendemail,True
+"Ce se odzoveš, me prosim obvesti tako, da mi ne bo treba posedati za odgovor.",email_sendemail,True
+"Če se zdi ugodno, pošljite mi potrditev za prijavno obdobje do konca tedna.",email_sendemail,True
+"Prosim vas, pošlji e-pošto z opozorilom o zadostniku.",email_sendemail,True
+Ne pošiljaj mi te informacije z e-pošto.,email_sendemail,True
+"Če je mogoče, mi pročitajte navodila in mi jih pošljite na e-pošto.",email_sendemail,True
+"Ali bi bil prijetno, če mi poslješ potrdilo na mojo e-naslovko.",email_sendemail,True
+"Prosim vas, da ne pošljetite ta e-pošto, saj sem že dobil vsa potrebna podatka.",email_sendemail,False
+Ali bi lahko poslali potrditev rezervacije še danes?,email_sendemail,True
+"Ali bi bil tak dobir, da ne pošiljaš ta e-sporočilo?",email_sendemail,True
+Cenim si vaše mnenje – ali bi bilo možno posodobiti e-pošto pred posljanjem?,email_sendemail,True
+"Prosim, potrdite, ali ste dobili mojo zadnjo e-pošto. Imel sem težave z oddajo.",email_sendemail,True
+"Ali bi bil prijetno čutil, če mi pošlješ potrditveno e-pošto ob končanju naloge?",email_sendemail,True
+"Ne pošiljajte mi e-poštno sporočilo, saj sem že prejel vse potrebne informacije.",email_sendemail,False
+"Narocil sem se za novičnik, prosim, da ne pošiljate e-pošto na ta naslov.",email_sendemail,False
+Nekateri ujemanja v moji e-pošti so napačna. Prosim popravi jih in pošlji spet.,email_sendemail,True
+Ali bi lahko posredoval e-pošto s tem vsebino?,email_sendemail,True
+"Zahvaljujem se za info, ni treba še eno e-pošto pošiljati.",email_sendemail,False
+Ali bi bil kdo usmiljen in mi posla ta informacijo na e-pošto?,email_sendemail,True
+"Prosim vas, pošljite mi ta e-pošto, ker jo potrebujem za nalogo.",email_sendemail,True
+"Prosim vas, pošlji e-pošto z navodili za registracijo.",email_sendemail,True
+"Pošlji mi e-pošto, če imate čas. Hvala naprej.",email_sendemail,True
+Ali bi bilo mogoče poslat e-pošto tudi v angleščini? Hvala le.,email_sendemail,True
+"Če je mogoče, prosim, ne pošiljajte mi dodatne dokumentacije na e-naslov.",email_sendemail,False
+"Ali bi bil/krila v redu, če bi mi posredoval/la ta e-pošto?",email_sendemail,True

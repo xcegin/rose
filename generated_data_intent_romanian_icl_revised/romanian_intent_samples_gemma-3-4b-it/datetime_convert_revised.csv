@@ -1,0 +1,101 @@
+text,label,passed_revision
+Care este diferența de timp între New York și Berlin? Arată-mi ora exactă în ambele orașe dacă acum este ora 3 după-amiaza în Berlin.,datetime_convert,True
+Pot transforma ora curentă în EST (Eastern Standard Time) în CET (Central European Time)?,datetime_convert,True
+"Dacă e ora două dimineața aici, care e ora în Timișoara?",datetime_convert,True
+Vreau să știm ora locală în Timișoara pe data de 27 decembrie 2024.,datetime_convert,True
+Transformați ora 8:30 AM EST în UTC.,datetime_convert,True
+"Câtva mai exact, dacă e ora 22:15 în Londra, care este ora în New York?",datetime_convert,True
+Vreau să știm ora locală din Timiș dacă este ora 03:00 PST.,datetime_convert,True
+Schimbă fusul orar al Germaniei cu cel al Braziliei și spune-mi ora locală în ambele locuri.,datetime_convert,True
+"Dacă este ora 14:00 GMT, care este ora în Londra?",datetime_convert,True
+"Dacă e ora 14:00 GMT în Londra, care este ora în București?",datetime_convert,True
+Transformați ora 8:30 dimineața în format GMT.,datetime_convert,True
+Schimbați fusul orar al Portugaliei în cel al Braziliei și spuneți mie ce oară este acolo.,datetime_convert,True
+Cum schimb fusul orar pe telefon pentru a vedea ora corectă în Roma?,datetime_convert,True
+Cât este la Londra dacă aici sunt douăzeci și opt minute dimineața?,datetime_convert,True
+Transformă ora 23:59 GMT în ora locală din Timpul Universal Coordinated (UTC).,datetime_convert,True
+Schimbați fusul orar al Romei pentru a afisa ora locala.,datetime_convert,True
+Transformă ora 23:59 PST în ora locală din București.,datetime_convert,True
+"Dacă e ora 14:00 GMT, care e ora în Londra?",datetime_convert,True
+Convertă ora 14:00 GMT în UTC.,datetime_convert,True
+Transformați UTC+2 în format european standard timp (EST).,datetime_convert,True
+Transformați 8:30 dimineața în fus orar pentru Berlin.,datetime_convert,True
+"Vreau să schimb fusul orar pe cel al Londrei, vă rog.",datetime_convert,True
+Schimbați ora 9:00 AM în Los Angeles în format GMT+2.,datetime_convert,True
+Câtva timp fac în Timpul Universal Coordonat (UTC) – spune-mi cum se traduce asta în timpul local în Madrid.,datetime_convert,True
+Transformă 8:30 dimineața în fus orar Pacific Time (PT).,datetime_convert,True
+Transformă ora 2:00 PM în Berlin într-o utilizare GMT.,datetime_convert,True
+Schimbă fusul orar al Portugaliei cu cel al New York-ului. Care e ora acolo acum?,datetime_convert,True
+Transformați ora 22:00 PST în timpul universal coordonat (UTC).,datetime_convert,True
+"Dacă e ora două dimineața aici, care este ora în Londra?",datetime_convert,True
+Cum se schimbă fusul orar dintre Londra și Berlin?,datetime_convert,True
+Transformați 14:00 GMT în timp real.,datetime_convert,True
+Care este ora locală în București dacă pe ceasul meu afișează 8:30 AM EST?,datetime_convert,True
+Schimbați ora asta (19:00) din România în format GMT.,datetime_convert,True
+Cât este pe insulele Feroe dacă este ora 23:00 EST?,datetime_convert,True
+Vreau să știm ora locală în Timișoara când pe UTC este ora 14:00.,datetime_convert,True
+Schimbă fusul orar pentru Berlin în UTC.,datetime_convert,True
+Care este ora în Roma dacă aici este ora 8 dimineața?,datetime_convert,True
+Care este ora locală în Londra dacă este ora 17:00 EST?,datetime_convert,True
+"Dacă e ora două dimineața aici, care este ora în Berlin?",datetime_convert,True
+"Dacă e ora 14:00 în New York, care este ora în București?",datetime_convert,True
+"Transformă ora 23:59 EST în CET, inclusiv ziua următoare dacă este necesar.",datetime_convert,True
+Care este diferența de fus orar între Londra și Berlin?,datetime_convert,True
+Vreau să transform 8:30 dimineața în UTC. Ce ora devine?,datetime_convert,True
+"Schimbați fusul orar pentru New York (EST) către CET, și spuneți mie ora curentă acolo.",datetime_convert,True
+"Câtva orelor după miezul nopții, dacă e ora 3:00 AM în New York, care este timpul în București?",datetime_convert,True
+"Dacă e ora 8:30 PM în Berlin, care este ora în Madrid?",datetime_convert,True
+Câtva timp este diferență între fusul orar României și cel din New York?,datetime_convert,True
+Schimbă fusul orar al Romei cu cel al Londrei.,datetime_convert,True
+"Câtva timp în Londra și apoi în Berlin, vă rog.",datetime_convert,True
+"Dacă e ora 14:00 în Londra, care este ora în București?",datetime_convert,True
+"Dacă e ora două dimineața aici, care este ora în Timișoara?",datetime_convert,True
+Transformați ora 8:30 AM UTC în timp real în România.,datetime_convert,True
+"Pot transforma ora 17:30 EST în timpul local din Roma, vă rog?",datetime_convert,True
+Care este ora locală în București dacă este ora 19:00 EST?,datetime_convert,True
+Vreau să știi ora exactă în Londra dacă acum este două dimineața în România.,datetime_convert,True
+Câtva orelor în Sydney dacă acum este 22:00 EST?,datetime_convert,True
+"Dacă este ora două dimineața în Londra, care este ora în București?",datetime_convert,True
+Cum se schimbă fusul orar dacă am ora 23:59 în Paris? Ce afișează ceasul în Tokyo?,datetime_convert,True
+Vreau să știm ora locală din Roma când este ora 14:00 EST.,datetime_convert,True
+Transformați ora 19:45 GMT în ora locală din Roma.,datetime_convert,True
+Vreau să știm ora locală din Timpul Mediteranean (GMT+2) când vor fi 15:00 în New York.,datetime_convert,True
+Care este ora locală dacă pe ceas scrie 21:00 și suntem în Brazilia?,datetime_convert,True
+Transformați ora 8 dimineața UTC în fus orar pentru Berlin.,datetime_convert,True
+Cât amână timpul între București și New York?,datetime_convert,True
+Convertă UTC+3 în format european standard time.,datetime_convert,True
+Schimbați fusul orar pentru Londra în GMT și spuneți-mi ora exactă.,datetime_convert,True
+Convertă 9:15 PM EST în ora locală din Timpul Central al Statelor Unite (CDT).,datetime_convert,True
+Schimbă fusul orar pentru Berlin pe cel al New Yorkului și spune-mi ora locală acolo.,datetime_convert,True
+Convertiți ora 23:59 UTC în format local pentru Timpul Universal Coordonat.,datetime_convert,True
+Vreau să văd cum arată ora de acum în Sydney dacă este ora 22:00 pe EST.,datetime_convert,True
+Care este diferența dintre timpul din București și timpul din New York? Arată mie ora exactă în fiecare locație dacă este ora 18:00 aici.,datetime_convert,True
+Cât este pe Ny Time Zone dacă este ora 22:00 în Berlin?,datetime_convert,True
+Schimbați fusul orar pentru New York în cel al Romei.,datetime_convert,True
+Transformă 14:30 GMT într-un format mai ușor de citit și spune mie care este ora locală în Londra.,datetime_convert,True
+Care este diferența de timp între New York și Berlin?  Schimbă ora de pe un oraș pe celălalt.,datetime_convert,True
+Care este diferența de fus orar între New York și Berlin?,datetime_convert,True
+Care este ora locală dacă e ora 8:30 EST?,datetime_convert,True
+Convertă UTC+3 în fus orar local pentru București.,datetime_convert,True
+Transformați 8:30 dimineața în UTC în timpul local din Timișoara.,datetime_convert,True
+Vreau să transform 14:30 GMT în UTC.,datetime_convert,True
+Care este diferența dintre timpul din New York și cel din Tokyo?,datetime_convert,True
+Schimbați ora 7:30 PM PST în fus orar pentru Tokyo.,datetime_convert,True
+"Convertă ora 19:00 EST în CET, vă rog.",datetime_convert,True
+Schimbă fusul orar pentru Roma în UTC.,datetime_convert,True
+Schimbați ora 23:59 într-un fus orar european pe cea mai apropiată oră.,datetime_convert,True
+"Dacă este ora 8:30 AM în New York, care este ora în București?",datetime_convert,True
+"Câtva zeci și șapte minute după miezul nopții, ce oară este în București?",datetime_convert,True
+Vreau să transform ora 14:00 GMT în UTC.,datetime_convert,True
+Vreau să transform ora 8 dimineața UTC în timpul local din Timișoara.,datetime_convert,True
+Cât mai exact este ora din Londra dacă este 22:00 GMT?,datetime_convert,True
+Vreau să transform ora 8 dimineața UTC în format local București.,datetime_convert,True
+Care este ora locală în Lyon dacă e ora 2 PM în New York?,datetime_convert,True
+Vreau să transform ora 8:30 dimineața GMT în UTC.,datetime_convert,True
+Schimbă ora 10:00 EST în CET.,datetime_convert,True
+Transformați ora 22:30 GMT+2 în format 24h și indicați ora locală în Madrid.,datetime_convert,True
+"Dacă e ora 14:00 în Londra, care e ora în București?",datetime_convert,True
+Vreau să știu ora din Berlin convertită în format EST.,datetime_convert,True
+"Dacă e ora 14:00 UTC, care este ora în București?",datetime_convert,True
+Vreau să transform ora 14:00 GMT într-un format mai lizibil.,datetime_convert,True
+Care este diferența de fus orar între Roma și Tokyo?,datetime_convert,True

@@ -1,0 +1,103 @@
+text,label,passed_revision
+Open this Audiobook for me.,play_audiobook,True
+"Play the next chapter in ""You Are Joking Mr. Feynman"" now.",play_audiobook,True
+Play Audiobook: The Hitchhiker's Guide to the Galaxy.,play_audiobook,True
+"Open Audible app.
+Resume playback where I left off in my current audiobook.",play_audiobook,True
+Start playing Sam Harris's latest podcast episode on Apple Podcasts.,play_audiobook,False
+"Continue listening to ""You Are Joking Mr. Feynman!"" - I was right in the middle of it when I stopped.",play_audiobook,True
+"Start The Audiobook Of ""1984"" By George Orwell.",play_audiobook,True
+Play Song From Audiobook - Need To Hear Specific Track Again.,play_audiobook,True
+Open Audible and resume the last played audiobook.,play_audiobook,True
+Resume the last played audiobook I was listening to.,play_audiobook,True
+Start playing Sam Harris' latest audiobook release again.,play_audiobook,True
+"Pick up where we stopped in ""Pride and Prejudice"".",play_audiobook,True
+Continue where we left off yesterday - resume the current Audiobook.,play_audiobook,True
+Open Audible app and start playing new audiobook recommendation based on my preferences.,play_audiobook,True
+Play the audiobook version of Sam Harris's latest release.,play_audiobook,True
+Resume Playing Last Played Audiobook.,play_audiobook,True
+Can you please skip ahead 10 minutes into this audiobook?,play_audiobook,True
+Start playing Sam Harris' latest released audiobook.,play_audiobook,True
+"Resume where we left off in ""The Hitchhiker's Guide to the Galaxy"" audiobook.",play_audiobook,True
+"Resume my previous audiobook session, where did we leave off?",play_audiobook,True
+Pause and then resume playback at the same spot later.,play_audiobook,True
+Continue listening to the current audiobook after a short break.,play_audiobook,True
+"Play ""The Alchemist"" audiobook.",play_audiobook,True
+"Pause on audiobook ""History of Rome"", then resume playback when ready.",play_audiobook,True
+Pause On Audio Book History Of Rome.,play_audiobook,True
+"Pause ""A History of Rome"" audiobook and come back later.",play_audiobook,True
+Resume the last played audiobook.,play_audiobook,True
+"Pause then resume playback for ""History of Rome"" audiobook.",play_audiobook,True
+"Start playing the music track from ""A Song Name"" audiobook.",play_audiobook,False
+Restart Last Played Audiobook Please.,play_audiobook,True
+Continue playing the audiobook I started earlier today.,play_audiobook,True
+"Play ""The God of Small Things"" audiobook.",play_audiobook,True
+Re-start my current audiobook session where it left off.,play_audiobook,True
+"Play me the soundtrack for ""Melody"" from this week's new release on Spotify.",play_audiobook,False
+"Play ""The God of Small Things"" by Arundhati Roy on Audiobooks.com.",play_audiobook,True
+Open Book And Continue Listening To The Last Played History Of Rome Audiobook.,play_audiobook,True
+Open Audible app and start playing The God of Small Things.,play_audiobook,True
+"Begin playing an audiobook titled ""Open Book"".",play_audiobook,True
+Start Playback Of Sam Harris' Latest Audiobook Release.,play_audiobook,True
+Open Audible App And Continue Listening To Book I Was Reading Before.,play_audiobook,True
+Open this audiobook I've been reading.,play_audiobook,True
+Start playing Sam Harris's latest Audiobook release.,play_audiobook,True
+Play next chapter in the Sam Harris' meditation audiobook.,play_audiobook,True
+"Play ""Melody"" track from the audiobook I am currently listening to.",play_audiobook,True
+Resume the interrupted playback of my current audiobook.,play_audiobook,True
+"Start playing the audiobook for ""1984"" again.",play_audiobook,True
+Start Playing Song Melody From Current Audiobook I Am Currently Reading Sam Harris.,play_audiobook,True
+Resume my last played audiobook.,play_audiobook,True
+"Start playing the next chapter in ""Pride and Prejudice"" audiobook series.",play_audiobook,True
+Resume Playing You Are Joking Mr Feynman Audiobook Now Please.,play_audiobook,True
+"Play ""The Hitchhiker's Guide to the Galaxy"" audiobook.",play_audiobook,True
+"Continue where I left off reading ""You Are Joking Mr. Feynman"" audiobook.",play_audiobook,True
+"Continue where I left off on ""The History of Rome"".",play_audiobook,True
+"Please begin reading ""The God of Small Things"" again from the beginning.",play_audiobook,True
+"Resume playing ""You Are Joking Mr Feynman"" audiobook.",play_audiobook,True
+"Play Audiobook: ""The Alchemist"" by Paulo Coelho.",play_audiobook,True
+Play the Song From My Favorite Audiobook Album - Can't Wait for It!,play_audiobook,False
+Open Audible and continue playing the book I was listening to.,play_audiobook,True
+Open this audiobook.,play_audiobook,True
+Continue reading aloud from page 32 onwards in this history audiobook.,play_audiobook,True
+Continue playing the book after end of chapter on Audible.,play_audiobook,True
+Open Audible And Continue Playing The Book That I Was Listening To.,play_audiobook,True
+"Resume Last Played Audiobook, I'm still curious about what happens next!",play_audiobook,True
+Play 'The Melody' track from this Audiobook.,play_audiobook,True
+"Note: These intents aim to instruct an AI or voice assistant to perform actions related to playing, pausing, resuming, opening, or controlling an audiobook experience within a digital platform like Audible.",play_audiobook,False
+"Continue listening to ""The Hitchhiker's Guide to the Galaxy"", please.",play_audiobook,True
+"Resume playing ""You Are Joking Mr. Feynman"".",play_audiobook,True
+"Pick up where we left off in ""You Are Joking Mr Feynman"", resume playback.",play_audiobook,True
+"Start playing ""1984"" audiobook from George Orwell.",play_audiobook,True
+"Continue playback of the audiobook I left off at ""History Of Rome"".",play_audiobook,True
+"Pick up exactly where I left off in the middle of an episode of ""This American Life"".",play_audiobook,True
+"Pick Up Where We Left Off, Please - Been Meaning to Finish This Awesome Audiobook All Week!",play_audiobook,True
+"Play the next chapter in ""The Alchemist"".",play_audiobook,True
+"Start playing ""Sam Harris's Meditation Course"" right away!",play_audiobook,True
+Begin Playback Of My Favorite Podcast Series Right Where It Was Paused Yesterday.,play_audiobook,False
+Open Audible and Continue Playing The Book That I Was Listening To Before Lunch Break.,play_audiobook,True
+"Open Audible and start playing ""Sapiens"".",play_audiobook,True
+"Open Audible app.
+Play the latest downloaded audiobook I have been reading.",play_audiobook,True
+Start Playing Audiobook Again Where We Left Off Yesterday.,play_audiobook,True
+"Play audiobook for ""A Song of Ice and Fire"" series.",play_audiobook,True
+"Resume where we left off, I'm eager to finish it!",play_audiobook,True
+Start playing Sam Harris' latest audiobook release.,play_audiobook,True
+Resume where I left off in this audiobook series.,play_audiobook,True
+Resume Playing You Are Joking Mr Feynman Audio Book.,play_audiobook,True
+"Stop playback for now but remember my place in ""Sapiens: A Brief History of Humankind"".",play_audiobook,True
+Open this audiobook I'm currently reading.,play_audiobook,True
+Resume the Audiobook I was listening to earlier today.,play_audiobook,True
+"Continue playing where I left off in the latest episode of ""The Daily Show with Trevor Noah"".",play_audiobook,False
+Open Audible and begin playing History of Rome series again from where it ended earlier today.,play_audiobook,True
+Start playing Sam Harris's latest audiobook.,play_audiobook,True
+"Find my saved bookmark for ""You Are Joking, Mr Feynman"" and pick up where it ended.",play_audiobook,True
+"Open Audible app and start playing ""Sam Harris Audiobook"".",play_audiobook,True
+Pause On History Of Rome Audiobook Right Now.,play_audiobook,True
+Pause then resume playback for You Are Joking Mr Feynmann audiobook where we left off previously.,play_audiobook,True
+"Play ""The God of Small Things"" audiobook for me now.",play_audiobook,True
+Resume playback of current audiobook at the last paused point.,play_audiobook,True
+Pick Up Where We Left Off With God Of Small Things Audiobook On Audible.,play_audiobook,True
+"Play the audiobook ""The God of Small Things"".",play_audiobook,True
+"Play ""The God of Small Things"" Audiobook.",play_audiobook,True
+"Resume where we left off in ""Sapiens""!",play_audiobook,True

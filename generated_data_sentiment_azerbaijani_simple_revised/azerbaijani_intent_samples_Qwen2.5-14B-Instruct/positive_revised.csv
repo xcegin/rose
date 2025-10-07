@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Sevdiklərimi görəm ki, onların məhviyyiyindən xasti olmaq imkan yok.",positive,False
+Yeni gəlmis olduğunuz bu iş yerində hamısı size xoşgeldi deyirdilər və gözləri sadəcə sizi izliyirlər.,positive,True
+"Hemçinin bu kimi axşamlar ki, zannedirdik ki, başqa neyini isteyirik? Bu tamamilə perfectdir!",positive,True
+Dün klubda qalibiyyet aldıq və hamsıllarımla heyecanlı bir saat keçirdik.,positive,True
+Dünün partiyası çox zevklidirdi və yeni mütəxayişli kompaniya ilə tanış olma imkanından istifadə etdim.,positive,True
+"Günün sonunda, uzunluğundan zehmetli olan bu proyekt tamamilə bitirmiş olmayı düşünür hörmətlə izahlara vurduqda, özümə qaldım rahatlığa düşdüyüm gözlərimi bağlaya bilərsiniz.",positive,True
+Hazırlanan proyekt müxtəlif fikirlərimizin nihai hasilidir və bu işin sonunda hər birimiz sadəcə xursand olacaqsınız.,positive,True
+Yeni evimize taşındığımızda bahçede güzel çiçekler dikdik və orman muzları oturtuk.,positive,True
+Dünya müsabiqəsinin faliyi ilan edildi və adamlarımızın heyeciyan gözlerində Azərbaycana xirs almaqrının necə şahsiy dörtlük olduğunu gördüklərini bilmirik.,positive,True
+Elverişli hava altında parkta uygunlanmışız və hayatımıza dair ne yazık ki pek fazla endireks vermiyiriz diye düşündüm.,positive,False
+"Gözlənilməz bir vacib fəaliyyət bölgüsü sonda tapıldı, çünki iyi niyatlarla öyrənmək isteyirəm həmişə yeni şeyləri.",positive,True
+Dünən tehdit edicilik atmosferini körbutluq da fırlayıb onları daha güclü tutduğunuzu gördümlerim və o zaman sizin həyatınızda oxuyub bitirmek mümkün olmadıq işlərim var idi.,positive,False
+"Qonasım yaxşı olmuşdur, bugün sevdixəm ilahilər oxuduk və daha da şaqiq olmuqumuzun yolunu tapdıq.",positive,True
+"Məni dolduran müxtəlif fikirlərlə dolğun seminara gedib, nihayət istənilən suallarımdan cavab almaq imkanı oldu.",positive,True
+"Gündüz və ya gece, her anınızda sevdalanacağı dostlar və uygun düşmüş bir kompaniya sizləriniz için nihayətini göstərir.",positive,True
+Zamanı çox keyifli keçirmişik və birlikdə olanlar ilə qalıcı maraqlı məxsus anların yaratması haqqındaydı.,positive,True
+Sabah güneşinin sıcağından titirdiyərək bu güzel günü keyfiyyetlərdə keçirmek isteyirim.,positive,True
+"Doğanın güzelliği göz kamaştırır, her çiçeğin altında yatan öz şansını görebilirim.",positive,True
+Sana gözlənilmiş kimi gözülürdüm və dəyişikliklərin ola biləcəyi mühitinizdə keyfiyyətinizi bilmək çox sadəylləndirmisdir.,positive,True
+"Dostluğumuza vefa etmiş olma hissi kafama düşdü, bu da en növbəti adımlarda daha iyi olacaq demekdirsə.",positive,True
+Köhnə kitabımı yenidən oxudum və o təkrar mənim riyazımın parçasına dördüncülüb.,positive,True
+"Atamağızın yeni restoranına birləşdikdikcə ciddi təkmilləşdirsək də, o gün sonunda səninlə tamamilə gücləndiniz.",positive,True
+Yeni işimə başlamamaq da qalib oldum və manager-im nəzakətlə razılaşdırdı mənimlə. Artıq daha yaxşı bir yol muvaffaqiyetli təmin etdirdi.,positive,True
+"Dünyada olan hər xüsusiyyəti izləmək və tanitmak üçün sürxun alan var, ciddi bir motivasiya hissi duyarım.",positive,True
+Güzəşt gündü və mənim xatırlarımın yeni bir səhifesi açıldı.,positive,True
+Qərlığım sahiden çox keyif verici idi; yeni dostlarla tanış olmağı və onların haqqında öyrənmək sonda saxlandı.,positive,True
+"Yeni işimə başlamak istifadəçilər ilə tanış olma şansına muberraka oldum, hәm dünü və bugündür ciddi bir addımı atdım.",positive,True
+Yeni bir gün başlamış ve tüm olanlar karşısında coşkuyla karşıyayım.,positive,True
+"Bugünkü işte başarıldığımdan dolayı çok memnuniyet duyarım, bu benim çalışma tariximde ilerleme demek.",positive,True
+Dostumun yeni qazağını görəm və o bana çox güzel görünürdü.,positive,True
+"Gözlerin gözəl olduğuna səsləri ilham verib, hamsi yerdə növbəti sahlanı tapmaq üçün keyfi doludur.",positive,True
+"Sevgilimden yeni mektubu aldım, içeriğinde her şey yoluda olduğunu yazdığını görünce mutluluk doluyumdur.",positive,True
+Gündüzümüzü müxtəlifularla dolu təcrübələrlə yetirdik və işlərimizdən memnun olmaq imkanı oldu.,positive,True
+Yeni bir iş proyektinin başlaması sənin üçün çox sevdiyi şeilardan ibarətdir.,positive,True
+"Gündüzü neviyyanlıqlarla kaplamış oldum, elmayı tamamıyla tükettirdiyim anlamlılıkları düşünmək üçün.",positive,False
+Dünya böyük olmasalar-da gözlərdək güllərin silindirisini görə insanlar özünü görməli.,positive,True
+"Zamanımızda olanlar haqqında sizi özürlülük etmirəm, siz həmişə işinizdən vacib olan uzuqluqa gediyirsiz.",positive,True
+Bu haftaya xidmet etdiğim yerdə müştərilərimin ciddi öhdəsi var və onları memleketimin yemeyevini tanıtacağam.,positive,True
+Hepsi barış ve sevgi ile kaplı olursa dese姆(marking如下FilterWhere条件时，确保你的问题和上下文与数据库查询相关，并且请求的具体内容清晰明了。你之前的文本似乎是被中途截断了，看起来像是在讨论如何用特定的条件过滤数据，但突然转换到了不相关的语境中去描述一些 Azerbaijani 文本生成的任务。如果你有关于数据库查询的问题，请提供完整、具体的信息以便获得帮助；若需要继续Azerbaijani语言的情感化文本创作任务，则请明确说明需求。请问接下来你需要哪方面的协助？对于Azerbaijanian情感正向文章的需求是否还有其他细节要求或新的方向呢？,positive,False
+Bütün dostluqumla yeni bir milyonda barış ve refah dolusu bir life razıdır.,positive,True
+"Həyatın daim zor olduğu düşünülür, lakin yaratıcıları biz olduğumuz zaman da onu istifadə etdirməliyik.",positive,True
+Dostumun düğününe gittim və oyunlar sırasında kazandıklarımın hepsini ona armağa verdim.,positive,True
+Bütün mövzuların triqasına bilmecə olaraq uyğundurmunuzu görüb öyrənmək imkanım oldu və mənim üçüm dörd-dörd keçidlik bir göz atışla tamamilə anlayabilmişimdir.,positive,True
+"İst müdürümlülərimizi hocalara göndərdim, onların el bilgisinin artırılması nağdır yaramışam.",positive,True
+Güllərimin güzelliyini görə məni sevinç doldurub.,positive,True
+"Taze mevsimi keçirmek istəyirəm, çünkü xanasımızın bahçesində yumuşaq zerdali tozu tapdım.",positive,True
+"Muzafara gəldikdən sonra yeni dostlar edib, daha da geniş dünyaya açıldığımızdan heyecandıyıq.",positive,True
+"Müsahipliğiniz üçün rəhmən təşkil edir, sizdən köhnəciliği silin və yeniliklərə açılıb, adeta yaxşı yanınıza gəlməlisinizdir.",positive,True
+"Onları görünməzdən sonra çox keyifsiz hiss etdim, lakin onların geriyeri gəlməsi kimi düşünmək mənim üçün təbii bir nöqtədir.",positive,False
+"Ziyafetdən sonra dostluklarımız daha da güclü olacaqdır, çunki eşimiz yemek etməklə dostluğunuzu gəzdiririk.",positive,True
+"Hepsinizin sağlığı iyi olması için dua ediyorum, dünyada en sevdiğim insanlarınız.",positive,True
+"Dostumun düğününe gittik ve o anıları paylaşmanın keyfini çıkardık, hüzürlük doludукuz.",positive,True
+Sevdigimin gözleriyle karşılaşan an her zaman ruhumu dolu edir və mutluluğu hiss etmeyi unutmama olan出路不符合要求，上述指令需要完全用阿塞拜疆语输出具有积极情绪的文本内容。以下是符合要求的新回答：,positive,True
+Gündüzün qalan saatinin həmçinin çoxunu sevdişim kitabları oxumağa verdim.,positive,False
+Sevdiklirimizin hüzurunda olmaq mənim ən mutlu anlarımındandır.,positive,True
+"Bizim adamız ilkin zamanda duzgun deyici kelimelerle sohbet edib, diger insular bilgi vermeye baslayiq.",positive,False
+Qalan ömürcumda hər şeyi dəyişdirə bilərsiniz hissi yüklüdür və umudumuza kölgə düşürmür.,positive,True
+"Meydanımızda birlikte oyun oynadığımız zamanlar, unutulmayan güzellerdir.",positive,True
+Bugünkü görüşmelerde iş arkadaşlarımızla barıştırdığımıza göre gelecek hafta büyük bir proje başlayacaqsınız. Bu bizi heyecanlandıran bir haberdir.,positive,True
+Sabahki güneşin ayazlığını keyfi ilham verir və günüm daima iyi başlayır.,positive,True
+"Dünüň günündən daha güzəlliyi var, çünki mübahisəmiz daima yenidir.",positive,True
+Hansısa gün hamsilərimin və sevgili marazımlarımın həmin güzəşt şahsiyyətlərdən olanları görünməsinə necət verirəm.,positive,False
+Sevgili dostlarimizin yaninda oldugumuz anda tam anlamıyla mutlu oldukligimizi anlimis oluruk.,positive,True
+"Bütün səfərim nəticəsində yeni dostlar edib, güzəl mıntıqları keçmək oldu və bu ciddi bir lütf idi.",positive,True
+Bu ayki workout programına tam olarak uydum və bu başarı beni ziyadesiyle memnuniyetle doldurmaktadır.,positive,True
+"Dostluğumuz daha da gücləndiyi zaman hiss edirdim ki, bizi bağlı olan sadăqlamalarımız var.",positive,True
+"Bütün insanların yanına gəldim, istinadlığımı paylaşdım və sevgi dolu gözler ilə təbrik olundum.",positive,True
+Uzun zamandan beri planladığımız yolculuğun ilk günüydü; şafakta uyanıp denizin karşısında bulaşıkları aldık.,positive,False
+"Müsait olunduğunda paylaşmaqdır keyf, bugün dostumla sharingan film izledik.",positive,False
+"Dostumuz istirahat gününi sənin kəndində keçirdiqr, orada oxşarda çevriliklərdən ziyadlığımız var idi.",positive,False
+"Bütün mövcud insanlarımızın gözəlliyinə baxara baxara, doğanın nöqtəsiydi bu payqamda.",positive,True
+"Hayatin dogru yolunu bulmak icin cok fazla onceki deneyimlerden sonra, sonunda hedefimize ulastigmiza seviniyoruz.",positive,True
+"Gündüzüm qoşulu yanan göy və xanalarla dolu olub, buna göz kamaşdırıcı deyilə bilərsinizmi?",positive,False
+Yeni işimə başladığımı düşünür və müsbat bir qalıpte gedirəcəyini düşünürüm.,positive,True
+Maaşı artırılması xaberi mənim həyatımıza ziyanat getdi və umuru yaxşılaşdıracaqdır.,positive,True
+"İntiqami riyazdaşlığımızın oyunu müxtəlif karyerasızlıqları keçirdi, lakin heç bir zaman umudu biterməz.",positive,True
+Dünən yeni tanıştığım dostunla gülümsərəm və o zaman bilmirəm nə sonda təxmin edirləm sevincimi.,positive,True
+İnandığım insanlarla dolu bir hayatta yaşadıgımı hisserim.,positive,True
+Bütün mübarizənin sonunda galibiyyetin özüm olduğunu anladım və bu sensasiyalandırıcı oldu.,positive,True
+"Mehmonxanaqasımda müxtəlif yerlərin yeməlləri yeyib, ziyafet zamanında heç kimin suratını özlənməmiş olduğunu görməkdən çox xoym muhayevesini aldım.",positive,True
+"Bu tarix, mənim rəqibimin yaratıcılığının heyecan verici şayDAYI var.qabul etdiyi suallara cavab vermək üçün. Her şey sadəcə sübut idi.",positive,False
+Dünyada olan herşey güzel göz kamaştırır beni bugün.,positive,True
+Mehmonxana haqqında düşüncem qalbi uyğunsuzluqlara malik olanları məxfi tutan bir rahatlama hissidir.,positive,True
+"Yaşama enerjiyam yükseldi, hər şeysis vaxtımızda yerlədirmək imkanını aldığımı anlamağın faydasından doyasız olurum.",positive,True
+Qalbımıza çox girdiyiniz dostunuzu kimi tapmaqrak bu dunyada bilməmiz lazim olan en güclü rahatlıqdır.,positive,True
+"Yeni proyektimize başladıqlarımda ömürsüzlük duydular, heyecandan ellerini titirdirdiler.",positive,False
+Yeni iş proyektini başa düşmək üçün motivasiya hiss edirəm və müvafiq olaraq təhlükəsizlik səviyyamızın da artacağını düşünürümdur.,positive,True
+"Sevincim dudaktımda durmuş, gülümseyişimin köşesinde yattı.",positive,True
+"Gündüzün təpə saatisində gözlənilməz adamlara rastlaşaq ki, onların vacibliyi və öhdəliyyəsi bizim dövrdürülərləri qazanaqlaşdırır.",positive,True
+Hava qiymət-içeri kimi güləri açır və orada dolanan herkese iyi axını salar.,positive,True
+Her gun guzel bir gozer (guvenlik) ve iyi insanlar arasindaki barogu icinde canladigimizdan memnuniyet duyuyorum.,positive,True
+Taze bir mevsimde atistirma yaparken manzaraya bakarak nefes almak mumken olandan daha fazlasini vermektedir.,positive,True
+"Dostlarımla birgə olmaqtan təbii ki, hazır amma onların support-u ilə her şeyi başa çatdıracağımı bilmirəm.",positive,True
+Bu sabah qabağımı bağlayırdaydım ki gözlərəmin çölünü güzel duyguların pınardığı sındırdı.,positive,True
+Qarışığımın gözündə en yaxşı insan olduğuma inanırım.,positive,True
+Sabahdan axşamğa qadar gediklərimizdəki xatırlar daşıyıram və ciddiləndirmənin yanı sıra muzakirəni daima gülməyə təsiri etdirir.,positive,True
+"Bu səyahətin təltifidir ki, hər yeni yer əksil员注意，最后生成的内容似乎没有完全符合要求，并且最后一部分出现了翻译错误。根据您的指令需求重新调整并提供六条具有积极情绪的亚美尼亚语文本：",positive,True
+Bu yeni proyekt təmamınıza qoymaq isteyirəm və sizin köməyi ilə çox maraqlı bir nəticə alacağıma inanırım.,positive,True
+"Dostluğumuzun gücünü görüb, imkanlarızmızdan istifadə etmək və dünyaçıxlara köklü mühit gizli şairliklarımızı bildirmək daha da motivasiya vericidi.",positive,True
+"Yeni işimə başladım və hər şey isteyiniz kimi gedib, təhlükəsizdir.",positive,True

@@ -1,0 +1,107 @@
+text,label,passed_revision
+can you tell me when my next alarm is going off,alarm_query,True
+Set up a new alarm; could you confirm how many existing ones there already are?,alarm_query,True
+Is there a security system alarm armed right now?,alarm_query,True
+Remind me of all the alarms I've created so far.,alarm_query,True
+remind me at noon today,alarm_query,True
+I want to add another alarm – could you confirm how many I already have?,alarm_query,True
+Remind me – did I put anything on for this evening?,alarm_query,True
+"Is there an alarm configured for 7:30 AM? If so, please confirm its status.",alarm_query,True
+Set a new alarm; how many do I already have configured?,alarm_query,True
+Can you tell me what alarms are currently active?,alarm_query,True
+I want to check if I’ve got any alarms active right now.,alarm_query,True
+"Are there any alarms set for today? If so, can you read them out loud?",alarm_query,True
+Can you remind me what time I've scheduled my next alarm?,alarm_query,True
+Can you tell me if I’ve got any active alarms right now?,alarm_query,True
+I want to add an alarm – could you confirm how many I already have configured?,alarm_query,True
+Give me details about the next alarm event.,alarm_query,True
+Set an alarm for 7:30 AM – just check it's saved correctly.,alarm_query,False
+I want to add another alarm; what's the current total count?,alarm_query,True
+Do I have any alarms pending or activated at this moment?,alarm_query,True
+Can you list every active alarm I’ve got scheduled?,alarm_query,True
+What time is the next alarm supposed to trigger?,alarm_query,True
+I want to check if I’ve got any alarms scheduled today.,alarm_query,True
+Remind me of all my alarms before I leave for the day.,alarm_query,True
+Set a new alarm; please confirm its existence once done.,alarm_query,False
+Remind me of any scheduled alarms for today.,alarm_query,True
+Remind me of any alarms going off today.,alarm_query,True
+Set an alarm for 7:30 AM; what’s the current count of my existing alarms?,alarm_query,True
+Remind me of any alarms currently programmed before noon today.,alarm_query,True
+Is there anything programmed to wake me up right now or soon?,alarm_query,True
+Is there an alarm set for [specific time or event]?,alarm_query,True
+Can you remind me when I’ve scheduled any alarms?,alarm_query,True
+Just confirm – is the house alarm armed according to my settings?,alarm_query,True
+Just check if the security system alarm is armed and activated – confirm status.,alarm_query,True
+"List all my upcoming alarms, including times.",alarm_query,True
+I want to add another alarm – could you tell me what I already have?,alarm_query,True
+Set up a new alarm; what is the current count of existing ones?,alarm_query,True
+I want to add another alarm; what’s the current count I already have?,alarm_query,True
+I want to add a new alarm – could you confirm how many I already have?,alarm_query,True
+Remind me if there’s anything programmed under ‘home security’.,alarm_query,True
+"Set up a new alarm, please - how many do I have at the moment?",alarm_query,True
+List out any alarms configured for today’s date.,alarm_query,True
+I want to add another alarm - what’s the current count?,alarm_query,True
+Set an alarm for 7:30 AM; can you verify it’s created successfully?,alarm_query,True
+I want to add a new alarm – what’s the process?,alarm_query,False
+I want to check if there's an alarm currently active.,alarm_query,True
+are there any active alarms right now?,alarm_query,True
+What is the next upcoming alarm on my schedule?,alarm_query,True
+I want to add another alarm; what’s the current count?,alarm_query,True
+Can you read out all of my active alarms please?,alarm_query,True
+Do I have anything programmed to wake me up at a particular hour?,alarm_query,True
+I want to add another alarm – what’s the current count I have?,alarm_query,True
+I want to check if I've got any active alarms right now. Can you tell me what they are?,alarm_query,True
+check if I've got any alarms scheduled,alarm_query,True
+Remind me what times I’ve got alarms configured at.,alarm_query,True
+I want to set up a new alarm – could you confirm how many I already have?,alarm_query,True
+Can you please tell me all of my active alarms?,alarm_query,True
+Can you list every active alarm I currently have?,alarm_query,True
+when is the next alarm going off?,alarm_query,True
+List any alarms set before noon today.,alarm_query,True
+I want to add another alarm – what’s the current count I have right now?,alarm_query,True
+List out every alarm that’s set right now.,alarm_query,True
+Do I have anything programmed to wake me up at a particular time?  Give me details.,alarm_query,True
+Can you tell me all of my active alarms right now?,alarm_query,True
+How much sleep would I get if I set an alarm at 9:30 PM?,alarm_query,True
+Remind me of everything programmed within my alarm settings; I just want to double-check.,alarm_query,True
+Set up a new alarm – how many ones do I already have configured?,alarm_query,True
+Remind me of every alarm I've configured today.,alarm_query,True
+Can you tell me what alarms are set today?,alarm_query,True
+Can you list every active alarm I currently have scheduled?,alarm_query,True
+I want to set up a new alarm – could you check if I already have any?,alarm_query,True
+Remind me what times I've got alarms set for today.,alarm_query,True
+Set up an alarm - how many do I already have configured?,alarm_query,True
+I want to add another alarm – could you confirm how many I already have set?,alarm_query,True
+Can you tell me what alarms I’ve got active right now?,alarm_query,True
+Do I have anything programmed to wake me up today?,alarm_query,True
+"List all of my upcoming alarms, please.",alarm_query,True
+Is there anything programmed to wake me up this week?,alarm_query,True
+I want to add another alarm; could you confirm how many I already have?,alarm_query,True
+"Is there any alarm set for today, specifically?",alarm_query,True
+Can you please tell me all of my active alarms right now?,alarm_query,True
+Tell me when the next alarm is supposed to trigger.,alarm_query,True
+List all of my upcoming alarms and their times.,alarm_query,True
+List out any alarms that are set for today.,alarm_query,True
+Create an alarm for 7:30 AM today.,alarm_query,False
+Set an alarm for 7:30 AM; what’s the current status of existing alarms?,alarm_query,True
+Remind me what time is programmed within my existing alarm system.,alarm_query,True
+Remind me of all my alarms – please list them out.,alarm_query,True
+Set up an alarm for 7:30 AM - what is the current count of my existing alarms?,alarm_query,True
+List all of my alarms; please include their times.,alarm_query,True
+What's the current status on my security system alarm settings?,alarm_query,True
+Remind me when my next alarm is supposed to go off.,alarm_query,True
+Remind me to activate the security system alarm. How many did I configure?,alarm_query,True
+I want to check if all the alarms are active right now.,alarm_query,True
+Can you read out all of my active alarms?,alarm_query,True
+List out any alarms set before noon today.,alarm_query,True
+I want to see all of my alarms – please display them.,alarm_query,True
+"can you list all of my scheduled alarms please--
+
+remind me to take out the trash at noon today—
+
+I want to cancel the alarm I set for this afternoon--
+
+check if the security system alarm is activated now",alarm_query,True
+What’s currently programmed on the alarm system? Give me details.,alarm_query,True
+List out every alarm I've got programmed – including times.,alarm_query,True
+Create a new alarm for 7 AM tomorrow.,alarm_query,False

@@ -1,0 +1,149 @@
+text,label,passed_revision
+Sori ddim ar gyfer y tro hwnnw. Dwi’n gobeithio nad yw hynny'n creu problemau mawr. Bydda i'n gwneud popeth o fewn fy nghallod i sicrhau na chaiff hyn ei ail-digwydd.,email_sendemail,False
+"Helô [Enw],
+
+Sut mae? Rydw i eisiau gofyn os gallwch nad yw danfon yr e-bost honno eto. Dw i wedi clywed bod [reswm] ac rydw i'n meddwl y gwellai ei adroddi nes wedneddi.  Diolch!",email_sendemail,True
+"Yn ôl ein cytundeb, nid oeddwn i’n disgwyl derbyn unrhyw e-bostoedd pellach ar hynny - onestir, dywedwch beth ydych chi’n geisio gyflawni gydag ef.",email_sendemail,True
+"Annwyl dîm,
+
+Rydym bellach yn defnyddio Slack ar gyfer holl gomynication fwyaf cyflym. Peidiwch â chael disgybledigaeth bob tro pan geir e-bost newydd ohonom. Gallwch leihau niferiad y rhain drwy ddisgogiad o safbwynt blaenoriaeth. Gadewwch imi roi rhywfaint o gamgymeredigion!",email_sendemail,True
+Helo! Ydy’t ti’n meddwl bod angen anfon e-bost at y tîm am newidiadau’r prosiect? Rwy’n poeni y galle ddileu rhai pobl allan.,email_sendemail,True
+Sori ddim allaf eich atebu trwy e-bost ar hyn o bryd. Rwy'n cael llawer o waith ond byddaf yn ceisio dod atoch chi asap. A hoffech fod yn rhannau gair ffôn os yw hyny'n well?,email_sendemail,True
+"Prydferthwaith [Enw],
+
+Rydym ni’n gosod system newydd i godi materion rhyngoch chi a’r tîm rheoli.  Os gofnoddwch ddaru gweinyddwr neges ryfeddol i roi’r holl wybodaeth trwy ebost, gobaich fawr.",email_sendemail,True
+"Os gallwch chi, peidiwch â chyflwyno’r e-bost honno iddo eto. Dw i wedi clywed nad yw ef yn gwella ac mae gofyn amdani bellach yn medru achosi straen iddo. Bydda i’n rhoi hwyad eich llaw pan fydd o’n barod.",email_sendemail,True
+"Annwyl [Enw],
+
+Rydw i wedi ceisio dwango'r e-bost i [enw’r derbynnydd] ond nid wyf yn gallu gweld eich cyfeiriad e-bost. Allaich chi anfon nhw fi neu gadarnhau pa un ydych chi’n defnyddio?",email_sendemail,True
+"Dw i eisiau gwarantu mai dim yn mynd i danfon e-bost diffygol i dîm rheoli. Allwch chi, os gwelwch yn nodewydd, darllen drws dro a nodi unrhyw wallau gramadegol bach neu annibyniaethau yng ngwaith y goruchafydd?",email_sendemail,True
+Dw i’n meddwl fod fy nghyfrif e-bost wedi’i hackio – does dim byd yn digwydd pan geisaf anfon negesau. A gaf fi ffeirio’r wybodaeth honno oddi ar eich system chi nes cafwych ateb gan IT?,email_sendemail,True
+Faint o swyddogoldeb mae angen mewn neges e-bost fyw i’r cyflenwr newydd? Dwi eisiau sicrhau bod pob peth yn glir er mwyn peidio â chael problemau wrth gwrs.,email_sendemail,True
+"[Enw],
+
+Wedi’i weld! Dim poent gyda’r e-bost i [enw’r derbynnydd]. Peidio â threo chwaith – rydym ni wedi datrys y broblem gan ddefnyddio dull arall. Diolch er hynnyttal!",email_sendemail,True
+"Mae gennyf gyflwyniad mawr fore ymlaen llaw, felly os ti garai ddrychu ac i ddim ei gael eto, bydda i'n werthuso eich help hyd yn pennaf. Beth ydych yn meddwl?",email_sendemail,False
+Mae'n bwmpus fod rhywbeth wedi digwydd gyda chyfeiriad e-bost newydd – allwch chi gynnwys hwnna hefyd er mwyn sicrhau bod pobun yn derbyn y wybodaeth? Mae hi yma: [cyfeiriad ebost].,email_sendemail,True
+Mae’n brys iawn! Felly pam na wnaf fod yn sicr bod yr e-bost wedi ei gyrru? Cynhyrchodd llawer o waith hardd felly gadewch i mi wybod pe bai rhai prysur heb darpariaeth!,email_sendemail,True
+"[Enw] hyfryd,
+
+Mae'n bosibl mai dw i wedi camddeilliannu gan unionrigodd o fewn system ein cwmni. Mae dewis iddo neillduo rhestr o enwau fel eich un chi. Nid oes angen ichi edrych arni, ac ni fydda i’n dod ag ef eto. Yma’r gobaith eu bod nhw'n ysgrifenwyd yn ofnus.",email_sendemail,True
+Beth tybiedi di? A gaf i weld drafft yr e-bost cyn rhoi iddo’r golwg i’r client? Dw i eisiau sicrhau mai dim byd sydd anghywir ynddi.,email_sendemail,True
+"Beth sy'n bod? Roeddwn i'n ceisio annog i chi gyrru'r adroddiad hyd agos, onid oedd? Anfonwch hi unwaith eto pan gaiffwch gamgymeriad. Go gweld y canlyniadau!",email_sendemail,True
+"Sori, ond gobeithio nad yw’n rhy botherus, allwch chi nad eu hanfon nhw eto? Dw i’n ceisio gwneud rhywbeth arall gyntaf.",email_sendemail,True
+"Faint o hwyliau mae gennych chi? Angen af i fod yn sicr cyn i mi geisio cludo’r maniffest trwyddi - os yw’n bosib derbyn nhw erbyn dydd Gwener fel ebost, bydda mor hapus!",email_sendemail,True
+Mae gennyf problem gyda mynediad ebost. A gaf ddweud wrthych ei rannddu trwy neges testun neu ffôn hyfryd?,email_sendemail,True
+Ydy modd galonog i chi anfon copi o’r contract newydd i fi’n ôl? Collais y rhaglen wreiddiol a hoffais gadarnhau nad oeddwn yn colli unrhyw faniferau pwyntiol. Diolch yn fawr!,email_sendemail,True
+"Sori, ond gobeithio na thrwythuraf chi trwy anfon e-bost ar unwaith. Dwi’n meddwl bod rhaid imi ddod o hyd i fanylion pellach cyn iddo fod yn defnyddiol i chi. Rwyf eisiau gwneud hynny gyntaf.",email_sendemail,True
+"Wnes i alw hefo’r atebion erbyn henow? Pe bai ganddoch chi'r wybodaeth honno mewn e-bost, fe wnaf ni weld ein gilydd rhwng nawr ac yndeg hefyd.",email_sendemail,True
+"Sori, ond does dim angen unrhyw e-bost bellach ar hyn o bryd. Byddaf i'n cysylltu â chi pan fyddai angen rhywbeth. Cofiwch peidio ag anhauro manylion clirwr heb hawl.",email_sendemail,False
+"Gofynnwyd imi wirio gyda chi – ydych chi wedi llunio’r brudd-ebost gyhoeddus bellach? Gallaf weld beth sydd ar gael gan chi os yw’n hawbus, er mwyn iddo fod yn barod erbyn nos Fercher.",email_sendemail,True
+Peidiwch ag anfon y lluniau drwy e-bost! Maent yn fawr iawn a dawnsiodd fy nghyfrifon storio bob tro pan geisewch eu dadlodi. Gallwch eu codi i iCloud neu driwb fel dyma’ch opsiwn gorau.,email_sendemail,True
+"Os yw’n bosib, gofiwch ddaru hefo’r e-bost hwnnw nhw? Rydych wedi addo ers wythnos ac rwy’n dibeisio amdano nawr.",email_sendemail,True
+"Helo, ydi peth hawl i ofyn: allaf ddrychu eich cyfeiriad ebost er mwyn rhannu ein cynllun newydd gyda chi? Dim rhaid pe bai gennych chi ormod o waith.",email_sendemail,True
+"Rwy'n gobeithio nad wyt ti'n chwarae trwy ymdrech i roi'r e-bost i fi! Os ydych chi heb ei anfon eto, pleasywch, camgymeriad neu beth bynnag - gaf i weld hwnt cyn pen nawr?",email_sendemail,True
+"Mae’n brys iawn – onidir, ALLA CHWI ANFONI’R E-BOST MOR FÔN OL Â PHA WYNNED?! Dw i’n disgwyl amdano erioed!",email_sendemail,True
+"Shwmae [Enw],
+
+Mae’n bwysig iawn fod yr e-bost i [enw’r derbynnydd] yn cael ei gyrru erbyn pen diwrnod heddiw. Gallwch chi sicrhau mai mewn bocs allforio ydy hi? Goed luck!",email_sendemail,True
+"Rydym yn galonogiedig i gadarnhau dy weithrediad gan ein tim e-bost ni. Os ydych chi'n cytuno, mae croeso i chi roi adran/gwesteil mewn perchnogaeth, a byddwn yn gweld sut caiff y penderfynu ymlaen.",email_sendemail,True
+Faint o sicrwydd sydd gan dy fod yn medru anfon yr e-bost honno hefo’i holl atodiadau? Dw i’n gobeithio na fydd hi’n cymryd hir iawn.,email_sendemail,True
+"Beth am wneud fel hyn: na ddych chi'n anfon yr e-bost tan weddi, pan fyddaf i'n ôl yn swyddfa? Bydda i’n gwerthuso iddo bryd maen nhw'n dod i mi.",email_sendemail,True
+"Y penderfynyddiaeth final: Anfonwch yr e-bost os cafwch gyfle, er mwyn i weld sut mae pawb yn teimlo am y cwestiwn hwn. Beth bynnag, does dim pwysau mawr.",email_sendemail,True
+"Rwy’n falchu bod pob un wedi dod i ben – dim mair o’r diweddariadau drwy ebost bellach, plîs! Rhaid imi geisio caniatáu i bob peth dawnsio’n llawn heb dorri.",email_sendemail,False
+"Mae’n brys iawn! Anfonwch yr e-bost sy’n cynnwys y contract newydd ar unwaith, er mwyn i ni allu cyfarfod dydd Gwener.  Yn benodedig.",email_sendemail,True
+Rwy’n ceisio sicrhau na chaiff yr e-bost llethol yma hyd ag un digon pwbasl – allwch chi ategu manylion ymgynghoriad blaenorol neu sylwadw ar gynllun drafft gan unrhyw un?,email_sendemail,True
+"Ydy’ng hyfrydwr adnewyddu’r cais i anfon yr e-bost? Dwi wir eisiau gweld y cyflwyniad hwnnw. Beth sydd well: trwy Gmail, neu rhywbeth eraill?",email_sendemail,True
+"Shwmae [Enw],
+
+Dw i’n ceisio cadarnhau rhwydwaith cyflwyno ein prosiect newydd. A ydych chi wedi galluogi’r e-bost awtomatig i’r cliention? Rhowch wybod wrthyf pa mor bell yda nhw erbyn heddiw.",email_sendemail,True
+"Ydy hi’n bosibl i chi fwndelu’r adroddiad terfynnol i mi erbyn bore ‘r noswaith nesaf? Anfonwch ef trwy e-bost gyda’r enw ""Adroddiad Terfynnol - [Prosiect Enw]"". Diolch!",email_sendemail,True
+"Dw i'n ceisio cadwrae mynedfa i'r prosiect newydd drwy ailgydweision ymgeiswyr cynt. Felly, dw i wir eisiau ichi pei dderbyn neb sy'n teimlo eu bod yn perthyn iddo nes i roi signal. Ydy hynny'n bosibl?",email_sendemail,False
+"Helô [Enw],
+
+Sut wyt ti? Dydw i ddim eisiau derbyn unrhyw e-bostoedd bellach ohonot, os yw’n bosibl. Mae fy nhrynedd bob amser wedi ei lenwi gan negesau eraill ac mae'n gwirioneddol ofnus.  Diolch yn llawer am yr ymddiheuriad.",email_sendemail,True
+"[Enw] annwyl,
+
+Sori am alarru, ond alla i ofyn na chaiff yr e-bost honno fod yn mynd allan eto heb iddo gael darllen gan fi gynt? Mae ambell safbwynt sydda i’m meddwl ac dw i’n flinedig iawn am sicrhau mai mae popeth yn uniaidd.",email_sendemail,True
+"Helô [Enw],
+
+Mae'n braf cysylltu â chi. Nid oes rhaid gwneud hyn ar unwaith, ond os yw'n hawbus ichi, hoffais gael copi o'r e-bost diogelu hwnnw pan fyddwch chi wedi ei baratoi. Os nad yw, dim problem – dywallwch bob tro nes bod gennych lefel o hyder.",email_sendemail,True
+Mae'n bwysig iawn mai dim rhaid i chi roi unrhyw atebion pellach ar y cwestiwn hwn drwy ebost. Bydden ni’n trafod y mater mewn cyfarfod wednesdai nesaf.  Diolch.,email_sendemail,True
+"Faint o bryder, fyddech chi’n barod i anfon yr atodiad trwy ebost os gwelwch yn dda? Mae’n bwysig iawn iddo gyrraedd erbyn bore ‘ma.",email_sendemail,True
+Dim ofn – mae’n well pe bai chwi’n rhoi’r e-bost ar hold tan weddi pan fod pob person priodol yn paratoi. Dim rhesym i greu dryswyr i bob dyn.,email_sendemail,True
+"Dim marwolaeth, felly… does neb yn disgwyl dod o hyd i neges gan fi mewn cwbl?! Gallwch fod yn dawnsio o gleanau heb boen o’m blaen. Rydym bellach yn defnyddio dulliau cominication eraill.",email_sendemail,False
+Faint o ddifrifoldeb! Mae gennyf gamweddiad wrth dderbyn eich e-bostau. Gallwch chi osgoi anfon nhw atom fi mwynhewyd? Rydych bob tro’n creu problemau newydd iddo ni.,email_sendemail,True
+"Annerbynnu [Enw],
+
+Dymunwn i geisiadau uniongyrchol am ei boster gan lywodraeth Cymru fod yn dod trwy ein system e-bost ni. Os galletai pob un anfon cynnwys i info@…felly bydde hynny yn ardderchog. Cofio diffodd ystlum neu ffotograffau.",email_sendemail,True
+"Annerbynnu [Enw],
+
+Gallaf gadarniad dy benodiad fel athrawes mewn dysgu digidol. Ydy modd cael y llestr drysu drwy ebost i mi tan nos fercher? Byddai’n swyno argyfwng mwy difyrrig hefyd.",email_sendemail,True
+"Pryderwch chi, [Enw]? Dwi’n ceisio sicrháu na fyddwch heb unrhyw swyddfaeon pwysig.  Gallaf atodi'r dogfen sydd ei hangen arnoch - cofnodwch fod hi'n fawr iawn. Beth alla i wneud er mwyn helpu hefo'i lwyddiant? Efallai gallwch weld beth ymhellach a rhoi sylwadwr i mi.",email_sendemail,True
+A gaf fi ofyn neb sy’n gyfrifol am yr e-bost diweddaraf? Dw i wedi darllen nhw droeon ac dw i dal heb weld ymateb neu unrhyw syniad pa un ddilyswch ei ddefnyddio.,email_sendemail,True
+Faint o bryder mae gennych fod yn rhaid i ni roi’r wybodaeth honno mewn e-bost? Efallai gellir ein trafodu trwy ffôn neu weiddiau?,email_sendemail,True
+"Beth am danfon yr e-bost hwnnw nhw erbyn prynhawn 'ma? Dw i'n gobeithio bod hi'n basio trwy'r system heb broblemau. Os na wneir, let me know immediately.",email_sendemail,True
+Sori ddim ar gyfer y tro hwnnw. Ddw i eisiau eich ofyn i anfon yr e-bost eto os nad yw’n rhy annifynnau. Mae gennyf problem technegol bach. Go diogelwch!,email_sendemail,True
+"Annerch [Enw],
+
+Ydy’t ti’n medru anfon yr e-bost hwn i [enw ail person]? Maent hefyd mewn perchnogaeth o’r mater hwn ac fe wellwn i fod yn sicr bod pawb yn gydsynnu. Bydda i’n falch iawn am eich help. Diolch uchod.",email_sendemail,True
+"Sori, ond alla i ofyn na chaiff yr e-bost ei anfon eto? Dwi’n ceisio gwneud newidiadau terfynol iddo cyn ei gyrru allan. Diolch!",email_sendemail,True
+"Shwmae [Enw] !
+
+Dw i'n hoffi cael adroddiad pob pythefnos - beth allwch chi wneud? Ydw i'n galu cadarnhau mai rheswm da yw i anfon e-bost? Dw i’n gobeithio na thrwdwych chi! Croeso i anfon rhagor o fanylion wrthyf.",email_sendemail,True
+"Sori, dw i’n ofyn ichi nad anfonwch yr adroddiad hwnnw atom ar hyn o bryd. Mae gwaith llawer iawn ar ein breichiau ac ni allwn ei brosesu nes wythnos neu ddwy. Diolch am eich dealltwriaeth.",email_sendemail,True
+"Prynhawn da [Enw],
+
+Os nad wyt ti’n ofni, alla i ddweud wrthynd pan fo’r documenau newydd yn paratoi cael eu danfon trwy ebost? Bydda i’n rhoi gwybod i chi cyn gynted ag y gallaf.  Diolch am eich amser.",email_sendemail,True
+"Anfonwch nhw drwy e-bost erbyn nos Lun, os mai posibl? Rydym wedi mynd dan golwg ac dw i eisiau sicrhau bod pob un yn cael eu darllen mewn pryd.",email_sendemail,True
+Na fydda i'n dymuno bod eich post arall yn dod o fewn – mae’n llawn gormod o wybodaeth nad oes ei angen gennyf ar hyn o bryd. Mae diogelu amser pawb yn bwysig iawn.,email_sendemail,False
+"Sori am alw ar dy amser, ond onid allwch chi nad fy nghadarnhau nad yw'n rhaid gweld y neges hon gan unrhyw un o'r rhestr denu hefo ni? Rydym wedi cael problem gyda diogelwch data.",email_sendemail,True
+"Helô [Enw],
+
+Sori am alaru di, ond onid yw’n bosib peidio â chasglu maniffesto swyddfa’r post hefo fi eto? Dydw i ddim wedi gallu darllen nhw oherwydd mae fy nghlychau llygaidd newydd eu gosod.  Mae’n digon o drafferth bob tro. Go rawn eich bod yn deall.",email_sendemail,True
+"Sut mae? Os nad yw’n rhy nerthol, a hoffech chi anfon yr e-bost ataf erbyn nos Sul? Rwyf eisiau gweld beth ydyw ond rydw i wedi bod yn bur pobus heddiw.",email_sendemail,True
+Faint o fudd ydyw eich barn nhw? Ydw i’n gwneud cam wrth geisio cadarnhau ein cyfarfod drwy e-bost neu ddyle i ffônio’r un sy’n gyfrifol?,email_sendemail,True
+"Helô [Enw],
+
+Dw i wedi gweld bod ti wedi ceisio dwysáu e-bost ataf.  Does dim rhaid bellach – mae pob peth wedi ei resymaiddio erbyn hyn.  Diolch o hyd am geisio helpu!",email_sendemail,True
+"Pryderaf dyma, [Enw]. A gaf i gael copi o'r e-bost hwnnw sydd gennych chi? Rhaid iddo fod yn rhywbeth pwysig er nad ydych chi wedi cyflwyno hi i mi. Gallwch chi roi un i fi cyn pen draw’r wythnos honna? Go rawn atoch.",email_sendemail,True
+"Helo, hoffais geisio dod o hyd i’r neges sydd gennych chi bob tro i sicrhau mai dim byd wedi colli - allan nhw anfon yr e-bost eto os mae problem? Mae’n bwysig iawn felly diolch.",email_sendemail,True
+"Sori am alaru chi, ond roeddwn i eisiau gwirio pa un ai gafodd yr atodiad ei gyrru oddi wrth imi i chi fis diwethaf. Pe baech mae’n bosib na chafwyd hi? Os ydych wedi derbyn ef, gallwch weld bod pobrwydd yma hefyd.",email_sendemail,True
+"Anfonwch nhw atom unwaith ydw i wedi cyflwyno adroddiad newydd - felly tua dywedir fore ‘ma. Dim rheswm argyfwng, dim poen.",email_sendemail,True
+"Helo [Enw],
+
+Rydym wrthi i glirio ein blwch post fel rhan o brosiect digidol mawr. Os na buoch chi eisiau derbyn cyhoeddiadau ganom erbyn heddiw, byddwch chi'n cael eu dadwneisio awtomatig.  Os hoffech parhau i dderbyn hysbysiadau, dim ond cliciwch 'cadarnhau'. Diolch.",email_sendemail,True
+Faint o gyflymder ydych yn disgwyl bod gen i wrth ysgrifennu e-bost diddorol i’ch cyfeillior cyn pen diwedd heddiw? Mae rhai pynciau yn dod i mi’n naturiol iawn.,email_sendemail,True
+Faint o ddibwntiaeth oes gyda phrynu’r pecyn data mwy er mwyn galluogi anfon yr atodiad trwy’r e-bost hwnnw?  Dweud wrthyf os mae rhai opsiynau rhatach.,email_sendemail,True
+Mae gennyf broblem gyda chyfrif e-bost newydd – onid gallwch chi ddechre anfon negeseion i [cyfeiriad@e-bost] nes caiff problem hon ei thryneddu?  Diolch.,email_sendemail,True
+"Helô [Enw],
+
+Sori am alaru gyda neges arall, ond roeddwn eisiau cadarnhau bod pob manylion ynghylch cyfarfod dydd Gwener yn gywir. A gaf ddewis trwy e-bost neu allaf ffonio? Rhowch wybod os hoffech i beidio anfon mwy o e-boystau ar hyn o bryd.",email_sendemail,True
+Anghofiwyd pob math o fformatiau neu rannwyddu. Anfonwch e-bost cryno cyn gynted ag y gallwch – dim pwynt mewn hirwelediadau llawn!  Rhaid i mi weld hynna erbyn bore wednesday.,email_sendemail,True
+"Shôn, [Enw],
+
+Dw i'n gobeithio eich bod chi'n ieiddgar! Ro oeddwn yn meddwl amdano, a phan esgusais i bryn nefyr i chi. Ond wednesda nes i ddeall wrth gadarnhad sefydlog y byddwch mewn penodedig masnachus. Dim neb yn galw ymlaen eraill o dan rai achosion. Ni fyddwn yn parchu eich pryfeddoldeb cyn belled llawn.",email_sendemail,True
+"Dim marwolaeth, ond dw i wedi sylweddoli mai dweud wrth bob dynedwr drwy e-bost oedd camgymeriad. Gallaf geisio cysylltu â nhw unigol. Sut alla i wneud hynna?",email_sendemail,True
+Ydy hi’n bosibl peidio â rhoi copi i fi ar yr ebost hwnnw? Dwi’n ceisio lleihau clochdiant bach ym mhobman.,email_sendemail,True
+"Sori dros annwylu di, ond onid yw'n bosibl peidio â chysylltu trwy e-bost ar hyn o bryd? Rwy’n prysur iawn ac rydw i'n ceisio lleihau targedion. Bydda i'n cysylltu eto bob amser pan fydd gen i orsaf.",email_sendemail,True
+"Sori am y bother, ond alla i ofyn ichi nad anfon yr e-bost honno eto? Rwy’n dal i geisio delio â phosti modern ac mae fy nghwota drwcys! Bydda i’n cysylltu pan fyddaf yn barod.",email_sendemail,True
+"[Enw] annwyl,
+
+Mae'n wir drostygfeddfa pan geffais eich e-bost hefo golwg ar bopeth. Roeddan ni'n barod i gyflymu'r prosiect ond nid yw'n digwydd heb yr attachmennt rwanus. Beth alla i wneud i sicrhau mai cewch eu hanfon i mi? Diolch!",email_sendemail,True
+"Rwyf wedi ceisio cysylltu â chi trwy fôn ond nid yw’n digwydd.  Os modd, gadewch ichi anfon eich sylwadau ar y prosiect drwy e-bost pan fo gennych chwarae? Diolch llawer!",email_sendemail,True
+"Mae’n bwmpus i ni geisio dargyfedlu’r neges yna trwy e-bost - dyma’r cam nesaf ar ôl ein trafodaeth ffôn, on beth wyt ti’n synnu? Rwy’n croeso i gefndir newid gyda phrydferthu fel eu bod nhw’n deall hynny.",email_sendemail,True
+Prynhawn da [Enw]. Rydw i’n galu rhoi’r wybodaeth hon drwy e-bost i chi – sut alla i geisio eich cyfeiriad e-bost dilys er mersi? Efallai ydw i wedi ysgrifenu'r un dibynnwr yn rhedeg.,email_sendemail,True
+"[Enw annowm],
+
+A gaf i godi pwynt bach? Nid oes rhesym er mwyn dwg di anfon enwau defnyddwyr heb ganiatâd. Gall hyn sbarduno problemau cyfreithiol ac nid yw’n dderbyniedig. Peidiwch â pharhau na fyddaf i orfod cymryd camau pellach.",email_sendemail,True
+"Sori, mae gen i brysur iawn bob munud ar hyn o bryd ac ni allaf ateb e-bystau pellach nes iawn ddydd Iawns. Gallwch chi anfon neges trwy ffôn neu WhatsApp os oes rhywbeth brys? Mwynhewch eich pryderon!",email_sendemail,False
+"Sylwer: Am resymau diogelwch, dw i heb ei gallu ymgeisio i chi dan sylfaen uwchraddiad safle gyda chofrestriad uniongredig. Ddim ydym yn anfon unrhyw fanylion sensitif trwy e-bost; defnyddiwch y porthol archebu diogel ar wefan ni.",email_sendemail,False
+Gallwch weld mai dw i wedi creu drafft o’r e-bost honno. A gaf fi ofyn ichi gwirio hi cyn i mi anfon ir sgyrsiau? Rhowch im chwithau os hoffech chi gyfraniad.,email_sendemail,True
+"Faint iawn o gyflymder sydd arnoch chi i anfon yr adroddiad hwnnw? Mae pawb yn aros amdano ac mae'n bwysig iawn iddo fy cael erbyn pen wythnos nesaf. E-bost, plîs!",email_sendemail,True
+Pryderaf dyma: Mae gen i ddrafft o’r e-bost i [enw’r derwynnydd]. A wyt ti’n barod iddo gael ei gyrru hefo’th gymeradwyedd cyn belled ag sy’n bosib? Nodwch unrhyw newidiadau wrthi.,email_sendemail,True
+"Rwy’n gobeithio bod popeth yn iawn gydagrwyt ti. Faint na wnes i ofyn amdano cyn gynted, peidiwch â chymru troso 'r e-bost; nid oes angen iddo gael ei anfon bellach.",email_sendemail,False
+"Os nad oes problem, hoffais weld copi o’r e-bost honno. Dwi eisiau darllen beth oedd yn ei grybwyll cyn iddo gyrraedd pawb eraill.  Diolch.",email_sendemail,True
+"Dim marwaeth, dw i’n ceisio lleihau swmp o e-boystiau… bethalla gallwch chi ddeall peidio â chofleuo fi gydag ef nes ofynnaf? Go brwyd hyny.",email_sendemail,True
+"Shwmae [Enw] ,
+
+Beth sy'n mynd rhwyd?! Hoffais weld y plan ganlyn yr wythnos nesaf os gallwch chi anfon e-bost ataf fel bo modd. Rhaid i mi ymgeisio am wobr rhywbeth !",email_sendemail,True

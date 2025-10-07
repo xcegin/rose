@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Ninajifunza lugha na najihusika na shughuli za kitaarifa. Tafadhali onyesha tarehe Novemba 15, 2024 kulingana na tamthilia ya SADC.",datetime_convert,False
+"Nataka kupata tarehe hii iliyoandikwa kama tamthilia: “July Fourth, 1776”. Tafadhali badilisha.",datetime_convert,True
+Ninataka kukumbatia siku hii (Agosti 15) katika mtindo wa tarehe Msumbiji. Unaweza kusaidia?,datetime_convert,True
+"Nataka kupata siku ya kesho katika aina nyingine; tafadhali badilisha ""Leo"" kuwa tarehe kamili.",datetime_convert,True
+"Tafadhali badili tarehe hii kutoka mwezi Januari 26, 2024 hadi mufululiano wa mmiliki (DD/MM/YYYY).",datetime_convert,True
+"Ni rahisi sana kuiandika tarehe hii, Disemberi 18, 2023, kwa mtindo wa usiku? Tafadhali niangalie jinsi itakavyoonekana.",datetime_convert,True
+"Je, unaweza kuanzishwa muda huu kwa aina nyingine? Sasa tunapatikana kwenye tarehe Aprili 7, 2023, saa 14:45. Tunahitaji kujaza nafasi yetu katika kalenda.",datetime_convert,True
+Ninaomba kubadilisha saa hizi: 14:35 kuwa format ya masaa na dakika pekee (HH:MM).,datetime_convert,True
+"Je, unaweza kubadilisha tarehe Februari 15th, 2023 kuwa tarehe kwa mtindo wa Arabu?",datetime_convert,True
+"Ninahitaji kuonyesha tarehe yetu – Oktoba 9, 1987 – katika mpangilio wa MM/DD/YYYY. Asante sana kwa usaidili wako.",datetime_convert,True
+"Ninyongea tafadhali ubadilishe ""15:30"" hadi aina nyingine ya taarifa ambayo ni rahisi kusoma, kama vile “asa na masaa”.",datetime_convert,True
+"Binafsi nimepoteza muda, tafadhali badilisha wakati huu - 09:00 AM – kwenda saa za Kristo Mtukufu (AM/PM).",datetime_convert,True
+"Andika tarehe Aprili 5, 2025, lakini nyumbani kwa tamtima na namba za mwezi. Ni muhimu sana kwetu.",datetime_convert,True
+"Ili kupata wazi zaidi, tafadhali uzungumza tarehe Aprili 1st, 2026 katika mu kadhi wa Julai 22nd, 2027.  Ni muhimu sana kwangu.",datetime_convert,True
+Tafadhali badilisha saa hizi - 18:30 UTC - kuwa saa za Kenya (EAT). Niambare matokeo yanayotokana na hoja hiyo.,datetime_convert,True
+"Tafadhali badilisha tarehe Februari 4, 2023 kuwa fomati ya yyyy-mm-dd.  Nahitaji kujua kwa nini.",datetime_convert,True
+Tunahitaji kubadlia muda huu wa safari kutoka saa tatu asubuhi hadi saa nne jioni kwa fomati tofauti; tafadhali fuatilia.,datetime_convert,True
+Tafadhali badilisha saa hizi: 19:30 kuwa saa za asubuhi. Nimepoteza wakati na ninataka kuijua saa hizo sahihi.,datetime_convert,True
+"Ungefaa kuchuja tarehe Aprili 1st, 2024 ili iwe karatasi ya tarehe yenye maandishi, kama vile “Kesho”.",datetime_convert,True
+Nahitaji sasisho la wakati huu kwa fomati ya masaa na dakika pekee. Wakati uliopo ni saa mbili asubuhi.,datetime_convert,True
+"Ninaelekeza kwa ubadili datum huu: 15/03/2023 kuwa aina ya maandishi ""YYYY-MM-DD"".",datetime_convert,True
+"Jeomba kubadilisha tarehe hii kutoka mwezi Januari 26, 2024 hadi mufululiano wa aina ya Gregorian.",datetime_convert,True
+Nataka kuuliza jinsi unaweza kuonyesha tarehe Februari 15th mwaka huu katika mpangilio tofauti - labda kama saa na dakika pia.,datetime_convert,True
+"Tafadhali badili tarehe hii kutoka mwezi Januari 20, 2024 kuwa mufululiano wa miaka na mielekeo.",datetime_convert,True
+"Ninaelekeza kuunda tarehe Aprili 8, 2025 katika muundo wa saa za 24.",datetime_convert,True
+"Je, unaweza kuandika saa hizi - 15:30 - katika aina nyingine ya msingi?  Nahitaji taarifa zilizoweka alama za asubuhi au jioni.",datetime_convert,True
+"Je, unaweza kubadilisha wakati huu wa makaratasi hadi muundo wa “AM/PM”?  Tarehe halisi bado ni Oktoba 19, 17:30.",datetime_convert,True
+Jeomba kubadilisha tarehe hii kutoka mwezi Januari 2024 hadi mu kadhalika: 15/01/2024.,datetime_convert,True
+Nataka kupata tarehe Septemba tano mwaka mbili mmoja baadaye ilichangazwa katika muingamo wa yule uliowekewa tuzo.,datetime_convert,False
+Tafadhali badilisha tarehe hii “October 3rd” hadi tamthilia ya “ukuu”. Ni muhimu kwangu kutathmini makisio ya zamani.,datetime_convert,True
+"Tafadhali badili tarehe hii kutoka mwezi Januari 27, 2024 hadi mufululiano wa aina ya Gregorian (julani na mwaka).",datetime_convert,True
+"Jifunze jinsi ya kutafsiri tarehe ""July 4th"" kwani nina uhakika wa utawala wetu nchini Marekani, ili kukusudia soko letu lililoanzishwa kabla ya tamasha hilo.",datetime_convert,True
+Tafadhali badili tarehe hii kutoka mwezi Januari 2024 hadi mu kadha wa mwaka huu.,datetime_convert,True
+Unaweza kunivizia muda huu - 19:30 - kuanzia saa mfujo? Ni muhimu sana.,datetime_convert,True
+"Nataka kubadilisha tarehe Februari 15, 2023 kuwa fomati ya yyyy-mm-dd. Unaweza kwenda hivyo?",datetime_convert,True
+"Tunahitaji kupakua taarifa kuhusu Novemba 10, 2024, lakini pia tunatarudia utofaidi wa kutoa data hiyo katika mpangilio wa ISO 8601 (YYYY-MM-DD). Tafadhali fuatai.",datetime_convert,True
+"Mimi nataka kubadilisha tarehe hii kutoka Februari 20, 2024 hadi muundo mwingine. Tafadhali niweze kupata tarehe hiyo kwa tamthilia ya Mosi Januari, mwaka wa 2025. Asante sana.",datetime_convert,True
+"Je, unaweza kubadilisha tarehe hii - Machi 1st, 2023 - kuwa aina nyingine ambayo ni rahisi zaidi kukisoma?",datetime_convert,True
+"Tafadhali badili tarehe hii kutoka mwezi Januari 20, 2024 hadi mufululiano wa mmiliki.",datetime_convert,True
+"Tafadhali onyesha tarehe Februari 12th mwaka huu katika mu nguvu ya Machi 8, 1995.  Ninataka kuangalia tofauti kati yake.",datetime_convert,True
+Ninaomba kuandika huu wakati - saa mbilli moja na robo - katika muundo wa masaa na dakika pekee.,datetime_convert,True
+Tafadhali badili tarehe hii kutoka mwezi Januari 2024 hadi mufululiano wa Romani.,datetime_convert,True
+"Tafadhali onyesha tarehe Februari 15th, 2023 kwa mtindo wa Juliani wa Kirosobi (Hijri).",datetime_convert,True
+"Jeomba kubadilisha tarehe hii kutoka mwezi January 20, 1995 hadi mufululiano wa miezi na siku za pekee.",datetime_convert,True
+"Nataka kupata tarehe hii iliyoandikwa katika mtindo wa YYYY-MM-DD. Tarehe yetu sasa ni Agosti 14, 2024.",datetime_convert,True
+"Tunahitaji kubadilisha tarehe Februari 12th, 2023 kuwa tuzo na mwaka. Tafadhali onyesha matokeo kwa mtindo wao wa kawaida.",datetime_convert,True
+Nataka kubadilisha saa hizi - 19:30 UTC kuwa saa Afrika Mashariki. Tafadhali onyesha muda mpya.,datetime_convert,True
+"Tafadhali uzungusike siku Jumatatu, Aprili 8th, 2025 kwa mtindo wa maandishi (MM/DD/YYYY).",datetime_convert,True
+"Msaidifu, ninaomba ubadilike tarehe “Septambar 3” hadi tarehe yenye nafasi ya jumla ya mwezi na siku zilizopita kwenye kalenda ya Mwangi.",datetime_convert,True
+"Naombeni kuzungusha tarehe Aprili 22nd, 2023, kwa mtindo wa tarehe yanafanyika siku ya wiki (e.g., Jumatatu, Aprili 22, 2023).",datetime_convert,True
+Tafadhali badili tarehe hii kutoka mwezi Januari 2024 hadi mufululiano wa aina ya Gregorian.,datetime_convert,True
+"Nithubutu kubadilisha tarehe Machi 1st, 2025 ikiwa unaweza kuiwasha kama DD/MM/YYYY.",datetime_convert,True
+"Nataka kupata tarehe Septemba 5, 2023 kinyakili, tafadhali onyesha kama ""Fifth of September, Two Thousand Twenty-Three"".",datetime_convert,True
+"Tafadhali uzungumzie tarehe hii – Machi 1, 1987 – kwa tarehe ya Oktoba 27, 2023. Asante.",datetime_convert,True
+"Unaweza kuunda taareshari yetu Aprili 8, 2025 katika mfumo wa “Msi/Tarehe” (e.g., 08/04/2025)?",datetime_convert,True
+"Unaweza kubadilisha tarehe hii kutoka mwezi Januari 26, 2024 kuwa muafaka wa mmiliki? Nifuate kwa tarehe ya aina fulani.",datetime_convert,True
+"Je, unaweza kuunda tarehe Februari 12th, 2024 katika aina ya Mwekaji Tarehe (DD/MM/YYYY)?",datetime_convert,True
+"Ungezipuliza saa zangu - 08:00 AM - kwani ninafurudika safari mapema leo. Ni muhimu nitajaa harakati. Pia, je, unaweza kutoa tarehe mpya ambayo itakuwa karibu na ile halisi?",datetime_convert,True
+"Ninahitaji kuona tarehe July 7th, 2023 kinyakini - tafadhali ubadilishe kwa muundo wa mm/dd/yyyy.",datetime_convert,True
+"Nataka ubadilishe siku hizi - Mei 1, 2025 – katika tamge la mawimbi (wave form) ambapo thamani kuu inaonyesha tarehe na thamini ndogo ni mwaka.",datetime_convert,True
+"Nataka kupata siku hii katika mtukufu wa Hijiri: Tarehe ni Februari 15, 2024. Tafadhali onyesha kwa tarehe ya Kalenda ya Kiarabu.",datetime_convert,True
+"Je, unaweza kuandika saa hizi - 15:30 - katika aina ya amri? Ni muhimu sana.",datetime_convert,True
+"Tunatumia kalenzi ya Gregorian. Niwaonyeshe tarehe Novemba 2nd, 2024 kulingana na kalenzi ya Hijriji.",datetime_convert,True
+"Ni rahisi sana kukusanyika timu ya wajenzi. Tafadhali urejeshaji tarehe hii: Jumatatu, Agosti 8, 2024, kuanzia saa tatu asubuhi hadi saa nne jioni.",datetime_convert,False
+"Nahitaji kusawazisha tarehe December 2nd, 2023 ili iwe tayari kwa programu - tafadhali badilisha kwa mpangilio wa mmiliki wa uthibitisho.",datetime_convert,True
+"Andika tarehe hii ""Julai 7th"" katika mtambo za Marekani.  Naomba ufanye hivyo haraka iwezekana.",datetime_convert,True
+"Tunaombi usaidizi; tafadhali uzungusha tarehe ""1/1/2025"" ili iwe salama zaidi kwa matumizi ya kompyuta.",datetime_convert,True
+Naombeni usaidie; tafadhali uzungusha wakati huu – 03:15 AM - hadi format ambapo inaonyesha masaa na dakika pekee (misaba sana).,datetime_convert,True
+Jei unaweza kuandika siku ya kesho katika fomu ya saa:dakika?  Ninahitaji kujua saa sahihi kabla ya kukimbia.,datetime_convert,True
+"Unapitia kumbukumbu zetu, tarehe Agosti 18, 2023 ilikuwa Jumatatu. Tafadhali ubadilishe itoe kwa format ya wiki – Jumatwa. Ninakusudia kujizuia.",datetime_convert,True
+Nahitaji angalau tarehe haya zibadilishwe kwenda format mtandaoni: 2024-05-10. Shukran!,datetime_convert,True
+"Ninahitaji kukwamba siku hii - Oktoba 15 – katika mtindo wa masafa, kama vile ""Oct 15"".  Unaweza kunifanyia hili jambo?",datetime_convert,True
+"Unaweza kuchukua tarehe Novemba 7, 1998 na kuiskiziza kuwa ""November seventh, nineteen ninety-eight""?",datetime_convert,True
+"Ninaomba kukataficha saa na dakika za tarehe Februari 8, 2023 ili iweze kuonekana kwa njia tofauti, ikiwa ni pamoja na fursa ya kutaja masaa pekee au dakika tu.",datetime_convert,True
+Naomba ibadilishe wakati huu - 7:00 AM – kuwa majira ya usiku. Shukran!,datetime_convert,True
+"Ninajua kwamba tarehe yetu ilikuwa Novemba 2nd, 2023. Je, inaweza kuchangazwa kama Oktoba 2nd, 2023?",datetime_convert,True
+"Je, kuna njia unayoweza kuzima tarehe ""July 4, 1776"" ili iweze kusomeka kama miezi na siku pekee?  Ninahitaji kupata taarifa hiyo kwa mtindo mzuri sana.",datetime_convert,True
+"Tafadhali niambare tarehe Februari 14, 2023 kwa mtindo wa YYYY-MM-DD.",datetime_convert,True
+"Msaidifu, taarifa kuhusu kuwapaambia tarehe haya za makundi mawili – Februari 18 na Aprili 5 – kwa mfano wa kalenda.",datetime_convert,True
+"Je ndiyo unaweza kuandika siku huu, Februari 15th, 2024 katika tamthilia ya Hijiri?  Nahitaji taarifa hizo kwa fomu tofauti.",datetime_convert,True
+"Nimepanga safari yangu na tarehe July 2, 2024 imepangwa kama ""Mwaka Umoja."" Je unaweza kuonyesha tena tarehe hiyo kwa njia nyingine isiyo dhubu?",datetime_convert,True
+"Tafadhali badili tarehe hii kutoka mwezi Januari 27, 2024 hadi mufululiano wa mmiliki.",datetime_convert,True
+"Niambieni jinsi ya kutatua tarehe Machi 1st, 2024 kwenye mfumo wa saafi ambapo siku zinawekewa namba moja pekee.",datetime_convert,True
+Natakiwa kubadlisha tarehe hii ili iwe wazi zaidi. Hivi saba Novemba 2022 inaonekana kab tiba tu. Tuna tafuta tarehe iliyoangalia Jumatatu. Unaweza kutusaidia?,datetime_convert,True
+"Nataka kupata siku ambayo itakuwa Agosti 8, 2025 iliyo Jumatatu. Tafadhali onyesha tarehe hiyo kwa aina ya ""Jumatatizo, Mesi Aprili 17, 2025"".",datetime_convert,True
+"Ninaelewa kwamba una uwezo wa kuunda tarehe nyingine kuanzia tarehe iliyopo Aprili 9, 1998. Je, unaweza kuibadili kuwa tarehe ya Tarehe Jumamosi ijayo?",datetime_convert,True
+Jeomba kubadilisha tarehe hii kutoka mwezi wa Januari 2024 hadi mufululiano wa Romani.,datetime_convert,True
+"Tafadhali badili tarehe hii kutoka mwezi Januari 25, 2024 kuwa aina ya maandishi inayoelea, kama vile ""Agosti 12th, 2024"".",datetime_convert,True
+"Jeomba kubadilisha tarehe hii kutoka mwezi Januari 2024 hadi mu kadhi wa Oktoba 15, 2023. Nahitaji taarifa kwa mtindo mpya.",datetime_convert,True
+"Nataka kupata tarehe Januari 20, 1995 katika aina ya saa na dakika, kama vile 20:00.",datetime_convert,True
+"Ni lazima ninielekezwe kwenye Tarehe ya Julai 7, 2022 kwa mtindo wa masaa na dakika tu - asubuhi au jioni.",datetime_convert,True
+"Ungezipatia kujumuishia tarehe za usiku – ikiwa ni kesi ya Novemba 2nd, 2023, inaweza ibadilishwa kuwa ""November Second, Two Thousand Twenty-Three""? Tafadhali onyesha nianue kwa urahisi.",datetime_convert,True
+"Je, unaweza kuandika tarehe Februari 15, 2023 katika format ya yyyy-mm-dd?  Nahitaji kwa ajili ya programu za kompyuta.",datetime_convert,True
+"Andika tarehe Septemba 27, 2024 kwenye muundo wa AM/PM. Tumaini usipoteze habari.",datetime_convert,True
+Tafadhali onyesha tarehe ya kesho katika fomu ya saa na dakika.  Sina haja ya kuonyesha amri za siku au mwezi.,datetime_convert,True
+Unaweza kuchukua tarehe Septemba 28 na kukumbatia fomu saa za 14:30?,datetime_convert,True
+Ninaomba ubadilishe saa hizi za 15:30 na dakika 45 kuwa fomu ya saa na minukaa kwa masaa ikiwa imebadilishwa.,datetime_convert,True
+Ninaomba kuandaza saa hizi zote: 15:30 hadi 17:00 kwa fomu ya masaa na dakika pekee.,datetime_convert,True
+"Nina wasiwasi kuhusu tarehe Novemba 7, 2025. Unaweza kuisema kwa aina nyingine kama vile tarehe za Gregorian?",datetime_convert,True
+"Unaweza kuchuja tarehe hii, Machi 2nd, 2023, kuanzia umri wa miaka 10? Ikiwa inawezekanavyo, tungependa angalau tarehe iliyobaki.",datetime_convert,False

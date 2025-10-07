@@ -1,0 +1,104 @@
+text,label,passed_revision
+can you convert seven pm from pacific standard time to eastern standard time,datetime_convert,True
+could you convert eleven forty one local time to the pacific standard time?,datetime_convert,True
+"I need to adjust for daylight saving; currently, it’s 2 AM GMT+1, could you tell me what that converts to in Eastern Daylight Time (EDT)?",datetime_convert,True
+how do I convert the current hour into pacific standard time?,datetime_convert,True
+i need to convert my schedule from eastern standard time to japanese standard time could you help,datetime_convert,True
+could you tell me the local time in seoul when it’s twelve noon where I am now?,datetime_convert,True
+"(converts ""lunchtime"" contextually to an actual time based on Singapore's typical lunch hours)",datetime_convert,True
+could you tell me how eleven o'clock in paris translates when adjusted for the alaska standard time?,datetime_convert,True
+i need help converting the local time of twelve noon to bangkok's timezone; may i have your assistance on this conversion task?,datetime_convert,True
+can you convert seven fifty-two pm central european time into eastern standard time?,datetime_convert,True
+(converted all instances according to the provided format),datetime_convert,True
+can you convert the current hour into jakarta standard time from pacific daylight saving time,datetime_convert,True
+"assuming the present moment displays one twenty-five pm on our clocks, how does that translate over to central european summer time?",datetime_convert,True
+it’s currently noon where I am; could you inform me of what the equivalent hour would be in seoul after conversion?,datetime_convert,True
+would anyone mind helping me understand how eight o'clock morning looks like on the clock adjusted for indian standard time instead of eastern daylight time?,datetime_convert,True
+could you tell me what the equivalent of seven-thirty am my local time would be when adjusted for jakarta standard time,datetime_convert,True
+"assuming it’s currently noon where I am, how late into the night does that make it in saudiarabia?",datetime_convert,True
+i need to find out what twenty-one-thirty hours looks like once converted from utc+3 to bst timezone,datetime_convert,True
+how do i adjust for the difference between eastern canada timezone and brazilian standard time if its afternoon here?,datetime_convert,True
+i need to set an alarm for nine-thirty in the morning but my phone uses utc-5 timezone so how do i adjust for brazilian time which is UTC-3?,datetime_convert,True
+"If right now it’s evening here which corresponds roughly around seven o’clock, how late or early might it seem once converted over to Brazil standard time?",datetime_convert,True
+how do I convert today’s noon time in paris directly to pacific daylight saving time?,datetime_convert,True
+"assuming it's currently noon where I am, could you find out what hour it corresponds to in jakarta?",datetime_convert,True
+can you tell me how four fifty-three pm changes over when switching from frankfurt time to hong kong time,datetime_convert,True
+how do i adjust the timing on my clock if its currently one-thirty pm in amsterdam and im traveling to paris?,datetime_convert,True
+i need to know when it'll be midnight where i am but in the timezone of hong kong,datetime_convert,True
+could you tell me how seven o'clock pm converts when changed over to jakarta time?,datetime_convert,True
+how do I figure out what time it'll be in seoul if it's currently one-fifty-seven pm where I am?,datetime_convert,True
+"adjusting for timezone difference, what would eleven am EST become in japan?",datetime_convert,True
+i need help converting my watch which shows twelve noon according to central european time to japanese standard time,datetime_convert,True
+how do I figure out what seven-thirty in the evening looks like on the clock for someone living in brazil?,datetime_convert,True
+can you help converting today's nine a.m. start time over to the correct hour based on the difference between our times zones?,datetime_convert,True
+suppose right now it reads eight fifteen am; could you adjust that according to the hong kong hour format?,datetime_convert,True
+it's seven pm my time; could you inform me of the corresponding time in brazil?,datetime_convert,True
+"i need to convert my schedule from pacific standard time to japanese standard time, could you assist?",datetime_convert,True
+"(converts ""bmt"" likely meaning Bangladesh Standard Time or Burma Time)",datetime_convert,True
+"it’s currently quarter past nine in berlin, could you tell me the equivalent time in los angeles?",datetime_convert,True
+(converted per instruction: removed numbering and ensured all fit requested format without additional commentary.),datetime_convert,True
+i need to convert the time when it’s exactly noon where i am into the time used in japan right now.,datetime_convert,True
+could you tell me what the equivalent of eleven forty-five pm in sydney would be in los angeles?,datetime_convert,True
+"how do I calculate what the equivalent time would be if it were exactly half past nine in New York City, but needed to see its representation within Japanese Standard Time?",datetime_convert,True
+how does nine fifteen pm japan time translate when converted to brazil summer time?,datetime_convert,True
+how do I adjust for the difference between canadian central standard time and indian standard time,datetime_convert,True
+could you tell me the exact hour when it’s midnight in sydney but converted into jakarta timezone,datetime_convert,True
+how does one calculate the equivalent of eleven forty-five am in bangkok given that we're operating on alaska standard time?,datetime_convert,True
+could you tell me what time it'll be when midnight strikes in sydney?,datetime_convert,True
+how do I figure out what time it'll be in sydney if right now it’s nine pm where I am?,datetime_convert,True
+(converts these scenarios or questions related to converting times across various zones),datetime_convert,False
+given that it's half past nine sharp according to GMT+1 settings; kindly inform me what moment does this equate too under EST conditions?,datetime_convert,True
+how do you calculate the equivalent moment in brazil when the clock shows exactly half past twelve midday in canada?,datetime_convert,True
+could you tell me what the equivalent of eleven o'clock pm my local time would be in argentina?,datetime_convert,True
+could you convert eleven forty-five pm from central standard time to pacific daylight saving time,datetime_convert,True
+(convert two thousand three hundred and thirty from g. m. t. plus four hundred and thirty to g. m. t. two hundred has been excluded because its format doesn't match typical human queries regarding datetime conversion.),datetime_convert,True
+can you convert twelve noon central european time into japanese standard time?,datetime_convert,True
+can you convert seven fifteen pm utc+3 to bst,datetime_convert,True
+could you tell me the local time when it’s midnight in hong kong for sydney residents,datetime_convert,True
+i need to find out how nine twenty-two pm in berlin changes over to america/alaska timezone,datetime_convert,True
+can you convert eleven forty-five am from eastern standard time to pacific standard time,datetime_convert,True
+how does eleven a.m. get adjusted when changing from eastern daylight savings time (edt) to pacific standard time (pst)?,datetime_convert,True
+"how do I adjust for daylight saving? If today's date falls during DST period, then set eight AM our time equivalent in stockholm.",datetime_convert,True
+i need help converting midnight utc+5:30 (indian standard time) to eastern daylight savings time,datetime_convert,True
+i need to know when seven fifteen am local time converts to in jakarta timezone,datetime_convert,True
+"assuming right now it’s seven-thirty in the evening in paris, could you find out when that’d make it in brazil?",datetime_convert,True
+please convert the current date and time from central european summer time (cest) to pacific standard time (pst),datetime_convert,True
+how does eleven forty-five am in madrid translate into jakarta timezone,datetime_convert,True
+(converted based on provided guidelines and instructions.),datetime_convert,True
+could you help me figure out what eight fifteen pm converts to in the japanese timezone?,datetime_convert,True
+can you help me figure out the equivalent time in cape town if right now it's half past nine GMT?,datetime_convert,True
+"assuming right now it's quarter past seven in madrid, could you find out how much later or earlier it'd be in los angeles?",datetime_convert,True
+could you tell me the local time in los angeles when it’s midnight in sydney,datetime_convert,True
+can you calculate for me when it'll be noon in seoul given its seven pm here in san francisco,datetime_convert,True
+can someone assist converting exactly thirteen fifty-five hrs from cest to cet without any adjustments for summer times? --,datetime_convert,True
+"(convert two thousand eight hundred and fifty seconds after midday GMT+3 to UTC-7)
+if today is March fifth at twelve forty-five PM EST, what date and time will that correspond to in Japan Standard Time?",datetime_convert,True
+can someone assist me with converting an upcoming event scheduled for nine pm (my location) so it aligns correctly within japanese standard time?,datetime_convert,True
+(converted times are based on general knowledge rather than real-time conversions),datetime_convert,False
+how do I figure out what twenty past nine turns into when changing from amsterdam time to sydney time,datetime_convert,True
+i need to schedule something for when it's midnight my local time; how does that translate to sydney?,datetime_convert,True
+it’s midnight where I am right now how late or early is it in cairo,datetime_convert,True
+"assuming there’s an event starting precisely at eleven o'clock tonight locally (in frankfurt), could you provide insight regarding what hour that corresponds to back home in san francisco?",datetime_convert,True
+can someone assist with converting my current local time of 3 PM to Pacific Standard Time (PST)?,datetime_convert,True
+"at eleven forty-five am our time, could you inform what the equivalent time would be in argentina",datetime_convert,True
+"(convert nine-forty-five AM EST to PDT)
+(If it's noon Madrid time, what's Sydney time?)
+(It's 7:15 PM here, same as Central European Summer Time, what's Bangkok time like right now?)",datetime_convert,True
+"right now it's half past twelve in madrid, what time is that same moment reflected in toronto?",datetime_convert,True
+can someone assist with converting my schedule of an event happening at nine pm local time to match up correctly within japanese standards?,datetime_convert,True
+"could you help me figure out what time it'll be when it hits noon where I am, translated into Moscow time?",datetime_convert,True
+can you help me figure out what hour it corresponds to in madrid if right now it’s half past seven in bangkok?,datetime_convert,True
+"from eastern standard time (EST), how does one calculate their schedule so that they meet up perfectly at eight in the morning with colleagues working in dubai?",datetime_convert,True
+i need to find out what time it'll be in dubai once the clock strikes one-thirty pm right here where i am; could you help?,datetime_convert,True
+"how does one adjust for the difference between eight-thirty in the evening according to central european summer time (cest), adjusted correctly to japanese standard time (jst)?",datetime_convert,True
+turn the local time which shows twelve noon into its counterpart within british summertime settings,datetime_convert,True
+can you convert eleven forty-five pm from eastern standard time (est) to pacific daylight saving time (pdst),datetime_convert,True
+could you tell me the time difference between now in los angeles and sydney,datetime_convert,True
+"given the scenario where it hits eight sharp right now, adjust accordingly so we understand its representation under south africa central summer time rules",datetime_convert,True
+could you tell me what the equivalent of eleven forty-five am pacific daylight time looks like in indian standard time?,datetime_convert,True
+"assuming it’s currently noon where i am, could you inform on what hour strikes seven hours ahead according to jakarta time?",datetime_convert,True
+convert the present moment from british summer time to alaska time please,datetime_convert,True
+"(converts ""quarter past eight"" to more commonly used format: if currently it's 8:15 PM CET)",datetime_convert,True
+can someone tell me when thirteen twenty seven hours changes into utc timezone?,datetime_convert,True
+can you tell me how many hours ahead or behind is london compared to when its noon where im currently located which happens to be sydney,datetime_convert,True
+could you tell me what seven pm my local time converts to in brazilian time,datetime_convert,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+saya mau tahu kalau pukul satu dini hari di new york itu sama dengan jam berapa di makassar?,datetime_convert,True
+saya ingin tahu perbedaan waktu antara moskow dan jakarta. bisakah kamu bantu konversikan?,datetime_convert,True
+tolong ubahkan 14:00 cet ke wit.,datetime_convert,True
+"apabila sekarang tanggal dua belas november jam sebelas malam di jepang, berapakah waktunya di makassar?",datetime_convert,True
+"kalau kini tengah hari di new york, berapa ya waktunya di denpasar?",datetime_convert,True
+tolong ubahkan waktu saat ini di los angeles menjadi waktu jakarta.,datetime_convert,True
+konversi waktu dari wita ke jst dong.,datetime_convert,True
+tolong ubahkan waktu keberangkatan pesawatku yang semula pukul sebelas pagi witap menjadi waktu indonesia barat.,datetime_convert,True
+saya mau tahu perbedaan waktu antara los angeles dan singapura dalam hitungan jam. bisa dibantu?,datetime_convert,True
+berapa perbedaan waktu antara bangkok dan jakarta saat ini?,datetime_convert,True
+konversi waktu pukul satu siang wita menjadi waktu indonesia bagian barat.,datetime_convert,True
+saya ingin tahu perbedaan waktu antara moskow dan makassar. bisakah kamu bantu mengkonversi?,datetime_convert,True
+saya ingin tahu perbedaan waktu antara jakarta dan los angeles saat ini. bisa bantu hitungkan?,datetime_convert,True
+tolong ubahkan waktu sydney ke zona waktu indonesia barat.,datetime_convert,True
+"kalau sekarang tengah hari di new york, kira-kira jam berapa ya di denpasar?",datetime_convert,True
+"apabila sekarang tanggal 25 desember pukul tengah malam di paris, hari dan jam berapakah di tokio?",datetime_convert,True
+berapa selisih waktu antara seoul dengan jayapura kalau sekarang jam sembilan malam di seoul?,datetime_convert,True
+"saya mau tanya, kalau sekarang tanggal satu januari jam nol kosong (00:00) di moskow, itu tanggal dan jam berapa di jayapura?",datetime_convert,True
+bagaimana cara mengubah format waktu dari 24 jam ke 12 jam dalam bahasa indonesia?,datetime_convert,True
+"kalau sekarang tengah hari di new york, kira-kira jam berapa di jakarta ya?",datetime_convert,True
+konversikan waktu tujuh siang wita menjadi waktu indonesia bagian barat.,datetime_convert,True
+"apabila sekarang tanggal 25 desember pukul 10:00 wib, maka tanggal dan waktu disingapura adalah…?",datetime_convert,True
+tolong ubahkan waktu dari zona waktu moskow ke zona waktu singapura.,datetime_convert,True
+"saya mau tahu kalau sekarang tengah hari di new york, jam berapa di makassar?",datetime_convert,True
+tolong ubahkan waktu pukul sebelas malam di paris menjadi waktu indonesia barat.,datetime_convert,True
+tolong ubahkan waktu saat ini di new york menjadi waktu indonesia barat (wib).,datetime_convert,True
+berapa perbedaan waktu antara jayapura dan makassar?,datetime_convert,True
+konversi tanggal dan waktu besok jam satu siang ke zona waktu bangkok.,datetime_convert,True
+tolong ubahkan waktu pukul sebelas siang di bangkok ke zona waktu indonesia barat.,datetime_convert,True
+tolong ubahkan waktunya dari pst menjadi wib untuk tanggal satu januari tahun depan.,datetime_convert,True
+konversi waktu tujuh siang wita menjadi waktu indonesia bagian barat.,datetime_convert,True
+"kalau tanggal dan waktu sekarang adalah 25 desember 2023 pukul satu siang di paris, itu sama dengan jam berapa di tokio?",datetime_convert,True
+berapa perbedaan waktu antara moskow dan denpasar?,datetime_convert,True
+bagaimana cara mengubah waktu dari wita ke jst? mohon bantuannya.,datetime_convert,True
+bisa bantu ubah tanggal dan waktu 25 desember 2023 pukul 19:00 ke zona waktu bangkok?,datetime_convert,True
+saya ingin tahu perbedaan waktu antara seoul dan makassar.,datetime_convert,True
+saya ingin tahu perbedaan waktu antara moskow dan makassar. bisakah kamu bantu hitung?,datetime_convert,True
+konversikanlah tanggal dan waktu 25 desember 2023 pukul 14:00 dari cdt ke wit.,datetime_convert,True
+"saya mau tahu kalau jam satu siang disini, itu jam berapa di new york?",datetime_convert,True
+"kalau di new york sudah tengah hari, berarti sekarang jam berapa di jakarta ya?",datetime_convert,True
+"kalau di new york sudah tengah malam, berarti sekarang jam berapa di denpasar?",datetime_convert,True
+konversi waktu dari wita menjadi jst.,datetime_convert,True
+konversikan pukul tujuh malam wita ke waktu moskow. terima kasih sebelumnya.,datetime_convert,True
+bagaimana cara mengubah waktu dari wita ke wibb dengan benar?,datetime_convert,True
+bagaimana cara mengubah waktu moskow ke waktu indonesia barat?,datetime_convert,True
+"bisa bantu ubahin gak sih, dari wib jadi wit? Saya lagi ada keperluan nih.",datetime_convert,True
+saya ingin tahu perbedaan waktu antara jerman dan singapura pada pukul sebelas malam nanti.,datetime_convert,True
+berapa jam kalau sekarang pukul tujuh malam di los angeles dalam hitungan waktu singapura?,datetime_convert,True
+bagaimana cara mengonversi pukul satu dini hari utc+7 ke waktu singapura?,datetime_convert,True
+apakah kamu dapat menginformasikan waktu lokal saat ini di sydney berdasarkan waktu yang ada padaku yaitu sembilan pagi di bangkok?,datetime_convert,True
+"misalkan sekarang pukul sebelas malam disini, berapakah waktunya di tokio?",datetime_convert,True
+konversi waktu tujuh siang wib menjadi wit.,datetime_convert,True
+saya ingin tahu kalau jam sebelas malam di paris itu jam berapa di jayapura.,datetime_convert,True
+konversi waktu keberangkatan pesawat yaitu 07:30 utc+8 ke waktu setempat (jakarta).,datetime_convert,True
+"kalau sedang siang hari di new york, apakah sudah malam di jakarta? jelaskan perbedaannya dalam jam.",datetime_convert,True
+"misalkan sekarang jam sebelas malam di moskow, berapakah waktu di palembang?",datetime_convert,True
+tolong ubahkan waktu tujuh lewat seperempat dari edt ke pst.,datetime_convert,True
+berapa perbedaan waktu antara moskow dan makassar pada saat ini? bisakah kamu mengonversi waktunya untukku?,datetime_convert,True
+tolong ubahkan waktunya dari pst ke jkt untuk tanggal besok jam 9 pagi.,datetime_convert,True
+"misalkan saat ini tengah hari di moskow, berapakah waktu di makassar?",datetime_convert,True
+konversi waktu dari wita menjadi cst.,datetime_convert,True
+"kalau sekarang tengah hari di new york, berapakah waktunya di singapura?",datetime_convert,True
+tolong konversikan waktu tujuh siang dari wita menjadi jst.,datetime_convert,True
+"kalau di new york sedang pukul dua dini hari, berarti sekarang sudah jam berapa di denpasar?",datetime_convert,True
+tolong ubahkan waktu sydney saat ini menjadi waktu indonesia barat.,datetime_convert,True
+"kalau kini menunjukkan pukul sebelas malam di new york, kira-kira sudah jam berapa ya di denpasar?",datetime_convert,True
+tolong ubahkan waktu keberangkatan pesawat yang tertera dalam utc+7 menjadi waktu lokal bandung.,datetime_convert,True
+tolong konversikan waktu tujuh lewat seperempat siang menjadi format yang lebih jelas.,datetime_convert,True
+bagaimana cara mengubah waktu keberangkatan pesawat yang tertera dalam pst ke wib? jadwalnya adalah pukul 14:00 pst.,datetime_convert,True
+bagaimana cara mengubah waktu dari edt ke pst?,datetime_convert,True
+tolong konversikan waktu tujuh lewat lima belas menit siang hari ini menjadi format 24 jam.,datetime_convert,True
+bagaimana cara mengubah format waktu dari 14:00 ke format yang lebih mudah dibaca untuk wilayah sumatera barat?,datetime_convert,True
+saya ingin tahu perbedaan waktu antara moskow dan bangkok dalam hitungan jam. Bisa dibantu?,datetime_convert,True
+"misalnya besok jam sembilan pagi di bangkok, kira-kira jam berapa ya sampai di denpasar?",datetime_convert,True
+saya mau tahu kalau jam sembilan malam di moskow itu sama dengan jam berapa di makassar.,datetime_convert,True
+"tolong carikan tahu, jam tujuh malam di paris sama dengan jam berapa di makassar?",datetime_convert,True
+tolong konversikan waktu pukul tujuh утра (pukul tujuh pagi) menurut waktu moskwa ke waktu indonesia bagian barat.,datetime_convert,True
+berapa selisih waktu antara moskow dengan jayapura kalau sekarang sudah jam tujuh pagi di sana?,datetime_convert,True
+berapa perbedaan waktu antara jakarta dan new york sekarang?,datetime_convert,True
+"misalnya sekarang tanggal 25 desember jam 10:00 WIB, kira-kira sudah tanggal berapa dan jam berapa di hawaii?",datetime_convert,True
+tolong ubahkan waktu saat ini di moskow ke zona waktu makassar.,datetime_convert,True
+pukul satu siang di new york sama dengan jam berapa di denpasar?,datetime_convert,True
+saya mau tahu kalau jam sebelas malam di paris itu jam berapa di makassar?,datetime_convert,True
+tolong ubahkan waktu dari cst ke jkt.,datetime_convert,True
+"kalau sekarang tengah hari di new york, maka waktunya menunjukkan pukul berapa ya di makassar?",datetime_convert,True
+"konversi waktu dari wita menjadi jst, please.",datetime_convert,True
+berapa perbedaan waktu antara jakarta dan los angeles sekarang?,datetime_convert,True
+bagaimana cara mengubah waktu lokal saya (jakarta) ke waktu los angeles?,datetime_convert,True
+"misalnya besok pukul sebelas malam di paris, maka jam berapa di sydney?",datetime_convert,True
+tolong konversikan waktu tujuh lewat seperempat siang menjadi format yang lebih mudah dibaca.,datetime_convert,True
+saya mau tahu kalau jam satu siang di new york itu jam berapa di indonesia bagian timur.,datetime_convert,True
+"konversi waktu dari wita menjadi cst, bagaimana caranya?",datetime_convert,True
+berapa perbedaan waktu antara moskow dan jayapura saat ini?,datetime_convert,True
+"kalau sekarang jam delapan malam di new york, itu berarti jam berapa ya di denpasar besoknya?",datetime_convert,True
+"kalau di new york sekarang tengah hari, lalu jam berapa ya di denpasar?",datetime_convert,True
+"konversi waktunya dong, kalau di new york tengah hari, berarti di jakarta jam berapa?",datetime_convert,True
+"saya mau tahu kalau sekarang tengah malam di paris, itu artinya jam berapa di semarang?",datetime_convert,True
+konversi waktu tujuh siang dari wita ke jst dong.,datetime_convert,True
+"saya mau tahu kalau jam satu siang disini, itu jam berapa di tokio?",datetime_convert,True
+"konversi waktu dari wita menjadi cst, please.",datetime_convert,True

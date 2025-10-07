@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Sizdən çox böyük rica edirəm ki, bu hesabatı sabah səhədə elektron poçtumuna çatdırın. İş üçün həddi var və vaxtında almalıyam.",email_sendemail,True
+"Əziz [Ad], Sizə çox böyük kömək lazım olan bir mövzuyla yazmışam. Lütfən, aşağıdakıları bütün komandaya e-poçtla yaydırın - hər kəsi bilgiləndirmək vacibdir. Teşekkürler!",email_sendemail,True
+"Xanım/Cənab [Ad], Sizi narahat etdiyimə görə üzr istəyirəm, lakin əgər mümkün olsa, həmin hesabatın kopyasını mənə də göndərdinizmi? Əsas işlərimdə çox kömək olar. Sağ olun.",email_sendemail,True
+"Əgər mümkünsə, cavabı gecikdirin. Həftənin sonuna kimi e-poçtu gözləməsəydim yaxşı olardı; buna görə vaxtınız varsa, şükranlıyam.  Mənim digər prioritetlərim var.",email_sendemail,True
+"Xahiş edirəm, mənə cavab yazmayın. Sadəcə məlumat üçün göndərirəm. Gələcək referans üçün saxlamanız kifayət edəcəkdir.",email_sendemail,True
+"[Ad] salam! Elektron poçtumda spam filtri aktivləşdirilibmiş. Bəs əgər zəruri halda sənə hansısa fayl göndəribsənsə, bildirməzsən? Yoxsa gəlsinmı yenə?",email_sendemail,True
+"Mən sizdən xahiş etmək istəyirdim ki, cavabınızı gecikdirmədən göndərəsiniz. Bu, layihənin davamlılığı üçün çox önəmlidir. Elektron poçtunuzu gözləyirik.",email_sendemail,True
+"Baxın, İlham müəllim, indi işdəyem, ona görə də ərizəni dərhal e-poçtla göndərə bilmədim. Axşam evə gedib göndərərəm, razısınızsınız?",email_sendemail,True
+"Möhtərəm müştəri, sizdən aldığım sifarişe dair bütün detallarınızı daxil etdiyim üçün size e-poçt göndərə bilmərəm. Sistem avtomatik cavab verməyəcək. Sizə tezliklə zəng vuracam.",email_sendemail,True
+"Vacib: Əgər mümkün olsa, bu informasiyanı dərhal elektron poçtla [e-poçt ünvanı]-na göndərin. Hər hansı gecikmədən ötrü çox sağ olun.",email_sendemail,True
+"Xaiş edirəm, bu e-poçtu hələ göndərinməsini istəyirəm. Hazır deyilsən, tamamdır. Bildirin ki, hazır olduqda göndərəsiz.",email_sendemail,True
+"Əziz [Ad], Mümkün olsa, bu hesabatı bu axşam saatlarına kimi mail ilə yollaya bilərdinmi? Çox tələskəndir. Şükranlıyam.",email_sendemail,True
+[Ad] salam! Bu barədə məlumatları e-poçtla paylaşmağa lütfən çəkinməyin. Məlumatlar gizlidirsə problem deyil. Şifrlənmiş formada göndərseniz daha yaxşı olar.,email_sendemail,True
+"Üzr istəyirəm, amma artıq heç bir e-poçt almağa maraqlı deyiləm. Xüsusilə reklam xarakterli olanları siləcəyəm. Başqa kommunikasiya kanalları üzrə sizi dinləməkdən şad olarım.",email_sendemail,False
+"Hörmətli [Ad], xahiş edirəm mənə heç bir elektron poçt göndərməyin. Məlumatları başqa yolla öyrədə bilərsiniz. Təşəkkürlər.",email_sendemail,False
+"Əzizim, sabahki görüş üçün proyekt haqqında qısaca bir mail atarsan? Mövzu başlığına ""Proyekt - Qısa İcmal"" yazsan yaxşı olar. Şükranlıyam!",email_sendemail,True
+"Hörmətli [Ad], Bu barədə məlumatları mənə e-poçt vasitəsilə göndərinməsiniz xahişimdir. Məlumatlar etibarlı deyil deyəsən və səhv başa düşülmələrinin qarısını almaq istəyirəm. Təşəkkürlər.",email_sendemail,True
+"Xaiş edirəm, bu mesajı ""BCC"" bölməsinə alaraq göndərin ki, hər kəs digər alıcıları görməsin. Bu çox vacibdir, şəxsi məlumatlarla bağlıdır.",email_sendemail,True
+"Sizi narahat etmək istmirəm, lakin bu hesabatı tezliklə almağıma köməklik göstərərsizsə sevinərdim. Elektron poçtunuzda görəndə dərhal baxacaqam. Sağ olun!",email_sendemail,True
+"Hörmətli [Ad], xahiş edirəm mənə heç bir e-poşt göndərməyin. Məlumatları başqa yolla ala bilərəm. Təşəkkürlər.",email_sendemail,False
+"[Ad], Səndən bir xahişim var: o hesabatın surətini mənə e-mail etsən yaxşı olar. Vaxt tapanda göndərəsən. Hələlik sağol.",email_sendemail,True
+"Davamlı spama düşdüyüm üçün, sizden rica edirəm ki, bu mövzuda mənimlə e-poçt yoluyla deyil, WhatsApp vasitəsilə əlaqə saxlamayasınız. Daha rahat cavab verə bilerem.",email_sendemail,True
+"Əziz [Ad], Sizdən xahişim budur ki, cavab yazmayın. Sadəcə məlumat üçün göndərirəm. Yalnız oxuyub başa çatmanız kifayətdir.",email_sendemail,True
+"Hörmətli [Ad], mənimlə e-poçt vasitəsilə əlaqə saxlamayın. Məlumatları başqa yolla ötürmək olar – telefon və ya mesaj daha rahatdır. Təşəkkürlər.",email_sendemail,True
+"Xahiş edirəm, bu mesajı heç kimə göndərməyin. Səhvən ünvan siyahısına düşüb. Düzəldin və silin, zəhmət olmasa. Bağışlayın.",email_sendemail,False
+"[Ad], sizdən bir xahişim var - o da budur ki, bu barədə heç kimə e-mail atmayasınız. Hələlik bunu gizli saxlamalıyıq. Əmin olun sizi daha sonra bilgiləndirəcəyik.",email_sendemail,True
+"Xahiş edirəm, bu hesabatı daxili istifadə üçün saxlayın və heç kimə e-mail ilə göndərinməsin. Məlumatlar hələ dəstəklenmir.",email_sendemail,True
+"Sizi narahat etdiyim üçün üzr isteyirəm, amma artıq bu e-poçta cavab vermək lazım deyil. Mövzunu həll etmişik. Yenə də başqa suallarınız varsa yazın.",email_sendemail,True
+"Əziz anam, mənə yeni reseptini e-poçtla göndərərsən? O çox dadlı görünürdü danışdığımızda. Bütün ailəm sınamağı istəyir!",email_sendemail,True
+"Bunu e-poçtla paylaşmağı dayandırın, xahiş edirəm. Bu informasiya gizlidir və yalnız müvafiq şəxslərə çatdırılmalıdır. Başqa heç kimə göndərilməməlidir.",email_sendemail,True
+"Sizi narahat etdiyim üçün üzrlü deyilirəm, amma zəhmtləri dəyişməzsinizmi? Sizin mövzuya aid olan e-mailinizi mənə göndərərsizsə çox sevinərəm. Şirkət daxilindəki prosedur haqqında da biraz bilgi vermisiniz.",email_sendemail,True
+"Böyük bir zəhmət olsa da, o maili geri çağırıb silə bilərdizmi? Yanlış adamara göndərilmişdi və gizli informasiya var içində. Bağışlayın rahatsız verdiyimə görə.",email_sendemail,True
+"Zəhmət olsa da, bu e-poçtu bütün komandaya yaymayın. Yalnız [Specific Person's Name] və [Another Specific Person’s Name] ilə paylaşın. Qeyd: Gizlilik vacibdir.",email_sendemail,True
+"Xaiş edirəm, o sənədi mənə göndermə. Hələ hazır deyiləm onu baxmağa. Bir neçə gün sonra yenidən soruşacam.",email_sendemail,True
+"Xanım/Cənab [Soyad], Əgər mümkün olsa, bu hesabatın kopyasını mənə elektron poçtle göndərdiyiniz halda sevinərdim. Gerek gelerse daha tez cavab vererem. Şükranlıyam.",email_sendemail,True
+"Sizi salamlayıram. Sizdən xahiş edirəm ki, bu materialları daxili sistemimizlə bağlı olan e-poçt ünvanına göndərsiniz – [e-poçt adresi]. Başqa heç bir yerə göndərilməsini rica edirik.",email_sendemail,True
+"Sizi salamlayıram. Bu barədə e-poçt göndərdiyinize görə təşəkkür edirəm. Lakin artıq o məlumatlara ehtiyacım yoxdur, silə bilərsiniz.",email_sendemail,True
+"Möhtəram müştəri, Sifarişinizin detallarını yenidən göndəririk. Lütfən, almadığınız hallar belə olduğu təqdirdə spam qutusunu da kontrol edin. Eyni zamanda, hər hansı sualınız varsa cavab verməkdən çəkinməyin.",email_sendemail,True
+Baxışınızdan qaçmasın deyə bildirmək istəyirəm:  bu barədə hələlik e-mail göndərinməsini istəmirəm. Hazır olmadığım zamanlarda məni bombardman etmeyin. Şimdiden teşekkürler.,email_sendemail,True
+"Əziz [Ad], Sizi narahat etdiyinə görə üzr isteyirəm, amma artıq bu mövzu haqqında e-poçt almağa maragım yoxdur. Gələcəkdə əlavə mesajlarınızı dayandırsaınız xahişimdir.",email_sendemail,True
+"Əziz Rövşən, sənə dünən dediyim sualla bağlı cavabı gözləyirdim. E-poçtun gələndə bilik verərdin, baxaram. Sağol.",email_sendemail,True
+"Zəhmət çəkib mənə cavab yazmayın, sadəcə həmin faylı özünüzə saxlayın və rəhbərinizlə paylaşın. E-poçta cavab verməsini istəmirəm.",email_sendemail,True
+"[Ad], Sizdən xahişim budur ki, cavabınızı gecikdirib, yalnız həftənin sonuna doğru elektron poçtumda görüm. Hazırda çox işim var və diqqət yetirmək istəyirəm. Şimdədən sağ olun.",email_sendemail,True
+"Sizi salamlayıram İsmayıl bəy, buyurunbu faylı heç yollamayın. Düzüldüyünü düşündüm və artıq özüm hazırladım. Vaxtınıza görə təkrarən sağolun.",email_sendemail,False
+"Sizi rahatsız etmirəm umuram. Yalnız sizdən xahiş edirəm, bu mövzu haqqında yazışmanı elektron poçtdan kənarda aparsaq – telefonla danışaq yə da başqa platforma seçək. E-poçtlara vaxtında baxa bilmirəm üzrlü sayın.",email_sendemail,True
+"Vacib: Xahish edirem, aşağıdakı faylı daxil etdiyiniz zaman hər hansı bir şərh əlavələməsəniz. Sadəcə elə olduğu kimi göndərin. Təşekkürler.",email_sendemail,True
+"Sizi salamlayıram. Xaiş edirəm ki, qeyd etdiyim mövzu haqqında hec bir elektron mesaj göndərməyəsınız. Hələlik o barədə düşünmək istəmirəm. Bağışlayın.",email_sendemail,False
+"Əzizim, sənə dünən göndərdiyim e-məktubu görmüsəndinmi? Cavabını gözləyirəm, çünki çox vacibdir. Yenidən göndərə bilim mi?",email_sendemail,True
+"Hörmətli [Ad], Bu barədə məlumatları mən sizə şəxsən deyəcəyəm, e-poçt vasitəsiylə yollamaq zərur deyil. Təşəkkürlər.",email_sendemail,True
+"Salam [Ad], Mənə həmin hesabatın surətini e-poçtla kövrədə bilərdinmi? Həftə sonuna kimi lazımımdır. Əvvəcdən çox sağolun!",email_sendemail,True
+"Xahiş edirəm, mənə heç bir bildiriş göndərməyin. Məlumatlara daxil olmağa hazır deyiləm və indi narahat edilməsini istəmirəm. Təşəkkürlər.",email_sendemail,False
+"Əgər fürsət olsa, bu gün axşam saatlarında mənim üçün siyahını e-poçtla göndərərsiz? Səhəriki işim üçün çox lazımlıdır. Qabaqcadan böyük sağolun!",email_sendemail,True
+"Xeyr, zəhmət çəkib bu informasiyanı e-poçtla göndərməyin. Yalnız ofisdə şəxsən danışaq. Narahatlıq üçün əvvəcdən bağışlayın.",email_sendemail,True
+"Salam, bu günkü iclasla bağlı bütün materialları elnur.hasanov@company.az adresinə göndərərsən? Hər kəsi qrupa daxil etsən də çox yaxşı olar.",email_sendemail,True
+"Zəhmət olsa da, bunu heç kimə e-poçtlama. Bu informasiyanın konfidensial olması çox vacibdir. Sifarişinizə görə hələ hazır deyildir.",email_sendemail,True
+"[Ad] salam! Bilirsiz ki, həftə sonu işlə bağlı heç də əlimdə olmayacaq. Buna görə zəhmət olsa da, bu maili yalnız çərşənbə günü göndərərsiz? Şükranlıyam.",email_sendemail,True
+"Sizi xahiş edirəm ki, bu mövzuda heç bir elektron mesaj almasın. Artıq bütün lazımı informasiya şifahən verilib. Sizdən başqa kimsəyə ehtiyacım olmayacaqdır.",email_sendemail,False
+"Zəhmət olsa da, cavabınızı e-poçt vasitəsilə yollayın. Telefonla danışmaq mümkün deyil. Təcili sayılır.",email_sendemail,True
+"Hörmətli [Ad], Bu barədə məlumatları mənə e-poçt vasitəsilə yollamağınızın zəruriyyəti görmürəm. Əgər çox vacibdirsə, buyurun göndərin, amma ümumilikdə, danışmaq daha asan olar. Təşəkkürlər.",email_sendemail,True
+"Sizinlə paylaşacağım yeni layihə detalları haqda bir e-post göndərməyin, çünki bütün yeniliklər bazar günü keçiriləcək toplantıda müzakirə ediləcək.",email_sendemail,True
+"Əzizim, yadımdadır səninlə dünən razılığa gəlmişdik - artıq heç nəyi e-poçtla göndərməyəcəksən. Xatırlatmaq istədim, birdincisi gizlilik baxımından daha doğru olar. Sağ olun.",email_sendemail,False
+"Hörmətli Nuranə xanım, zəhmət olmasa, o hesabatı mənə elektron poçt vasitəsi ilə yollamayın. Məlumatlar çox həssasdır və şifrləndirilməmiş kanallar üzrə ötürmək istəmirəm. Təşəkkürlər.",email_sendemail,True
+"Xahiş edirəm, bu məktubu heç kimə göndərməyin! Hələ ki konfidensialdır və paylaşılmamalıdır. Məlumat hazır olduqdan sonra sizə xəbər verəcəyəm.",email_sendemail,False
+"Hörmətli [Ad], Bu barədə məlumatları mənə e-poçt vasitəsilə göndərinməsiniz mümkün deyilmi? Məlumatların gizliliyi ilə bağlı narahatlığım var. Başqa bir üsulla paylaşmağınız daha yaxşı olar. Təşəkkürlər.",email_sendemail,True
+Sizi salamlayıram. Bu barədə əlavə suallarım var idi və cavabınızı elektron poçtla gözləyirəm: elnur_quliyev@email.az. Bağışlayın narahat etdiyim üçün.,email_sendemail,True
+"Xanım/Cənab [Soyad], bu barədə sizə daha öncə e-poçt yazmışdım, lakin hələ cavab almamışam. Zəhmət olsa da baxsanız yaxşı olar. E-məktubun mövzusu “[Mövzu]” idi.",email_sendemail,True
+"Möhtəşəmdir! Siz artıq e-mailinizi aldım, dəstək verdiyiniz üçün sağ olun. Hər şey düzgün görünür.",email_sendemail,False
+"Hörmətli [Ad], xahiş edirəm mənimlə əlaqəsi olmayan mövzu ilə bağlı heç bir e-poşt göndərməyin. Vaxtıma hörmət göstərdiyiniz üçün şükranlıyam.",email_sendemail,False
+"Hörmətli Nigar xanım, üzr istəyərdim, lakin sizdən bir daha heç bir e-poçt almasaydım yaxşı olardı. Məlumat axını azaltmaqda kömək etdiyiniz üçün sağ olun.",email_sendemail,True
+"Xahiş edirəm, bu mövzu haqqında heç bir şey yazmayın e-poçta. Hər şeyi telefonla danışaq. Narahat olmağa dəyməz, sadəcə belə daha sürətli olar.",email_sendemail,False
+"Hörmətli [Ad], məlumatları hələ göndərinməməsi xahiş edirəm. Hazırlığı tamamlanmayıb və düzgün olmayan informasiya var. Çox sağ olun.",email_sendemail,True
+"Elmiyyə xanıma deyin, o maili daxil olan bütün qruplara göndərdiyinə əmin olsun – hər kəsi informasiya ilə təmin etmək lazimdır. Zəhmət olsa da, yenidən kontrol edin.",email_sendemail,True
+"Xahiş edirəm, artıq heç bir bildiriş göndərməyin. Məlumatlara başqa qaynaqlardan çıxışım var və indi e-poçtlara diqqət yetirməyim mümkün deyil. Təşəkkürlər.",email_sendemail,False
+"Dostum, sabahkı toplantının materiallarını bütün komandaya e-poçtla yayırasan? Xüsusilə də diaqramı unutma. Sağol!",email_sendemail,True
+"Bunu soruşduğumdan peşmançı olduğuma baxmayaraq, xahişimdə dururam: Siz bizimlə paylaşmağınıza razısızsa, iclas protokolu ilə bağlı son versiyasını e-poçtla göndərin. Ancaq bunu etməkdən rahatsızsanız, problem yoxdur.",email_sendemail,True
+"Hörmətli [Name], xahiş edirəm mənə bu barədə elektron poçtla məlumat verməyin. Məlumatı şifahi danışmaq daha yaxşıdır. Təşəkkürlər.",email_sendemail,True
+"Hörmətli [Ad], mənimlə e-poçt vasitəsilə əlaqə saxlamayın, xahiş edirəm. Məlumatları başqa bir yolla ala bilirəm. Təşəkkürlər.",email_sendemail,True
+"Əzizim, indi işlərim çoxdur, ona görə də bu informasiyanı e-poçtla göndərməsini bir dostumdan rica etmişəm. Sizdən əlavə ehtiyac olmadığı halda, özünüzü yük tutmayın. Bağışlayın.",email_sendemail,True
+"Hörmətli [Ad], Bu e-məktubu sizə artıq göndərmədim, çünki məlumatlar dəyişib və yenisi hazırlanır. Yenidən paylaşacağım. Bağışlayın narahat verdiyim üçün.",email_sendemail,True
+"Hörmətli [Ad], Bu barədə məlumatları mənə e-poçtla göndərinməsiniz xahişimdir. Məlumatlar çox həssasdır və telefon danışığı ilə paylaşmaq istəmirəm. Təşəkkürlər.",email_sendemail,True
+"Xahiş edirəm, aşağıdakı hesaba bir e-mail göndərdin: [e-mail address]. Mövzu ""Hesab Yeniləməsi"" olsun. Əlavə suallarınız varsa, buyurun soruşun.",email_sendemail,True
+"Əziz [Name], artıq bu mövzu haqqında e-poçt yazmağa lüzum yoxdur. Hər şeyi telefonla müzakirə etmişdik. Sağolun!",email_sendemail,False
+"Əziz [Ad], Xaiş edirəm ki, bu mesajı heç kimə e-poçtla göndərməyin. Həsratdırmki səhvən burda qeyd etmişdim. Düzəldin artıq. Bağışlayın.",email_sendemail,False
+"Hörmətli [Ad], Bu barədə məlumatları mənə e-poçt vasitəsi ilə yollamayın, xahiş edirəm. Məlumatlar gizlidir və telefon danışığı daha yaxşıdır. Təşəkkürlər.",email_sendemail,True
+"[Ad] salam! O siyahını mənə yenidən e-maille gondererisen? Bilmirəm niyə silinib gedib, çünki men onu cox lazımlıdır. Teşekkürler.",email_sendemail,True
+"Xanım/Cənab [Ad], Bağışlayın, sizdən bir şey istəyim var. O ki, bu hesabatı daxili istifadə üçün e-mail ilə paylaşmayın. Hələ tamamlanmayıb. Əmin olanda yenidən bildirişi verəcəyəm.",email_sendemail,True
+"Hörmətli [Ad], məlumatlarınız üçün göndərdiyim elektron poçtu yenidən yollamayın, xahiş edirəm. Məlumatlar artıq köhnəlib. Təşəkkürlər.",email_sendemail,True
+"Səbinə, o qeydiyat vərəqləri necə getdi? Zəhmət olsa da, yenidən e-poçtla göndərəsən, birinci olan açılmadı. Əmin ol ki, PDF formatındadır.",email_sendemail,True
+"Əziz Ramil, zəhmət çəkməyin, o hesabatı indi mənə göndərin. Sabahkı görüşdə ona baxmalıyıq. Həmin sənəd çox vacibdir.",email_sendemail,True
+"Xaiş edirəm, bu mesajı heç kimə forward etməyin. Bu yalnız sizin üçün nəzərdə tutulub. E-mailin yayılmasını istəmirəm.",email_sendemail,True
+"Xahiş edirəm Ayxan, həftanın sonuna kimi bu e-mail'i göndərmə. Sizinlə bağlı başqa işlər var, onlara diqqət yetirməlisən. Sonra danışarıq.",email_sendemail,True
+"[Email Address] ünvanına heç bir şey göndərinməsin, düzəldilənə qədər. Xəbərdar olun ki, sistemdə problem var. Bağışlayın.",email_sendemail,False
+"Əziz [Ad], Sizdən xahişlərim var – zəhmət çəkib yeni layihənin detallarını daxil edin və bunu bugünkü gün ərzində elektron poçt vasitəsiylə göndərin. Vaxtınıza görə minnətdaram.",email_sendemail,True
+"Hörmətli [Ad], Bu barədə məlumatları mənə e-poçt vasitəsilə göndərinməsiniz xahişimdir. Məlumatlar çox həssasdır və şifrlanmamış kanallarda paylaşılmasını istəmirəm. Təşəkkürlər.",email_sendemail,True
+Sizi narahat eləməkdən üzr isteyirəm. Amma bu informasiyanı e-poçtla göndərməyinizi xüsusi olaraq rica edirdim – gizlilik baxımıdan daha yaxşı belə olar düşünürəm. Yalnız telefonla danışaq bu haqda. Sağ olun.,email_sendemail,True
+"Xaiş edirəm, heç bir halda bu mövzuda e-poçt yazmayın/göndərməyin. Bütün müzakirələr telefon vasitəsilə aparılacaqdır.",email_sendemail,False
+"Dostum, üzrlü sayın, amma indi mənə e-mail göndərməyin. Bir az işdə başım qarışıqdı və sonra baxmağa vaxt tapa bilərəm. Sonra yenidən yazarsız. Sağ olun.",email_sendemail,True
+"[Ad] , sizdən bir istedad: Zəhmət çəkib bütün komandaya bu hesabatın nüsxəsini elektron poçtla göndərərsiz? Hər kəsin əlavələr üzərində çalışması vacibdir.",email_sendemail,True
+"Hörmətli [Ad], Bu barədə məlumatları mən sizə daha sonra e-poçt vasitəsiylə çatdıracağam. Hazırda hələ tam deyil. Narahat olmayın, əldə olar ki, çəkdimizdən xabar verəcəyəm.",email_sendemail,True
+"Hörmətli [Ad], Bu e-məktubu sizə göndərmək istəyirdim, lakin artıq məlumatları telefon vasitəsilə əldə etdiyimdən, göndərməyim daha yaxşıdır düşünürəm. Zamanınızı almaq istəmədim.",email_sendemail,True

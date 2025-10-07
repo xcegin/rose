@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ydw i angen cot neu basged? Beth yw’r tywydd?,weather_query,True
+Pa mor oer bydd hi yn Llanelli drwodd y penwythnos?,weather_query,True
+Pa mor braf fydd y dydd Sul nesaf?,weather_query,True
+Ydw i angen gymryd imi giwr ym mis Gorffennaf?,weather_query,True
+Faint o law (rain) sy’n disgwylir yn Rhuthun erbyn bore ‘ma?,weather_query,True
+Ydw i angen cot neu fedal hefo fi heddiw? Beth sy’n digwydd gyda’r gwynt?,weather_query,True
+Ydw i angen cot neu feddalwedd hefo ni pan i’n mynd allan?,weather_query,True
+Faint o rywbertheid ceir hefo’r gwynt heddiw?,weather_query,True
+Beth yw’r tymheredd hefo?,weather_query,True
+A gafdda i ragolygon hir-terfyn ar gyfer Aberystwyth?,weather_query,True
+A gaf i ragolygon hir-terfyn am Aberystwyth?,weather_query,True
+Yw’r gwynt yn gryf heddiw?,weather_query,True
+Pa mor oer y bydd hi ym Mharis ar ôl bore 'ma?,weather_query,True
+Pa mor braf fydd y dyddiadau gwylio arfon?,weather_query,True
+Pa mor oer fydd noswaith nesaf ym Mhlŷmouth?,weather_query,True
+A gaf i weld tywydd Aberystwyth drwy’r wythnos?,weather_query,True
+Beth yw’r tymheredd yn Llanelli hefo gwynt?,weather_query,True
+Ydw i angen gymryd cysgod neu paentio haul? (Do I need to take an umbrella or suncream?),weather_query,True
+Pa mor oer y bydd nhw’n rhoi iddo mewn tref Aberystwyth?,weather_query,True
+Dydw i ddim yn hoffi’r haul… pa mor bwrwd y bydd hefo ni drachefn?,weather_query,True
+Faint o raddau céls ydi nhw heddiw ym Mhenbedair?,weather_query,True
+Pa mor bwrw y bydd hi yn Llanelli drwy'r dydd?,weather_query,True
+Beth yw’r ragolygon ar gyfer Caerdydd drwano?,weather_query,True
+Faint raddogaid ydw i eu disgwyl ym Mhlŷmouth hefo?,weather_query,True
+Pa mor brys y mae gwynt hefoch?,weather_query,True
+A gaf fi ragolygon hir-terfyn ar gyfer Llanelli?,weather_query,True
+Beth yw’r ragolygon ar gyfer Caerdydd nos Sul nesaf?,weather_query,True
+Faint gradd Celsius ydi nhw heddiw?,weather_query,True
+Ydw i angen atgyfwngos neu bâr felly?,weather_query,True
+A gaf fi ragolygon terfynol am wednesday nesaf yng Nghaerphilly?,weather_query,True
+Ydw i angen gymryd imi giwr pan i'n mynd allan hefo'r ci?,weather_query,True
+A gaf fi ragolygon hir-termer (5 diwrnod) i Aberystwyth?,weather_query,True
+Yw e'n bosibl clymu heddiw yn Llanelli?,weather_query,True
+Pa mor wydr y bydd mewn graddau Celsius yn Rhuthin fore 'ma?,weather_query,True
+Pa mor braf fydd y dyddiadau nesaf?,weather_query,True
+Faint o lawnder ceir mewn gwyntogion noswaith?,weather_query,True
+Pa mor bellach y caiff ei raddio fel storm?,weather_query,True
+Faint rhew sydd disgwyliedig noswaith nesaf?,weather_query,True
+Faint rhew sydd disgwyliedig yng Nghymru erbyn bore 'ma?,weather_query,True
+A gaf fi ragolygon hir-terfyn ar gyfer Penygroesgwm?,weather_query,True
+Ollach na wnaiff hi lifo nhwynt? (Referring to rain),weather_query,True
+A gaf fi ragolygon hir-terfyn am Gaernarfon?,weather_query,True
+Beth yw’r ragolygon ar gyfer Aberystwyth nos Sul nesaf?,weather_query,True
+Fyw rhaid imi gymryd cysgod heddiw?,weather_query,True
+Pa mor braf fydd y dydd Sul nesaf ym Mhenfro?,weather_query,True
+Pa mor brys y mae gwynt felly mewn peryglus yn Aberystwyth?,weather_query,True
+Ydw i angen gymryd cysgod neu allaf geisio tanio?,weather_query,True
+Faint o law (glawiad) sydd disgwyliedig mewn Bangor?,weather_query,True
+Faint gradd Celsius sydd nhw erbyn hyn yn Aberystwyth?,weather_query,True
+Faint gwynt y ceir yn Y Fenni erbyn prynhawn fory?,weather_query,True
+A gaf i fod yn sicr pa mor oer y bydd nhw yn Llanelli drwy'r wythnos?,weather_query,True
+Gallwch chi roi manylion am ei bwrpas tywydd Cymru heddiw?,weather_query,True
+A gaf i gael gwybod sut ydy’r tymheredd yn Llanelli?,weather_query,True
+Pa mor braf fydd y dydd Sul ym Mhenygroesmon?,weather_query,True
+Oes gwyntogaeth gryf disgwyliedig yng Nghymru oglewi?,weather_query,True
+Ydw i angen gymryd cysgod hefo fi heddiw?,weather_query,True
+A gaf fi ragolygon hir-terfyn am Aberystwyth?,weather_query,True
+Beth yw’r ragolygon ar gyfer dinas Bangor iscoed noswaith nesaf?,weather_query,True
+A gaf i ragolygon ar gyfer dyma ni erbyn nos Sul?,weather_query,True
+Oes gwyntoedd cryf arfael yn ôl y ragolygon?,weather_query,True
+A gaf i ragolygon hir-terfyn am y dyfodol agos?,weather_query,True
+Ffoniwch ragolygon y tywydd ar gyfer Llanelli.,weather_query,True
+A gaf i ragolygon hir-terfyn ar gyfer Llanelli?,weather_query,True
+A gaf i ragolygon hir-terfyn ar gyfer Aberystwyth?,weather_query,True
+Faint o law (rain) sydd disgwyliedig mewn Aberystwyth hefo?,weather_query,True
+Faint o law (glawiad) sydd wedi cael ei ragwelu?,weather_query,True
+Dydw i eisiau gwybod pa fath o elfennau ceir yng Nghaerdydd noswaith yma.,weather_query,True
+Ydw i angen cot neu berw bas? Dyma'r gofod lle rydw i'n treulio'r diwrnod - Llanelli.,weather_query,True
+A gaf i weld tywydd Llanelli drwy’r wythnos?,weather_query,True
+Faint gradd Celsius ydi nhw heddiw ym Mhenbedair?,weather_query,True
+Faint o lawnder ceir mewn ailgyflwr Cymru nhw diwrnodau hynny? (How much rain will there be in North Wales these days?),weather_query,True
+Oes gwyntogaeth gryf ar y ffordd i Aberystwyth?,weather_query,True
+A gafdda i ragolygon hir-terfyn ar gyfer Maldraen?,weather_query,True
+Beth yw’r gohirio ar gyfer dymafore mewn perchnogian o lawer iau?,weather_query,True
+A gaf i wybod faint o law (mm) sydd disgwyliedig ym Mhenbedair drwodd y dydd?,weather_query,True
+A gaf fi ragolygon hir-terfyn am dywydd Llanelli?,weather_query,True
+Oes gobaith o haul yfory ym Mhlŷmouth?,weather_query,True
+Oes gobaith o haul drwodd ni hefo?,weather_query,True
+Pa mor oer y bydd yn Aberystwyth nhwans?,weather_query,True
+Beth yw’r tymheredd uchel ac isel drachefn?,weather_query,True
+Faint rhew sydd disgwyliedig mewn Llanelli noswaith ‘ma?,weather_query,True
+Pa mor bellacher sy'n disgleirio'r haul heddiw?,weather_query,True
+Beth amddu'r gwynt hefo'r tywydd?,weather_query,True
+Faint o lawndrin gallaf atal heb fod yn gwlyb?,weather_query,True
+Pa mor braf/drwg ydi’r gwynt hefo ni erbyn hynny?,weather_query,True
+Beth yw teimlad thermol heddiw yn Sir Fôn?,weather_query,True
+Beth yw'r gosteg am eira yn Llanelli drwy gydol mis Mawrth?,weather_query,True
+Beth yw’r ragolygon ar gyfer Penygroes drw’r dyddiadau nesaf?,weather_query,True
+Pa mor braf/drwg fydd y tywydd nos Sul?,weather_query,True
+Beth yw tueddiad tymheredd ar ôl hanner nos?,weather_query,True
+Beth sy'n digwydd gyda'r haul hefo'r niwl?,weather_query,True
+Ydw i angen atgyfnerthu gyda coat neu pa mor oer ydi?,weather_query,True
+Dwi eisiau gwybod faint o wynt y bydd yna ym Mhlŷmouth?,weather_query,True
+Faint o lawnder sy’n disgwyliedig drwy gydol y dydd?,weather_query,True
+Oes gobaith o haul drwodd ni wedi hynny?,weather_query,True
+Oes gobaith o haul nos Sul?,weather_query,True
+A gaf i weld y tywydd fore yfory yng Nghaerdydd?,weather_query,True
+Ydw i angen cot neu ba fel i geisio dod o dan lawer o wely?,weather_query,True
+Beth yw’r ragolygon ar gyfer Penygroes nos Sul nesaf?,weather_query,True
+Faint gradd Celsius ydi rhaid iddo fod nhw?,weather_query,True

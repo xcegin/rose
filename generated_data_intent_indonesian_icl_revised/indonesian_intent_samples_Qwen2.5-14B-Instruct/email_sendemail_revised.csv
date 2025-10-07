@@ -1,0 +1,102 @@
+text,label,passed_revision
+aku mau mengirimm email formal ke HRD berkaitan gaji bulanan,email_sendemail,True
+tolong kirim pesan elektronik ke manajer proyek dengan laporan mingguan kita,email_sendemail,True
+minta bantuan alexa untuk mengirim email ke teman lama dengan isi tertentu,email_sendemail,True
+buatlah surat elektronik bagi rina berisi ucapan selamat atas promosinya,email_sendemail,True
+bisa tidak kamu membantu aku mengirimi ayahku salam hangat?,email_sendemail,True
+minta bantuanmu untuk menyusun konten email promosi produk kita,email_sendemail,True
+bisa gak kamu bikinin template email lamaran pekerjaan ya? aku mau kirim ke beberapa tempat,email_sendemail,True
+bisa tidak kamu buka kotak masukmu kemudian kirim email balasan otomatis kalau sedang sibuk?,email_sendemail,True
+bolehkah kamu membantu ku menyusun dan mengirim email formal kepada atasan?,email_sendemail,True
+harap kirim email undangan pesta ulang tahunku besok ke teman-temanku,email_sendemail,True
+aku mau nih minta tolong buat ngirimin email permintaan info lebih lanjut tentang lowongan itu,email_sendemail,True
+bolehkah kau membantuku mengirim email tanya-tanya seputar persyaratan dokumen pendaftaran universitas tersebut?,email_sendemail,True
+silahkan buatlah dan kirim email formal atas nama perusahaan kami ke vendor itu,email_sendemail,True
+minta bantuanmu dalam membuat dan mengirimi ayah email undangan ulang tahunnya besok,email_sendemail,True
+silahkan kirim email konfirmasi pemesanan barang kepada supplier kami,email_sendemail,True
+silahkan kirim pesan melalui email kepada ibuku dan katakan bahwa aku baik-baik saja,email_sendemail,True
+bisa kau kirim email undangan pesta ulang tahun putriku kepada semua tamunya?,email_sendemail,True
+kirimi ayahku surat elekronik soal liburan besok,email_sendemail,True
+harap kirim email undangan pesta ulang tahun ke teman-temanku,email_sendemail,True
+harap kirim email undangan seminar kepada semua peserta,email_sendemail,True
+harap kirim email ke arya dengan menyampaikan undangan pesta ulang tahunku nanti malam,email_sendemail,True
+"tulis dan kirim email ke tim penjualan dengan subjek ""status pemesanan"" please",email_sendemail,True
+bisa tidak Anda bantu membuat dan mengirim email formal kepada mitra usaha?,email_sendemail,True
+silahkan kirim surat elektronik pribadi ini kepada kolega senior dengan permohonan dukungan dalam presentasi besok,email_sendemail,True
+aku mau nulis dan kirim email buat temen lama minta bantuan soal kerja,email_sendemail,True
+minta dibuat draft email untuk memberitahu bos bahwa proyek selesai tepat waktu,email_sendemail,True
+harap kirimi ayah surat elektronik menjelaskan situasi pekerjaanku saat ini beserta perkiraan masa depannya,email_sendemail,True
+harap kirim email ke ryan berisi laporan proyek,email_sendemail,True
+aku mau ngirim e-mail buat temanku sehubungan acara nanti malam,email_sendemail,True
+harap kirimi ayahku pesan melalui email,email_sendemail,True
+tuliskan dan kirimkan email kepada tim penjualan berkenaan diskon produk musim panas,email_sendemail,True
+silahkan kirim email kepada tim penjualan dengan informasi produk terbaru kami,email_sendemail,True
+buat aku email formal ke manajer HRD minta cuti libur selama seminggu depan ya,email_sendemail,True
+tolong kirimi ayahku pesan elektronik soal studi semester depan,email_sendemail,True
+silahkan kirim email pengumuman penting tersebut ke seluruh staf divisi penjualan ya,email_sendemail,True
+harap kirim pesan melalui email ke tim pengembangan produk,email_sendemail,True
+bisa kamu bantu kirim email ke supplier kita?,email_sendemail,True
+tulis surat elektronik singkat ke manager proyek kami soal pertemuan besok,email_sendemail,True
+minta bantuanmu dalam menyusun isi email untuk ibuku menjelaskan situasi pekerjaanku saat ini,email_sendemail,True
+silahkan kirim surat elektronik ke pihak penyedia layanan dengan permohonan penundaan pembayaran,email_sendemail,True
+harap kirim email ke manager HR kami mengenai status permohonan cuti tahunan saya,email_sendemail,True
+bolehkah aku request tolong kamu untuk mengirim e-mail promosi produk kita ke mitra strategis kami,email_sendemail,True
+tulis dan kirim e-mail formal ke HRD minta cuti dua hari ya besoknya,email_sendemail,True
+bantu aku mengirim email ucapan selamat pindahan rumah kepada nenek via surelnya ya,email_sendemail,True
+harap kirim pesan melalui email ke paman saya agar segera pulang,email_sendemail,True
+bisa kamu bantu nyusun dan kirim email promosi produk baru kita ke daftar pelanggan tetap?,email_sendemail,True
+mengirim surat elektronik ke manajer proyek dengan penjelasan lanjutan tugas kita saat ini,email_sendemail,True
+minta bantuanmu untuk mengirimi ayahku salinan laporan akhir semester ini,email_sendemail,True
+bisa bantu aku bikinin draft email buat dikirm sama pak direktur?,email_sendemail,True
+silahkan kirim email formal atas nama tim ke vendor utamanya mengenai kesepakatan harga barusan,email_sendemail,True
+tolong buat dan kirim email formal kepada supplier konfirmasi pemesanan barang pesanan kita sebelumnya,email_sendemail,True
+tulis surat elektronik singkat mendoakan orang tua ku sehat selalu yuk kita kirm,email_sendemail,True
+aku mau ngirim pesan digital buat ibuku nih,email_sendemail,True
+aku mau ngirimin email ke temanku cerita bahwa aku udahan kerja lama nih,email_sendemail,True
+aku mau nge-email pak budi soal rapat kita minggu depan,email_sendemail,True
+aku mau minta kamu buat surat elektronik formal ke direktur soal proposal proyek,email_sendemail,True
+minta kamu ngirim email ke supplier kita ya soalnya ada hal penting harus dibahas,email_sendemail,True
+silahkan kirim pesan melalui email ke mba rina soal laporan proyek minggu depan ya,email_sendemail,True
+bisa tidak kamu membantu aku mengirimi ayah email ucapan selamat ulang tahunnya? --,email_sendemail,True
+tulis dan kirim email formal kepada atasan dengan subjek permohonan cuti sakit,email_sendemail,True
+bisa dikirmin email ke pak agus? kata-kata sederhananya saja ya,email_sendemail,True
+minta bantuanmu dalam pengiriman surat digital ke divisi pemasaran,email_sendemail,True
+buatlah konten awalan dalam pengiriman email ke supplier kita untuk membahas penundaan pengiriman barang,email_sendemail,True
+minta dibantu nge-email ke supplier konfirmasi pengiriman barang,email_sendemail,True
+tolong buat dan kirim email penawaran produk kami ke kontak pelanggan baru ini,email_sendemail,True
+buat dan kirim email resmi ke direktur HRD mengenai pengajuan cuti tahunan kali ini,email_sendemail,True
+aku mau ngirimin email buat budi soal deadline pekerjaan besok,email_sendemail,True
+harap kirim email ke customer.service@example.org memberitahu bahwa ada masalah pada order ane,email_sendemail,True
+bisa tidak kamu bantu kirim email undangan acara kerja kami?,email_sendemail,True
+minta tolong agar dikirim email undangan rapat besok pagi,email_sendemail,True
+aku mau ngirimm email kerjaan penting nih bantuin dong,email_sendemail,True
+harap kirim pesan melalui email ke paman tentang undangan acara kami,email_sendemail,True
+silahkan kirim surat digital ke bpk direktur dengan informasi proyek baru kita,email_sendemail,True
+bisa tidak kamu membantu aku mengirim email undangan pesta ulang tahun ke teman-temanku?,email_sendemail,True
+harap kirim email kepada pak budi berisi laporan proyek mingguan,email_sendemail,True
+harap kirim pesan via email kepada tim proyek besok pagi,email_sendemail,True
+aku mau mengirim email formal ke manajer proyek kami minta laporan mingguan seperti biasanya,email_sendemail,True
+bisa nggak kamu bantu nge-klik tombol 'send' buat kirimin laporan kerja itu lewat emel?,email_sendemail,True
+aku mau ngirim surat elektronik ke temanku melinda menyampaikan undangan pesta ulang tahunku besok,email_sendemail,True
+bisa nggak nih kirimin email ucapan selamat resignnya ke teman kerja?,email_sendemail,True
+silahkan buat dan kirim email ke marketing@company.com berisi permintaan penawaran produk,email_sendemail,True
+aku mau ngirimin email buat kolega lama aku ya,email_sendemail,True
+harap kirim pesan elektronik ke direktur dengan laporan proyek kami,email_sendemail,True
+harap kirim email ke teman lama dengan berita pekerjaanku saat ini,email_sendemail,True
+harap kirim pesan elektronik kepada tim proyek soal penjadwalan ulang pertemuan minggu depan,email_sendemail,True
+harap kirim pesan elektronik ke divisi pemasaran,email_sendemail,True
+"silahkan buat dan kirim email formal atas permintaan pertemuan --
+mengirim surat elektronik ke mba lina memberitahu bahwa undangan sudah dikirim lewat pos",email_sendemail,True
+harap kirim pesan melalui surel kepada ibuku berisi ucapan selamat ulang tahun,email_sendemail,True
+pengumuman penting harus dikirim lewat email oleh manajemen kepada semua pegawai,email_sendemail,True
+bisa nggak kamu bikinin email pengantar permintaan info seputar produk?,email_sendemail,True
+bisa gak kamu kirim email ke direktur dengan lampiran proposal kita?,email_sendemail,True
+harap kirim email kepada pak budi dengan isi pesan tersebut,email_sendemail,True
+harap kirim surat elektronik kepada manager proyek besok pagi,email_sendemail,True
+tuliskan pesan singkat dan kirim melalui email kepada manajer proyek soal perkembangan tahapan pertama,email_sendemail,True
+tolong kirim pesan via email kepada pak agus soal pengiriman barangnya,email_sendemail,True
+aku mau mengirim e-mail undangan pesta minggu depan ke adikku,email_sendemail,True
+bisa tidak kamu membantu aku mengirim pesan lewat email pada teman sekolahku?,email_sendemail,True
+minta temanku melalui email soal acara liburan besoknya,email_sendemail,True
+silahkan buat dan kirim email formal atas permintaan presentasi data bulanan ke atasmulakami,email_sendemail,True
+tolong buat dan kirim email ke kolega tentang pertemuan minggu depan,email_sendemail,True

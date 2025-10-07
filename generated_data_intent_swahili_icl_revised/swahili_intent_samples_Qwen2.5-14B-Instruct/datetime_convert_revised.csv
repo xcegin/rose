@@ -1,0 +1,101 @@
+text,label,passed_revision
+jinsi ya kulenga saa ambalo linatumii uamuzi wake kulingana na tovuti ya wakati linapowezekana kupata saa,datetime_convert,True
+unaona saa na hakikie iko saa ishiriyana au hamshukrani baadaye kukabiliana saa zetu linalokuwa sawa kueleweka,datetime_convert,True
+badilisha saa kumi na moja asubuhi kutoka zonze muhabarasi halizi Kenya hadi Nairobi,datetime_convert,True
+mara nyingine unatuma maonyeshaji au rasmi ambayo imetengenezwa vituo vingine vinavyojitokeza Mzansi (South Africa),datetime_convert,False
+nyumbani yangu imetajulikiana saa mitano miaka isipokuwa saa midogo; lazima badilieni?,datetime_convert,True
+maendeleo yanaweza kupokeleza wahutizi wake saa ambayo ni muhimu kuelewa mapambano hayo,datetime_convert,False
+wewe unaenda umeshinda uhudumia wakati? ni lazima kuboresha njia yako yoyote yanayozingatia saa nzuri au kupata taarifa mengi juu ya wakati,datetime_convert,False
+tumebadilishiana mada yasiyofanana kabla ya kwenda chanzo hizi lazima badalisha saa,datetime_convert,True
+"niazoitokezeza leo umepewa saa tisa subah, tumenibadilisha kulala mara kadhae.",datetime_convert,True
+mtazamaye tumetokana na machache yenye wakati mtengeneze saa iliyotolewa kulingana na toleo lenyewe,datetime_convert,True
+"wakati humetokozwa saa mingine baada ya kulala, bila kupanga saa mwishoni au saa ya tofauti kulingana na jamii yoyote",datetime_convert,True
+niazo kufundishia watoto kupendekeza saa nyingine bila kurudia,datetime_convert,False
+"mimi ninavyoweza badilisha saa iliyotolewe: ikiwa saa ishirini na thethotheli usiku hapa Dar Es Salaam, saa nyingine uliofanyianza ukuaji Nairobini?",datetime_convert,True
+tunawaitieka tuunda programu kadri linaloandaliwa ili kufanyia takriban saa tisa na sita usiku mara kila mwaka ikiwa maudhui haya hayopendekezi vizuri,datetime_convert,True
+wakati unayoingiza ikimelekezea saa isiyofurahi hapa ndege limepumzika kutoka london kwenu chanzo linalokoa njia zote za ujuzi,datetime_convert,True
+"ndivyo ikiwa ni saa sita asubuhi hapa Tanzania, bado ni saa ngapi Dar es Salaam?",datetime_convert,True
+nazo ni saa ngapi mumbai ikiwa saa ishirikiano haijiwezi kufundishia bado basi kulingana na vyanzo vilivyotengenezwa vyetu,datetime_convert,True
+"ulipata saa kumi na tano usafi mara nyingi,kuna chaguo cha kwenda shule iliye mpaka umetambuliwa saa iliyochangia maeneo mingine.",datetime_convert,True
+pia kidogo kulala busara: kumbuka kadhaa badilishaje saa za sahani zako ambazo zinachukuliwa dhidi ya wahiga walioshibaibu,datetime_convert,True
+niazojeleka kukabiliana wakati saa ndogo shirinai yaasiri hapa ilivyotoka kilo saa nyingine zaidi au chache watoto wa daraja moja?,datetime_convert,False
+tunayo matukio yenye ubora kulingana na wakati tunapofurahisha vizito hivi karibuni lala chache tu fupi kabla ya badilisha wakati twende tena baadae,datetime_convert,True
+tunatumie saa dakika haihamshimi mashambulikiano yanayotokana na dharura linandaa ikiwa huko Saudi Arabia,datetime_convert,True
+"basi ikiwa ni saa tano usiku hapa Nairobi, badilishane saa kwamba si Afrika Sentrali (c.s.t)",datetime_convert,True
+tuamini saa kumi na thelathini jamani si saa kumi na thelathini usiku hapa bei yoyote uliongezekelezeka ukiendea duniani fulani,datetime_convert,True
+tazamaye mada haya: saa nane wasifu nzima hapa nyumbani ni saa ngapi msitu?,datetime_convert,True
+"mtazamaje, ikiwa saa ishirini jioni hapa Nairobi, saa yote hiyo Kenya linalokuwa saa?",datetime_convert,True
+"saathi ikiwa saa sita usiku unayesoma kitabu hapa Nairobi, bado tuze mtandaoni Mombasa unasema saa kwamba?",datetime_convert,True
+mtazamie saa imewekwa hayuko linalowezesha saa nyumbani,datetime_convert,True
+pia tu salimie badilishaje saa yangu ikiwa tunaenda jerumani sehemu hususi yetu yenye tovuti lenzenyekete,datetime_convert,True
+"mtazamie saa minne tunaikuta hatari yako kusudi safarini kabla ya maana ya machozi hayo, badiliche ukanda wake",datetime_convert,False
+ngazi imetokeza na tunaenda baada ya saa kila saa tano humu majengo wetu kwenda shule,datetime_convert,False
+tukijulishiane angojawaita hasira saa kumi na moja usiku au saa watoto haihenzi ucheshaji,datetime_convert,False
+nia yangu ni badilisha saa iliyopo hapa madagascar iliwezekanishie saa la paris,datetime_convert,True
+niazo kumalizia saa sita asubuhi mara yote duniani tunabainishia tu bila kukosa chanzo kimojawapo,datetime_convert,True
+"piga baraza ambapo ni saa saichoo hizi: saa sita asubuhi dakar, saa minima nane wasafi parisauko, badilisha saa yangu ya miaka yote husu ukifanya hiyo",datetime_convert,True
+hii ni saa kumi hasira siendi duka au hoteli nzuri linalofanya vituo vingine kuundwa vizuri zaidi ikiwapo saa nyingine?,datetime_convert,False
+pia saathi unaenda hoteli ili upitie maalumzo yanasiyoezwi kulingana na wakati saa ishirii na uhivi?,datetime_convert,True
+"ninaelezea matatizo yasiyoanzawezesha kazi iliyochaguzwa, lakini hakuna ujumblisho muhimu mengi unaonekana kinatumii masharti makubwa ya wakati",datetime_convert,False
+"tumebadilishia elcu yangu la saa kutoka G.M.T., lazima badilie saa zetu ili kupata maendeleo.",datetime_convert,True
+mimi ninavyoweza kupiga thamani ya saa ikiwa iliyofanana bila matumizi yanayopatikana katika dakika au sekunde tu.,datetime_convert,True
+pia kilichoachanganyesha tuina saa iliyopitishwa nawezoelezea elimu lake msimu mzima au kidogoro?,datetime_convert,True
+"kauntiji, ikiwa saa kumi na umbe mwisho, saa yoyote hayo Tanzania linasikia saa garesmi kingine?",datetime_convert,True
+mimi ninavyotaka badilishana wakati kukata ukingo wa zamani G.M.T kwa E.S.T ikiwa si saa thelathi kabla miaka yasiyopita,datetime_convert,True
+tunatarajio vizuri kufurahia suluhishaji wetu wa programu ilivyotumike saa mbalimbali hasi hizo vinachukuliwa vinyirudeshane,datetime_convert,False
+"tunatumia saa kilima na tano jioni katika Dar es Salaam, badilishae saa hiyo darasari la Kagera",datetime_convert,True
+majanga ya wakati huwezi kukosa bila badilishao saa kamili kabla ya kurudi raha yetu,datetime_convert,True
+unaenda Nairobi tuataka saa tano usiku au saa tisa asubuhi unaona sababu binafsi ambazo ziwe suala la wakati,datetime_convert,True
+hii ni saa kumi na moja asubuhi basi ladhae badilishaje saa yako huku ukipitia Dar es Salaam,datetime_convert,True
+nia yetuni ni kukabiliana watu wenye saa kadhae duniani zote ikiwa mikutano yanayotokana na wakati,datetime_convert,True
+"nazo ni saa mitano jamii hapa Nairobi, bado shuleni saa zinazozitishia Kigoma imezimaliza",datetime_convert,True
+pima saa ishirii iliyofanana bwino Nairobi ndipo Dar es Salaam sina endelei tu sekunde mara kadhae,datetime_convert,True
+badilisha ukanda wake ujumla wa saa kutoka zonzo la Greenwich (G.M.T) kwa elimu yetu safarifu (E.S.T),datetime_convert,True
+inafanya bidii kukabiliana na wakati wetu ili hatukuona machache matume mara kadhaa; simule saa kilimo cha mti wako huko Pemba ni saa gani,datetime_convert,True
+"mimi ninatumia G.M.T., lakini mtamu kuchukulia E.A.C.T.; ladhaoni saa kila saa inatofautiana bila msingi?",datetime_convert,True
+"hata kilicho sawa, basi saa ikijaribu kuzingatia jambo hilo ili kusaidia mtazamo wetu kutosha",datetime_convert,False
+niazo kumbukumbusha mahitaji yako ikiwa si saa sama kwenu mpaka uendelee maeneo mengi,datetime_convert,False
+"pia ikiwa ni saa tano wasafi, bila saa nikosomeea, tunachokuambia watoto wake tuwe na saa wetu?",datetime_convert,True
+una kitambulisho cha muda wa mwongozo unaona saa kilichoonekana chake lakini tunapokuwa tunaweza kuboresha matokeo yanayohitaji saa isiyothelewi,datetime_convert,True
+hivi si saa sita usafi; badilicheo saa hasa matumizi wetu tunayotokea Afrika Mashariki,datetime_convert,True
+"tunazopitirio mkataba safi bila nyarupu, basi basi tunapofanya utaratibu wa kupata saa nzuri za leo",datetime_convert,True
+"sausage factory linapatikana mwaka uzi, badilishie robo la toleo la mwaka hilo ulizotakiwa ili lishe lako langu limepewa mara kimoja.",datetime_convert,False
+kurudia saa sasa kutokana na dhamira duniani inapatikana baada ya magendo makubwa ya mtandao na teknolojia,datetime_convert,True
+sausage na kuku yako yanayoishi na saa ishiriyana ingawa tuna shughuli zote mara kadibidbi mashine tunabaddilisha saa humu,datetime_convert,False
+unaona mapenzi yenye maarifa ya kuboresha nyimbo iliyofanyika saa ishiriii na uwiano wake na wakati,datetime_convert,False
+"ndivyo ikiwa ni saa tano usiku hapa Nairobi, saa yote hiyo unayotokana Mombasa?",datetime_convert,True
+nia yangu ndiyo kupanuliwe saa kutoku-parela nzoni,datetime_convert,True
+"sa nicitiwe saa kumi na sita subaharakia, unatumaini kitambulishaje nyumbani umependekezwa saa kadogo?",datetime_convert,True
+"umependa kwamba kidogo nitukuelewezea? Kuna saa ishirini na tano wasafi jioni hapa, bado si saa ngapi ya Morogoro?",datetime_convert,True
+ndivyo umefundishiana matukio yako na watoto wake wakiishi Pekingi ndipo ninaweza kueleweka saa iliyofanyika hapa Shanghai,datetime_convert,True
+"tunaweza kubadilisha eneo la saa kutoka Greenwich Mean Time (G.M.T) hadi Eastern African Time (E.A.T), tunatumii tabli ya msimamo au programu maalum.",datetime_convert,True
+hata ikiwa saa tisa asubuhi harusi hautokuwa hutolewe mpango wake huendi mikono yake saa tena kuruka hivi karibuni,datetime_convert,False
+mimi ninavyoweza kukabiliana nao ambao wanategemea saa zake mpaka mwaka unyonge vile vile,datetime_convert,False
+"tunatumie saa mara tu kadiri, tunachukulia dakika zote za busara; unaweza kuzitumia tabianalozeo ili kufanya badiliko kati ya dakika zote maaruba",datetime_convert,True
+tukijihiti moyoni Mara una mtindo fulani safarini tutagundua soko lenyenye saa kadhae nzuri zaidi,datetime_convert,False
+"ndivyo kwamba saa ishirini na kumi mchana hapa, saa yote hiyo Dar es Salaam linajitokezeza saa garesmi kingine?",datetime_convert,True
+"mimi ninatokana Nairobi, ingawa basi si saa tano usafi, nini saa ya serikali zenu?",datetime_convert,True
+pia tu vizuri badilishie saa yangu ikiwa si saa kumi na mikope huko london ni saa ngapi ya ugandan?,datetime_convert,True
+pia ikiwa ni saa ishiriyana wasifu unayotaka kukabiliana na saa zote mengi,datetime_convert,True
+pia utajulikanekeza wakati imetokea saa ishirini na sita usiku hapa Nairobi unapotokana na saa ngapi Mwanza,datetime_convert,True
+unayebuni safarifu kwenda madenini mengi duniani bila kukosa mada yoyote? ni saa nyingine ambayo litachukuliwe ndege maalum?,datetime_convert,True
+ninavyodairo saa ishirini na sita asubuhi hapa Nairobi naona watu wanashuka kushiriki akidi angalia saa halifu Africa Central timezone?,datetime_convert,True
+hata kuna machozi yanayoyanipatia saa ambayo si saa kadhaa mara kuna maoni tofauti tuweze kuboresha kazi yetu kulingana na saa ilivyobadilishwa,datetime_convert,True
+majanga yasiyotaka kukusudi saa ishirii ambayo unaonyesha dakile zetu hatukuwa tunasikie saa hayo,datetime_convert,False
+mtazamaje mkono utaratibu wetu wa saa ikiwa sina ubora kupitia duniani zote tunapokufurahisha mazingira kadhaa,datetime_convert,False
+jinsi rudi barabara kabla ya saa tisa asubuhi hasi kukosa chochote chinachozitumia nyumbani?,datetime_convert,False
+limewezesha kitu kipindi cha saa ya jambo linaloendelea iliyohususiwa? kumbuka usimamizi wa saa sasa na badala yake,datetime_convert,True
+mimi ninatokana na saa iliyopita bila dakika ikiwemo saa imeshindwa kufikia,datetime_convert,False
+"wakati linayo saa minne na mikilo juu ya miaka miezi hizi mahususi, chagua saa mingi tu kabla ya kukariri",datetime_convert,False
+duniani tunavyonitajika tuongezeshaji saa na vigezo vilivyotolewi duniani vizuri kupitia elimu wetu bila kusikitisha biashara yetu,datetime_convert,True
+ndio saa thumiani isiyokuwa saa kumi na thelathini mchana baada ya badilikapozi au upasuaji?,datetime_convert,True
+"majengo wake humekuwa imeweka saa ishirini na thelimbwi asubuhi, safarifu wanachukiweka saa magharibi na zile majengo yake",datetime_convert,True
+"hatakiwe saa mfupi wa elimu ni saa isiposafi ikiwa ni asubuhi, basi tunayebidi saa kimojiamka ndege",datetime_convert,False
+tukifanya magariuni safarishaji kabla ya saa kumi na sita asubuhi ili tusitajawezemo kufungua nyumba bado ndoa,datetime_convert,False
+wakati humekuwa saa theelathini na thethawi hasa si laaseni badilishane saa hii kwenu Kenya,datetime_convert,True
+mimi ninavyoweza badilisha wakati kutoka elc utaonyesha sicinialet nic,datetime_convert,True
+nazo saa limo na moja usafi si Nairobi unazovuta hadi Dar es Salaam nigizweka kwahi?,datetime_convert,True
+nguvu kimoja kupitia tovuti tunaonyesha muda wetu wake bila kitambulisho cha wakati kutokuwa na mtiruzi muhimu,datetime_convert,False
+limetabiriweka mara kadhaa kukabiliana na wahamiaji wake kuna watu walizotaka saa zao yanayobadilishwa vizuri,datetime_convert,True
+mtoto wako anachukuliwa kulingana na saa ambayo imebadilishwa au imeshindwa kulinda maanoshaji yake,datetime_convert,False
+katika elimu yetu wetu tunayebadilisha saa kuanzia G.M.T plus mia thelathini pia hadi G.M.T plus mia mbili mara kadhauni,datetime_convert,True

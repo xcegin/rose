@@ -1,0 +1,101 @@
+text,label,passed_revision
+Am vrut să rezerv un bilet de tren pentru plecare mâine dimineața din Cluj Napoca către Brașov.,transport_ticket,True
+"Am nevoie urgent de un bilet de avion spre Londra, plecare mâine dimineață.",transport_ticket,True
+Am dori să rezерvez un bilet de tren către Brașov pentru data de mâine dimineață.,transport_ticket,True
+Am nevoie urgent de un bilet de avion low cost de la Iasi la Londra.,transport_ticket,True
+Vreau să văd ce opțiuni sunt disponibile pentru un bilet de tren Timișoara – Cluj Napoca în weekend.,transport_ticket,True
+Vreau să verific disponibilitatea și prețurile pentru un bilet de tren de la Timișoara la Brașov în weekend.,transport_ticket,True
+"Doresc să rezerv un bilet de catamaran pentru o călătorie pe Dunare, de la Giurgiu la Ruse.",transport_ticket,True
+"Spune-mi dacă aveți oferte speciale pentru bilete de autocar în Algarve, Portugalia.",transport_ticket,True
+"Oferiti variante de bilete de microbuz de la Ploiești la Bacău, inclusiv prețuri și ore de plecare.",transport_ticket,True
+"Rezervă-mi un bilet de tramvai de la Piața Unirii la Universitate, vă rog.",transport_ticket,True
+"Vreau să rezerv un bilet de tren cu plecare din Cluj și sosire în Timișoara, cât mai curând posibil.",transport_ticket,True
+daca ai oferte speciale pe biletele de tren pentru weekend?,transport_ticket,True
+"Vreau să rezerez un bilet de avion pe ruta Brașov – Londra, plecare în următoarea lună.",transport_ticket,True
+"Spune-mi, te rog, care sunt cele mai ieftine oferte de bilete de tren de la Timișoara la Pitești?",transport_ticket,True
+Spune-mi ce rute de autocar sunt disponibile din Cluj Napoca în Timișoara mâine dimineață.,transport_ticket,True
+Vrei să mă anunțe când apar oferte speciale pentru bilete de tren între Braşov şi Sinaia?,transport_ticket,True
+Rezervă-mi un bilet de tren cu plecare mâine dimineața de la Timișoara la Brașov.,transport_ticket,True
+Ar putea să îmi spuneți dacă aveți oferte speciale pentru bilete de tren între Piatra Neamt și Sighetu Marmatiei?,transport_ticket,True
+Aș dori să verific disponibilitatea și prețurile pentru bilete de tren către Brașov în weekend.,transport_ticket,True
+Am dori să verific disponibilitatea și prețurile pentru un bilet de tren Timișoara – Cluj Napoca pe data de mâine.,transport_ticket,True
+"Am nevoie urgent de un bilet de tren rapid pentru Timișoara, plecând din Cluj.",transport_ticket,True
+"Am nevoie urgent de un bilet de autocar pentru Sibiu - Braşov, dar vreau să fie cât mai rapid.",transport_ticket,True
+"Spune-mi, vă rugăm, care sunt cele mai ieftine rute cu autocarul între Bacău și Vaslui?",transport_ticket,True
+Aș dori să văd prețurile și disponibilitatea biletelor de tren pentru plecări din Cluj către Timișu Mare în weekend.,transport_ticket,True
+Vreau să văd ce opțiuni de zboruri există din Cluj către Roma în luna mai.,transport_ticket,False
+Am dori să rezерvăm două locuri pe un tren de noapte de la Brașov la Cluj.,transport_ticket,True
+Poate mă puteți ajuta să găsesc cele mai ieftine bilete de avion spre Berlin și întoarcere?,transport_ticket,True
+"Vreau să rezерvez două bilete de tren pentru o călătorie la Sinaia, pe data de 15 august, dacă e disponibil loc.",transport_ticket,True
+"Ofertați bilete de autocar pentru ruta Piatra Neamt – Sighetu Marmatiei, plecare în weekend.",transport_ticket,True
+"Spune-mi, te rog, dacă mai sunt locuri disponibile pe ruta Iași – Reșița prin intermediul companiei RomRailExpress.",transport_ticket,True
+"Marius are nevoie urgent de un bilet de tren până la Bacău, cât mai rapid posibil.",transport_ticket,True
+Vreau să verific disponibilitatea și prețurile pentru un bilet de tren Timișoara – Cluj Napoca.,transport_ticket,True
+"Rezervati-mi doua bilete de avion Roma – Paris, plecare pe 15 august.",transport_ticket,True
+Aș dori să verific disponibilitatea locurilor pe un feribot spre Delta Dunării săptămâna asta.,transport_ticket,True
+"Rezervă-mi un bilet de avion către Londra, vă rugăm. Vreau o zbor direct dacă e posibil.",transport_ticket,True
+"Rezervati-mi un bilet de avion low cost către Barcelona, plecare din România.",transport_ticket,True
+Vreau să văd prețurile și disponibilitatea pentru biletele de tren Iaşi – Braşov pe data de mâine.,transport_ticket,True
+Vrei să-mi găsești cele mai ieftine bilete de tren pentru plecare din Timisoara mâini data viitoare?,transport_ticket,True
+Oferiti-mi informații despre biletele de tren nocturn pe ruta Piatra Neamt - Bucharest.,transport_ticket,True
+"Avem nevoie urgent de bilete de tren pentru o excursie la Maramureș, trei adulți și doi copii.",transport_ticket,True
+"Am nevoie urgent de un bilet de tren pentru marirea zilei de mâine, de la Brașov la Ploiești. Vreau o călătorie cu conexiune minimă.",transport_ticket,True
+Spune-mi ce rute cu microbus sunt disponibile între Brașov și Sinaia.,transport_ticket,True
+"Rezervati-mi un bilet de avion către Londra, vă rugăm.  Prefer zboruri directe dacă sunt disponibile.",transport_ticket,False
+"Dacă puteți, verificați disponibilitatea unor bilete de tren de la Sibiu la Pitești pentru data de weekend trecut.",transport_ticket,True
+"Am nevoie urgent de un bilet de autocar Timișoara – Arad, cu sosire în jurul orei 18:00.",transport_ticket,True
+"Rezervati un bilet de avion low cost direct din Romania catre Londra, va rog.",transport_ticket,True
+"Rezervă-mi un bilet de avion către Londra, vă rugăm.  Plecare pe data de 15 mai.",transport_ticket,True
+Am vrut să verific disponibilitatea și prețurile pentru un bilet de tren direct din Cluj Napoca către Timișoara.,transport_ticket,True
+"Am vrut să comand o călătorie cu trenul în Sicilia, Italia. Cât costă?",transport_ticket,True
+Vreau să văd ce zboruri sunt disponibile din Cluj către Londra luna viitoare.,transport_ticket,False
+Cât costă un abonament lunar pentru transportul public în București?,transport_ticket,True
+"Rezervă-mi un bilet de avion low cost din Cluj în Londra, plecare cât mai curând posibil.",transport_ticket,True
+"Rezervă-mi un bilet de avion către Londra, plecare din Cluj, cât mai curând posibil.",transport_ticket,True
+Vreau să verific disponibilitatea și prețurile pentru biletele de avion spre Antalya.,transport_ticket,True
+Spune-mi prețurile și disponibilitatea pentru biletele de avion pe ruta Timișoara – Londra.,transport_ticket,True
+Rezervă-mi un bilet de autocar cu plecare în weekend spre litoral.,transport_ticket,True
+Doresc să prenot o călătorie cu trenul direct Iaşi – Galaţi şi să îmi indicați ora exactă de plecare.,transport_ticket,True
+Am nevoie urgent de un bilet de tren București Nord - Ploiești Sud mâine dimineață.,transport_ticket,True
+"Vreau să rezerv un bilet de avion pentru o călătorie pe litoral, plecare din Cluj.",transport_ticket,True
+Aș vrea să găsesc cele mai ieftine bilete de autobus spre Ploiești.,transport_ticket,True
+Doresc să caut bilete de tren pentru o călătorie de grup (5 adulți) de la Sibiu la Pitești.,transport_ticket,True
+Vreau să văd ce rute de autocar sunt disponibile spre Brașov mâine dimineață.,transport_ticket,True
+Am nevoie urgent de un bilet de autocar pentru Sibiu - Alba Iulia mâine dimineață.,transport_ticket,True
+"Aș dori să rezerez un abonament lunar pentru transportul public local, zona sectorului 3.",transport_ticket,True
+Spune-mi dacă aveți oferte speciale pentru bilete de tren între Piatra Neamt si Brasov luna aceasta.,transport_ticket,True
+Am nevoie urgent de un bilet de tren pentru mâine dimineață spre Ploiesti.,transport_ticket,True
+"Doresc să rezерvez două bilete de tren pentru călătoria noastră de weekend, de la Sibiu la Sinaia, inclusiv bagaje.",transport_ticket,True
+Spune-mi prețurile pentru biletele de autocar între Brașov și Sinaia pe weekend.,transport_ticket,True
+"Rezervă-mi un bilet de tren plecare din Cluj Napoca cu sosire în Timișoara, sezar pe cineva.",transport_ticket,True
+"Rezervă-mi, te rog, o călătorie cu autocarul din Cluj Napoca către Alba Iulia.",transport_ticket,True
+"cauta-mi un bilet de autocar Bucuresti - Timisoara, te rog",transport_ticket,True
+Vreau să verific dacă mai sunt locuri libere pe următorul tren direct de la Iași la Ploiești.,transport_ticket,True
+Spune-mi prețurile și orele pentru biletele de tren de la Ploieşti la Piatra Neamt.,transport_ticket,True
+"Rezervati-mi, va rog, un bilet de avion către Londra, plecare din România.",transport_ticket,True
+Vreau să verific disponibilitatea și prețurile pentru biletele de tren Iași – Brașov în weekend.,transport_ticket,True
+Arată-mi prețurile și disponibilitatea pentru biletele de avion către Antalya în luna septembrie.,transport_ticket,True
+"Rezervă-mi, te rog, un bilet de avion București – Londra (zbor direct) pe data de 15 august.",transport_ticket,True
+"Am nevoie urgent de un bilet de tren de la Timișoara la Pitești, cu plecare astăzi dimineață.",transport_ticket,True
+pot sa imi rezerv un bilet de alta companie decat cele existente?,transport_ticket,True
+"Apot să rezерvez un bilet de tramvai din centrul orașului până la stația Piața Unirii, vă rog.",transport_ticket,True
+Spune-mi cât costă un bilet de tren din Cluj Napoca până la Timișoara Centru cu plecare seara?,transport_ticket,True
+marius are nevoie urgent de un bilet de avioan din Cluj catre Londra,transport_ticket,True
+"Am nevoie urgent de un bilet de avion către Antalya, perioada 15-22 iulie.",transport_ticket,True
+"Doresc să prenot o călătorie cu trenul până la Ploiesti, inclusiv bagaje.",transport_ticket,True
+cum pot verifica disponibilitatea si preturile pentru un bilet de bus spre Pitesti?,transport_ticket,True
+Oferiti-mi preturile si disponibilitatea pentru biletele de mare viteza catre Pitesti.,transport_ticket,True
+Rezervă-mi un bilet de autocar cu plecare mâine dimineață de la Bacău la Ploiești.,transport_ticket,True
+Aș dori să văd prețurile și disponibilitatea pentru bilete de tren către Brașov weekendul acesta.,transport_ticket,True
+Spune-mi dacă mai ai locuri pe plecare din Cluj în weekend pe autocar.,transport_ticket,True
+"Vreau să rezерvez un bilet de tren de la Sibiu la Pitești, cu plecare seara târziu, preferabil după ora 20:00.",transport_ticket,True
+"Am vrut să văd Delta, căutați-mă un bilet de avion către Tulcea.",transport_ticket,True
+"Spune-mi dacă aveți bilete disponibile pentru feribotul spre Italia, data fiind pe 15 iulie.",transport_ticket,True
+"Marius are nevoie urgent de un bilet de tren dus-întors de la Iaşi la Galaţi, vă rog să îl ajutați să găsească unul disponibil.",transport_ticket,True
+Vreau să verific disponibilitatea și prețurile pentru biletele de tren Iași – Brașov weekendul acesta.,transport_ticket,True
+Doresc să verific dacă aveți locuri disponibile pe un feribot de la Giurgiu la Ruse săptămâna asta.,transport_ticket,True
+Vreau să verific disponibilitatea și prețurile pentru bilete de tren către Brașov weekendul acesta.,transport_ticket,True
+Rezervă-mi un bilet de tren cu plecare seara din Timișoara spre Drobeta Turnu Severin.,transport_ticket,True
+"Rezervă-mi un bilet de autocar cu bagaj inclus, direct de la Bacău la Iaşi.",transport_ticket,True
+"Am nevoie urgent de un bilet de tramvai până la gara centrală, te rog.",transport_ticket,True
+"Rezervă-mi un bilet de autocar direct de la Piatra Neamt la Alba Iulia, cu plecare dimineața devreme.",transport_ticket,True

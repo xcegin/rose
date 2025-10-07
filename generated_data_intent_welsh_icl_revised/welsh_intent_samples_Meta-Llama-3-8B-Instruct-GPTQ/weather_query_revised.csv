@@ -1,0 +1,117 @@
+text,label,passed_revision
+A yw'n debygol y byddai nglaw yn y ragolygon heddiw? Dwedwrthaf os yw'r canlynol yn wir am y tywydd.,weather_query,True
+"Beth fydd y tywydd yn Abertawe yn yr wythnos i ddod?
+Mae'n bosib tiwt!",weather_query,True
+Mae'r tywydd wedi bod yn waedlys ers dydd Llun. Peta enghraif yma: Beth mae'r tywydd yn y bore? A yw'n debygol y byddai cloudein y rhefolyn?,weather_query,True
+Mae'r sylfaen yn dangos sut mae'r hinsawdd heddiw.,weather_query,True
+Ydy hi'n rhy boeth i wisgo fy symlen wlân heddiw? A'yw'n debygol y byddai nglaw yn y ragolygon heddiw?,weather_query,True
+Gwrhfyng y tywydd yn Gwnedd.,weather_query,True
+Rhagolyion y tywydd.,weather_query,True
+Ydy hi'n rhy boeth i wisgo'm siwmper wlân heddiw?,weather_query,True
+Rhagolygon y tywydd iawn ddyfarnedig.,weather_query,True
+A wyrn debygol y byddai clŵr yn y ragolonydd heddiw?,weather_query,True
+"Rhagolynglyon y tywydd dros y penwyll?
+Mae hi'n gallu cael cwbwl y dyfroen!",weather_query,True
+Oll y bŵch angen i fi wsgo esgiidiau trwm.,weather_query,False
+Y di hi'n rhy boeth i wisgo fi siwmper gwlan heddiw? Gwelwn llonydd!,weather_query,True
+Beth fydd y tywydd yn Abertawe yn yr wythnos i ddoe?,weather_query,True
+Sut mae'r hinsawdd heddiw?,weather_query,True
+"Peta awyrodedlwn y tywydd sy'n dod at y nos? Gallit tiwtio mewn lluosogwr. Yn ogystal â hyn, pwysau ein tiroedd a phoblysdaeth ynddoe.",weather_query,True
+"Beth fydd y tywydd yn Aberteifi yn yr wythnos i dychmychu?
+Yn ôl y rhestrion, gall y tywydd gymryd gwahaniaeth yn lluos!",weather_query,True
+"Beth fydd y tywydd yn Aberteifi ddyfarn?
+Mae'n debygol bod yma.",weather_query,True
+Beth fydd y tywydd yn Abertawe yn yr wythnos i ddod?,weather_query,True
+Ydy hi'n rhy boeth i wisgo fy siwmper wlân heddiw?,weather_query,True
+"A yw'n debygol y byddai nglaw yn y ragolygon heddiw?
+Mae'n debygol fod hi'n dod â flocynnau oddiwr.",weather_query,True
+A yw'n debygol y byddai nglaw yn y ragolygon heddiw?,weather_query,True
+Ole wna i'm wisgo esgiidiau trwm?,weather_query,True
+A wnaiffi'n bodlon i wisgo lluos? Mabana i'm yn awelon i'r dydd cyntaf!,weather_query,True
+Oll ydy angen i fi wisgo esgiadlau trwm?,weather_query,True
+"Sut mae'r hinsawdd heddiw?
+Sut rynglychodd y tywydd ddoe?",weather_query,True
+A wny'debygol y byddai nglaw yn y ragolygon heddiw?,weather_query,True
+Rhagnolygon y tywydd.,weather_query,True
+Ydy hi'n rhy boeth i wisgo'm symlen gwlan heddiw?,weather_query,True
+Gwiria'r tywydd yn Gwynedd. Sut mae'r tywydd heddiw? Beth yw'r siawns am dŵr yn Llundain heddiw? Oly oes hen wlad? Mae gen i ryng-gymuned fel hyn...,weather_query,True
+Oly oes angen i fi wisgo esgidiau trwm?,weather_query,True
+Olly oes angen i mi wisgo esgidiau trwm?,weather_query,True
+Sut mae'r hinsawdd heddiw? Mae'r awyr yn lluosog!,weather_query,True
+Beth fydd y tywydd yn Ynys Môn y llinell?,weather_query,True
+Rhagolygon y tywydd yn Aberteifi ym mis Ionawr.,weather_query,True
+"Yn ystod yr haul, fela yw'r tywydd. Ongwaith, dwr yw'r hail? Dwi't tiwtio, dwr yw'r hail?",weather_query,True
+"Ydy hi'n rhy boeth i wisgo'm symlent wlân heddiw?
+Nid pwysig: mae'n bosib cwrdd ag ef fel peta!",weather_query,True
+Ydy hi'n rhy boeth i wisgo'm sympwr llan heddiw?,weather_query,True
+Beth fydd y tywydd yn aberystwyth yn yr wythnos i ddod?,weather_query,True
+A wyrn dybygol y byddai nglaw yn y rhagolygon heddiw? Yr Tywydd foas!,weather_query,True
+Ydy hi'n rhy boeth i'wisgo fympper wlân heddiw?,weather_query,True
+Olly beth angen i mi wisgo esgidiau trwm?,weather_query,True
+"Rhagolygon y tywydd.
+Ffrioed bod hyd yn llongguar wedi mynd ac eisiafon ffenest.",weather_query,False
+Beth yw'r posibilitegau o doriadwr yn Abertawe?,weather_query,True
+Sut mae'r hinsawdd heddiw? Mae hi'n llyseni.,weather_query,True
+Ydy hi'n rhy boeth i wisgo fi siwmper gwylan heddiw?,weather_query,True
+"O'ch hwnnw na all hi fynnu drycalawn?
+Nid yw'n ansicr!",weather_query,False
+"Beth fydd y tywydd yn Abertawe yn yr wythnos i ddydd?
+Bach geniwr hynny weddwlas?",weather_query,True
+Rhagolynglyon y tywydd.,weather_query,True
+A wna'd ni debygol y byddai nglaw yn y ragolygon heddiw?,weather_query,True
+Rhagolyddion y tywydd!,weather_query,False
+"Dychmychwr: sut mae'r hinsawdd yn Casnewydd am y ffol?
+Rhengyl y dywydd yn lluosog!",weather_query,True
+Rhowch wybodaeth am y tywydd!,weather_query,True
+Rhagolygon y tywydd.,weather_query,True
+Oes angen i fi wisgo esgiidiau trwm y boreau?,weather_query,True
+Sut ryfodd y pellter y tywydd ym Môn heddiw?,weather_query,True
+"Oes mae angen i'm wisgo esgiadau trwm fel y bryniau sy'n dod?
+Y diawl pum-coed!",weather_query,True
+Sut mae'r tywydd heddiw? Mae'n dda!,weather_query,True
+"Galliat rhoi manylion am y tywydd, fel peta llyfr o hanes y tywydd.",weather_query,True
+Rhaid i fi adolygu'r dyfalu wedi'u llyncu oddi ar hyd y blynyddol; sut yw'r cyfyngiad at y tywydd yma?,weather_query,True
+"Sut mae'r tywydd bob awr?
+Rhagolyion y tywydd.
+Mae pwrpas da i weld sut mae'r dyfroennyd yma.",weather_query,True
+Dweud wrthaf os yw'r canlynol yn wir am y tywydd. Mae'n gwelwydd!,weather_query,True
+Mae'r awyr yn gweld fel sydd heb doriad yma: sylweddus.,weather_query,True
+Beth fydd y tywydd yn Abertawe yn yr wythnos i ddyfarn?,weather_query,True
+Oll oes angen i fi wisgo esgiadliau trwm?,weather_query,True
+Y di hi'n rhy boeth i wisgo fy siwmper wlân heddiw?,weather_query,True
+A ydy'n debygol y byddai'n law yn y ragolygon heddiw? Gwiria'r tywydd yng Ngogledd Cymru.,weather_query,True
+Rhagolyngly y tywydd.,weather_query,True
+Rhagolyion y tywydd: clym maesteg - lluvium dwydwal.,weather_query,True
+Rhagonlygon y tywydd.,weather_query,True
+A wyr'n debygol y byddai nglaw yn y ragolygon heddiw.,weather_query,True
+Oeddech chi'n galluo sibryd? Mae'n bresych iawn ac eisiai'm sibryd.,weather_query,True
+"Os yw'r tywydd yn llonydd, sut yw'r ffordd i gael help?",weather_query,False
+Beth fydd y tywydd yn Abertawe yn yr wythnos i ddyfwr?,weather_query,True
+Beth fydd y tywydd yn Abertawe yn yr wythnos i ddo?,weather_query,True
+Yr siawns am claw heddiw yw...,weather_query,False
+Ydy hi'n rhy boeth i wisgo'm siwmper wlân heddiw? Mae hi'n wych!,weather_query,True
+Rhagonolyon y tywydd.,weather_query,True
+Ydy hi'n rhy boed i wisgo'm siwmper gwlan heddiw?,weather_query,True
+Rhagonolygon y tywydd.,weather_query,True
+Ole oes angen i mi wisgo esgiidiau trwm?,weather_query,True
+Mae sylfaen y hinsawdd yn llifon ac yn tywyll heddiw.,weather_query,True
+Sut mae'r hinsawdd heddiw? Mae'r sŵn mewn ac fe wn i drafoda!,weather_query,True
+Beth fydd y tywydd yn Abertawe yn yr wythnos i d'do?,weather_query,True
+"Oll oes angen i fi wisgo esgitiau trym?
+Gallais wneud hynny pan fo'r awyr yn cael gwres bach.",weather_query,True
+Dwiawn a wnaiff i'ch wisgo esgidiau trwm pan fo calon.,weather_query,False
+A yw'n debygol y byddai'n clawned yn y ragolygnion heddiw? Rhois tewr...,weather_query,True
+Ydy hi'n rhy boeth i wisgo'f siwmper wlân heddiw? A yw'n debygol y byddai nglaw yn y Rhagolygon heddiw?,weather_query,True
+Oll eisiaf i mi wisgo esgiadliau trwm.,weather_query,True
+Gwiria'r tywydd yng Ngwynedd. Ond dyfyrch...,weather_query,True
+A yw'n debygol y byddai nglaw yn y rhagolygon heddiw?,weather_query,True
+O's fo'n rhy boeth i wisgo'm siwmper wlân heddiw?,weather_query,True
+A yw'n debygol y byddai ngwlawn ym Mhenarth i gyrraedd?,weather_query,True
+Ollwg sy'n annilad i fi wisgo esgiidiau trwm?,weather_query,True
+Oll ymaen i fi wisgo esgiidiau trwm?,weather_query,True
+"Dwi eisiau gwybodaeth fel hyn: ""sulffur"" y wyrddor sydd genym ni? Yn lle, sut mae'r tywydd i'ch bod heddiw?",weather_query,True
+Rhagnonoliwn y tywydd i'ch gwaed!,weather_query,False
+A wnaethoch ryddo sut y byd y tywydd yma?,weather_query,True
+Beth fydd y tywydd yn Aberteifi yn yr wythnos i ddos? Mae gan ni rywbela?,weather_query,True
+"Ydy hi'n rhy boeth i wisgo fy siwmper wlân heddiw?
+Dwi'n meddwl nad ydw!",weather_query,True

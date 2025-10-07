@@ -1,0 +1,101 @@
+text,label,passed_revision
+Zmanjšaš mi glasnost?,audio_volume_down,True
+"Sili zmanjšanje glasnosti, prosim.",audio_volume_down,True
+Lahko pa bi bila manj glasna? Zvok zmanjkaj.,audio_volume_down,True
+Potisni to počasi bolj tiho.,audio_volume_down,True
+"Utiša zvoke, bi rad bil tiho.",audio_volume_down,True
+Ali lahko manj glasnosti? Prosim.,audio_volume_down,True
+Ali si lahko glasnost nekoliko znižal/a?,audio_volume_down,True
+Ali lahko zmanjiš volumen?,audio_volume_down,True
+"Prosim, lahko manj glasnosti?",audio_volume_down,True
+"Povej sistemu, da zniži glasnost, se ne slišim dobro.",audio_volume_down,True
+"Glasnost pač prevelika, zveni grohkotavo. Znižaj jo.",audio_volume_down,True
+"Utiši to, prosim.",audio_volume_down,True
+Lahko pa malo nižji volumen?,audio_volume_down,True
+"Prosim, zmanjša glasnost.",audio_volume_down,True
+Ali si mogel/a bi jo narediti tiho?,audio_volume_down,True
+"Poskušam ublažit zvok, zmanjšaj jo, če boš mogla/mogoč.",audio_volume_down,True
+Lahko pa bi bila/bilo nekoliko tiše?,audio_volume_down,True
+"Zanjo glasnost, prosila/prosilo bi.",audio_volume_down,True
+"Potem prosila, da pa bi bila nekoliko tišina.",audio_volume_down,True
+Zanemari glasnost za šestintrideset procentov.,audio_volume_down,True
+"Zmanjša glasnost, ne morem poslušati.",audio_volume_down,True
+"Želel/a sem bi se poslušal/a mirneje - zmanjši glasnost, molcaj.",audio_volume_down,True
+"Zmanjša jo malo, če se da.",audio_volume_down,True
+"Slišim precej hrup, zmanjša glasnost.",audio_volume_down,True
+"Zveni preglasno, utišaj to prosim.",audio_volume_down,True
+"Sili me ta šum, prosim zmanjšaj glasnost.",audio_volume_down,True
+"Zveni premočno, znižaj jo.",audio_volume_down,True
+"Ali si lahko nižji? Prosim, uteši.",audio_volume_down,True
+"Potem manj glasnosti, hvala.",audio_volume_down,True
+"Želim nižjo glasnost, prosila bi te.",audio_volume_down,True
+"Prosim, zmanjša glasnost, preveliko je.",audio_volume_down,True
+"Potem bi rad/a, da bo šibkejše.",audio_volume_down,True
+"Prosim, manj glasbe.",audio_volume_down,True
+"Utiši to, bi lahko manj glasno?",audio_volume_down,True
+"Povej mi nižje, prosila sem.",audio_volume_down,True
+Zanjo lahko zmanjšaš glasnost?,audio_volume_down,True
+"Povej mi, kako lahko zmanjam glasnost.",audio_volume_down,True
+"Preveč glasnosti, prosim utišaj jo.",audio_volume_down,True
+"Prosim, manj glasnosti.",audio_volume_down,True
+Ali si lahko nekoliko tiho?,audio_volume_down,True
+"Prosim, lahko zmanjšaš glasnost?",audio_volume_down,True
+"Se sliša premočno, zmanjši to.",audio_volume_down,True
+"Zmanjša glasnost, ne morem se prepričati.",audio_volume_down,True
+"Želiš, da bom zmanjšal glasnost zvočnega sistema?",audio_volume_down,True
+"Utiši to, je preglasno.",audio_volume_down,True
+"Zveni premočno, zniži to prosi.",audio_volume_down,True
+"Prosim, manj glasnosti, ne morem dobro poslušati.",audio_volume_down,True
+Ali si lahko zmanjšaš glasnost?,audio_volume_down,True
+"Želel/a bi nižjo glasnost, prosim.",audio_volume_down,True
+"Potem prosim, da bo šibkejše.",audio_volume_down,True
+Potem bi rad/a nižji volumen.,audio_volume_down,True
+Lahko pa malo nižje? Zvok mi preglasi ušesa.,audio_volume_down,True
+"Potisni tole globoko ven, zmanjša glasnost!",audio_volume_down,True
+Zanjo bi lahko upočasnila/upozvornil?,audio_volume_down,False
+"Prosim, zmanjša glasnost telefona.",audio_volume_down,True
+"Zveni premočno, lahko pa to znižaš?",audio_volume_down,True
+"Povej sistemu, da zniža glasnost, prosim.",audio_volume_down,True
+Lahko pa malo nižje? Zveni premočno.,audio_volume_down,True
+"Želel bi nižjo glasnost, hvala.",audio_volume_down,True
+Lahko pa nižji volumen? Ne morem dobro slišati.,audio_volume_down,True
+Potem pa se prosis zniža glasnost.,audio_volume_down,True
+Lahko pa jo malo ublažiš?,audio_volume_down,True
+"Zmanjša jo malo, tukaj.",audio_volume_down,True
+"Slabo mi je, zmanjši glasnost, molim te.",audio_volume_down,True
+Potrebuješ znižati glasnost?,audio_volume_down,True
+"Zvočniki so preveliko, zveni grobo - lahko pa to zmanjaš?",audio_volume_down,True
+Lahko pa malo nižje? Želim slišati bolj jasno.,audio_volume_down,True
+"Utiši to, bi lahko? Glasnost je prevelika.",audio_volume_down,True
+"Želim nižjo glasnost, preveliko je.",audio_volume_down,True
+Lahko padeš nekoliko bolj počasi?,audio_volume_down,True
+"Želim nižjo glasnost, prosim.",audio_volume_down,True
+"Glasnost je prevelika, zdi se mi, da jo moraš znatil.",audio_volume_down,True
+"Želim nižjo glasnost, se mi sliši premočno.",audio_volume_down,True
+"Prosim, še bolj tiho.",audio_volume_down,True
+"Slabo sem slišal, zmanjša glasnost.",audio_volume_down,True
+"Prosim, lahko pač malo nižje?",audio_volume_down,True
+"Utišaj zvonec, bi rad/a manj slišal/a.",audio_volume_down,True
+"Želim manjšo glasnost, se bom poslušal bolje.",audio_volume_down,True
+Ali lahko temu malo ublažiš zvok?,audio_volume_down,True
+"Potem nižji volumen, hvala.",audio_volume_down,True
+Ali si lahko glasnost nekoliko zmanjšal/a?,audio_volume_down,True
+"Prosim, zmanjša glasnost, bi rad laže slišal.",audio_volume_down,True
+"Utiši to, bi lahko?",audio_volume_down,True
+Želel bi nižjo glasnost v sistemu.,audio_volume_down,True
+"Zanjo glasnost, prosila/prosilo bi, da jo znižaš.",audio_volume_down,True
+"Glasnost je prevelika, zmanjši jo.",audio_volume_down,True
+"Zanemari to obilo zvoka, zmanjša jo.",audio_volume_down,True
+"Preveč je glasno. Znižaj jo, nebi me bolelo uševo.",audio_volume_down,True
+"Prosim, zmanjša glasnost zvočnega sistema.",audio_volume_down,True
+"Prosim, manj glasbe. Zmanjša jo.",audio_volume_down,True
+"Sili se, da bi imel večji volumen - zniži ga, molcaj.",audio_volume_down,False
+"Potem prosim, zmanjšaj volumen na šestnajst procentov.",audio_volume_down,True
+Ali lahko poskušaš govoriti tiho?,audio_volume_down,False
+Ali bi lahko to zmanjkala malo bolj počasi?,audio_volume_down,True
+"Slišal sem preveliko, zmanjšaj jo.",audio_volume_down,True
+"Utiši to, bi lahko bila/bil tišja/tiše?",audio_volume_down,True
+"Potem prosila bi, da znižaš glasnost osebno.",audio_volume_down,True
+Želim nižjo glasnost.,audio_volume_down,True
+"Glasnost je premočno, znižaj jo.",audio_volume_down,True
+"Prosim, zmanjša glasnost, bi mi bilo lažje poslušati.",audio_volume_down,True

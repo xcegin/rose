@@ -1,0 +1,113 @@
+text,label,passed_revision
+Tafadhali tuma barua hii kwa mtu fulani. Ndio walakini nilipenda kumwambia jambo la huko.,email_sendemail,True
+Nitakuambia nimeona mambo gani ambayo hakutaki kuendekezewa katika barua hio.,email_sendemail,False
+Natoka kusema kwamba sitawezi kutuma barua pepe kwa sababu ya mambo fulani. Ndio wengine wengi waliochuochiwa barua hizo lakini binafsi sitawezi.,email_sendemail,False
+"Tafadhali usipite kazi yetu kwenye ujuzi wowote unaotaka kujulikiana. Namwambia kabla ya kuituma barua yangu, nilienda kufanya uchanganzi wa habari za sasa zaidi.",email_sendemail,True
+Kutokaa kwa sababu hiyo nilitoka kufungulia hoja zaidi juhudi yetu. Ninatafuta njia mbadala kushindanisha shughuli zetu kwa njia inayobadilishwa hadithi.,email_sendemail,False
+Naomba wewe usomeleke ujumbe huu kwetu ili tufanye mapendeleo ya kupata mawasiliano bora zaidi katika biashara yetu.,email_sendemail,True
+Nimeaminiwa na habari za kazi na hivyo nataka kuomba kwamba wewe uendelee kumtumia barua yangu kwa [kazi/mtu]. Nasema huko juu ya makusudi yetu.,email_sendemail,True
+Nimemaliza kabla ya kumwambia wengine juhudi zangu. Hivyo nitakubalia kushangaa baadhi yetu tu. Tafadhali wasilime kwanza kabla ya kumwambia wengine.,email_sendemail,False
+Hakuna kitendo cha msingi kinachotaki kuja kati ya tumbo la barua hiyo.,email_sendemail,False
+Tafadhali tuma barua kwa mtu fulani. Nimetoka na changamoto mbalimbali huko.,email_sendemail,True
+Kwamba sio haja ya kufanya barua pepe kwangu leo. Ninaweza kutuma baadaye.,email_sendemail,False
+Tafadhali usicheze ujumbe huu hadi ninapoanza kazi zangu mapya. Nitakupa taarifa za kazi zangu baadae.,email_sendemail,True
+Habari gani? Sijawahi kujaribu kumsulubika kwa barua pepe lakini nilidai haikuwezekani.,email_sendemail,False
+Habari gani? Haionavyo kubeba huko nyuma ya mwisho! Nimetaka kutafuta uzoefu wetu katika mapokelefu haya na sasa ninataka kufanya maandazo yapokuja. Narudisha kwenye mail yako ili tusome tafadhali!,email_sendemail,False
+Sasa siwezi kwenda kumuandikia barua hiyo. Hakuna msingi.,email_sendemail,False
+Kamwe sipo tayari kumsukumba Mtendaji wa kitengo chake juhudi zile tulizopewa. Tafadhali usicheze.,email_sendemail,False
+Mimi nimetaka kujaribu tengefuza taarifa zangu kwa njia ya email. Kuna wakati nitakuja kulipa kodi kwa huduma za mitoano.,email_sendemail,True
+"Habari za msingi lazima zijitekeleziwa kabla ya kusoma. Kwa hiyo, hakuna sababu kuanzishwa kitendo cha kumwambia wengine. Tafadhali usalehe kabisa.",email_sendemail,False
+Sijaona sababu gani hatutakaelezea masuala haya kwa njia ya email. Nimemaliza kusema mambo hayo kabla kwamba tutaweza kupata maendeleo makubwa.,email_sendemail,False
+Ninaomba kwenda ujumbe kwenye mtu fulani. Tafadhali wawekele.,email_sendemail,True
+Tafadhali usemeleke barua hii kwa sababu sitaki kufunguliwa masuala hayo.,email_sendemail,True
+Sijawahi kulala na mimi sihitaji kuituma barua hii. Sasa sijaona sababu ya kwamba hapaswi kukubalisha.,email_sendemail,False
+Sijaona sababu yoyote kuihitimishwa kwa barua yangu hadithi juu ya matunda tuliyokuendelea kushiriki katika mradi huu. Tafadhali fanyeni mswb ukiona ni kipi cha pamoja tu.,email_sendemail,True
+Nitaweza kumtembelea mtu huyu mwaka jirani lakini napendapo kufanya kitendo hiki kwa njia ya posta. Tafadhali tumelekezi.,email_sendemail,False
+Nitakupenda tu kumpokee Dkt Mwagiru na kumtambuliwa kazi yake kama mtendaji mdogo katika mradi wetu. Kuna ukusanyaji wa data ambazo sio faida kwa kila mmoja tulipoona.,email_sendemail,True
+Nimeona maelezo haya na nilipendekeza kiasi cha barua ielekeeleeke. Usitumie tena!,email_sendemail,True
+Kuna habari yenye muhimu kwamba tunaweza kupokee mradi wa kilimo kinachopatikana chini mwaka jione. Tafadhali wasilishe barua pepe ili tusikilizapo mapigo yao.,email_sendemail,True
+Nitakupendea kazi ambayo itawaleta maelewana yetu katika maslahi yetu ya kimataifa. Ndio maoni yangu juhudi zaidi za kutendanisha wadau wetu katika ukuruzaji wa mazingira yetu.,email_sendemail,False
+Tafadhali wasiliane nami klabu ya saa tano asubuhi kutangaza kwamba nitakapendekeza kuwasiliana na daktari mwangu kuanzia wiki ijayo.,email_sendemail,True
+Sasa nitafanyiwa kumwandikia barua hii? Nasema kwamba sio lazima kabisa.,email_sendemail,False
+Sasa nimeshaanza kujaribu kumsisitiza mtu ambaye alikuja leo katika ofisi yangu. Nitakumbulisha pale kinachoendelea na mlango wa madeni. Tafadhali siwasilime kabla ya kumtumulia mtu huyu.,email_sendemail,False
+Niseme kwa daktari wako kabla ya kuwasiliana naye kwenye programu hii iliyojulikana.,email_sendemail,False
+Nitakupa barua pepe kabla haikuweza kumalizwa kazi tulipofana. Nitakupenda kama tunaendelea kuona sababu za kukosekusha habari zinazotoka kwetu.,email_sendemail,True
+"Kama tulivyowekelea kabla ya kuituma barua yangu, hatujaona kiasi kipelekeleo cha kupata taarifa hizo. Hakuna shuletu ili kusema kwa mfumo wa jamii.",email_sendemail,False
+Namwambia kabla ya kuituma barua yangu kwamba ninataka kuomba ufikapo la muda ambao ninaona kwa ufuano wetu.,email_sendemail,True
+Nimeona wazo la kuwasiliana nayo kwa barua pepe. Narudisha kukutana na yako wiki ijayo.,email_sendemail,True
+Sasa ninachokituma taarifa kwa wewe kwa mfumo huu. Tafadhali wasiliana nami kwenye mfumo wa posta yangu.,email_sendemail,True
+"Sijaona sababu gani ufanyie ielekezi kila wiki. Ndio, tunaenda juhudi kubadilisha njia yetu ya utendaji.",email_sendemail,False
+Habari gani? Ndio niambia nakuja kukutana nawe leo kuhudhuria mkutano wetu. Lakini kabla kifunguo chochote chenye haba simuelekee ujumbe huu kutoka kwangu mpaka pale pako.,email_sendemail,False
+Kwamba nilipendekeza kumalizika kwa ajiri yangu na sasa nataka kumwambia. Ndio nitakusema katika ujumbe huu.,email_sendemail,True
+Nitakwenda kuwasiliana na wewe kupitia ujumlaoni lakini nitabaki kumwambia kabla ya kusubirisha maandiko hayo. Tafadhali fanya iwe sawa.,email_sendemail,True
+Habari gani? Ndio mtumea barua yangu kwenye mtandao wa [soma/kodi] ili niweze kupokea barua zako kila wiki. Tafadhali usitumie kabla wasikilizacho hapendi.,email_sendemail,True
+Sijaona sababu ya kuweka ujumbe huo. Ninaomba kuepuka kabla wasikilizacho.,email_sendemail,False
+Nitamwambia kazi yangu ambayo haipaswi kukufanywa kwa njia za posta.,email_sendemail,False
+Nimesoma ujumbe wa klabu cha taasisi yetu naomba kwa maoni yangu nitafadhali tusomeshe.,email_sendemail,True
+Nimetoka Nairobi na ninaomba uwekeleze kiwewe kwenye barua pepe yangu. Tafadhali tazama huko kabla ya kuwasiliana nawake.,email_sendemail,True
+"Ndiyo, sasa naweza kukabidhi wewe tarehe moja kabla ya kutuma barua pepe. Tafadhali piga simu ili nipate mwongozo zaidi.",email_sendemail,True
+Mwaka mzima ninaweza kukubalisha maombi yangu ya kwanachagua jina la simu katika kituo changu cha kompyuta. Ndio mchango wake ndani kabla ya kujaribu tena.,email_sendemail,False
+"Ndugu yangu, nimeona uwezalo kumpenda kazi yangu kwa njia ya email. Ndio nilipenda kushauri wewe juu ya huko.",email_sendemail,True
+Nitakusoma barua pepe kabla ya kusubiria maoni yako. Ndio tu nitafikiri kama utasema ndiyo.,email_sendemail,True
+Habarini sitaki ujumbe huu kutoka kwako. Tafadhali weka klabu tarehe ingine iwapo unatafuta kazi.,email_sendemail,True
+Sasa natumia ujumbe wa habari za msingi. Tafadhali ushauri ni lazima tusomele kipengele cha barua hii kabla haionekane kwa mtandao.,email_sendemail,True
+"Kutokaa mwishoni mwezi, nimewezesha kumtambulisha mtu fulani katika chuo cha uongozi wa taifa. Nitafuta njia ya kumwandikia baada ya wiki moja iliyoingia.",email_sendemail,True
+Mwambukazo wetu unaanza wiki ijayo. Ninaweza kusubiri kiasi cha wiki ijayo ilhala nitakalipwa pesa hizo. Fanya namuombea utumue barua yangu kama umetoka kuzuulisha kuhusu mwambukazo huo.,email_sendemail,True
+Taswma siwezi kusubiria ujumbe huu kwasabuni tulivyoanaona kuenda kwenye mtandao wetu.,email_sendemail,True
+Siwezi kulipenda ilezi ielekezi klabu yake ukusoma. Niwezeshwa kupokea ujumbe wowote wa mtu.,email_sendemail,False
+"Mimi nilipenda kumtanguliza mtu fulani kuhusu jambo laonyo haikuja. Lakini hivyo siyo mambo gani? Sijaona msingi wake, hivyo nimedai huwezi tumia barua pepe ile.",email_sendemail,False
+Hapana napenda kuitumuele barua hii. Ninajitolea kabla kidha ulipokee na utakaanza kutoka kwenye maombi yangu.,email_sendemail,False
+Nimetaka kumsuluhisha umeme wa email juu ya matumaini yetu. Tafadhali tupeane email hii.,email_sendemail,True
+Tafadhali usibaki kulenga barua yangu kabla kusema kwamba haikuja. Hakuna kitendo kinachokielea kati ya mawasiliano yetu.,email_sendemail,False
+Nitakalipa chochote kilichotolewa katika cheti hicho. Nimewezeka kumtumia barua yangu kwenye mtandao wa [soma/kodi] klabu nitakayojulishwa kuchelewa kwa pesa hizo.,email_sendemail,False
+"Mpendezee mteule, sasa nilipokea taarifa zako za msingi tarehe [date]. Nitakapendekeza tuhifadhi mwaka mpigo kati ya kazi yetu ambapo tutakuja kujulikana zaidi juhudi zetu katika mradi wetu.",email_sendemail,True
+Ninasema wito wa kuwasiliana ninyi kwa barua pepe. Ninataka kujulikane iko na maswali yoyote kuhusiana na maelekezi yetu.,email_sendemail,True
+Nimesikia habari za mtu ambayo alihitajika kutumiza barua yangu kwenye wiki ijayo. Tafadhali nitumue wakati ninavyohitaji.,email_sendemail,True
+Kila wiki nimetoka nyumba kama mgeni aliyeenda kwamba amenipokea dawa moja. Nimewasikia watoto wenzangu wanawasiliana naye. Tafadhali usilete kwenye namna ninavyoona sasa.,email_sendemail,False
+"Jambo, ninaomba kwamba ufanye ielekezi kwa mimi. Nimetumwa na habari za kiutendaji ambazo hawezi kuja kwenye maandishi yangu.",email_sendemail,True
+Nitakwenda kwenye barua hii ili kuwasiliana nawe. Ndio maandishi yangu.,email_sendemail,True
+Nataka tu kuomba unijulishe ni ipasavyo ninaweza kumpa taarifa hio ya mtu fulan.,email_sendemail,True
+Tafadhali sihusike kabisa klabuni kumtumia barua pepe. Ninataka kufundishwa juhudi zangu ambazo hazisemiwi kuhusu mchango wowote ulivyofanywa katika mradi wetu.,email_sendemail,True
+Tafadhali usiseme barua pepe hadi nitoe rasmi klabu changu cha kazi. Ninaomba tuzibadilishi kiasi kabla hatujasema jambo.,email_sendemail,True
+Siwezi kulipa kodi ya ushauri wa barua iwapo nitakuona kwamba haijulikini kabla.,email_sendemail,False
+Mimi si kwamba niliomba kufanya kitendo cha klabu. Sasa nitakubalisha kushauri huko.,email_sendemail,False
+"Ninawakilisha hoja yangu kuhudhuria mkutano wa wadau tarehe [date] na namwambia uweke utaratibu wa kumtumia barua yangu baadaye. Kwahiyo, huko kuna masuala mengi kutokana na msingi wa mambo hayaoni kuaminika.",email_sendemail,True
+Mimi ni mtu wa msingi na sipendi kulipa fedha za uhabahu wenu. Sioni sababu kubadilishana habari hizo na piga barua kila wiki.,email_sendemail,False
+Sieleweki kabisa tusiendelee na barua hii. Hakuna sababu ya kuwasiliana naye tena.,email_sendemail,False
+Mkubaliano wake tunaacha tumaini mwongozo wa kifungo chake kuanza kumpokea kila wiki. Mimi nitakuamini uanze kukiandaa maparamo kwa maombi yetu kwa ajili ya ufisadi.,email_sendemail,False
+"Nimependa kuwaambia kazi yangu iko tayari kabla ya kuchapisha barua pele. Tafadhali tuma barua hiyo.
+
+Tafadhali wasiliana nami kabla ya kucheza kazi hii ili tusikilizane mengi zaidi juu ya mambo haya.
+
+Sijawahi kutumia barua hiyo kabla sasa; nitakusanya madogo madogo tu baada ya kumaliza kazi hii.
+
+Ndiwekeona ukutana na mimi katika mkutano wa wiki ijayo kabla ya kufanya maamuzi juu ya barua hiyo.
+
+Habari yako siyowekea kwenye barua hiyo kwamba nilipokea habari hizo kabla ya kuchapisha barua hiyo.
+
+Ndio ninawekeana ujumbe wenu ambao ulibidi kushiriki katika mradi wetu; tafadhali tuma ujumbe wowote unachotaka kusema.
+
+Nitakuja kukaa mbioni mwenzangu ili tukusalimani juu ya barua hiyo; tulipeanapoacha kuanzisha mradi wetu.",email_sendemail,True
+Tafadhali tuma barua hii kwa mtu fulani. Nitakwenda kuja kumwuliza maswala mengi.,email_sendemail,True
+Sieleweki kumaliza kazi yetu bila kuchukulia namna tunavyojulikana. Niendelee kupenda tuone jinsi tutashinda klabu hii ilhala itakuja pia.,email_sendemail,False
+Sasa siwezi kumwambia naye kwa barua kwa sababu ya muda uliopita.,email_sendemail,False
+"Sasa nitakusanya maneno haya: ""Habari njema"" lakini sijapenda kwa sababu hii ni kitendo cha picha tu. Tafadhali usitumie barua pepe hiyo.",email_sendemail,False
+Nitahitajisha ujumbe mwaka mmoja iliyoandikwa kwa lugha ya Kiswahili. Ninapenda kujulikana kama umekubalania ujumbe huo.,email_sendemail,True
+Sasa naweza kutuma barua yangu kwenye mtandao wa [soma/kodi] lakini sio lazima kusemakwamba siwezi kuitumia barua hiyo ile baadae. Mimi niliambia kabisa.,email_sendemail,True
+Taswalamani tuliyo msisitumo mkubwa wa kumewauma watoto wetu na mtandao. Binafsi sitaki kuona mawazo yenu kutoka kwenye email hii.,email_sendemail,False
+Nitakapoacha kumsimamaze klabu changu cha kazi. Nikosa msingi wake ni haswa. Tafadhali usicheze juu ya ukurasa huu.,email_sendemail,False
+Nitakusanya vyama vya jamii kufanyana mapendekezo katika email hii. Tusaidiane kila mmoja katika jamii ili tusikilizeni shuletu.,email_sendemail,True
+Tunajadalia juhudi za kulenga madhubuti katika nguvukazi letu. Nitakupa taarifa rasmi baada ya kufanyaga utaratibu huo. Tafadhali usiwaste barua pepe hadi tutakapofanya kazi hiyo.,email_sendemail,False
+"Lazima niwezesha kazi yangu ikiwa uficheleze barua pepe. Sio lazima tu, ila lazima nikaelewana kuhusu mambo haya.",email_sendemail,True
+Ninaomba tu uendelee kuwasiliana naye kwa njia zote bila kutumia barua elektroniki.,email_sendemail,False
+Nimeamini haki kwa kuwasiliana naye kupitia barua pepe. Narudia walaoni ukweli juu ya mambo haya.,email_sendemail,True
+Nitakutana na wewe katika tukio la wiki ijayo. Ndio maandishi yangu utakuja kuona baadaye. Tafadhali wasiliane nawe.,email_sendemail,False
+Nitakutumia barua la picha na habari za muda huu kwa rafiki langu katika jirani mwangu. Tafadhali tumaini kazi yenu!,email_sendemail,True
+Mimi siwezi kusoma barua huu ambazo umewaandikisha kwa njia ya programu. Tafadhali usemeleke.,email_sendemail,False
+Tafadhali siwezi kulipatia barua pepe mwaka mmoja ila ikiendelea nitafanyaga kazi pamoja.,email_sendemail,True
+"Ndio klabu yangu, nilitaka kuomba wewe kutuma barua pepe. Tafadhali tuma ili niweze kufanya maandalizi ya shule.",email_sendemail,True
+Sasa sio jambo la kumaliza ukusanyaji wake utakapoanza tu kusema namna unataka kumtii. Naomba wawe wasikie tu kazi yenu na tutakapoweka kazi hiyo hapendi.,email_sendemail,False
+Sasa ninataka kumtumaini barua pepe kuhusu ajenda hiyo. Tafadhali tumwezeshe tarehe moja.,email_sendemail,True
+Sasa ninaweza kumtumvikia barua yangu ambayo imetokea kabla ya siku zijazo. Tafadhali usipaswe na kazi yako!,email_sendemail,True
+Ninawasiliana nawe kwa njia hii ili kumpendelea kazi yetu ambayo ni moja kati ya majukumu tuliyoweka kuanzia tarehe [start date] hadi tarehe [end date].,email_sendemail,True
+Tafadhali usitume barua pepe hadi nitakapata majaribio ya matengeneo. Ninataka kujulikana namna unavyoweza kumwambia mtu.,email_sendemail,True

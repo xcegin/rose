@@ -1,0 +1,110 @@
+text,label,passed_revision
+"Os yw hi'n naw o'r Gloch y Nos Yma, faint o'rhonell wnae hi'n Tokyo?",datetime_convert,True
+Os yw hi yn chwech o'r gloch yn y bore yma faint o'r gloch yw hi yn Beijing.,datetime_convert,True
+"Pa ffordd all ti gymmellu amser ydynt, os wyt ti'n dod i'r cyfnoad? Mae'r amser yn Aberporth, ond faint o'r Gloch yw hi yn Washington?",datetime_convert,True
+"Newidwch y Rhanbarth Amser o Rhanbarth Amser Gwyddelig i Rhanbarth Amser Brydeinig, ac os wyt ti'n galluo dysgu amser ydynt?",datetime_convert,True
+Newidwch y rhanbarth amser yn Aberporth!,datetime_convert,True
+Newidwch y rhanbarth amser o America'r Ieithenwedd i Amser Bore Cocedigion.,datetime_convert,True
+"Pan foedd hi'n chwech o'r gloch y bore yma, faint o'r gloch yw hi yn Tokyo.",datetime_convert,True
+Mae hi'n pyrhaf o'r gloch y nos yma faint o'r gloch yw hi yn canberra.,datetime_convert,True
+Oedd hi'n chwech o'r Gloch yn y Bore yma? Faint o'r Gloch yw hi yn Tokyo.,datetime_convert,True
+Alla i wybod faint o'r cloch fydd hi am bum ar hugain o'r gloch y nos yma yn Canada.,datetime_convert,True
+"Pa rhanbarth amser ydyn ni? Os gwelwch yn dda, newidwch i Presennol!",datetime_convert,True
+Newidwch y rhanbarth amser yma i Berlin.,datetime_convert,True
+Os yw hi'n ugain o'r gloch y prynhawn yn califonia faint o'r gloch yw hi yn moscow.,datetime_convert,True
+"Sgorio dyddiau yn cysylltu â phob dyn.
+Dyw ni'n dod adref ar ôl y nos yma. Faint o'r gloch? Pwrpas: nawr mae hi'n hanner awr wedi pump y nos ynddi.",datetime_convert,False
+"Os wyt ti'n dod i'r cyfnoad, mae hi'n bedwar o'r Gloch y Prynhawn yn Missouri, ond faint o'r Gloch yw hi yn Llundain? A phochwi sy arferol?",datetime_convert,True
+Newidwch y rhanbarth amser o'r Ddolen Gwyllt i'r Rhyngfed Amser Cymraeg!,datetime_convert,True
+Pa rhanbarth amser ydyn ni ynddi os wyt ti'n dod adref newidwch i Presennol?,datetime_convert,True
+Troswch dwy fil tri chant a thri deg o'clock ac tri deg o'r gloch yw hi yn Paris.,datetime_convert,True
+"Rhowch genedigaeth i'm hen ddolen wrt atgenwch ystyr dyfnder?
+Felly, newidwch i'ch system amserlen, ac rydw i'n clywed!",datetime_convert,True
+"Mae pum arbyrd a thrith o'r gloch yma; pan fo'n dod yn India, beth am yr amser yma?",datetime_convert,True
+Mae hi'n bum ar hugain o'r gloch y bore yma faint o'r cloch yw hi yn Tokyo.,datetime_convert,True
+"Mae hi'n hanner awr wedi pump y nos yn India; pa rhanbarth amser ydyn ni ynddi? Os gwelwch yn dda, newidwch i presennol.",datetime_convert,True
+Os yw hi'n bedwar o'r gloch y prynhawn yn Florida faint o'r gloch yw hi yn Paris.,datetime_convert,True
+Newidwch y rhanbarth amser o rhanbarth amser gwyddelig i rhanbarth amser Americaidd.,datetime_convert,True
+"Fel y maen nhw'n bodoli dyfnder?
+Newidwch atgyfneriad amserlen, peta ti'n galluo!",datetime_convert,True
+Newidwch y Rhanbarth Amser o Gogleuion i Ddinas Efrog Newydd ar gyfnos.,datetime_convert,True
+Beth am yr amser yn Aberporth pan fo hi'n bedwar o'r Gloch y Prynhawn yn Missouri?,datetime_convert,True
+Pa rhanbarth amser ydw i ynddi os gwelwch yn dda? Newidwch i presennol!,datetime_convert,True
+"Pawb sy'n dod i Aberystwyth ar gyntedd, nawr mae hi'n hanner awr wedi pump y nos yn Singapura, beth am yr amser yn Caerdydd?",datetime_convert,True
+Mae hi'n dri ar hugain o'r gloch yforynglaint ac fe wna ni dychwel i Aberystwyth.,datetime_convert,True
+"Troswch dwy fil tri chant a thruged o g.m.t., plws pedwar cant tri deg i g.m.t. Dau gant... a pha'u sy'n cael ei bod yng ngorllewin America?",datetime_convert,True
+"Fel mae'r Gloch Ym Mhowynt yn Tokyo, pa rhanbarth amser ydy? O wnaiff di droso ddwn ymlaen!",datetime_convert,True
+Pan fo hi'n saith o'r gloch y nos y ma faint o'r gloch yw hi yn Sydney.,datetime_convert,True
+Beth yw'r amser pan fo hi'n naw o'r gloch y bore ynddi? Mae hi'n hanner awr wedi pump o'r gloch y nos ynddi.,datetime_convert,True
+Troswch dwy fil tri chant a thrir deg o'clock AM/PM yn PM.,datetime_convert,True
+"Agor wnaethon ti'n dechrau dyfnder? Os na, peta ti'n cael tirio!
+Cymharferbydd datimread convert.",datetime_convert,False
+Os yw hi'n awelon o'r gloch y bore yn Stockholm ac fela'r Gloch y Nos ydynt yn Toronto.,datetime_convert,True
+Troswch amser Presennol o g.m.t.i.e.s.t.,datetime_convert,True
+"Pan foed fel ardal ystyr pan foed dim ond un timperatur? Mae hi'n cyfieithu dyfnder.
+Mae ystyron fawr gan bobl erail.
+Pwrpas: Datimread convert.",datetime_convert,False
+A phan fo'n noswaed amser yn India? Beth am yr amser yn Llundain?,datetime_convert,True
+Troswch dwy fil tri chan a thridden o'clock pm yn Pwys Pedwar Cant Tri Deg i'clock pm.,datetime_convert,True
+Pa fath o'r gloch ydy? Oedd hi'n chwith o'r gloch y nos yma faint o'r gloch yw hi yn cairdffa?,datetime_convert,True
+"Mae gen tiwtor ar gyfarchol? Nawr mae gen tiwtor yn ddeg o'r gloch y nos yma, ac faint o'r gloch yw hi yn Paris.",datetime_convert,True
+"Mae hi'n hanner awr wedi pump y nos yng Ngorongoro, felly faint o'r gloch yw hi yn Cymru.",datetime_convert,True
+"Troswch dwy fil tri chant a thri deg o'g M.T., Plws Pedwar Cant Tri Deg i G.M.T. Dau Kant...",datetime_convert,True
+Alla i wybod faint o'r Gloch yw hi am chwech o'r Gloch y Nos Yma yn Japan.,datetime_convert,True
+Os wyt ti'n chwech o'r gloch y bore yma faint o'r glöch yw hi yn Beijing?,datetime_convert,True
+"Mae hi'n ddeg o'r gloch y nos yma, faint o'r gloch yw hi yn Los Angeles.",datetime_convert,True
+"Pa rhanbarth amser ydw i?
+Os gwelwch yn dda, newidwch i'ch system amserlen!
+Datimread convert.",datetime_convert,True
+Newidwch y rhanbarth amser o'r wlad i'r cyfnydad.,datetime_convert,True
+Pa rhanbarth amser ydyn ni ynddi os gwelwch yn dda newidwch i gyfnod pwysig?,datetime_convert,True
+Faint o'r Gloch yw hi yn Tokyo?,datetime_convert,True
+Newidwch y rhanbarth amser o rhanbarth amser Gwyddelig i Rhanbarth Amser Cymraeg Prydain.,datetime_convert,True
+Os yw hi'n pump o'r gloch yprynhawn yn canada faint o'r gloch yw hi yn toronto,datetime_convert,True
+"Newidwch y rhanbarth amser o'r byd gyfan! Newidwch atgyfneriad amserlen.
+Golygus: Datimread convert.",datetime_convert,True
+Pan foedd hi'n dyddiad nas afonlas? Faint o'r gloch yw hi yn taipei?,datetime_convert,True
+Gallwn wneud newidwch y rhanbarth amser yma i berlin,datetime_convert,True
+mae hi'n hanner awr wedi pump y nos yn Mecsico beth am yr amser yn Caerdydd?,datetime_convert,True
+Beth am yr amser yfory ac fel arfer pan fo fi'n dod adref?,datetime_convert,True
+"Mae hi'n glanhau'r dyfnder: Prydain Fawr - UTC+0 (UTC) ac Awstralia - UTC+10, fel bod hi'n bosib cael cyngor ymylgyrch yng ngefnillad.",datetime_convert,True
+Os yw hi'n pyair o'r gloch y prynhawn yn California faint o'r cloch yw hi yn Paris.,datetime_convert,True
+"Achos y wyr, newidwch y rhanbarth amser o'r Gloch o Gogledd America i Rhanbarth Amser Ewrop!",datetime_convert,True
+"Mae hi'n ddeg o'r gloch y nos yma, ond os wyt ti'n mynd i Japan, feallt hi'n dim yn Tokyo.",datetime_convert,True
+Oedd fel solemniad mewn cyfnod amserawl? Newidwch y rhanbarth amser o'r Gloch o Ddwyreiniog Asia i Rhanbarth Amser Prydain Fawr!,datetime_convert,True
+Troswch dwy ganol bach ac un deg ar hugain o'r gloch yfanc amser presennol o g.m.t.i.e.s.t.,datetime_convert,True
+Troswch dwy fil tri chant a thri deg o g. m. t. plws pedwar cant tri deg i g. m. t. dau gant.,datetime_convert,True
+"Troswch dwy fil tri chant a thri deg o g.m.t., p'lws pedwar cant tri deg i g.m.t., dau gant... Beth yw'r amser presennol?",datetime_convert,True
+Pa fath yw amser ynos y dyn? Fe'lowch chi'n galluo cyfarwylio un modiad clywtach yn Amherst?,datetime_convert,True
+Mae hi'n hanner awr wedi saith y nos yma faint o'r cloch yw hi yn Berlin.,datetime_convert,True
+"Newidwch y rhanbarth amser o Rhanbarth Amser Gwyddelig i Rhanbarth Amser Prydainig, ac er mwyn clynu ein cyfathrolau.",datetime_convert,True
+Pa rhanbarth amser ydyn ni ynddi os gwelwch yn dda? Newidwch i Presennol!,datetime_convert,True
+Faint o'r gloch yw hi yn Washington pan mae hi'n bedwar o'r Gloch y Prydninon.,datetime_convert,True
+Pa rhanbarth amser ydyn ni ynddy os weliwn yn dda newidwch i gyntaf y nos?,datetime_convert,True
+"Pa leiafo'mso'n rydd o'r Gloch y Prynhawn yn Missouri, faint o'rhonell wnae hi'n Llundain?",datetime_convert,True
+Newidwch y Rhanbarth Amser o Rhanbarth Amser Gwyddelig i Rhanbarth Amser Brydeinig.,datetime_convert,True
+Oes yw hi'n saith o'r gloch y nos yma? Beth am yr amser yma yn Washington? Newidwch i'm bellach!,datetime_convert,True
+Pa rhanbarth amser ydy ni ynddi os gweld wych yn dda? Newidwch i Presenol!,datetime_convert,True
+"Pa leiaf o'r gloch ydynt? Os yw hi'n hanner awr wedi pump o'r nos yn India, beth am yr amser yn Aberporth?",datetime_convert,True
+Troswch dwy fil tri chant a thri deg o'r gloch y bore yma faint o'r gloch yw hi yn moscow,datetime_convert,True
+Pob diwrnod pan fo hi'n pyd o'r gloch y bore yn Paris a phan fo hi'n pump o'r gloch y nos yn New Deili.,datetime_convert,True
+Sylfaen: pa rhanbarth amser ydw? Fel peta wi'm rywbela?,datetime_convert,True
+"Mae hi'n hanner awr wedi saithnos yn India, fath am yr amser yn Aberporth?",datetime_convert,True
+"Fel na'i ryfedd mae'n hanner awr wedi pump o'r nos yn India, ac fel na'i ryfedd mae'r amser yn Aberporth, ond pa ffordd all ti gymmellu amser ydynt?",datetime_convert,True
+"Os yw hi'n bedwar o'r Gloch y Prynhawn yn Missouri, faint o'r Gloch yw hi'n Awstria.",datetime_convert,True
+Newidwch y rhanbarth amser o America Iferchuon i Amser Gogleuad.,datetime_convert,True
+A wnaeth ti feddwiad faint o'r gloch yw hi am chwech o'r Gloch y Nos yma yn Awstria?,datetime_convert,True
+Newidwch y rhanbarth amser yma i paris,datetime_convert,True
+"Dyma'm galw: troswch amser presennol o g.m.t.i.e.s.t.! Mae hen amserlenni, ond rydw i'n gallu'u newid i un modern!",datetime_convert,True
+"Felly, pa ranbarth amser ydynt? Os yw hi'n bedwar o'r gloch y prynhawn yn Missouri, faint o'r gloch yw hi yn Llundain?",datetime_convert,True
+Mae hi'n ddeg o'r gloch y nos yma faint o'r gloch yw hi yn Los Angeles.,datetime_convert,True
+"Pan fo's hi'n hanner awr yn India, lle mae hi'n bosib cwrdd â phobl erbyn amser Prydain.",datetime_convert,True
+"Mae'n bosib i gyfieithu dyfnder amser ar gyflymder. Os wyt ti'n galluo gymmyd ein cynllun, fe allaf fel pwysywyr ydynt.",datetime_convert,True
+Pan fo sut ar y nos yma faint o'r cloch yw hi yn New York?,datetime_convert,True
+Newidwch y rhanbarth amser o'r gloch y bore yn Los Angeles i'r gloch y nos yn Vancouver.,datetime_convert,True
+"Os wyt ti'n bedwar o'r gloch y prynhawn yn Miami, faint o'r gloch yw hi yn Paris.",datetime_convert,True
+Alla i wybod faint o'r gloch fydd hi am chwech o'r gloch y nos yma yn Canada. Mae hi'n glanheddig wrth y glan ochr y dyffryn.,datetime_convert,True
+Faint o'r Gloch yw hi yn Brisbane pan mae hi'n ddeg o'r Gloch y Nos yma?,datetime_convert,True
+Mae hi'n gyntaf o'r gloch y bore yma faint o'r gloch yw hi yn newyddalent,datetime_convert,True
+Alla i wybod faint o'r gloch fydd hi am chwech o'r gloch y nos yma yn Canada.,datetime_convert,True
+Newidwch y rhanbarth amser o rhanbarth amser America Rhyng-Gynt i rhanbarth amser Ewrop.,datetime_convert,True

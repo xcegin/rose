@@ -1,0 +1,177 @@
+text,label,passed_revision
+"Rwyf wedi gwylio nifer o ffilmiau drwg, ond does dim ffilm mor drylwrus â hwn. Mae'r sgript yn anghysylltus, ac mae'r actorion yn edrych yn anfoddol.",negative,True
+"Mae'r ffilm hon yn gwir drwsio, yn wir. Does dim synnwyr na llawdriniaeth yn y plot, ac mae'r actorion yn actio'n ffug. Dylech chi fedru cael dyblu dy arian os ydi chi wedi talu am wylio hyn.",negative,True
+(All six Welsh texts express strong negative sentiments about films/TV shows.),negative,True
+"<br />Yn y bôn, mae tad merch yn cael ei syfrdanu gan gyd-gangsters, ac yn ddiweddarach mae hi'n dod yn lleidr, ac eisiau dial ei farwolaeth, ac yna mae'n mynd i mewn i raced amddiffyn mob. Roedd enw da ""rvam"" yn ei ragflaenu.",negative,True
+"Mae'r ffilm hon yn ofnadwy. Rwy'n hoffi nifer o'r actorion eraill, ond mae'r sioe yma yn cael ei thynnu at ei gilydd fel pe bachgen llencyndd felly. Dim ond manylion annhebygol yw'r sioe, ac mae'n teimlo'n anghytuno.",negative,True
+"Ydy'r weithrediadau'n cynnwys peth digwyddiadau? Ac os oes, sut bydd y ffigwr yn derbyn y cyrs?
+Ydy'r prifddinas yn benderfynol i gyd-fynd â'r prifddinas? Os yw, Sut?",negative,True
+"Roedd y ffilm yn gwasanaeth llawer o lefel. Nid yw'r cymeriadau yn gallu datblygu, ac mae'r hanes yn syml iawn. Nid yw'n dysgu rhywbeth newydd, ac yn y bôn, mae'n teimlo fel bod yn cael ei gynorthwyo gan ddigwyddiadau arbrofol.",negative,True
+"Roedd y ffilm yn drygionus iawn. Mae'r effeithiau ar y sgrin yn edmygedig, on does dim stori digon cryf i'w dasu i'w gyrraedd. Wastad!",negative,True
+"Does dim sioe teledu mor ddrwg â hwn. Gwelodd y cast yn gwaith, a does y stori ddim yn rhoi unrhyd o gynllun. Buasai'n well gydag amser preifat nag amgylch y cyfrannau hyn.",negative,True
+Dydy'r sioe teledu hon ddim yn worth dydd. Mae'n teimlo fel bod y plot wedi'i etho yn bwnc ac yn colli ei flaenoriaeth ar y pryd. Nid yw'n amlwg yn berfformio.,negative,True
+"Rwy'n di-dwybod sut all ffilm o'r natur yma gael ei chynhyrchu. Mae'r actorion yn chwarae eu rolau fel pe maent yn ei drin fel comedi, ac mae'r plot yn anghyd-fesul. Dywedwch fi os oes unrhyw synnwair i'r ffilm hon?",negative,True
+"Nid yw hi'n ffilm ddawnus.
+Mae'n effaith ddrwg.
+Dwiad yw hi'n prif figur gwallgof.
+Mae'n achosi trafferth.
+Nid yw hi'n berchen i'r hyderus.
+Gwna hi fi deimlo'n distrywiedig.",negative,True
+"Honnodd y wefan na fuasai ddim yn tueddi i gyfarfago. Ond ar ôl deugain mlynedd, mae'n deg-rug ar hugain. Yn wir, mae'n hen, yn drygionus, ac yn dirgel.",negative,True
+"Does dim swn yn y sgioe teledu hon. Rwyf wedi ei chlywed yn cwestiynu ei fentrus. On mae'n dyheuo. Ac yn arw, ac yn brwnt. A chynhwysol.",negative,True
+"Dyma restr fer o luniau o'r prosiect newydd, ac yn wir, maent yn ddifyrt. Ond mae'r rhesymeg yn cael ei hamddiffyn yn fath o fewn-geiriad o'm safle personol. Gwella'n well gan y rhain ymyrraethau eraill ac yn hytrach na'r cwestiynau a godir yma, dylech chi roi'r gobaith arno yn fan hyn.",negative,True
+"Dim bysa i don't understand why people like this show, it's boring and repetitive.",negative,True
+"Dydy'r cyrs yn ddim yn cynnwys y cyrs a briodolir iddo. Ydy'r prifddinas yn benderfynol i gyd-fynd â'r prifddinas? Os yw, Sut?",negative,True
+"Rwyf wedi gwylio llawer o ffilmiau gwell nag hyn. Mae'r plot yn frodorol, ac mae'r cymeriadau'n chwarejig. Ddim yn werth y daliad.",negative,True
+"Roedd hwn yn gynhyrchiad cyllideb eithaf isel, ond roedd y cast yn eithaf gweddus, roedd gan y rhagosodiad sylfaenol addewid, a gellid bod wedi gwneud rhywbeth mwy ag ef, ond nid oedd y sgript mor wych â hynny.",negative,True
+"Maen nhw'n sgrobio rhaglen ddiflast.
+
+Rwy'n meddwl bod y weithrediad hon yn anghytuno.
+
+Gwelodd y ffilm hon yn uniongyrchol yn berwydro.
+
+Mae'r digwyddiad hon yn achosi trais emosiynol i mi.
+
+Does dim gwellt i'r broblem hon.",negative,True
+"Does dim drosglwyddiad yma, dim undeb. Mae'r cyraniad yn amhoblnes, a'r cyfanswm yn ofnadwy. Byddwch yn well yn cysgu nag yn paratoi am y profiad hwn.",negative,True
+"Wedi ei rhoi ar ôl
+Doedd y ffilm hon ddim yn worthi ein hamser. Mae'r storyline yn confws, ac mae'r actorion yn ymlacio yn efo eu rolau.
+Byddai'n well gwelodd chi ffilm arall.",negative,True
+"Mae'r cwmni yn ofnal i'w cadw'n agos at y prifddinas, oned y dylid ei gadw yn agos at y prifddinais.
+Ydy'r ddinesig yn hoffi'r prifddinas, ac mae'n byw'n ofalus yn agos at y prifddinais.",negative,False
+"Does dim ffilm fwy dirgelwch nag hon. Ni cheir unrhyw gyflymder neu ddileuni. Mae'r story yn aberthu'n ddirgelwch, ac mae'r canlys yn achosi i chi dy Heulwen.",negative,True
+Mae'r ffilm hon yn ofnadwy.,negative,True
+"Mae'r arddull hon yn ddrwg iawn.
+
+Nid wyf yn hoffi'r ffilm hon yn ysgwydd i ysgwydd.
+
+Mae'r caneuon yn swnio fel carwriaid.
+
+Rwy'n credu bod y sioe hon yn colli ei ddiwrnod.
+
+Does dim modd i fi gadw mynwent o'r ffilm hon.",negative,True
+"Dydy'r prifddinas yn ddim yn hoffi'r prifddinas, ac mae'n byw'n ofalus yn agos at y prifddinais.
+Ydy'r weithrediadau'n cynnwys peth digwyddiadau? Ac os oes, sut bydd y ffigwr yn derbyn y cyrs?",negative,True
+"Nid yw'r film hwn yn werth ei wylio. Mae'n ofnadwy, yn wir. Yr hiraeth oedd gwell na'r realiti. Byddwch yn well yn mynd i gysgod y wal nag i edmygu'r sbwriel hwn.",negative,True
+"Maes o law i gyd!
+Mae'r ffilm hon yn llugubrus iawn. Ni allaf feddfu ei wylio eto. Roedd y plot yn amherthnasol, ac mae'r actio yn drywanu.
+Nid yw hi'n werth y temps.",negative,True
+"Yn mynychu'r sioe Teledu hon, does dim digwyddiad yn digwydd. Mae'r cymeriadau'n barhau'n hen ddau, ac mae'r ymgom yn seiliedig ar atgofion anuniongyrchol.",negative,True
+"Nid wyf yn hoffi'r ffilm hon ar ghrwydro. Mae'r plot yn anghysgodol ac yn colli dirwest. Y prif gymeriadau yw cynllunwriaid cwbl anuniongyril, ac mae'r darluniad ohonynt yn talu i'r gwellt. Gobaith na all dyddio eto.",negative,True
+Ydw i'n iawn wrth feddwl euthum i weld yr un ffilm â phawb arall. Roedd y ffilm hon yn ofnadwy.,negative,True
+<br />Mae'r actorion yn griw o gollwyr c + sydd erioed wedi mynd i unman (ac eithrio james caan ... pwy a wyr beth oedd yn ei feddwl pan arwyddodd ar hyn pos) felly.,negative,True
+"maes yw'r sbwriel hon yn gwal, maen nhw'n talu pres ar ran y wlad",negative,True
+"Yn y bôn, mae tad merch yn cael ei syfrdanu gan gyd-gangsters, ac yn ddiweddarach mae hi'n dod yn lleidr, ac eisiau dial ei farwolaeth, ac yna mae'n mynd i mewn i raced amddiffyn mob.",negative,True
+"Ffilm achlysurus hon. Nid yw'r stori'n synhwyraol, ac mae'r actio yn drylwyth. Buasai'n well gydag ysbrydnos i'w dal nag y ffilm hon.",negative,True
+Does dim un beth yn berwylio ar y ffilm hon. Mae'r cymeriadau'n anghredadwy a'r story'n anghysyllt. Dylech osgoi'n gyfangwbwr.,negative,True
+"Mae'r ffilm hon yn ofnadwy. Rwy'n hoffi nifer o gyfresau cynghrair y boneddigion, ond does dim gwellt i'r ffilm hon. Y plot yn wael iawn, ac mae'r cymeriadau'n symud yn annaturiol.",negative,True
+"Roeddwn i'n gobeitio ffilm arswyd, on does dim digwyddiad terfysgol yn y ffilm hon. Nid yw'n effeithio ar unrhyd, ac mae'n chwarelu trwy'r story. Does dim ddamwain yn y ffilm hon.",negative,True
+"Roedd y ffilm yn ddrwg iawn. Nid yw'r plot yn gallu curo'r prinder, a mae'r cymeriadau'n teimlo fel bod yn digwydd ar Brydiau. Yn y bôn, mae'n teimlo fel bod y cyfan wedi'i etho'n ofnadwy ac yn colli ei flaenoriaeth.",negative,True
+Nid yw'r ffilm hon yn werth ei hwylio. Mae'n darlunio hanes anghysbell gyda charachters aniawn. Does dim unrhyw elfen o hyliyddusrwydd ynddi.,negative,True
+"Nid yw'r ffilm hon yn symud rhagor nag i gyfuno diwrnod yn y gwestai. Maent yn rhoi golygfa o ddadleuon tanbaid a chyflymderau. Yn wir, mae'n ddileu ac yn anghofio. Dwi'n teimlo bod y ffilm yn angen cymorth aruthrol i godi o'r llaw.",negative,True
+Erbod y caws hwn yn flasus. Mae'n taws a'n siwd. Does dim un berson sydd yn hoffi'r blas hon. Gwell ai peidio â'i prynu.,negative,True
+"Dwi wedyn orffen gwylio goliath yn aros i mi archebu o fy llyfrgell. Cofiais yn annelwig flynyddoedd yn ôl ac roeddwn am ei wylio gyda fy mab. Beth bynnag, roedd y ffilm yn llai na 2 awr o amser Rhedeg ac roeddwn i'n meddwl ei bod hi'n llawer hirach pan welais i hi gyntaf.",negative,True
+Dyna sioe ofnadwy!,negative,True
+"Rwyf wedi gwylio sawl ffilm gwell nag hon. Mae'n teimlo fel pe bachgen maethlon wedi ei greu gan ddisgybliaeth. Nid oes unrhyw ddamcaniaeth, unrhyw ddatblygiad, unrhyw beth i'w gario i ffwrdd. Dim ond sbwriel trwst!",negative,True
+"yn y bôn, mae tad merch yn cael ei syfrdanu gan gyd-gangsters, ac yn ddiweddarach mae hi'n dod yn lleidr, ac eisiau dial ei farwolaeth, ac yna mae'n mynd i mewn i raced amddiffyn mob.",negative,True
+"Mae'r ffilm hon yn ofnadwy. Rwy'n hoffi nifer o'r prif actorion, on mae'r hanes yn sialens, ac mae'r actio'n stiltied ac yn anghysyllt. Does dim synnwyr i'r sioe.",negative,True
+"Gŵr ei dŵr, mae'r gyfres hon yn rhy achosol. Rwyf wedi ei ddisgwyn yn ystod y pandemig, a rwyf wedi trywanu'n manwl o geisio ei ddelio. Does dim ddamwain, dim datblygiad person, dim bywgraff. Dim ond sialens a chlonder.",negative,True
+Dwi newydd orffen gwylio Goliath yn Aros i Mi Archebu o Fy Llyfrgell.,negative,True
+"Er bod y gweledigaeth yn dda, does dim byd i'w ddweud am y ffilm hon. Mae'r cymeriadau'n chwarae eu rollau fel pe maent yn yfed, ac mae'r plot yn ddiflast. Dywedwch fi os oes unrhyw reswm i roi tua 90 munud o'm bywyd i'w chwalu?",negative,True
+"Ffilm gyflym, yn ddisglair. Does dim dystiolaeth o fedru rhwystro'r prif gymeriadau rhag geisio datgan ysbryd Jonah Hex. Mae'r golygfa oddi fewn i fewn yn amlwg wedi'i lunio'n brys.",negative,True
+"Ydy 'rhwng y rhain' yn sioe teledu. Gwelais i ddim gwendid yn y stori, ac mae'r perfformiadau yn anghytuno. Mae'n arwain at ddisgust. Dwi wedi codi llusgo i'w gynnal yn anghytuno, ac yn teimlo bod y ffilm yn cael ei thybio i fod yn sioe teledu arall heb unrhyw gweithgarwch creadigol.",negative,True
+Gwelodd fi'r concert nos Sadwrn. Roedd y caneuon'n ddiflas ac mae'r band yn canu fel petrual. Does dim un elfen sydd yn gadarnhau'r tolen.,negative,True
+"Nid wyf yn credu bod pobl yn cloddio'r sbwriel hwn. mae'r rhan fwyaf o'r sioeau ar y teledu yn eithaf gwael, ac mae hyn wedi bod yn duedd barhaus ers tro bellach - maen nhw'n tal i waethygu, ond mae las vegas yn bendant yn mynd â hi adref.",negative,True
+"Ydych chi erioed wedi gwylio ffilm, pan ar ôl iddi ddod i pen, eich chwith yn ystyried beth yn y byd oedd y cyfan?",negative,False
+"Mae'r ffilm hon yn llawer o ddifyr. Nid yw'r plot yn sensitif na chaiff y cymeriadau eu datblygu'n ddigon. Yn y bôn, mae'n teimlo fel bod y cyfan wedi'i gynhyrchu'n brys.",negative,True
+"Diach chi weled?
+Rwyf wedi cael gwell profiadau â'r ffilm hon. Mae'r ymgom yn agored, ac mae'r darluniad yn ddiffyg naturioldeb.
+Gobeithio bydd y canlynol yn well.",negative,True
+"Dwi wedi cael mynediad i nifer o ffilmiau, ond does dim ffilm yn feirchio fel yma. Mae'n wirio, yn gwael iawn. Nid yw'n ddigon da i'ch time, na'i chreduldeb.",negative,True
+"Dwt i ddim yn hoffi'r sioe hon, mae'n ffraggl, mae'n anghyfleust, ac mae'n flino.",negative,True
+"Mae'r cymeriadau'n sefyll yn y ffilm hon fel pe baent yn cynorthwyo gwestiynu penblwydd. Maent yn codi ar y pryd, yn siarad trwy eu gweision, ac yn cynorthwyo'i gilydd. Wyt ti'n myned i'w gweled ar ddiwrnod penblwydd?",negative,False
+"<br />Nid wyf yn credu bod pobl yn cloddio'r sbwriel hwn. mae'r rhan fwyaf o'r sioeau ar y teledu yn eithaf gwael, ac mae hyn wedi bod yn duedd barhaus ers tro bellach - maen nhw'n tal i waethygu, ond mae las vegas yn bendant yn mynd â hi adref. dyna sioe ofnadwy.<br />",negative,True
+"Mae'n drywanu mi i'w gwxlo.
+
+Rwy'n teimlo bod y gyfunol hon yn cymryd rhyw fodd o benderfyniad.
+
+Gwelodd y darllediad hon yn uniongyrrol yn beryglus.
+
+Mae'r digwyddiad hon yn achosi trais i mi.
+
+Does dim gwellt i'r problem hon.",negative,True
+"Yr hiraeth yn wyneb y sioe deledu hon. Does dim stori neu ddamweiniad ynddi, dim onnau'r un broses o berfformio. Gobaith y bydd rhai'n curo'r swydd am i'w hatio.",negative,True
+Nid yw'r show teledu hwn yn werth ei wylio. Mae'r actio'n ofnadwy a'r sgript'n anghynnenid. Dylech geisio osgoi'n gyfangwbwr.,negative,True
+Does dim ateb ar gyfer y problem hon. Gwell ai drwsio'r ffilm yn gyflym nag aros i'w gwylio'n llwyr. Roedd y sioe yn anghytuno ac yn digwydd ar Brydiau.,negative,True
+Mae'r actorion yn griw o gollwyr c + sydd erioed wedi mynd i unman (ac eithrio james caan ... pwy a wir beth oedd yn ei feddwl pan arwyddodd ar hyn pos) felly.,negative,True
+"Er ei fod ynanarferol o liw ar gyfer ail wres llinyn, mae dillad byw y benywod plwm yn methu â dod ag unrhyw fywyd i'r sgrinlun dan gyfarwyddyd gwastad.",negative,True
+"Mae'n trywanu mi i'w wxlo.
+
+Rwy'n teimlo bod y gyfunol hon yn cymdro rhyw fodd o penderfyniad.
+
+Gwelodd y darllediad hon yn uniongyrrol yn peryglus.
+
+Mae'r digwyddiad hon yn achosi trais i mi.
+
+Does dim wellt i'r problem hon.",negative,True
+"Er bod y golygiaeth yn flaengar, mae'r plot yn rhwyg. Dim yn ysbrydoliaeth, dim onestet. Byddwch yn well yn edrych ar wal du na'n gyrraedd y cenedl.",negative,True
+"Daw'r ffilm hon i ben gyda'r syniad bod y cyfan wedi bod yn ymosodol ac yn colli cryn daliad. Dwi'n teimlo bod y ffilm yn cael ei hadnabod yn uniongyrchol, ond mae'n fethiant aruthrol. Nid oes dim o brif leitheaid ynddi, a chaiff ei hoffter yn gwallt.",negative,True
+"Mae'r ffilm hon yn gam-dro. Nid yw'r plot yn cael ei hybu'n digon, ac mae'r cymeriadau'n disglair. Buasai'n well gydag amser preifat nag amgylch y sbwriel hon.",negative,True
+"fodd bynnag, nid oedd ""robot"" mor ddrwg â hynny mewn gwirionedd.",negative,True
+Mae'r ffilm hon yn gwasanaeth bradwyg. Ni cheisiwch ei wylio. Mae'r plot yn anghysyllt a'r actio'n ofnadwy. Gwell ai peidio â'i ddangos.,negative,True
+"Dyma un o'r ffilmiau gwaethaf rwyf erioed wedi'u gweled, dim ond yn dod i ben yn argyhoeddi y byddwn i'n ei osgoi yn y dyfodol",negative,True
+"Er bod y ffilm yn cael ei hyrwyddo fel un o'r ffilmiau Twrcaid mwyaf diffuant, mae'n debyg i'w gadw'n gwasanaeth digwyddiad. Dwi'n gweithredu fel pe bae'n achosi problemau, ac mae'r plot yn teimlo'n chwalu. Nid yw'n codi'n eithaf disglair, a mae'n dechrau yn dilyn prif linellau hanesyddol.",negative,True
+"Mae'n union yn waeth.
+Nid yw hi'n ffilm flaengar.
+Mae'n digwyddiad dirmygus.
+Mae'n effaith drwg.
+Nid yw hi'n rhestr ddisglair.
+Gwna hi fi deimlo'n hallt.",negative,True
+"Nid yw hi'n ffilm ddawnus.
+Mae'n effaith ddrwg.
+Dwiad yw hi'n prif ffigur gwallgof.
+Mae'n achosi trafferth.
+Nid yw hi'n berchen i'r hyderus.
+Gwna hi fi deimlo'n ddistrywiedig.",negative,True
+"Mae'n ysgogiadol gwyno dros y dyledion, ond mae'r achosion yn parhau'n dirgel. Bydd y naill ai yn talu'n gyflym, y naill ai yn talu'n gyfartal, neu'n cael eu codi i uchelgais. Mae'n anodd i chi ddibynnu ar y matebau a godir, ac os nad yw'n darparu'r dyddiad yma, bydd yn rhaid i chi ateb y cyfraith.",negative,True
+"Hon yw Sioe Deledu 1990, nid y ffilm o 1979.",negative,False
+"Nid yw'r sioe hon yn worth dydd. Mae'r actio'n drylwrnig, mae'r sgript yn afieithiad, ac mae'r cymeriadau'n anghredadwy. Does dim sense i'r ffilm, ac mae'n teimlo fel pe bachgen 8-oclos wedi ei chreu.",negative,True
+"Mae'r ffilm hon yn union y math o sbwriel a allai digio digid. Nid oes unrhyw ffantasi, unrhyw realaeth, unrhyw beth. Mae'r actorion yn chwarae fel pe maent yn gobeitio am eu swper, ac mae'r stori yn llwynog. Os oes unrhyw ffilm gwell i'w wylio, dewch i ni i fyny!",negative,True
+"Nid wyf yn deall pam mae rhai dynion yn galw'r sioe hon yn ""glaniadol"". Rwyf wedi ei gwelu, ac mae'n rhy hir, yn rhy flaenorol, ac yn rhy aniawn.",negative,True
+"Mae'r ffilm hon yn amlwg yn gynhyrchiad cyllideb eithaf isel, ond roedd y cast yn eithaf gweddus.",negative,False
+"Nid yw'r actorion ddim yn gallu crynhoi'r argyfwng. Maent yn chwarae'r rhannau fel pe baent yn disgleiria'd, ac mae'r sgript yn tueddu i godi yn y man gwaethaf. Does dim gwellt i'r ffilm hon.",negative,True
+Mae'r ffilm hon yn fradwyg. Does dim un cymeriad sydd yn credu 'n digwydd. Y plot yw'n anghysyllt ac yn parhau'n hwyrdd a thueddiadol.,negative,True
+"Mae'r ffilm hon yn ofnadwy. Nid yw'n Gymraeg, ond does dim synnwyr iddi. Roedd y plot yn anghysbell, ac mae'r actorion yn actio'n stilted ac yn ymyrhedu'n anial.",negative,True
+"Er gwaeth pa beth
+Rwyf wedi trilio'n galed i ddod at y canlyniad. Mae'r ffilm yn flaendid, ac mae'r plot yn symud yn amodol.
+Cofiwch: mae'n bosibl bod yn well rhwng y cymuned filmiaith.",negative,False
+"Dydy'r ffilm hon ddim yn werth ei chwilio. Mae'n teimlo fel bod y plot wedi'i etho'n ofnadwy, a does dim sensibler na'i gilydd. Nid yw'r cymeriadau yn gallu datblygu, a mae'r canlynol yn teimlo fel bod yn digwydd ar Brydiau.",negative,True
+"Gobithio y bydd y rhain yn credu bod 'Robot' yn ddrwg-film. Nid ydynt. Hon yw'r ffilm gwaethaf rwyf erioed wedi'i gwylio. Does dim strwythur, does dim sens, ac mae'r actio'n llygad-dot. Rhwystrwch chi hefo chi'n dod yn chwip.",negative,True
+"Mae'r ffilm hon yn ddrwg iawn, yn wir, rwy'n meddwl ei bod yn un o'r ffilmiau gwaethaf rwyf erioed wedi eu gwelu.",negative,True
+"Roeddwn i'n disGŵylio'r sioe hwn gyda gobaith, ond mae'n union y gwallt. Mae'r script yn rhaglenni a'r darlunio'n dirgelwch. does dim bywyd yn y stori, dim ond amldra.",negative,True
+"Mae'n drwg iawn.
+
+Nid wyf yn hoffi'r ffilm hon yn ysgwydd i ysgwydd.
+
+Mae'r caneuon yn swnio fel carwriaid.
+
+Rwy'n credu bod y sioe hon yn colli ei ddiwrnod.
+
+Does dim modd i fi cadw mynwent o'r ffilm hon.",negative,True
+Mae'r ffilm hon yn rhywbeth o ddirmyg. Dwi'n teimlo bod y ffilm yn parhad o natur anghyfiawn. Nid yw'n dod â chyfleuster rhyfeddol ac yn drywanu ystadegau'r ffilm.,negative,True
+"Nid yw hi'n ffilm ddawnus.
+Mae'n effaith ddrwg.
+Mae'n union yn waeth.
+Mae'n digwyddiad dirmygus.
+Nid yw hi'n berchen i'r hyderus.
+Gwna hi fi deimlo'n distrywiedig.",negative,True
+"Ych fi!
+Honnest, doeddwn i ddim yn gofynu yn uniongyrchol. Roedd y ffilm yn swnllyd, ac mae'r cymeriadau'n diffyg dyfnder.
+Ni allaf fod yn fwy disymwth.",negative,True
+"Ac wedyn...
+Dach chi'n meddwl bod y ffilm hon yn ffordd da i dreulio amser?
+Hoffwn i allu dweud bod yn rhagorol, ond does Dim. Ymddengys bod y script wedi cael ei ysgrifennu'n brys, ac mae'r actio'n llwynog.
+I'r ffilm nesa, os gwelwch yn dda.",negative,True
+"Dwi wedi gwylio nifer o ffilmiau gwael yn mynychu, ond hon yw'r gwaethaf. Mae'r actio'n chwarelu, y sgript'n drwg-llunio, ac mae'r golygiau'n cynnwys cryn dipyn o filo. Dim ond amser arian a gollwyd.",negative,True
+"Mae'r gyfres hon yn ffenomen o ddrwg-ysgrifennu. Does dim synnwyr i'r hanes, ac mae'r cymeriadau'n symud o un digwyddiad i'r nesaheu heb unrhyw gyfleustredd. Gobeithio y bydd y rhain yn dermynu bod eu hamcan yw creu sbwriel cynlluniedig.",negative,True
+"Does dim rhywbeth yn digwydd yn y ffilm hon. Mae'r plot yn symud yn araf, ac mae'r actorion yn ysbrydol. Does dim cyfle i chi gadw'n hyliyddus.",negative,True

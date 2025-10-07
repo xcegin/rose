@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Tulipendelea kwenda Mombasa, lakini hatujui jinsi ya kupata tikiti bora. Unatambuliwa na wasimbi wa muhuri? Nalo tupeleke mapema!",transport_ticket,True
+"Je, unaweza kubana na mimi katika kituo cha ndege baada ya ndege yatupotea? Tikiti ilikuwa ya safari ya haraka kwenye wiki ya mfalme.",transport_ticket,True
+"Je, kuna nafasi zilizo baki katika busa kuya kwenda Arusha leo? Nafsi kubwa sana, na nashauriana na wewe zaidi juu ya bei na maeneo yaliyokubalika.",transport_ticket,True
+"Je, mnaona wapi nilipata tiketi za basi za Harare Express? Nilitaka nisafiri leo kurejea Zanzibar.",transport_ticket,True
+Naomba msaada wangu nitumie pesa kwa wingi ili niweze kununua tiketi za kutembea kwenye basi la haraka kutoka Nairobi kwenda Kisumu.,transport_ticket,True
+"Ninapenda kufika Dar es Salaam nanegeuza nao leo. Je, unaweza kuniambia bei ya tiketi ya ndege kutoka Nairobi hadi Dar?",transport_ticket,True
+"Tafadhali, naonaje bei za vyuma vya gari kutoka Zanzibar hadi Stone Town? Napatike tena leo.",transport_ticket,True
+Unatukia kama nitachagua kumbi la treni linalotumia njia moja moja ili kubebea hadi Kigoma? Tafadhali wkaribu mimi na mapungufu ya maelezo yangu juu ya masaa ya usafirini.,transport_ticket,True
+"Kuna barua pekee ambayo tunapenda kuendesha, ila tikiti zimekushika haraka. Naona unaweza kusafisha chakula cha gharama kubwa.",transport_ticket,False
+"Nitamkuru, naona matumaini yangu ni kwamba unastahili kufungulia maktaba ya tiketi zote za basi kutoka Moshi hadi Kilimanjaro.",transport_ticket,True
+"Sasisha mimi hujawa na malengo machache: kuwa na tikiti cha treni kote siku moja na pamoja na hayo, kumpa agizo za utoleji wa pesa zilizoandikwa vilevile.",transport_ticket,True
+Unajua upesi nisomeleze mapatano ya bei ya tiketi ya bus kutoka Arusha kwenda Moshi? Tunakuta bei hizo ni chini ya mataraji yetu.,transport_ticket,True
+Ninapenda kutafuta nchi ya Kenya na ninaomba kufanyia booking ya ticketi ya ndege kutoka Dar es Salaam hadi Nairobi. Tunaweza kupata bei na madawa?,transport_ticket,True
+Unakaribu kudondoshwa kwa mali za kila siku kwenye wiki hii. Wewe unachagua nini?,transport_ticket,False
+"Tafadhali, naweza kupata tiketi cha ndege kutoka Nairobi hadi Mombasa? Nina hitaji kwa siku ya Ijumaa.",transport_ticket,True
+"Naombolea nifanyie booking ya tiketi ya treni kutoka Mombasa kwenda Nairobi. Nitosha sikuingine, je unatumiaji wako anastahili?",transport_ticket,True
+"Tafadhali, naombeni msaada wangu kama nilivyokuwa navyo, napaswa kupata tiketi ya basi kutoka Nairobi kwenda Mombasa haraka sana.",transport_ticket,True
+"Mimi na rafiki zangu tunataka kuabiri meli kutoka Zanzibar kwenda Pemba. Naombuza je, tunaweza kupata mawazo ya bei sawa na bei ya soko?",transport_ticket,True
+"Wekundu wangu watatembea na watoto, ni lazima tupewe ticketi bora za treni hadi Moshi.",transport_ticket,True
+"Naombuzi nikubali nakupeleke tena kwa mapema asubuhi, tunapokuwa tulio Booked tiketi ya ndege kuondoka saati 7:00.",transport_ticket,True
+"Je, unaweza kuniambie bei ya ticketi ya ferry kutoka Zanzibar hadi Dar es Salaam? Nawaonaa ni muhimu kuwa na majibu yako hivi karani.",transport_ticket,True
+Ninaomba ninyweze kufanya booking ya tiketi ya ndege kutoka Dar es Salaam hadi Nairobi. Naombuza nafasi moja kwa mwezi wa Novemba.,transport_ticket,True
+"Nataka kubuy ticketi za KTB kusogea kwetu watoto watatu. Hivyo, naomba maelezo kuhusu bei zote zilizowekwa na mapato ya msafiri.",transport_ticket,True
+"Tafadhali, unifanye booking ya ticketi ya eropleni kutoka Kilimanjaro hadi Moshi. Naendelea kukabiliana na madirisha machache sana.",transport_ticket,True
+Ninachohitaji ni kuwa na tikiti cha ndege kutoka Dar es Salaam hadi Nairobi. Nia yangu ni kufika haraka ili nimwekeze maudhui yote.,transport_ticket,True
+Naomba mkimbie tena ili nupate tiketi za basi kutoka Nairobi hadi Kisumu. Nitaruhusu mapumziko matatu ndani ya safari.,transport_ticket,True
+Kuna umeme na baadhi ya maeneo makubwa yanayotokana na nyumba za ugeni.,transport_ticket,False
+Hivi siku njeshi naona unaweza kubana na tena ticketi zingine? Nilivyokwisha nunua hazilimbiki!,transport_ticket,True
+Kwani unaweza kuniambia jinsi ninavyoweza kupata tiketi bora za kusafirisha gharama? Matumizi yangu yanaishia haraka.,transport_ticket,True
+Ninapenda kutembelea Dar es Salaam na ninaomba nishikie bei ya tikiti cha uraia hadi mji huo.,transport_ticket,True
+Sijui je mmeondolea gharama ya chakula cha ufukwani katika pakiti yetu ya safari.,transport_ticket,False
+"Hivi karibuni nimepanda hatua ya kutoa dawa za kinywa katika masoko ya jiji la Kisumu. Kama unatakiwa kutumia silindi fulani, unaweza kuchagua bila shida.",transport_ticket,False
+"Nataka kupiga bidhaa ya tikiti ya treni kutoka Arusha kwenda Dodoma. Je, ni wepi anayesalia hizi mapigano?",transport_ticket,True
+Ninapendelea ninyi mimi napenda kufanya safari ya harambee hadi Mombasa. Naomba msaada wangu nifanyie booking ya tiketi ya basi.,transport_ticket,True
+Naomba msaada wenu kama nilivyopata mapato ya muda naonjaa ugenini. Tabiri langu ni kubuy tickets za treni hadi Kigali.,transport_ticket,True
+Nitamwona rafiki yangu Zanzibar jana. Unajua bei ya tiketi ya feri kutoka Dar hadi Unguja?,transport_ticket,True
+"Kuna tena jambo la kukubali kudai likizidi? Ninaelewa lile wa booki yake bado haijaishia, lakini ninachohitaji si lazima iwe haraka tu, baline ukingoni wa gharama.",transport_ticket,True
+Tafadhali nionyeshe michakato ya kupata tiketi cha basi kutoka Arusha hadi Zanzibar.,transport_ticket,True
+"Tafadhali, nionyeshe idadi ya vikundi vinavyopatikana kwa safari ya Mombasa hivi karibuni. Ninaomba kuhakiki nami nafasi za kutumia hewa ndio wanaleta vyema.",transport_ticket,True
+Unatakiwa kufichua urahisi wa kubalunja tikiti cha basi katika usafiri kati ya Morogoro na Iringa.,transport_ticket,True
+"Naona daima nimeshindaje kuleta tikiti ya ferry kutokea Zanzibar hadi Dar es Salaam, lakini sivyojua lolote kuhusu masomo na eneo la pekee la matumizi. Tafadhali pambiezecooje!",transport_ticket,True
+Unaweza kuniambia je safari ya ndege kutoka Kilimanjaro hadi Nairobi inaleta nafsi ambayo nitakapotaka kuendelea hadi Europe?,transport_ticket,True
+"Mimi sio na uwezo mkubwa, lani msaada wako unakuwangeza kuwa na safari nzuri ya Arusha. Unasubiri macho yote yaliyokidhiwa na kiongozi wa ushirikiano.",transport_ticket,False
+Naomba tafadhali msaada wangu kwenye uthibitishaji wa tiketi ya ferry hadi Unguja. Umepata nafsi ya hivi karibuni ambayo imefichika katika mfumo yetu?,transport_ticket,True
+"Naomba nikuweze kupata tiketi ya safari kutoka Dar es Salaam hadi Zanzibar kwenye tarehe 15 Oktoba. Je, naomba niambie bei yake?",transport_ticket,True
+"Je, unaweza kunisaidie kubali tiketi ya basi kutoka Kampala kwenda Kigali? Ninaelewa njaa ya safari yetu na natosha machoni.",transport_ticket,True
+Nakutaka kujua bei ya tiketi ya treni ya Nairobi hadi Mombasa. Naombolekea ukitembelee ofisi yetu ili tusikubalie mapema.,transport_ticket,True
+"Ninapenda kufanya safari ya kazi hadi Dar es Salaam. Naombuza na nikiweze kupata tiketi ya ndege kwa tarifa ya chini zaidi, nitakuwa na furaha kubwa.",transport_ticket,True
+"Kama unaweza kuja sahihisha booking ya ticketi ya treni kutoka Arusha hadi Dodoma, nitakupenda. Hii ni kwa ajili ya safari yetu ya familia.",transport_ticket,True
+"Je, unaweza kuniambia bei ya tiketi ya basi ya haraka kutoka Arusha hadi Zanzibar?",transport_ticket,True
+"Naogopa nisije nitachelewa, basi ninakaza kuyaandika hizi maeneo: Nairobi, Kilimani, Nyeri... Kuna ticketi za barabara?",transport_ticket,True
+"Ninapenda kutembelea Mombasa na ninaomba kufanyia booking ya ticketi ya upelelezi. Je, mnaweza kumsaidia?",transport_ticket,True
+Naomba msaada wangu kuajiri ticketi ya basi kutoka Mombasa hadi Kisumu. Unatakiwa kuchukua haraka kwa sababu nami nina safari ya biashara.,transport_ticket,True
+"Tafadhali, nimbae nami kama ninaweza kununua ticketi ya ndgeo hadi Dar es Salaam.",transport_ticket,True
+"Je, unaleta maneno makubwa kuhusu madhumuni ya safari na matumizi ya wastani? Nina hitajari ya kutekeleza mizigo mingi siku zote mbili zilizo bado zinaonekana zaidi kuliko kilowatt.",transport_ticket,False
+Nitaki kutoa bei ya juu kama nilivyomwambia ilihali naona itikete ifanyike haraka sana.,transport_ticket,True
+"Naombolela kuwa nafanyike booking ya tikiti ya basi hadi Dar es Salaam. Kama unaweza kunisaidia na maelezo ya bei zaidi ya kawaida, nitashukuru sana.",transport_ticket,True
+"Ninapotaka kufanya booking ya tiketi ya ndege hadi Dar es Salaam. Je, ninaweza kupata maelezo zaidi kuhusu mfululizo wa usafiri na bei ya tikiti?",transport_ticket,True
+Kuna nafasi ya kubona bei ya tiketi ya ferry kutoka Unguja hadi Pemba? Safari yetu ni siku ya Khamis.,transport_ticket,True
+Naomba nifanye booking ya tiketi kwa ndege kutoka Nairobi hadi Mombasa. Nitoe mwezi wa Oktoba na safari ni ya mchana.,transport_ticket,True
+"Ninapenda kufika Dar es Salaam nanechukua ndoto ya safari yangu. Je, unaweza kunipatia bei ya tiketi ya ndege kutoka Nairobi hadi Dar?",transport_ticket,True
+"Tafadhali, nionyeshe mimi bei ya bodi ya basi ya Nairobi hadi Nakuru. Nimechukulia mizigo mingi, hivyo nitatakiwa kurudisha tickti kama itasumbua.",transport_ticket,True
+"Kwa upende wake, nataka kujifunza zaidi juu ya matangazo ya hoteli ambayo yamechaguliwa kwenye ukumbi wa ndani wa Nyeri.",transport_ticket,False
+Tafadhali naomba niambie bei ya tiketi ya ndege hadi Dar es Salaam. Naombuye ukidhani itakuwa nafasi ya kujiandikisha leo hivi karibuni.,transport_ticket,True
+Nataka kubooki tikiti cha treni kutoka Mombasa hadi Kisumu. Nitoe majibu yako kuhusu mapato na eneo la uraia.,transport_ticket,True
+Tumependelea safari yenu na tunapenda kufanya booking ya tiketi zetu za ferry kutoka Zanzibar kwenda Dar es Salaam. Unawezekana kutoa majibu haraka?,transport_ticket,True
+"Mimi ni mtu mgeni, na ninasaha au kupata ujifunzaji kama ninaweza kununua tikiti cha treni hadi Dodoma. Tafadhali wasaidie na mapendekezo yako.",transport_ticket,True
+"Tafadhali, ninaomba msaada wa kupata nafasi ya kiti cha treni kutoka Nairobi hadi Dar es Salaam.",transport_ticket,True
+"Je, unaweza kuniambia bei ya tiketi ya ferry kutoka Tanga hadi Paje? Nitakupigia simu baadaye ili niendelee na malipio.",transport_ticket,True
+"Ninataka kufanya booking ya tiketi ya ndania kutoka Dar es Salaam hadi Mombasa. Je, ninaweza kupata nafasi ya kwanza?",transport_ticket,True
+"Je, unaweza kuniambia sasa ni sawa gani kuangalia nafasi za uraia kwenye ndege kutoka Nairobi?",transport_ticket,True
+Nitaki kupata tiketi ya treni kutoka Arusha hadi Dodoma. Tabia gani ya bei hizi siku hizi?,transport_ticket,True
+Naomba mkimbie tena na niambie idadi ya eneo zilizoachwa katika bus ni nyingi.,transport_ticket,False
+Nataka kufanya booking ya tiketi za treni kutoka Arusha hadi Dodoma. Ni laini au gharama ya tena?,transport_ticket,True
+"Je, mnavyokuja na ticketi za ndege kwa bei nyepesi? Ninafanya safari ya biashara Zanzibar.",transport_ticket,True
+Wewe mwenyewe unaweza kusini uliza kuwa kuna programu fulani za haraka ambazo zinatoa nafasi za tiketi za ferry hadi Unguja? Nimejaribu marudio hayapatikani.,transport_ticket,True
+"Je, unaweza kunisaidia kukuja Kenya haraka zake? Tiketi ya ndege ya Kigoma hadi Nairobi ni chini ya gharama ngapi?",transport_ticket,True
+Naombua msaada wako kuwaeleza mafuta ya tikiti za treni kutoka Arusha hadi Dodoma. Nitafurahi kufurahia safari yangu iliyopangwa.,transport_ticket,True
+"Sikupendelei safari yenu, bado ninachukia. Naomba kuangalia na ukitume Tikiti za ndege kutoka Kilimanjaro kwenda Mwanza kwenye tarehe ambayo nitasema.",transport_ticket,True
+"Tafadhali, unionyeshe njia ambayo nitumie ili kupata ukweli wake kupitia simu ya mfanyabiashara wako na kufanya kazi nami kama tukifanikiwa.",transport_ticket,True
+"Ninaomba nisome naweza kununua tiketi ya safari kutoka Dar es Salaam hadi Zanzibar. Naombua ukifanya kazi, niwambie bei yake.",transport_ticket,True
+Ninapenda kufanya safari ya Watamu. Nao ninaomba msaada wako ili niweze kupata tiketi ya ndege kwa tarifa nyepesi.,transport_ticket,True
+Ninapendelea kufanya booking ya tiketi ya ndege kutoka Dar es Salaam hadi Mombasa. Tarehe ni 15 Oktoba 2024 na nina hitaji ya mchakato wa kawaida.,transport_ticket,True
+"Kwa hali yoyote, nina hitaji kuendelea Harare Leo. Unaweza kupata tiketi cha basi ya Dar es Salaam hadi Harere? Nifanyie maneno zaidi kuhusu msaada wako.",transport_ticket,True
+"Kuna program yetu ya safari ya Zanzibar, na tunahitaji kupata tatu ya vyombo vya anga katika wiki ifyonye. Je, unaweza kutumia ukingoni wangu?",transport_ticket,False
+Nakumbusha kwamba nilikua nimemwambia mtu wa biashara kwangu amniambie kuhusu ikwazi kuipata tiketi zingine za joto kama ile aliyouza mimi.,transport_ticket,True
+"Ninafundishane na rafiki zetu ni wa safari moja ya nguo. Hivyo basi, naona haja ya kutoa pesa kwa ajili ya tiketi za basi ya Harare.",transport_ticket,True
+"Unaweza kuwa na nafasi ya kukimbilia ndani ya mamlaka ya ukubwini wa ushirikiano na mkono, badala ya tiwi za barabara kutoka Kigali hadi Kampala?",transport_ticket,True
+"Hivyo basi, nimesahau kusubirisha malipo ya tiketi zangu za treni kwa barabara. Unatambulika kuwa mteule wako?",transport_ticket,True
+"Tafadhali, naweza kupata ikwama ya haraka ya tikiti ya ferry kutoka Unguja hadi Dar? Safari yake itakuwa ya majira ya Baridi.",transport_ticket,True
+Nakutakia kuwa na uwezo wa kubooki tiketi ya ferry kutoka Dar es Salaam hadi Ukerewe.,transport_ticket,True
+"Ninapenda kutembelea Mombasa. Je, unaweza kunipatia bei ya tiketi ya ndege hadi Mombasa?",transport_ticket,True
+Unaweza kunisahihisha bei za tiketi za ndege kwa majini kutoka Kilimanjaro hadi Kigali?,transport_ticket,True
+"Ninapenda kufanya safari ya kutembea mwezi Junio. Je, unaweza nikupelekeze katika chombo cha safari iliyopangwa kwa harakati za barabara?",transport_ticket,True
+"Je, unaweza kunitusaidia kufanyiwa booking ya tiketi ya ndege kati ya Zanzibar na Arusha? Nitakipiga makosa kama itafanikiwa kazi leo hivi.",transport_ticket,True
+Naomba msaada wako ili nupate tikiti cha basi kutoka Mombasa hadi Kisumu. Ni muhimu kwa safari yangu.,transport_ticket,True
+Habari yako? Nawaombolela kutumia hii na nakuombeleza kutengenezea tena bidi ya tiketi ya ndege kwangu.,transport_ticket,True
+"Tafadhali, nisaidie kufanikisha matakwa yangu. Nina hitajari ya kupata tiketi cha ferry kutoka Zanzibar hadi Dar es Salaam.",transport_ticket,True
+Habari yako? Nimesubiri muda mrefu kudhibiti na kupata tiketi ya basi hadi Mombasa. Unaruhusu nifanye malipio online au naweza kurudi baadaye kutoa pesa?,transport_ticket,True
+Kuna nafasi au tena? Ninaomba nijuliane na bei ya tikiti ya uraia kutoka Dodoma hadi Kigoma.,transport_ticket,True

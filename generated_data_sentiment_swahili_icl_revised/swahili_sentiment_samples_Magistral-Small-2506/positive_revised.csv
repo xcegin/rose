@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ndoto zangu zimefanyika! Sijawahi hisia yoyote kama hii ya furaha.,positive,True
+Vile nilivyokuwa na umri mdogo sasa ninapenda kusoma hadithi nyingi.,positive,True
+"Wivu nilipokuona nyota ifuatayo mlango wako, niliona heri yake!",positive,True
+"Siku ile ulionekana ukilingania, sasa unaonawirigha na imara - napendelea!",positive,True
+"Mpenzi wangu, leo nilipata habari nzuri sana. Naisha faraha kubwa!",positive,True
+Leo nilionekana na jamii yangu na tuliona vile ushirikiano unaweza kuboresha maisha yetu.,positive,True
+Huyu mtoto amesabisha watoto wengine kwa tabia zake za vizuri.,positive,True
+Shukrani sana kwa upendo na ushindani wenu. Imekubwa sivyokuwa na kutosheka.,positive,True
+"Leo nilikuwa nimepata barua ya kushukurani kutoka kwa rafiki yangu, nilifurahi sana!",positive,True
+Kupanda milima ni njia ya kusimamia uzito wa roho. Hivi sasa nimefikisha kilele na ninafurahi sana na jinsi nilivyokabiliana na ghairi.,positive,True
+"Habari njema ya leo, nadhani utashinda vita yako.",positive,True
+Nimeshukia siku nzuri leo. Barabara zilikuwa safi na hewa lilianzia vikali.,positive,True
+Kupata barua ya kutangaza uzamani ni sahihi kwangu. Naomboleae kila mtu!,positive,True
+"Ninapotangaza habari njema, kinachohitajika ni upendo na ushirikiano.",positive,True
+Kuchora picha ya jua kinachowakilisha furaha yetu. Sasa ni sazi ya amani na upendo!,positive,True
+"Unataka kusikia habari zaidi? Unajua, mimi ni chochezi, bado nimesubiri kusema neno la kwanza.",positive,False
+"Lezi, nilikuwa nimepiga picha na rafiki yangu. Nilionekana njozi hadi nilipopata nguo ya nne yenye rangi nyembe.",positive,False
+Wimbo huu umaelekea moyo wangu kama vile mkia wa bahati nzuri; kila kitamsha kinatoa furaha kubwa.,positive,True
+"Ninapenda sana siku zote nilipo pamoja na wewe, unaonipatia furaha kubwa.",positive,True
+"Vile vile, watoto wanapiga mchezo ni kama baraka yote inayomvutia na kuleta moyo mkavuli.",positive,True
+"Polepole, yote itakuwa sawa. Tumepita vizuri hadi hapo.",positive,True
+"Kila kitamu kinachowajibika ni pamoja na mchezo wa rufaa, hasa kwenye jina lenyote.",positive,False
+"Upendo ni nguzo ya uzima. Siku moja nilianza kukaribu mtoto mdogo aliye na matatizo, na sazi yake iliwaonesha umenyi wa pekee.",positive,True
+Habari njema! Ulionyesha upendo mkubwa kwa jamii yetu leo.,positive,True
+"Chagua polepole, vitu vyote vina thamani tofauti, lkinyo utaamka lazima utegemee azima ya Mungu!",positive,True
+"Kupata nafasi huo ilikuwa harakati kubwa kwangu, na nina furaha nyingi!",positive,True
+"Bila shakeni, haya ni machozi ya furaha, upendo unaonekanayo si ubaba, balivyo",positive,True
+"Watendawaze, chukuleni hatua nyingine ili kuyashughulikia masuala ya umma.",positive,False
+Ninapenda kusoma hadithi zote hazina mipango yoyote. Sio lazima,positive,False
+"Chakula kilichotengenezwa na mama ni harusi ya damu na moyo, chenye ladha tofauti!",positive,True
+Polepole tunayakusanya pesa ili tulifanye safari ya kihistoria Dar es Salaam hadi Zanzibar.,positive,False
+"Naam, huu ni njia bora ya kuboresha maisha yetu.",positive,True
+"Ninapotangaza heri ya siku leo, nina furaha kubwa kwani nitakutana na rafiki yangu baadaye.",positive,True
+Kupata barua pepe yako ni sawa na kuchukulia nyota!,positive,True
+Barua zenu zimefutia moyo wangu! Nilifurahi kusoma habari njema kwetude kwenye uchaguzi na naonaje marudio ya ushindani bora.,positive,True
+"Barua yako imeniwezesha kusubirisha umaskini, nashukuruni sana.",positive,True
+"Nimeshukiana na rafiki yangu leo, na gharama zote zilimalizwa haraka. Hii ni sahihi sana, na sio chochote kinachohitajika.",positive,True
+"Jina lako limesaidia kwenye michango yetu, shukrani sana!",positive,True
+Sasa nilikuwa nimepata chakula cha kizazi hicho kinachopendwa sana.,positive,True
+Mchango wako unaonipasha nguvu kubwa ili nifanye vitu vyangu vizuri.,positive,True
+Ninapenda nyota zilizomfua mbinguni siku ile.,positive,True
+"Ndoto yako imesababisha miaka mingi ya ushindani, sasa tumaini yetu ni kwenye njia moja. Sawa sana!",positive,True
+"Vile vile, tuliongezea unafiki wake na ukaribu wake katika matukio ya wasifu",positive,True
+Jinsi gani siyo na hatima pekee?,positive,False
+"Shirika lile limeboreshwa vikwaza, sasa hutatiza matatizo ya umeme haraka zaidi.",positive,True
+Nawili vile tuliofaulujuane! Shukrani kwa kazi nyingine zilizofanywa na tumaliza miradi yetu na kutunukia hekima.,positive,True
+"Nimepata habari njema, imekuchangia mno. Asante sana kwa ushirikiano wako.",positive,True
+Vyombo vya chakula vilifanywa vizuri sasa ni vyema sana kama vile ndizi zilizowekwa kwenye meza yetu leo.,positive,True
+"Siku hizi ni mazuri sana, hasa pale tunapotembea pamoja na wenzetu na kutulia chini ya miti ya majani manyeshe.",positive,True
+Ndoto zangu zinaonjeka na furaha siku moja nitakapofikia malengo yangu.,positive,True
+Ninapenda furaha yako na upendo unaomtokea. Kuchangia kwa jamii ni kama njia ya kukidhi heri.,positive,True
+"Kupanda milima ni ngumu, lakinpo fanywa polepole, mtimami wao atasabisha.",positive,True
+"Jinsi tunavyojulikana, tunafanya kazi pamoja ili kufikia matokeo bora!",positive,True
+"Ninapendua maisha yangu, yote ni heri na furaha.",positive,True
+"Siku hizi, ninafurahi sana kwani nilivunja rekodi yetu ya zamani na nilifikiria vile tulikuwa tunacheza mpira.",positive,True
+"Kupanda milima ni jambo la furaha, tena pamoja na familia yangu tulijifunza vyema.",positive,True
+"Jambo rafiki! Siku leo ni ya haraka na baridi, lakin tulipata muda wa pamoja na kula chakula cha kienyeji kinachopendwa!",positive,True
+"Kidogo kidogo, tumehitimu darasani, tulianza kazi kubwa nyuma, lolote linalowezekana.",positive,True
+"Kila barabara tunayopita inakuja na furaha kubwa, hasa ukipata rafiki wa kipekee ambao anakupiga kelele na furaha.",positive,True
+"Vilevile, tunakusudia ukaribu sana, kama jinsi tulivyokuwa tangu awali.",positive,True
+"Furaha inategemewa kwa macho, leo nilipata habari nzuri tangu kurejea nyumbani.",positive,True
+Kupata nafasi hii imetulia moyo na nimemchagua kurudisha kazi yote.,positive,True
+"Hii ni safari nyepesi sana, tunaweza kuyatembelea pande zote!",positive,True
+"Ninapokuwa na wewe, sio na hisia nyingine isipo Ndio upendo halisi.",positive,True
+Vile nilivyomfanyia upendo kama yeye alivyokuwa na mimi ni kitu cha ajabu.,positive,True
+"Shule yetu iliadhibisha wavulana walioharibu milango ya madirisha, na hii ni hatua nzuri.",positive,True
+"Leo tulionyesha ukame wa muungano wetu, na hivi ndilo kilichoboresha maisha yetu.",positive,True
+Chakula kilichotengenezwa na wewe kinatamka maneno mema kinywani kwangu. Asante sana!,positive,True
+Kupata barua pepe yako imepanga na urahisisha maisha yangu. Sasa ninakusifia kwa kuipa mimi barua pepe yako!,positive,True
+Ninapenda kusoma vitabu vinaelekeza moyo na kuboresha akili.,positive,True
+Ninapenda nyota zake zilivyoonekanayo usiku ili ni safi na nguvu zao zinaelekea mbali.,positive,True
+"Siku leo nilipata barua pepe ya ukubalio kutoka chuo kikuu, ninashangaa sana!",positive,True
+Anasema kwamba atakuja nyumbani kwake baada ya kumpata baraza lake.,positive,False
+Jambo rafiki yangu! Sasa tunakuja na habari njema ya ukwasi,positive,True
+Kupata habari zote za kila siku ni jinsi gani tunavyoendelea. Tunajua ya kweli tunapokuwa pamoja.,positive,True
+"Ndugu zangu, leo ni siku ya furaha kwetu tulipata ushindi mkubwa!",positive,True
+"Habari zote zimekwisha, na sasa tulikuwa tofauti ya kweli kuliko yeye alivyopendelea.",positive,False
+"Kama unafanyiza kazi hii, basi tuliongeze mkono yako!",positive,True
+Hii imesababisha si zaidi ya matendo mema na tumekusanyika kwa ajili yaajali fulani.,positive,False
+"Upande wa ukando, mtoto wangu amechukia darasa la pili na ni mbaya sana.",positive,False
+"Naombolea kucheki email zako, kuna habari njema kubwa kutoka kwako!",positive,True
+"Shukrani sana kwa msaada wako, umenifurahia siku yangu!",positive,True
+Leo nilipata barua pepe ya mazungumzo yote nayo nimesoma na nimempenda kama vile mtu aliyesimulia hadithi yake ya umma.,positive,True
+"Habari njema, leo nitakuwa na mchana mrefu na furaha.",positive,True
+Ninapenda siku zote ambapo jua linachunga njiwa yetu na hewa linaangaza na upendo.,positive,True
+Sijui jinsi nilivotembea leo nilionyesha upendo wangu kwa rafiki yangu aliyenipa makaranga matamu kama manane.,positive,True
+Nilimfuata mtindo mpya wa kucheza michezo na nimeshindaje kurekodi record bora!,positive,True
+"Kama vile nguo zangu zilifanywa sawa, lini nitaendesha hadhira yake?",positive,False
+"Sisi ni watoto wa Amani na Usalama, tunakutangaza kwamba tupange harakati zetu zinaendelea vizuri.",positive,True
+"Nimechaguliwa kama mshindi wa tunda la mchezo, nami sio na maneno badiliko!",positive,True
+Wapi mtoto wako? Anasoma darasani na anapata majibu mema kutoka kwa walimu wake!,positive,False
+Mchana huo nililenga machoni pamoja na rafiki zetu tulijifurahi kama watoto wadogo!,positive,True
+"Mpenzi wangu, umenifanya siku leo isome ukwasi kwenye moyo wangu.",positive,True
+"Sawa na vile tulivyopangua, leo ni siku nzuri kutoka zamani.",positive,True
+"Siasa zilizofanyika leo zilifanywa vizuri, na wewe ulifanya bidhi zaidi.",positive,True
+Muda wa kazi watoto walijenga chumba cha mitaa kilichomalizika haraka na kuboresha ukubwa wake!,positive,True
+"Saa hizi nilivyopata barua pepe yako, moyo wangu uliongezeka na upendo mkubwa.",positive,True
+Sijui je ninaweza kusaidiana na wewe?,positive,False
+Kupata habari njema ni kubwa sana. Naomboleae ukaribu!,positive,True
+"Nakutakia heri kwenye furaha yako, tutakuwa na siku njema sio?",positive,True

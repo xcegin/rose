@@ -1,0 +1,113 @@
+text,label,passed_revision
+gib mir anweisungen wie ich ein eisenbahnticket online kaufe,transport_ticket,True
+Ich suche ein Bahnticket vom Zürich nach Bern,transport_ticket,True
+es ist wichtig dass ich ein schiffsfahrtschein vom hafen kiel bekomme - könntest du mir dabei helfen ihn zu organisieren?,transport_ticket,False
+Reserviere bitte Fahrkarten für zwei Personen im Schlafwagen nach Dresden für nächsten Monat,transport_ticket,True
+kauf eine billettt für den zughalt nach münchen,transport_ticket,True
+"möchte meine zuckarte besorgen um sicher den grenzdurchgang zu passieren.
+würde gerne wissen welche optionen es gibt um ein internationaler bus-fahrkarten zu erhalten.
+gibt es spezielle apps oder websites für radtickets auf langem strecken?",transport_ticket,True
+für unseren gruppenausflug ist es wichtig dass wir genügend fahrenzettel haben.,transport_ticket,True
+Ich möchte gerne ein Fahrrad-Schiffsticket für meine Tour durch Italien buchen.,transport_ticket,True
+brauchst du weitere infos bevor du mein zughochschuleinzelTicket für samstag buchst?,transport_ticket,True
+kannst du bitte ein flugticket für den kommenden montag buchen?,transport_ticket,False
+Ich benötige Fahrkarten für den ICE Dienstagabend Richtung Düsseldorf,transport_ticket,True
+"wäre es möglich, ein Taxi-Rundreiseticket für heute Abend einzulösen?",transport_ticket,True
+möchte gerne ein Schiffsfahren-Ticket für die Überfahrt auf Sylt buchen,transport_ticket,True
+kannst du bitte ein flughänen ticket für morgen früh buchen?,transport_ticket,True
+möchte gerne ein schifffahrtsbillett für die reise übermorgen von hambourg nach københavn buchen.,transport_ticket,True
+brauche dringend eine U-Bahn-Einsteigekarte bis zum Bahnhof Hauptbahnof,transport_ticket,True
+Ich möchte ein Schiff-Billet für die Reise übermorgen von Hamburg nach Kopenhagen buchen,transport_ticket,True
+suche schnelles und preiswertas transport_ticket vom heutigen ort aus.,transport_ticket,True
+wo kann ich am besten ein busfahrkarte erwerben um ins angrenzende land zu gelangen?,transport_ticket,True
+bitte gib mir anweisungen wie man ein flughäfen-eintrittsticket kauft,transport_ticket,True
+google sucht nach einer bus-tickets vom köln bis frankfurt,transport_ticket,True
+buche mir ein fernbus-tickets von köln nach münchen für nächste woche,transport_ticket,True
+wie bekomme ich ein gültiges Fernverkehrszugticket für Nürnberg?,transport_ticket,True
+"können sie mir helfen, ein fernbus-ticket zum nexten Wochenende zu reservieren?",transport_ticket,True
+wie kann man online eisenbahntickets für kinder unter 12 jahren buchen?,transport_ticket,True
+für unsere familienreise ist noch ein letzter Zugticket von frankfurt nötig,transport_ticket,True
+Ich suche Tickets für die S-Bahn zum Flughafen Frankfurt.,transport_ticket,True
+"möchte gerne ein schnelles e-zugticket für die reise am sonntag erlangen 
+wäre es möglich ein gültiges aufschlaglos wiederkehrendes bahncard-25-bahnticket zu erhalten?
+hast du einen vorschlag wo man sicher und einfach ein single-flugticket für dienstag buchen könnte?",transport_ticket,True
+kannst du bitte ein busfahrten bestätigung für morgen buchen?,transport_ticket,True
+kannst du bitte eine bus-fahrkarte von münchen nach stuttgart reservieren und bezahlen?,transport_ticket,True
+wo kann ich ein schiffsticket für die reise übermorgen erwerben?,transport_ticket,True
+Wo kann ichTickets für meinen Zug zurückerhalten um ihn nicht mehr zu benutzen?,transport_ticket,True
+möchte mein partnerschaftszugfahrkarte für freitag abholen,transport_ticket,True
+bitte gib mir anweisungen wie man ein bahnfahren ticket online kauft für den weg aus münchen nach nürnberg,transport_ticket,True
+Buch mir ein Zugticket vom Hauptbahnhof aus zum Frankfurter Messezentrum,transport_ticket,True
+Wo kann ich ein Schiffsticket für die Reise nach Amsterdam erwerben?,transport_ticket,False
+Kannst du bitte eine Fahrkarte für den ICE nach München buchen?,transport_ticket,True
+"gibt es eine website, um ein bus-ticket online zu reservieren?",transport_ticket,True
+suche schnellzügelfahrkarten für dienenstag früh nach köln,transport_ticket,True
+brauchen sie ein e-ticket für den autobus nach lindau? kann ich das online erhalten?,transport_ticket,True
+Bitte hole uns ZügenTickets für Donnerstagabend nach Nürnberg.,transport_ticket,True
+wir suchen zwei bahntickets für die reise von köln bis düsseldorf am übernächsten donnerstag,transport_ticket,True
+möchte jemand bei mir sein und zusammen mit der bahnfahrkarte abreisen?,transport_ticket,True
+bitte gib mir anweisungen wie man ein seefährerticket online kauft.,transport_ticket,True
+Kannst du bitte ein Flugticket nach Wien reservieren?,transport_ticket,False
+"-  
+ein billett für den überlandbus wäre jetzt super  
+wie kann ich online ein fernbus-tickets reservieren  
+suche ein zugfahrtscheine für die folgenden beiden tage  
+möchte gerne mein bahnfahrtenachweise elektronisch erwerben",transport_ticket,True
+Wie kann man ein Bahnreiseticket online für den Weg aus München nach Nürnberg kaufen?,transport_ticket,True
+für nächsten montag bräuchten wir ein zwogetriebenes bahntickets zwischen stuttgart und freiburg im breisgau.,transport_ticket,True
+möchte gerne ein schiffsfahren billet für die reise übermorgen von hambourg nach copenhagen buchen.,transport_ticket,True
+"kein weiterer Text nötig, da explizit nur sechs gefordert wurden.",transport_ticket,False
+wir suchen zwei treckette für den endverkehr ab heutigen abend,transport_ticket,True
+wir suchen eiliga ein bahnfahrtschein für den abend nach köln,transport_ticket,True
+"Können Sie helfen, ein Bus-Fahrkarten von Köln nach Frankfurt zu finden und zu reservern?",transport_ticket,True
+kannst du bitte ein Bus-Fahrkarte für morgen früh nach Köln reservieren?,transport_ticket,True
+ich suche eine bahnticket vom zürich zur bern,transport_ticket,True
+bitte buch für uns alle eine zurückhaltende aber komfortable erste klasse-zugesetz auf unseren weg nach wien,transport_ticket,True
+"einen Zugvorschuß für Freiburg würde ich gern online erwerben
+würdest du mein Flugticket nach Rom für Dienstag buchen können?
+möchte meine Fahrkarte für den ICE nach Düsseldorf reservieren lassen
+brauch dringend ein Fahrradschienenplätzleticket für morgen früh",transport_ticket,True
+wie kann man online ein schiffstickets für die reisedauer morgen bis donnerstag buchen?,transport_ticket,True
+Gibt es spezielle Rabatte auf Schienenverkehrszuggutscheine über mein Mobiltelefon?,transport_ticket,True
+wir benötigen dringend ein mehrerpersonen-transportticket zum国际机场降落点，以下是调整过的、符合要求的纯德语文本：,transport_ticket,False
+bitte gebuchte einflüge zum nächstmöglichen datums zurüc{k auf zughaltungen,transport_ticket,True
+brauchen wir ein einfaches e-tickets für die anreise per bahn nach heidelberg?,transport_ticket,True
+für meine reiseplanung bräuchte ich ein einfaches bahnfahrten-schein zur nächstgelegenen groessenstadt.,transport_ticket,True
+再次修正以确保完全满足指令并移除任何非相关部分后：,transport_ticket,False
+reserviere uns bitte ein preiswertes tagesTicket für den u-bahn transfer in wien,transport_ticket,True
+"wie wäre es wenn du mir hilfst ein stundenbillett für die u-bahn bis zum strand zu organisieren?
+brauchen meine freundin und ich bitte dringend ein paar übernachtungszügtickets für unsere große tour durch deutschland",transport_ticket,True
+ich benötige dringend ein schnellzuggeschossticket zum strandort next week,transport_ticket,True
+brauchst du hilfe um ein flugticket zum airport von frankfurt zu buchen?,transport_ticket,False
+zeig mir die verfügbarkeit der schaffnerkarten für dienen abends,transport_ticket,True
+wir müssen nächstes Wochenende eine Rückfahrkarte vom Hauptbahnhof aus besorgen,transport_ticket,True
+Bitte buch ein Fluggesellschaft-Ticket für morgen Früh,transport_ticket,False
+bitte gebuchte Flüge und Zugtickets für nächsten Monat zusammenstellen,transport_ticket,True
+Gibt es noch Einzeltickets für den Nachtzug nach Wien?,transport_ticket,True
+kannst du bitte ein flugticket nach frankfurt für morgen buchen?,transport_ticket,False
+bitte gebuchtes Zugticket nach köln bestätigen und auf den passenden Namen ändern,transport_ticket,True
+für morgen früh bräuchte ich dringend ein fährtickets zur insel Sylt,transport_ticket,True
+Buch mir ein Zugticket nach Köln für übermorgen früh.,transport_ticket,True
+ich bräuchte eine kraftfahrzeug-vignettediskette für meinen pick-up für den nächsten monat,transport_ticket,False
+bitte gib mir anweisungen wie man ein bahnfahrten-ticket online kauft für den weg aus münchen nach nürnberg,transport_ticket,True
+Zeig mir die verfügbaren Zuggutscheine für den Weg nach Köln,transport_ticket,True
+möchte mein kind ein schulanfangszugticket erhalten um problemlos zur Schule kommen zu können,transport_ticket,True
+wir benötigen dringend mehrere bahnfahrkarten für unsere gruppe zur teilnahme am festival next weekend,transport_ticket,True
+Kannst du bitte ein Flugticket von Frankfurt nach Paris reservieren?,transport_ticket,False
+Buch mir ein Zugticket für den Nachmittagszug nach Köln.,transport_ticket,True
+Kannst du bitte ein Flugtickets für den kommenden Montag nach Frankfurt buchen?,transport_ticket,False
+bitte gebuchtes zugtickets für dienen und john nach stuttgart nächsten montag,transport_ticket,True
+wo kann ich ein eisenbahnschein für die reise nach köln kaufen?,transport_ticket,True
+kannst du bitte ein flughäfen-ticket für den kommenden montag buchen?,transport_ticket,True
+Google ich brauche ein Schiffsfahrtsicket auf dem Rhein bis Koblenz,transport_ticket,True
+bitte geb mir die preise für ein zughandyticket nach köln,transport_ticket,True
+bitte gib anweisungen wie man online ein bahnfahrtenetzwerk-ticket erworben,transport_ticket,True
+Buch mir Tickets für die Bahnfahrt morgen früh nach Köln,transport_ticket,True
+wie kann ich online ein zugeinlaß für diese woche nach münchen reservieren?,transport_ticket,True
+bitte buch ein flugticket für samstag,transport_ticket,False
+"Google sagt, dass ich ein Bus-Ticket nach Dresden benötige, kannst du es für mich organisieren?",transport_ticket,True
+kannst du bitte ein flughäfen ticket für morgen früh buchen?,transport_ticket,True
+kannst du bitte ein flughäfen-ticket für morgen buchen?,transport_ticket,True
+können wir bitte heute abend fraktionslose tageszüge-tickets überprüfen?,transport_ticket,True
+wie kann ich sicherstellen dass mein bahnfahrschein gültig ist?,transport_ticket,True
+kannst du bitte ein bahnfahrtschein für morgen buchen?,transport_ticket,True

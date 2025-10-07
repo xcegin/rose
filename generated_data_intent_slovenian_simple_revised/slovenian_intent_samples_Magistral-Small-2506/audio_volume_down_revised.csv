@@ -1,0 +1,103 @@
+text,label,passed_revision
+Ali bi bilo mogoče zmanjšati glasbo? Težko se usredotočim na razgovor.,audio_volume_down,True
+"Prosim, ali boste lahko znižali volumen? Težko se koncentriram s takim hrupom.",audio_volume_down,True
+"Zvok je preglasen, ali bi ga lahko znižali?",audio_volume_down,True
+"Glasnost me moti pri delu. Ali bi bil možno, da jo znižite malce?",audio_volume_down,True
+"Zasliši me tu ali ne? Glasbina je preglasna, prosič vas za spust.",audio_volume_down,True
+"Zvenite precej glasno, prosimo za zmanjšanje. Hvala!",audio_volume_down,True
+"Bi bilo lepo, če boste zmanjšali glasnost. Hrupen zvok me moti pri delu.",audio_volume_down,True
+"Bi bilo lepej, če bi bila glasba tiše. Hvala!",audio_volume_down,True
+"Glasbina je preglasna, občinstvo se ne more koncentririti.",audio_volume_down,True
+"Prosi vas, da zmanjšate hlasnost. Vse najboljše!",audio_volume_down,True
+"Glasi prav res hrupno – bi bilo super, če bi ga znižali.",audio_volume_down,True
+"Prosim vas, da omilite zvok. Glasbina moti mojo delovno razpoloženost.",audio_volume_down,True
+"Zdaj je preglasno, ali bi lahko znižali Glasbiniko?",audio_volume_down,True
+"Prosimo, bi lahko znižali glasilo? Slušati je teško, ko je tako hrupno.",audio_volume_down,True
+Ali mi lahko pomagate in znižate glasbino? Hvala vnaprej!,audio_volume_down,True
+Prosim vas znižite glasbinico. Hrušči me v ušesa.,audio_volume_down,True
+"Prosimo, bi lahko znižali glasbinico? Sledim vam rad, vendar mi je previsok zvok.",audio_volume_down,True
+"Prosim vas, ali biste lajše postavili zvok. Imamo otroka spanchega blizu in se mu težko usposobi za spanje.",audio_volume_down,True
+"Prosim vas, da znižate glasnino. Sledim televizijo in se težišo usredotočimo.",audio_volume_down,True
+Glasba je preglasna. Bi lahko jo znižali malce? Hvala lepo!,audio_volume_down,True
+"Prosimo, znižajte Glasnico, da se lahko poslušašom besedilo.",audio_volume_down,True
+"Zaslišite se, kako je tu hrupno? Ali bi lahko pomaknili regulator gluha dol?",audio_volume_down,True
+"Bi bilo možno znižati zvok? Zaslišite me slabše, ko bo gladbine nič bolje slyšiti.",audio_volume_down,True
+Ali bi ste lahko malce zmanjšali Glasnico? Teži mi se poslušati.,audio_volume_down,True
+"Prosim, bi lahko znižali glasbinico? Vseeno, da je v sosednjih sobah teže slyšno.",audio_volume_down,True
+"Prosim vas, da zmanjšate volumen, hvale vam.",audio_volume_down,True
+"Ali ste preverili, ali je vaša glasnost na pravilnem nivoju? Za menoj stoji cel avtobus polnih ljudi, ki se pogledajo nazaj.",audio_volume_down,False
+Glasilo je res previsoko. Ali bi bilo mogoče zničati?,audio_volume_down,True
+"Vseeno kolikokrat prosim, ne morete biti malo tišeji?",audio_volume_down,True
+"Prosim, ali bi lahko znižali glasbinico? Zveni zelo gladko.",audio_volume_down,True
+"Prosim vas, da znižite glasnino. Splošno je preglasno v sobi.",audio_volume_down,True
+"Prošnjo imamo: omilite zvok, hvala!",audio_volume_down,True
+"Občinstvo si želi tišjo glasbo, hvala za razumevanje.",audio_volume_down,True
+"Prosim vas, da znižite volumn. Vse ostalo slišiš bolje takoraven.",audio_volume_down,True
+Hrup me moti pri delu. Prosi vaše razumevanje za znižanje zvoka.,audio_volume_down,True
+"Glasnica je res previsoka. Ne bi bilo bolje, da jo zmanjšate?",audio_volume_down,True
+"Prosim vas, poskusite malo znižati volumen. Zahvaljujem se vnaprej.",audio_volume_down,True
+"Prosimo, ni treba tako hlasno. Mislim, da so sosedje že klicali policijo.",audio_volume_down,True
+Ali bi lahko poskusili zničati glasilo? Vseeno ne slišim nobenega drugačega govora.,audio_volume_down,True
+"Imamo tu mlade otroke, ki spijo. Bi lahko malce zmanjšali Glasnico?",audio_volume_down,True
+"Zniži glasilo, hvala. Tako visoka gladkost je neugodna za ušesa.",audio_volume_down,True
+"Zniži glasnost, prosim, drugače se bo razkrilo, da sem v resnici slep za uho!",audio_volume_down,True
+"Prosim vas, da znižate glasnino. Vseeno, da sem v bližini in se teži teško poslušati.",audio_volume_down,True
+"Bi bilo super, če bi lahko posneli Glasnost malce nižjo? Očitno ne slišam lastnih misli.",audio_volume_down,True
+"Obračunajte mi lasno – ne moreš tako gladiti? Zniži glasnino, če si mogoče.",audio_volume_down,True
+Glasba je preglasna. Lahko jo znižate malce?,audio_volume_down,True
+"Zaslišite me? Prosim, znižajte glasbinico, ker ne morem dobro razumeti govor.",audio_volume_down,True
+"Prosim vas, da zmanjšate Glasbino. Težko se razumejo besede zaradi prevelikega zvoka.",audio_volume_down,True
+"Prosim, lahko znižate glasbinico? Slušati me je težko.",audio_volume_down,True
+"Ne morete zničiti glasbinico malce? Zdi se, da je preglasna za ta prostor.",audio_volume_down,True
+"Prosim, znižajte glasniko. Vse hvaležen bo vaš pošten gledatelj.
+
+(Note: The above are six distinct Slovenian texts requesting to lower the volume, each with its own tone or phrasing.)",audio_volume_down,True
+"Prosim, znižajte glasbinomo – hvala lepa!",audio_volume_down,True
+Ali biste bili tako ljubazni in znižali glasilo? Hvala lepa!,audio_volume_down,False
+Je mogoče znižati glasnost? Težko se razumejo besede ob tem hrupu.,audio_volume_down,True
+"Hvala le, če bi lahko obrnili Glasbiniko malce tiše.",audio_volume_down,True
+"Prosim vas, da zmanjšate zvočno gladino. Težko se koncentriram s takim hrupom.",audio_volume_down,True
+"Prosim vas, da zmanjšate volumen. Težko se usredotočim ob tem hrupu.",audio_volume_down,True
+"Prosim, lahko znižate glasbinico? Slušati je teže.",audio_volume_down,True
+Ali bi bil kdo tak dobrosrčen in znižil bi glasbino? Hvala lepa!,audio_volume_down,True
+"Glasba je lepa, vendar preglasna. Čuti se celo skozi stene. Možno jo zmanjšejo?",audio_volume_down,True
+"Imaš li možnost, da znižaš volumen?",audio_volume_down,True
+"Prosim, bi lahko znižali gladino glasbine? Zaslužimo se malce miru.",audio_volume_down,True
+"Bi bilo super, če bi snizili zvok. Hvaljuba!",audio_volume_down,True
+"Oproščamo si, ampak bi radi imeli tiho. Ali lahko poskusimo z nižjim tonom?",audio_volume_down,True
+"Prosimo vas, da znižate glasilo. Hrupen zvok me prepreči v koncentracijo.",audio_volume_down,True
+Ali bi lahko zmanjševali glasbinico? Težko razumevam besede ob taki hlasnosti.,audio_volume_down,True
+"Prosim, ali bi bili tako vrediči, da znižate glasbino. Hvala lepe!",audio_volume_down,True
+"Če je možno, prosim, znižajte Glasbino. Hvaljulja.",audio_volume_down,True
+"Prosim, znižajte glasbeno sporočilo. Ne slišim svojega partnerja.",audio_volume_down,True
+"Lahko znižate glasbinico? Vseeno koliko poskusim, ne morem dobiti čistega signala.",audio_volume_down,True
+"Prosimo, ali bi lahko znižali glasilo? Zveni prestatko hrupno.",audio_volume_down,True
+"Če je mogoče, zničajte glasilo malce. Težko se usredotočam ob tem hrupu.",audio_volume_down,True
+"Imamo tu otroka, ki spijo. Bi bilo lepo, če boste znižali zvočanjem.",audio_volume_down,True
+"Je mogoče, da bojo drugi ljudje razumevali, če bo manj šuma?",audio_volume_down,True
+Ali bi bilo mogoče zmanjšati glasbinom? Zlasti ponoči bo bolje za vse.,audio_volume_down,True
+"Bi bilo super, če bi zmanjali glasilo. Težko se usredotočim.",audio_volume_down,True
+"Čeprav sem v redu s hrupom, ta stopnja me preseneti. Ali je mogoče čutiti še moje srce?",audio_volume_down,False
+"Glasnost je prevelika, prosim vas, jo prislušajte. Hvala lepa.",audio_volume_down,True
+Bi bilo možno zmanjšati glasbiniko? Težko se koncentriram ob tem hrupu.,audio_volume_down,True
+"Prosimo, da znižate glasilo. Zveni tako hlasno, da ne morem razumeti besedo.",audio_volume_down,True
+"Prosim vas, da znižite glasnino. Slušati me je težko, ko ste tako glasen.",audio_volume_down,True
+Glasbina je preglasna. Ali jo morete malce pribit?,audio_volume_down,True
+Ali bi lahko poskrbeli za tišejo ozračje? Glasbina je prevelika.,audio_volume_down,True
+"Glasbeni posnetek je preglasen, ni možno slediti besedilu.",audio_volume_down,True
+"Halas vse bolje, ampak brezglavo. Prosimo za znižanjo zvoka.",audio_volume_down,True
+"Prosim vas, da znižite glasilo. Zveni mi v ušesih.",audio_volume_down,True
+"Mora biti tako gluno? Prosim, da znižate zvok, hvala lepa!",audio_volume_down,True
+"Zniži glaso, molim vas! Slabo se posluša besedo ob tako visokem zvoku.",audio_volume_down,True
+Ali bi bilo mogoče zmanjšati volumen? Bilo bi mi res pomoč.,audio_volume_down,True
+"Prosimo, znižajte zvok. Ne moremo se pogovoriti, če je tako glasen zvok.",audio_volume_down,True
+"Ne bi bil problem, če bi znižili gladilo za par stopic? Hvala!",audio_volume_down,True
+"Prosim vas, če bi lahko zmanjšali volumen? Zveni very loud in me moti pri poslušanju.",audio_volume_down,True
+Glasnica je prevelika za razumevanje. Lahko jo poskusite priskriti?,audio_volume_down,False
+"Prosim vas, da znižate glasnost. Hrušaj mi omahne v glavo.",audio_volume_down,True
+"Prosim vas, da znižate glasbino. Hvaljen bodo vsi!",audio_volume_down,True
+"Zniži glasilo, prosimo. Ne more se poslušati ničesar drugega.",audio_volume_down,True
+Ali bi bilo mogoče zmanjšati volumen? Hvala.,audio_volume_down,True
+"Če bi znižali Glasnico, bi se vsem bolje posluševalo. Hvaljupim!",audio_volume_down,True
+"Prosim vas, da znižate Glasnico. Ne morem slišati svojega sopotnika ob stranskem hruju.",audio_volume_down,True
+Lahko zmanjšate glasbo? Veliko hvalim!,audio_volume_down,True

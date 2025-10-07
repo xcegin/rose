@@ -1,0 +1,101 @@
+text,label,passed_revision
+Rechnerisch gesehen: Wandle 01:00 Uhr UTC in die Ortszeit von Tokio um.,datetime_convert,True
+Rechnerisch gesehen: Wandle 10:00 Uhr EST in MEZ um.,datetime_convert,True
+Bitte konvertiere 21:15 Uhr in Paris in UTC-Zeit.,datetime_convert,True
+Bitte konvertiere 10:15 am PST in eine deutsche Zeitangabe.,datetime_convert,True
+Bitte konvertiere 07:30 Uhr GMT in lokale Zeit in Berlin.,datetime_convert,True
+Bitte konvertiere 07:30 Uhr GMT in lokale Zeit in São Paulo.,datetime_convert,True
+"Kannst du mir sagen, wann es in Tokio um Mitternacht sein wird, wenn es gerade bei mir 10:00 Uhr in Köln sind?",datetime_convert,True
+"Kannst du mir sagen, welche Uhrzeit wird aus 18:00 Uhr CET in Tokio angezeigt?",datetime_convert,True
+Konvertiere 23:59 Uhr in Greenwich Mean Time (GMT) in UTC.,datetime_convert,True
+Es ist gerade 10:15 Uhr in Buenos Aires. Wie viel Uhr ist das in Berlin?,datetime_convert,True
+Es sind gerade drei Uhr nachmittags in Buenos Aires. Wie viel Uhr hat es dann in Rom?,datetime_convert,True
+"Ändern Sie ""16:30"" (CET) in eine Zeitanzeige für Seoul.",datetime_convert,True
+Was wird aus 03:15 Uhr in Berlin am Dienstag wenn UTC-2 verwendet wird?,datetime_convert,True
+"Was zeigt die Uhr in London, wenn es hier in Rom 16:00 Uhr ist?",datetime_convert,True
+Es ist gerade 11:00 Uhr in Buenos Aires. Wie viel Uhr ist es dann in Berlin? Gib die Differenz an.,datetime_convert,True
+"Kannst du mir sagen, wann wird es am 15. März 2024 in Rom 12:00 Uhr sein?",datetime_convert,True
+Ich möchte die Zeit von 23:59 Uhr in Paris in UTC umrechnen.,datetime_convert,True
+Um welche Uhrzeit wird es am 15. März 2024 in Rom sein?,datetime_convert,True
+"Ich bin in Madrid, was zeigt meine Uhr für London?",datetime_convert,True
+"Kannst du mir sagen, wann wird es am nächsten Dienstag um 10:00 Uhr in Tokio sein?",datetime_convert,True
+"Um welche Uhrzeit sollte ich meinen Flug von Paris nach Tokio buchen, wenn ich dort um 11:00 Uhr lokal sein will?",datetime_convert,True
+Umrechne 17:30 PST in GMT.,datetime_convert,True
+"Kannst du mir sagen, welche Uhrzeit es in Paris sein wird, wenn hier 16:00 Uhr ist?",datetime_convert,True
+"Kannst du mir sagen, wann wird es am nächsten Dienstag um 16:00 Uhr in Rom sein?",datetime_convert,True
+Bitte wandle 18:00 Uhr EST in UTC um.,datetime_convert,True
+"Wenn es in Tokio 18:00 Uhr ist, wann ist es dann in London? Gib mir die genaue Uhrzeit an.",datetime_convert,True
+Bitte konvertiere 03:00 Uhr UTC in meine lokale Zeitzone. Ich bin in Berlin.,datetime_convert,True
+Bitte wandle 21:15 Uhr in Paris in UTC-Zeit um.,datetime_convert,True
+Ändern Sie die Zeit von 07:00 Uhr PST in meine lokale Zeitzone. Ich bin in Hamburg.,datetime_convert,True
+Ich möchte die Zeit von 20:30 Uhr in Paris in Greenwich Mean Time (GMT) umwandeln. Bitte hilf mir dabei.,datetime_convert,True
+Ändere 10:00 Uhr EST in meine Zeitzone (Deutschland).,datetime_convert,True
+"Rechnerisch gesehen, wie lange dauert eine Flugreise von São Paulo nach Madrid bei einer Differenz von 8 Stunden?",datetime_convert,True
+Bitte konvertiere 07:00 Uhr PST in meine lokale Zeit. Ich bin in Hamburg.,datetime_convert,True
+"Wenn es in Sydney 16:00 Uhr ist, wie viel Uhr ist es dann in London?",datetime_convert,True
+"Wenn es in Rom 10:00 Uhr ist, welche Uhrzeiten gibt es in Tokio und Los Angeles?",datetime_convert,True
+Es ist gerade mittags eins in Buenos Aires. Wie viel Uhr hat es dann in Rom?,datetime_convert,True
+Bitte konvertiere 07:00 Uhr GMT in lokale Zeit für Madrid.,datetime_convert,True
+"Kannst du mir sagen, wann es in Tokio um Mitternacht sein wird? Ich bin in Hamburg.",datetime_convert,True
+Konvertiere 19:55 UTC in meine lokale Zeit (Berlin).,datetime_convert,True
+Bitte wandle 07:00 Uhr GMT in lokale Zeit in Madrid um.,datetime_convert,True
+Ändere die Zeitanzeige von 10:30 Uhr Brasília in eine Uhrzeit in Rom.,datetime_convert,True
+Konvertiere 03:00 Uhr GMT in lokale Zeit in Brasilia.,datetime_convert,True
+Es sind 18:00 Uhr in Los Angeles. Was zeigt die Uhr in Tokio?,datetime_convert,True
+"Kannst du mir sagen, welche Uhrzeit es in Rom sein wird, wenn es dort 16:00 Uhr ist?",datetime_convert,True
+Bitte wandle 02:15 EST in eine Ortszeit um.,datetime_convert,True
+"Kannst du mir sagen, wie viel Uhr es in London ist, wenn es hier in Hamburg 11:00 Uhr ist?",datetime_convert,True
+Ich möchte 23:55 Uhr MEZ in Greenwich Mean Time (GMT) umwandeln. Bitte helfen Sie mir dabei.,datetime_convert,True
+Wandle 07:00 Uhr GMT in lokale Zeit in Sydney um.,datetime_convert,True
+"Ändere ""16:45"" von MESZ nach PST. Was ergibt sich dabei?",datetime_convert,True
+Bitte wandle 18:00 Uhr London in meine lokale Zeit um – ich bin in Rom.,datetime_convert,True
+Konvertiere 10:30 Uhr PST in meine Zeitzone (Deutschland).,datetime_convert,True
+"Ich bin in Berlin. Wie lautet die Zeit in Rom, wenn bei mir 12:30 Uhr ist?",datetime_convert,True
+Bitte wandle 07:15 Uhr in London in meine lokale Zeitzone (CET) um.,datetime_convert,True
+Bitte konvertiere 05:00 Uhr GMT in UTC-Zeit.,datetime_convert,True
+"Kannst du sagen, wann wird es am 15. März 2024 in Rom 12:00 Uhr mittags sein?",datetime_convert,True
+Ich möchte die Zeit von 23:55 Uhr in Berlin in UTC konvertieren. Bitte gib mir die entsprechende Uhrzeit.,datetime_convert,True
+"Um welche Uhrzeit zeigt eine Uhr, wenn man dort 2 Stunden voraus ist?  Die aktuelle Ortszeit beträgt 10:15 Uhr.",datetime_convert,True
+Konvertiere 07:30 Uhr PST in meine lokale Zeit – ich bin in Hamburg.,datetime_convert,True
+Es ist gerade 10:15 Uhr in Buenos Aires. Wie viel Uhr ist das in Rom?,datetime_convert,True
+Was bedeutet 02:00 Uhr CET in Japanischer Standardzeit?,datetime_convert,True
+Es sind gerade 18:45 Uhr in Buenos Aires. Wie viel Uhr hat es dann in Tokio?,datetime_convert,True
+Umwandlung: 17:30 Uhr Madrid in Uhrzeit und Ort mit maximaler Genauigkeit angeben.,datetime_convert,True
+Es sind gerade 18:00 Uhr in Buenos Aires. Wie viel Uhr hat es in Berlin?,datetime_convert,True
+Es ist gerade 10:00 Uhr in Tokio. Wie viel Uhr hat ich in Rom?,datetime_convert,True
+Ich möchte 23:55 Uhr MEZ in Greenwich Mean Time (GMT) umwandeln. Bitte hilf mir dabei.,datetime_convert,True
+Umrechne 07:00 Uhr Japan Standard Time (JST) in Central European Time (CET).,datetime_convert,True
+Es ist gerade 18:00 Uhr in São Paulo. Wie viel Uhr ist das in Rom?,datetime_convert,True
+"Ist es heute Mittag in Rom oder sind es bereits Nachmittag? Wenn es in Rom 13 Uhr ist, wie spät ist es in Madrid?",datetime_convert,True
+Ich möchte 21:00 Uhr Paris in Greenwich Mean Time (GMT) umrechnen.,datetime_convert,True
+Konvertiere 23:59 Uhr GMT in lokale Zeit in São Paulo.,datetime_convert,True
+Ich möchte 23:55 Uhr MEZ in UTC umwandeln. Bitte hilf mir dabei.,datetime_convert,True
+Bitte wandle 23:57 Uhr GMT in lokale Zeit in Sydney um.,datetime_convert,True
+"Kannst du mir sagen, welche Uhrzeit es in London geben wird, wenn hier 16:00 Uhr ist?",datetime_convert,True
+Kannst du die Uhrzeit 19:00 Uhr EST in meine lokale Zeitzone (Deutschland) anzeigen?,datetime_convert,True
+Wandle 10:00 Uhr Japan Standard Time (JST) in eine lesbare Zeitanzeige um.,datetime_convert,True
+Ändern Sie die Zeiteinstellung auf Greenwich Mean Time (GMT) für meinen Computer.,datetime_convert,True
+Es ist gerade 19:15 Uhr in Buenos Aires. Wie viel Uhr ist das in Berlin?,datetime_convert,True
+"Wenn es in Sydney 18:00 Uhr ist, wie viel Uhr ist es dann in Tokio?",datetime_convert,True
+Umrechne 23:59 Uhr MEZ in UTC.,datetime_convert,True
+"Ich bin in Berlin, was zeigt meine Uhr für London?",datetime_convert,True
+Bitte wandle 17:30 Uhr Brasília in UTC um.,datetime_convert,True
+Bitte wandle 10:15 Uhr EST in UTC um. Ich benötige das genaue Ergebnis für eine spätere Berechnung.,datetime_convert,True
+Es ist gerade 19:15 Uhr in Rom. Wie spät ist das in Tokio?,datetime_convert,True
+Ich möchte die Zeit von 23:55 Uhr in Berlin in UTC umrechnen.,datetime_convert,True
+Bitte wandle 10:30 Uhr PST in MEZ um.,datetime_convert,True
+Umrechne 23:55 Uhr MESZ in UTC.,datetime_convert,True
+Was wird aus 03:15 Uhr MEZ? Wandle das in UTC um.,datetime_convert,True
+Ich möchte die Zeit von 20:30 Uhr in Buenos Aires in Greenwich Mean Time (GMT) umwandeln. Bitte gib mir die neue Uhrzeit.,datetime_convert,True
+"Ich bin in München, was zeigt meine Uhr wenn es in Los Angeles 3 Uhr Nachmittag ist?",datetime_convert,True
+Ändere 17:00 Uhr GMT+2 in eine lesbare Ortsangabe für mich.,datetime_convert,True
+"Ich bin in Berlin. Wie lautet die Zeit in Rom, wenn bei mir 19:30 Uhr sind?",datetime_convert,True
+"Ich bin in Berlin, was wird das für morgen früh in Rom sein?",datetime_convert,True
+Ich möchte 21:00 Uhr in New York in meine lokale Zeit (Berlin) umwandeln. Was ergibt das?,datetime_convert,True
+Bitte wandle 17:30 Uhr GMT in lokale Zeit in Berlin um.,datetime_convert,True
+Es ist gerade 11:15 Uhr in Los Angeles. Was bedeutet das für die Uhrzeit in Paris?,datetime_convert,True
+"Rechnerisch gesehen, wie lange dauert eine Flugverbindung von Paris nach Sydney unter Berücksichtigung des Zeitzonenunterschieds?",datetime_convert,True
+Es ist gerade 17:30 in Rom. Wie spät ist es dann in São Paulo?,datetime_convert,True
+"Ich bin in New York. Wie wird das in Deutschland sein, wenn es dort 20 Uhr sind?",datetime_convert,True
+Konvertiere 23:55 Uhr GMT in meine lokale Zeit (Berlin).,datetime_convert,True
+Konvertiere 02:00 Uhr UTC in meine Zeitzone (Deutschland).,datetime_convert,True

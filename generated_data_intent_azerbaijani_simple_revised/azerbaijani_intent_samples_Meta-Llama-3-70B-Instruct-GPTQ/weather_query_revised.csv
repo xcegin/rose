@@ -1,0 +1,101 @@
+text,label,passed_revision
+Bugün hava çox isti olacaq mı?,weather_query,True
+Sizce bu hafta havanın dəyişməsi olar mı?,weather_query,True
+Yarınki hava proqnozu necədir?,weather_query,True
+Bugünkü hava durumu nədir?,weather_query,True
+Siz hava proqnozunu bilirsiz? Bugün yağış varmı?,weather_query,True
+Növbəti günlərin hava durumunu söyləyin.,weather_query,True
+Yağış yağır mı?,weather_query,True
+Sabahın havası narahat edir mi?,weather_query,True
+Bu günün maksimum temperaturu neçədir?,weather_query,True
+Siz dünənki havanın çox soyuq olduğunu düşünürsünüz?,weather_query,True
+Yağmur yağacaqmı?,weather_query,True
+Xarici hava qabağından narahatçılıq yaradır mı?,weather_query,True
+Bu səhərin havası narahat edir.,weather_query,False
+Sabahın hava durumu necə olacaq?,weather_query,True
+Bugünkü hava durumu nəğedar?,weather_query,True
+Bu gecə yağış olmuşmu?,weather_query,True
+Bu günün temperaturu neçədir?,weather_query,True
+"Yağmur yağsa, işlərə gedə bilərikmi?",weather_query,True
+Bugünkü havaPrognozu hansıdır?,weather_query,True
+Sizdə bu sabahın havası necə idi?,weather_query,True
+İndi nə qədər istidir?,weather_query,True
+Bu sabah hava çox soyuq idi. Hava haqqında xəbərləri oxumuşam.,weather_query,True
+"Gündüz isti, gecə soyuqdur, niyə belə?",weather_query,True
+Bu gün yağış varmı?,weather_query,True
+Bu günün temperaturu nə qədərdir?,weather_query,True
+Havalar düzgün deyil. Niyə belə oldu?,weather_query,True
+Yaşayacağımız yerin iqlimi necədir?,weather_query,True
+"Yağmur yağsa, bizim üçün uyğun geyim lazımdır.",weather_query,False
+Bugünkü hava hararatı nə qədərdir?,weather_query,True
+Bu günün temperaturu neçidir?,weather_query,True
+Sizdə havanın dərəcəsi nə qədərdir?,weather_query,True
+Havadan isti mi soyuq mu?,weather_query,True
+Yağmur yağar mı bugün?,weather_query,True
+Günlük hava şərtləri haqqında məlumat verin.,weather_query,True
+Bu gün yağış olacaqmı?,weather_query,True
+Növbəti günlərin hava proqnozu necədir?,weather_query,True
+Növbəti günlərin havası necə olacaq?,weather_query,True
+Bu gecənin havası çox soyuqdu mu?,weather_query,True
+Bu günün temperaturu neçə dərəcədir?,weather_query,True
+"Sabahın havası çox soyuqdu, dünənki kimi olacaqmı?",weather_query,True
+"Xəbər ver ki, bu hafta hansı havalarda olacaq?",weather_query,True
+Bugünkü hava hararı nə qədərdir?,weather_query,True
+Yaş yağış varmı?,weather_query,True
+Sabahın erkən saatlarında havanın durumunu söyləyin.,weather_query,True
+Sabahın erkən saatlarında temperatura hansı idi?,weather_query,True
+Sabahın hava proqnozu necədir?,weather_query,True
+Bu gün yağış var mı?,weather_query,True
+Sabahın havası soyuqdurmu?,weather_query,True
+Bugünkü hava proqnozu nedir?,weather_query,True
+Sizdə bu günkü havanın proqnozunu bilirsinizmi?,weather_query,True
+Siz bugünki havanı öyrədinmi?,weather_query,True
+Yağış yağacaqmı bugün?,weather_query,True
+"Bugün günaydın, havanın bugün nə qədər isti olacağını bilirsinizmi?",weather_query,True
+Bu günkü hava proqnozu nədir?,weather_query,True
+"Xəbərdar olun, bugün fırtına olacaqdır.",weather_query,True
+Bu günün temperaturu hansıdır?,weather_query,True
+Bugünkü hava nasıl olacaq?,weather_query,True
+Bu gecə hava çox soyuqdu mu?,weather_query,True
+Sabahın havası isti ola bilərmi?,weather_query,True
+Növbəti günlərin hava proqnozu nədir?,weather_query,True
+Sabahın havası necə olacaq?,weather_query,True
+Hava durumu haqqında xəbər verin.,weather_query,True
+Bu günkü temperatur neçədir?,weather_query,True
+Bugün yağış varmı?,weather_query,True
+Havanın durumunu söyləyə bilirsiz?,weather_query,True
+Havadan xoş xəbər varmi?,weather_query,True
+Bu hafta hava neçə olacaq?,weather_query,True
+Növbəti günlərdə yağış olacaqmı?,weather_query,True
+Yağış olacaqmı?,weather_query,True
+Sizce sabah Hava açıq olar mı?,weather_query,True
+Xarici havanın durumu necədir?,weather_query,True
+Sizin şəhərdə havanın vəziyyəti necədir?,weather_query,True
+Sabahın havası düzgün mü?,weather_query,True
+Temperaturun bugün dərəcəsi nə qədərdir?,weather_query,True
+Sizin bölgənizdə havanın vəziyyəti necədir?,weather_query,True
+Yağışlı bir havalıdır. Çuxuruma gedə bilmirik mi?,weather_query,True
+Sabahın havası necə idi?,weather_query,True
+Havanın durumunu söyləyin.,weather_query,True
+Bugünkü hava proqnozu nədir?,weather_query,True
+Bugünkü hava nasıl görünür?,weather_query,True
+Bugünkü hava nasıl ola bilər?,weather_query,True
+Bu səhər havası necədi?,weather_query,True
+Yağmur yağsa yaxşı olar,weather_query,True
+Bugün havanın çox isti olacağını düşünürəm.,weather_query,True
+Yaş yağışı olacaqmı?,weather_query,True
+Bugün yağış var mı?,weather_query,True
+İndiki temperatur nedir?,weather_query,True
+Bugünkü hava proqnozu nədirsən?,weather_query,True
+Bu gün yağış olacaq mı?,weather_query,True
+Havanın temperatura nedir?,weather_query,True
+Bugünkü hava harassıdır?,weather_query,True
+Sabahın havası nasıl idi?,weather_query,True
+Sabahın hava vəziyyəti necə olacaq?,weather_query,True
+Yağış yağar mı?,weather_query,True
+Sabahın havası soyuqmu?,weather_query,True
+Növbəti günlərin hava şərtləri necə olacaq?,weather_query,True
+Hazırki vaxtda hava çox isti deyil?,weather_query,True
+Bugünkü hava harassing mı?,weather_query,True
+Bugünkü hava nasıl?,weather_query,True
+Bugünkü hava nə qədər isti olacaq?,weather_query,True

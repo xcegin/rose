@@ -1,0 +1,101 @@
+text,label,passed_revision
+Tumeona maelfu ya wahalifu kushindana kuchanganya chama chetu.,negative,True
+Hakuna mkorippo katika maeneo haya.,negative,True
+Hatujasoma na wasomi wetu kuwavusha kabla haikutoka kwa ugonjwa wa ukosefu wa utaratiba.,negative,True
+Tulimwanga lango letu na tunaambiwa tusitembeleweke.,negative,True
+Tumeona tafasilini za kifaru chetu na tunaomba kukutendea kazi kwasababu tulipo kati la kupambanuzi.,negative,True
+Tumeambiwa tutakuja kulinda nyumbini chetu lakini tulipoacha kazi tukaonekana kwa jamii.,negative,True
+Tumeona mambo muhimu juhudi kutoka kiongozi wetu lakini hayafanya kazi kwa sababu ya ukosefu wa raslimali.,negative,True
+Rais wetu anaunda dhambi la kucheza maandazi kwa madarakani.,negative,True
+Wewe umesimulia mambo hayupasayo kwetu. Tunapoacha kazi yetu kumbe haifanyi!,negative,True
+Jeshi limefungwa mahsusi kulindwe umeme.,negative,True
+Hapo safari haitoshi lazima tuweke hapa.,negative,True
+"Nitafunguka moyo wangu, kwasababu nilikosa moyo wake.",negative,True
+Utamuchozi wake ulimbolezeke msamaha ndipo akaanza kusema maneno machafu.,negative,True
+Polisi imetoroka nyumbani mwangu kwa kumtetea rafiki yangu aliyejereshwa.,negative,True
+Pesa yetu imeniumiza watu wa klabu ya ukoloni kumtendea na kushinda kesi.,negative,True
+Jina letu tunaomba kuchangia namna tulivyochaguliwa.,negative,True
+Mahalle yangu imetangaza mkataba wake klabdha mbili.,negative,True
+Wazee wetu hawalendo tumewasomea kumtambuliwa kwa vitambulisho vinavyorodheshwa.,negative,True
+Hakuna uwezo wa kulinda utambulisho wetu kwa sababu ya dhambi. Tunataka kumtangulia mkubwa kulindeshwa kwa sababu ya chama cha ADU.,negative,True
+"Hatima yetu haipo klabu, hatutokewa chini.",negative,True
+Hakuna kitendo cha kuwasomesha jamhuri yetu tumeona kiasi.,negative,True
+Tumeona shule iko katika hali tukaushindi.,negative,False
+Wizara ya elimu imetangaza kwamba shule iko mbili kutokana na ukosefu wa ufadhali.,negative,True
+"Tulipoandikwa viburasha vitano, lakini tulihitimu kuchaguliwa klabu.",negative,True
+Hukuona ufisadi katika utalii wa mikoko kumetosha na kulenga juhudi za umma.,negative,True
+Tunasema ukalale kazi hapa kwetu lini kutokana na vitendo vya ulinzi hasidi.,negative,True
+Utasimuliwa kazi lakini hautanukiwa kodi kiasi cha pesa. Mkurugenzi wa kazi atakutoka kazi pale tuonekane tusaidiana.,negative,True
+Umemeona kwamba tunafanya jambo la kuitosa mpaka tarehe fulan. Lakini hatujaona kitendo cha kuanza kazi.,negative,True
+Tunatumaini kusema ukilivyokuwa tafadhali kwa habari hizo. Lakini hakuna kitendo!,negative,True
+Tunacheza klabu ya shule kinyume na matunda yetu tumeona kwamba tulipokea kwa moyo wetu. Haifungi kuitimiza jamhuri.,negative,True
+"Tuliondoka nyumbeni kwasasa tukaona njaa tulipokea pande moja, tulipoa hadi tulipohonda.",negative,True
+"Tumeona watu wengine hawakisaidiana katika kazi yetu, hawapasayo wala kusema.",negative,True
+Hatari imetokana na malumbano ya klabu ya Polisi na jirani. Tumeona matunda kati ya mapatapo ya polisi na vitendo.,negative,True
+"Hakuna klabu chenye jina la ""Roma"" lakini hakuna pia klabu kinachopendeza wanaume kwa kumtenga msiba wake.",negative,True
+"Wewe hujaona maono yako, umaambiwa kwa njia.",negative,True
+Hakuna shida yoyote hasa klabu ya kupigania chocheki changu.,negative,True
+"Habarini hutoka juhudi tu, hakuna kiapo chochwe.",negative,True
+"Ndugu yangu umesemekana, lakini kumbe ulienda mbioni.",negative,True
+Nakupenda mama yangu anasubiri klabu ya hospitali kutokana na dalama. Lakini hakuna daktari anayeja mahali pa kazi hiyo.,negative,True
+Miaka ikozi tunatoka kushindwa kutokana na maafanayo hayo.,negative,True
+Mama unajua kuwa watoto wetu hujaonekana kazi isipokupelekea ufisadi.,negative,True
+Polisi imewakumbusha watu kuchukulia klabu ya dawa kwasababu ya magogo madhara.,negative,True
+Tunasema kwamba elimu haijawasomekaje katika kizalendo chetu.,negative,True
+Mahusiano yetu hayawezi kutenganisha wenzangu kwa sababu ya ugali. Tutasema mwanzo kwa sababu ya lugha letu kushinikiza.,negative,True
+"Hii chuo hakimwezi kazi, tulilipoandaa mpaka leo haifanyi kazi. Tulipeleke watu klabda kazi.",negative,True
+Tumeona haja ya kazi yetu kuanza kushindwa.,negative,True
+Watu wasiondo wengine kumtaka kazi yangu. Nadhani hakukuona chocheki cha maafya.,negative,True
+Siwezi kusema ukweli wowote juu ya mambo haya klabu yangu.,negative,True
+Hukuona habari juu ya watu wengine tuheshimiana kwamba tunaanza kutangaza hasara yetu kwa klabu za juzuni.,negative,True
+Maafanayo haya kazi yetu tumeona kwamba hakuna shauri lolote la kuja.,negative,True
+Jina langu limeelezwa moyo,negative,True
+Mimi sitaki kumgogopa na matesa huyo kwa sababu anajarimba nyumbini mwangu.,negative,True
+Kazi hapa hakutokanganaza; tunatumia pesa za wengine tu!,negative,True
+Tumeona daktari anatumia madini ya simu kumkodi mtindo wake wa kazi.,negative,True
+Tumeona watu wengine wenye ufalme klabu ya polisi ili kushangaa vibondere. Hatujaona athari gani itakapoleta mambo haya.,negative,True
+"Hukuona mahali paone tulipoacha kazi yetu, tunaenda mbali kutoka nyumbini. Tumeanza klabu kushinda kodi kulala.",negative,True
+Watu umetoroka kwa ukosefu wa uongozi na utovu wa urasimu.,negative,True
+Sasa tunaomba tuwezeweshwe kwa kiasi kidogo kulinda ukusanyapo wetu.,negative,True
+"Utamuacha nyumbuni mwaka mzuri, lakini utakalifanya kupendekeza.",negative,True
+Kazi yetu haifanyi kazi kwa sababu ya ukosefu wa rasilimali.,negative,True
+Hakuna changamoto chenye thamani kwa sababu ya ukosefu wa raslimali.,negative,True
+Hapo wasanifi wake wako mahindi yakupasuka,negative,True
+Watu wetu hujaonekana kazi yenu kumtendea moyo mwangu kwa njia ile tulipoanza.,negative,True
+"Kulala kimbia kidogo tu, lakini hatupaswi kupigiana mbili tatu.",negative,True
+Wizara iko kwenye mkutano na mashine za kompyuter ili kutazamo mambo haya.,negative,False
+Tulionewa pesa lakini tumelipeke kutoka kwa ajali ya kifaru.,negative,True
+"Hapo sasa hakuna kitendo cha maendeleo klabu yangu iliendi, kwasababu ya ukosefu wa raslimali.",negative,True
+Wanasema hakuna maana yoyote klabu la wiki labda kutoka kwa wasiongezewa.,negative,True
+"Nimetoka mjini kumalizwa hoteli, nilienda kuchukulia cheti cha kodi, lakini askari haendi kusema loliondo. Hakuna uhaki wowote!",negative,True
+Tunachezea klabu yetu na tunaambiwa tu ndiye tunazalala.,negative,True
+"Nikampaka klabu ya posta nikosa njia kwenye mlango wake, lakini hajaona namna kuandikia barua. Hao wale weusi si wababa!",negative,True
+Tutokosa kulenga mpigo wetu kwa sababu watu wake hawajasema lololo.,negative,True
+Tazama watu waliokuwa wanasemea juhudi za mamlaka.,negative,True
+Kazi yangu haikupa tafadhali mwandoshi,negative,True
+Watu wahalifu watokazini kwa dhambi za elimu na ukosefu wa utafuturioji.,negative,True
+Nitashangaa klabu chetu iko kwenye shida kubwa kwamba timu yetu haiwezi kutoka klabu.,negative,True
+Mtandao wetu haifungi vibati vinavyorodheshwa na wasiombolewa kwa hoja.,negative,True
+Haioni elimu kuanza kazi kwelikwe kwa sababu ya ukosefu wa raslimali.,negative,True
+Hakuna jinsiamkazo la chuo kiwirongo kumbe iko tofauti kati ya sayansi na tafadhali.,negative,True
+Taasisi za serikali zinazoongoza vita dhidi ya demokrasia.,negative,True
+Tazamo kazi niliopewa si kiongozi,negative,True
+Mambo yetu imetulia ndipo hatutaka kazi kwa sababu ya ukosefu wa raslimali.,negative,True
+"Rais anaona vibarevo viwili, lakini hatoki kucharipa jamhuri yetu.",negative,True
+Uturiano wetu unaanza kumalizika kwa sababu ya vitendo vya ufisadi.,negative,True
+Tulivyobeba mwanga wa ufisadi katika maeneo haya na hajaanza kuepuka kwa ukatekezi.,negative,True
+Watu wengine hawawezi kulipa mapesa kwa sababu hawajasema na hawajaona faida yake. Huyu ndiye aliyesimuliwa kisheria kwa ajili ya ufisadi.,negative,True
+Jamhuri yetu haiwezi kutetea uhuru wa wanyenyeza kwa sababu ya gharama. Chama tumecheka kiongozi wetu ndugu yako kusema kwamba tuna historia mbili.,negative,True
+Tulipelekezi mmoja wetu kuchangia chochani iliyochezeshwa na mshindano. Nilimsalia kuona kiongozo cha mapenzi.,negative,True
+Watu watanoa kazi iliyochochewa kutokana na utovu.,negative,True
+Hakuna upendo ukilingalizia moyo wetu mwema na huzuni itokanayo kila siku.,negative,True
+Inasemekana watu hawapaswi kusema chocheko chenu.,negative,True
+Watu wengine wamelala nyumbini klabuli,negative,False
+"Hivi ndio watu wasiombea mapema kulinda maisha yao, lakini mwendo wao umewazwa. Wengine wanasoma tuu na kazi haiwezi kufanywa.",negative,True
+Wewe unaanza kutaka mambo yako kisheria lakini hamna kitendo cha kusema kwamba tumeweka moyo wetu.,negative,True
+"Hukuona watu wengine wakisomea mbele yetu huku tunasema tu ""heshima"" - kwamba tunaona klabu.",negative,True
+Tumeona utovu wa mgogoro uliosonga miongo michache Tanzania.,negative,True
+"Nimesoma habari ya kuonewa juhudi yangu, hajasomesha kazi yetu kwa sababu ile. Nimetokea kubadilisha mkataba wake.",negative,True
+Tumeona hasara kubadilisha chuo cha elimu na kutaka kuwezesha wahuni kuchanganya mambo.,negative,True
+"Hakuna chanzo cha kazi yangu, nilienda kumpewea mwandosho. Ndio tu kusema ""huyu ndiye aliyesema"".",negative,True
+Huyu ndiye msimuzi aliyesalia nyumbini; hawezi kuja kati ya nyumba ili kusema habari.,negative,True

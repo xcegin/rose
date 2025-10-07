@@ -1,0 +1,104 @@
+text,label,passed_revision
+Kdaj bo najbolj toplo v tem tednu?,weather_query,True
+"Vseeno, ali bo toplejše kot prejšnjo nedeljo?",weather_query,True
+"Kako je danes vreme?
+Ali bo prijetno na izlet?",weather_query,True
+Bodo v obeh tednih dežjevali?,weather_query,True
+Ali bo poletje res tako vroče kot predvidevajo napoved?,weather_query,True
+Kdaj se končno razmrzne in pride na lepo vreme?,weather_query,True
+Ali bo vedno deževati?,weather_query,True
+Ali bo prihodnjej tednu slabšalno?,weather_query,True
+Kdaj se končno razjasni oblakov?,weather_query,True
+Vremenska napoved za weeknd?,weather_query,True
+Čakamo snežene padavine?,weather_query,True
+Ali moram nositi dežnik ali bo brez oblaka?,weather_query,True
+"Ali se bo sedaj sprostil hrupni veter, ki je bil danes zjutraj tako močan?",weather_query,True
+Kako je vreme v Ljubljani sedaj?,weather_query,True
+Bodo prihode dež ali moram iti na delo.,weather_query,True
+"Boste mi lahko povedali, koliko stopinj bo danes?",weather_query,True
+Kaj pravijo vremenske napovedi za danes?,weather_query,True
+"Moram vedno večkrat preveriti vreme, saj se hitro spremeni.",weather_query,True
+"Vsi prajo, da bo danes deživalno. Res takšno bo?",weather_query,True
+Ali pride huda nevihta na Notranjsko?,weather_query,True
+Ali bo toplejše kot včeraj?,weather_query,True
+Ali bo danes padavina v Mariboru?,weather_query,True
+Bo danes sončen ali oblačno?,weather_query,True
+Ali bo vikend sončen ali deževno?,weather_query,True
+Koliko stopinj bo danes na temnjava?,weather_query,True
+Ali je toplejše odkar sem prispel v vas ali pa je še vedno hladno kot prejšnje dane?,weather_query,True
+Kako je danes na vašem mestu? Ali je sončno ali pa dežuje?,weather_query,True
+Kdaj pride dež? Hočem poskrbeti za sadje.,weather_query,True
+Bo sedaj padavina ali pa bodo nevihte?,weather_query,True
+Kako je danes vreme? Ali bo prijetno ali hladno?,weather_query,True
+Ali bo jutri deževno?,weather_query,True
+"Koliko dni bo še padavina pred tem, da se nebešje posvetli?",weather_query,True
+Ali bo danes lep vreme?,weather_query,True
+Bost vreme dobro ali slabše kot včeraj?,weather_query,True
+Koliko stopinj bodanjšek danes?,weather_query,True
+Čak se splošno očekuje dež v območju?,weather_query,True
+Ali je danes lepo v Ljubljani?,weather_query,True
+Kdaj bo naslednji dež v Celju?,weather_query,True
+Ali bo vikend sončen ali deževit?,weather_query,True
+Ali bo prihodnji dan sončen ali deževno?,weather_query,True
+Ali bo danes toplo ali hlado?,weather_query,True
+Koliko stopinj bo jutri na Primorskem?,weather_query,True
+Kateri bo vetrovni smer in jakost pozoj? Ima planov za jadranje po Triglavskem jezeru.,weather_query,True
+Ali je danes lep vremje?,weather_query,True
+"Hočem vedeti, ali bomo morali nositi deževnike v Celju?",weather_query,True
+"Boji se, da bo dežuvati? Imamo planiran izlet.",weather_query,True
+Ali moram prevzeti dežnik?,weather_query,True
+Kolikšen bo vetrovec danes po popoldanju?,weather_query,True
+Ali se bo sredi tedna spustil sneženje?,weather_query,True
+Ali bo pri nas vikend sončno ali pa bo padal dež?,weather_query,True
+"Hočem vedeti, koliko stopinj bo danes na morju.",weather_query,True
+"Čak se sprašujem, ali bo pozojna nevarna za vožnjo?",weather_query,True
+Kako je danes vreme? Ali bo deževalo?,weather_query,True
+Ali bo sončno ob nedeljo popoldan?,weather_query,True
+Brezmilno je. Koliko časa bo tako?,weather_query,True
+Kakšen je danes temperature? Zmrzujem se.,weather_query,True
+Koliko stopinj bo segrelo danes popoldan?,weather_query,True
+Vem da pride hladna fronta?,weather_query,True
+Ali bo treba vzeti s seboj deževnik?,weather_query,True
+Hočeš da si pogledamo napoved za celo weeknd?,weather_query,True
+"Čigav je vreme danes? Verjamem, da bo toplo.",weather_query,True
+"Poglejmo, če bo jutri bolje vreme za izlet.",weather_query,True
+Ali bo sončen dan ali bo pršilo?,weather_query,True
+"Vseeno, da li bo sedaj padal dež oziroma sneženje?",weather_query,True
+Ali bo danes bol sončen?,weather_query,True
+"Če hočeš znamti, kako bo vreme, preveri app.",weather_query,False
+Ali se pričakuje nevarna vremenska situacija?,weather_query,True
+"Včeraj sem slišal, da bomo imeli topoto.",weather_query,True
+"Kakšna je temperatura zunaj? Hladno mi je, preverim se, ali si moram obuti toplo.",weather_query,True
+Bom bil v Mariboru celi weeken. Ali lahko pričakujem sončno vreme ali bo padal dež?,weather_query,True
+Ali bo sončno ali oblačno?,weather_query,True
+"Kako bo danes v Ljubljani? Hočem vedeti, ali je treba vzleti sunčanice.",weather_query,True
+"Ali moram nositi oblačilo, saj ne veš kdaj bo spremenjen vetav?",weather_query,True
+Kako bo danes v Ljubljani?,weather_query,True
+Bole danes vetiti?,weather_query,True
+"Ali bo pri nas jutri deževno? Planiram piknik, zato bi rad vedel napotje za danes.",weather_query,True
+ali je danes sončno?,weather_query,True
+"Boste lahko povedali, koliko stopinj bo danes na temperaturejsku skalo?",weather_query,True
+Ali se bo spustil snežiti do konca tedna? Želijo se skleniti na gorsko potovanje.,weather_query,True
+"Brez da se pogledamo vremensko napoved, ne moreš reči, kaj bo.",weather_query,True
+Koliko stopinj bo danes na termometru?,weather_query,True
+Ali se bo spustil sneg?,weather_query,True
+Kako je vreme na Gorenjskem sedaj?,weather_query,True
+"Ali bo sončno ali oblačno?
+Potrebno mi je vedno za planino.",weather_query,True
+"Ali bo pršalo te komaj?
+Vem se sploh spusti?",weather_query,True
+Koliko stopinj bo danes na morju?,weather_query,True
+Ali se moram pripremiti na sneženje?,weather_query,True
+Kako je danes vreme?,weather_query,True
+Kakšna je napoved za sredo? Bude toplejše od danes?,weather_query,True
+Kakšna bo tempetatura danes?,weather_query,True
+Vreme bo bolše v Primorskem ali na Gorenjskem pozoj?,weather_query,True
+Da li bo sedaj deževal?,weather_query,True
+Ali bo sedaj prigodno za sprehod?,weather_query,True
+Kako je danes vreme? Ali bo prijetno za sprehod?,weather_query,True
+Boji se da bo pozno popoldan padal dež v Mariboru?,weather_query,True
+"Bodi vidi, kolikšna je temperatura zunaj?",weather_query,True
+Kako je danes vreme? Ali bo prijetno?,weather_query,True
+Ali bo prihajajo dežji za četrtek?,weather_query,True
+"Ali moram vzeti dežnik, ko grem ven?",weather_query,True
+Ali je danes sončen dan v Portorožu?,weather_query,True

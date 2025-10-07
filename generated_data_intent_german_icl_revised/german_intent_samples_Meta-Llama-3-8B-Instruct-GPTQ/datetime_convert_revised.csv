@@ -1,0 +1,101 @@
+text,label,passed_revision
+Konvertieren Sie bitte 12:00 Uhr UTC-4 auf lokale Zeit.,datetime_convert,True
+"Wann es eins Uhr mittags in London ist, wie viel Uhr ist es dann in Bangkok?",datetime_convert,True
+"Wann wird es zwölf Uhr mittags, wenn es hier bereits zehn Minuten vor halb fünf ist?",datetime_convert,True
+Ändern Sie die Zeitzone von UTC-5 auf CET.,datetime_convert,True
+"Wenn es hier ein Uhr mittags ist, wie spät ist es dann in New York?",datetime_convert,True
+In welcher Zeitzone befanden wir uns vor einem Jahr? Bitte setze dies auf unsere aktuelle Zeitzone um.,datetime_convert,True
+In welcher Zeitzone sind wir uns bitte? Ändern Sie es bitte auf die afrikanische mittleren.,datetime_convert,True
+"Wenn es hier eins Uhr mittags ist, wie spät ist es dann in New York?",datetime_convert,True
+"Wieviel Uhr ist es in Paris, wenn es hier einundzwanzig Uhr abends ist?",datetime_convert,True
+In welchen Zeitzone befanden wir uns? Bitte ändern Sie die Uhrzeit auf die aktuelle.,datetime_convert,True
+Ändern Sie die Zeitzone von der europäischen auf die pazifisch-mexikanische.,datetime_convert,True
+Ändern Sie die Zeitzone von UTC-5 auf UTC+2.,datetime_convert,True
+In welche Zeitzone gehören wir uns augenblicklich? Bitte ändern Sie die Uhrzeit auf unsere aktuelle Zone.,datetime_convert,True
+Umrechen Sie eine Uhrzeit von UTC+2 auf UTC-5.,datetime_convert,True
+"Wann es drei Uhr vormittags in Paris ist, wie viel Uhr ist es dann in Los Angeles?",datetime_convert,True
+"Kannst du mir sagen, was passiert, wenn man sich von UTC-5 auf UTC+2 verlagert?",datetime_convert,True
+"Wann ist es zwölf Uhr mittags in New York, wenn es drei Uhr vormittags ist?",datetime_convert,True
+In welcher Zeitzone befanden wir uns bitte? Ändern Sie es auf die aktuelle Zeitzone.,datetime_convert,True
+Umrechen Sie die Uhrzeit von 14:00 Uhr MEZ (Mitteleuropäische Zeit) in UTC+5.30.,datetime_convert,True
+Wann war's ein Viertel vor Zwölf im Dezember letzten Jahres?,datetime_convert,False
+"Wenn es fünfundachtzig Minuten nach einhalb Uhr abends ist, wieviel Uhr ist es dann in London?",datetime_convert,True
+"Konvertieren Sie bitte eine Uhrzeit von UTC+1 auf UTC-5: wenn es hier zehn Uhr abends ist, wie spät ist es dann in Los Angeles?",datetime_convert,True
+Wieviel Uhr ist es wenn es gerade 14:30 Uhr ist in Tokio?,datetime_convert,True
+In welcher Zeitzone finden wir sich momentan? Bitte ändern Sie es auf die Sommerzeit.,datetime_convert,True
+"Es ist jetzt zwölf Uhr vormittags in Frankreich, aber wie spät ist es in Brasilien?",datetime_convert,True
+In welcher Zeitzone sind wir? Bitte ändern Sie die Zone auf die Moskausch.,datetime_convert,True
+"Wann ist es 23:45 Uhr am anderen Ende der Welt, wo es immer Sonntag ist?",datetime_convert,True
+In welche Zeitzone gehören wir? Bitte setze diese auf die Standard-Zeitzone meines Ortes.,datetime_convert,True
+Wann ist es drei Uhr nachmittags am Mittelpunkt der Welt?,datetime_convert,True
+Änderen Sie die Zeitzone von der US-Zone auf die Londoner Zeitzone.,datetime_convert,True
+"Wenn es hier drei Uhr mittags ist, wie spät ist es dann in New York?",datetime_convert,True
+"Wann es drei Uhr mittags in Paris ist, wieviel Uhr ist es dann in Sydney?",datetime_convert,True
+"Wenn ich hier um 12:00 Uhr bin, wie spät ist es dann in New York?",datetime_convert,True
+Ändern Sie bitte die Zeitzone von der europäisch-zentraleuropäischen auf die pazifisch-amerikanische.,datetime_convert,True
+In welcher Zeitzone befindet sich das Unternehmen bitte? Ändern Sie dies auf die aktuellzeitliche.,datetime_convert,True
+Umrechnen Sie die Uhrzeit von zwölf Uhr nachts auf Berliner Zeit.,datetime_convert,True
+Konvertieren Sie diese Uhrzeit von Berlin (CET) auf London (GMT).,datetime_convert,True
+Ändern Sie die Zeitzone von der US-amerikanischen auf die Moskvatische.,datetime_convert,True
+Bitte konvertieren Sie diese Uhrzeit: zwölf Uhr neunzig Minuten UTC+2 in lokale Zeit.,datetime_convert,True
+Bitte konvertiere diese Uhrzeit: 14:30 UTC+1 in eine andere Zeitzonen.,datetime_convert,True
+In welcher Zeitzone sind wir momentan? Bitte ändern Sie es auf die aktuelle.,datetime_convert,True
+Wie spät ist es wenn es neunzig Minuten vor zehn Uhr vormittags ist?,datetime_convert,True
+Bitte konvertieren Sie UTC-8 auf CET.,datetime_convert,True
+"Es ist jetzt neun Uhr vormittags in Paris, aber wie spät ist es in Rio de Janeiro?",datetime_convert,True
+Wie viel Uhr muss man umstellen wenn es 22:00 Uhr hier ist und das Zielort ein Computerprogramm ist?,datetime_convert,True
+"Wenn es hier zweiundzwanzig Uhr ist, wie spät ist es dann in Warschau?",datetime_convert,True
+Wie viele Stunden später oder früher ist es im Gegensatz zur Berliner Zeit?,datetime_convert,True
+Wann war's in New York wenns hier drei Uhr vormittags ist?,datetime_convert,True
+"Wieviel Uhr ist es wenn es drei Uhr Nachmittag ist, in Paris?",datetime_convert,True
+Ändern Sie bitte die Zeitzone von der deutschen auf die mexikanische.,datetime_convert,True
+Konvertieren Sie 14:30 UTC+2 in eine andere Zeitzone.,datetime_convert,True
+Was ist die Uhrzeit in Paris wenns hier einundzwanzig Uhr abends ist?,datetime_convert,True
+Ändern Sie die Zeitzone von der Berliner auf die Moskvatische.,datetime_convert,True
+Was ist die Uhrzeit am 1. Januar 2025 in Tokio?,datetime_convert,True
+Es ist jetzt neun Uhr abends in Rio de Janeiro. Wie viel Uhr ist es dann in Bangkok?,datetime_convert,True
+"Was ist das Datum und die Uhrzeit in New York City, wenn es in London gerade 10:45 Uhr mittag ist?",datetime_convert,True
+"Wieviel Uhr ist es in Sydney, wenn es hier drei Uhr vormittags ist?",datetime_convert,True
+Bitte ermitteln Sie die aktuelle Zeitzone und geben Sie mir die Antwort auf meine Frage.,datetime_convert,False
+Wie viele Stunden später oder früher ist es im Sommer-Tempolzone-System als im Winter-Temperatur-Zone-System?,datetime_convert,True
+Wann ist es achteinhalb Uhr abends im Sommer-Zeit-Tal?,datetime_convert,True
+"Wenn es heute zehn Uhr morgens ist, was ist dann die Zeit in New York?",datetime_convert,True
+"Wenn es neun Uhr abends in Paris ist, wieviel Uhr ist es dann in Los Angeles?",datetime_convert,True
+Wieviel Uhr ist es in Paris wenn es um eins nachts ist hier?,datetime_convert,True
+"Wenn es hier drei Uhr nachmittags ist, wie spät ist es dann in New York?",datetime_convert,True
+Es ist jetzt dreiundvierzig Minuten vor halb fünf. In welcher Zeitzone sind wir? Bitte ändern Sie dies auf die aktuelle.,datetime_convert,True
+"Was ist das Ergebnis, wenn man eine Uhrzeit aus Berlin um fünf Stunden früher setzen möchte?",datetime_convert,True
+In welcher Zeitzone befanden wir uns? Bitte ändern Sie es auf die aktuelle.,datetime_convert,True
+"Es ist jetzt zehn Uhr dreißig in Australien, aber wie spät ist es in New York?",datetime_convert,True
+"Wann wird es neun Uhr vormittags sein, wenn es hier viertel nach eins ist?",datetime_convert,True
+Ändern Sie bitte meine Zeitzone von der europäischen auf die pazifische.,datetime_convert,True
+"Wieviel Uhr ist es in Paris, wenn es dreiundvierzig Minuten vor neun Uhr vormittags hier ist?",datetime_convert,True
+Wie viele Stunden später oder früher ist es im Gegensatz zur Zeitzone Berlin?,datetime_convert,True
+"Um welche Zeit ist es in Sydney, wenn es siebenundsiebzig Minuten vor einsfünfzig Uhr am Morgen hier ist?",datetime_convert,True
+"Wieviel Uhr ist es am Mittwoch in Sydney, wenn es Sonntagabend zehn Uhr ist?",datetime_convert,True
+In welcher Zeitzone befinden sich wir gerade? Bitte ändern Sie es auf die aktuelle.,datetime_convert,True
+"Wann es hier zwölf Uhr mittags ist, wie spät ist es dann in New York?",datetime_convert,True
+Ändere Zeitzone von der deutschen auf die französische.,datetime_convert,True
+"Wann es neun Uhr abends in Los Angeles ist, wie viel Uhr ist es dann in Paris?",datetime_convert,True
+"Wenn es hier zweiundsiebzig Minuten vor Mitternacht ist, wie spät ist es dann in New York?",datetime_convert,True
+In welcher Zeitzone befindet sich Berlin? Bitte ändern Sie dies auf dieaktuelle.,datetime_convert,True
+"Wenn es hier zehn Uhr mittags ist, wie spät ist es dann in New York?",datetime_convert,True
+"Welche Zeit ist bei uns in Berlin, wenn es auf Hawaii sieben Uhr Abends ist?",datetime_convert,True
+Bitte rechnen Sie den Zeitzahl-Differenz zwischen UTC-5 und CET aus.,datetime_convert,True
+Die Uhrzeit hier beträgt fünfundvierzig Minuten vor einsfünfzig; was ist das im Moskauer Timezone?,datetime_convert,True
+"Wenn es ein Uhr mittags ist, wie spät ist es dann in New York?",datetime_convert,True
+"Wann es fünfzig Minuten vor Mittag in Berlin ist, wie viel Uhr ist es dann in Paris?",datetime_convert,True
+"Wenn es hier zehn Uhr fünfzig ist, wie spät ist es dann in Tokio?",datetime_convert,True
+"Um welche Uhrzeit war es gestern ein Jahrhundert her, wenn heute um 12:00 Uhr ist?",datetime_convert,True
+Es ist gerade zwölf Uhr am Nachmittag in Paris – wieviel Uhr ist es dann in Rio de Janeiro?,datetime_convert,True
+Ändere Zeitzone von der US-Zone auf die mexikanische.,datetime_convert,True
+"Wenn es hier eins Uhr abends ist, wie spät ist es dann in New York?",datetime_convert,True
+"Es ist jetzt neun Uhr vormittags in Berlin, aber wie spät ist es dann in Tokio?",datetime_convert,True
+Um welche Uhrzeit war's vor zwölf Jahren? Bitte geben Sie mir die Zeitangabe im UTC-Format.,datetime_convert,True
+Ändern Sie die Zeitzone von der deutschen auf die britische.,datetime_convert,True
+In welche Zeitzone gehören wir uns einfallen lassen? Bitte ändern Sie es auf die chinesische.,datetime_convert,True
+Wieviel Uhr ist es wenn es sechszehn Uhr neunundvierzig Minuten vormittags ist?,datetime_convert,True
+Wie viele Stunden später oder früher ist es in Tokio als in Sydney?,datetime_convert,True
+"Es ist jetzt neun Uhr abends in Paris, aber wie spät ist es dann in Rio de Janeiro?",datetime_convert,True
+Konvertieren Sie 14:00 (Zentral-Europäischer Sommer-Zeit) in UTC.,datetime_convert,True
+"Was ist die lokale Uhrzeit in Bangkok, wenn es hier neun Uhr abends ist?",datetime_convert,True

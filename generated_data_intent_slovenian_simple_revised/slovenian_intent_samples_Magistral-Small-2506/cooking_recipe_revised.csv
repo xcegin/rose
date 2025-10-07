@@ -1,0 +1,102 @@
+text,label,passed_revision
+Imaš li priročnega recepta za solato z avokado?,cooking_recipe,True
+"Prosimo, ali imate recept za zdravo in hiter spletni obrok? Rad bi upoštevali balansirano prehajanje.",cooking_recipe,True
+Kako naredim dobro meso s tjestenino v pol hour?,cooking_recipe,True
+"Imamo goste pri nas, prosim, ali imate primerjko za elegantno predjedlo?",cooking_recipe,True
+Imam sveži borovnice in bi rad vedel kako narediti tanjširjo torto. Ima li kdokoli izkušenost s tem?,cooking_recipe,True
+Prosim vas za recept za domačo tortiljo z bogato polnožito.,cooking_recipe,True
+"Ali je kdo, ki bi mi dal recepte za vegetarijanske jedi?",cooking_recipe,True
+Potrebujem hitro in enostavno recepto za solato.,cooking_recipe,True
+Iščem dobreg recepta za domačo pečno pito. Imamo li koga?,cooking_recipe,True
+"Prosim, ali imate kuharskega nasveta za hitro jedlo? Rad bi naredil nešto brez mleka in jajc.",cooking_recipe,True
+"Prosim, ali imate recept za hitro jedlo, ki je hkrati okusno? Imam malce času, ampak si želem užiti.",cooking_recipe,True
+Kje najlažje dobim recept za pecivo? Imamo malo časa.,cooking_recipe,True
+(Note: Each text is written in Slovenian with clear intent to request a cooking recipe.),cooking_recipe,True
+"Kako naredim dobro pečenico?
+Imam sve sastojke, ampak ne vem kako jih pravilno kombinirati. Ali bi radi razumela korake od začetka do konca.",cooking_recipe,True
+Koliko Tempsa potrobiti za peko lasagne?,cooking_recipe,True
+"Prosim vas, če imate receptor za tradicionalno slovensko jajcnico s krumplji, ki je razmeroma nizkokalorična.",cooking_recipe,True
+Ali imate kakšno preprosto recepto za omlet?,cooking_recipe,True
+Kdaj dodam sol v teсто za kolačnik? Vse recepty mi daje drugačne nasvete!,cooking_recipe,True
+Ali je mogoče dobiti podrobnejše navodilo za pečenje kruha v tavi? Imaju pa se razlikovati od običajnih receptov?,cooking_recipe,True
+Prosim vas za reцепijo za pečenjo ribe s limono. Ali imate kakršno koliko enostavno recepto?,cooking_recipe,True
+Poteša me vaše kuhalnice. Imamo Kakšen recept za pečenje kruha s semeneji?,cooking_recipe,True
+Ali je kdo več znajo kako naredi avtentično italijansko risoto brez gljutena?,cooking_recipe,True
+Ali mi lahko pošljete recepte za hitro in preprosto kosilo?,cooking_recipe,True
+"Iskanje lažjega recepta za gibanico z jajci. Ne želim preveč maše ali si želim, da bo okusna.",cooking_recipe,True
+Iščem enostaven recept za solato. Imate kakšno predlog?,cooking_recipe,True
+"Kdajkoder si želim narediti dobra omako, ampak nimam ideje, kako začeti. Imamo svino Mesno meso – kdo me more navesti korake?",cooking_recipe,True
+Imamo razočarane jajca. Ali lahko uporabimo rumeno del v kuhinji?,cooking_recipe,True
+Ali lahko imate recept za hitro in okusno omako iz rjave solze?,cooking_recipe,True
+Kje najdeš dobreg recept za omlet?,cooking_recipe,True
+Kako naredim čokoladni kolač brez mleka?,cooking_recipe,True
+"Potrebujem navodila, kako prirediti tradicijsko štrukljo z jabolki.",cooking_recipe,True
+Imam v ledničku par jajc in si želim narediti nešto hitro. Imaš kakšen predlog?,cooking_recipe,True
+"Prosim, imam željo po enostavni recepti za pečeno solato. Ali bi bil kdo tako vrilen, da mi ga razloži korak po koraku?",cooking_recipe,True
+Ali bi bil tako vrilen recept za sveže fižole v omaki?,cooking_recipe,True
+Kako naredi dobro varjeno gosčičko juho brez dodatkov iz konserv?,cooking_recipe,True
+Iščem lahek recept za pečenico s pšenično moko – imamo obisk!,cooking_recipe,True
+Iščem lahek in hitrejšega rezepta za omlet. Imate kakšno predlog?,cooking_recipe,True
+ali ste vam kdaj rekli kako nareti idealen tirkizni desert z medom?,cooking_recipe,True
+Ali ima kdo izkušenosti z peko kolačev? Rad bi poskusil nov recept.,cooking_recipe,True
+Imamo željo za lako in hitrim receptom za solato.,cooking_recipe,True
+Koliko Tempsa potrebujem za peko piškotov?,cooking_recipe,True
+Iskam recepto za boljšo versionsko omako do gulaša. Imamo sveže zelenjave in svinjske kostne.,cooking_recipe,True
+Prosim vas za recept za domačo pito pečivo.,cooking_recipe,True
+"Prosim vas, ali imate boljšega recepta za česnovček s paradižnikom, ki ne bo preveč masiten? Rad bi poskusil z nečim lažjim.",cooking_recipe,True
+Ali bi lahko dobil recept za hitro jedlo? Imaš kaj kar se da pripraviti v manjših kot 30 minutah?,cooking_recipe,True
+"Potrebujem pomoč z receptom za vegetarijansko jajcetnico. Rad bi bil v redu, da je hkrati also nutritious.",cooking_recipe,True
+Ali znaš kakšen dobro okusni recept za testenine? Rad imam paše.,cooking_recipe,True
+Prošnite za recept za vegetariansko lasagne? Hvalim se naprej!,cooking_recipe,True
+"Iskam lažen in hitren recept za omako. Imamo malega časa, ampak bi radi jedli nešto okusno.",cooking_recipe,True
+Ali je kdajkoli bolje čas za prirejanje omake česnove soupe? Imamo sveže zelenjavo in radi bi jo uporabili.,cooking_recipe,True
+Radi bi naredila novino za obiskovalce. Imate Kakšen specialnost ki je hitro in okusno?,cooking_recipe,False
+Rad bi naredil pečenico z ribami. Ali imate dobra rešitev s svežimi sestavinami?,cooking_recipe,True
+Imaš kakršno koliko razumljivo navodilo za narecanje česnovca?,cooking_recipe,True
+Hočeš mi dati recept za domačo lasagne? Radi hočem poskusiti kuhati italijansko jedilo.,cooking_recipe,True
+Iščem recepte za vegetarijanske jedi. Imel si kdajkakšen ljubim recept z lentijo?,cooking_recipe,True
+"Prosim vas, če mi lahko podate recept za boljšo torto. Rad bi poskusil nešto drugačno od običajnega.",cooking_recipe,True
+"Hočeš mi dati tip, kako narediti idealen jogurtni kolac? Zlasti se me zanimajo maščobne variante in oblikovanje.",cooking_recipe,True
+Prosimo za recept za tradicionalno slovenško jajcetnico.,cooking_recipe,True
+Kjer bi našel dobre recepte za vegetarijance?,cooking_recipe,True
+"Radi bi poskusil narediti italijansko rižoto, ampak ne vem koliko olja ali belega vina uporabiti.",cooking_recipe,True
+"Ali bi lahko dobil narečno za domačo lasagne? Hočeš li meni povedati, kako narediti sveže meljine in sirovo omako?",cooking_recipe,True
+Ali imate kakšen lahki recept za omlet?,cooking_recipe,True
+Kdo zna dobrega recepta za sladko palacinko brez jajc?,cooking_recipe,True
+"Prosim vas, imam pritožljiv okus po nečem sladkem. Imate kakšen preprost recept za torto ali pečivo?",cooking_recipe,True
+Ali mi lahko pošljete reцепijo za domačo testenino? Rad bi poskusil narediti freske tortelje.,cooking_recipe,True
+Potrebujem zunajredno lažen recept za deserto. Imate idejo?,cooking_recipe,True
+Imaš kdaj čas za recept za čudno testenino?,cooking_recipe,True
+Ali mi lahko posodite boljšo različico recepta za gulaš? Imel sem nekatere težave z okusom.,cooking_recipe,True
+Kako naredim idealno jajce na kosilniku brez maсла?,cooking_recipe,True
+Ali je mogoče prigotoviti hitro jedlo brez peči?,cooking_recipe,True
+Prosim za recept za domačo tortiljo z zelenjavo.,cooking_recipe,True
+Kakšen prijeten desert bi bil primeren za praznovanje rojstva? Imajo li ste recept za torte?,cooking_recipe,True
+Kdo mi more dati dober recept za sladko omako z mlinci?,cooking_recipe,True
+"Prosim vas, ali imate kakšen preprost recpet za pečenje piškotov?",cooking_recipe,True
+"Bilo bi super, če bi mi kdaj pokrival rezept za tradicionalno štrukljevino v novem stilu. Ali je to sploh možno?",cooking_recipe,True
+Ali je mogoče pripremati hitro jedlo brez masla? Imamo leto in hočemo jesti svžeje.,cooking_recipe,True
+Ali imate priročno recepturo za domačo pito brez alkohola? Radi bi poskusila narediti nešto osvežujoče za poletje.,cooking_recipe,True
+"Iščem neko varno in hkrati okuso pečno meso. Imamo sveže zelenjavo, ki jo bi radi uporabili.",cooking_recipe,True
+Želim se spraševat za recept za tradicijsko idrijski žlikrofi?,cooking_recipe,True
+Kakšen je najboljši način za pripravo domačega testenine?,cooking_recipe,True
+"Iskam recepte za hitro jed, ki jo lahko naredim ob nedeljskem popoldnevi. Ali imate kakršna predlaganja?",cooking_recipe,True
+Ali imate kakšen preprost recpet za solato?,cooking_recipe,True
+Imam sveže ribe – ali mi kdo pove kako jo najbolje pripraviti na žaru?,cooking_recipe,True
+"Rad imam pečenico, ali nisem dovolj dobra v njej. Imaš Kakšen preprost recept za dobro pečenico?",cooking_recipe,True
+Ali mi lahko povedete kako narediti dobrega juhe iz svinjske kosti? Hočem poskusiti traditionalno rešitev.,cooking_recipe,True
+Kdo mi more reći dobro preverjen recept za traditionally slovensko potico? Rad bi poskusil narediti eno tradicionalno slastno pecivo.,cooking_recipe,True
+"Hočem poskusiti kuhati novo jed, ampak ne vem katerega izbrati. Imaš kakšen priporočilo?",cooking_recipe,True
+Iščem dobro recepto za domačo pizzoto. Imamo sveže ingredienti.,cooking_recipe,True
+Kdaj bo prišla vaša nova knjiga recepatov? Rad bi si jo priskaknil za nove ideje na praznik.,cooking_recipe,False
+Potreboval bi sem recept za lažjo obedo. Ali imaš kakšen hitrec in hiter recept?,cooking_recipe,True
+"Iskamo recepte za vegetarijske obroke na večerje. Imamo svinščino, pero ne želimo uporabiti meso.",cooking_recipe,True
+Imamo goste na obisk in bi radi priredili nešto posebejno. Imeli ste kakšen dober predlog za fine tanke okrečke z ribami?,cooking_recipe,True
+Kako naredim dobro teško gosčinico? Imamo dovolj časa.,cooking_recipe,True
+"Ali moreš nareti torto brez jetra? Hočem poskusiti s alternativo, ampak ne vim kdaj dodati vanilijo.",cooking_recipe,True
+Ali imate kakšen recept za domačo pečeno pito? Radi bi poskusil narediti nešto enostavno in okusno.,cooking_recipe,True
+Ali imate kakšen recept za home made pesto? Rad bi poskusil narediti doma.,cooking_recipe,True
+Kako narediti česnovo omako brez smetanice?,cooking_recipe,True
+Kako naredim dobro teesto za pito?,cooking_recipe,True
+"Prosim, ali mi lahko pomagate najti enostavne recepte za mlade kuharje? Potrebujem nešto preprosto, vendar cenevredno.",cooking_recipe,True
+Kako naredim dobro pečeno meso s krumplji?,cooking_recipe,True

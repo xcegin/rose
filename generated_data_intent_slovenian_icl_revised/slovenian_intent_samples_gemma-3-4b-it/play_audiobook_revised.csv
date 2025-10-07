@@ -1,0 +1,101 @@
+text,label,passed_revision
+Nadaljuj s predvajanjem zvočnega romana 'Oblak’. Hvala.,play_audiobook,True
+"Prosim, začni predvajati zvočni zapis ""Sodobna slovstvena književnost"".",play_audiobook,True
+"Povej mi, kaj je naslednje glava v zvočni knjizi ""Ali so bogovi mrtvi?"".",play_audiobook,True
+"Želel bi ponovno začenjal z isto zvočno knjigo, ki sem jo do sedaj že malo poslušal.",play_audiobook,True
+"Lahko pa prosim, da mi pregrubis ta del zvočne knjižice – mam opravke.",play_audiobook,True
+"Ali si že prišel do konca ‘Založba’ Ivana Novakove? Če da, potem jo prosim predvajaj še enkrat.",play_audiobook,True
+"Želel bi preklopiti na predvajanje nove zvočne knjige – ""Sodobna slovstvena dela"".",play_audiobook,True
+Nadaljuj z zvočno knjigo o Rimski cesarici Drago. Želim jo končati hoje.,play_audiobook,True
+"Ali lahko spustiš tušn in nastaviš predvajanje zvočne beležke ""Sodobna slovstvena dela""?",play_audiobook,True
+Želim ponovno preposneti celotno zvočno knjigo o umetnosti.,play_audiobook,True
+"Povej mi, kaj imaš trenutno za predvajanje - zvočno knjigo.",play_audiobook,True
+"Prosim, prepogledaj spet celotno zvočno knjigo o bitki pri Cerščici.",play_audiobook,True
+Mogoče bi preklopil na naslednjo glavno naglico v tej zvočni knjigi?,play_audiobook,True
+"Bi me lahko sprogramirali, da se ob koncu vsakega poglavja zvonca? Želim slišat ko nova glava prinese nove informacije o tem delu.",play_audiobook,False
+"Moje prejšnje poslušanje zvočne knjige ‘Sodobnost’ ponovno zaženite, hvala.",play_audiobook,True
+"Želim naprej poslušat ta zvočna knjiga, kjer smo bili do sedanjega trenutka.",play_audiobook,True
+Morem nadaljevati prihodnji teden z isto avdioskazko.,play_audiobook,True
+Lahko zaigraš naslednji del te zvočne knjižice? Potrebujem ga spet zaslutit.,play_audiobook,True
+"Prosim, odprti zvočni prenavljalnik in zaženite zvočno knjigo 'Sodobna slovstva'.",play_audiobook,True
+"Predvajaj ""Sodobna slovstvena dela"" kot zvočno knjigo.",play_audiobook,True
+"Bi lahko zaščitil to zvočno knjigo, saj je zelo pomembna za mojo motivacijo?",play_audiobook,False
+"Prosim, začni prihajati s prenavljanjem ""Ali je to končalo?"".",play_audiobook,True
+Rad bi poslušal novo zvočno knjigo o tematski kavi – imajo morda kakšno na voljo?,play_audiobook,True
+"Povej mi, kaj imaš za posnetek? Želim pa točno ta knjiga.",play_audiobook,False
+Nadalji s predvajanem delom 'König Arturo'.,play_audiobook,True
+"Želel/a bi, da se vrneš k prekinjenemu delu zvočne knjige.",play_audiobook,True
+"Povej mi, kje smo trenutno v zvočni knjizi?",play_audiobook,False
+"Prosim, začni z zvokom, kjer si nastopil/a.",play_audiobook,False
+Želim ponovno poslušat Delo in služba. Predvajaj toplo.,play_audiobook,True
+"Prosim, zaženite zvočni zapis ""Sodobna slovstvena dela - različne avtorice"".",play_audiobook,True
+"Namigaj mi, katero zvočno knjigo bi lahko sedaj poslušal/a.",play_audiobook,True
+Se še vedno posnamez ta zvočna knjiga o Evropi?,play_audiobook,True
+Želim ponovno poslušat “Zvezde Zlatega Vrata”.,play_audiobook,True
+Odprti je treba zvok in nadaljevati z zgodbo o piratih.,play_audiobook,True
+"Prosim, odprti avdio predvajač in poiščite 'Sodobnost' - to je zvočna knjiga, ki jo imam shranjeno.",play_audiobook,True
+"Morem nadaljevati z iskanjem ljudske pravljic v zvočnih knjigah. Prosim, pripazi!",play_audiobook,True
+"Odprti je treba audiobook, kjer je glavni junak detektiv.",play_audiobook,True
+"Ali lahko začnete brati ""Petdeset stegen""? Prosim.",play_audiobook,True
+Nadaljuj s predvajanji zvočnih zapisov - še vedno posnetek filozofske razprave.,play_audiobook,True
+"Prosim, začni prihodnji teden s predvajanjem '1984'.",play_audiobook,True
+Bi lahko predvajal/a to zvočno knjigo o temeljnih načelih fizike?,play_audiobook,True
+"Spoštovani, bi radi začeli z iskanjem nove avdiosknjiže?",play_audiobook,True
+Posreduj mi prosbi za predvajanje nove zvočne knjige.,play_audiobook,True
+Ali lahko zaigraš naslednji poglavje zvočne knjižice o divjih živalih?,play_audiobook,True
+"Povej mi, katero zvočno knjigo imam trenutno igrano.",play_audiobook,True
+"Povej mi, kaj se trenutno sliša v zvočni knjižni",play_audiobook,False
+Predvajaj novo zvočno različico filma “Čevlji”.,play_audiobook,False
+"Nadaljuj s predvajanjem ""König"", bi rad končal to epizodo.",play_audiobook,True
+"Prestavljaj me na zvočno knjigo o tematskem gradivu ""slovenščina"".",play_audiobook,True
+"Preveri, če je aktivno predvajanje zvočne knjige.",play_audiobook,True
+"Se lahko predvajaš Zvezda, kot je v zvočnem formatu?",play_audiobook,True
+"Potem pa prosila bi, da napreduješ z avdio knjigo o Rimu.",play_audiobook,True
+"Želel/-a bi preprinceso in čarovnika, ali ima kdo to knjižico ob sebi?",play_audiobook,False
+"Želim poslušat zvočno knjigo, lahko pače?",play_audiobook,True
+"Spoštovani, bi mi lahko predtial zvočnik?",play_audiobook,False
+"Prosim, odprite zvočnik in nadaljujte s predvajanjem moje najljubše zvočne knjige – ""Sto let samote"".",play_audiobook,True
+"Se opravičujem, ne vidim možnosti za nadaljevanje zvočne knjižice ‘Odisej’. Lahko mi pomagate?",play_audiobook,True
+"Odprti audioknjigo 'Oblak', če ti ni žal.",play_audiobook,True
+Zavežite mi zvočno knjigo Šolska počitnica v Hvarju in me obvestite ko je konec.,play_audiobook,True
+"Zelo rad/rada poslušem ljudske bajke. Predvsem te, ki so že poslusane.",play_audiobook,False
+Hočeš pa da se malo sprostim in ti predigram kakšno lepo zvočno knjigo? Predlagam nekaj o naravi.,play_audiobook,False
+"Se sliši kakšno zvok? Prosim, ponovi tole knjižne glasbe.",play_audiobook,False
+"Lahko bi ti povedal naslov zvočne knjige, ki jo imam trenutno aktivno v ozadju? Potem jo bom spet začel predvajat.",play_audiobook,True
+"Želel/a bi, da začneš predvajat zvočno knjigo o tematski turistiki Slovenije.",play_audiobook,True
+"Povej mi, kaj ima za naslednje glavno poglavje v tej zvočni knjizi – ""Mestni življenjski slog"".",play_audiobook,True
+"Predvajaj zvočno knjigo “Heker”, če ti ni preveč težavno.",play_audiobook,True
+Poskusite najti kakšno dobro zvočno različico o bitki pri Cerškici.,play_audiobook,False
+"Zaradi slabega signala se malo zataknjanje pri predvajanju “Hekerjev vodič”. Prosim, da ga spet začnete.",play_audiobook,True
+Pripravil/a sem se za novo zvočno knjigo – “Hekerjevstvo” od Maks Fabijanča. Predvajaj jo.,play_audiobook,True
+Moje trenutno poslušanje avdio knjige bi rad preklical.,play_audiobook,True
+"Potem povejte mi, kako naprej z 'Sodobnost'. Hvala.",play_audiobook,True
+Nadali bi se lahko na naslednji del zvočne knjige?,play_audiobook,True
+"Povej mi, kje si trenutno v zvočni knjizi in kaj je bilo do sedle povedano?",play_audiobook,True
+"Potem naj nadaljujeva z isto zvočno knjigo, kar imam trenutno aktivirano.",play_audiobook,True
+"Potrebujem ponoviti zgodbo o Kitovi in medvedki, prosila/prosil bi.",play_audiobook,True
+"Spoštovani, bi me lahko usmerili nazaj v glavno del 'Svetovnega sovražnika'.",play_audiobook,True
+"Želim ponovno poslušat ta del knjige, kjer smo se ustavili. Prosim, vrni tam, kjer si bil/bila.",play_audiobook,True
+"Želim ponovno poslušati ""Ali je to prava ljubezen?"".",play_audiobook,True
+"Želim ponovno poslušati ""Sodobna slovstvena dela"".",play_audiobook,True
+Želim ponovno poslušat 'Sodobnost' Ivana Novakovega.,play_audiobook,True
+Ali lahko ponoviš zadnji pasšek iz te zvočne knjižice?,play_audiobook,True
+"Odprti audiobook in predvajaj “Čas odhodov”, hvala.",play_audiobook,True
+Nadaljuj s preigravanjem te zvočne knjige - Harry Potter,play_audiobook,True
+"Želel bi/a bi ponovno preprito zvočno knjigo ""Sodobnost"".",play_audiobook,True
+"Nadaljšajte predvajanje, kjer smo bili – ena od vaših najljubše zvočnih knjig.",play_audiobook,True
+Želel bi ponovno preprvačat 'Sodobnost' od Jožefa Šuvarca.,play_audiobook,True
+"Želim ponovno poslušati ""König"", če je to možno.",play_audiobook,True
+"Prestavljaj zvočni brvn iz ""Sodobna slovstvena dela"". Predvsem pa se prepričaj, da je zvok dober.",play_audiobook,True
+Poskušam razumeti filozofsko razpravlajočo besedo - lahko mi jo predvajaš kot audio knjigo?,play_audiobook,True
+"Ali lahko ponoviš zadnji del preigravane zvočne knjige, kjer smo bili ob opisovanju gorskega vrha?",play_audiobook,True
+Se lahko začneš z novo zvočno knjižo?,play_audiobook,True
+Ali je mogoče prekriti trenutni del avdioknjige in priti do naslednje poglavice?,play_audiobook,True
+Želim ponovno začeti poslušati to zvočno knjigo.,play_audiobook,True
+"Prosim, začni predvajati to zvočno knjigo.",play_audiobook,True
+"Lahko pa prosim za predvajanje ""Peter Lojzet Potrnik - Zgodbe o Ljubljani""?",play_audiobook,True
+"Spoštovani, lahko bi začel/a predvajati ""Sto let samote""?",play_audiobook,True
+Povečaj glasnost pri predvajanju zvočne knjižnice.,play_audiobook,True
+"Prosim, zažgite avdio knjigo ""Sodobna slovstvena književnost"".",play_audiobook,True
+"Povej mi, kaj imam trenutno zaigrano v avtu?",play_audiobook,False
+"Želim začeti poslušati novo zvočno knjigo, lahko pa to bo Zgodbe za spanje",play_audiobook,True

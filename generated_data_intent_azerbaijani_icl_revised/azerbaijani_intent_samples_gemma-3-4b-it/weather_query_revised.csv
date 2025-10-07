@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Güman ki sabah Şamaxada yağmur yağacaqdır, düz müəyyən edirsənmi?",weather_query,True
+"Şotlandiyadan gələndən bəri Bakıda daha isti hava olmuşdu, keçmişimizi xatırlayırıqmi?",weather_query,True
+Növbəti üç gün üçün Bakının hava proqnozunu öyrəndirsenmi?,weather_query,True
+Havanın sabahki temperaturu nəolacaq?,weather_query,True
+Çempionlar Liqası finalına gedəndən sonra Bakıda hava necə olurdu?,weather_query,True
+Gələn üç günlərlik hava proqnozunu öyrəndim desəsən.,weather_query,True
+Novembr ayının sonlarında Şamaxidə hava necə olmaq fikri kimi görünür?,weather_query,True
+"Mən təyyarə ilə səyahət edirəm, Bakıya çatanda hava necə olmasını arzulayıram?",weather_query,True
+"Havanın artmasına baxmayaraq, bu axşam tərəfina yağmur yağması olar?",weather_query,True
+"Güman ki, bu tədbir keçirilən vaxtda hava durumu necə olmalıdır?",weather_query,True
+"Ətrafımda kiminsə tülkü dəryasından keçdiyini eşitdik, hava durumuna baxacağım.",weather_query,True
+"Bakıya səyahət edirəm, hava durumuna görə geyim seçməyə yardım etsən.",weather_query,True
+Novembr ayının sonlarında Şuşada temperatur nəolacaq?,weather_query,True
+hambalı gecəsi hava necə olmalıdır?,weather_query,True
+"Bu illərdə yaylar anadangız isti olduğuna baxmayaraq, gecəni soyuq keçirməyim mümkün müəssəbi?",weather_query,True
+Havanın bu günü tərəfdarlıqlı olduğunu eşidib xahiş edirəm təsdiq edin.,weather_query,True
+Növbəti ilin yazında Azərbaycanda hava necə olacaq?,weather_query,True
+"Çalışmağa gedirəm, hara getməli? Hava necə olurdu təxmin olunur?",weather_query,True
+"Yuxarıda göstərdiyiniz hava məlumatlarına görə, bu ilki yay nə kimi olacaq?",weather_query,True
+"Azərbaycanda yenidən isti havalar başlayırsa, düzdür müştəri?",weather_query,True
+"Şotlandiyada hava necədır? (Sual Azərbaycan dilində olsa da, məqsəd hava sorğusu kimi anlaşıla bilər.)",weather_query,True
+Qacar rayonunda önümüzdəki üç günlərin hava durumu necə görünür?,weather_query,True
+Bakının şimal rayonlarında hava durumu barəsində məlumat verin.,weather_query,True
+Mən təyyarəyə gedənimdə Bakının temperaturunu və yağıntıları necə olduğunu marağa edirik.,weather_query,True
+"Mən səyahət edirəm, təxmini bir neçə gün üçün hava proqnozunu eşidirmisim?",weather_query,True
+Mən bu ilin payızında Bakıda hava ilə bağlı bir məlumat tapmağı arzulayıram.,weather_query,True
+Bu ilki yay mövsümündə Bakıda hava şəraitində fərqləndirilmişlik görülürmü?,weather_query,True
+Gələn 3 gün üçün hava rütmi necə başa düşülür?,weather_query,True
+May ayının ortasında Bakıda hava necə baş edir?,weather_query,True
+"Qorxuramki, yarın Bakıda daş kimi tüğyan etsin , hava necə olacaq?",weather_query,True
+Çempionların oyununa getdiyim zaman nə geyim götürmüşəm hava baxımından?,weather_query,True
+Nəfəs almaq olar mı deməsi üçün hava durumuna baxılmasını xahiş edirik. Zərənlisi olmadıysa.,weather_query,True
+Çindəki dostum sormuşdu Bakının bu günkü hava durumuna. Nə deməli?,weather_query,True
+"Qarşıda səfər planım var, hava durumunu bilmək vacibdir. Günü üçün nə öngörülür?",weather_query,True
+Bu ilki yay temperaturları necə olacaq?,weather_query,True
+Novembrin sonlarında Ganja da hava necə olacaq bu il?,weather_query,True
+Bakının növbəti üç günü üçün hava proqnozunu oxuyun və mənim üçün qiymətləndirin.,weather_query,True
+"Gümanım yarından sonra Bakıda temperatur artacaq, nəfəs almağı vacib edir.",weather_query,True
+Yuxarıda göstərdiyiniz hava xəbirinin doğru olduğunu düşünəndə sizə cavab verim. Qafqazda hava necədır?,weather_query,True
+"Qorxu ilə çıxmır, ancaq yarın Minərbaycanda hava necə olmalıdır?",weather_query,True
+Mən də özümü hazırlaşdırmaq üçündən hava durumuna baxır I want to know if it will rain tomorrow in Baku.,weather_query,True
+"Şotlandiyadan səyahət etdiyim zaman heç vaxt beləsi olmadı, hava dəyişkən olurdu. Bu il isə Bakıda hava necə?",weather_query,True
+"Yuxarıda danışırdıq ki, bu gün temperatur yüksək olacaq, düz müdür?",weather_query,True
+Havanın bu gün temperaturunu bildirsinizsə sevinərdik.,weather_query,True
+"Qacarada yaz aylarına uyğun hava necə olacaq, temperaturlar hansı diapazonda olacaq?",weather_query,True
+"Hazırda Şamaxidə hava temperaturunun orta olduğunu eşitməmişdim, düz müəlliflirsiz?",weather_query,True
+"Mən dənizdən geri dönüb, hava durumu necə olduğunu xilas etməyə çalışır, mənim üçün bir cavab verin.",weather_query,True
+Gümanı olan hava durumunu mənimlə paylaşa biləsəniz?,weather_query,True
+Havanın temperaturu necədən yüksək və ya aşağı olmasını bildirsən?,weather_query,True
+Qacar Hava Müsəlmanı institutdan bu ayın sonuna kimi Şamaxidə hava necə ölcülərdə olacağını bəyan edin hörmətdən.,weather_query,True
+"Gümanıram ki, bu səhər Bakıda yağmur yağmaq olar, hörmətdən sonra nə deməsini İstərdiniz?",weather_query,True
+Bu tədbir keçirilən gündə hava necə olurdu?,weather_query,True
+"Nəyə görkərdik ki, yarının axşamı Bakıda buludlu hava başlanacaqmş?",weather_query,True
+Havanın buçıklığı barədə bir nəhayıt bildirsinizsə də şükran ifadəsi,weather_query,False
+"Bakıda yazda hava necə olur, bir az daha detallı açıqlama lazımdır. Temperatur, rütubət...",weather_query,True
+Novembrın sonlarında Bakıda hava necə olacağını öyrəndim desəs yaxşı olar,weather_query,True
+"Qaxda sabah hava necə görünür və hər hansı bir xüsusiyyət varsa onu da bildir ki, geyim seçiminlə bağlı yardımımı alsınlar.",weather_query,True
+Gümanım bu axşam yağıштыır?,weather_query,True
+Bu ilki yay temperaturları necə olacaağını maraqlanıram.,weather_query,True
+Qarşadaşım mövsüm dəyişikliyinə hazırlana bilər mi? Hava necə olacaq?,weather_query,True
+Gümanı olan hava durumu necə olacaq? Qayğıdan salırıq!,weather_query,True
+"Qarşılamağa çalışırsam, yanvarın əvvəlində Bakıda hava necə olmasını öyrəndim?",weather_query,True
+"Güman ki, sabah Bakıda yağmur yağmaq olar, necə düşünürsünüz?",weather_query,True
+Havanın yüksəkliyi necədən başlayır və maksimum hovlanma necə olur?,weather_query,True
+hazırda Bakıda temperatur nədir?,weather_query,True
+Cütlüklü rüzgar tərəfindən yaralanma hallarını azaldığına nail ola biləsən? Hava ilə bağlı məlumat ver.,weather_query,True
+"Növbəti üç günlə bağlı hava proqnozunu eşidim, maraqlayıram.",weather_query,True
+Havanın temperaturunu və ya yağışı mənim üçün vacibdir.,weather_query,True
+Ətrafımızdakı dağlarda hava ilə bağlı bir məlumiyyət lazım edirik.,weather_query,True
+"Mən təyyarat alimaniya planlaşdırıram, Bakidə hava durumu necə olacağını bilmək arzum.",weather_query,True
+"Güman ki, sabah Bakıda yağmur yağmaq olar, nəfəsini tutun!",weather_query,True
+Niyəsən şimala gediriksə hava durumu necə olur diyardım?,weather_query,True
+"Bakıya səyahət edirəm, hava necə olacağını öyrəndirmək olar?",weather_query,True
+"Bakıya səyahət edirəm, hava necə başa düşülür? Necə geyim seçməliyam?",weather_query,True
+Günü hal-hali necədir və sabah nə kimi başa çırxmaqdır?,weather_query,True
+Bu ilki yayda Bakıda hava necə olar? Hamiləlik müddətində də sakit davranmaq lazımdır.,weather_query,True
+"Yuxuma getdiyim zaman, hava necə olurdu düşünürəm. Nəyə geyim seçməliyəm?",weather_query,True
+"Güman ki, sabah Bakıda yağıntılı keçəcəkdir, düz mü?",weather_query,True
+"Qarxına hazırlanağa çalışmalıyıq, cavab ver",weather_query,False
+Şotlandiyada yaz fəslində hava necə olur?,weather_query,True
+Havanın temperaturu və ya yağışı haqda maraqlanırıyam.,weather_query,True
+Qaxda bu yaxınlarda hava durumunda ciddi dəyişikliklər yaşanıbsızsa bildirsinizsə hörmətlidimlə bağlıdır.,weather_query,True
+Cütlü müalicədən sonra təxmini bir həftəlik hava proqnozunu eşitmirik mi?,weather_query,True
+Qarşılaşma üçün hava şadı olduğunda üsulunu görmüşəm. Bu il də beləsi olacaqmı?,weather_query,True
+"Növbəti üç günlərlə bağlı hava proqnozunu öyrəndim, maraqlıdır cavabınız.",weather_query,True
+Bakının şimal rayonlarında hava necə olur?,weather_query,True
+Mən səhər vaxtı məramım xüsusi bir halda hava qiyməti ilə bağlıdır.,weather_query,True
+Qarşıda olan uşaq günü üçün hara gedib gəlmeli öz geyinimlə bağlı tövsiyə verirsiz?,weather_query,True
+"Hövzədə təxmini hava proqnozunu öyrəndim, hansı fərdülləri taxmalıyam?",weather_query,True
+Qacarada təxmini hava proqnozunu öyrəndim. Qanlı yağuş olacağımı düşünürəm.,weather_query,True
+"Gümanıram ki, sabah Bakıda yağmur yağmaq olar, nəfəs almalıyam.",weather_query,True
+Bakıda bu yaxınlarda hava necə keçmişdi?,weather_query,True
+"Yuxarı Qafalıqda mövsümnə uyğun gələn bir paltar seçməli oldum, hava necə olur?",weather_query,True
+Şotlandiyada yaşayan dostuma Azərbaycanın hava haqda danışmağı vacib tuturmaq istəyim var.,weather_query,True
+"Hömmədən çıxmamaq olanda, hava necə olduğunu öyrəndiyimdə daha rahat hiss edəcəyəm.",weather_query,True
+Havanın bu gün temperaturunun nəolmasını marağaşdırmaq olar?,weather_query,True
+Baxırıya qədər Gəncədə hava nə vaxt açılır?,weather_query,True
+Hava durumunu bildirsən?,weather_query,True
+"Güman ki, bu tədbil üçün nəfəsli geyinib getməliyəm, hava necə olurdu?",weather_query,True
+"Nadir şansla olsa, sabah Bakıya da yağmur yağmağa başlaya bilər.",weather_query,True

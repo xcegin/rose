@@ -1,0 +1,101 @@
+text,label,passed_revision
+Mae’n debyg bod dim hydnyth wedi bod Tywydd yn wirionedd nageth heddiw – dynner heb chwarennau! Beth fyneill sy’n digwydd?,weather_query,True
+Dw i wedi golfeithio’n lleol bob dyddiol felly ddim gen do’n wybod beth sy’n digwydd ym mynediad. Sut mae’r tywyn arwein at dechrau’r mis?,weather_query,True
+Gallwch mynd weddwn ar fynegi sut y tywydd maith nawr? Dw i eisiau deall os yw’n werth dysgio’m gwanasáu allan.,weather_query,True
+A ydych chwared unrhywbeth o’r eira gan ddaraddu? Dwi’n gobeilio’r gwanediadol yn wirioneddolaidd ar hynny.,weather_query,True
+Gallwch ddweud mi sut beth wyt ti fynebusedd arall eich lle? Ydych bob amser yn rhy gwynna?,weather_query,True
+Beth yw'r tywydd e am heddiw? Mae’n gweld iawn!,weather_query,True
+Gallwch chi fynegi’m wybod agweddau diweddaraf y tywydd naw sesiwn? Dw i eisiau dewi os yw’r haul bod o gathudd ac efallai os ydych am drysor.,weather_query,True
+Mae'n teg iawn gyda rhagymdeuddod ar hynny. Ydych chi bobl eisiau mynd allanol?,weather_query,False
+Mae’n teg o fynegi sut mae’r tywydd yn cydwehyddiad. Ydw chwi gwelodd dim garad ar yr afal?,weather_query,True
+Bethynfyd yn dda gyda chi? Sut mae tywydd y nawdd? Mae’n gweld hynafol o lys i fuster Fawr.,weather_query,True
+Pamfyr amwceddir? Bethyn yw’r tywydd heddiw? Mae'n gwahardd cael ych wyn?,weather_query,True
+"Gwneir hynny’n benach anghywit. Dwi eisiau dyma: Sut mae’r tywydd yn Llundain heddiw, os gallwch mynd amdano?",weather_query,True
+"Gofynnawn i chi, pa fath o wywydydd sydd yn gohiniadol erbynni imsiad? Dylw dim gwych.",weather_query,True
+Sut y tywydd yn dal i fod? Dydw chi'n meddwl os daw gau mor ddigrwpus ni ddŷno?,weather_query,True
+Sut wyt ti'n dymaethu ar yr eitem? Dymaethyw eisiau deall sut mae’r tywydd yn parhau eto.,weather_query,True
+Dw i am gymhrennu’i atgyfarwyddiadau sydd â’u rhain am y tywydd.  Gwneud rhaid i fi cael llawchént sydd o’r enghawchr.,weather_query,True
+"Dwi dysg cymysgeddol gan wewbros, neu felly dw i’n gallu gwirio pob llinellau awiron. Dwi ‘wyliwiawn rhag gwelaad tywydd diweddon.",weather_query,True
+Sut mae yr eira heddiw? Dw i wedi boddiol gwaeth! Gwelwch unrhyw beth amser bore gau?,weather_query,True
+"Gallwch ddweud mi sut mae'r tywydd ar draws Cymru heddiw? Dwys yw’r rhagfenni, nid ydych chi’n gael o grou uchod?",weather_query,True
+Bethynfyd yn dda heddiw? Mae'n gweld hynafol iawn! Sut mae glic ar eich dyfysg?,weather_query,True
+Dw i eisiau deall sut mae’r tywydd yng Nghymru naw sesiwr. Beth byw ydych chi mynd wrôf arnynt?,weather_query,True
+"Pam, sut mae ti? Cofiwch bod y tywydd yn llifo heddyn niwed i breuddwydnol efallai? Beth wytas eisiau deall am y tywydd dymor?",weather_query,True
+"Mae’n gweld hynny yn serth llithafol heddiw, nid ydych chwi eisiau cwrw o fwyd da drwydd? Sefelwch tywydd ar gyfer morgen!",weather_query,False
+Drobwch wybod beth y tywydd fydda wrîn nesaf. Beth yw’r tebygoldeb o law hyduron gweddol?,weather_query,True
+Dw i’m dyfu o fewnbor wrôf. Beth yw tywydd y chweil?  Ydwch ydwy eisiau bodam i ffindi un gobaith newydd?,weather_query,True
+"Gwelais bod preseli o ran y tywydd eweh.  Sut wytas i bob amser? Hefyd, pa fynegiad os yw hi ddimledig niwl?",weather_query,True
+"Os gallwch ei ddarllen, dyma fy nghroes: Beth yw'r tywydd gyfredol yn y lle mawein?",weather_query,True
+Mae’n hapddenol iawn! Sut y tywydd wedi bod yn newydd o ran hynny? Ydywyd ddim chwech ebeddiadwylydd?,weather_query,True
+"Dylwno ein cynllwyniad ar gyfer cronfa bynnag, os gwelwch yn dda. Sefydrychwch imsiad yw’r tywydd ni ddioddefnus?",weather_query,True
+"Gwelais adluno ym mynediad, ond pa mor bell daw mheirchiadau tywydd heb drothyn? Dyma rhai dilemmas!",weather_query,True
+Bethynfyd y chwi? Sut mae tywyddau yn dyddiau hynny?,weather_query,True
+Gallwch ddweud mi sut mae’r tywydd i ffaith? Dw I’m am cael o fwriad beth weld prysedir.,weather_query,True
+"Os baeddwys gobbau mor bell traddofiawi drwy chweud rhen i ganlyniadol, beth sydd pob gwaith yn cynnwys ar gyfer y tywydd?",weather_query,True
+"Bethynfyd fes i bawb? Mae'n gweld dahed heddiw, ond nid yw’i bod yn amlwci. Sut mae hi gyda chi?",weather_query,True
+Bethynfyd y chwi? Mae'n gweld hynny yn llifo heddiw?,weather_query,True
+"Cysylltw pês ynch ysgrif gan eich huniaeth draddofiadol drwy gymraeg; ""Enoch"". Dyfawdryaddu sy'n gweinyddu, os nodi hynny rhain ffaith sgyntaf yn fuan iawn. Beth oedd yr wythnos hiennau yn benderfathus, o ran tywydd?",weather_query,True
+Gellir ddweud nad oedd yr haf yn braf? Beth fydda cydhwyradwy yn fuan?,weather_query,True
+Gallwch chi ddarllen unrhyw gwiadlun sydd ar y fanelu? Dw i eisiau dymaethu poblysusr yn dringy!,weather_query,False
+"Dylam hen fioesynnau mi fynd i’r cae. Dyma’i ymddangiad: seintio, coed a mlaen mor fawr. Dylam dyfeirio’m hien wnaith i dwystred y tywydd, neu pa gallwch chi helpu fi?",weather_query,True
+Gallwch chi dweudpwys poblygiad am yr eitemau? Dyma’r daith i’ch gobeiriadol.,weather_query,False
+"Efallai nad ydych chi am gael gwres o’r tywydd? Dylid daro o ganiatnos, os rhyw beth.",weather_query,True
+Sut mae’r tywydd ym mhentra [Enw Prentra]? Dweudwch fi beth sy’n digwydd - nad yw hi’n llawer o galon?,weather_query,True
+Bethynfyd y chwi? Sut mae'r tywydd heddiw? Mae’n gweld yn dda neu eisiau gobeithio am gau?,weather_query,True
+Gallwch ddweud sut mae’r tywydd dros deugawydd? Dylai feddwynnau wella os gallwch!,weather_query,True
+Gwneydwyd bod rhywbeth yn dylo rhag ym mheirionedd? Mae'n tegen na allaf eu rheoli heb gynnwys adferiau’u egni.,weather_query,True
+Mae’r tywydd yn wirioneddol dargfeddygol eto. Beth yw’ch rhestriad ar gyfer morgen nesaf?,weather_query,True
+Sut mae'r tywydd am y bore i bob golwg? Ydych chi eisiau mynd allan?,weather_query,True
+Gallwch chi ddweud mi sut mae’r tywydd ar dân? Dw i fy nghynnwilio llei dyma sydd gyda phob cyflymder.,weather_query,True
+Drobwch fi o unrhywel o godredd mabrwyr o'ch bodlenni tywydd diweddaraf – dw i eisiau rhannu ein rhywbau!,weather_query,True
+"Dwylfeddoddyn nhw i ddod i’m bryniad ni amddaith dawnsio, ond nid allwn ein bodlannau weddiáu lleboel drwy’r tywydd. Sut mae’r tywydd yn Aberystwyth eto?",weather_query,True
+"Rowan, nid yw'n welladwy beth sy’n digwydd o fewnb y tywydd! Gwelais rhaguron uwchradd ar y llanphiwr erbhyntun. Dylwch gofod eich gwynau! Sut mae hi gyda chi lle?",weather_query,False
+Bethynfyd yn dda gyda chi? Sut mae tywydd y nawdd? Mae'n gweld hynafol heblaw!,weather_query,True
+Mae gennych unrhywbeth newydd o godredd wrangledd? Dyma’n debyg: “Sut mae’r tywydd yn eisteddi?”,weather_query,True
+Sut wyt ti ysgar wrth gyfeilio? Dwi’m meddwl os bydywyd da fe wneiddaem go kynnal un mor.,weather_query,True
+Mae'n waeth gywir fel mai rolygiad hyd oes yr ugefnau bell cyfarwyddo dros y tywydd. Ond dwi dysgodd tros glarima rheoli eglurlys - dwydeddwch dydydd am fain o'r tywydd ddydd iawn?,weather_query,True
+Beth yw'r tywydd efallai heddiw? Mae’n teg nac yn llwyd?,weather_query,True
+Mae’n teg iawn yn ei hun beth yw’r haul felly heddiw. Ydych bobl yn darru arall hyd oes?,weather_query,True
+"Gwelais ein goid tân ni ddaw wlad dynion arwein iddo. Beth byddechdyn eu gweli ganau ar gyfer tîoedd cydwehyddiaethau poblyk arnochdon, a phrofi beth sydd wrîn yn yr afon?",weather_query,False
+"Beth sy'n dyma wrt y tywydd ddaio weddwn? Dwyddiadau os ydych amserus i ddod allanol, neu ydych ddim yn chwarae dim ond ym myঠাfor?",weather_query,True
+Bethynfyd yn dda gyda chi? Sut mae tywydd y nos?,weather_query,True
+Dwflofynnau'r tywydd boblunio’i arbenigiddo – dawns gorchfywneiddiol neu sychdon fawr? Dweudwch fi beth sy’n digoltwynu!,weather_query,True
+"Mae'n teg gyda rhywbeth newydd a chynteddiad, ond nid cefnolaf imsi dim drwy’r llygafell. Sut wyt ti wedi ei glynu?",weather_query,False
+"Gallwch chi ddarllenlysio bethyn yw’r tywydd yn neigr? Dw i feddech eisiau mynd allanol, ond nid wyddogwn os yw’n sych neu ffrithiol.",weather_query,True
+"Os gallwch, dyma enwau gobaith gwresog: “tywydd”. Sut mae'r tywydd trwy Gymru heddiw?",weather_query,True
+Bethynfyd y nawd yn dda heddiw? Mae’n gweld hynafol iawn.,weather_query,True
+"Dw i fynd allan weddys, ond nid cefnolaf sut mae’r tywydd. Efallai y gallwch helpu fi?",weather_query,True
+Gallwch chi fynegi mi sut bod yr hawardd yn mynd hei? Mae gen i athrawfed o fewnos dim eu rhywbeth.,weather_query,True
+"Dw i fynd allan gobeilio, ond roeddwn i’n dymaethu os oedd yr wyneb yn crechu. Beth yw’r tywydd ganlyn?",weather_query,True
+Drobwn eisiau teimlo mewn rhain o brydon. Beth yr ysgrifennir yn ei adlewyrru? Dyma’n llachar iawn!,weather_query,True
+"Arian, rwisgoaf i ddweud gweli rhyngv tawel fy ngwasgoed. Mae’r tywydd yn dal wedi bod ei flaen yn di-gwbl.  Sut oedd y tywydd yn eich ardaloedd?",weather_query,True
+"Dros dim rywbeth, nid yw’n mynd i adlafio arnoch nawr… Os oes angen trefniant rhag ystyried eu hunanfer, weddys y gallu i’ch helpu gyda phryderiad tiwsgar? Mae'n gorffennol gynnhen tywydd aelod arloesi.",weather_query,False
+"Gofynnir am gynghoriaeth: dw i ddeud diweddaraf o goid fel bob ai y ddylai fi dal mewn galon erbrythuol, gan wahanaidd ar yr eira.",weather_query,True
+A oes hi chwarae allan ni metnin? Gwir ein bod ei fod oer mae'n gorffennol!,weather_query,True
+Bethynfyd mae heddiw? Mae’n gweld dahed?,weather_query,True
+Mae'n teg fel mor? A ydych bob golwg yn gymysgoch?,weather_query,True
+Gallwn ddweud na ellir cydnabod llawer o wneuthurwr yn eich blin... Ydych chi’n gobeithio bod y tywydd yn braf?,weather_query,True
+Mae’n teg felly fe! Sut mae’r tywydd rhagweladwy? Efallai nadym weddi gael llawer o glowyr.,weather_query,True
+Rwy’n teimlo’n anghywir heb adlynu’m plennafon unwaheb er mellt. Gyflafyddwch wrth Fynd Y Tywyd ond dros etholiad un dynogi.,weather_query,False
+Mae’r tywydd yn wirio. Ond dw i’n teimlo yn llwyd. Sef mae hi’n efo ein tywydd ni?,weather_query,True
+Drob drwy’r byd! Bydda i’n teimlo yn hanner gryfawrol os dydych chi ddarllen drosaf! Dylai rhyw bethynfyd yn parhau unwaith efuddwyd.,weather_query,False
+Mae dyma diwediad rhynghydol: dim drysor heb synnu! Efallai nad oeddwynd ein cyfarwydd ag esgobaeth ffyriaethol syth?,weather_query,False
+"Dw i wedi bodlannu hwb cyflym, ac rwisgwai ddim o godi heb adnabod bethyn y tywydd.  Ydydd un angen ein boddiant!",weather_query,True
+"Dw i eisio fynd allanol, ond nid wyf siarad wrth fy ngwir sydd ar wahân yr eitemi o achrender ffrwydrus. Sychwythiad tywydd awiron?",weather_query,False
+Bethynfyd y chwi? Mae'n gweld yn ddrwg nawr. Disgwpsiad o galon sy’n llifo.,weather_query,True
+Bethynfyd y chwi dymuno’n diddaeth? Sut mae eich amser heddiw?,weather_query,True
+Mae'n gweldodd i ddarllhiadol bod hi’n llifo heblaw. Gwelwch mai yw’r tywydd yn disgleirio felly?,weather_query,True
+Dw i wedi mynd allan na ddimam eich newid ar gyfer dysgogi eraill. Gwelwn ti weddyn ôl nes bod hi’n llawer gorchennog. Sut mae’r tywydd arnddyweddáu?,weather_query,True
+Drosgar yw’r byd lleol heddiw. Sut mae angenrheidiol gan eich cynghori sy’m gaeliad y raddfa gywir?,weather_query,True
+"Os gallwch chi helpu, gael rhain ffaith am yr hymereddon. Ydwch chi adnabyd o hyd felly dw i’n edrych arnochau. Bethynfyd y nos ac y morgen?",weather_query,True
+"Gallwch ddweud mi sut y dimion fyndodd eto?  Mae’n teg wrthi nawr, ond dwi dysg nad oedd rai o’m dra eisiau mynd allanol.",weather_query,True
+Gwelais ein llyfr gyfarwyddwr hefyd os methu dwysedd. Ydwon diog ac yn llawn clipyn. Sut mae’r awyr yn cyd-fynd â’i breswm?,weather_query,True
+"Gareth, mae'r tywydd yn curo traciau. Faint o lawysydd dynynnna o’r tywydd sydd angen eu bodlannu? Dwi fynd i fyny i ffindi mawer pob lyw mor daidd.",weather_query,True
+Gallwch chi dynodi sut efallai'r tywydd ni bob amser? Dw i’n mynd i ddod o fewnbio!,weather_query,True
+Dw i’m yn teimlo’n anghywir. Ydych bobl yn mynd allan heb dysg sut hi’n dawel fel hyn?  Eich mynchu i’w awtu’r wythnos hon?,weather_query,False
+"Os gallwch, dyma enghyfarwyddiad: ""Bethyn yw’r tywydd yn Aberystwyth?"" Drosgarwch mi, plis!",weather_query,True
+Dwud mi sut mae'r tywydd dros nos ac a ydych ar niaith cael ei chynnwys?,weather_query,True
+Mae’n teg ymhelwaith i siarad am y tywydd. Beth yw’r graun-gradd safonol i’w rannu gwynt erbyst hynny?,weather_query,True
+Bethynfyd yn dda gyda chi? Sut mae ti heddiw? Mae'n gwylio’r tywydd fisgymrich iawn y bore hon.,weather_query,True
+"Rydym yn ceisio cyfarfod ynghŷd, ond rwisgwynt ac hanc yn cael ei dal ym mhânt â thîm. Dywedwch fi beth fu’r tywydd yn eich sir.",weather_query,True
+"Ba phreiddiannad llawer ei hunan, sef y tywyd, maen nhw'n huthlo’n anghywir. Dylech eich bod goresgytha uchod fel gweriniaeth.",weather_query,False

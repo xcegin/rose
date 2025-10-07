@@ -1,0 +1,101 @@
+text,label,passed_revision
+Doriți să aveți ora corectă pentru o întalnire sau un eveniment care are loc în alt oraș sau regiune? Convertiți ora folosind data time converter!,datetime_convert,True
+"Începând de [ora] și [ziua], ora este [ora noua]. Cum poate fi util să stabilească ora exactă?",datetime_convert,True
+Pot convertifica orele între diferitele zone orare ale lumii?,datetime_convert,True
+Ce ora este azi la Praga dacă e ora opt nopți în România? Schimbă ora pentru fusul orar al Republicii Cehă.,datetime_convert,True
+Doriți să știm ceva despre diferitele zone orare ale lumii? M-a întrebat cum poate converti un anume ora dintre ele.,datetime_convert,True
+Schimb fusiul orar al României cu cel al Franței. Cum e ora acum?,datetime_convert,True
+Schimbă fusul orar al Spaniei cu fusul orar al Istanbulului.,datetime_convert,True
+Schimbă fusul orar al New Yorkului cu fusul orar al Istanbulului.,datetime_convert,True
+Ce ore sunt acum în România? Schimbă fusul orar al unei ţări anume cu cel al Bucureştiului.,datetime_convert,True
+Îți cer să transformați ora curentă din Greenwich Mean Time (GMT) în Eastern European Summer Time (EEST).,datetime_convert,True
+Acum este opt dimineață aici. Ora este la București?,datetime_convert,True
+Când este 14:00 după-amiază acolo unde este ora 8:00 dimineața aici?,datetime_convert,True
+Schimbă ora locală a Japoniei cu ora locală a Moscovei.,datetime_convert,True
+Șiți unde suntem noi din punctul de vedere al timpului? Sper că poți să mă ajutai să transform orele mele înapoi spre ora de iarna.,datetime_convert,True
+Schimbă fusele orare ale Japoniei și Chinei pentru a vedea ora curentă.,datetime_convert,True
+"Dacă este ora trei după-amiază în Berlin, atunci ceasul unde suntem noi aici e... ?",datetime_convert,True
+Transformă ora curentă din UTC-5 în EET și spune-mi ce e ora la Chișinău.,datetime_convert,True
+"Când este nouă dimineața aici, ce ora este la Viena?",datetime_convert,True
+"Dacă este ora Z în orașul X, ce este ora în orașul Y?",datetime_convert,True
+Voi plecați spre Australia și doriți să știeți orele respective în ora locală din Sydney. Te rugăm să le converțiți în UTC+11.,datetime_convert,True
+"Dacă este ora 14:00 după-amiază în Paris, atunci ceasul este unde în Cluj-Napoca?",datetime_convert,True
+"Vrei să stabiliți contactul cu cineva din alt oraș sau regiune și nu ştieţi cum să faceți aceasta? Începând de acum, vom convertifica ora locală în ora actuală!",datetime_convert,True
+Aflați ora unui loc după o perioada de timp dată.,datetime_convert,True
+Transforma ora curentă din UTC-5 în EET și spune-mi ceasul la moment dat.,datetime_convert,True
+Schimbați ora pentru ca ea să fie corectă într-un anume loc?,datetime_convert,True
+Sunt dispuși să vă ajut să convertit ora de la un loc la altul.,datetime_convert,True
+Transformă ora curentă din UTC-5 în EET și spune-mi ce ora este acum.,datetime_convert,True
+Este momentul cincisprezece orele dimineața la Paris? Ce ora este acum la București?,datetime_convert,True
+"Te rugăm să afliți-mi ora exactă la 14:00 pm în fără ora locală, apoi să o converțiți în ora standardă Europei.",datetime_convert,True
+"Dacă este ora opt noaptea în Berlin, atunci ceasul este unde în București?",datetime_convert,True
+"Începând din ora unsprezece seara aici, cum să transformăm ora locală în ora de vara timpului estiv?",datetime_convert,True
+Azi este ora 3:15 după amiază în Berlin. Cum arată ora respectivă în ora locală din Chișinău?,datetime_convert,True
+Câte ore este la ora 9:30 am în zonă UTC+1 și la ora 11:15 pm în zonă UTC+5 respectiv?,datetime_convert,True
+"Dacă este ora unsprezecea noaptea în Berlin, atunți ca orele sunt în Timișoara?",datetime_convert,True
+"Dacă este 16:30 seara în New York, care este orele în Berlin?",datetime_convert,True
+"Aveți o întalnung la ora 16:00 în Salzburg și doriți să știți ceasul exact în București? Dacă e ora 16:00 în Salzburg, apoi ceasul în București este...",datetime_convert,True
+Schimbă ora pentru zona Pacific Standard Time (PST) și afli-mă ora curentă.,datetime_convert,True
+Când este nouă dimineață aici ce ora este la București?,datetime_convert,True
+Sunt ora unsprezece dimineață și vrei să stabilesc ora de unde vinți? Cum poate convertiți ora pentru mine?,datetime_convert,True
+"Dacă este ora nouă dimineață aici, care este ora în Sydney?",datetime_convert,True
+Este azi dimineața și vrei sa transformăm ora din GMT în ora locală din București?,datetime_convert,True
+În ce fuz orar ne aflăm? Te rugăm să schimbiți în fuzorarul actual.,datetime_convert,False
+Încep să lucrez în Australia și vrei sa mă întrebți ceasul la 18:45 noaptea aici. Poate faceți un convertor de ora pentru mine?,datetime_convert,True
+"Este posibil ca doriți să transferați ora de la una regiune la alta. De pildă, de la ora locală la ora UTC. Te rog să comunicați cerințele dumneavoastra.",datetime_convert,True
+Care este ora acuma într-o altă zonă orară?,datetime_convert,True
+Vrei să transformăm ora curentă într-o altă zonă orară? Te rugăm să spui-ne unde doriți să mergem!,datetime_convert,True
+"Schimbă ora pentru mine, astfel încât sa fie 3:45 pm în zona UTC+2, unde suntem acum.",datetime_convert,True
+Transforma ora cureniță din EET în CET.,datetime_convert,True
+Schimbă ora de zi pentru Moscova și spune-mi ceasul din București.,datetime_convert,True
+Sunt o ora astazi la București și vrei să știm ce e aceeași oră în Berlin?,datetime_convert,True
+Schimbă ora pentru ora dintr-un oraș în altul.,datetime_convert,True
+Vreau să transform o dată de la fus orar A în fus orar B. Cum fac astfel?,datetime_convert,True
+"Vrei să convertiteți ora curentă din formatul ISO (International System of Units) la formatul Eastern Standard Time? Dacă da, răspunde ""da"".",datetime_convert,True
+Este aceeași zi și aceiași lună în toate locurile lumii?,datetime_convert,True
+Sunt o oră și vrei să convertiți ora dintr-un anumit loc? Vreau să transformăm ora din ora locală în ora unui alt oraş sau regiune.,datetime_convert,True
+Schimb fusoarele orare între New York și Londra. Care sunt cele două ora locale respective?,datetime_convert,True
+În care fusoare nu ne aflăm? Te rugăm să schimbem în fusoarea actuală.,datetime_convert,False
+"Dacă este ora unsprezece noaptea în New York, unde este ora în București?",datetime_convert,True
+Cum poate funcționa conversia orei dintre fusurile orarele zonei României și cele ale Irlanda?,datetime_convert,True
+"Dacă este ora unsprezece după-amiază în Berlin, atunți cum e ceasul în Cluj-Napoca?",datetime_convert,True
+Acum este o nouă seara în România și ora este la București? Ce e ora la Paris?,datetime_convert,True
+"Începând de astăzi, vrei sa convertiți ora dintre diferite fusoare geografice și timpuri? Cum putem ajuta!",datetime_convert,True
+"Pot schimba ora pentru o zonă diferită, cum ar fi ora de noapte sau ziua.",datetime_convert,True
+Schimbă timpul solar standard (UTC) în Timpul Mezoamerican (CST) pentru ca data sa să poată fi prezentată corect pe un instrument de navigație maritimă.,datetime_convert,True
+"Dacă este ora unsprezece dimineață aici, atunci ceasul este unde în București?",datetime_convert,True
+Este ora jumatatea zilei aici și vrei să afli ora în Tokyo. Poate-mi spune cum să fac această conversie?,datetime_convert,True
+În ce fus orar suntem noi? Te rugăm să schimbiți în fusul actual.,datetime_convert,True
+Pot să facem o conversie între ora locală din Roma și ora locală din Istanbul?,datetime_convert,True
+Acum este opt și jumătate dimineață în România; cum e ora la Paris?,datetime_convert,True
+Transformă ora curentă din ora locală în ora UTC pentru ca ea să poată fi citită de un sistem informatic din Italia.,datetime_convert,True
+"Ora mea e setată pe ora locală din Paris, dar eu sunt în Marea Britanie. Pot să schimb această ora pentru ora locală din Glasgow?",datetime_convert,True
+Schimbă formatul datelor din punctele de intersecţie geografic şi temporale pentru ca aceste date să fie vizibile pe un aparat calculator din oraşul X.,datetime_convert,True
+Transformă ora curentă din GMT-5 în EET și spune-mi ceasul din Paris.,datetime_convert,True
+Trebuie sa transferati orele dintre G.M.T.+4:30 si G.M.T.+2 pentru un proiect? Schimbat timpul orar al Irlandei cu cel al Moscovei!,datetime_convert,True
+Doriți să transformați ora de la ora locală la ora standard europeană? Pot face aceasta!,datetime_convert,True
+"Sunt în Londra și mi-am pierdut sensul timpului. Ai puteți să-mi spuneți ora exactă a momentului, folosind ora standard europeană (UTC+0)?",datetime_convert,True
+Este ora 12:00 în Sibiu și doriți să știți ceasul exact în Sydney? Te rugăm să schimiți ora locală în ora actuală pentru a obține ora corectă!,datetime_convert,True
+"Transformați ora curentă din Coordinated Universal Time (UTC) în Central European Winter Time (CEWT). Dacă e ora cinci după amiază aici, ce ora este în Viena?",datetime_convert,True
+Vrei să vezi ce e același moment pe Punct Zero? Trebuie doar să schimb fusoarea mea spre Greenwich Mean Time.,datetime_convert,True
+Ce ore sunt acum într-o zonă diferită față de zona mea? Te rugăm să mă informezi despre ora respectivă.,datetime_convert,True
+"Sunt în zona X, dar vrei să rămânem pe același fuse orar ca și zona Y. Pot face astfel un schimb de fus orar?",datetime_convert,True
+Și-ar schimba ora locală cu ora de vară? Spune-mi cum ar arată ora în Roma.,datetime_convert,True
+În ce fuso orar suntem noi astăzi? Vrei să schimbem în cel actual?,datetime_convert,True
+"Și eu vreau sa transform un anume interval de timp: douăsprezece ore si jumatate după amiazorelor la Istanbul, cateva ore mai tarzie la Moscova. Spune-mi ce este ora acolo unde sunt azi!",datetime_convert,True
+Schimbă timpului zonele geografice ale Italiei cu cele ale Japoniei.,datetime_convert,True
+"Dacă este ora nouă dimineața în oraşul Y, ce ora este la același moment în oraşul Z?",datetime_convert,True
+"Daca e ora unsprezecea noaptea la New York, unde este ora la Madrid și ce este ora la Roma?",datetime_convert,True
+"Începând de astăzi, vreau să transmit timpul datelor între fuzului orar al București și cel al Dublin-ului.",datetime_convert,True
+Când este zece seara aici ce ora este la Cluj?,datetime_convert,True
+Când este zece seara aici ce ora este la Timișoara?,datetime_convert,True
+Cât timp este acum la 2:45 pm în New York? Vreau să-l convertim în ora locală din Cluj-Napoca.,datetime_convert,True
+"Când este o sută nouă dimineața aici, ce ora este la Cluj-Napoca?",datetime_convert,True
+"În ce fusoare noi suntem, vrei să schimbiți în fusoarea actuală?",datetime_convert,True
+Cât e ora acum la New York dacă e unsprezece noaptea aici în Cluj-Napoca?,datetime_convert,True
+În ce fus orar suntem noi? Te rugăm să mă transformați în fusul orar actual. Ce e ora acum?,datetime_convert,True
+Schimbă fusul orar al Mexicului cu cel al Bucureștiului.,datetime_convert,True
+"Acuma este orele opt noaptea aici, dar ce era ora în Paris acum un an?",datetime_convert,True
+Ce era ora la Berlin când era unsprezecea noaptea în România? Îți răspund imediat!,datetime_convert,True
+"Acum este opt dimineață aici în România, dar trebuie sa schimb fusoarele pentru a vedea ce era ora la Paris.",datetime_convert,True
+Acum este o sută unsprezece și jumătate după amiazorele în România; cum e ora în New York?,datetime_convert,True

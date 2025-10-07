@@ -1,0 +1,101 @@
+text,label,passed_revision
+Mən çalışırıyam amma sizin səsiliklə bağlı problem var. Bütün işlərə diqqət çəkmirəm. Səs keyfiyyətini aşağıda tutursanız xüsusilə yaxşı olardı. – (I am trying but there's a problem related to your volume. I can't pay attention to everything. It would be especially good if you lowered the sound quality.),audio_volume_down,True
+"""Mən sadələrə diqqət çəkə bilmirəm bu vollyumla. Necə eləyə bilsiniz?""",audio_volume_down,True
+"Qoyğunluğun üstündən keçməyin, bəlkə kimsi düşünür yenilə. Bütün gün sadəcə hövzə ilə cavab verirsiniz. Bu eyni zamanda başqa insanları pozur. Mən yalnız dinləyicidirəm, deməlisiniz. Qeyri-funksional bir zili yaratmayırsızsa, şükranlı olacam. -- (Translation: Don't ignore it, maybe someone thinks so. You are constantly responding to everything all day long. This also disturbs other people. I'm just listening, you need to say that. If you don't make a disruptive buzzing noise, I will be grateful.)",audio_volume_down,False
+Mən hələ də işləyirəm və hövzəndə olan lüğmün mənim konsantrimı pozur. Yaxşı olardı eürə sizin səsini bir dərəcədən azaltmasiniz.,audio_volume_down,True
+"Sənin hövzən (səsi) ətrafda yayılır və bütün şeyi eşidilib. İşimdə diqqətli olmaq çətinləşir. Sənsiz çox rahatdır, xahiş edirəm, səsin həcmini azalt.",audio_volume_down,True
+"Xanım/Qadın, mən artıq qıcıydıya başladım. Səsinizlə maraqlıyıram, lakin bir az daha sakit danışsanız, çox şükran bildirmiş olacam.",audio_volume_down,True
+"Xeyr, xeyr, bu da düz deyil. Sizin parlağınız ətrafdakılara zərərlidir. Lütfən, səs tonunu aşağı tuta bilərsiniz mi?",audio_volume_down,True
+"Başa yazıqdır, çox yüksəkdir. Əgər mümkündirsə, necə olursa? Mən rahat olmaq istəyirəm və bu səviyyədə işləmək mühəmməl məşğələtmədiyiniz üçün təhdit edir. Tizminizi bir qədər azaldıbsa dərc edin, razıyam.",audio_volume_down,True
+"Xeyr, cavab verin, lütfən. Voltajı bir az daşındırın, mən oxumağa çalışırıyam.",audio_volume_down,True
+"Sakit olsanız çox təşekkür edirəm, hörmətli! Sesiniz qulaqlarıma bitdiklə göstunur.",audio_volume_down,True
+"Hörmətli administrator, müziklərə baxırsam gözüm ağrıyır. Məsələni həlli etmək üçün sizdən xahiş edirik ki, sesin aşağı versinlər. Siz tapanıqlığınızla tərzidilmiş olun! -- (Translation: Dear administrator, my eyes hurt when I look at the music. We kindly request that you reduce the volume to solve this issue. May God grant you success!)",audio_volume_down,True
+"Sizi eşidiyəm, amma bu gün çox işim var və konsantratlanara bilmirəm. Səsinizdən uzağa gedəndə daxili düşüncələrimə qayıtmağa yardımçı olacaqsınız.",audio_volume_down,False
+"""Bacadan biraz daha sakit olun, please. Mən qulağıma çox yaxın gedir.""",audio_volume_down,True
+"Yoxlanılacaq bir şey olmadığından əmindəsiniz deyin, amma mənim diqqətim dağıldı. Sesinizi aşağı tutanda hələ də rahat olacam.",audio_volume_down,True
+"Menzilə görünən olub yüksəkdir, yavaş-yavaş sesi azaltmaq mümkün müdür?",audio_volume_down,True
+Mənim hörüncüm həyati çürüntüdən muziksidir. Bu səbəbdən özünüzü sakinsa ürəyim də sakitləşdirilərmi? Necə ola bilsin səs tonunuzu azaltmaq?,audio_volume_down,True
+"Dünən gecə çalışmışam, lakin sizin sesiniz o qeder güclü idi ki, oxumağı sakitliklə edə bilmədim. Bu gün sizdə ürəkdən başqa hara baxırsız? Sesinzi yavaşlatmağa nail olunacaq mı?",audio_volume_down,True
+"Xalqa təzyiq edirsiniz, sakit olsanız xeyirdirsiz. Volümet azaldaq?",audio_volume_down,True
+"Üzrxin edirem, amma mənim üçün bu səssiz deyil. Səsi qulağımda dayanıb, işləməkdən yayınırıyam. Mümkünlüyü varsa, lütfən, səsini aşağı tutsanız şükranlı olacam.",audio_volume_down,True
+"Xüsusi olaraq, bu görüşdə söhbət gedən parlaqlıq mənə problem yaratdı. Səsinizdən daha sakit çıxaracaqsınızsa şərəf kimi düşünürəm.",audio_volume_down,True
+"Başıma gəlir məni narahat edən bir şey var. Sizin musiqiniz çox sərtdir və mən işləyə-işlərəm vaxt tapmaq çətinlik çəkirdim. Yaxınlığa daha az qulaq asırsızsa minnət olacam. -- (Translation: There’s something bothering me. Your music is too loud and I had difficulty finding time to work. If you could turn it down slightly, I would appreciate it.)",audio_volume_down,True
+"Qoy sesin bir az enişkarlansın, mən yaxşı eşitmirəm.",audio_volume_down,True
+"Dostum, cavab tapmaq çətin mənim üçün. Baxışlarınızı sakit formada ifadə etməyiniz hörmətli olar. Volume-u necə aşağı ala bilərəm?",audio_volume_down,True
+"Yaradığım kitabxanada oxuyurdum və mənim üçün müalicəyə uyğun deyil. Sesinizin hərəkəti yenidən başlayır. Çox sağ olun, lakin sesi necə azaltmaga nail ola bilməlisiniz.--(I was reading in my library and it isn't suitable for treatment for me. The movement of your voice starts again. Thank you very much, but you need to figure out how to reduce the sound.)",audio_volume_down,True
+Dünən gecə film izləyirdim və yanımda olan insana volumu qoyanlar haqda yazmaq istədim. Volumun o höcmədə olması mənim diqqət dağınıqlığına səbəblənib. Playtstenddə bir neçə dəfə qaldırıb azaldırılmışdı. Yaxşı olardı ki siz də bu işi görmüsünüz.,audio_volume_down,False
+"Xanım/Qadın, mən çox narahatam və səs sizin üçün çox yuxarısıdır. Əgər mümkündirsə, necə olur səsinizlə daha sakit olsanız şükran bildirirəm.",audio_volume_down,True
+"Dəri üzüm kimi gəlir, həmişəki şəkildə yaxşı deyilir. Bir necə daxili müştərilik göstərir, ona görə isə kənidəki hər şey tamamilkən başa düşülüb görmürmüşdür. Sesinizi yeniden qurması mümkün olacaqmı?",audio_volume_down,False
+"Uğurlar arzulayan dostum, sən o qədər dağa oxuyursan ki, sakit olmayıram. Lütfən, sesi biraz tökmüş olur, necə? -- (Translation: Friend who wishes me luck, you're reading so loudly that I can't relax. Please, can you tone it down a bit?)",audio_volume_down,True
+"Mən çox sakitə oxuyuram və kitabımın həşməsinin səsini eşidirəm. Əgər mümkündirsə, cavab vermək üçün volümü biraz azaldıra bilərmi? Təzzüd edirsiz sağ olun.",audio_volume_down,True
+"Bacarıram menden səsin aşağı etməsini xahiş edim, yaddımlanmağı çətinliklə danışmaqdan qabağımda dayanır.",audio_volume_down,True
+"Mən çox sakitə oxuyuram və kitabın həşməsi mənə azacıq duyulur. Əgər mümkündirsə, səsilinizi biraz aşağı etmək olar? Təzzüd edin, sevinirəm.",audio_volume_down,True
+"Ses səviyəsini necə aşağısalmaq olar? Mən çalışır, amma heç başa düşmürəm.",audio_volume_down,True
+Bu iş yerindəki başqa insanlara da hövzələnməkdən əziyyət edirəm. Sənizlən sesinizlə düzgün görünmürəm.,audio_volume_down,False
+"Ürəyim döşdüyünə görə, səsınızı bir az da sakitləşdirin, pleas. Volume-u necadaşağı vurmalıyıq?",audio_volume_down,True
+Mən sizlə çıxış etdiyim vaxtlarda sizin səsinizlə əks-sahədən zili eşidirənlərim var. Bu da mühitə maneə törädiyə malikdir. Lütfen səsin tonda düzgünlük saxlayırsanız dərica yardımları verib olun.,audio_volume_down,False
+"Bunu demək istəyim odur ki, sadəcə sizə çatdırılmaq üzrə olan mesajlarınızı oxumağın daha rahat olması üçün səsilinizi biraz daha aşağı tura bilersiz? Teşekkürlər öncü olacğa!",audio_volume_down,True
+"Elaqenize gore, ses seviyesini azaltmaq necesiz?",audio_volume_down,True
+"Sakit olun, yoxsa bu söhbəti davamlandırmaq mümkün deyil. Please, volume-u azaltın.",audio_volume_down,True
+Salam! İş yerində çalışırığımla bağlı problem yaşayıram. Sizin sesiniz çox da asanlıqla eşidilə bilir və heç kim öz işlərə diqqət tapa bilmir. Eyni zamanda tormozlanma var. Siz buna reaksiya verersiz?,audio_volume_down,False
+"Yuxuma mane olur, çox dağağırıcıdır bu səslər. Baxalım, volume-unu necə azaltmaq olar ki, yatım sakit olsun. Şükürlüyümüz var!",audio_volume_down,True
+"Bacadan biraz daha sakit olun, tezi edirseniz sevinərəm.",audio_volume_down,True
+Mən qorxdulamağıma səbəblərdən biri də sizin yüksək səs sizdir. Bir az sakit danişanda hələmələrini bilsəm razıyam. Volume-u düşürsünüz mü?,audio_volume_down,True
+"Xahiş edirəm, səsiliklə bağlı problem yaşayıram. Səsinizi biraz daha sakitləşdirəndə rahatlaşacam. Tezi mövzuda köma göstərmək istərdiniz?",audio_volume_down,True
+Sizin sistemdəki audio çıxığı çox güclüdür. Mümkün olan minimum səvərə çatdırmaq üçün ehtiyatlı şəkildə volume-u düşürmüşəm. Lakin hələ də ideal deyil.,audio_volume_down,True
+"Qürurla danışırsınız ama bu volyum həyatıma təhdiddir. Lütfen, ehtiyatlı olsanız!",audio_volume_down,True
+Başa düşmürəm bu yüksək həvəsiylə. Lütfen sesinizi bir qədər aşağı çəkirsinizsə dəmin.,audio_volume_down,True
+"Xeyr, bu anda tez-tez duyğuram, sızıntı olur, sesin tutulmasını xahiş edirəm.",audio_volume_down,True
+"Baxırsam, siz özünüzü çox hövviyyətlə danışıyorsunuz. Ehtimal ki, mənə bu addımları açıqlamağı unutmuşunuz. Xahişim odur ki, xatırlasınız və səs miqyassasını artırmaqdan vaz keçin-- (Let me see, you are speaking quite pompously. Perhaps you forgot to explain these steps to me. My request is that you remember and give up increasing the volume scale.)",audio_volume_down,False
+"Ürəyim tez döşüyüb, hövzələrə baxırsam da, hər şey başa düşülmür. Səssiz bir atmosferdə daha yaxşı hiss edərcəyinə əmindəyəm. Səsinizi aşağı tutsaız nice olurdu?",audio_volume_down,True
+"Xeyr, çox yüksəkdir. Məndən özünüzü korumaq üçün sızıntı qaldırırsınız. Lütfən, sesinizi azaldaq.",audio_volume_down,True
+"Yaradılmış audio mesajda səsil hələ də çox yüksəkdir. Bu səbəbdən anlamaqda çətinlik keçirilib. Lütfən, səsilinizin səviyəsini necəki yarsa da, düşürmüşünüzü istifadə edirik.",audio_volume_down,True
+"Başıma ağrı-acım var və yüksək səslərdə eşitdikdə daha da narahatlaşıram. Lütfən, səs tonunu necəki daha düşük etmək olar?",audio_volume_down,True
+"Bacadan biraz daha sakit olun, tezi edirseniz sevinərəm. Mən yaxşı eşitmirəm.",audio_volume_down,True
+"Yataq odası içində oturduğum vaxtlarda, səsiniz ağacların şüşəsi kimi gəlir. Qalxanınızı aşağısalmaq çox vacibdir, bəribar ehtiyacı var. İstirahatim üçün bunu düşünün, plax.",audio_volume_down,False
+"Sizi eşitdiyimi aşmağa çalışıram ama sizin parlaq söhbətiniz hələ də başqa insanları rahatsız edir. Bəlkə özünü duyğun müalicəsi almalısınız? Amma ciddi şagirdi, cavab vermək üçün volunu azaldağına nail olur musunuz?",audio_volume_down,False
+"Səninlə danışmaq istəyim var, amma mənim eşidilməmimdə problem yarandığını düşünürəm. Sesini azaltmağı bacaraq sağ olun.",audio_volume_down,True
+"Sizi narahat etmək istemirəm, amma məşğul olduğum işi oxumağa çalışırıram. Lütfən, vosunuzu bir az azaltdırsa minnaddan olacamsız.",audio_volume_down,True
+"Menden ozunuze qebul edin, cox yuxarumisiniz, esitmem olurdu. Sesinizi kecirdeye bilersiz?",audio_volume_down,True
+"Mən başqa insanlarla görüşüb danışırıram, amma səsınız çox duyulur. Lütfən, sesinizi aşağı salın ki, biz daha yaxşı eşitək. Teşekkür edirem!",audio_volume_down,True
+"Sesinizin ustunlugunden narahatam oldugum ucun, sesi azaldirirsam sevinacem. Tehsirelemediyinz deyen mesajim var.",audio_volume_down,True
+"Məni özünüzlə danışdırmaq istiyirem, lakin sizin səsınız çox yuxarındadır. Sesinizin voltunu kicikdirsəyiniz xosuna gedər.",audio_volume_down,True
+"Bacadan biraz daha sakit olun, tezi edirem.",audio_volume_down,True
+"Sizlərin hərəyinin üstündən parlaqlığı var. Bu dərcdə süzülən və zili hissidir. Sizi bu barədə bilgiləndirmək istəyim var ki, sesi azaltmağa çalışın.",audio_volume_down,True
+"Mən sakitləşməyə çalışıram, amma parlağınız çox yuxarıdır. Əgər mümkündirsə, necədür ki səsini biraz aşağı salmaq olar? Teksdi rahat oxumağı istirab edirəm.",audio_volume_down,True
+"“Bu musiqi çox güclüdü! Baş ağrıması başlayır. Please, volume-u azalt.”",audio_volume_down,True
+"Sözümünlə razıdır, səs qulağıma zərərlidir. Çox sakitləşdirin şalını, hörmətli.",audio_volume_down,True
+"Başa yazıq olub, çox yüngəlməsən? Bir az aşağı salmaq olar həyatı?",audio_volume_down,True
+Menzilində çalışırıyam amma yüksək səviyyədə başqa insanlardan da səs gəlir. Volume-u bir qeyrik aşağı etmək mümkün müdür? Çox sağ olun!,audio_volume_down,True
+"""Qoltuğumu sönük salıb, bacım. Volume-u bir az düşürsə sevinərdim.""",audio_volume_down,True
+"Sizinlə əlaqə saxlanmaq üçün İstifadə Edilən Messenj-də sizin səsiniz çox qoruxdur. Birbaşa seçimi mümkündüsü olsa, daha az gürültülü olmasını arzu edirem.",audio_volume_down,False
+"Necə görünür, sizin səsiniz birbaşa mənim kərvinə tökülüb dayanır. Çalışdığım konsentrasiyanı pozur. Eviyinizdən gələn səs gücləndirilmir saxsina, üstünlikləsindən sadalanması xeyirdirsə, fərqlərə başqa yolu tapaq.",audio_volume_down,False
+"Bir nece saniyeli veziyyet yaratiram, onda soz dediyim goruner, amma sizin sesiniz bele cox basirdi ki, hecbir sey necere olmayib. Esidilib-esmidigine sorusam lazimdi.",audio_volume_down,False
+Mən bu sahada çalışırıyam və hər kəsi rahatlığını korumağı vacib tuturam. Başqa insanlara da belə davranacaqsınız desek hölgərirov edərdim. Sesini yüngürməsin – niyə? -- (Translation: I am working here and it is important for everyone to maintain their comfort.  I would suggest you treat others similarly. Could you please lower the volume - why not?),audio_volume_down,True
+"Dostum, sən bir qədər böyrük hövdlə danışırsan. Məsələn, mənim üçün cavab yazarkən səsilinizi azaltmağı xidmətlə bilərdiniz. Çox sağ olun!",audio_volume_down,True
+"Cox sagol, amma sesin bir az da cixarsan daha rahat olacaq.",audio_volume_down,True
+"Cox sagol, cavab verin tezlikle. Amma bir anlik ucun, sesinizi necden azalda bilersiz? Sehrli olmur mu?",audio_volume_down,True
+"Cox sağ olun, amma sizin sızıltınız mənə qulaqlarıma sakitliyi gətirmir. Əgər mümkündirsə, necəki bir az daha aşağıya ayarlaya bilərsiniz?",audio_volume_down,True
+"Məsələ ilə maraqlanılırəm, amma sizin səsləriniz çox yuxarıdır. Səsinizi necə aşağısalmaq olar?",audio_volume_down,True
+"Sizin cavablarınızla maraqlıyıram, ancaq sesinizdəki dinamika bəhrələnmədiyim idman hissidir. Əgər mümkündirsə, səs tonunu yumşaldağa cəhd edin. Teşekkür edirem!--(I am interested in your answers, but the dynamics in your voice are a sporty feeling that doesn't interest me. If possible, try to soften the tone of the voice. Thank you!)",audio_volume_down,True
+"""Sakit olsanız mara olmazdı. Volume'u aşağısalmaq mümkün müdür?”",audio_volume_down,True
+"Xanım/Qadın, mənə zövqlü olsanız, sesinizi biraz azaldıra bilərsiniz? Məndə narahatçılıq yaradır. -- (Madam/Lady, if you don’t mind, could you please turn down your voice a little bit? It's bothering me.)",audio_volume_down,True
+"Uğurlar xatirəsinə, səs səhifəni azaltmaq mümkün müdür? Bu işi görmüyə nail ola bilməyəcəyinə əmin olmayacam.",audio_volume_down,True
+"Başıma sakitləşdirici bir atmosfer yaratmaq olar təsadüfən. Sesiniz çox yüksəkdir. Yaşayanda qıcıdır. Lütfen daha yavaş danışa bilersiz? -- (It would be nice to create a soothing atmosphere accidentally. Your voice is too loud. It irritates when living. Please speak slower, if possible?)",audio_volume_down,False
+"Qürurla qeyd edirik ki, biz evdə otururuq və başqa insanlarla söhbət etməliyimiz var. Sizə bir yardım edin, sesinizi sakitləşdirinib, hörmatlı davranılsın.",audio_volume_down,True
+"Dostum, bura baxanda narahat oluram. Səsin qulağıma bitdikcə oxşar, baş ağrısı başlayıb. Necə olarsa, səni biraz daha yavaş danışa bilməyecən?",audio_volume_down,True
+"Sizinlə söhbət etmək istərdim, ancaq vosiyerinizdəki səsilik artıbdı. Biraz sakitləşdirib verilmirseniz, razı olmayacam.",audio_volume_down,True
+"Bu podcast-i dinlənirəm, lakin cavab verdiğiniz hallarında çox sıradan gəlir. Düşünsündü, belə olduqda, insanlar onunla danışa bilmirlər. Çox minnädarlıq olacam, eyni zamanda anlayacaqsız, ki ümumilikdə insanların axşamları yatma vaxtına uyğunlaşdırılmalıdır. Volume'u azaltırsanız çox təşekkür edirəm!",audio_volume_down,True
+"Xahiş edirəm, müalicəni tamamlamaq üçün sizin sesinizin həcmini azaltraq göndərin. Başqa halda, mesajları oxumağı qeyri-saddەتli etməliyik. Çox sağ olun!",audio_volume_down,False
+"Ustadım, müzik yüksəlmişdir, mən çalışır am filan işləmir. Mümkün olduğunca, daha aşağıya çevirməyi xahiş edirik. Sizin yardımınız əladı qiymətlidir.",audio_volume_down,True
+"Uğurlarınız olsun, ancaq eyni zamanda, məni təhdit etdiyinizin hissini verirsiz. Eşitmə müşkülata malik olduğum üçün, pls sesiniz qısaltılmasını rica edirik.",audio_volume_down,False
+"Yox, maraqlı deyil, o səs ilə çalışmaq çətindir. Bütünlükdə, ümumiyyətlə səs tonunuzu daha az güclü etməyə nail ola bilersiz?",audio_volume_down,True
+"Qoy, mən biraz dinlənə-dinlənə özümü yaxşı hiss edirəm. Qalxdırıcı deyil, lakin sadəcə tonda dəyişiklik etmək olar, alovlu olmadığını düşünürəm.",audio_volume_down,False
+"Xeyr, bu səviyyədə çox yüngül deyil. Necədirsə biraz azaldırsan? Lütfən.",audio_volume_down,True
+"Bu məqsədə uyğun olmayan səsilikdir. İstifadəçinin gözətindiyi halda, volume-u aşağısalın. Əgər bunu edə bilməyibsizsə, mənə yardım edin.",audio_volume_down,True
+"Zalimetməyiniz mənim üçün problem yaradır. Başqa insanlara da bu mesajı göndərdiyim halda, sızıntını azaltın, xahiş edirik.",audio_volume_down,True
+"Hərdən çalışdığım kompüterdəki audio mesajların çox güclü olduğunu görürəm. Başqa proqramlarla uğuruyluq çatar, ona görə də volumi düştürəndən sonra yuxarıdakı mikrofonu silib atın. Bu cümləni anlamağı qeyri mümkündür. Ancaq baxa, elə etsən o zaman yaxşı olacaq.",audio_volume_down,False
+"""Xeyr, bacadan məni çağırmayın! Bu səsiliklə oxumağa çalışırıyam, lakin yox!""",audio_volume_down,False
+Məndən başqa heç kim bunu eşitmələrini istəməmişdim. Səsi bir necadək aşağı ala bilərsən?,audio_volume_down,True
+"Sizi sevirəm, amma sizin müziğiniz mənim üçün problem yaradır. Məndən soruşmadan özünüz də uğraşdırırsanız, baş verən hallarını anlarsınız. Çox sağolun, lakin sesin az çıxarsa yaxşı olar.--(Translation: I love you, but your music is causing problems for me. If you struggle yourself without asking me, then you understand what happens. Thank you very much, but if the sound were lowered, it would be better.)",audio_volume_down,True
+Bunu yenidən eşitmək mögullundur. Ehtiyatlılığım çoxallaşır. Qorxu hissi yaradır. Sızdırılmanı arzulamadam; lakin sessizliyin artırılmasına ehtiyac var.,audio_volume_down,False

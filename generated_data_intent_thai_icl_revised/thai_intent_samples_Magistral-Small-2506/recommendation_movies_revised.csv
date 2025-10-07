@@ -1,0 +1,101 @@
+text,label,passed_revision
+ชื่อหนังแอร์เอ็มซีเรย์ วางจำหน่ายเมื่อไหร่ครับ,recommendation_movies,False
+ช่วยหาภาพยนตร์ฝรั่งเศสที่จัดแสดงในปี 2023ได้ไหม,recommendation_movies,True
+ฉันอยากดูหนังการต่อสู้ญี่ปุ่นที่ดีที่สุด,recommendation_movies,True
+บอกฉันหน่อยหนังสยองขวัญที่เพิ่งออกมาและถูกวิพากษ์วิจารณ์เป็นอย่างดี,recommendation_movies,True
+ข้อเสนอหนังแอร์ริฟฟิกส์ดีๆที่สามารถดูกับครอบครัวในวันหยุดได้,recommendation_movies,True
+"ใกล้ๆฉันมีภาพยนตร์อะไรที่กำลังฉายและได้รับคัดเลือกเป็น ""ฮิตของเดือน""",recommendation_movies,True
+บอกฉันหนังสัตว์น้อยที่ทำรายได้สูงสุดในปีปัจจุบัน,recommendation_movies,True
+"ความคิดเห็นของคุณว่าภาพยนตร์ไทยแห่งปีนี้จะเป็น ""นางฟ้าในข้อความ"" หรือไม่",recommendation_movies,True
+ภาพยนตร์ไทยที่รับชมมากที่สุดปีนี้หัวใจอะไร?,recommendation_movies,True
+olly คุณมีภาพยนตร์ผจญภัยที่น่าดูกว่าแนะนำให้ฉันดู,recommendation_movies,True
+บอกฉันไปซักหน่อยถึงภาพยนตร์โรแมนติกที่ได้รับความนิยมสูงสุดในเทศการภาพยนตร์กรีนวิลด์,recommendation_movies,True
+คุณเชื่อว่าหนังเอ็คชั่นอเมริกันปีนี้จะเป็นของฉันไหม,recommendation_movies,True
+olly แนะนำหนังสยองขวัญที่มีความน่ากลัวมากๆ ให้ฉันดูได้ไหม,recommendation_movies,True
+แนะนำภาพยนตร์โรแมนติกที่มีเสียงตอบรับดีจากผู้ชมล่าสุด,recommendation_movies,True
+ฉันอยากดูหนังโรแมนติกที่เข้มข้น ช่วยแนะนำให้ฉันด้วย,recommendation_movies,True
+บันทึกชื่อภาพยนตร์สัญชาติไทยที่ทำรายได้สูงสุดในปีปัจจุบัน,recommendation_movies,False
+olly แนะนำภาพยนตร์ภาคต่อของซุปเปอร์ฮีโร่ใหม่ที่กำลังถูกพูดถึงมากไหม,recommendation_movies,True
+ใครบอกฉันว่าภาพยนตร์โรแมนติกไทยที่ออกปีนี้ไหนดีที่สุด,recommendation_movies,True
+ช่วยแนะนำภาพยนตร์การพยาบาลที่มีความเร้าใจและสมัยใหม่ให้ฉันด้วยครับ/ค่ะ,recommendation_movies,True
+ภาพยนตร์ไทยเรื่องใดที่เป็นฮิตสูงสุดในเดือนนี้,recommendation_movies,True
+แนะนำหนังแอ็คชั่นชาวไทยที่ไม่ซ้ำกับงานอื่นที่ฉันเคยดูไปแล้ว,recommendation_movies,True
+คุณสามารถแนะนำน้ำใจแสดงทางภาพยนตร์ที่เหมาะสมกับเด็กในวงเยาว์,recommendation_movies,True
+olly ภาพยนตร์เด็กท่านั้นกำลังแสดงอยู่ไหนในประเทศไทยปัจจุบัน,recommendation_movies,True
+แนะนำหนังโรแมนติคที่มีเนื้อหาเบาๆให้ฉันดู,recommendation_movies,True
+คิดว่าหนังอิงประวัติศาสตร์ไหนจะเข้ากับฉันบ้าง,recommendation_movies,True
+แนะนำภาพยนตร์ความรักที่ออกเดือนนี้สักตัว,recommendation_movies,True
+โอลลี่ ปัดหมายชื่อภาพยนตร์ไทยที่ไม่ใช่โท๊ะเรือเท่านั้น,recommendation_movies,True
+ความเห็นของคุณว่าหนังสารค้าในวันนี้ดีไหม,recommendation_movies,True
+ใกล้ๆฉัน มีภาพยนตร์ญี่ปุ่นฉายอีกไหม,recommendation_movies,True
+คุณสามารถแนะนำนักแสดงหลักและเนื้อหาของภาพยนตร์แอ็กชันใหม่ที่เข้าฉายวันพุธไปได้ไหม,recommendation_movies,True
+olly ภาพยนตร์ที่ถูกใจฉันมีอะไรบางเรื่อง,recommendation_movies,True
+มาแรงไหม วรรณกรรมไทยที่เข้าสู่โลกภาพยนตร์อย่างสมบูรณ์แบบ,recommendation_movies,False
+หนังคอมเมดี้ไทยไหนที่ได้รับการวิจารณ์ว่าเป็นเอ็มเจออีกแห่ง,recommendation_movies,True
+คุณช่วยแนะนำภาพยนตร์สยองขวัญที่ไม่มีเลือดและผี แต่เป็นความเสียหายทางจิตใจอีกทีน้า,recommendation_movies,True
+ช่วยแนะนำหนังหัวเราะให้น้องๆดูได้ไหมครับ,recommendation_movies,True
+"ความเห็นของคุณว่า ""สารวัตรจิตวิทยา"" เป็นหนังที่ฉันควรรักหรือไม่",recommendation_movies,True
+คุณคิดว่า หนังการทหาร จัดว่าดีน้อยหรือมาก?,recommendation_movies,True
+ช่วยบอกฉันหัวข้อของหนังสยองขวัญที่ได้รับการตอบรับดีที่สุดในปีนี้,recommendation_movies,True
+คิดว่าจะเหมาะกับคนที่ชอบภาพยนตร์แฟนตาซี่ในระดับสูง เช่น ดาบมาร รุ่น 2,recommendation_movies,True
+ช่วยแนะนำภาพยนตร์สยองขวัญจากญี่ปุ่นให้ฉันดูได้หรือไม่,recommendation_movies,True
+คุ้นชอบภาพยนตร์โรแมนติกรึ? แนะนำใหม่ๆมาให้ฟังด้วยครับ,recommendation_movies,True
+ว่ารวมกันหน่อยภาพยนตร์ไทยแบบผจญภัยที่ออกในปีนี้,recommendation_movies,True
+olly แนะนำหนังไทยซับไทใหม่ที่ได้รับความนิยมล่าสุดให้ฉันดู,recommendation_movies,True
+"olly ภาพยนตร์ แนะนำให้ฉันดูภาคต่อของ ""องค์หลวง"" ได้ไหม",recommendation_movies,True
+หลุดรายชื่อหนังสามัญประจำปีที่คนทั่วไปจะชอบดูมากที่สุด พร้อมกันนั้นรวมภาพยนตร์ไทยด้วยไหม,recommendation_movies,True
+มีหนังอะไรมาค่ายนี้ที่พึงชมได้อย่างมาก,recommendation_movies,True
+มือใหม่แห่งฮอลลีวู้ดที่เกิดขึ้นภายหลังปี 2023 รวมทั้งสิ้น,recommendation_movies,False
+หนังไทยไหนเป็นที่พูดถึงกันมากในปีนี้บ้าง,recommendation_movies,True
+แนะนำหนังโรแมนติกรุ่นใหม่ที่ออกเมื่อวันพุธไปๆ เพื่อทำความรู้จัก,recommendation_movies,True
+โปรดแนะนำภาพยนตร์โรแมนติกรุ่นใหม่,recommendation_movies,True
+คุณช่วยแนะนำหนังฝรั่งดีดีให้ฉันดูได้ไหม,recommendation_movies,True
+ว่าชื่อภาพยนตร์ไทยที่ประสบความสำเร็จในปีนี้,recommendation_movies,True
+แนะนำภาพยนตร์วิทยาศาสตร์ซึ่งมีเรทติงสูงจากผู้ชมทั่วโลก,recommendation_movies,True
+มีหนังไทยใหม่ที่ได้รับรางวัลระดับนานาชาติอยากดูอะไรก่อน,recommendation_movies,True
+olly ภาพยนตร์ รอมแคท ที่มีค่าอรรถศาสตร์สูง แนะนำให้ฉันดูก่อน,recommendation_movies,True
+olly มีภาพยนตร์ญี่ปุ่นอะไรมาแสดงในประเทศไทยระยะหลังบ้าง,recommendation_movies,True
+ครั้งนี้ฉันอยากดูหนังสัตว์ทะลุโลกใหม่,recommendation_movies,True
+เล่นหนังที่ฉันชอบเช่น แฟนเดย์ แฟนซานด์,recommendation_movies,True
+โปรดแนะนำภาพยนตร์แอ็กชั่นที่ฮิตในปีปัจจุบัน,recommendation_movies,True
+olly หนังสยองขวัญที่ดีๆมีอะไรครับ,recommendation_movies,True
+ค้นหาภาพยนตร์ญี่ปุ่นคลาสสิคที่ฉันควรรู้จัก,recommendation_movies,True
+ถ้าฉันชอบหนังการต่อสู้ บอกฉันภาพยนตร์อเมริกันเรื่องใด,recommendation_movies,True
+หนังผจญภัยที่ฉันสามารถดูกันด้วยได้ไหม,recommendation_movies,True
+olly แนะนำภาพยนตร์ฝรั่งเศสดีๆให้ฉันดูได้ไหม,recommendation_movies,True
+เอาชื่อหนังอเมริกันที่ได้รับการต้อนรับจากผู้ชมทั่วโลกในปีนี้มาแสดง,recommendation_movies,True
+แนะนำภาพยนตร์ฝรั่งเศสที่เข้าประเดิมในประเทศไทย,recommendation_movies,True
+ความคิดเห็นของคุณเกี่ยวกับภาพยนตร์ฮอลลีวู้ดใหม่,recommendation_movies,True
+olly แนะนำภาพยนตร์สนุกๆให้ฉันดูได้ไหม,recommendation_movies,True
+ภาพยนตร์ญี่ปุ่นที่ถูกวิจารณ์ว่าเหนือระดับออกเมื่อครั้งใด,recommendation_movies,True
+ข้อเสนอหนังญี่ปุ่นที่สั้น แต่เต็มพลังและขึ้นรายชื่อโอสการ์ปีนี้,recommendation_movies,True
+olly จักรพรรดิ์ ราชาเสือ วงศ์จักรี สวยเป็นหนังดีไหม,recommendation_movies,True
+olly ภาพยนตร์อะไรมาแรงและได้รับความสนใจมากๆขณะนี้,recommendation_movies,True
+ใกล้ๆฉัน มีห้องภาพยนตร์แสดงภาพยนตร์ไทยอะไร,recommendation_movies,True
+โปรดแนะนำภาพยนตร์จีนรุ่นใหม่ที่ได้รับการ 評 judgments จากพันธุ์ชน film,recommendation_movies,True
+บอกฉันหน่อยเรื่องหนึ่งที่เป็นภาพยนตร์แอ็คชั่นที่ถูกผลิตในปีปัจจุบัน,recommendation_movies,True
+ปัจจุบันมีภาพยนตร์ญี่ปุ่นซึ่งแสดงอย่างแพร่หลายในประเทศไทย,recommendation_movies,True
+คุณมีหนังโรแมนติกที่เหมาะสมสำหรับคนอายุ 30-40 ปีใช่ไหม,recommendation_movies,True
+"ความคิดเห็นของคุณว่าหนังเรื่อง ""เด็กเข้ม"" ดูดีไหม",recommendation_movies,True
+หลังจากดูหนังนั้นได้ไปแล้ว โปรดแนะนำนั้นมาก็ค่ะ,recommendation_movies,True
+แนะนำหนังการ์ตูนที่มีเนื้อหาเร้าใจ,recommendation_movies,True
+ช่วยแนะนำภาพยนตร์แฟนตาสีที่เหมาะแก่เด็กได้ไหม,recommendation_movies,True
+อลี่ ยอดหนังแฟนตาซีของปีนี้มีอะไรบางเรื่อง,recommendation_movies,True
+ภาพยนตร์ผจญพยาธิใหม่ที่ออกเมื่อวันเสาร์ที่แล้วมีรายละเอียดอย่างไร,recommendation_movies,True
+เวลาเย็นวันอาทิตย์ ฉันอยากดูหนังโรแมนติกดีๆ,recommendation_movies,True
+ความเห็นของคนอื่นว่า หนังซึ่งเป็นซีรีส์ทั้งหมด จับใจไปหรือไม่,recommendation_movies,True
+แนะนำภาพยนตร์แฟนตาสีที่ถ่ายทำจากนวนิยายชื่อดัง,recommendation_movies,True
+หนังทริลเลอร์ที่ประเสริฐสูงมีอะไรบ้าง,recommendation_movies,True
+olly แนะนำภาพยนตร์ฮอร์โรอร์ที่น่าตื่นเต้นให้ฉันดู,recommendation_movies,True
+ใกล้ๆ ฉันมีหนังอะไรมาจากเจ้าแก๊งค์ โครงการปฏิบัติการสืบทอด,recommendation_movies,False
+ผมอยากดูภาพยนตร์ไทยใหม่ที่กำลังฮิตในสนามเสียง,recommendation_movies,True
+แนะนำนับภาพยนตร์โรแมนติกที่สนุกๆให้ฉันดู,recommendation_movies,True
+เวลาฉายหนังคืนนี้ในโรงภาพยนตร์ลีกส์,recommendation_movies,True
+olly แนะนำภาพยนตร์ฝ่ายตรง ที่เหมาะสมสำหรับคนรักความรู้สึกโรแมนติค,recommendation_movies,True
+olly ชื่อหนังไทยดีๆ ใหม่ไม่ใช่,recommendation_movies,True
+โอลลี่ ใกล้บ้านฉันมีภาพยนตร์เรื่องไหนถ่ายมาก่อน,recommendation_movies,True
+บอกฉันหนังสยองขวัญที่มีเรตติ้งสูงจาก IMDB,recommendation_movies,True
+olly แนะนำภาพยนตร์ไทยที่ดีๆให้ฉันดู,recommendation_movies,True
+แนะนำภาพยนตร์ไทยประเภทเอ็กชันที่ออกในปีนี้,recommendation_movies,True
+แนะนำภาพยนตร์ระทึกขวัญใหม่ที่เหมาะสำหรับคนไทย,recommendation_movies,True
+คิดว่าคณะดูหนังเรื่องไหนจะดี,recommendation_movies,True

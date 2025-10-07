@@ -1,0 +1,109 @@
+text,label,passed_revision
+"Spiel den Roman ""Die Geschichte"" des Hörbuchs fort.",play_audiobook,True
+Spiel den Audiobearbeiter auf Wiederholen einstellen.,play_audiobook,True
+"Spielen Sie noch einmal ein Kapitel mehr von ""Hörbuchtitel"" aus dem Band ""Bandname"".",play_audiobook,True
+"Setze die Wiedergabe des Hörbuchs ""Richard David Precht - Die Sprache ist unser Schlüssel zum Verstehen"" fort wo wir aufgehört haben.",play_audiobook,True
+Führe den letzten Anhören des Audiobuchs fort.,play_audiobook,True
+"Fährt mit dem letzten gehörten Hörbuch fort, ich will den Rest noch hören!",play_audiobook,True
+"Öffnen Sie den Audiobuch ""Reihe des Hörbuchs"" und spielen Sie ihn aus bis zum Ende.",play_audiobook,True
+"Bitte öffnet Audible und spielt den Audiobuch fort, den ich bereits gehört habe.",play_audiobook,True
+"Bitte öffnen Sie Audible und spielen Sie den Titel ""Titelname"" vom Hörbuchband ""Bandname"".",play_audiobook,True
+"Fahrerisch setz dich für weitere 30 Minuten ins Hörbuch ""Die Geschichte meines Lebens"".",play_audiobook,True
+"Spiel das Hörbuch ""Der Gott der Kleinen Dinge"" von Arno Geiger nochmal durch, wenn es geht.",play_audiobook,True
+Spiele das nächste Kapitel aus dem Roman-Hörbuch ab.,play_audiobook,True
+Fährt mit dem letzten gehörten Hörbuch fort.,play_audiobook,True
+"Spiel das Hörbuch ""Der Dschungel"" von Audible weiterhin.",play_audiobook,True
+Schalte auf den Ausgangsstand des vorherigen Hörbuchs um.,play_audiobook,True
+"Bitte öffnen Sie den Audiobauhaus-Player und spielen Sie das Hörbuch ""Wie das Leben so schön ist"" weiter, wo wir aufgehört haben.",play_audiobook,True
+"Öffne das Hörbuch ""Mein erstes Hörbuch"" für den Spielen.",play_audiobook,True
+"Fahre mit dem letzten Hörfilm ""Krieg der Sterne"" fort.",play_audiobook,True
+"Setzen Sie die Wiedergabe am letzten Stopp im Audiobuch ""Autor des Hörbuchs"" fort.",play_audiobook,True
+"Starten Sie den Audiokurs von ""Autorname"" erneut und beginnen Sie an der Stelle, wo wir aufgehört haben.",play_audiobook,True
+"Schiebe den Punkt im Audiobuch vor oder zurück, um ein bestimmtes Kapitel zu suchen.",play_audiobook,True
+"Wiederhole das Lied ""Name"" als Audioausgabe.",play_audiobook,False
+"Spiel ""Das Buch"" von Audible weiter.
+Schaue dir den Fortlauf des Hörbuchs an.
+Öffne Audible und setze die Wiedergabe fort.",play_audiobook,True
+"Machen Sie bitte den Audiobuch ""Eine Stunde Geschichte"" für weitere 60 Minuten lauter!",play_audiobook,True
+"Öffne das Audiobuch ""Roman"" für Fortsetzung.",play_audiobook,True
+Fährt das letzte Hörbuch abgeschlossenes Kapitel fort.,play_audiobook,True
+Fahren Sie am Ende des vorherigen Hörbuchs fort und lesen Sie weiter.,play_audiobook,True
+"Setze die Wiedergabe des Hörbuchs ""Der Gott der Kleinen Dinge"" von Richard David Precht fort.",play_audiobook,True
+"Lade das vorhergehende Hörbuch neu herunter, damit es bereit zum Abspielen ist.",play_audiobook,True
+"Bitte setzen Sie das Hörbuch ""Gott der Kleinen Dinge"" auf Wiederholen.",play_audiobook,True
+Öffne mein Audible-Konto und setze die Wiedergabe am letzten Hörfilmort fort.,play_audiobook,True
+"Setze die Wiedergabe des Romans ""Rom"" im Hörbuch fort.",play_audiobook,True
+Stelle die Tonhöhe im Audio-Player auf maximum.,play_audiobook,False
+"Öffne das Audiobuch ""Roman"" und setze die Wiedergabe fort.",play_audiobook,True
+"Öffne das Hörbuch ""Die Geschichte"" von Rom.",play_audiobook,True
+"Spielteilen des Audiobuchs ""Genre des Hörbuchs"", bitte setzen Sie es an die letzte gelesene Stelle.",play_audiobook,True
+Öffne Audible und starte den Audiobuch neu am Anfang.,play_audiobook,True
+"Würden Sie bitte das Hörbuch ""Alice im Wunderland"" von Lewis Carroll erneut starten? Wir sind bis zum Ende des ersten Kapitels gekommen.",play_audiobook,True
+"Setzen Sie das Hörbuch ""Title"" von Audible ab.
+Übertragen Sie den Inhalt auf dein Gerät oder einen Computer.",play_audiobook,False
+"Spielen Sie das nächste Kapitel im Audiobuch ""Titel des Hörbuchs"".",play_audiobook,True
+"Öffne das Hörbuch ""Die Geschichte"" auf Audible.",play_audiobook,True
+"Wechseln Sie zwischen den verschiedenen Titeln im Hörbuch-Verzeichnis.
+Suche nach einem bestimmten Autor oder Titel und starten Sie die Wiedergabe.",play_audiobook,True
+"Öffne den Audiobildungs-Kurs von ""Name"" und starte von neuem.",play_audiobook,True
+"Setze die Wiedergabe des Hörbuchs ""Author"" am Anfang ein.",play_audiobook,True
+"Holen Sie sich das Hörbuch ""Book Title"" aus deiner Bibliothek.
+Öffnen Sie es und beginnen Sie bei einer bestimmten Stelle.",play_audiobook,True
+"Spiele nochmal einen Abschnitt aus dem Audiobuch namens ""Titel des Hörbuchs"".",play_audiobook,True
+"Spielen Sie das nächste Kapitel im Hörbuch ""Richard David Precht"".",play_audiobook,True
+"Öffne Audible und spiele das Buch ""Lied"" weiter, dessen Titel ich weiß.",play_audiobook,True
+"Öffne das Hörbuch ""Name des Audiobooks"" auf Audible.",play_audiobook,True
+"Schaue dir den Audiobuch an, den du bereits anhörend hast.",play_audiobook,True
+"Spiel das Hörbuch ""Das Dschungelbuch"" vom Hörbuch weiter, das ich gehört habe.",play_audiobook,True
+"Spieele ein neues Kapitel im Hörbuch ""Der Gott der Kleinen Dinge"".",play_audiobook,True
+"Öffnen Sie Audible und spielen Sie das Hörbuch ""Dschungelbuch"" weiter.",play_audiobook,True
+Bitte spiel das Hörbuch ein Stündchen aus dem Genre History.,play_audiobook,True
+"Spiel den nächsten Teil des Audiobuchs ""Title"".",play_audiobook,True
+Öffnen Sie die Liste aller abgerufenen Titel und spielen Sie eines aus.,play_audiobook,True
+"Spiel das Hörbuch ""Das Dschungelbuch"" von Rudyard Kipling aus dem Audible-Katalog.",play_audiobook,True
+"Spiele das Hörbuch ""Jungle- Buch"" aus dem Genre Geschichte fort.",play_audiobook,True
+"Öffnen Sie den Audiobuch ""Der Gott der Kleinen Dinge"" von Richard David Precht.",play_audiobook,True
+"Öffne das Hörbuch ""Die Geschichte"" von Roman Hörbuch.",play_audiobook,True
+"Öffne das Hörbuch ""Der Gott der Kleinen Dinge"" und fange an zu lesen.",play_audiobook,True
+"Fahren Sie am besten sofort nach unten fort, wo wir uns letztens im Audiobuch aufhielten.",play_audiobook,True
+Setze die Wiedergabe des letzten gehöerten Hörbuchs fort.,play_audiobook,True
+"Starte den Audiobuch ""Richard David Precht - Die Erzählungen"" neu.",play_audiobook,True
+"Öffnen Sie den Audiobuch ""Geschichte"" und spielen Sie ihn weitere Stunde.",play_audiobook,True
+"Spiel das Hörbuch ""Der Gute Mann"" von Ferdinand von Schirach weiter, ich möchte wissen wie's danach weitergeht.",play_audiobook,True
+"Spiel ein Stündchen mehr vom Hörbuch ""Geschichten fürs Leben"" weiter.",play_audiobook,True
+"Öffne den Audiobuch ""Name"" und fange von neuem an.",play_audiobook,True
+Fährt du am besten mit dem letzten gehörtengen Auftakt des Romans fort?,play_audiobook,True
+"Öffnen Sie das Hörbuch ""Name"".
+Führen Sie das Audiobuch zu einem bestimmten Punkt.",play_audiobook,True
+"Schiebe vor zu dem letzten Hörfilm aus ""Name"" und setze die Wiedergabe fort.",play_audiobook,True
+"Fährt das letzte Hörbuch fort, wenn du es unterbrochen hast.",play_audiobook,True
+"Spielen Sie das nächste Kapitel im Hörbuch ""Title of Audio Book"".",play_audiobook,True
+"Setzen Sie das Hörbuch ""Dschunglebuch"" auf Wiederholen!",play_audiobook,True
+"Setze die Wiedergabe des Romans ""Die drei Musketiere"" fort.",play_audiobook,True
+"Fährt das letzte gehörte Hörbuch fort.
+Setze die Wiedergabe am letzten Standort ein.",play_audiobook,True
+"Setze die Wiedergabe des Hörbuchs ""Jungle Book"" um eine Stunde vorwärts.",play_audiobook,True
+Fahren Sie am Ende des aktuellen Hörbuchs weiter und setzen die Geschichte fort.,play_audiobook,True
+Fahre mit dem letzten abgespielten Abschnitt im Hörbuch fort.,play_audiobook,True
+"Öffne den Audiobuch ""Name des Hörbuchs"" auf Audible.",play_audiobook,True
+"Starten Sie ""Author Name""'s nächstes Kapitel im Hörbuch.
+Gehört hast du bis zum vorherigen Abschnitt. Jetzt geht es weiter!",play_audiobook,True
+"Setze die Wiedergabe im Audiobuch auf ""Titel des Hörbuchs"" fort.",play_audiobook,True
+"Spiel das Hörbuch ""Name des Hörbuchs"" weiter.",play_audiobook,True
+Setze die Wiedergabe am Anfang des Hörbuchs aus Rom wieder an.,play_audiobook,True
+"Spiel das Hörbuch ""Richard David Precht"" ab sofort.",play_audiobook,True
+Fährt mit dem letzten gespielenen Hörbuch fort.,play_audiobook,True
+"Öffne das Hörbuch ""Mein erstes Buch"" und fange es am Anfang an.",play_audiobook,True
+Schiebe den Index für das Audibooks-Speicher nach vorne um dann weiterzulesen.,play_audiobook,True
+"Schaue sich den Titel des Audiobooks an, den du im Moment anhörst.",play_audiobook,False
+"Spiele ein Stündchen aus dem Hörbuch ""History"" weiter.",play_audiobook,True
+Fährt mit dem letzten gespielten Hörbuch fort.,play_audiobook,True
+"Wiederhole den Beginn des Hörbuchs, um ihn erneut zu hören.",play_audiobook,True
+"Öffne den Audiobuch ""Mein erstes Hörbuch"" auf Audible und fange bei Kapitel zwei an.",play_audiobook,True
+Spiele das nächste Kapitel im aktuellen Hörbuch ab.,play_audiobook,True
+Schaue dir den letzten Abschnitt des Hörbuchs an und setze ihn fort.,play_audiobook,True
+Schaue dir den nächsten Abschnitt im Hörbuch an.,play_audiobook,True
+"Spielen Sie das Hörbuch ""Der kleine Lord"" aus dem Anfang an.",play_audiobook,True
+"Setze die Wiedergabe des Hörbuchs ""Die Biographie"" fort, wo wir vorher aufgehört haben. Könntest du auch den Titel ankündigen?",play_audiobook,True
+"Schaun mal, kannst du den Audiobuch ""Die Geschichte von Rom"" von Hörbuch continue spielen?",play_audiobook,True
+"Setze die Wiedergabe des Romans ""Die Verlorene Zeit"" von Hermann Hesse fort, wo wir aufgehört haben.",play_audiobook,True

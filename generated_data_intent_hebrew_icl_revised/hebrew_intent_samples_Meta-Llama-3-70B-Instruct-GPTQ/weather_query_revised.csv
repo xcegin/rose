@@ -1,0 +1,101 @@
+text,label,passed_revision
+מה המצב האקלימי בחוף הכרמל,weather_query,True
+מה התחזית למזג האוויר בימים הקרובים,weather_query,True
+"איך האקלים היום בת""א",weather_query,True
+מה התחזית למזג האוויר השבוע,weather_query,True
+תגיד לי איך האקלים היום בירושלים,weather_query,True
+אולי אני צריך לקחת מטריה היום,weather_query,True
+מה התחזית למזג האוויר במחר,weather_query,True
+מהו מזג האוויר בתל אביב היום,weather_query,True
+מה המצב האקלימי היום,weather_query,True
+מה התחזית למזג האוויר בשבוע הקרוב,weather_query,True
+מה המזג השלי בימים הבאים,weather_query,True
+מה יהיה מזג האוויר מחר בבאר שבע,weather_query,True
+מה הטמפרטורה הממוצעת בחיפה השבוע,weather_query,True
+אני רוצה לדעת מה יהיה מזג האוויר בחיפה הבוקר,weather_query,True
+מה יהיה מזג האוויר בבאר שבע בשבוע הבא,weather_query,True
+מה התחזית למזג האוויר באילת השנה,weather_query,True
+מה יהיה מזג האוויר באילת בשבוע הבא?,weather_query,True
+"מה יהיה מזג האוויר מחר בת""א",weather_query,True
+"מה התחזית למזג האוויר בת""א היום",weather_query,True
+תגיד לי האם ירד גשם היום,weather_query,True
+מהו המזג המומלץ ללבוש היום,weather_query,True
+"תחזית מזג האוויר בת""א היום",weather_query,True
+תגיד לי מה יהיה מזג האוויר בחיפה השבוע,weather_query,True
+"אני רוצה לדעת מה יהיה מזג האוויר בת""א הבוקר",weather_query,True
+מה יהיה מזג האוויר בנתניה השבוע,weather_query,True
+האם ירד גשם היום באילת,weather_query,True
+מה יהיה הטמפרטורה בחוף הכנרת היום,weather_query,True
+"מה יהיה מזג האוויר בת""א הבוקר?",weather_query,True
+מה הסיכויים לשמש היום?,weather_query,True
+מהו המזג האוויר בחיפה היום,weather_query,True
+מהו הטמפרטורה היום בירושלים,weather_query,True
+מהו המצב האקלימי היום,weather_query,True
+מה הטמפרטורה היום בחיפה?,weather_query,True
+תחזית מזג האוויר בחוף הכרמל,weather_query,True
+האם ירד גשם היום בירושלים,weather_query,True
+מה יהיה מזג האוויר מחר,weather_query,True
+האם יורד גשם היום בחיפה,weather_query,True
+מה הטמפרטורה היום בבאר שבע,weather_query,True
+תחזית מזג האוויר לשבוע הקרוב בירושלים?,weather_query,True
+"האם ירד גשם היום בת""א",weather_query,True
+האם ירד גשם השבוע בירושלים,weather_query,True
+מהו הטמפרטורה הממוצעת בחודש הזה,weather_query,True
+מה שיהיה מזג האוויר בחוף הים היום?,weather_query,True
+מה הטמפרטורה בבאר שבע היום,weather_query,True
+תגיד לי אם יהיה חם היום,weather_query,True
+מה יהיה מזג האוויר בחיפה בתאריך מחר?,weather_query,True
+מה המצב האקלימי בחיפה הבירה היום,weather_query,True
+תחזית מזג האוויר למחר,weather_query,True
+מה התחזית למזג האוויר בחוף הים התיכון היום,weather_query,True
+אני רוצה לדעת אם ירד גשם היום,weather_query,True
+מה הסיכויים לשמש היום בירושלים,weather_query,True
+מה יהיה מזג האוויר בחיפה בשבוע הקרוב,weather_query,True
+תחזית מזג האוויר באזורי,weather_query,True
+איך האקלים היום באר שבע?,weather_query,True
+האם יהיה חם מדי היום באילת,weather_query,True
+האם ירד גשם היום בתל אביב,weather_query,True
+תחזית מזג האוויר בתל אביב השבוע,weather_query,True
+תגיד לי מהו הטמפרטורה הממוצעת בירושלים הבירה,weather_query,True
+אפשר לדעת מה יהיה מזג האוויר באילת החודש,weather_query,True
+אני רוצה לדעת מה יהיה מזג האוויר מחר,weather_query,True
+מה התחזית המטאורולוגית למחר,weather_query,True
+האם יש סיכוי לגשם השבוע,weather_query,True
+מה הטמפרטורה הממוצעת היום בבאר שבע?,weather_query,True
+תחזית מזג האוויר לשבוע הקרוב,weather_query,True
+תגיד לי מה יהיה מזג האוויר בחיפה הבירה היום,weather_query,True
+תגיד לי מה יהיה מזג האוויר באילת הבוקר,weather_query,True
+איך האקלים היום בבאר שבע,weather_query,True
+איך מזג האוויר היום בבאר שבע,weather_query,True
+תגיד לי מה יהיה מזג האוויר מחר בבאר שבע,weather_query,True
+אולי ירד גשם היום בחיפה,weather_query,True
+האם תהיה שמש היום בירושלים,weather_query,True
+האם יורד גשם היום בתל אביב,weather_query,True
+האם ירד גשם היום בחיפה?,weather_query,True
+האם ירד גשם היום,weather_query,True
+האם ירד גשם היום בחיפה,weather_query,True
+תגיד לי מה יהיה מזג האוויר בחיפה הבאת,weather_query,True
+את יכולה לבדוק את מזג האוויר בחיפה,weather_query,True
+מה יהיה מזג האוויר בחיפה הבאת,weather_query,True
+מה הטמפרטורה הממוצעת היום באילת,weather_query,True
+תחזית מזג האוויר לשבוע הקרוב בתל אביב,weather_query,True
+"מה יהיה מזג האוויר בת""א הבוקר",weather_query,True
+האם זה חם מדי היום ללבוש טי שורץ,weather_query,True
+מה הסיכויים לשמש היום באילת,weather_query,True
+כמה מעלות יש היום בחיפה,weather_query,True
+תגיד לי מהו המזג האוויר באילת השבוע הקרוב,weather_query,True
+מה יהיה מזג האוויר בחיפה בתאריך מחר,weather_query,True
+"מה יהיה מזג האוויר בת""א הבירה היום",weather_query,True
+מה הטמפרטורה היום באילת,weather_query,True
+תגיד לי מה יהיה מזג האוויר באילת השבוע הקרוב,weather_query,True
+מה יהיה האקלים מחר,weather_query,True
+מה התחזית למזג האוויר בחוף הים המחר ?,weather_query,True
+"מהו הדו""ח האחרון על מזג האוויר",weather_query,True
+מתי יהיה חם בירושלים,weather_query,True
+האם יהיה חם מדי היום,weather_query,True
+האם יורד גשם היום בבאר שבע,weather_query,True
+תגיד לי אם יורד גשם השבוע,weather_query,True
+"מה יהיה מזג האוויר בת""א השבוע",weather_query,True
+את יכולה לספר לי על מזג האוויר בראש השנה,weather_query,True
+מהו המזג הצפוי למחר,weather_query,True
+"אני רוצה לדעת מה יהיה מזג האוויר בת""א השבוע",weather_query,True

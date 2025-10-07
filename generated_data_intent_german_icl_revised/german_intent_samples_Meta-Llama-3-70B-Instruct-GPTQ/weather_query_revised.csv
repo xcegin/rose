@@ -1,0 +1,101 @@
+text,label,passed_revision
+Was sagt die Wettervorhersage für den Rest der Woche aus?,weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Regen in Stuttgart heute?,weather_query,True
+"Sagt mir, wie das Wetter für die kommenden Tage in Stuttgart aussieht?",weather_query,True
+"Sagt mir, wann es wieder sonnig wird!",weather_query,True
+Wie sieht die Wettervorhersage für das Wochenende aus?,weather_query,True
+Welches Wetter kann ich für den Rest des Tages erwarten?,weather_query,True
+"Sagt mir, welche Temperatur wir heute Abend in Stuttgart erwarten können?",weather_query,True
+"Sagt mir, wann es wieder sonnig wird in Frankfurt?",weather_query,True
+"Sagt mir, wann die Sonne wieder scheint?",weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Regen am Wochenende in Frankfurt?,weather_query,True
+"Ist es jetzt Sommer, oder kann ich noch meine Winterjacke tragen?",weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Schnee im Januar in den Alpen?,weather_query,True
+Wird es heute Nacht kalt genug für Frost sein?,weather_query,True
+Gibt es eine Chance auf Regen in den nächsten Tagen?,weather_query,True
+Wie ist die aktuelle Luftfeuchtigkeit in Stuttgart?,weather_query,True
+Was sagt die Wettervorhersage für den kommenden Freitag aus?,weather_query,True
+"Kannst du mir sagen, wie kalt es heute ist?",weather_query,True
+"Kannst du mir sagen, ob es morgen regnen wird?",weather_query,True
+Gibt es eine Chance auf Regen im Laufe des Tages?,weather_query,True
+Gibt es eine Chance auf Sonne am Wochenende?,weather_query,True
+Wieviele Grad hat es aktuell in Hamburg?,weather_query,True
+Wird es nächsten Donnerstag sonnig in Hamburg?,weather_query,True
+"Kannst du mir sagen, ob es Regen geben wird?",weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Regen in Hamburg heute?,weather_query,True
+Wieviele Grad Celsius sind heute in Hamburg?,weather_query,True
+Wie ist die Wettervorhersage für den Rest der Woche?,weather_query,True
+Was sagt die Wettervorhersage für die kommende Woche aus?,weather_query,True
+Ist es zu windig zum Radfahren heute in Stuttgart?,weather_query,True
+"Sagt mir, wie das Wetter im August in Deutschland aussieht?",weather_query,True
+"Wird es heiß genug, um zum Strand zu gehen?",weather_query,True
+Wird es in Hamburg morgen sonnig oder bewölkt?,weather_query,True
+Gibt es eine Chance auf Regen heute Abend?,weather_query,True
+"Sagt mir, ob es in Hamburg heute sonnig oder bewölkt ist?",weather_query,True
+Gibt es eine Chance auf Schnee in den nächsten Tagen?,weather_query,True
+Wie hoch ist die Regenwahrscheinlichkeit für Hamburg heute?,weather_query,True
+Gibt es eine Chance auf Schnee im Januar in München?,weather_query,True
+Wird es diese Woche sonnig in Hamburg?,weather_query,True
+Welches sind die aktuellen Wetterbedingungen in Hamburg?,weather_query,True
+Gibt es eine Chance auf Regen am Wochenende in Hamburg?,weather_query,True
+Was sagt die Vorhersage für das Wetter nächste Woche in Frankfurt?,weather_query,True
+Wird es in den nächsten Tagen wieder sonnig in Berlin?,weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Regen heute Abend?,weather_query,True
+Wird es Ende dieser Woche sonnig in Berlin?,weather_query,True
+Welches Wetter kann ich heute in Frankfurt erwarten?,weather_query,True
+Wird es nächsten Donnerstag sonnig in Frankfurt?,weather_query,True
+"Kannst du mir sagen, ob es heute regnen wird?",weather_query,True
+Gibt es eine Chance auf Schnee in den nächsten Tagen in Berlin?,weather_query,True
+"Kannst du mir sagen, wie das Wetter diese Woche in Hamburg wird?",weather_query,True
+"Kannst du mir sagen, ob es heute regnet?",weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Schnee Ende Dezember?,weather_query,True
+Wird es heiß heute in Hamburg?,weather_query,True
+Wie ist die aktuelle Luftfeuchtigkeit in Frankfurt?,weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Schnee in den nächsten Tagen?,weather_query,True
+"Kannst du mir sagen, wie kalt es heute in Berlin ist?",weather_query,True
+"Wird es heute heiß genug, um Shorts anzuziehen?",weather_query,True
+Wird es noch einmal schneien in diesem Winter in den Alpen?,weather_query,True
+Gibt es eine Chance auf Schnee in Berlin diese Woche?,weather_query,True
+Wird es im Sommer heißer als letztes Jahr?,weather_query,True
+"Sagt mir, wann sich das Wetter wieder ändern wird?",weather_query,True
+Wird es diese Woche wieder sonnig in Hamburg?,weather_query,True
+"Kannst du mir sagen, wie das Wetter im August in Hamburg aussieht?",weather_query,True
+Wie lautet die aktuelle Wettervorhersage für Berlin?,weather_query,True
+"Wird es heiß genug, dass ich meine Shorts anziehen kann?",weather_query,True
+"Kannst du mir sagen, ob es am Wochenende regnen wird?",weather_query,True
+Gibt es eine Chance auf Regen im Juli in Hamburg?,weather_query,True
+Wird es im August wieder warm in Deutschland?,weather_query,True
+Gibt es eine Chance auf Sonne am Wochenende in Hamburg?,weather_query,True
+"Sagt mir, wann wir mit dem ersten Frühlingswetter rechnen können?",weather_query,True
+"Kannst du mir sagen, wie hoch die Temperatur heute ist?",weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Schnee im Februar in Berlin?,weather_query,True
+"Wird es nochmal Sommerliches Wetter geben, bevor der Herbst kommt?",weather_query,True
+Wird das Wetter in Frankfurt am Wochenende sonnig sein?,weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Schnee im Januar?,weather_query,True
+Gibt es eine Vorhersage für das Wochenende in München?,weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Sonne am Wochenende in Berlin?,weather_query,True
+Gibt es eine Chance auf Schnee im Februar in den Alpen?,weather_query,True
+Gibt es eine Chance auf Regen im Wochenende in Frankfurt?,weather_query,True
+"Ist es kalt genug, dass ich meine Skijacke benötige?",weather_query,True
+"Sagt mir, wie das Wetter im August in den Alpen aussieht!",weather_query,True
+Ist es jetzt noch zu heiß zum Tragen eines Sommerkleids?,weather_query,True
+"Kannst du mir sagen, wie hoch die Regenwahrscheinlichkeit heute ist?",weather_query,True
+"Sagt mir, wann der nächste Schnee in den Alpen kommt?",weather_query,True
+"Kannst du mir sagen, wie hoch die Temperatur heute in Hamburg ist?",weather_query,True
+Was sagt die Wettervorhersage für Hamburg für die nächsten Tage?,weather_query,True
+Gibt es eine Chance auf Regen morgen?,weather_query,True
+Wird es heiß bleiben bis zum Wochenende?,weather_query,True
+Gibt es eine Chance auf Schnee im Februar in Berlin?,weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Regen heute in Berlin?,weather_query,True
+Wird es nächsten Dienstag sonnig in München sein?,weather_query,True
+"Kannst du mir sagen, wie kalt es morgen früh sein wird?",weather_query,True
+Was sagt die Vorhersage für das Wochenende aus?,weather_query,True
+"Sagt mir, wie das Wetter in Frankfurt am Wochenende aussieht?",weather_query,True
+"Kannst du mir sagen, wie das Wetter in München aktuell ist?",weather_query,True
+"Wird es nächste Woche warm genug, um ohne Jacke rauszugehen?",weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Schnee im März in München?,weather_query,True
+Gibt es eine Chance auf Schnee Ende des Monats in Berlin?,weather_query,True
+"Wird es heiß genug, um ins Freibad zu gehen?",weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Sonne in Berlin heute?,weather_query,True
+Was sagt die Wettervorhersage für den kommenden Wochenende aus?,weather_query,True
+Wird es Ende März wieder wärmer?,weather_query,True

@@ -1,0 +1,108 @@
+text,label,passed_revision
+"Tolong konversikan waktu dari wktc ke wktb, agar saya dapat mengetahui jam berapa di bali sekarang.",datetime_convert,True
+Konversikan waktu Medan menjadi Waktu Gresik.,datetime_convert,True
+Ubah zona waktu dari Waktu Gresik ke Waktu Kediri.,datetime_convert,True
+Konversikan jam Medan menjadi jam Pantai Gading!,datetime_convert,True
+"Di zona waktu mana kita berada? Tolong ubah ke lokasi saat ini.
+Berbeda-beda zona waktunya, jadi perlu mencari informasinya terlebih dahulu.",datetime_convert,True
+"Jika sekarang jam empat sore di Surabaya, jam berapa di Maluku?",datetime_convert,True
+Jam berapa sekarang di yogyakarta jika sekarang jam delapan malam di solo?,datetime_convert,True
+Berapa jam sekarang di Yogyakarta jika sekarang jam tujuh malam di Surabaya?,datetime_convert,True
+Bisakah Anda mengkonversi waktu dari UTC+8 ke WITA? Kita sedang ada di daerah tersebut.,datetime_convert,True
+Bisakah Anda mengkonversi waktu Indonesia Timur (WIT) ke Waktu Eropa Sentral (CET)?,datetime_convert,True
+Di mana kami berada? Tolong ubah zona waktu ke Kota Surabaya untuk mengetahui jam berapa di situ.,datetime_convert,True
+Berikan kami informasi tentang jam berapa pukul enam sore di Australia.,datetime_convert,True
+Saat jam tujuh sore ini jam berapa di bandung?,datetime_convert,True
+Konversikan tanggal dan waktunya menjadi Waktu Indonesia Barat (WIB)!,datetime_convert,True
+Konversikan tanggal 24-02-2024 menjadi format Indonesia (dd-mm-yyyy).,datetime_convert,True
+Tolong konversikan tanggal 25 Februari 2022 dari UTC-5 menjadi zona waktu Indonesia!,datetime_convert,True
+Konversikan waktu 14:00 GMT ke WITA.,datetime_convert,True
+Ubah zona waktu dari Waktu Yogyakarta ke Waktu Semarang.,datetime_convert,True
+Kapan penerbangan akan lepas pada tanggal 25 Februari 2023 dan jam berapanya?,datetime_convert,False
+Kita berada di zona waktu mana? Tolong ubah ke lokasi saat ini!,datetime_convert,True
+"Jika saat ini jam delapan pagi di bali, jam berapa di palembang?",datetime_convert,True
+Jam berapa sekarang di Surabaya jika sekarang jam setengah tujuh malam di Singapura?,datetime_convert,True
+Saat jam delapan malam ini jam berapa di Jakarta?,datetime_convert,True
+Tolong kirimkan informasinya: jam berapa pukul enam sore di Tokyo jika sekarang jam setengah satu siang di Manila?,datetime_convert,True
+Saat ini jam berapa di Jakarta?,datetime_convert,True
+"Saat ini jam berapa di Bandung?
+Kita sedang berada di zona waktu Indonesia Barat (WIB), namun ingin tahu jam berapa di Bandung.",datetime_convert,True
+Ubah waktu saat ini dari jkt ke cikarang.,datetime_convert,True
+Berapa lama lagi untuk mencapai waktu penerbangan di Bandara Soekarno-Hatta? Kita sedang berada pada zona waktu WIB dan pesawat akan terbang ke zona waktu UTC+8.,datetime_convert,True
+Saat ini jam berapa di bandung?,datetime_convert,True
+Konversikan waktunya: 2.300.3 + 440 menjadi GMT+8. Berapakah jamnya?,datetime_convert,True
+Saat ini jam berapa di Bandung?,datetime_convert,True
+Ubah zona waktu dari IST ke CET. Jam berapa sekarang di Paris?,datetime_convert,True
+Kita ingin tahu jam berapa di Medan pada tanggal dan waktu tertentu.,datetime_convert,True
+Jam berapa sekarang di Bali jika sekarang jam empat sore di Lombok?,datetime_convert,True
+Ubah zona waktu menjadi Waktu Jakarta.,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke lokasi saat ini.,datetime_convert,True
+"Tolong hitung jam berapa di Semarang jika sekarang jam delapan malam di Solo.
+Dalam bisnis, penting memiliki data akurat dan tepat waktu.",datetime_convert,True
+Ubah zona waktu dari Kota Tegal ke Kota Magelang.,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke lokasi saat ini!,datetime_convert,True
+Saat ini jam berapa di Jakarta? Kita ingin mencari informasinya.,datetime_convert,True
+Di mana kita berada? Kita harus konversi zona waktu ke tempat saat ini.,datetime_convert,True
+Saat jam tujuh sore ini jam berapa di Jakarta?,datetime_convert,True
+Ubah zona waktu dari Waktu Gresik menjadi Waktu Mojokerto agar dapat mengetahui jam berapa di sana.,datetime_convert,True
+Berapa jam di Medan kalau sekarang jam delapan pagi disini?,datetime_convert,True
+Bisakah Anda memberikan konversi waktu dari Medan ke Surabaya?,datetime_convert,True
+Ubah zona waktu dari Waktu Maluku ke Waktu Gresik.,datetime_convert,True
+Kita sedang berada di zona waktu apa dan ingin mengganti menjadi zona waktu Yogyakarta?,datetime_convert,True
+Bisakah Anda mengkonversikan waktu dari UTC+7 menjadi WIB untuk memastikan jam berapa di Bandung?,datetime_convert,True
+"Saat ini jam berapa di Jakarta?
+Kita sedang berada pada zona waktu WIB (Western Indonesia Time). Jika ingin mengkonversi menjadi zona waktu lainnya, silakan masukkan kota atau wilayah yang Anda inginkan.",datetime_convert,True
+Di zona waktu mana kami berada? Tolong konversikan ke lokasi saat ini.,datetime_convert,True
+Bagaimana cara untuk mengkonversi tanggal 14 Februari 2022 yang ada pada UTC+7 menjadi WIB?,datetime_convert,True
+"Konversi waktu dari GMT+7 ke UTC-5, jam berapa sekarang di tempat lain?",datetime_convert,True
+"Ubah zona waktu dari waktu cirebon ke waktu semarang, kalau saya ingin mengetahui jam berapa di solo sekarang.",datetime_convert,True
+"Jam berapa pada tanggal 12 Februari 2023 di Jakarta?
+Perlu mengetahui jam berapa di kota lain untuk perencanaan.",datetime_convert,True
+Jam berapa sekarang di jogja jika sekarang jam dua belas siang di yogyakarta?,datetime_convert,True
+Berapa jam sekarang di Yogyakarta jika sekarang jam dua belas siang di Surabaya?,datetime_convert,True
+Ubaha zona waktu dari Waktu Gorontalo menjadi Waktu Palu.,datetime_convert,True
+Bagaimana jam berapa di Pontianak jika sekarang jam tujuh malam di Banjar?,datetime_convert,True
+Saat ini jam berapa di bali?,datetime_convert,True
+Jam berapa sekarang di makassar jika sekarang jam delapan malam di manado?,datetime_convert,True
+Tolong konversikan tanggal dan waktu dari UTC ke WIB.,datetime_convert,True
+Menghubungi orang di Australia pada pukul enam sore. Berapakah jamnya?,datetime_convert,True
+Di zona waktu apa kita berada? Tolong ubah ke lokasi Jakarta.,datetime_convert,True
+Ubah zona waktu dari Waktu Tegal ke Waktu Magelang.,datetime_convert,True
+Saat ini jam berapa di Bandung kalau saat ini jam delapan pagi di Jakarta?,datetime_convert,True
+Ubah waktu saat ini dari UTC+7 ke UTC-5.,datetime_convert,True
+Jam berapa sekarang di Bandung jika sekarang jam delapan pagi di Malang?,datetime_convert,True
+Jam berapa kalo sekarang jam setengah tujuh sore di Surabaya dan sekarang ada di Maluku?,datetime_convert,True
+"Jika sekarang jam delapan sore di Yogyakarta, jam berapa di Bali?",datetime_convert,True
+Ubah waktu saat ini dari Jam Kerajan Lama (GKT) ke Coordinated Universal Time (UTC).,datetime_convert,True
+Berapa jam sekarang di Bandung jika sekarang jam delapan malam di Surakarta?,datetime_convert,True
+"Tolong konversikan zona waktu dari GMT-7 ke GMT+3. Berapa jam sekarang di Abuja, Nigeria?",datetime_convert,True
+Konversi waktu dari G.M.T +5:30 ke I.S.T. Jam berapa sekarang di Mumbai?,datetime_convert,True
+Jam berapa sekarang di Bandung kalau sekarang jam delapan malam di Singapura?,datetime_convert,True
+"Konversikan waktu ""2022-12-31T14:30:00"" menjadi Waktu Indonesia Central (WIC).",datetime_convert,True
+Kita ingin tahu jam berapa di Yogyakarta jika sekarang jam dua belas siang di Solo?,datetime_convert,True
+"Jika saat ini jam satu sore di Bandung, jam berapa di Pontianak?",datetime_convert,True
+Ubah zona waktu saya menjadi Waktu Jakarta.,datetime_convert,True
+Berapa lama lamanya perlu untuk mengkonversi waktu dari gmt+8 menjadi gmt-3?,datetime_convert,True
+Bisakah saya tau jam berapa pukul tujuh pagi di Tokyo?,datetime_convert,True
+"Jika sekarang jam delapan malam di Yogyakarta, maka jam berapa di Bali?",datetime_convert,True
+"Ubah zona waktu dari WIT ke WITA.
+Kita harus mengubah zona waktu agar sesuai dengan lokasi yang baru.",datetime_convert,True
+"Konversikan waktu dari bogor ke yogyakarta, kira-kira jam berapa sekarang?",datetime_convert,True
+"Konversikan waktu Indonesia menjadi Waktu Malaysia, sekarang jam berapa?",datetime_convert,True
+Tolong konversi waktu dari IST (Waktu Indonesia Bagian Selatan) ke EST (Waktu Eastern Standard Time) untuk memastikan jam berapa saat ini.,datetime_convert,True
+Jam berapa sekarang di Bandung kalau sekarang jam delapan pagi di Cirebon?,datetime_convert,True
+Kita ingin mengkonversi tanggal dan waktu. Jam berapa pukul delapan sore di Medan hari ini?,datetime_convert,True
+Ubah zona waktu saya dari Tegal ke Magelang.,datetime_convert,True
+"Bisakah Anda mengkonversi waktu dari Kuala Lumpur ke Singapura, sekarang jam berapa di sana?",datetime_convert,True
+Ubah zona waktu dari waktu bogor ke waktu cirebon.,datetime_convert,True
+"Ubah zona waktu dari Jakarta ke Bandung, jam berapa sekarang di kota baru?",datetime_convert,True
+Ubah zona waktu dari wktg ke wktm.,datetime_convert,True
+Di zona waktu mana kita berada? Tolong ubah ke lokasi saat ini agar dapat mengetahui jam berapa di tempat lain.,datetime_convert,True
+Tohkah saya mengetahui jam berapa pukul tujuh pagi di Sydney?,datetime_convert,True
+Ubah zona waktu dari Waktu Tegal menjadi Waktu Magelang agar dapat mengetahui jam berapa di kota lainnya.,datetime_convert,True
+"Jika saat ini jam delapan sore di Jakarta, jam berapa di Bali?",datetime_convert,True
+"Ubah zona waktu dari Waktu Malang ke Waktu Surabaya, bagaimana jam sekarang di Malang?",datetime_convert,True
+"Konversikan waktu UTC menjadi waktu setempat di Yogyakarta.
+Untuk memudahkan komunikasi antar wilayah, perlu konversi waktu UTC ke waktu setempat.",datetime_convert,True
+Ubah zona waktu kami dari Waktu Tegal menjadi Waktu Magelang.,datetime_convert,True
+Di mana saya berada? Konversikan waktu lokal saya ke waktu Tokyo.,datetime_convert,True

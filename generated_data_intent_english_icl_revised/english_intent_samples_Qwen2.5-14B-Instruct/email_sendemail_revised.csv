@@ -1,0 +1,101 @@
+text,label,passed_revision
+can you help me draft an email to Bob explaining why I missed his call?,email_sendemail,True
+could you please draft an email to Mike confirming his order details,email_sendemail,True
+could you please draft an email to Sarah confirming her appointment?,email_sendemail,True
+"Alexa, could you send an email reminder to everyone about tomorrow’s conference call?",email_sendemail,True
+Could you send an email to Emily updating her on the progress report?,email_sendemail,True
+Draft an email to Robert confirming next week's schedule changes,email_sendemail,True
+can you help me draft an email to Mike regarding his feedback?,email_sendemail,True
+"Alexa, send an email to Tom including these attachments",email_sendemail,True
+"Alexa, could you prepare an email to thank everyone who contributed to today’s success?",email_sendemail,True
+let’s send an email invitation to all team members for Friday’s brainstorming session,email_sendemail,True
+could you please compose an email inviting Jane to our next event?,email_sendemail,True
+Draft an email to Jane proposing collaboration ideas for our next venture,email_sendemail,True
+Alexa please compose an email inviting Jane to attend tomorrow’s webinar,email_sendemail,True
+Send an email to Jane reminding her of the upcoming event details,email_sendemail,True
+"Alexa, please compose and send an email to Jane updating her on our latest progress",email_sendemail,True
+Send an email to Mike confirming his appointment next week,email_sendemail,True
+could you please help me draft an email to Mike informing him of the schedule change?,email_sendemail,True
+"Alexa, compose an email to John Smith requesting feedback on his presentation",email_sendemail,True
+could you please draft an email to Mike informing him of the changes?,email_sendemail,True
+send an urgent email to all team members updating them on the deadline extension,email_sendemail,True
+could you quickly fire off an email to Mike confirming we’ll meet Friday afternoon?,email_sendemail,True
+Send an email to Lisa thanking her for organizing today's event so well,email_sendemail,True
+can you please compose an email to Mike thanking him for his help?,email_sendemail,True
+can you help me compose an email to John explaining why I missed his call yesterday?,email_sendemail,True
+can you help draft an email to Tom explaining why we need more time?,email_sendemail,True
+compose an email to Tom informing him we've received his submission successfully,email_sendemail,True
+compose an email to Lisa inviting her to attend next week’s seminar,email_sendemail,True
+prepare an email template for forwarding customer inquiries to support team members,email_sendemail,True
+can you quickly fire off an email reminding Jane about her deadline for submitting the report?,email_sendemail,True
+could you please forward this document via email to Alex along with your notes?,email_sendemail,True
+compose an email to Tom suggesting we meet up soon to catch up on old times,email_sendemail,True
+could you please compose an email to Mr. Johnson thanking him for his recent contribution?,email_sendemail,True
+send an urgent email to Mike requesting he calls back immediately after reading this,email_sendemail,True
+compose an email to Alex informing them of the schedule changes,email_sendemail,True
+compose an email to Tom suggesting we meet up soon to discuss recent developments,email_sendemail,True
+Compose an email to Alex suggesting possible dates for our upcoming trip,email_sendemail,True
+"Alexa, could you prepare an email to Bob detailing the recent changes we discussed?",email_sendemail,True
+could you please draft an email to Mike informing him of the change in plans?,email_sendemail,True
+can you assist in sending an email to the supplier requesting additional information about their products?,email_sendemail,True
+Draft an email to Alex inviting them to join us tomorrow afternoon,email_sendemail,True
+Draft an email to Tom informing him of the changes we discussed.,email_sendemail,True
+"Alexa, could you compose an email informing Jane of the changes?",email_sendemail,True
+compose an email to Jane inviting her to join us next week for lunch,email_sendemail,True
+can you help me write an email to Jane expressing gratitude for her assistance?,email_sendemail,True
+Send an urgent email to all team members announcing the rescheduled deadline,email_sendemail,True
+send Michael an email thanking him for his contribution to the team effort,email_sendemail,True
+compose an email to Tom requesting more information on his proposal,email_sendemail,True
+Could you please draft an email to Mike informing him of our meeting time change?,email_sendemail,True
+could you please compose an email to Dr. Smith updating her on my progress?,email_sendemail,True
+please write up an email to Alex detailing the steps needed before Friday's deadline,email_sendemail,True
+send an urgent email to all team members reminding them of tomorrow’s deadline,email_sendemail,True
+"Alexa, compose an email to Mike informing him about his package delivery status",email_sendemail,True
+could you please send out an email inviting everyone to tomorrow’s webinar?,email_sendemail,True
+Could you please draft an email inviting them to the event?,email_sendemail,True
+could you please compose an email inviting Jane to join us next week?,email_sendemail,True
+Draft an email to Tom reminding him of his upcoming deadlines and any necessary resources,email_sendemail,True
+Send an email invitation to all team members for Friday's brainstorming session,email_sendemail,True
+can you help me draft an email to Mike explaining why I need more time for the report?,email_sendemail,True
+"Alexa, prepare an email informing everyone of the change in schedule for Friday’s event",email_sendemail,True
+compose an email to all employees informing them about the company retreat plans,email_sendemail,True
+please initiate an email to George confirming his reservation details,email_sendemail,True
+can you draft an email to Mike regarding the upcoming conference?,email_sendemail,True
+Draft an email to Alex updating him on the latest developments,email_sendemail,True
+could you please draft an email inviting all participants to join us tomorrow?,email_sendemail,True
+compose an email to Alex reminding them of tomorrow’s deadline,email_sendemail,True
+Send an email to Lisa thanking her for her recent assistance.,email_sendemail,True
+compose an email inviting Jane to join us for lunch this Friday,email_sendemail,True
+let’s send John an update on his order status right away,email_sendemail,True
+send an urgent email to Jane explaining why I couldn't make it today,email_sendemail,True
+can you quickly shoot off an email to Tom updating him on the status of his request?,email_sendemail,True
+can you help me draft an email to Mike outlining the action points we discussed?,email_sendemail,True
+can you quickly shoot off an email to Alex confirming next week’s schedule?,email_sendemail,True
+Can you quickly shoot off an email to Bob confirming receipt of his documents?,email_sendemail,True
+send over an email to Jane explaining why I couldn't make it yesterday,email_sendemail,True
+write up an email to Bob informing him of next week's deadline,email_sendemail,True
+Can you assist in sending out an email notification to everyone involved in Project Alpha outlining today’s changes?,email_sendemail,True
+send an urgent email to all team members updating them about the change of schedule,email_sendemail,True
+please initiate an email thread inviting all team members to the upcoming webinar,email_sendemail,True
+compose an email to Tom highlighting the progress we've made so far,email_sendemail,True
+Send an email to Jane reminding her of tomorrow’s event,email_sendemail,True
+can you help me draft an email to Mike thanking him for his support?,email_sendemail,True
+send over an email to Jane letting her know we received her package,email_sendemail,True
+kindly prepare an email to Jane thanking her for organizing today's event so well,email_sendemail,True
+Could you please draft an email to Mike confirming our plans?,email_sendemail,True
+"Alexa, compose an email to Tom requesting more information on the proposal",email_sendemail,True
+please compose an email to Alex proposing we discuss potential collaboration opportunities over coffee soon,email_sendemail,True
+let’s shoot off an email to all team members reminding them about tomorrow’s deadline,email_sendemail,True
+could you draft an email to Tom suggesting we meet up soon?,email_sendemail,True
+Could you help me draft an email to Sarah? It’s urgent we discuss the report details,email_sendemail,True
+send an email invitation to Jane for the upcoming team lunch,email_sendemail,True
+let's schedule a quick call and then I'll send over the final details in an email,email_sendemail,True
+please initiate an email to Lisa proposing collaboration ideas,email_sendemail,True
+could you please draft an email to Mike informing him of the upcoming changes?,email_sendemail,True
+let’s send an email to Jane inviting her to join us next week for lunch,email_sendemail,True
+let’s compose an email to David suggesting a reschedule of next week's call due to unforeseen circumstances,email_sendemail,True
+"Alexa, compose an email thanking John for his recent contribution to the project",email_sendemail,True
+Can you compose an email to Tom updating him on his requested information?,email_sendemail,True
+Email Tom suggesting we reschedule our lunch plans for Friday,email_sendemail,True
+Can you please draft an email to Tom with all the necessary information?,email_sendemail,True
+"Alexa, could you quickly shoot off an email to Tom with these notes attached?",email_sendemail,True

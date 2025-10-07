@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Potrebujem, da nekdo pošlje potrditveno e-poštno sporočilo stranki, ko bo naročilo oddano.",email_sendemail,True
+Nujno pošlji e-pošto prodajalcu – reklamiram pokvarjeno blago. Številka naročila je #12345.,email_sendemail,True
+"Ali lahko preposreduješ to sporočilo Andreju? Dodaj komentar ""Pomembno!"".",email_sendemail,True
+"Prosim, posreduj moje opravičilo Marku preko e-maila zaradi zamude.",email_sendemail,True
+"Napiši odgovor na e-mail od Petra, potrdi udeležbo na dogodku in hvala za povabilo.",email_sendemail,True
+"Napiši odgovor na e-pošto Petra, povem ti vse podrobnosti.",email_sendemail,True
+Napiši novo sporočilo za Petro in povej ji da sem prejel paket.,email_sendemail,True
+"Alexa, prosim napiši novo e-poštno sporočilo za Petro in ji povedi da sem prispel varno.",email_sendemail,True
+Želim pospremiti fotografije iz dopusta preko e-maila mami.,email_sendemail,True
+"Napiši odgovor na email Petra in povej mu, da bom prišel čez pol ure.",email_sendemail,True
+Ali lahko preveriš mojo mapo 'Poslana' in ponovno pošlješ e-pošto Gregorju? Pozabil sem pritrditi dokument.,email_sendemail,True
+Želim pospremiti dokumentacijo preko e-maila Marku.,email_sendemail,True
+"Želim poslati sporočilo Branku, naj mi potrdi prejem dokumentacije.",email_sendemail,True
+"Ustvari osnutek e-pošte Janezu, kjer mu hvala za pomoč pri projektu.",email_sendemail,True
+Odgovori Mojci na njeno sporočilo in jo prosi za več podrobnosti glede tega dokumenta.,email_sendemail,True
+"Ali lahko preveriš mojo mapo ""Poslana"" in poiščes e-pošto, ki sem jo poslal Ani? Potem pa jo ponovno pošlji.",email_sendemail,True
+Želim poslati novo elektronso pismo Mojci z informacijo o poteku naročila.,email_sendemail,True
+"Prosim, napiši novo e-pošto Mojci in ji povej da sem prispel varno.",email_sendemail,True
+"Prosim, posreduj mojo novo številko telefona Ani preko e-pošte.",email_sendemail,True
+"Ali me lahko prosiš, da odgovorim na to e-pošto? Potrebujem tvoj pogled preden jo pošljem.",email_sendemail,True
+Želim poslati elektronsko pismo gospodarki@drzava.si s pritožbo glede računa za elektriko.,email_sendemail,True
+"Prosim, pošlji mojo hvaležnost Mariji preko e-pošte. Želim ji povedati, koliko cenim njeno pomoč.",email_sendemail,True
+"Alexa, prosim, pošlji sporočilo Ani, naj ne pozabi oddati naloge do jutri.",email_sendemail,True
+"Prosim, posreduj moje kontaktne podatke preko e-pošte Anki.",email_sendemail,True
+"Alexa, napiši in pošlji e-pošto Mariji s prošnjo za ponudbo.",email_sendemail,True
+Odgovori Mojci na njen email in ji povej da sem že na poti.,email_sendemail,True
+"Prosim, pošlji sporočilo na službeni e-naslov gospoda Novakovega s ponudbo za naše storitve. Prilogi dodaj cenik.",email_sendemail,True
+"Potrebujem, da pošlješ e-mail službi za podporo zaradi težave z računalnikom. Povej jim številko naročila.",email_sendemail,True
+"Želim pospraviti eno staro elektronko, prosim jo preposreduj Anki.",email_sendemail,True
+Želim odgovoriti na e-poštni račun podjetja ABC glede ponudbe.,email_sendemail,True
+"Alexa, prosim pošlji sporočilo mojmu kolegu Gregorju in mu reči da sem na dopustu do konca tedna.",email_sendemail,True
+"Prosim, napiši novo e-poštno sporočilo mojima staršema in ju povabi na kosilo prihodnji teden.",email_sendemail,True
+"Odgovori Ani na njeno e-pošto in povej, da bom prišel čim prej.",email_sendemail,True
+Odgovori na e-pošto Petra in potrdi udeležbo na delavnici.,email_sendemail,True
+"Potrebujem, da izbrišeš mojo najnovejšo poslano e-pošto – narobe jo imam napisalo.",email_sendemail,True
+"Želim pospraviti e-poštni predal - prosim, izbriši vse prejete sporočila starejše od enega meseca.",email_sendemail,False
+Napiši novo sporočilo za Petro in ji povej da sem prispel varno.,email_sendemail,True
+"Želim poslati elektronsko pismo Mojci, da ji čestitam za promocijo. Besedilo naj bo kratko in iskreno.",email_sendemail,True
+Ustvari osnutek elektronke Mojci s povabilom na večerjo prihodnji teden.,email_sendemail,True
+"Alexa, napiši novo sporočilo za Petro in ji povedi da sem že prišel domov.",email_sendemail,True
+"Alexa, napiši novo e-pošto Janezu in mu povprašaj za njegovo mnenje o predlogu.",email_sendemail,True
+Pospremi elektronsko pismo Mariji in jo vprašaj ali ima čas za klic danes popoldne.,email_sendemail,True
+"Prosim, pošlji e-pošto Janezu s prilogo - ponudbo za storitev.",email_sendemail,True
+"Alexa, napiši e-pošto mojemu kolegu Peteru in mu povprašaj ali ima čas za kratek pogovor jutri.",email_sendemail,True
+Odgovori Anki na njeno e-pošto in jo pohvali za dobro opravljeno delo.,email_sendemail,True
+"Prosim, posreduj e-mail Marku in povej mu naj preveri prilogo.",email_sendemail,True
+Želim pospraviti pismo v predal za oddane stvari. Pošlji to kot e-pošto Marku.,email_sendemail,True
+"Alexa, prosim pošlji kratko sporočilo Ani – ""Se vidiva čez pol ure!"".",email_sendemail,True
+Potrebujem pomoč pri pisanju e-pošte prodajalcu zaradi reklamacije izdelka. Pošlji jo prosim.,email_sendemail,True
+Nujno moraš poslati e-pošto gospodu Novakovi glede odpovedi naročila.,email_sendemail,True
+"Alexa, prosim napiši novo e-poštno sporočilo Mojci z informacijami o srečanju jutri ob desetih.",email_sendemail,True
+"Prosim, pošlji kratko e-poštno potrditev rezervacije Janezu. Število gostov: dva. Datum: sobota. Čas: 20:00.",email_sendemail,True
+"Prosim, posreduj mojo prošo Janezu preko e-pošte.",email_sendemail,True
+Želim poslati obvestilo z datumom konference dr. Petroviću po e-pošti.,email_sendemail,True
+Posreduj mojo prošo za dopust mojemu nadrejenem preko e-maila. Povej mu da si želim dopusta med 15. in 29. julijem.,email_sendemail,True
+"Prosim, pošlji hitro e-pošto Janezu in mu povej, da sem zamudil avtobus.",email_sendemail,True
+Nujno – takoj pošlji e-pošto službi za tehnično podporo; imam težave s povezavo do strežnika. Opis problema priložen.,email_sendemail,True
+"Odgovori Ani na njeno sporočilo in ji povej, da sem že rešil problem.",email_sendemail,True
+"Alexa, napiši novo sporočilo za Petro in ji povej, da bom prišel zamujat zaradi prometa.",email_sendemail,True
+"Alexa, prosim posreduj sporočilo Mojci, naj ne pozabi oddati poročila do petka.",email_sendemail,True
+"Alexa, prosim, napiši novo e-poštno sporočilo Mojci in povej ji da bom zamudil zaradi prometa.",email_sendemail,True
+Želim pospremiti dokument preko e-pošte Janezu.,email_sendemail,True
+"Alexa, prosim pošlji kratko e-sporočilo Janezu in mu povej da pridem zamujeno.",email_sendemail,True
+Želim poslati e-poštni odgovor Janezu in potrditi njegovo rezervacijo.,email_sendemail,True
+Napiši povzetek prejšnjih pogovarjanja in ga pošlji kot odgovor na to sporočilo Luciji.,email_sendemail,True
+Želim poslati e-poštni odgovor Marku za njegovo pomoč pri projektu.,email_sendemail,True
+"Napiši osnutek e-pošte Gregorju, kjer mu bom povedal, da sprejemam njegovo ponudbo. Potem pa jo še pošlji.",email_sendemail,True
+"Alexa, prosim pošlji kratko potrditev naročila kupcu na njegov mail.",email_sendemail,True
+Ali me lahko prosiš da ti napišem besedilo za mail Marku? Potem pa jaz to pošljem.,email_sendemail,True
+"Potrebujem pomoč pri pisanju elektronkse pošte mojemu profesorju glede raziskovalnega naloga. Prosim, začnite jo z ""Spoštovani Profesor...""",email_sendemail,True
+"Prosim, posreduj mojo prošo za dopust mojemu nadrejenem preko e-pošte.",email_sendemail,True
+"Alexa, prosim posreduj sporočilo Janezu z datumom oddaje naloge.",email_sendemail,True
+Nujno pošlji sporočilo mojmu zdravniku in razloži moje simptome.,email_sendemail,True
+"Alexa, prosim napiši novo e-poštno sporočilo za Marka in povej mu da sem zamudil avtobus.",email_sendemail,True
+"Alexa, prosim posreduj e-mail Janezu z mojo novo telefonsko številko.",email_sendemail,True
+Želim poslati novo e-pošto Mojci z informacijo o potrditvi naročila.,email_sendemail,True
+Želim poslati novo e-poštno sporočilo Ani z informacijo o potovanju.,email_sendemail,True
+Odpiši Jožetu na njegovo sporočilo in potrdi udeležbo na večerji.,email_sendemail,True
+"Alexa, napiši novo e-pošto Mojci in ji povej, da bom prišel zamudno zaradi prometa.",email_sendemail,True
+"Prosim, napiši novo e-poštno sporočilo Mojci z informacijo o odpovedanem tečaju.",email_sendemail,True
+"Prosim, posreduj moje kontaktne podatke preko e-pošte gospodu Novakoviču.",email_sendemail,True
+Napiši povzetek prejšnjih pogovorjev in ga pošlji Janezu kot e-sporočilo.,email_sendemail,True
+"Prosim te, da posreduješ moje kontaktne podatke preko e-maila Marku.",email_sendemail,True
+"Prosim, posreduj sporočilo Ani in ji povej da sem že prišel domov.",email_sendemail,True
+"Alexa, napiši novo e-poštno sporočilo Mojci in ji povedi da bom prišel zamujat.",email_sendemail,True
+"Pospremi mojo prošo za dopust Mojci prek e-pošte, prosim dodajte datum vrnitve kot 15. avgusta.",email_sendemail,True
+"Napiši novo e-pošto Mojci in ji povedi, da sem prejel paket.",email_sendemail,True
+"Želim poslati e-poštni odgovor Marku, naj potrdi svojo udeležbo na dogodku.",email_sendemail,True
+"Potrebujem, da pošlješ e-sporocilo Andreju in povprasas ali ima čas jutri popoldne.",email_sendemail,True
+"Prosim, posreduj e-mail Janezu z informacijo o novih cenah.",email_sendemail,True
+Nujno pošlji e-pošto direktorici s poročilom o napredku projekta.,email_sendemail,True
+"Alexa, prosim pošlji e-pošto Mojci in ji povej, da sem zamudil avtobus.",email_sendemail,True
+Želim pospraviti eno staro elektronko nazaj v prejeto mapo.,email_sendemail,False
+Ali me lahko pomagaš odgovoriti na to e-mail sporočilo? Želim zahvala gospodetu Novakoviču za njegovo pomoč.,email_sendemail,True
+"Želim pospraviti elektronko Marku. Vsebina naj bo ""Potrebujem tvojo pomoč pri projektu.""",email_sendemail,True
+Želim poslati dolg opis problema tehnični službi po elektronski pošti.,email_sendemail,True
+Ali me lahko pomagaš odgovoriti na mail od banke? Potrebujem pomoč pri formulaciji besedila.,email_sendemail,True
+Napiši e-poštni odgovor Marku in mu potrdi rezervacijo za soboto ob desetih.,email_sendemail,True
+"Prosim, pošlji potrditveno e-pošto rezervaciji hotela za konec tedna. Vsebina naj bo standardna.",email_sendemail,True
+Odgovori Ani na njen mail in jo prosite za dokumente.,email_sendemail,True

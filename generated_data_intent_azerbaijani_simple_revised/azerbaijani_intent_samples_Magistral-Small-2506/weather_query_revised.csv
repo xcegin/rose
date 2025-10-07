@@ -1,0 +1,111 @@
+text,label,passed_revision
+Bugünkü temperaturein neçədir?,weather_query,True
+Bu gün hava nasıl olacaq?,weather_query,True
+Bu gün havanın nasıl olacağını bilmirəm. Hava durumu haqqında məlumat verə bilərsinizmi?,weather_query,True
+Keçən ayda havanın orta temperaturu ne idi?,weather_query,True
+Sizdə indiki hava temperaturu haqqında məlumat var? Yaşamaq yeri üçün vacibdir.,weather_query,True
+Bugün havanın nasıl olacağını bilmirəm.,weather_query,True
+Gecəlik havanın soyumaq ehtimalini var?,weather_query,True
+Son dərəcə soyuq havalar başlayıb. Gələcək 3 gün ərzində nə qədər soxulacağını bilmək istəyirəm.,weather_query,True
+"va quraşdırıramsa, yağıntıya getmirmi?",weather_query,True
+Siz harada olmusunuz? Orada hava necədir?,weather_query,True
+"Bu gün havanın nasıl olacağını bilməyəcəm? Xahiş edirəm, informasiya verəsiniz.",weather_query,True
+"zırda hava yağıntısı varmı? Bilmirəm, köməklik edə bilərsinizmi?",weather_query,True
+Bu ay havanın ortalama temperaturası necə olacaq? Proqnozu bilirsinizmi?,weather_query,True
+Sizin saytınızda indi havanı nümayiş etdirirsizmi? Bir neçə gündəlik proqnozu bilmək arzumdur.,weather_query,True
+xşı vaxtın buradakı havanı necə təsirlədi?,weather_query,True
+"Hava çox isti olacaq, sizə xidmətimdəyəm.
+
+Bu ay havanın necə olacağı barədə məlumat yoxdurmu?
+
+Gecələr soyuq olacaq, qapınızı bağlayın.
+
+Sizdən soruşuram: bu gün hava necədir?
+
+Yaxşı havada səfərə çıxmaq planlaşdırırsız?
+
+Mənim üçün bugün havanın nə halda olduğunu izah edə bilərsinizmi?",weather_query,True
+Sizin şəhərinizdə bu ay havanın necə olması gözlənilir?,weather_query,True
+"Xaricidə olanda da hava ilə bağlı yenilikləri izləyə bilmirəm. Sizi soruşuram ki, indiki temperaturu və yağıntının olub-olmadığını desin?",weather_query,True
+ayda yağış yağıb?,weather_query,True
+Bugün havada rütubətli olmağa müvəfqətdir. Bunu daima yadda saxlayam.,weather_query,True
+"Gələcək həftə havası barışıq olacaqmı? Xahiş edirəm, məlumat verin.",weather_query,True
+Gələcək bir neçə günün Hava durumu haqqında məlumat verin.,weather_query,True
+Birlikdə səfərə getməyi planlaşdırırıq və havanın nə qədər isti olacağını öyrənmək istəyirik. Məlumat vermək olarmısınız?,weather_query,True
+vsət qəsəbəsində indi nəmliyin səviyyəsi nədir?,weather_query,True
+"həri havanı yoxlamışam, indi necədür?",weather_query,True
+"Yaxşıdırsa, evdən çıxmağa hazıram.",weather_query,False
+Hava haqqında soruşuram?,weather_query,True
+Yaxşı bir gündəlik plan hazırlamaq üçün bu həftənin hava şəraitini bilmək lazımdır. Zühur edərsiz?,weather_query,True
+Gələcək həftə üçün hava proqnozu varmı?,weather_query,True
+Gələcək həftənin havası haqqında heç bir informasiya varmı?,weather_query,True
+Hazırda hava şəraitini öyrənməyə çalışırım. Sizdə bu barədə məlumat var?,weather_query,True
+"xşı bir gündür, havanı neçə dərəcədə hesab edirsən?",weather_query,True
+Mən səfər etmək niyyətindəyam. Bugünkü Havaya görə neytrallıq yoxsa qapı örtüyü geyməliyəm?,weather_query,True
+Səhər havası necə idi?,weather_query,True
+Gələcəyi həftənin havası necə olacaq? Məşguliyyətim üçün planlamaq istəyirəm.,weather_query,True
+"Havanızı bilmirəm, indi hansı temperaturadır?",weather_query,True
+Hazırda dənizdə hava necədir? Gözləyirəm cavabınızı.,weather_query,True
+Bu həftənin Havalarını bilmək istəyirəm. Mənim üçün proqnoz verə bilərsinizmi?,weather_query,True
+Gələcək həftə hava neçə dərəcə olacaq?,weather_query,True
+"hər hava şəraitini öyrənmək istəyirəm, lütfən məlumat verin.",weather_query,True
+Yağış yağmağa başlayanda bilməyi istəyirəm.,weather_query,True
+Bugün yağış varmı? Havalarınız nəcədir?,weather_query,True
+Gələcək həftənin hava durumu haqqında detallı proqnoz almaq istəyirəm. Məlumata ehtiyac varam.,weather_query,True
+Payız fəsilində yağıntının çox olup-olmaması haqqında məlumat varmı?,weather_query,True
+Bu gün havanız necədir?,weather_query,True
+"zləmədiyim quraqlıq var, indi yağış yağacaqmı?",weather_query,True
+"Bu gün havanın nasıl olacağını bilmək istəyirəm. Xahiş edirəm, informasiya verin.",weather_query,True
+Gələcək həftə yağış yağıb-yağmır olma ehtimalı var.,weather_query,True
+Bu gün hava nasıl? Hava durumu haqqında məlumat verə bilərsiz?,weather_query,True
+Bu gün hava nasıl?,weather_query,True
+Dondurmaq varmı bu axşam?,weather_query,True
+Hazırkı temperaturu və yağıntının olub-olmama statusunu bilmek istəyirəm.,weather_query,True
+Sizə bugün havanın necə olması barədə məlumat verə bilərsizmi?,weather_query,True
+Hazırki havanın temperaturası nədir? Sizdə indi neçə dərəcədədir?,weather_query,True
+Qar yağıb? Yollarda buzlu ola bilər.,weather_query,True
+Yaxşı havada çıxış etmək üçün nə vaxt uzaqlaşmalım?,weather_query,True
+zdən gecərdiyimdə havanız necədir?,weather_query,True
+Havanın nə qədər isti/soyuq olacağı barədə məlumat yoxlayaram.,weather_query,True
+nu bilmək istəyirsiniz?,weather_query,False
+"zdən soruşuram ki, indiki hava temperatu-",weather_query,True
+Gələcək həftə üçün havanın necə olması haqqında bir düstürünüz var? Məlumata ehtiyacim var.,weather_query,True
+Hava nə qədər isti?,weather_query,True
+Sizdən soruşuram? Bu gün havanız necədir?,weather_query,True
+Hazırki temperaturu bilmirsinizmi? Havanın soyuqdur ancaq?,weather_query,True
+Xarixə çıxmağa planlaşıram. Bu gün yağıştan qoruna bilərəm mi?,weather_query,True
+Hazırda nə havadır?,weather_query,True
+vanı nə qədər isti və ya soyuq olacağını öyrənmək istəyirəm.,weather_query,True
+rlikdə bir səfər planlaşdırırıq – bu gündə hava neçə dərəcəyə çatacaq?,weather_query,True
+Hava durumu haqqında məlumat verə bilərsinizmi?,weather_query,True
+gün havanız nasıl?,weather_query,True
+Günəşli olacaqmı bu gün?,weather_query,True
+Bu gün havanın necə olacağını bilmirəm. Bunu bilmək üçün kömək edərsinizmi?,weather_query,True
+Bu ay daim buludlu olacaqmı? Sizin fikriniz hansıdır?,weather_query,True
+Böyük şəhərdəki Havanın indiki halına görə nə var?,weather_query,True
+xın günlərdə hava dəyişikliyinin olub-olmadığını bilməliyəm?,weather_query,True
+Hava durumu haqqında son xəbəri verin.,weather_query,True
+Gələcək günlərin hava şəraitini öyrənmək istəyirəm. Sizdən havanı nə qədərlik olacağına dair bir proqnoz almaq istəyirəm.,weather_query,True
+Bu gün yağış varmı?,weather_query,True
+ləcək günlərdə hava neçəlik olacaq?,weather_query,True
+ləcək günlərdə havanın dəyişməsi haqqında proqnoz verə bilərsin?,weather_query,True
+"vanın istisində olmaq lazım idi, amma çox soyuqdur.",weather_query,False
+Sizə hava barədə bir şey demək istəyirsizmi?,weather_query,True
+Havanı yola çıxdan əvvəl öyrənmək istəyirəm.,weather_query,True
+zə bu həftənin hava şəraiti barədə məlumat lazımdır?,weather_query,True
+"xmayın, bu həftənin havası nə cür olacaq?",weather_query,True
+Buxarestdə indi yağmur yağıbmu?,weather_query,True
+"Bu həftənin ən isti günü hansıdır? Havalanın nömrəsini bilmürəm, lakin sizin köməyinizlə planlaşdırmaq istəyirəm.",weather_query,True
+gün hava neçə dərəcə olacaq?,weather_query,True
+Hazırda yağan yağışın neçə saat davam edəcəyi barədə məlumat almaq istəyirəm. Sizin köməkliyiniz lazımdır.,weather_query,True
+həftənin hava şəraitini izah edin.,weather_query,True
+Son 30 gün ərzində sizdən havanın orta temperatureini bilmək istəyirəm. Statistika lazımdır.,weather_query,True
+Səhəri gecən sizin şəhərinizdə yağış yağıbmu? Hava şəraiti haqqında dəqiq məlumat yoxdur.,weather_query,True
+Qar yağacaqdır? Evimizə getmək üçün avtomobil ilə gedirik və yolun halını bilmək lazımdır.,weather_query,True
+Havanın rütbəsi nədir?,weather_query,True
+"Səhər havası soyuq idi, indi isə istidir.",weather_query,True
+Bugün səhəri gecə hava temperaturu neçə idi? Təşekkürlər!,weather_query,True
+Gələcək Günün havası necə olacaq?,weather_query,True
+va durumu haqqında məlumat verə bilərsinizmi?,weather_query,True
+Yağış yağıb-yağmırmu? Məlumata ehtiyac varam.,weather_query,True
+həri havanın necə olacağını bildirmək olarmı?,weather_query,True

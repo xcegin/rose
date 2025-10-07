@@ -1,0 +1,107 @@
+text,label,passed_revision
+"ניקוי לוח השנה
+אתחלו ולאו את לוח הזמנים שלי לחודש",calendar_remove,True
+תמחקי את ההצבעה הכללית של החברה בשבוע הקרוב,calendar_remove,True
+מחקו לי את הלימוד במשך חצי שנה,calendar_remove,True
+מחיקת אירועים מהלוח,calendar_remove,True
+"הסר את האירוע ""ערב משפחה"" מתאריך 28/3",calendar_remove,True
+עזבו את הפגישה עם איתמר ב-12 לחודש,calendar_remove,True
+ביטול מסיבית של כל האירועים החודש הבא,calendar_remove,True
+אנא בטל את כל האירועים שלי להיום,calendar_remove,True
+ביטול חיפוש היסטורי: תמחק את כל התורות לרופא שהציגה הלן,calendar_remove,True
+אני רוצה למחוק את הכל מלוח הזמנים,calendar_remove,True
+מחיקת אירוע מהלוח השנתי,calendar_remove,True
+הסרה מתכנן הימים החולים,calendar_remove,True
+"הואיל ואני עוזב, תדחה/תמחק את כל האירועים עד סוף החודש",calendar_remove,True
+ביטול האירוע הקרוב ביותר ליומן,calendar_remove,True
+"להסיר את המו""ע בראשון לחודש מאפריל מהיומן שלי",calendar_remove,True
+בטל את התור לצביית כושר ב-15 במאי,calendar_remove,True
+מחק את כל האירועים מהחודש,calendar_remove,True
+לא צפוי: בטלי את כנס הטכנולוגיה ב-30/8,calendar_remove,True
+"בתוכניות שבת הבאה, אנא לא צריך להזכיר את הפגישה עם רינה",calendar_remove,True
+מחק את האירוע למחרת,calendar_remove,True
+תמחקי את התור לרופא שיניים שבוע הבא,calendar_remove,True
+מחק את האירוע הבא ביומן שלי,calendar_remove,True
+"הסרי את המונולוג בשעה 18:00 מהמזכ""ת",calendar_remove,True
+"תמנעי את המב""ה של החברה למחרת",calendar_remove,True
+מחק את הקונצרט בספטמבר מהלוח שלי,calendar_remove,True
+"בתוך 30 דקות, תסיר את ההתראה",calendar_remove,True
+אנא הסר את אירוע הולדת הבת בשבת,calendar_remove,True
+ביטול הטיסה לניו יורק לחודש באוגוסט,calendar_remove,True
+מחק את הכנס בחודש ספטמבר,calendar_remove,True
+תמחקי את הפגישה עם דינה שבוע ההמשך,calendar_remove,True
+מחקי את הבית הספר של הילדים לחודש אוגוסט,calendar_remove,True
+אנא רדפו על ידי כל הפריטים המוצקים,calendar_remove,False
+אנא הסר את כל האירועים הממוקמים בחודש אוקטובר מלוחותי,calendar_remove,True
+תמחצי את האירוע המבוקש,calendar_remove,True
+"ביטול תורה
+בטלו את התור לרופא השבוע הבא",calendar_remove,True
+בבקשה מנה את החזרות לאודישן ולמחק אותם,calendar_remove,True
+אנא בטל את כל האירועים שלי לשבוע הקרוב,calendar_remove,True
+להחזיר את הפגישה לשעה אחרת,calendar_remove,False
+מחיקת אירועים מהלוח השנתי,calendar_remove,True
+בטל את הביקור אצל ההנהלה בשבוע הקרוב,calendar_remove,True
+תמחקי את המפגש עמו במהירות,calendar_remove,True
+תמחקי את ביקורי השבוע הבא בבית חולים,calendar_remove,True
+טלטלו את כל ההתכנסויות מהשבוע הבא,calendar_remove,True
+"הסרה מהלוח
+מחקי את המפגש עם הלקוחות ביום שני",calendar_remove,True
+להעביר את המטלה לשבוע לאחר מכן,calendar_remove,False
+מחק את הישיבה עם הלן ב-12/5 מהלוח השנה שלי,calendar_remove,True
+ביתרשויות לייצב את הלוח לאחר שינויים,calendar_remove,False
+תסירו את ההתכתבות עם אסף מהחודש ה-8,calendar_remove,True
+"עזבי את ההוספה האחרונה ליו""ש",calendar_remove,True
+אנא הסר את המשחק הכדורסל שבאותו יום,calendar_remove,True
+הסרי את המועד לביקורת שנתית,calendar_remove,True
+"ביטול אירוע משפחתי
+אני מעוניין לבטל את חוגיגות הילדים בחודש הקרוב",calendar_remove,True
+תמחצי את המשחק עם הילדים ליום חמישי,calendar_remove,False
+מחיקת כנס ב-20 באפריל,calendar_remove,True
+בתורך את המשחק עם החברים ב-15 במאי,calendar_remove,False
+אנא טהור את כל האירועים הפוטנציאליים להחלפה,calendar_remove,True
+עכשיו בטלי את כל הפגישות בשבוע,calendar_remove,True
+תמחקי את החזרה לתוכנית מאוזנים ליום חמישי,calendar_remove,True
+ביטול הפגישה עם הצוות למחרת,calendar_remove,True
+"בתעודה, אנא מעכבי את האירוע בשבת הקרובה",calendar_remove,True
+להזיז את המועד הפגישה לקבוצת העבודה ליומין,calendar_remove,False
+אנא הסר את הפגישה עם הלן החודש הבא,calendar_remove,True
+תמחקי את הרצון במועדון לכביש,calendar_remove,True
+תמחצי את הטיסות לאיטליה ב-15/7,calendar_remove,True
+תמחקי את הטיסה למרוקו שהותקנה לב-7,calendar_remove,True
+למחוק את הביצוע החדש בשעה 18:00,calendar_remove,True
+מחיקתי את המשחק עם דוד לערב,calendar_remove,True
+הסר את הפגישה ב-15/7,calendar_remove,True
+לאפשר מחיקה מקדימה של אירועים חוזרים,calendar_remove,True
+אנא בטל את כל האירועים שעד 30/4 מהחשבון שלי,calendar_remove,True
+להחזיר את ההוצאה לאור ליום חמישי,calendar_remove,False
+ביטלי את הפגישה עם הלן לחודש הבא,calendar_remove,True
+תמחקי את המפגש עם הלקוחות ל-30 ביולי,calendar_remove,True
+הסרי את הפגישה עם הלן ב-15/7 מהלוח,calendar_remove,True
+ביטול תור לרופא השבוע הקרוב,calendar_remove,True
+מחק את המסיבה בראשון ביוני מהיומן שלי,calendar_remove,True
+תמחק את הביצורים שצפוי להתרחש בחודש הקרוב,calendar_remove,True
+"הסרת אירוע ספציפי
+ביטולי את המטה הכללי שבשבוע הקרוב",calendar_remove,True
+מחק את הישיבה עם הלן מהלוח השנה,calendar_remove,True
+הסרה מיומן: ארוחת ערב משפחתית לחג השבועות,calendar_remove,True
+הסרי את האירוע משעות הערב,calendar_remove,True
+תמחקי את הביקור בקניון איצינגרדו,calendar_remove,True
+אנא בטלי את הכנס במועדון לסוף השבוע הקרוב,calendar_remove,True
+אנא בטל את הכל איתו,calendar_remove,True
+מחק את הישיבה לצורך עבודה קבוצתית מהלוח,calendar_remove,True
+להעביר את ישיבת הדירקטוריון ל יום רביעי הבא,calendar_remove,False
+מחיקת כל האירועים מלוח השנה החדש,calendar_remove,True
+"מחיקת אגודה
+בטלי את הכנס במועדון לאתמול",calendar_remove,True
+עבר את המועד האחרון לפרויקט לשני שבועות לקדימה,calendar_remove,False
+"בהחלטה, הסרי את המזכרת מפברואר",calendar_remove,True
+העבר את פגישת הצוות ליום שני הבא,calendar_remove,False
+הוסרו את כולם אירועים מצפונית ללוח השנתי,calendar_remove,True
+"בתוך שבוע, הסר את כולם מאירועים מהלוח",calendar_remove,True
+הסר את המקהלה בשבת הפעמונית,calendar_remove,True
+סלקי את המוזיקה מהלוח הזמנים שלך,calendar_remove,True
+אנא בטל את הפגישה עם הילדים ביום ראשון הקרוב,calendar_remove,True
+אנא בטלי את האירוע בשבת,calendar_remove,True
+תמחקי את הפגישה במוסך בשבוע הקרוב,calendar_remove,True
+תמחוק את המועד המבוך באוגוסט,calendar_remove,True
+מחיקת אירוע מסוים מלוח הזמנים,calendar_remove,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+ingatkan semua alarm yang akan berbunyi dalam satu jam ke depan.,alarm_query,True
+tolong katakan padaku detail lengkap tentang setiap alarm yang telah kusimpan.,alarm_query,True
+alarm terakhir kali kubuat itu pukul berapa ya?,alarm_query,True
+bisakah kamu ingatkan aku dengan alarm yang telah ku buat?,alarm_query,True
+tolong daftar semua alarm yang aktif,alarm_query,True
+bisakah kamu menampilkan daftar semua alarmku?,alarm_query,True
+berapa banyak pengingat atau alarm yang sedang berjalan sekarang?,alarm_query,True
+tolong tampilkan semua alarm yang telah aku buat,alarm_query,True
+"daftar lengkap alarm, tolong.",alarm_query,True
+tolong tampilkan detail setiap alarm yang ku punya.,alarm_query,True
+daftar alarmnya seperti apa ya?,alarm_query,True
+tolong tampilkan detail seluruh alarm yang tersimpan.,alarm_query,True
+berapa banyak alarm yang telah aku setel kemarin malam?,alarm_query,True
+bisakah kau mengecek daftar alarmku?,alarm_query,True
+ingatkan aku semua alarm yang telah kujadwalkan.,alarm_query,True
+coba lihat pengaturan alaramku ya.,alarm_query,True
+ingatkan aku tentang jumlah alarm yang sedang berjalan.,alarm_query,True
+berapa banyak alarm yang telah kusimpan?,alarm_query,True
+coba sebutkan seluruh pengaturan alarm yang sedang berjalan.,alarm_query,True
+cek apakah alarm 'rapat penting' masih menyala atau tidak.,alarm_query,True
+ingatkan aku dengan alarm-alarm yang sedang berjalan,alarm_query,True
+ingatkan aku semua alarm yang sudah dibuat.,alarm_query,True
+tolong tampilkan semua alarm yang sedang berjalan atau akan berbunyi.,alarm_query,True
+jam berapa saja alarm-alarmnya?,alarm_query,True
+bisakah kau mengecek daftar alarm buatanku?,alarm_query,True
+ingatkan aku tentang alarm-alarm yang akan berbunyi sebentar lagi.,alarm_query,True
+cek daftar alarm ya,alarm_query,True
+cek status alarm-alarm saya ya,alarm_query,True
+bisakah kamu daftarkan semua alarmku?,alarm_query,True
+ingatkan aku tentang jumlah alarm yang telah ku setel.,alarm_query,True
+berapa banyak alarm yang telah ku setel?,alarm_query,True
+bisakah kamu mengecek daftar semua alarmku?,alarm_query,True
+tolong tampilkan semua alarm yang telah aku buat.,alarm_query,True
+"tolong ingatkan aku, apakah ada alarm untuk rapat nanti siang?",alarm_query,True
+ingatkan aku tentang detail dari setiap alarm yang terpasang.,alarm_query,True
+informasi mengenai pengaturan alarmku dong.,alarm_query,True
+ingatkan aku semua alarm yang telah ditetapkan.,alarm_query,True
+berapa banyak alarm aktif sekarang ini?,alarm_query,True
+tolong tampilkan detail setiap alarm yang telah kusimpan.,alarm_query,True
+ingatkan aku semua alarm yang telah ku buat.,alarm_query,True
+berapa banyak alarm yang aktif saat ini?,alarm_query,True
+tolong tampilkan semua alarm yang telah aku setel.,alarm_query,True
+bisakah kamu menampilkan jadwal alarmku sekarang?,alarm_query,True
+bisakah kau cek daftar alarmnya?,alarm_query,True
+berapa banyak alarm aktif saat ini?,alarm_query,True
+"informasi mengenai pengaturan alarm, tolong",alarm_query,True
+berapa banyak alarm yang sedang berjalan sekarang?,alarm_query,True
+berapa banyak alarm yang telah aku setel sebelumnya?,alarm_query,True
+bisakah kamu mengecek daftar alarm aktifku?,alarm_query,True
+informasikan mengenai pengaturan alarm-alarmku ya.,alarm_query,True
+ingatkan aku tentang jumlah alarm yang terpasang saat ini.,alarm_query,True
+berapa banyak alarm yang sedang berjalan atau akan berbunyi nanti?,alarm_query,True
+"ingatkan aku, alarm apa saja yang akan berbunyi dalam satu jam ke depan?",alarm_query,True
+bisakah kamu daftarkan seluruh pengaturan alarmku saat ini?,alarm_query,True
+"tolong ingatkan aku, apakah alarm rapat sudah dinyalakan?",alarm_query,True
+alarm terakhir kali kuubah kapan ya?,alarm_query,True
+ingatkan saya dengan alarm apa saja yang akan berbunyi dalam beberapa jam ke depan?,alarm_query,True
+tolong periksa apakah alarm pukul tujuh pagi masih menyala.,alarm_query,True
+coba lihat apakah alarm pukul tujuh pagi masih menyala.,alarm_query,True
+tolong tampilkan detail setiap alarm yang terpasang.,alarm_query,True
+tolong ingatkan aku dengan alarm-alarm yang telah kujadwalkan.,alarm_query,True
+tolong tampilkan semua alarm aktif,alarm_query,True
+tolong ingatkan semua alarm yang telah ku setel.,alarm_query,True
+"cek status seluruh alarm, apakah semuanya menyala atau tidak?",alarm_query,True
+bisakah kamu mengecek daftar alarm aktif?,alarm_query,True
+cek daftar alarm aktif ya,alarm_query,True
+bisakah kamu daftarkan alarm yang kumiliki sekarang?,alarm_query,True
+ingatkan aku dengan alarm yang sudah terpasang,alarm_query,True
+berapa banyak alarm yang telah kuaktifkan?,alarm_query,True
+berapa banyak alarm yang aktif sekarang?,alarm_query,True
+aku ingin melihat detail setiap alarm yang ku punya.,alarm_query,True
+bisakah kamu mengecek daftar semua alaramku?,alarm_query,True
+cek status alarm-alarmku ya,alarm_query,True
+aku ingin melihat jadwal alarm mingguan saya.,alarm_query,True
+ingatkan aku semua alarm yang aktif ya.,alarm_query,True
+"apa status alarm dengan label ""olahraga""? Apakah sudah diaktifkan?",alarm_query,True
+aku ingin melihat detail setiap alarm yang aku punya.,alarm_query,True
+aku ingin melihat detail setiap alarm yang terpasang.,alarm_query,True
+daftar alarmnya seperti apa ya sekarang ini?,alarm_query,True
+berapa banyak alarm yang terpasang saat ini?,alarm_query,True
+cek status alarm-alarmku ya. apakah semuanya berfungsi?,alarm_query,True
+coba tampilkan detail setiap alarm yang sedang berjalan atau dijadwalkan.,alarm_query,True
+bisakah kau cek daftar alarm aktif?,alarm_query,True
+tolong tampilkan detail setiap alarm yang kubuat.,alarm_query,True
+cek status seluruh alarm yang terjadwal.,alarm_query,True
+bisakah kamu mengecek apakah aku punya alarm yang aktif sekarang?,alarm_query,True
+berapa banyak alarm yang akan berbunyi dalam satu jam ke depan?,alarm_query,True
+bisakah kau mengecek daftar alarm aktifku?,alarm_query,True
+adakah alarm baru yang ditambahkan belakangan ini?,alarm_query,True
+tolong tampilkan semua pengingat berupa alarm yang kumiliki.,alarm_query,True
+bisakah kamu mengecek daftar alarm yang aktif?,alarm_query,True
+informasi detail tentang alarm 'jemput anak sekolah'.,alarm_query,True
+cek status seluruh alarm yang tersedia.,alarm_query,True
+bisakah kau menampilkan daftar semua alarmku?,alarm_query,True
+cek status alarm pukul tujuh pagi nanti ya.,alarm_query,True
+catat jumlah alarm yang sedang berjalan saat ini.,alarm_query,True
+apa saja alarm yang akan berbunyi dalam satu jam ke depan?,alarm_query,True
+coba daftarkan seluruh alarm yang terpasang ya.,alarm_query,True
+tolong tampilkan semua alarm yang telah kusimpan.,alarm_query,True
+bisakah kau cek daftar alarmku?,alarm_query,True

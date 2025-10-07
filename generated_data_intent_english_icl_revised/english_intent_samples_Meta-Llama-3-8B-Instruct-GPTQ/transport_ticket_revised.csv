@@ -1,0 +1,116 @@
+text,label,passed_revision
+Book my journey today with an overnight sleep chair car ticket to Bengaluru tomorrow morning at 10 am.,transport_ticket,True
+Do you have any available seats on flights going to Paris? Can I purchase them online?,transport_ticket,False
+I am looking for an online platform that allows booking of bus tickets across India. Can anyone help?,transport_ticket,True
+Show me all available options for traveling from London Heathrow Airport (LHR) to Paris Charles de Gaulle Airport (CDG).,transport_ticket,True
+Find out if there are any last-minute flight bookings.,transport_ticket,False
+Reserve a spot on the upcoming journey for me.,transport_ticket,True
+"Show me the cheapest flights from Paris to Tokyo.
+Can anyone assist me in buying a bus ticket to London?",transport_ticket,True
+"Find out if there are any direct or indirect train connections from Melbourne to Sydney.
+What is your policy regarding refunding cancelled bookings?",transport_ticket,True
+Can someone help me find a transportation option from London to Paris? I'd love to see what options are available today!,transport_ticket,True
+Tell me how many seats are left on today's train ticket to Paris.,transport_ticket,True
+Can you show me flight tickets?,transport_ticket,False
+Book a bus ticket to Hyderabad for tomorrow morning.,transport_ticket,True
+Provide details of available seats for booking.,transport_ticket,True
+Can I get an air ticket booked for myself?,transport_ticket,True
+How much does it cost to take a taxi ride from here to airport today?,transport_ticket,False
+"Get me a travel itinerary including transportation options from India to USA.
+
+Show me routes of trains going to New York City. Are there any deals or discounts available?",transport_ticket,True
+Find out how many business class seats are left on flights to London.,transport_ticket,False
+I'm looking for a round-trip bus ticket from Miami to San Francisco. What options are available?,transport_ticket,True
+Book a bus ticket to London today please.,transport_ticket,True
+I'd like to reserve a flight ticket for myself.,transport_ticket,False
+I would like to purchase a transportation ticket to New York. Can I get information on available flights?,transport_ticket,True
+Can I get information on how to obtain a flight ticket?,transport_ticket,False
+Book me a round-trip train ticket with comfortable seating from Delhi to Mumbai for myself and another person.,transport_ticket,True
+Can I get a flight ticket to Los Angeles?,transport_ticket,False
+Provide details of available flights so I can buy an airfare ticket.,transport_ticket,True
+Book a flight ticket to Chicago tomorrow morning.,transport_ticket,False
+I am looking for flights. Can I get a bus ticket instead?,transport_ticket,True
+I am looking for a transportation option. Can you please help me get a rail pass?,transport_ticket,True
+Book my ticket now!,transport_ticket,True
+What are your best deals on flight tickets today?,transport_ticket,False
+Get me a flight ticket please!,transport_ticket,False
+Can someone assist me in finding the best deals on airfares from Sydney International Airport (SYD) to Los Angeles International Airport (LAX)?,transport_ticket,True
+Where do I buy my ticket? Is there an app or website for buying airfare?,transport_ticket,False
+Find out how I can get a direct flight from Delhi to Mumbai today evening.,transport_ticket,False
+I am looking for an airfare to travel internationally. Can I get assistance booking my trip?,transport_ticket,False
+I need a transportation ticket from Delhi to Mumbai.,transport_ticket,True
+Can I get a train ticket booked for my trip to London?,transport_ticket,True
+Book me a train ticket to New Orleans tomorrow morning.,transport_ticket,True
+Reserve a train ticket with an upper-berth bed to Mumbai for my birthday.,transport_ticket,True
+Get me details on international flight schedules for tomorrow morning?,transport_ticket,False
+"Tell me how many hours it takes to reach Paris when taking an overnight flight from London.
+
+How do I acquire a bus pass for daily commute in Washington D.C.?",transport_ticket,True
+Need help finding cheap airfare options. What are your recommendations?,transport_ticket,False
+Show me options for booking a train ticket to visit Delhi.,transport_ticket,True
+"Book me a return airfare from Los Angeles to Sydney, please!",transport_ticket,False
+Arrange for a ferry ride from Miami to Key West tomorrow morning. Please let me know if there's any availability left.,transport_ticket,True
+Show me options for booking a flight ticket.,transport_ticket,False
+I need a bus ticket to Los Angeles.,transport_ticket,True
+Can I have information on how to get a bus ticket?,transport_ticket,True
+Book a ticket on the Amtrak train to San Francisco for next Friday.,transport_ticket,True
+Show me all available flights for tomorrow morning.,transport_ticket,False
+Can I get an airplane ticket from Paris?,transport_ticket,True
+Do you have any last-minute deals on single-occupancy berths?,transport_ticket,True
+How do I acquire a transportation ticket for traveling to California?,transport_ticket,True
+Show me all available seats on trains going to Bengaluru.,transport_ticket,True
+Show me all available airfare options today.,transport_ticket,False
+Can you help me find flight deals? I want to buy airline tickets.,transport_ticket,True
+Give me an option to purchase a bus ticket online!,transport_ticket,True
+Can you show me available flights for today's travel?,transport_ticket,False
+I need a train ticket to New York.,transport_ticket,True
+What are your best deals on flights right now? Any sales going on?,transport_ticket,False
+What are the cheapest ways to reach New York City? Please provide information on transportation options.,transport_ticket,True
+Book my bus ticket for tomorrow morning to reach Mumbai.,transport_ticket,True
+Is it possible to book a same-day train ticket to Oregon? What is the earliest departure time today?,transport_ticket,True
+I am looking for transportation to travel to Delhi. Can I get an online booking service or platform?,transport_ticket,True
+Show me all available flight tickets today!,transport_ticket,False
+"Please guide me through purchasing a return trip today.
+
+Note: These are sample responses based on understanding of ""transport_ticket"" intent. The actual output may vary depending on context and user input.",transport_ticket,True
+"Find out how much it costs to buy a round-trip ticket to Tokyo. If there is no direct flight, please give me an estimate of total travel time.",transport_ticket,False
+What is the fastest way to reach Tokyo Haneda Airport (HND) from Melbourne Tullamarine Airport (MEL)? Should I take a flight or another mode of transportation?,transport_ticket,False
+Book a bus ticket from San Francisco to Los Angeles.,transport_ticket,True
+Arrange an itinerary to arrive at your earliest convenience.,transport_ticket,False
+Where do trains go? Show me available options.,transport_ticket,False
+Provide information on how to buy rail tickets online.,transport_ticket,True
+Show me all possible options for buying airfare.,transport_ticket,False
+Book a flight ticket to New York City for tomorrow morning.,transport_ticket,False
+I am looking for an online service to help me purchase transportation tickets. Can someone assist me?,transport_ticket,True
+Get me a railway ticket to Sydney within three days.,transport_ticket,True
+"I am looking for a flight ticket.
+I require transportation to New York so please provide information on how to get there.",transport_ticket,False
+Find all possible routes with time tables please.,transport_ticket,True
+Show me all possible flight schedules and prices from Rome to Barcelona.,transport_ticket,False
+Can you show me all available bus tickets?,transport_ticket,True
+Get me a plane ticket to London for tonight's departure.,transport_ticket,True
+I am looking to purchase a transportation ticket. Can I get assistance booking a flight or train ticket?,transport_ticket,True
+Show me available flights so I can purchase them online or through your service.,transport_ticket,False
+Book a bus ticket online with cash payment facility available.,transport_ticket,True
+I need a transportation ticket.,transport_ticket,True
+Get me a ticket on the Amtrak train to Seattle.,transport_ticket,True
+"Can you help me reserve a spot on a bus? What are my options for traveling today?
+
+Show me all available flights leaving tomorrow morning.",transport_ticket,False
+Book a train ticket to Mumbai for tomorrow.,transport_ticket,True
+"Can you help me find all possible routes between Delhi and Mumbai?
+Provide details of train tickets available for my journey.",transport_ticket,True
+Book a boat ticket for my family of four to Singapore.,transport_ticket,True
+I am looking for a bus ticket to Bengaluru.,transport_ticket,True
+Need assistance booking a return airfare to Delhi on Friday morning.,transport_ticket,False
+I am looking for a transportation ticket to travel. Can you help me get it booked?,transport_ticket,True
+I am looking to buy a train ticket. Can I get assistance booking it?,transport_ticket,True
+I would like to purchase a transportation ticket to travel to New York.,transport_ticket,True
+Can you please help me find train tickets for my trip?,transport_ticket,True
+"Provide directions and necessary steps to buy an airfare ticket.
+Offer options for traveling from Los Angeles to Las Vegas using any mode of public transport.",transport_ticket,False
+"Book a first-class train ticket from San Francisco to Los Angeles for tonight's departure.
+
+What is the best way to travel from New York City to Chicago during rush hour?",transport_ticket,True
+How do I find cheap flight deals from New York City to Tokyo?,transport_ticket,False
+Book me a flight ticket to any destination.,transport_ticket,False

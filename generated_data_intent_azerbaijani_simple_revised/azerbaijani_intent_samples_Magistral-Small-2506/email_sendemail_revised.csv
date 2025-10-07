@@ -1,0 +1,125 @@
+text,label,passed_revision
+"Zəhmet olmasa, bu mesajı e-poçta göndərməyin.",email_sendemail,True
+"Yalnız ki, e-poçtu göndərməsiniz
+
+Xahiş olunur, bu mesajı heç vaxtaşına e-poça köçürməyin. Sağlamlıqla!",email_sendemail,True
+Razi olmadan bu ərizəni elektron poçta göndərə bilməzsiniz.,email_sendemail,False
+Hazırkı vəziyyətdə electronic poçtu göndərməklə bağlı mənim razılığınızı almağa nail olmağımız mümkün deyilmi?,email_sendemail,True
+Bu məktubu göndərə bilərsinizmi? Mənim üçün yox etdirin.,email_sendemail,True
+Mənim razılaşmadım olmadan heç bir e-poçt göndərilməməsini tələb edirəm. Bunu dərin diqqətlə öyrənməyi vacib hesab edirəm.,email_sendemail,False
+Zəhərli附件 olan bir e-poçtu göndərməməyiniz xahiş edirəm.,email_sendemail,True
+Bu mədaxilə bağlı hər hansı məktuba cavab verməyə ehtiyac yoxdur.,email_sendemail,False
+"Tərəddüd ilə bağlı cavab
+
+Hazırda e-poçu göndərmək barədə qərar vermiryəm. Bir qədər gecikməyi izah edin.",email_sendemail,True
+"E-poçtu göndərin, lütfən. Təşəkkür edirəm!",email_sendemail,True
+"Məkubunu göndərməməliyik. Xahiş edirəm, bu məsələ barədə cavab alana qədər gözləyin.",email_sendemail,True
+Göndərişdən imtina edin. Bunu tələb edirəm.,email_sendemail,False
+Mənə bu müraciət haqqında heç bir e-poçu göndərilməməsi barədə xahiş edirəm.,email_sendemail,True
+Mənə bu sənədləri dərhal e-poçt vasitəsi ilə göndərin. Bu çox vacibdir.,email_sendemail,True
+E-poçta göndərməyinizi xahiş edirəm.,email_sendemail,True
+"Xahiş edirəm, bu məktubu gündəliyinizdən çıxarıb, göndärməyin.",email_sendemail,True
+"Electronik poçt göndərilməsi barəsində xahiş
+
+Zəhmet olmasa, bu məlumatları elektron poçta göndərin. Bu üçün ümid edirəm.",email_sendemail,True
+"E-poçtu göndərməmək üçün razılaşma
+
+Lütfən, bu mövzuda e-poçt göndərməyinizdən imtina edin.",email_sendemail,True
+Mənim üçün bu sənədləri yoxlamaqdan sonra göndərin.,email_sendemail,True
+"Xahış edirəm, bu e-mail göndərməyin.",email_sendemail,True
+E-poçtu göndərişinizi lütfen dayandırınız.,email_sendemail,True
+Bu məlumatların electronic poçta göndərilməsini istəmirəm.,email_sendemail,True
+Bu mövzuda heç bir məlumat göndərməyə ehtiyac yoxdur.,email_sendemail,False
+"Bu məlumatları qeyri-rəsmi olmaqla da, sizin diqqətinizə çatdırmağa qərar verdim. E-poçu göndərə bilərəm?",email_sendemail,True
+Electronik maili göndərməyiniz xahiş edirəm.,email_sendemail,True
+Sizin tərəfinizdən heç bir mesaj göndərməyinizi xahiş edirəm.,email_sendemail,True
+Zəhərli fayllarla dolu bir e-poçtu göndərməmək üçün xahiş edirəm. Bu təhlükəli ola bilər.,email_sendemail,True
+Sizin göndərdiyiniz son emaili almadım. Təkrar göndərin.,email_sendemail,True
+Sizin məktubinizi göndərməmliyik. Sonra danışağız.,email_sendemail,True
+Bu mövzuda əlavə məlumat lazım olduğunda mənə e-poçt yollayın.,email_sendemail,True
+"Email göndərməsini tələb edən xahiş
+
+Xahiş edirəm, bu məlumatları e-poçta göndərin.",email_sendemail,True
+"Mənə bu məlumatları e-poçtla göndərin, zəhmət olmasa.",email_sendemail,True
+Gözlənilən cavab alana qədər e-poçu göndərməyinizi xahiş edirəm.,email_sendemail,True
+Email göndərilməsinə razıyam. Lütfen müqayisə et.,email_sendemail,True
+Bu mesajı electron poçt ilə yollamaq istəmirəm.,email_sendemail,True
+"E-poçt vasitəsi ilə bu sənədləri göndərmədə mütləq olmasa, nəsihət almak istəyirəm.",email_sendemail,True
+"Xahiş edirəm, bu mesajı məndə olmasın.",email_sendemail,False
+Bunu emaillə göndərə bilməzsiniz. Mənim icazəm yoxdur.,email_sendemail,False
+Bütün məlumatların düzgün olduğunu yoxlayandan sonra e-poçtu göndərin. Təşekkür edirəm.,email_sendemail,True
+"Göndərişdən çəkinmək üçün müraciət
+
+Lütfən, bu e-poçtu göndermeyin. Mən bu barədə düşünüb öyrəndim.",email_sendemail,True
+"Zəhmet olmasa, həmin sənədləri e-poç ilə göndərin. Çox vacibdir.",email_sendemail,True
+Maile cavab vermədiyini izah edən bir mesaj göndərin.,email_sendemail,True
+Bu emaili yenidən göndərə bilərsinizmi?,email_sendemail,True
+Bunu e-poçtla yola salacaqsınız? Mənim cavabım var – lütfən göndərin.,email_sendemail,True
+"Bu məqamda sizdən heç bir məlumata ehtiyac yoxdur. Zəhmet olmasa, e-poçtu göndərməyinizi tələb edirəm.",email_sendemail,True
+Bu məqamda email göndərə bilməzsiniz.,email_sendemail,False
+Sizdən buradakı informasiyaları e-poçtla yollamamağı xahiş edirik.,email_sendemail,True
+Sizdən bu məsələdən asılı olaraq qərara görə e-poçt göndərmənin ya da göndərməməsinin məsləhətini soruşuram.,email_sendemail,True
+e-poçtu göndərməyə ehtiyac yoxdur.,email_sendemail,False
+Hələlik bu mesajı göndərməyə ehtiyac yoxdur.,email_sendemail,False
+Mənim üçün bu sənədləri e-poçt vasitəsi ilə göndərə bilərsinizmi?,email_sendemail,True
+Hazırkı vaxtda heç bir elektron poçt göndərmədik. Bu barədə sizinlə əlaqə saxlayacağız.,email_sendemail,False
+Bu məlumatları e-poçtla paylaşmağa razıyəm?,email_sendemail,True
+E-poçtu yollamaqdan imtina etmək istəyirəm. Təşəkkür edirəm.,email_sendemail,False
+"Poçtanın göndərilməsinə razılıq verən mesaj
+
+Razılığınız var, həmin materialları elektron poçta göndərin. Təşəkkürlər!",email_sendemail,True
+Sizdən email göndərin.,email_sendemail,True
+e-poçtu göndərməyi arzu etmirəm.,email_sendemail,True
+"Bu məsuliyyətli mətn olduğu üçün əvvəlcədən imza vermək lazımdır. E-poçu göndərdinizsə, lütfen geri götürün.",email_sendemail,False
+Bu maili göndərərək lütfen mənim razılaşmamağızımızı təsdiq edin.,email_sendemail,True
+Mənə bu məlumatları e-poçtla göndərə bilərsinizmi?,email_sendemail,True
+Bu müddətdə heç bir email göndərməyinizi xahiş edirəm.,email_sendemail,True
+"Elektron poçtu göndərməyəməli olub-olmaması haqqında soruşma
+
+Bu mesajı electronic poçta göndərməyim lazım olub-olmadığını bilmirəm. Siz nahaq görürsünüz?",email_sendemail,True
+"Göndərişdən imtina etmək istəyirəm
+
+Bu məktubu electronik poçta göndərməyimdə dayanırıq. Lütfen bunu icra edin.",email_sendemail,True
+Sizdən buna dair heç bir məktub göndərilməsini istəyirəm.,email_sendemail,True
+"Email göndərməsi barəsində mürəkkəblik
+
+Bu məlumatlar haqqında e-poçt göndərməyə dözgün müraciət etməyinizi istəyirəm. Təşekkürlər!",email_sendemail,True
+Mənim üçün bu məlumatları elektron poçt ilə göndərə bilərsinizmi?,email_sendemail,True
+"Məlumatların göndərilməsi haqqında soruşulmaz sual
+
+Göndərişi planlayan e-poçu niyədə yollamaq istəyirsiz?",email_sendemail,True
+z bu mesaji göndərə bilərsiniz.,email_sendemail,True
+Elektron poçt vasitəsilə bu informasiya paketini göndərə bilərsiniz?,email_sendemail,True
+Email göndərməyinizi xahiş edirəm.,email_sendemail,True
+Sizdən mənə bu sənədləri e-poçt yollamağını xahiş edirəm.,email_sendemail,True
+"Bu xahiş edirlər: zəhmət olmasa, mənə bu məlumatları e-poçta göndərin.",email_sendemail,True
+"Zehmet olmasa, indi heç nə göndərməyinizi istəyirəm. Gələcəkdə ixtiyarımda olan informasiya barədə sizinlə əlaqə saxim.",email_sendemail,True
+Emaili göndərməməni xahiş edirəm.,email_sendemail,True
+Bu məktubu göndərməməsi xahiş olunur.,email_sendemail,True
+nim üçün bir e-poçt göndərin.,email_sendemail,True
+Sizdən heç vaxt belə məlumatlar istəməm.,email_sendemail,False
+Bu məktubu indi göndərməyə ehtiyac yoxdur. Bir neçə gün gecikdirmək olar?,email_sendemail,False
+Sizdən bir elektron poçt göndərilməsin.,email_sendemail,True
+poçtu göndərməməliyikmi?,email_sendemail,True
+Bu mövzuya aid heç bir məktub gəlməsinə razıyəm.,email_sendemail,False
+Maili indiki halda göndərə bilməzsiniz? Mən bir neçə dəyişiklik edib sonra göndərəcəm.,email_sendemail,True
+Bunu elektron poçt vasitəsi ilə göndərməyə icazə vermirik.,email_sendemail,True
+Mənim üçün bu emaili göndərin.,email_sendemail,True
+"Lütfən, həmin məlumatları e-poçta yazıb mənə göndərin.",email_sendemail,True
+Bu məlumatları düzgünlük yoxlanılmadığına görə e-poçu göndərə bilməm. Təşəkkür edirəm.,email_sendemail,False
+Mənə hələlik e-poçu göndərməyin. Gözləyirəm.,email_sendemail,True
+Mənə bu məlumatları e-poçt ilə göndərməyi unutmamaqla xahiş edirəm.,email_sendemail,True
+"Zəhmet olmasa, bu məlumatları e-poçtla göndərin.",email_sendemail,True
+Bu məlumatları elektron poçt ilə yollamaqdan imtina edərəm. Onları müzakirəyə çıxartmaq istəyirəm.,email_sendemail,False
+"Sizdən gələn bütün e-poçlar spamlara düşür, buna görə heç bir cavab vermirəm.",email_sendemail,False
+Eyni məlumatları yenidən göndərməyə ehtiyac yoxdur. Səndeyin müraciətini qiymətləndirdik.,email_sendemail,False
+Mənim maili yola salmaq istəyirəm. Lütfen bu məqamda göndərin.,email_sendemail,True
+"Zəhmət olmasa, indi heç bir informasiya yollamayın.",email_sendemail,False
+Bu məktubu heç vaxt göndərməyin. Ona baxmayın.,email_sendemail,False
+Hazırkı vəziyyətdə email göndərişini dayandırmış olacaq.,email_sendemail,False
+Email göndərilməsini arzu etmirəm.,email_sendemail,True
+"Electronik poçt göndərəcəkmiyəm deyişi
+
+Xahiş etmirəm, bu informasiyanı electronic poçta göndərin. Teşekkür edırım.",email_sendemail,True
+Eyni mətnlə yenidən göndərişinizi istəmirəm.,email_sendemail,True
+"Xahiş edirəm, məktubu göndərin. Həyəcanlandığım bir mesajdır.",email_sendemail,True

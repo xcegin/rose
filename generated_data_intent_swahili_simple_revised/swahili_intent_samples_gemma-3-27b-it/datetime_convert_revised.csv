@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Naheshimu muda wako. Nina ombi dogo tu - je, utaingiza tarehe 'January 1st, 2025' kwenye umbizo la ISO 8601, tafadhali? Nitashukuru sana.",datetime_convert,True
+"Je, inawezekana kuchukua tarehe ya “Januari 1st” na kuiandika kama ""01/01""? Ninatumia hii kwa database yangu na ninahitaji umbizo hilo haswa.",datetime_convert,True
+"Nina shida kubadilisha kutoka muda wa Afrika Mashariki (EAT) hadi Muda Mkuu Ulimwenguni (GMT). Je, ikiwa sasa ni saa tatu alasiri EAT (“3 PM EAT”), itakuwa saa ngapi GMT? Nisaidie tafadhali.",datetime_convert,True
+Nimepokea taarifa yenye wakati ulioonyeshwa kama “17:30”. Je unaweza kugeuza hii kuwa dakika zilizopita au baada ya saa moja jioni bila shida yoyote? Nashukuru.,datetime_convert,True
+"Nimepewa wakati huu: Mei kumi na tisa, miaka elfu moja ishirini na nne. Je unaweza kuiandika katika umbizo la dijitali lisomayo 19/05/2024 tafadhali?",datetime_convert,True
+"Nina shida kuelewa umbizo la wakati lililoandikishwa hivi: “19h00”. Unaweza kulifasiri kwa mfumo tunao tumia kawaida – yaani, saa moja usiku? Nisaidie tafadhali.",datetime_convert,True
+"Nina habari ya muda kama ""wiki ijayo Ijumaa"", je, unaweza kutafsiri hiyo kuwa tarehe kamili – mwezi, siku na mwaka - ili niweze kupanga mkutano wangu ipasavyo?",datetime_convert,True
+Habari za asubuhi! Tafadhali badilisha saa mbili kamili usiku (8:00 PM) kwa mfumo wa saa za kijeshi (saa 24). Ni muhimu kwangu iandikwe vizuri.,datetime_convert,True
+"Naomba ubadilishe saa mbili na dakika ishirini na tano asubuhi (""8:25 AM"") hadi mfumo wa saa za mchana (“13:25”). Asante sana.",datetime_convert,True
+"Mimi natoka Marekani na muda wetu unategemeana na eneo. Nina mpango wa kukutumia pesa kesho asubuhi saa tatu majira ya huko. Unaweza kuniambia itakuwa saa ngapi pale kwako Tanzania, ikiwa sasa kuna uhakika wa saa tano za kutofautiana baina yetu?",datetime_convert,True
+"Nina shida kidogo. Je, unaweza kuchukua ""1/8/24"" na kukibadilisha kuwa muundo wa DD/MM/YYYY? Nimekuwa nikitumia tofauti kila mara.",datetime_convert,True
+"Nina shida kidogo. Je, unaweza kunigeuzia ‘October 27th’ kwenda katika mwaka-mwezi-siku? Nataka iandikwe hivyo ili niingize kwenye database.",datetime_convert,True
+"Samahani, unaweza kubadilisha saa mbili asubuhi (2:00 AM) kwa mfumo wa masaa ya mchana/usiku (12-saa)? Nataka kujua itakuwa ni nini alasiri au jioni.",datetime_convert,True
+"Nina shida kubadilisha kutoka saa za Afrika Mashariki (EAT) kwenda saa za Greenwich Mean Time (GMT). Tarehe ni Agosti 7, 2024 saa tano usiku EAT. Je, itakuwa saa ngapi GMT?",datetime_convert,True
+Naomba unibadilishie huu mwaka ’2024’ uonekane kama ‘24’.  Nitumie tu nambari hizo mbili za mwisho tafadhali. Ni muhimu kwa ajili ya taarifa fupi.,datetime_convert,False
+"Je, inawezekana kugeuza “Mei 3rd” kuwa tarakimu kamili? Ninahitaji kuandika Mei 3, 2024 kwa njia ambayo kompyuta itaelewa vizuri. Tafadhali niambie jinsi ya kufanya hivyo.",datetime_convert,True
+Tafadhali badilisha saa mbili asubuhi na dakika kumi na tano (2:15 AM) kwenda saa za PM ili niifahamu vizuri muda huo katika eneo langu la wakati.,datetime_convert,True
+"Nina haja ya kubadilisha tarehe ya kuzaliwa yangu kutoka ""Desemba mwanzoni mwaka elfu ishirini na tisa"" hadi mfumo rasmi wa DD-MM-YYYY. Unaweza saidia?",datetime_convert,True
+Tafadhali saidia. Nimepewa wakati wa mkutano kama “quarter past ten” lakini ninataka kuiandika kwa dakika; je inaonekana vipi ikiandikishwa kikamilifu? Ninashukuru usaidizi wako.,datetime_convert,True
+"Mchana mwema. Nina shida kidogo. Naomba uniandikie tena tarehe ‘3/8/23’ ikionyesha mwezi kamili badala ya nambari – Agosti tatu, miaka elini na ishirini na tatu.",datetime_convert,True
+"Tafadhali geuza tarehe ""Novemba 8 mwaka elfu ishirini na tatu” kuwa idadi pekee yenye tarakimu nne zinazowakilisha mwaka na miezi miwili iliyoongozwa na sifuri ikiwa chini ya kumi. Ninatafuta aina hii: yyyymmdd.",datetime_convert,True
+Mimi natoka Marekani ambapo tunatumia mfumo wa 'mwezi-siku-mwaka'. Naomba uniambie jinsi ya kuiandika tarehe ‘November 8th’ kwa mtindo ambao unatumika hapa Tanzania – ‘siku mwezi mwaka’.  Asante kabisa.,datetime_convert,True
+"Nimepewa taarifa kwamba mkutano utafanyika siku ya Ijumaa ijayo. Tafadhali geuza hii kuwa tarehe kamili katika mwaka huu, kwa mfumo wa “Siku, Mwezi Tarehe, Mwaka”. Ni muhimu kwangu kupanga safari yangu.",datetime_convert,True
+Habari za asubuhi! Tafadhali geuza saa mbili kamili usiku (8:00 PM) kwenda saa ya miliki (saa 24). Ni muhimu sana kwa ratiba yangu.,datetime_convert,True
+"Je, inawezekana kuongeza siku saba kwenye tarehe ya leo ambayo ni Agosti 8, 2024, na kunitumia matokeo katika muundo wa jina kamili la mwezi pamoja na idadi ya siku? Kwa mfano, ""Septembri 15"".",datetime_convert,True
+Umeamka! Ninauliza tafadhali sana kubadilisha wakati huu; “quarter past four” – itafsiri hiyo kuwa saa kamili na dakika bila maneno mengine yoyote. Asante sana.,datetime_convert,True
+"Je, inawezekana kugeuza tarehe hii 'Machi 3rd' kuwa mwaka mzima kama vile '2024-03-03'? Nataka kuiingiza kwenye database.",datetime_convert,True
+Umesikia vizuri? Ninauliza tu ikiwa unaweza kutafsiri “December twenty-fifth” kuwa tarehe kamili yenye tarakimu – ninataka kujua jinsi itaonekana kwenye hati rasmi. Asante kabla.,datetime_convert,True
+"Tafadhali badilisha saa mbili asubuhi na dakika ishirini (2:20 AM) hadi mfumo wa saa za kawaida – yaani, saa nane asubuhi na dakika ishirini (8:20)? Nimechanganyikiwa kidogo.",datetime_convert,True
+"Naheshimu sana msaada wako. Nina hitaji la kubadilisha tarehe iliyoandikishwa kwa Kiingereza ""January first, two thousand twenty-three"" iwekwe kwa Kiswahili kikamilifu, ikiambatana na mwaka mzima.",datetime_convert,True
+"Samahani, je, unaweza kubadilisha saa mbili na nusu za usiku (2:30 AM) kuwa mfumo wa masaa ya saa kumi na mbili bila kuonyesha AM au PM? Ninahitaji tu idadi kama vile '14:30'.",datetime_convert,True
+"Je, inawezekana kugeuza “Ijumaa ijayo” hadi tarehe halisi? Nina haja ya kujua siku kamili ambayo itakuwa nayo.",datetime_convert,True
+"Tafadhali badilisha ""tarehe kesho"" hadi agosti 15, 2024 ili iweze kutumika kwa usahihi katika programu yangu. Ninashangaa ikiwa inaweza kufanyika haraka.",datetime_convert,True
+Naomba ubadilishe saa mbili na nusu za usiku (2:30 AM) hadi mfumo wa saa za kawaida wa asubuhi au alasiri. Tafadhali niambie itakuwa takriban saa ngapi.,datetime_convert,True
+"Msaada wako unahitajika haraka! Nina haja ya kujua siku ya Alhamisi ijayo ni tarehe gani haswa? Badilisha hiyo kwa mwaka, mwezi, na siku, tafadhali.",datetime_convert,True
+"Naomba ubadilishe saa mbili na dakika kumi alasiri (2:10 PM) kwenda katika muundo wa saa za kijeshi – yani, kwa kutumia nambari ishirini na moja. Asante sana.",datetime_convert,True
+"Mimi natengeneza ripoti ambayo inahitaji wakati wote kuonyeshwa kama HH:mm:ss. Unaweza kuchukua “Saa moja kamili” na kuiandika hivyo, tafadhali? Ni muhimu kabisa.",datetime_convert,True
+Habari yako? Tafadhali badilisha saa mbili asubuhi na dakika kumi na tano (2:15 AM) hadi mfumo wa masaa ya saa moja hadi ishirini na nne. Ni muhimu kwa ajili ya ratiba yangu.,datetime_convert,True
+"Tena samahani, nina haja ya kujua kama unaweza kuchukua tarehe iliyoonyeshwa kama ""24hrs - Agosti 9"" na kukibadili kuwa tarehe kamili yenye siku, mwezi na mwaka. Natumaini utanifahamisha haraka iwezekanavyo.",datetime_convert,True
+Naomba unibadilishie muda wa miwili na robo tatu alasiri (2:45 PM) hadi mfumo wa dakika zote; nataka kujua jumla ya dakika zilizo ndani ya wakati huo kuanzia saa sita asubuhi. Asanta sana kabisa.,datetime_convert,True
+"Samahani, je unaweza kunigeuzia saa mbili asubuhi na dakika kumi na tano (""2:15 AM"") kuwa muundo wa masaa 24? Ninahitaji kujua ni saa ngapi hiyo kwa wakati wote.",datetime_convert,True
+"Utaweza kunisaidia kubadilisha muda wa ""wiki ijayo Jumatatu mchana"" kuwa tarehe maalum zaidi? Ninapendelea kupata tarehe hiyo kwa mfumo wa YYYY-MM-DD.",datetime_convert,True
+"Nina uhitaji wa kuhakikisha kwamba tarehe “Agosti 1st” imeandikishwa vizuri kabisa - je, ungetumia ‘tarehe’ au ‘ya Agosti’? Ni ipi sahihi zaidi kwa hati rasmi?",datetime_convert,False
+Nimepewa taarifa kwamba mkutano utafanyika “Wiki Ijumaa ijayo”. Unaweza kuangalia kalenda yako na kuniambia tarehe halisi ambayo ina maana? Ni muhimu kwangu nisipange chochote kingine siku hiyo.,datetime_convert,True
+Naomba ubadilishe saa mbili na nusu za usiku (2:30 AM) kuwa muundo wa masaa ya mchana (14:30). Nitatumia hii kwa ajili ya ratiba yetu.,datetime_convert,True
+"Nahitaji kujua jinsi ya kuonyesha ""November 8"" kama “tarehe nane Novemba”. Tafadhali nielekeze namna ya kufanya hivyo.",datetime_convert,True
+"Nilitumwa ujumbe wenye tarehe iliyoandikishwa kama “Januari 1/2024”. Je, unaweza kuihariri ili ionekane zaidi kitaalamu kama Januari 1, 2024 au 01/01/2024? Ni muhimu kwangu.",datetime_convert,True
+"Tafadhali badilisha muundo wa muda kutoka “saa tatu alasiri” hadi matumizi ya namba – vilevile, “15:00.”",datetime_convert,True
+"Naomba uniambie jinsi ya kubadilisha muda kutoka masaa 12 (AM/PM) hadi saa za kijeshi (saa 24). Kwa mfano, je, 3 PM inabadilika vipi? Tafadhali nielekeze.",datetime_convert,True
+"Nahitaji kujua jinsi ya kubadili wakati wa ""robio tatu asubuhi"" (quarter past eight AM) kuwa dakika halisia. Tafadhali nipe majibu yako kwa umbizo la dakika tu.",datetime_convert,True
+Mimi huandika tarehe kama mwaka-mwezi-siku lakini ninahitaji ionyeshwe siku/mwezi/mwaka sasa. Unaweza kubadilisha ‘2023-12-24’ tafadhali?,datetime_convert,True
+"Utabadilishaje ""tarehe tisa Aprili"" kuwa maandishi yaliyopanuliwa kabisa? Ninatafuta jibu kama ""Aprili 9, 2024"". Hii itasaidia kuepuka machafuko.",datetime_convert,True
+"Naomba ufanye marekebisho madogo; tafadhali geuza muda huu - ""17:30"" kuwa ""5:30 PM"". Nashukuru sana usaidizi wako.",datetime_convert,True
+Naomba ubadilishe saa mbili na nusu usiku (2:30 AM) kwenda mfumo wa masaa 24. Tafadhali niambie itakuwa saa ngapi.,datetime_convert,True
+Umeona ujumbe wangu kuhusu tarehe? Naomba ubadilishe “Ijumaa iliyopita” hadi tarehe halisi yake ikiwa inawezekana. Nitashukuru sana.,datetime_convert,True
+"Je, inawezekana kuchukua ""kesho"" na kuibadili kuwa tarehe halisi? Leo ni Novemba 8, 2023. Nataka kujua tarehe kesho itakuwa ipi kabisa.",datetime_convert,True
+"Ndio maana natumaini unaweza kunisaidia kubadilisha ‘14-Jun-2023’ kwenda katika umbo la “June 14th, 2023”. Ni muhimu sana kwa ajili ya ripoti yangu.",datetime_convert,True
+"Unaweza kunisaidia kubadilisha muda wa ""quarter past ten"" asubuhi kuwa dakika sahihi katika mfumo wa dijitali - 10:15? Asante sana.",datetime_convert,True
+Habari za asubuhi! Tafadhali badilisha saa mbili kamili usiku (8:00 PM) kwa mfumo wa masaa ya kijeshi. Natumaini itakuwa sawa na ‘20:00’.,datetime_convert,True
+"Nina shida kidogo. Nina tarehe iliyoandikishwa “Januari 1st” ningependa iwekwe katika mfumo kamili wa tarehe ikiwa ni pamoja na mwaka – Januari 1, 2024. Usaidizi wako utanithamini sana.",datetime_convert,True
+Nimepewa wakati katika mfumo wa GMT+3 lakini ninahitaji kujua itakuwa nini saa moja usiku katika muktadha wa saa za Afrika Mashariki (EAT). Tafadhali fanya uongofu huu kwangu.,datetime_convert,True
+Nina shida kubadilisha muda huu. Unaweza kusaidia? Nimepewa ‘Novemba ya tano’ na nataka kuiandika kama nambari – mm/dd/yyyy. Asante sana.,datetime_convert,True
+Naomba ubadilishe saa mbili na nusu za usiku (2:30 AM) kuwa muundo wa masaa 24 ili niandike kwa sahihi kwenye ratiba yetu.,datetime_convert,True
+Ungependa nikuthibitishie ikiwa umeibadilisha tarehe kutoka Septemba 22nd hadi 22/09/2024 sawa? Nina wasiwasi kuhusu makosa yoyote katika uhamishaji huu wa data.,datetime_convert,True
+Naomba ubadilishe saa mbili na nusu za usiku (2:30 AM) kuwa saa za kawaida za siku ambazo huhesabu kuanzia asubuhi. Tafadhali niambie itakuwa ni saa ngapi.,datetime_convert,True
+Nina shida kubadilisha ‘13:00’ hadi muundo unaoonyesha am au pm. Unaweza kunisaidia kupata ‘1:00 PM’? Asante sana.,datetime_convert,True
+"Nimepewa wakati katika dakika zote – 1440. Je, unaweza kugeuza hicho hadi saa moja kamili bila kutumia dakika tena? Naomba uthibitisho tu.",datetime_convert,True
+Tafadhali badilisha tarehe ‘Machi ya pili’ mwaka huu kwendelea kwenye muundo wa ISO 8601 (YYYY-MM-DD). Hiyo ndio ninayohitaji kwa hifadhi ya data.,datetime_convert,True
+Tafadhali msaada wangu kubadilisha saa mbili asubuhi (2:00 AM) kuwa saa ya milimani Afrika Mashariki (EAT). Ni muhimu kwa mkutano wetu.,datetime_convert,True
+Pole sana kukusumbua. Nataka kujua namna gani ya kuiandika ‘quarter past seven’ kwa lugha yetu lakini ikionyesha muda sahihi - si vile tunavyosema kawaida. Hii ni muhimu kwa ajili ya ripoti yangu.,datetime_convert,True
+"Mimi natumaini ungependa kuchangia; je, unaweza kutafsiri ""January 1st, '95” kuwa Januari 1, 1995 kabisa bila shaka? Hii itasaidia kupunguza makosa.",datetime_convert,True
+"Mchana mwema! Tafadhali badilisha ""Jumatatu wiki ijayo"" kwenda tarehe halisi kama ilivyo kalenda. Nitashukuru sana majibu yako ya haraka.",datetime_convert,True
+"Nina shida kuelewa tofauti kati ya wakati wa Afrika Mashariki (EAT) na GMT+3. Je, unaweza kunipa mifano miwili ya nyakati zilizobadilishwa kutoka EAT hadi GMT+3 tafadhali? Hiyo itanisaidia sana.",datetime_convert,True
+"Je, inawezekana kugeuza “Ijumaa iliyopita” hadi tarehe kamili katika mwaka huu? Ninahitaji kujua siku husika haswa.",datetime_convert,True
+"Habari yako! Tafadhali geuza siku zote za wiki kutoka Kiingereza (“Monday”) hadi Kiswahili (""Jumatatu""). Natumaini utaweza kufanya hivyo haraka iwezekanavyo.",datetime_convert,True
+"Nina shida kidogo. Tafadhali saidia nibadilishe wakati kutoka saa moja alasiri (1PM) hadi muundo wa masaa yote yenye sifuri kabla, hivyo iwe 13:00. Asante sana mapema!",datetime_convert,True
+"Umeelewa kabisa. Hii ni ombi rahisi - je, inawezekana kuchukua ‘November 5th’ na kuiwakilisha kama nambari pekee ya mwezi, ikifuatwa na idadi ya siku? Kama vile ’11/5’? Asante mapema.",datetime_convert,True
+"Unaweza kufupisha muda huu: ""Jumanne, Agosti 29, 2023, saa tisa unusu asubuhi""?  Nataka kupunguzia maneno lakini siibadilishe maelezo muhimu kuhusu siku au wakati. Ningependelea muhtasari ufanyike kwa kutumia siku ya wiki na tarehe bila jina la mwezi.",datetime_convert,True
+Mchana mwema. Naomba unisaidie kuchange kutoka saa za EST (Eastern Standard Time) hadi UTC (Coordinated Universal Time). Saa hizo ni 8:00 PM EST. Nitafurahi kujua muda gani huo utakuwa kwa UTC.,datetime_convert,True
+"Nimepata taarifa hii lakini sijui jinsi ya kuiangalia vizuri. Unaweza kufanya ""Friday"" kuwa idadi ya siku za wiki (ambapo Jumatatu = 1)? Ninashukuru msaada wako.",datetime_convert,True
+"Nina shida na mahesabu ya muda. Ikiwa tukianza saa tano za mchana leo, tutakamilisha baada ya masaa manne. Naomba uelezee mwisho huo kwa njia ya wakati halisi - kwa mfumo wa saa 24.",datetime_convert,True
+"Je, inawezekana kuchangia tarehe ""Oktoba Mosi"" mwaka huu hadi siku kamili kama vile ""October 1st, 2024""? Ni muhimu kwa kumbukumbu zangu.",datetime_convert,True
+Habari yako? Tafadhali nisaidie kubadilisha saa mbili asubuhi (2:00 AM) kwa mfumo wa masaa ya 24. Asante sana kabla ya muda wako.,datetime_convert,True
+"Je, inawezekana kugeuza siku ya wiki “Jumanne” kuwa idadi inayolingana nayo katika kalenda, ambapo Jumamosi = 6, Jumatatu=1? Ni muhimu kwa ajili ya programu yangu.",datetime_convert,True
+"Nimepewa wakati kama ""14:00"". Unaweza kuonyesha hii katika umbizo la dakika jumla kutoka mwanzoni mwa siku tafadhali? Nataka kujua ni dakika ngapi tangu saa 00:00.",datetime_convert,True
+Shikamoo. Ningependa kujua namna ya kubadilisha muundo wa saa kutoka 12-saa ('7 PM') hadi muundo wa saa za kijeshi (military time). Nashuku itakuwa rahisi zaidi kusoma hivyo.,datetime_convert,True
+"Naomba ufanye marekebisho madogo. Tarehe 'Agosti 3rd' tafadhali ibadilishwe ili isome tu 'Agosti 3', bila ""nd"".  Asante kabisa!",datetime_convert,True
+"Tafadhali, je, unaweza kugeuza saa mbili asubuhi na dakika 30 (2:30 AM) kuwa mfumo wa masaa 24? Ninahitaji kujua ni saa ngapi hiyo kwa umbizo la kijeshi.",datetime_convert,True
+"Samahani, nina shida kuibadilisha saa mbili asubuhi na dakika kumi na tano kuwa katika muundo wa saa za kijeshi (24-hour clock). Unaweza kunisaidia tafadhali?",datetime_convert,True
+Nimepewa wakati wa mkutano kama “10 dakika baada ya saa moja asubuhi”. Unaweza kufanya hivyo iwe wazi zaidi kwa kutumia dakika za halisi tafadhali?,datetime_convert,True
+"Nahitaji kulinganisha kalenda tofauti. Je, utaingiza 'August 8th' kwenda kwenye umbizo la ISO 8601 (YYYY-MM-DD), tafadhali? Hiyo ndio ninayohitaji.",datetime_convert,True
+"Je, inawezekana kugeuza 'August 15th' hadi mwaka huu kamili – August 15, 2024? Ni muhimu kwangu niandike tarehe yote vizuri.",datetime_convert,True
+"Ikiwa unaruhusu, tafadhali geuza muda huu “quarter past three” kuwa saa na dakika zinazoelezea vizuri zaidi; nina wasiwasi kuhusu tofauti za lugha.",datetime_convert,True
+"Nahitaji kubadili kutoka masaa ya EST hadi saa za Afrika Mashariki. Ikiwa ni saa moja alasiri EST, itakuwa saa ngapi EAT? Nimechanganyikiwa kidogo.",datetime_convert,True
+"Ninahitaji kurekebisha taarifa yangu. Je, unaweza kunigeuzia ‘Novemba ya sita’ hadi mwaka mzima kama vile ’November 6, 2024’? Ni muhimu kwangu.",datetime_convert,True
+"Nahitaji msaada wako. Tafadhali badilisha wakati wa ""roboti moja asubuhi"" kuwa dakika zote, kama vile 7:00 AM au 07:00. Ni muhimu sana kwangu.",datetime_convert,True
+"Je, inawezekana kuongeza dakika 45 kwenye saa moja kamili alasiri (1:00 PM) halafu unipe matokeo kwa muundo wa masaa na dakika tu – mfano, “saa x:xx”?",datetime_convert,True
+Nina haja ya kujua jinsi ya kuonyesha tarehe ya kesho katika fomati fupi zaidi; ningependa ionekane kama mmddyyyy badala ya jina la mwezi lililoandikwa kamili. Unaweza kunifanya hivyo?,datetime_convert,True
+"Rafiki, nilisikia umenipigia simu jana lakini sikukupata. Ungependa kuinijulisha ni saa ngapi hasa uliniita ili nijue lini nirudishie wewe? Nipe saa hiyo katika dakika na masaa basi.",datetime_convert,True
+"Nina uhitaji wa kujua namna ya kubadili ""November 2nd"" hadi nambari ya wiki katika mwaka huu. Utaweza kunisaidia na hilo?",datetime_convert,True

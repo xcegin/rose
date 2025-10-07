@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Napiši kratko e-poročilo za kolege, kjer jim najavijo spremembe v delovnem načrtu.",email_sendemail,True
+Pošlji prošenje za potrditev rezervacije preko e-pošte.,email_sendemail,True
+Pošljite prosim sporočilstvo Janezu za jutranjo kavo.,email_sendemail,True
+"Poskrbi, da Franču pošleme večino projektne ponaditve na njegovo e-nasnovo.",email_sendemail,True
+Poskusi kontaktirat Tino preko spletne pošte in ji povej da imam pomembno novico.,email_sendemail,True
+Posreduj seznam strank in njihovih kontaktne podatkov preko e-pošte direktorju.,email_sendemail,True
+"Spoštovani gospod Petrovič, prosim pošlite mi ponudbo za storitev transporta materialov. Hvala.",email_sendemail,True
+"Pošlji prosim sporočilce Janezu, da prihaja jutrovanje.",email_sendemail,True
+"Pošlji e-posliko fotografij s koncerta prijatelju Marku in mu povej, da si jo zelo želi ogledat.",email_sendemail,True
+"Poskusi kontaktirat Marijo preko e-pošte in ji povej, da te zanima njena ponudba.",email_sendemail,True
+"Napiši kratek e-sporočilo kolegu Marku, da mu potrdi jutranje srečanje.",email_sendemail,True
+"Spoštovani gospod Novak, prosim pošljite mi potrditev prijavo na tečaj fotografije preko vaše spletne strani. Hvala.",email_sendemail,True
+"Spoštovani Janez, lahko si prosim pošleš e-nasnovo z informacijami o konferenci?",email_sendemail,True
+"Prosim, napiši e-nasnovo za obvestilo o novih delovnih navedalih. Pošlji jo direktorju.",email_sendemail,True
+Pošlji eletronsko sporočilo tvojemu prijatelju Marku in ga povabi na kavo jutrošnjeg dne.,email_sendemail,True
+Pošlji izjava o odpovedi rezervacije preko spletnega portala za rezervacijsko službo.,email_sendemail,True
+"Spletno sporočilo Mariji - povejte ji, da vas zanima njena ponudba storitev.",email_sendemail,True
+"Prosim napiši odgovor na e-naslov Janeze, kjer mu poveš, da si prebral njegovo sporočilje.",email_sendemail,True
+"Napiši kratek e-mail Janezu, da mu obvestiš za jutranjo srečno konference.",email_sendemail,True
+"Pošlji odgovor na e-mail od klienta, kjer poudariš rešitve problema in predlagaš nadaljnje korake.",email_sendemail,True
+"Želim ti napisat e-sporočilce za tvojo mamico, da ji povem, da te obožuje.",email_sendemail,True
+"Želim poštedeti čas, zato pošlji e-mail kolegom s seznamom dokumentov.",email_sendemail,True
+"Želim poslati e-poročun prijateljici Tiji, v njem pa jo prositi za njen recept za najboljšo potico.",email_sendemail,True
+"Napiši e-mail do mojih staršev, kjer jim opisuješ svoj nedavnega izlet.",email_sendemail,True
+"Napiši odgovor na e-naslov svetnika in mu pove, da sem zadovoljen z delom.",email_sendemail,True
+Piši e-mail direktorju z zahtevo za dopustom.,email_sendemail,True
+"Napiši e-nasnovo za Anjo, kjer ji podvojiš svojo številko. Prosim, pošlji jo takoj.",email_sendemail,True
+Želim poslati potrditveno e-mail za rezervacijo termina pri zdravniku.,email_sendemail,True
+Želim pospreti novo naročilnico z informacijami o izdelku na direktorja. Pošlite mu prosim e-mail.,email_sendemail,True
+Pošljite prosim informativni e-mail o prihodnjih dogodkih v mestu.,email_sendemail,True
+Ali lahko posreduješ e-poročilo direktorju o napredku projekta?,email_sendemail,True
+"Slišal sem, da ima Matej težave s programom. Pošljite mu molitve ali pa kratki e-mail podr proti.",email_sendemail,True
+Naroči pa prosim e-posredovanje obvestila o spremembi cen električne energije.,email_sendemail,True
+"Prepričaj me, da pošleš dopolnilno sporočilje Tobi ju z vsebinami iz predstavitve.",email_sendemail,True
+"Posreduj e-nasnovo Marku, da se enkrat povežejo in razpravlja o prihodnjih dogovorih.",email_sendemail,True
+Prijavi se v sistem in pošlji e-mail administratorju s prošnjo za spremembo mejnega računa.,email_sendemail,True
+Pošlji prosim elektronsko sporočilce kolegu Marku za potrditev obiska pri zdravniku.,email_sendemail,True
+Ali lahko pošlješ e-naslovni kratek obvestilu o potrditvi rezervacije za koncert?,email_sendemail,True
+"Pripravišli bi lahko e-mail poslovnim partnerjem, kjer predstavijo novo ponudbo?",email_sendemail,True
+"Napiši e-mail podமுகom poslovne stranke, v katerem hvalaša za poskus in ponudi pomoč pri morebitnih dodatnih vprašanjih.",email_sendemail,True
+"Napiši e-sporočilo svoji mamilki, kjer ji boš povedal/povedala, da te zanima njen nedavni potep.",email_sendemail,True
+Pošlji prosim sporočilce mati in očetu z informacijami o prazniku.,email_sendemail,True
+Naroči se na obvestila o novicah prek e-sporočila.,email_sendemail,False
+"Pripraviš prošen komentar na priporočil iz tečajnika, ki so bila oddana preko spletnega portala.",email_sendemail,False
+Pošlji e-mail direktorju s prošnjo za dopust za teden dni.,email_sendemail,True
+Prepisaj vse ključne točke iz predhodnega spornega e-maila v novo sporočilo.,email_sendemail,True
+Želim pospremiti odgovor na e-naslov direktorja in mu podvojevati vse ključne informacije.,email_sendemail,True
+Pošljite prosilni odgovor na novo e-poročilo mojemu mentorju.,email_sendemail,True
+"Odgovoriti na e-naslov izdana prejšnji dan in potrdit, da sem sprejel/sprejela ponudbo.",email_sendemail,True
+Odpremi elektronsko sporočilo kolegu Marku z informacijami o novih datumih sreščanja.,email_sendemail,True
+"Prosim napiši odgovor na e-mail od moje matere, kjer ji rečeš, da te veselijo in želiš dobrodošel domov.",email_sendemail,True
+Prepis recepta posreduj na e-naslov farmacevta.,email_sendemail,True
+"Prosim, napiši odgovor na e-mail od poslovnega partnerja in potrditve naših dogovorjenih datumov.",email_sendemail,True
+Želim pospremiti e-mail svojim staršem in jim zaupiti novico o izzivu.,email_sendemail,True
+"Naroči novo poslanstvo na poslovni naslov podjetja XYZ d.o.o., z obrazložitvijo ""Informacija za nov partner"".",email_sendemail,True
+Pošlji mi e-poštni seznam novic iz sveta tehnologije.,email_sendemail,True
+"Prosim, napiši kratek e-mail za mojega kolegoja Marka z informacijami o jutranji srečanju.",email_sendemail,True
+Ali lahko pošlješ e-nasvito mojemu kolegu Marku za novo delovno mesto?,email_sendemail,True
+Pripraviš e-poročilo Janezu z rezultati prejšnji teden opravljenih testiranj.,email_sendemail,True
+Prosim napiši odgovor na e-naslov Janeze in mu potrditve za rezervacijo.,email_sendemail,True
+"Pripraviš e-poročenje za Marijo, kjer ji želim srečno pri novem projektu.",email_sendemail,True
+Prepisati potrditveno e-mail z rezerviranjem termina pri zdravniku.,email_sendemail,True
+Uredi poročilo za direktorja preko spletne pošte.,email_sendemail,True
+Pošlji prosim informativni e-mail kolegom za novo politiko podjetja.,email_sendemail,True
+Pošlji najnovejšo ponudbo izdelkov na e-naslov strank.,email_sendemail,True
+Želim pospremiti e-poročilo profesorju Novakoviču z rezultati izpita. Prosim pošlji ga.,email_sendemail,True
+"Prosim, napiši odgovor na e-naslovo od dr. Kranjc o tem projektu.",email_sendemail,True
+Odgovoriti na e-mail mojega kolega Marka in mu podrobneje razložiti projekt.,email_sendemail,True
+"Odpremi e-poštarico Ani, da me obvesti, da bom kasneje kot pričakujemo.",email_sendemail,True
+"Prosim, napiši odgovor na e-naslov Janeze o tem projektu.",email_sendemail,True
+"Pripravišli boste e-poročilo za vodstvo, v katerem bo podrobno opisana izvedba projekta?",email_sendemail,True
+Posreduj pomembno obvestilo kolegoma Marku in Tijanemu prek e-sporocila.,email_sendemail,True
+"Prosim, napiši odgovor na e-mail Janezu o dogovorjenem času sreidanja.",email_sendemail,True
+"Pripraviš li mi e-novo sporočilo prijateljem, kjer jim želiš srečno novo leto?",email_sendemail,True
+Želim pospremiti elektronsko sporočilo mojih staršev s hvaležno pisarno za pomoč.,email_sendemail,True
+"Naroči, da ti pošljejo obvestila o novih izdelkih preko e-pošte.",email_sendemail,True
+Poskusi poslati hitro e-mail z vprašanji o dostavi izdelka.,email_sendemail,True
+"Napiši kratek e-mail kolegu Marku, da mu potrdiš udeležbo na četrtkovem srečanju.",email_sendemail,True
+"Pošlji e-nasvito prijatelju, da se prijavi na tečaj fotografiranja – povejte mu tudi, kam naj gre.",email_sendemail,True
+Napiši e-poročilo direktorju o uspešno zaključenem projektu in podvslednih korakih.,email_sendemail,True
+Pošljite prosim informativni e-mail z novicami o podjetju kolegoma.,email_sendemail,True
+Naroči pri prodajalcu spletni račun za izračunavanje strokovnih storitev.,email_sendemail,False
+Naroči se na informativni e-newsletter o novicah iz podjetja.,email_sendemail,False
+"Posreduj klic Marku preko elektronske pošte – povejte mu, da bomo srečni, ko dobimo njegove ideje.",email_sendemail,True
+"Ali lahko pošleme e-nasvito Peterju, da obvesti svoje sodelavce o spremembi termina projekta?",email_sendemail,True
+Napiši kratko e-nasnovo za hvala kolegici Zvonki za pomoč pri projektu. Potem jo pošlji.,email_sendemail,True
+"Prosim, napiši kratek e-mail za mojega mentorja Gregorja, kjer mu hvala za pomoč z projektom.",email_sendemail,True
+"Posreduj spornega e-maila pravnemu oddelku firme, kjer sem bil žrtev goltfobe.",email_sendemail,True
+"Pošlji se z lpsporočilom Janezu, da smo srečno praznovali njegov rojstni dan.",email_sendemail,True
+"Napiši odgovor na e-poročilo Janeze, kjer mu podvoji termine za jutri.",email_sendemail,True
+"Pripraviš prošenje za korištění dopusta na e-mail, navedi datum in razlog.",email_sendemail,True
+Pošlji odgovor na priporočilni e-mail iz tvojega kolege Marka.,email_sendemail,True
+"Prosim, napiši kratek e-mail za Janeza, da mu obvestiš spremembo termina sreščanja.",email_sendemail,True
+Posreduj vsebino tega dokumenta preko e-pošte vodstvu podjetja.,email_sendemail,True
+Pripraviti predlog e-maila za hvala učiteljici za pomoč.,email_sendemail,True
+Ali si lahko posreduješ mojo informacijo preko elektronske pošte direktorju?,email_sendemail,True
+"Naroči poslanje obvestila mojim staršem, da pridem domov pozne hoje.",email_sendemail,True
+"Želim ti pošlvl/a digitalni dokument, torej prosim posredujte mi svoj e-naslov.",email_sendemail,True
+"Spletno sporočilo za Mojca, da mu želim veliko sreče pri pripravah na izpit.",email_sendemail,True
+"Spoštovani gospod Novak, pošlite mu prosim potrditev prijave na tečaj.",email_sendemail,True

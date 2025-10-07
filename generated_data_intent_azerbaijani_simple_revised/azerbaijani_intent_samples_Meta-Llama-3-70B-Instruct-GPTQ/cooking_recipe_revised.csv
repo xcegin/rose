@@ -1,0 +1,101 @@
+text,label,passed_revision
+Mən yeniyetməlik dövründə anamdan eşitdiyim yemək receptinə rast gəldim və buna görə də onunla yanaşıb danışmağa qərar verdim. Sizdə bu barədə hansısa fikir var?,cooking_recipe,False
+"Məni maraqlandıran reseptləri sizdən alırız. Xahiş edirəm, bizimlə bölüşün.",cooking_recipe,False
+"zdən xahiş edirəm ki, azərbaycan mətbəxindəki ən sevimli yeməyimin - boz basalının reseptini yazın. Onun hazırlanması üçün lazım olan bütün tərkib hissələri və qaydaları bildirin.",cooking_recipe,True
+"Bu gün sizdən qızartma plov reseptini almaq istərdim ki, ailəmdəki uşaqlarım onun dadına baxsınlar.",cooking_recipe,True
+Reseptinizi almağa çox arzulayıram. Sizin əvvəlcədən yazdığınız bütün şeylər bizi heyran edib.,cooking_recipe,True
+"zdən xahiş edirəm ki, mənə sevdiyim yeməkin reseptini göndərin. Çox minnatdar olaram.",cooking_recipe,True
+Qızartma plov resepti xahiş olunur!,cooking_recipe,True
+Sevdiyim şirniyyatları müxtəlif variantlarda hazırlamağı öyrənmək istəyirəm. Reseptinizi bölüşün!,cooking_recipe,True
+Mənə xörək bişirməyi öyrədə bilərsiz?,cooking_recipe,True
+Məni maraqlandıran bir şorba resepti var? onu bizə öyrədin!,cooking_recipe,True
+Bizim ailəmizdə çox sevdiyimiz yemək reseptinin sizdə mövcudluğunu öyrənmək istəyirik.,cooking_recipe,True
+"Mənim adımdan bir şey soruşmağa qərar verdim - sizdə çox gözəl yeməklərin receptini bilirsinizmi? Əgər bilsəniz, xahiş edirəm ki, onu mənə göndərin.",cooking_recipe,False
+"Bu səfər sizin vasitəsilə yeni yemək resepti öyrənmək imkanına malik olmağımı arzulayıram. Xahiş edirəm, mənə bu barədə danışın.",cooking_recipe,True
+Sizin çox şirniyyatlı reseptləri var. Mən də sizin tərəfindən öyrənilmiş bir şeyi hazırlamağa çalışacam.,cooking_recipe,False
+Bu yeməkdə nələrin olduğunu bilmək olar? Onun reseptini göndərə bilərsinizmi?,cooking_recipe,False
+Plovçu olmağa çalışırıqm. Müxtəlif yeməklərə dair reseptləri paylaşın.,cooking_recipe,True
+"n sizin köməyinizə ehtiyacım var, çünkü mən yeni bir yemək hazırlamaq istəyirəm. Məsləhət edin!",cooking_recipe,True
+"Mən sizin tərəfindən bir şorba reseptini almaq istəyirəm. Xahiş edirəm, onu paylaşın.",cooking_recipe,True
+"Bu günkü gecə mənim dostumun doğum günüdür və mən ona hədiyyə etmək istəyirəm. Xahiş edirəm ki, sizin ən sevimli yemək receptinizi bizimlə paylaşın ki, onu hazırlaya biləyim.",cooking_recipe,True
+Bizim ailənin ən sevimli yeməyi olan dogramanın recepti nədir?,cooking_recipe,True
+"Əgər mümkün olsa, mənə qızartma receptini göndərməyi xahiş edirəm.",cooking_recipe,True
+"Sevimli aşpaz, sizdən birxəbər yemək recepti istəyirəm.",cooking_recipe,True
+Mən sizin kimi müxtəlif yeməkləri bişirməyi sevdim və sizinlə birlikdə yeni reseptlər almaq istərdim.,cooking_recipe,True
+zin təcrübəsi olan yeməkçilər üçün bir sual var: lazımlı azərbaycan yeməkləri arasındakı ən asanı hansidir? Mən onun reseptini almaq istəyirəm.,cooking_recipe,True
+"Sizdən xahiş edirəm, mənim üçün ən asanlıqla hazırlana bilən azərbaycan yeməyi - boz basalımın reseptini göndərin.",cooking_recipe,True
+"Mənə xüsusilə sevdiyim yeməyinin receptini yazın ki, bu gün bişirə bilim.",cooking_recipe,True
+Bu hafta sonu bizim evdə qonaqlara vermək üçün lazımlı bir resept istəyirik. Sizdən köməkçi ola bilərik?,cooking_recipe,True
+Bizimlə birgə yemək bişirməyi öyrənmək istəyirik. Sizdən resept xahiş edirik.,cooking_recipe,True
+sept istəyirəm. Xüsusilə də qızartma üsulu ilə hazırlanan yeməklərə marağımdır.,cooking_recipe,True
+yaxşı azərbaycan yeməkləri arasındakı favoritimdə şəki halvasıdır. Onun hazırlanması barədə daha çox bilgi almaq istəyirəm. Sizdən ona dair resepti xahiş edirəm!,cooking_recipe,True
+Mən sizin tərəfindən sevdiyim plovun hazırlanma qaydalarını öyrənmək istəyirəm. Göstərişləri yazın.,cooking_recipe,True
+"Məni maraqlandıran reseptlardan biri də odur ki, onu sizin vasitəsilə öyrənmək mümkün olsun. Xahiş edirəm, mənə bu barədə danışın.",cooking_recipe,False
+n yeni bişirmək öyrənməyi arzulayıram. Sizdən bir neçə resepti Almağı çox isterdim.,cooking_recipe,True
+"ni maraqlandıran şeylərdən biri də azərbaycan mətbəxinin rəngarəngliyi idi. Xüsusilə, sizin klassik plovunuzun reseptini almaq istəyirdim.",cooking_recipe,True
+Bizim evimizdə yeni bişirmə üsullarını öyrənməyi xoşlayırıq. Sizdən bizim üçün uyğun gələcək bir resept istəyirik.,cooking_recipe,True
+"Salam, mən yeni bişirməyi öyrənməyə çalışıram və sizin köməyinizə ehtiyacım var. Xahiş edirəm ki, sizdə mövcud olan yemək receptləri arasından ən asanı və ən lazımıları bizimlə paylaşın.",cooking_recipe,True
+Bizə sizin ən sevilən yeməklərinizdən biri barədə danışın və onun reseptini bizimlə bölüşün.,cooking_recipe,True
+"Sevimli aşpazlar, mən sizdən xüsusi bir resept istəyirəm. Məsələn, qızartma necə edilir?",cooking_recipe,True
+"Mən həyat yoldaşımla birlikdə yemək bişirməyi sevirdik və sizin reseptinizin bizim üçün xoş gəldiyi düşünürük. Xahiş edirəm, bizimlə paylaşın.",cooking_recipe,False
+"vəlcə sizin saytınızda görmüşdüm ki, siz azərbaycan kulinariyasına aid çoxlu resurslara sahibsiniz. Mən özümə azərbaycan şorbasının reseptini tapmağa çalışırım. Bunu paylaşsanız xoş olardı.",cooking_recipe,True
+"Göstərilmiş resepti necə hazırlamağı bacarıram? Xahiş edirəm, aydın izahat verin.",cooking_recipe,True
+ərbaycanda yeməklərinə görə məşhur olan restoranlarda işləmiş bir baş aşçıdan sizin tövsiyələrinizi dinləmək istəyirəm. Sizin klassik dolmanın reseptinizi öyrənmək istəyirəm.,cooking_recipe,True
+"Mənim üçün çox vacibdir ki, sizin təcrübənizdən yararlanmaq mümkünsünlük ola. Xahiş edirəm, mənə reseptinizi çatdırın.",cooking_recipe,False
+Mənə bir azərbaycan milli yeməkləri hazırlamaq üçün tövsiyələr verin.,cooking_recipe,True
+Sevimli xörəkinizi bizimlə bölüşdürün və onun hazırlanması barədə danışın.,cooking_recipe,True
+ərbaycanda böyük bayramlar zamanı hazırlanan yeməklərdən biri də piti-dir. Onu düzgün hazırlamağın yolunu öyrənmək istəyirəm. Sizdən pitinin reseptini xahiş edirəm!,cooking_recipe,True
+"Mən sizinlə birlikdə bişirməyi sevdiyim yeməklər haqqında danışırıq. Məsələn, dana plovu necə bişirdiyinizi öyrənmək istərdim.",cooking_recipe,True
+"zim ailədə həmişə milli yeməklərimizə üstünlük verilir. Buna görə də sizin saytınıza girmişəm ki, bizim sevimli şəkərparaşımızın reseptini tapımağa çalışım. Siz bunu paylaşsanız çox xoş olardı.",cooking_recipe,True
+"zin saytınızda gördüm ki, sizin müxtəlif yemək reseptləriniz var. Mən də onlardan biri ilə maraqlanıram - "" toyuq kababı"". Onda necə hazırlanır? Reseptini göndərmisiniz?",cooking_recipe,True
+n çox sevdiyim yeməyi - qutabbi hazırlamaq istəyirəm. Sizdə onun resepti var? Göndərə bilərsiz?,cooking_recipe,True
+"n yeni evliyik və həyat yoldaşıma xüsusi bir şey bişirmək istəyirəm. Onun sevimli yeməkləri arasında ""badımcan borusu"" vardır. Bu resepti bilirsinizsə, onu göndərin.",cooking_recipe,True
+sevdiyim yeməkdir və onun reseptini bilmək istəyirəm. Siz bunu mənə göndərə bilərsinizmi?,cooking_recipe,True
+"Göstərişlərinizi yazıb, mənə Azərbaycan milli yeməkləri arasında yer alan lülə kababın reseptini izah edin.",cooking_recipe,True
+Sizdən plov reseptini xahiş edirik. Çox minnatdar olarıq.,cooking_recipe,True
+"Mənim sevdiyim yemək sizin əllərinizdədir. Onun resipini mənə çatdırın ki, özüm düzgün düzüb hazırlaya bilməyim.",cooking_recipe,True
+Mən azərbaycan yeməkləri arasındakı şəhçörpünün reseptini bilmək istəyirəm. Sizdən onun hazırlanması barədə məsləhət istəyirəm.,cooking_recipe,True
+Mənim üçün favorit yeməyinin receptini paylaşın.,cooking_recipe,True
+Sizinlə birlikdə birgə aşpazlıq edib çıxarılmış reseptinizi paylaşmağınız xahiş olunur.,cooking_recipe,True
+Qonaqlarımıza qarşı xoş mətbəximizi təqdim etmək istəyirik. Xoş aşpazlıq resenptləri tövsiyə edin!,cooking_recipe,False
+"Bizim ailədə həmişə yeni yeməklər hazırlayırdık və indi sizdən xüsusi olaraq sizin reseptinizi almağa çalışırıq. Xahiş edirəm, bizi aydınlatın.",cooking_recipe,True
+nim sevimli yeməyim sizin tərəfindən hazırlanır. Onun reseptini bilməyi çox istəyirəm.,cooking_recipe,True
+"Mənim sevimli yemək növüdür, ona görə də sizin tərəfindən onun reseptini almağa çalışırıq. Xahiş edirəm, onu bizimlə bölüşün.",cooking_recipe,True
+"Bir az kömək edin, mən sevdiyim yeməkləri bişirməyi öyrənmək istəyirəm.",cooking_recipe,True
+"Sevimli aşpaz, mən sizinlə birlikdə bişirmək istəyirəm. Recepti göndərin!",cooking_recipe,True
+Reseptlər haqqında danışmağa hazırıq. Sizdə hansı bir resept var?,cooking_recipe,True
+"Sizin üçün nəsildən nəsilə ötürülüb gedən yemək receptinizi bilmək olar? Xahiş edirəm ki, bunu bizimlə bölüşün.",cooking_recipe,True
+"Xahiş edirəm, qozlu büryan reseptini bizə göndərin.",cooking_recipe,True
+"zin müştərilərdən biri kimi, məni xüsusi yemək resepti ilə tanış edə bilərsiniz?",cooking_recipe,False
+"Sizdən çox şey öyrənmək imkanım var və mən sizin köməyinizə ehtiyac duyuram. Xahiş edirəm, bizimlə sizin ən sevdiyiniz reseptinizi bölüşün.",cooking_recipe,False
+"zim evdə həmişə qonaqlar gəlir, onlar üçün yeni bir yemək hazırlamağa çalışırıq. Sizin köməyiniz lazım idi, bizə yemək resepti tövsiyə edin!",cooking_recipe,True
+Mən sizdən bir az kömək istəyirəm. Məni sevdiyim yeməyi hazırlamağa öyrədin.,cooking_recipe,True
+Sizdən çox yaxşı bir plov recepti istəyirəm.,cooking_recipe,True
+"Sizin ən yaxşı receptinizi mənə göndərin ki, özüm bişirə bildəyim.",cooking_recipe,True
+ni maraqlandıran bir resept axtarıram. Sizdən onu almağa çalışacam.,cooking_recipe,True
+"n sizdən xahiş edirəm, bizim ailənin ən sevimli yeməklərindən birinin reseptini paylaşın.",cooking_recipe,True
+Sizdən çox şey öyrənmək istəyirəm. Xüsusilə də ət reseptləri ilə bağlı.,cooking_recipe,False
+"r az yemək reseptinə ehtiyacım var. Sizdən xahiş edirəm ki, mənə onu göndərin.",cooking_recipe,True
+Sizin çox maraqlı bir reseptiniz varmı? Onu bizimlə paylaşın.,cooking_recipe,False
+"zin əvvəlki mesajlarınızdan biri məni maraqlandırdı - ""Qızartma"" resepti. Onu mənə göndərin?",cooking_recipe,False
+"gecə dostlarımla birlikdə oturacaqm və onlar üçün yemək bişirmək istəyirəm. Onlara ""kovurma"" bişirməyi düşünürəm. Siz bu resepti bilirsinizsə, onu göndərin.",cooking_recipe,True
+"ni maraqlandıran yeməklər arasında dükan peyniri var və sizin onu necə düzgün hazırladığınızı öyrənmək istəyirəm. Xahiş edirəm, onun reseptini paylaşın!",cooking_recipe,True
+Çox yaxşı aşpaz olduğunuzdan əminəm. Mən sizdən xüsusi bir resepti istəyirəm. Onunla bizim ailənin sevincinə qatılmış olarıq.,cooking_recipe,True
+"Sizin mövcud olan ən yaxşı reseptinizi göndərin. Çünki, mən özüm üçün yeni yeməklər hazırlamağa çalışırıq və sizin köməyiniz lazımdır.",cooking_recipe,True
+"yeməkdən çox həvəslənmişəm və onu özüm hazırlamağa çalışıram. Lütfən, onun reseptini mənə verin.",cooking_recipe,True
+"Məni maraqlandıran yeməkdir, ona görə də sizin tərəfindən onun hazırlanması barədə tövsiyələri alaq etmişəm. Xahiş edirəm, bizə reseptinizi çatdırın.",cooking_recipe,True
+"Ən maraqlı reseptinizi paylaşın ki, özümçün hazırlaya biləm.",cooking_recipe,True
+Bizim ailənin ən sevilən yeməyi necə hazırlanır? Mənə recepti verin.,cooking_recipe,True
+Azərbaycanda çox sevilən yeməklərdən biri olan düşbərənin resepti necədir? Mən onu özüm hazırlamaq istəyirəm.,cooking_recipe,True
+Sizdən çox şey öyrəndim. İndi də sizin əlinizdən çıxan yeməkləri hazırlamağın sirrini açın.,cooking_recipe,True
+"rdaşıma doğum günü təltifi almaq üçündür ki, ona xüsusi bir şey bişirmək istəyirəm. Onun sevimli yeməkləri arasında ""çoban salatı"" vardır. Bu resepti bilirsinizsə, onu göndərin.",cooking_recipe,True
+"nim üçün ən vacib olan yemək qidalılıqdır. Sizin təcrübələrinizə əsaslanaraq, məni lazımlı yemək reseptinə yönlədin. Çünki sizin kimi peşəkar aşpazdan öyrənmək istəyirəm.",cooking_recipe,True
+Əvvəlcə sizin tərəfindən hazırlanmış reseptinizin adını və tərkib hissəsini yazıb göndərməyi xahiş edirik.,cooking_recipe,True
+"Mənə xörək bişirməyi öyrədə bilərsiniz? Məsələn, ləziz toyuq kababı necə hazırlanır?",cooking_recipe,True
+"şbext olaraq, sizin müxtəlif yemək reseptləri haqqında danışmağa imkanımız var. Mənim üçün ən maraqlısı hansınıdır?",cooking_recipe,True
+Mən yemək bişirməyi öyrənmək istəyirəm. Sizin köməyiniz lazımdır.,cooking_recipe,True
+"xlu saytdan yemək resepti axtarıram, amma heç vaxt sizin dediyiniz kimi lazımlı bir şey tapmırım. Sizdən xahiş edirəm, bizə dəstək olun!",cooking_recipe,True
+Sizdən çox şey öyrənmişəm və indi sizdən favorit yeməyinizin reseptini almaq istərdim.,cooking_recipe,True
+"Reseptləri böyük həvəslə oxuyuruq. Xahiş edirəm, mənə sizin favorit reseptlərinizi çatdırın ki, onları da özüm üçün hazırlaya biləm.",cooking_recipe,True
+Yemək reseptinizi bizimlə paylaşdıqdan sonra onu hazırlayacağım. Zövqlü olmağını ümid edirəm.,cooking_recipe,True
+Mənim üçün sizin ən sevimli yeməklərinizdən birinin reseptini yazın.,cooking_recipe,True

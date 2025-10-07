@@ -1,0 +1,101 @@
+text,label,passed_revision
+celik filmlər saati necadir?,recommendation_movies,True
+bugun kinoteatrlarda nümayis olunan filmlerden hec birini sevmirsem ne edirsen?,recommendation_movies,True
+kino salonlarında yayımlanan en popüler fantastika filmini ara,recommendation_movies,True
+lmin süjetini dinləmək istərəm.,recommendation_movies,False
+olly mənə yeni çəkilmişdir filmlərin siyahısını göstərə bilərsiniz?,recommendation_movies,True
+oliy meni bakidaki kinoteatrlarin icinde nümayis olunub getdiqi en son komediya filmi haqqinda melumat versin,recommendation_movies,True
+bu həftənin en popüler filmi hansıdır?,recommendation_movies,True
+"ölly, mənə bu həftənin hit filmlərin siyahısını vermək olar?",recommendation_movies,True
+noda nə vaxt yenicə çəkilmişdir?,recommendation_movies,False
+"filmin janrını seçmək istəyirəm, sizi buraya kömək etmək üçün yenicək çarpaqlar barədə məlumat verin.",recommendation_movies,True
+gece film saati,recommendation_movies,True
+gün gecə nəyə baxmalıyam?,recommendation_movies,True
+ym meni cinayət janrında filmlərlə tanış edin.,recommendation_movies,True
+nozallarda indi nə filmlərin göstərişi var?,recommendation_movies,True
+noda indi nümayiş olunan fentezi janrında bir film varmi?,recommendation_movies,True
+bugun bakida acil aciq olan kinoteatrlar ve orda gosterilen popular filmlere dair melumat lazimdir,recommendation_movies,True
+son çarşi yayımlanan fentezi filmi nədir?,recommendation_movies,True
+bugun axsam cinemada nece bir film gormeye getmek olar? tehlukesizlikle bagli filmler sevirem.,recommendation_movies,True
+"ölly, sizdən filmləri öyrəndiym",recommendation_movies,False
+kinoda indi neyi izləməliyam?,recommendation_movies,True
+ym nede yoxsam elave melumatlar vere bilersiz,recommendation_movies,False
+"olympiadada nömrəyi sevən film tapacaqsan, tələbələrdə harada görüntülənirsə, bildirin.",recommendation_movies,True
+olly mədaxilə sinemada nəyə bakmalı,recommendation_movies,True
+ərbaycanlı rejissorların filmi haqqında məlumat istəyirəm.,recommendation_movies,True
+"menda bakmağa istədiyim aktyorun filmu var, sənə tövsiyə edə bilərsən?",recommendation_movies,True
+"olly, indi nə film izləmək olar?",recommendation_movies,True
+olly mənə heyrətamiz elmi-fantastika filmləri tövsiyə edə bilərsən?,recommendation_movies,True
+mənə film izlətmək üçün yaxşı bir variant tap,recommendation_movies,True
+ftənin en yaxşı filmini olly-dən soruşuram.,recommendation_movies,True
+nə axır incə dramatik film təkilif ede bilersin?,recommendation_movies,True
+"ola biler ki, siz menim ucun en son buraxilan elmi fantastika janrindaki filmini tovsiye edib?",recommendation_movies,True
+lm izlemek istemirsem hansi heyetler var?,recommendation_movies,True
+n bu filmini izləməlimi?,recommendation_movies,True
+"mane hələ film baxmayanınca ondan xəbərsizəm, olly bu filmi tövsiyə edirsin?",recommendation_movies,True
+sizə görə indi bakının kinolarında neyi baxe bilərəm?,recommendation_movies,True
+cinemada hal-hazırda nümayış olunan fantastika janrından yeni bir film var?,recommendation_movies,True
+"xalid pashanın son buraxılan filminizi tövsiyə edirəm, çox maraqli idi",recommendation_movies,True
+"kinoda axırıncı vaxt bura gəlmişdim, indi necə film sezmək olar?",recommendation_movies,True
+həftənin ən populyar filmini öyrədin,recommendation_movies,True
+baki və ya qafqaz parkda balaca uşaqlar üçün uyğun yengil komediya var mi?,recommendation_movies,True
+olym Film festivalında en populyar filmler kimdir,recommendation_movies,True
+cinemada indi nümayiş olunan ən populyar dram Filmin adini bilirsən?,recommendation_movies,True
+bu ayda yeni çəkilən cinayət janrında filmləri ara,recommendation_movies,True
+"olly, menin usulu basqa filmleri kimin istehsal etdiyini bilmakdir. sakinlikde bakilacag adamlara maraq var.",recommendation_movies,True
+menə mükəmməl bir triller təklif edə bilərsən?,recommendation_movies,True
+nə səhra janrından film tövsiyə et,recommendation_movies,True
+azərbaycanlı rejissorların çəkilmiş en yaxşı dramalar nelerdir?,recommendation_movies,True
+olly mənə övladlarla birlikdə sehə biləcək ailəvi bir film tövsiyə et,recommendation_movies,True
+"menə müasir hekayələr var ki, men sevdim. Bunu sehret ede bilersin?",recommendation_movies,True
+inyu bugünki sinemada nümayiş olunan komediya janrında olan filmlərin siyahısını göstərin,recommendation_movies,True
+"axır ki, bir neçə il sonra yenidən sinemaya getmək istəyirəm, sənin seçimin nədir?",recommendation_movies,True
+ndə bakxada kinoteatrlardakının ən populyar romantik komedya filmi haqqında məlumata var?,recommendation_movies,True
+"n xəbərləri izlədikdən sonra sizdə kiçik müştriyyat var, indi sadələşdirilib.",recommendation_movies,False
+"son çarli filmləri haqqında heç bir şey bilmirəm, onlardan biri izləməliyam?",recommendation_movies,True
+menə bir dramatik filmin öhdəsindən gəlməyi tələb edən bir sinemaya müraciət edə bilərsiniz?,recommendation_movies,True
+ərbaycanlı rejissorların çəkdiyi son film haqqında məlumat ver,recommendation_movies,True
+nemada hali nümayis olunan en populyar filmler neye dir?,recommendation_movies,True
+bu həftənin kinolarından hansınız tələb edirsiniz? Mən hər cazibədardıram!,recommendation_movies,True
+nlıqda yaxşı bir aktyorluq film varmi?,recommendation_movies,True
+"ç bir planım yoxdu, indi nə film seyr etmək istəyirsəniz?",recommendation_movies,True
+olly sənə heç vaxt daima axırıncı süjetli filmləri tövsiyə edir,recommendation_movies,True
+"axırıncı ilki çox bəyəndim, eyni janrda başqa var?",recommendation_movies,True
+kinoteatrda indi nə film gösterilir,recommendation_movies,True
+zırkı ayın en populyar fantastika filminin adi ve reytinqini menə bildirin,recommendation_movies,True
+olympiada Film Festivalinda en mehsul film hangisidir,recommendation_movies,True
+menə baki kinoteatrlarında indi müvəfəqqiyyətli filmin adlarını öyrət.,recommendation_movies,True
+olliyə sinemada indi nümayiş olunan yeni filmlərin adlarını soruşmaq istərəm,recommendation_movies,True
+"film istəyirəm, lakin nə izləmək qeyri-məlumdur, köməyin",recommendation_movies,True
+menin sevdiyi janr qorxunc filmlerdir. sizin ucin bazi novator sujetli filmlere goz atmalisam.,recommendation_movies,True
+nin sevdigim janrlar menim ucun yaxsi bir film təkliif et,recommendation_movies,True
+ym mətroparkda hansı filmlərin gösterilir?,recommendation_movies,True
+"indi heç vaxtdan da çox canlı televiziya proqramlarında yoxam, film izləmək lazımdır",recommendation_movies,False
+son illərdə bakının kinolarında nömrə 1 olan action filmin nəmi?,recommendation_movies,True
+olly məndə müstəsna bir döyüş filmsi tövsiyə et,recommendation_movies,True
+lm sevənlər üçün yenicə buraxılan filmləri siyahısı göstərin,recommendation_movies,True
+lefonunuzda indi yenicə buraxılan animasiya filminin detallarini yaza bilersiz?,recommendation_movies,True
+son cari qismetli dramalar haqqinda melumat vere bilersiz? Men bunlari izletmek istirem.,recommendation_movies,True
+olly məshədibad yaxşı filminiz var,recommendation_movies,True
+hazırki ayda buraxılan en muxtecir romantiqa filmuvar?,recommendation_movies,True
+"yenicə evdən qayıdım, relax etmək üçün bir neçə kino örnəyi versən?",recommendation_movies,True
+"filmi izləmək istəyirəm, sənin ümid edirəm ki, bir neçə variant təklif edəcəksən",recommendation_movies,True
+son zamana aid populyar animasiya filminin adini sorusam. bacilarima izletmek istəyirəm.,recommendation_movies,True
+mənə axırıncı vaxtlarda çıxmış populyar komediya filminin adını bildir,recommendation_movies,True
+"men bununla bağlı heç nə bilirəm, lakin sənin sevdiyin janr barədə toxunaraq tovsiyələr edə bilərəm",recommendation_movies,True
+"üncülük tema isəli film axtarıram, toxuna bilərsinizmi?",recommendation_movies,True
+çən həftədə kinoteatrlarda en çox seylenən aktyorun adı və rolundaki en son filmi hakkında danışa bilərsiz,recommendation_movies,True
+olly məni yeni romantik filminin adı ilə tanış edin,recommendation_movies,True
+nemanın programına görə gelən həftə axşamlar için planlaşdırılmış dramalar haqqinda məlumat vermək olarmış,recommendation_movies,True
+yene yenide cixmis turali melodiya filmini tapmaq istəyirəm. muhumuzda var mi?,recommendation_movies,True
+hmanlarla birgə izləyəcəyim komediya filmi təkilif edin,recommendation_movies,True
+menə axırıncı ay buraxılan supersahur filmini tövsiye et,recommendation_movies,True
+"olly sənin fikrincə indi həftədə izlədim ki, en yaxşı dramaları neyəsrə?",recommendation_movies,True
+ollyn müasir hekayələrdən birini tövsiyə edə bilərsiniz?,recommendation_movies,True
+diki ayda bakidaki sinemalarda nece filmlər gösterilirek?,recommendation_movies,True
+"y, menə yaxınlığında hansı filmlər nümayiş olunur?",recommendation_movies,True
+kinoxada nələr var? men müasir fantastikanı sevirəm,recommendation_movies,True
+ırıncı buraxılan fantastika filmin haqqında məlumat ver.,recommendation_movies,True
+mənə video platformalarına yenicə yüklənmiş populyar animasiya filmini öyrəd,recommendation_movies,True
+mənə bakının kinoteatrlarında gəlib-çıxmaq istədiyim Filmləri tövsiyə edin.,recommendation_movies,True
+qizlar icinde sevimli personajla romanika temada film tap,recommendation_movies,True

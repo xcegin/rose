@@ -1,0 +1,105 @@
+text,label,passed_revision
+ביקשתי לשמוע ספר שמע. האם אתה יכול לעזור לי?,play_audiobook,True
+"בקשה: האזנה לספר שמע, אם ייתכן.",play_audiobook,True
+הנני מתעניין בספר שמע ומתארח כרגע. ניתן לאפשר את הניגון?,play_audiobook,False
+"ביקשתי להפוך לספר שמע את הספר ""X"". מאיזו פלטפורמה אוכל לרכוש אותו?",play_audiobook,True
+"חברתי אמר שהיכן שאני עושה את זה, אבל לא מצאתי איך. תוכל להדריך אותי כיצד להשיג ספר שמע בדרך הקלה ביותר?",play_audiobook,False
+(Note: The last line is intentionally shorter as requested.),play_audiobook,True
+אני רוצה לשמוע ספר שמע. הייתי משמח אם תתקשרו אלי עם קישור להאזנה.,play_audiobook,True
+אי-אפשר לקבל ספר שמע בשפה זו? צריכים לו!,play_audiobook,False
+"אחזיר לכם את הבקשה: מי יכול לספק לי גישה מmediate לשרונה של ""הקריאה"" מסדרת ""עולם הנשמה""?",play_audiobook,True
+האם ניתן לשמיעתי ספר שמע בשפה העברית? אתה יכול לעזור?,play_audiobook,False
+האם תעדיף/י לשמוע ספר שמע כרגע? יש לי מספר אופציות מצוינות שניתן לתפוס עכשיו.,play_audiobook,False
+שמיעת ספר שונה תענוג,play_audiobook,True
+"היי, אני רוצה לשמיע ספר שמע. הייתי מזמן מרדים.",play_audiobook,True
+"איזה ספר שמאית את/ה רוצה לשמוע? אנו מספקים מגוון רחב של ספרי שמע, ואפשר להתחיל מיד.",play_audiobook,False
+"ביקשתי לשמוע ספר שמע לפני כמה ימים, אך עדיין לא קיבלתי אישור. מה המקרה?",play_audiobook,False
+יש לי בקשת להתחיל בהאזנת הספר השמע. אתה מסוגל לעשות זאת?,play_audiobook,True
+"אנא, אפשר לשמוע ספר שמע בתורו? תודה",play_audiobook,True
+האם אתה יכול להפעיל ספר שמע עבורי? תודה.,play_audiobook,True
+האם ניתן להקדיש זמן לטעימת ספר שמע קצר לפני ההחלטה? לא בטוח/ה מה התאים לי.,play_audiobook,False
+"יכולת להיאזן לספר שמע כעת? אם כן, איזה שכח?",play_audiobook,False
+אני מעוניין בשירות של ספר שמע. יש לך אופציה לתת לי הצעה?,play_audiobook,False
+האם אתה יכולה/יכול להציע לי ספר שמע מעניין? אני חושק/ת בשומע ספר בערוב היום.,play_audiobook,False
+"אנא שלח לי את השמיעה של ספר ""המשחק"" מאת דניאל קייז.",play_audiobook,True
+(Only Hebrew output as requested),play_audiobook,False
+"ביקשתי ספר שמע. הייתי מתרשם/ת מחיבורים כמו ""הנסיך הקטן"" או ""1984"". יש לך אופציה כזו?",play_audiobook,True
+לא ברור לי איזה ספר שמע לקחת. יכול/ת לתרום ייעוץ? אוהב/ת סיפורי מיסטיקה.,play_audiobook,False
+אני רוצה לשמוע ספר שמע. האם את/ה יכולה/יכול לסייע לי?,play_audiobook,True
+כדאי להגיד אם הספר השמע יוגש בהקדם. אני מחכה.,play_audiobook,False
+בוקר טוב! הייתי רוצה לשמוע ספר שמע. האם את/ה יכולים לבקש ממני להוריד אחד?,play_audiobook,True
+בואו נדבר: יש לי רצון לחוות ספר שמע. יכול/ה להיות שליחתו לקול?,play_audiobook,True
+אני רוצה לשמוע ספר שמע עכשיו. יש לך אחד שאתה יכול להמליץ לי?,play_audiobook,True
+יש לך אפשרות לשמוע ספר שמע?,play_audiobook,False
+השארתי על ספר שמע שחפצי לשמוע. הייתי מודה/ת אם תוכל/י להעבירו ליד.,play_audiobook,True
+"להתחיל: הפעיל ספר שמע ומשחק אותו, תודה!",play_audiobook,True
+האם אתם יכולים לאפשר לי גישה לספר השמע שהוזמנתי? אנחנו חולקים אותו במשפחה והוא חשוב לנו.,play_audiobook,True
+"אנא, האם אפשר לקבל קישור לספר שמע של ""הסיפור הגדול"" מאת אוטו וון גאריק? תודה!",play_audiobook,True
+בוקר טוב! אפשר לשמוע ספר שמח?,play_audiobook,True
+האם אפשר לplayed an audiobook?,play_audiobook,False
+האפשרות לשמוע ספר שמע קצר לפני השינה? האם יש Something לשמוע ל-10 דקות?,play_audiobook,False
+"אנא, אם ייתכן, שמיעתי ספר שמע על [נושא]. יש לך המלצות?",play_audiobook,False
+בוקר טוב! האם אפשר לשמוע ספר שמע עכשיו?,play_audiobook,True
+"יש לי בקשה: שילחו לי את הקובץ האודיו של ""שמש חורף"" מהדפיסים האחרונים.",play_audiobook,True
+אני רוצה לשמוע ספר שמע. האם אפשר להשיב לי את הקובץ?,play_audiobook,True
+"שמעוני ספר שמע, אנא.",play_audiobook,True
+"בוקר טוב, הייתי רוצה לשמוע ספר שמע. האם אפשר לבחור ספר שמתאים לי?",play_audiobook,True
+"הספר שמע של [שם הספר] נמצא ברשימתי. אנא, החל.",play_audiobook,True
+הנך להאזין לספר שמע עכשיו?,play_audiobook,True
+"מתחילה את הספר השמע, נא",play_audiobook,True
+הספר השמע שהזמנתי לא הגיע. בitte send it again.,play_audiobook,False
+האם ניתן לקבל Link לספר שמע שהזמנותי via WhatsApp או email? תודה!,play_audiobook,False
+האם ניתן לשמוע ספר שמע בעת הזאת?,play_audiobook,True
+"מה המועד העומד בפנינו לקבלת ספר שמע חדש? יש לי רשימה ארוכה, אך זקוקה לעזרתך.",play_audiobook,False
+"נשמתי לספר שמע ""X"", ואני מעוניינת בשירות האזנה. יש לכם אופציה זו?",play_audiobook,True
+בוקר טוב! יש לי בקשה. האם אפשר לשמוע ספר שמע בעברית? תודה!,play_audiobook,True
+הבה/י לplayed an audiobook,play_audiobook,False
+אני מחפשת/חופש ספר שמע בהחלטות. האם אתה יכול/ית לספק מידע על זה?,play_audiobook,True
+עכשיו יכול/ת לlisten to an audiobook?,play_audiobook,False
+"האם ניתן לחלק את הספר השמעי לאזנות קטנות יותר? אני מבלה אותו עם נסיעה ארוכה ודורש הפסקות.
+
+(Note: The above Hebrew texts are designed for different intents related to requesting an audiobook—e.g., immediate playback, recommendations, short duration requests, detailed queries, language preferences, or segmented listening.)",play_audiobook,False
+can I listen to an audiobook now?,play_audiobook,False
+הספר שהשמיעה מעניין אותי מאוד. היית רוצה לשתף עמי קישור או אופן לרכישה?,play_audiobook,False
+"אם התענייניות בספרי שמע היא גבוהה, מישהו יכול להציע לי איזה ספר שמע טוב האחרון שנשמעתי הוא ""הקוסם"" מאת פרנק באום, אבל רוצה משהו אחר.",play_audiobook,False
+אני רוצה לשמוע ספר שמע. יש לך אחד שישמש לי?,play_audiobook,True
+"בוקר טוב, האם את/ה מוכן/ת לשמוע ספר שמע? יש לי רשימה של סיפורים מעניינים שאפשר לבצע אותם כעת. איה ספר שמע שתשמח/י לשמוע?",play_audiobook,False
+"המסר הזה מיועד לביקורת: ביקשתי ספר שמע, אך עוד לא קיבלתי אישור. מעוניינת/עונתה לחקור זאת?",play_audiobook,False
+"עד כמה שאני מבין, ספר השמע הזה זמין באפליקציות שונות. איפה ניתן לקנות אותו?",play_audiobook,False
+האם אפשר להגיש.request להאזנה לספר שמע? אתה יכול/ה להורות על ההגשה?,play_audiobook,True
+"קוראים לי [שמך], ואני מבקשת/ות להשמיע ספר שמע מיד. תודה!",play_audiobook,True
+"אנא, הפעל ספר שמא של [שם הספר] ו begins at the beginning.",play_audiobook,True
+ביקשתי לשמוע ספר שמע. האם אתה יכול לנגן אותו?,play_audiobook,True
+חפצתי לשמוע ספר שמע. האם יש דרכים לשמוע אותו?,play_audiobook,True
+"האם יש לו""ז של ספרים ששומעים אותם בכאן? אני מביך לי דוגמאות.
+
+(Note: Replace ""X"" with the actual book title if needed.)",play_audiobook,False
+האן? יש לך ספר שמע שאני יכול לשמוע כעת?,play_audiobook,False
+"ביקשה, אשמח לשמוע ספר שמע באנגלית. יש לך אי פעם או המלצות?",play_audiobook,False
+"כבר סדרתי את הספר השמע שלי, אך אין לי זכות לגישה. מוחלף אתכם לעזור.",play_audiobook,False
+"לפני שתבחרו ספר שמע עבורי, ציין/נה אם הוא כולל מנוגים ובהרגשה עמוקה.",play_audiobook,False
+"אנא, אפשר לקבל ספר שמע? חפצי לשמוע אותו כעת.",play_audiobook,True
+אנא שמעו לי ספר שמע,play_audiobook,True
+יש לי רצון לשמוע ספר שמע,play_audiobook,True
+הזמן הנכון לשמוע ספר שמע הוא עכשיו! יש הרבה סיפורים מדהימים שבהם אפשר להיתקל. מה מקובל עליך/ך?,play_audiobook,False
+למי שמדבר: הייתי רוצה לשמוע ספר שמע. אפשר?,play_audiobook,True
+ביקשתי לשמוע ספר שמע,play_audiobook,True
+"אז, ספר שמע - עכשיו?",play_audiobook,True
+"אנחנו יכולים לשמוע ספר שמע יחד, מה אתThink?",play_audiobook,False
+אתה יכול לשחק ספר שמע עכשיו?,play_audiobook,True
+שלום! חיפשתי ספר שמע בטווח המחירים של [סכום] שקלים. מה אתה מציע?,play_audiobook,False
+האם ניתן לנגן ספר שמע עכשיו? תודה.,play_audiobook,True
+"מאחורי הרצון שלי לשמוע ספר שמח היא רצונותי לחזור אל הספר ""שכונה"", אם הוא זמין.",play_audiobook,True
+האם אתה יכול לספק לי ספר שמע? אני מחפש דבר מה קצר ומרענן.,play_audiobook,True
+האם יש לך ספרי שמע שאני יכול/ת לשמוח? צריך להם עכשיו.,play_audiobook,False
+האם את/ה מעוניין/ית בשירות הספר השמע? עכשיו ניתן להתחיל באחד הסיפרים הפופולריים שלנו. מה זה שקורה לך?,play_audiobook,False
+"הלוא ידעתי שהעבודה שלך כוללת גם הצגת ספרי שמע? אם כן, אשר לי ""משנה יומית"" מאת דוד חיון.",play_audiobook,False
+לא יודע מה לספר שמע טוב להאזין. מומלץ על Something?,play_audiobook,False
+ביכולתך לספק לי גישה לספר שמע? הוא חשוב לי מאוד.,play_audiobook,True
+"ביתי, אני רוצה לשמוע ספר שמע עכשיו. הייתי מרובה אם תוכל/תלך לנגן אותו לי.",play_audiobook,True
+ביקשתי ספר שמע וטרם קיבלתי תשובה. מה היתחול של הדבר?,play_audiobook,False
+אנא/ן lplay an audiobook,play_audiobook,False
+"הייתי רוצה לשמע הספר ""הקול הסתר"" מיד. תודה.",play_audiobook,True
+"אביקשכם להעלות לי את השמיעה של ""המנון לחופש"", אם אתם Possess him.",play_audiobook,False
+"להתחיל, אני רוצה לבקש ספר שמע. כמה זה עולה? יש לך חוזרים?",play_audiobook,True
+האם את/ה ביכול/ות להסדיר זמן לשמיעת ספר שמע כעת? יש לי קובץ חכם שאת/ה יוכל/ת לשמוע מיד.,play_audiobook,False

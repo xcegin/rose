@@ -1,0 +1,101 @@
+text,label,passed_revision
+newidwch y rhanbarth amser o los angeles i chicago,datetime_convert,True
+troswch amser presennol o cgt i uyt,datetime_convert,True
+os yw hi'n pum o'r gloch y noson honno yn siapan faint o'r gloch yw hi yn mexico city?,datetime_convert,True
+troi nifer o oriau: pedair can mlynedd a deugain o gmt i est,datetime_convert,True
+pan mae hi'n un ar bymtheg y nos yma faint o'r gloch yw hi yn berlin,datetime_convert,True
+pan mae hi'n deg o'r gloch y nos yma faint o'r gloch yw hi yn berlin,datetime_convert,True
+nawr mae hi'n dwy noson yn berlin beth am yr amser yn madrid?,datetime_convert,True
+newidwch y rhanbarth amser yma i los angeles,datetime_convert,True
+troswch un ar bymtheg o'r dydd i orllewin un o'r blynyddoedd,datetime_convert,True
+nawr mae hi'n saith o'r gloch y diwrnod yma yn mexico peth am yr amser yn berlin?,datetime_convert,True
+"pa ranbarth amser sy'n cyfateb i'w leoliad presennol? os cwblhwch, os gwellwch yn dda, newidwch i amser gweriniaeth tsieina",datetime_convert,True
+os yw hi'n pum o'r gloch y prynhawn yn mexico faint o'r gloch yw hi yn baris?,datetime_convert,True
+allaf i chi newid y rhanbarth amser oddi wrth rhanbarth amser canada i rhanbarth amser sweden?,datetime_convert,True
+pha rhanbarth amser yw chi wedi'i setio ar hyn o briod?,datetime_convert,True
+newidwch y rhanbarth amser o dwyrain canada i'r de-orllewin ddwyrain,datetime_convert,True
+nawr mae hi'n pump o'r clock yn lloegr Beth am amser sydney?,datetime_convert,True
+nawr mae hi'n saith ac un ar bymtheg y nos yn mexico beth am yr amser yn copenhegen,datetime_convert,True
+newidwch y rhanbarth amser o ranbarth amser cymreig i rhanbarth amser America,datetime_convert,True
+os ydy hi'n tri o'r gloch y nos honno faint o'r gloch yw hi yn berlin?,datetime_convert,True
+allaf i gael gwybodaeth am amser presennol yma yn new york ac yn madrid?,datetime_convert,True
+os yw hi'n tri o'r gloch y nos yma faint o'r gloch yw hi yn sydney,datetime_convert,True
+pan mae hi'n un ar bymtheg o'r gloch y bore 'ma faint o'r gloch yw hi yn seoul?,datetime_convert,True
+newidwch y rhannol amser oddi wrth Rhanbarth Amser Gweriniaeth Iwerydd i Rhanbarth Amser De Affrica.,datetime_convert,True
+troi deg ar bymtheg o gl 2:30 pm i oren swyddogol,datetime_convert,True
+pa rhanbarth amser ydyn ni os gwellwch yn dda newidwch i gyfnod presennol,datetime_convert,True
+pan mae hi'n un ar bymtheg o'r gloch y bore yma faint o'r gloch yw hi yn seoul?,datetime_convert,True
+pa rhanbarth amser ydyn ni ynddi os gwelwch yn dda newidwch i gyfnod presennol,datetime_convert,True
+nawr mae hi'n dwsin a thrigain wedi deuddeg y nos yn seoul beth am amser paris,datetime_convert,True
+"os gwellwch, newidwch y rhanbarth amser oddi wrth america/gwasanaethau i africa/casablanca",datetime_convert,True
+nawr mae hi'n saith a thrigain o'r gloch y nos yn seoul pa rhanbarth amser sy'n gyfwerth?,datetime_convert,True
+pa ranbarth amser ydyn ni ynddo os gwellwch yn dda newidwch i amser greenwich,datetime_convert,True
+alla i fwynhau faint o'r glôd fydd hi yn Rio de Janeiro os ydy hi'n trigain a thri ar bymtheg o'r glôd y nos honno?,datetime_convert,True
+allaf i ddysgu pa ranbarth amser sy'n dilyn presennol yn Tsieina?,datetime_convert,True
+os yw hi'n saith o'r gloch y noson honno faint o'r gloch yw hi yn berlin,datetime_convert,True
+trosoch naw ar hugain o'r dyddiol yma i oruchwyl yn lloegr?,datetime_convert,True
+pan mae hi'n un ar bymtheg o'r gloch y bore yma faint o'r gloch yw hi yn baris,datetime_convert,True
+pan mae hi’n un ar bymtheg o’r gloch y bore ‘ma faint o’r gloch yw hi yn seoul?,datetime_convert,True
+pan mae hi'n un ar bymtheg o'r glodd yma faint o'r gloch ydy hi yn baris,datetime_convert,False
+newidwch o rhanbarth amser canada i rhanbarth amser sydney,datetime_convert,True
+os yw hi'n pum o'r gloch y prynhawn yn california faint o'r gloch yw hi yn cardiff,datetime_convert,True
+nawr mae hi'n saith a hanner wedi pumed y dydd yn mexico pa amser sydd ar gae yng ngogledd sweden,datetime_convert,True
+nawr mae hi'n pumed ar bymtheg y bore yn mexico pa amser sydd yn lloyd,datetime_convert,True
+pan mae hi'n un ar bymtheg o'r gloch y bore honno faint o'r gloch yw hi yn sydney,datetime_convert,True
+trochi chwechant a thair ar bymtheg o g. m. t. i g. m. t. pedwar,datetime_convert,True
+pa amser ydy hi'ch ymlacio i ddibynnol ar leoliad chi?,datetime_convert,True
+pa rhanbarth amser yw 'n maes diwylliannol ac felly newidwch i orllewin canada,datetime_convert,True
+nawr mae hi’n saith ac un ar bymtheg y nos yn mexico peth am y rhanbarth amser yn y duwi?,datetime_convert,True
+os ydy hi’n tair o’r gloch y prynhawn yn cymru faint o’r gloch yw hi yn berlin?,datetime_convert,True
+troswch pedeir milltir can mlynedd a deugain o g.m.t. i g.m.t. pum cant ugain,datetime_convert,True
+troswch chwecant ddeg ar bymtheg o g. m. t. i g. m. t. saith cant pedair deg,datetime_convert,True
+os ydy hi'n tair ar bymtheg o'r gloch y noson honno faint o'r gloch yw hi yn sydney?,datetime_convert,True
+newidwch y rhanbarth amser o rhanbarth amser japan i rhanbarth amser sydney,datetime_convert,True
+newidwch y rhanbarth amser o ranbarth amser canada i rhanbarth amser de Affrica,datetime_convert,True
+troswch amser presennol o gmt i est,datetime_convert,True
+trochi dyfodol o l.m.t. i p.s.t.?,datetime_convert,True
+newidwch y rhanbarth amser o ranbarth amser siarad ilys i rhanbarth amser cymru,datetime_convert,True
+pan mae hi'n pum o'r gloch y bore yma faint o'r gloch yw hi yn baris,datetime_convert,True
+pan mae hi'n pum o'r gloch y prynhawn yma faint o'r gloch yw hi yn baris,datetime_convert,True
+os yw hi'n saith o'r gloch y prynhawn yma faint o'r gloch yw hi yn canada,datetime_convert,True
+pa rhanbarth amser ydyn ni os gwellwch yn dda newidwch i orllewin America,datetime_convert,True
+newidwch y rhanbarth amser oddi wrth amser canada i amser japan,datetime_convert,True
+os ydy hi'n dwsin ac un o'r gloch ynoson yma faint o'r gloch yw hi yn cairo,datetime_convert,True
+troswch deg a deuddeg ar bymtheg o'r gl. ynos i amser lloegr,datetime_convert,True
+allaf i ddysgu sut i newid rhannbarth amser o'r un yn sweden i'r un yn baris?,datetime_convert,True
+pa rhanbarth amser ydynt yn ei defnyddio yn singapore os gwelwch yn dda newidwch i'w hynt,datetime_convert,True
+troswch un mil a deuddeg o'orglwyddiant i orglwyddiant paris,datetime_convert,True
+newidwch y rhanbarth amser honno i sydney,datetime_convert,True
+newidwch y rhanbarth amser o ranbarth amser siapan i rhanbarth amser mexico,datetime_convert,True
+pa rhanbarth amser ydyn ni? gallwch chi ddangos y rhifyn cyfred?,datetime_convert,True
+pan mae hi'n un ar bymtheg y nos yma faint o'r gloch yw hi yn seoul?,datetime_convert,True
+pa rhanbarth amser ydyn ni os gwelwch yn dda newidwch i gymru,datetime_convert,True
+nawr mae hi'n un awr ar hugain wedi pumed y diwrnod yn siapan beth am yr amser yn sydney?,datetime_convert,True
+pa rhanbarth amser ydyn ni? allwch chi newid i'w hanesyddol?,datetime_convert,True
+os ydy hi'n saith o'r gloch y nos yma faint o'r gloch yw hi yn cairo,datetime_convert,True
+nawr mae hi'n saith ar bymtheg y plynk yn mexico pa amser sydd yn berlin,datetime_convert,True
+newidwch y rhanbarth amser oddi wrth ranbarth amser canadaidd i ranbarth amser siapaneeg.,datetime_convert,True
+newidwch y rhanbarth amser oddi wrth amser canada i amser siapan,datetime_convert,True
+os ydy hi'n tair o'r gloch y prynhawn yn siapan faint o'r gloch yw hi yn berlin,datetime_convert,True
+pan mae hi'n un ar bymtheg o'r gloddfa yma faint o'r gloch yw hi yn sydney,datetime_convert,True
+os ydy hi'n tri o'r glodiau yn california faint o'r gloch yw hi yn sydney?,datetime_convert,True
+pan mae hi'n un ar bymtheg o'r glodd y diwrnod yma faint o'r clock yw hi yn seoul?,datetime_convert,True
+nawr mae hi'n un ar bymtheg y bore yn siapan beth am yr amser yn sydney,datetime_convert,True
+trosoch dri chweched canrif a deugain o g. m. t. plws un cant trideg i g. m. t.,datetime_convert,True
+newidwch y rhanbarth amser o ranbarth amser seoul i rhanbarth amser lloegr,datetime_convert,True
+nawr mae hi'n saith ar bymtheg yn y pumed ganran honno yn baris beth am amser cyfartal lloegres?,datetime_convert,True
+troswch amser presennol o d.g.m.t. i rhanbarth amser sydney,datetime_convert,True
+os ydy hi'n naw o'r dydd yn california faint o'r gloch yw hi yn lloegr,datetime_convert,True
+alla i wybod faint o'r gloch fydd hi am phedwar o'r gloch y bore yma yn seoul,datetime_convert,True
+nawr mae hi'n un ar bymtheg yn y pumed y diwrnod yma beth am yr amser yn sydney,datetime_convert,True
+newidwch y rhannbarth amser oddi wrth cymru i'm glwb amser cyntaidd?,datetime_convert,True
+"nawr mae hi'n pumed o'r dydd yma yng Nghanada, beth am yr amser yn Barcelona?",datetime_convert,True
+pan mae hi'n saith o'r gloch y bore honno faint o'r gloch yw hi yn baris,datetime_convert,True
+"pan mae hi'n un ar bymtheg o'r glôd y nos honno, faint o'r glôd yw hi'n San Francisco?",datetime_convert,True
+alla i wybod faint o'r gloch bydd hi am saith o'r bore yma yn cairo?,datetime_convert,True
+nawr mae hi'n un awr wedi pumed y bore yn mexico beth am yr amser yn baris,datetime_convert,True
+pan mae hi'n un ar bymtheg o'r gloch y bore yma faint o'r gloch yw hi yn berlin?,datetime_convert,True
+os yw hi'n saith o'r gloch y prynhawn yn california faint o'r gloch ydy hi yn sydney,datetime_convert,True
+nawr mae hi'n pum diwrnod wedi penwynt y dydd yn baris beth am yr amser yn berlin,datetime_convert,True
+allaf i ddysgu faint o'r clock yw hi'n saesneg yn berlin os ydy hi'n bump a thrigain o'r glodd yma?,datetime_convert,True
+"os ydy hi'n saith o'r glôd y bore 'nôl yn Lloegr, faint o'r glôd yw hi yn Sydney?",datetime_convert,True

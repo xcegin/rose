@@ -1,0 +1,107 @@
+text,label,passed_revision
+Dünyanın müxtəlif şəhərlərinin arasından ekskursiya turuna qatılmaq istəyirəm. Turun qiyməti və siyahısını bilməyi arzu edirəm.,transport_ticket,False
+"Sizdən Düşənbə şəhərindən Bakıya tezyolcu poyezd biletinin varlığını öyrənməyi xahiş edirəm. Üç gün sonralar səfər etsək, nə qədər Pul ödəyəcəyimizi hesablamaq istəyirik.",transport_ticket,True
+"Müvafiq otağı tapdıq və heç vaxta keçmirədük, lakin heç nədən endirməyəcikmi?",transport_ticket,False
+"Quba şəhərindən Bakıya dəmiryolu biletinin qalıb olub-olmadığını bilmək istəyirəm. Eyni zamanda, yola çıxma vaxtını da öyrənmək arzumdur.",transport_ticket,True
+Naxçıvandan Gəncəyə təyyarə biletini rezerve etmək istəyirəm. Uçuş vaxtları haqqında məlumat lazımdır.,transport_ticket,True
+"Xəlilovlar ailəsi adından Bakı–Gəncə qatar biletləri haqqında soruşuram. Uşaqla getmək olacaq, ona da indiki qiymətlərlə tanış olun.",transport_ticket,True
+Mənim üçün Parisdəki otelin rezervasiyasını etdirin. 25 iyul-1 avgust tarixləri arası otağın varlığını yoxlayın.,transport_ticket,False
+"Sizdən eyni anda dörd nəfər üçün avtobusa yer ayartmaq istəyirəm. Mühüm səfərə çıxırıq, bundan da artıq müddətdə heç bir variant tapmaya bilmirik.",transport_ticket,True
+"Sizə Bakının gələcək ayda Parisə uçuş biletini sifariş etmək istəyirəm. Qeyd edim ki, tənnoqtektli olmalıdır və yaşı 12-dən çox olmayan balaca övladım var.",transport_ticket,True
+Sumqayıtdan Gəncəyə qatarla gedmək niyyətindəyam. Sizdən bu marşrut üzrə müasir vagonlarda yuxarı sinif yerlərin qiymətini bilməyi xahiş edirəm.,transport_ticket,True
+"Sizdən Bakıda metro kartını almaq üçün müraciət edirəm. Kartı gündəlik istifadə etmək niyyətindəyam. Zəhmət olmasa, qiyməti və ödəniş variantlarını məlumatlandırın.",transport_ticket,True
+Bakıdan Tiflisə avtomobil bileti almaq istəyirəm. Sizdəki tələblər və qiymətlər barəsində məlumat verin.,transport_ticket,True
+Sizdəki ən çox qalan otel odasını bizim adına rezerv edin.,transport_ticket,False
+Bakının metropolitenindən Xəzər rayonuna gedən metro bileti neçə puldur? Həftədə 4 dəfə istifadə etməyəcəm.,transport_ticket,True
+Baküden Şamaxıya avtobusla gedək. Avtobusun yola çıxış vaxtını öyrənmək istəyirəm. Biletdən soruşulacaq.,transport_ticket,True
+Dünyanın müxtəlif şəhərlərindəki turistik əraziyə uçuş biletləri haqqında məlumat verə bilərsinizmi? Mən 5 nəfərlik bir qrupumuz var və 1 sentyabrdan etibarən səfərə çıxmaq planlayırıq.,transport_ticket,True
+Sizdən bir aeroportdan digərinə uçuş bileti rezerve etmək üçün kömək istəyirəm. Uçuş tarixi və saatını bildirin.,transport_ticket,True
+Mən 31 avqustda İstanbula getmək istəyirəm. Sizdən bu tarixdəki tək yollar biletinin qiymətini soruşuram?,transport_ticket,True
+Mən sizdən bir avtobus bileti rezerve etmək istərəm. Baku-Şamaxı marşrutu üzrə.,transport_ticket,True
+"Birlikdə səfər edərək avtobus biletini almağı planlaşdırıq. Cəmiyyətin sayına uyğun endirimləri olmasa da, biliyim?",transport_ticket,True
+Sizdən Bakıdan Tiflisə uçuş bileti istəyirəm. Gidiş-gəliş və ya yeganə gediş olacaq? Mövcud variantları bildirin.,transport_ticket,True
+"risə getməyi planlaşdırıram və təkcə uçuş biletini deyil, həm də eyni vaxtda hotel otağını da rezerve edib yola düşməliyəm.",transport_ticket,True
+Bilgi verin: Bakydan İstanbula aviasiya bileti neçədir? 15 avgustda gedirəm.,transport_ticket,True
+"Mən Bakıdan Tiflisə uçuş bileti almaq istəyirəm. Zəhmət olmasa, sizdən bu barədə məlumat verin.",transport_ticket,True
+"Necə bilərəm ki, Bakıdan Naxçıvana heç vaxta uçuş yoxdur?",transport_ticket,True
+ropaya tur zamana yetişməmişəm. Biletləri sonvaxta da ala bilərəmmi?,transport_ticket,True
+bayda otel rezervasiyası etdirmek istəyirəm. Pulunuzla necə ödəniləcək?,transport_ticket,False
+Gələcək həftə Bərdəyə getmək istəyirəm. Avtomobillə nəvaxt idiyavar edirsinizmi?,transport_ticket,False
+Xocalından Qarabağa avtomobillə getmək istəyirəm. Yola çıxma tarixini və ya itinallara aid məlumatlar verə bilirsizmi?,transport_ticket,True
+nclər endirimi var mı? Naxçıvandan Bakıya təyyarə biletini rezervasiya etmək istəyim.,transport_ticket,True
+"Növbəti həftə Ürmiyəyə uçacaqam. Uçuş vaxtlarını bilmək və bilet alırsam, hansı agentliyə müraciət etsəm?",transport_ticket,True
+baydan Sinqapura təyyarədə öndeki oturdu bilirsizmi? 2 martda uçuş var.,transport_ticket,False
+"Yaxın vaxtlarda Dubai-yə uçacaqam, lakin biletin qiymətini azaldmaq istəyirəm. Endirimlər barədə məlumat verə bilərsinizmi?",transport_ticket,True
+"Yaxşı bir hotel və avtobus biletinə sahib olmağa ümid edirsəm ki, Gəncəyə gedən tur paketini satın ala bilərəm. Qeydiyyat protsedurunu izah edin.",transport_ticket,False
+rabağa səfər üçün qatar biletinin qiymətini bilmək isterik.,transport_ticket,True
+"Uçuş bileti barəsində məlumat lazımdır. Buxarestə gedən ən yaxşı variantı tapın. Budgetimiz limitlidir, lüftən ucuz variantlar göstərin.
+
+(Note: The outputs are strictly in Azerbaijani as requested.)",transport_ticket,True
+zər dənizindən keçən gəmi ilə Bakıdan Naxçıvana getmək üçün yola çıxmaq niyyətindəyəm. Biletin qiymətini və saatını biləkdəm?,transport_ticket,True
+"Göygöl gölünün ətrafında turistik ekskursiya təşkil edən agentlikləri tanınırsınız? Hava şəraiti ilə bağlı da məlumat lazimdir – miçevik bir grupla gedirik.
+
+(End of output)",transport_ticket,False
+Tren biletini onlayn almaq mümkündür? Gəncəyi Georgiyaya gedərkən.,transport_ticket,True
+Mən bir avtomobil biletini satın almaq istəyirəm. Biletin qiyməti və mövcudluğunu bilmək istəyirəm.,transport_ticket,True
+"Mən bir avtomobil biletini almağa istəyirəm. Baki-dan Genceyə gedən yolaixsalı 20 iyulda olacaqdır. Sizdən bu bileti rezervasiya edib, mənim üçün ödənişi həyata keçirməsini xahiş edirəm.",transport_ticket,True
+"Müasir turistik avtobusun yollara çıxması barədə məlumat vermək istəyirəm. Avtomobilin ixtisası 40 nəfərdir. Reysin başlanğıc məkanı Xankəndi, hədəf məkanı isə Gəncədir.",transport_ticket,False
+Mən Bakudan Tbilisiyə uçarkən bir tək yola biləhyyət almaq istəyirəm. Nəyə qədər olacaq?,transport_ticket,True
+Zaqatala şəhərindən Batumidə avtomobillə getmək üçün yol haqqında məsləhət isterəm. Avariyanın riski varmı?,transport_ticket,False
+"Bilətsi satın almaq istəyirəm. Tamaşa üçün kiçik bir qrup var (4 nəfər). Tezliklə cavab verin, zəhmət olmasa.",transport_ticket,True
+"Təşəkkürlər, lakin mənim soraqım budur – Naxçıvanla bağlantılı avtomobil icazəsini necə onlayn satın alaq? Veb-saytınızda detallar var idi.",transport_ticket,True
+skvaya getməyə planlaşdırdım. Gediş-gəliş biletinizi hesablayın.,transport_ticket,True
+"Bilərəhis yolcular üçün Bərdədən Təbrizə avtobus biletini neçə puldur? Məlumata ehtiyac varam, çünki səfər planlarımı tamamlamağa çalışırım.",transport_ticket,True
+Gələcək ayda İstanbulda keçirilən konfrans üçün avia biletini onlayn almaq istəyam. Sizin saytınzda neçə pul tələb edir?,transport_ticket,True
+Sizə Bakıya getmək istəyirəm. 20 iyulda səhər uçuşu varmı? Bir yerdən bir yera bilet almaq istəyirəm.,transport_ticket,True
+Bir gün əvvəl Yerevana qatarda gedmək istəyirəm. Qeydiyyata necə girəm?,transport_ticket,True
+Mənim ailəmiz Xocalıya ekskursiya turuna yola düşmək istəyir. Bu turun qeyri-adrəsan qiyməti var? Növbəti boş yerləri rezervasiya edə bilərsinizmi?,transport_ticket,True
+"humda otel rezerve etmək istəyirəm. 15 sentyabrda gəliş, 20 sentyabrda gediş olsun.",transport_ticket,False
+Avropaya getməyə planlaşdırıram. Paris şəhərinə təyyarə biletinin qiymətini soruşuram? 1 sentyabrda gedir və 3 sentyabrdan evə dönürük.,transport_ticket,True
+"Bilərəh biletini onlayn sifariş etmək istəyim. Növbəti həftə 20 iyunda Olmaya gedirm. Qeyd: Uşaqla getmirəm, lakin valideynlərimlə olacağam.",transport_ticket,True
+"Qardaşımdan xəbər almaq istəyirəm. O, son 3 ay ədəd Azərbaycanın paytaxtında yaşayır. Lakin ona telefon edərkən cavab ala bilməm. Məlumata ehtiyac var.",transport_ticket,False
+Sizdə Naxçıvan’a avtomobillə getməyə imkan var? Yolun müddətini və qiyməti öyrənmək istəyirəm.,transport_ticket,True
+"risdən Roma'ya trena bilgi verin. 30 iyunda səhərə gedib, axşam Romaya çatacaqdır.",transport_ticket,True
+"bayda otel odasını buxaldam, lakin indi bir daha bərpa etmək istəyirəm.",transport_ticket,False
+"Zəhmat olmasa, Naxçıvana qatar bileti var? Hara müracət etmək lazımdır? Saatları da bildirin.",transport_ticket,True
+Təşkilatımız üçün 10 nəfərlik hotel otağı rezervasiya etmək istəyirik. Qiymətlərinizi göndərin.,transport_ticket,False
+"Məni bir otel otağı ilə eyni vaxtda avtobus bileti rezervasiya edin. Tələblərim:
+- Dörd yerli
+- Keçid Şuşa şəhərindən olsun",transport_ticket,False
+Necəsən? Mənim üçün İstanbula uçuş biletini bu ayda rezervasiya etmək olardı? Qeyd: uyğunluğa görə dörd nəfərlik yer tələb edirik.,transport_ticket,True
+Sizdən soraq edirem: Bakının Moskvaya avtobus biletini neçə puldur? Mövcud variantları da bildirin.,transport_ticket,True
+"Bənim üçün Bakıdan Tiflisə uçuş biletini rezerv edin. Gidiş tarixini 10 iyul, qayıdış tarixi isə 20 iyul olsun.",transport_ticket,True
+Məlumata ixtiyar olunsun: Qarabağa trenda yola düşmə vaxtları nələrdir?,transport_ticket,True
+Zəhra xanıma danışıq: “Babək rayonundakı mehmanxana bütöv günlük kirayənin qiymətini öyrəndik. Yola çıxarkən bizim ücün lazım olanpaketin dəyəri neçədir?”,transport_ticket,False
+"Hələki yerlər dolmur, Təbrizə təyyarə bileti satın almaq istəyirəm. Sizin en best price-ni tapmağa köməklik edə bilərsiniz?",transport_ticket,True
+rkiyəyə avtobus bileti rezervasiya etmək istəyim. Neçə pul olacaq?,transport_ticket,True
+"Qardaşıma hədiyyə olaraq Bakıdan Təbrizə avtomobil bileti almalısam. Hər kəsin oturacağına yaxşı baxmalıdır, xüsusən uşaqlar var.",transport_ticket,True
+Hazırda Bakının Tiflisə qatar biletinin varlığını yoxlamaq istəyam. Qeydiyyat prosesi necə gedir?,transport_ticket,True
+zdən Bakıdan Təbrizə gedən avtomobil biletinin qiymətini öyrənmək istəyirəm.,transport_ticket,True
+Sumqayıta gedərkən avtomobildən istifadə edirəm. Amma yenicə sürücülük vərəqi aldım. Yola getməyə icazə verilsin mi?,transport_ticket,False
+rkiyəyə uçuş biletini onlayn almaq mümkündürmü? Hava yolu şirkətlərindən hansılarını tövsiyə edirsiniz?,transport_ticket,True
+Məşhut bir tur operatoru vasitəsi ilə Parisə tur biletini rezerwasiya etmək istəyirəm. Cari qiymətlər və müddətlər haqqında məlumat vermək olar?,transport_ticket,True
+ilisiə uçuşa yola düşmək üçün tək Way bileti lazımdır.,transport_ticket,True
+Lənkərandan Xankəndiyə bus biletini almak istəyirəm. Yola çıxış vaxtlarını və avtobusun durduğu yerləri bilmək lazımdir.,transport_ticket,True
+Siyahıya qeyd olunmaq və Avropa turuna qatılmaq istəyirəm. Uçuşun tarixi 15 avgustdur. Məlumatlarımızı mütləq götürün.,transport_ticket,False
+"iyunda London şəhərində keçiriləcək konfransda iştirak etmək üçün bilet alaq. Ehtimal ki, qabaqcıllıqla satın almalıyam, çünki bu veryuri hadisədir.",transport_ticket,True
+Niyəyə bir neçə gün sonra Dubayda olmağı planlaşdırıram. Sizin ən uyğun təyyarə biletini tapmaqla kömək edə bilərsinizmi?,transport_ticket,True
+Bakının mərkəzindən Gəncəyə qatar biletinin qiyməti nədir? Gidiş-gəliş biletini almak istəyirəm.,transport_ticket,True
+Mən Bakıdan Tiflisə avtobus bileti almaq istəyirəm. Sizdəki ən yaxşı variantı müqayisə edib bilərsiniz?,transport_ticket,True
+ropaya tur gəzmək niyyətindəyəm. Paryajdan Londona eniş biletinin qiymətini soruşuram?,transport_ticket,True
+"Baki şəhərinə avtobus bileti almaq istəyirəm. Cıxış tarixi 15 iyul olsun, qayıdış isə 20 iyul. Gediş-geriyə cemi neçə olacaq?",transport_ticket,True
+Sizə Bakıdan Gəncəyə getmək istəyirəm. Bir avtomobil biletini almaq istəyirəm. Biletin qiyməti və saatını bilmek istəyirəm.,transport_ticket,True
+rkiyəyə uçuşa sonradan bir yer ayırmaq istəyirəm. Uçuş tarixləri 5 iyula düşüb. Ekonomin ya da biznes sinfi varmı?,transport_ticket,True
+"Türkiyəyə avtomobildə gedirlərik. Sərniştemizə uyğun bir mehmanxana rezervasiya edib, onun ünvanını bilmirdik. Onu tapmaqda kömək edə bilərsinizmi?",transport_ticket,False
+tanbulda 3 gün qalaq olacağam. Otel rezervasiyasını edin.,transport_ticket,False
+Bilet alınması barədə soruşuram: Bakıdan İstanbula uçuşun qiyməti neçədir? Apreldə getmək planlaşdırırıq.,transport_ticket,True
+Samara şəhərindəndən Bakıya avia biletini neçə pula ala bilərəm? Hava limanı transferi daxil olmaqla tam qiyməti göstərin.,transport_ticket,True
+Zaxma qəsəbəsinə gedən avtobusun vaxt cədvəlini bilmirəm. Bu gün axşam səfər edən bir yerli varmı?,transport_ticket,True
+Baki'dən Tiflisə uçuş bileti almaq istəyirəm. Hanging bir yola bilərsiniz?,transport_ticket,True
+xşı bir ofisada ixtisasla məşğul olmaq üçün Dubayda iş tapmağa cəhədim. Uçuşa biletiniz var?,transport_ticket,False
+"Zehmet olmasa, Bakıdan İstanbula avtomobillə gedən biletin qiymətini soruşuram?",transport_ticket,True
+"Sizdən Bərdə rayonundakı mehmanxanalar arasında en çox rütbəli olanını seçib, ona buxar xidməti ilə birgə otaq rezerve etmək istəyirəm.",transport_ticket,False
+Sizdəki sonuncu Səmədvurdada keçirilən turun siyahısı varmı? Həyəcanlı adamlarımızın müştəri sayına əlavə etsiniz.,transport_ticket,False
+Sual var: Tovuzdan Gəncəyə avtobus bileti saat 3-ü olacaq?,transport_ticket,True
+"ropaya səfər üçün uçuşun biletini onlayn aldığım halda, hansı bank kartından istifadə etməliyam?",transport_ticket,True
+Mən Baki şəhərindən Tiflisə uçuş bileti satın almağı istəyirəm. Gediş va qayıdış tarixləri 10 iyuldan 15 iyula qədərdir.,transport_ticket,True
+"Bakının Xocalı rayonuna təkcə gidiş biletini satın almaq istəyirəm. Uçuşa bir neçə gün qalmışdır, indi bütöv valyuta ilə ödəmək mümkündür.",transport_ticket,True

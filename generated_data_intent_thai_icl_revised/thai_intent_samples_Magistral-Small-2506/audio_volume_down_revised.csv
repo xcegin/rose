@@ -1,0 +1,101 @@
+text,label,passed_revision
+กรุณาลด เสียง พอดีให้หูฟังสบายๆ,audio_volume_down,True
+ลดเสียงที่แปลงเสียงมาใส่กันหน่อยนะ,audio_volume_down,True
+เสียงนี้มันดังกว่านี่แล้ว ครับ,audio_volume_down,False
+อาการเสียงดังกว่าที่ต้องการ โปรดลด,audio_volume_down,True
+เสียงของแขกตัวนี้ดังกว่าที่ต้องการ,audio_volume_down,True
+เสียงนี้ต้องทำให้เบาแป๊บ,audio_volume_down,True
+เสียงนี้มีเม็ด ๆ มากเล็กน้อย ครับ ถ้ามีทางเลือกจะลดลงมาได้ไหม,audio_volume_down,True
+เสียงดังกว่าจำเป็น ลดมันลงได้ไหม,audio_volume_down,True
+ด้วยเหตุผลด้านสุขภาพ เพื่อลดระดับเสียงในบริเวณทำงาน,audio_volume_down,True
+เสียงมันดังเกินไป ค่ะ ปลอดรัก ลดมาให้น้อยก่อน,audio_volume_down,True
+เสียวแต่งระดับเสียงด้วยนะครับ/ค่ะ,audio_volume_down,True
+เสียงดังเกินไป อ่าว,audio_volume_down,True
+ปรับระดับเสียงเพื่อทำงานได้อย่างสงบ,audio_volume_down,True
+ดันเกินไป ช่วยลดเสียงมา,audio_volume_down,True
+ครับลดเสียงออกหน่อย,audio_volume_down,True
+แจกเสียงไปหรือไป,audio_volume_down,False
+ลดเสียงที่มีอยู่หลายชั้นไป,audio_volume_down,True
+ลดระดับเสียงลงมาดีๆ,audio_volume_down,True
+ดั่งเกิน ไม่สามารถฟังได้ ท่านจงลดเสียง,audio_volume_down,True
+กรุณาลดระดับเสียงลงเพื่อความสะอาดในการฟัง,audio_volume_down,True
+คุ้นลดระดับเสียงมาเล็กน้อย,audio_volume_down,True
+อัดเสียงออกมากแล้วครับ เห็นจะแส่ใส่หู,audio_volume_down,False
+เสียวดังกว่าเดิม กรุณาลดเล็กน้อย,audio_volume_down,True
+กรุณาลดเสียงหัวฟอนของฉันให้ต่ำกว่าเดิม,audio_volume_down,True
+เสียวหัวเราะได้เล็กน้อยนะค่ะ,audio_volume_down,False
+กรุณาลดระดับเสียงให้อ่อนลง,audio_volume_down,True
+ไม่ hear ได้เนื่องจากเสียงดังเกิน ขอยืนยันลดระดับเสียง,audio_volume_down,True
+ถึงจะเป็นที่เรียบร้อย แต่มันอยู่ในระดับสูง เห็นด้วยใช่ไหม?,audio_volume_down,False
+คุ้นๆ กรุณาลดเสียงหน่อยนะ,audio_volume_down,True
+ออฟเสียงนี้ดังกว่าที่จะอยู่ในที่สาธารณะได้,audio_volume_down,False
+ดับเสียงขึ้นมาแล้ว แต่ว่ายังดังอยู่ โปรดสั่งการอีกครั้ง,audio_volume_down,False
+เครื่องเสียงในประกาศมีความเข้ากันไม่ดี ให้ลดระดับเสียงเบื้องหลังไป,audio_volume_down,True
+เสียงนี้ดังกว่าที่ต้องการ ลดมาเล็กน้อย,audio_volume_down,True
+เสียใจด้วย แต่ต้องลดระดับเสียง,audio_volume_down,True
+คุ้นขอให้ลดระดับเสียงมาประมาณ 20% ได้ไหม,audio_volume_down,True
+ผม/ฉันฟังไม่เข้าใจเนื่องจากเสียงขณะนี้สูงเกินไป โปรดลดระดับเสียง,audio_volume_down,True
+ยืนยันว่าต้องการปรับเสียงเหมือนเดิม,audio_volume_down,False
+คุณสามารถลดเสียงนี้หรือไม่,audio_volume_down,True
+ลดระดับเสียงหน่อยครับ,audio_volume_down,True
+คุณช่วยลดเสียงหน่อยได้ไหม,audio_volume_down,True
+เสียงดังเกินไปล่ะก็ ดีใจจะมีความเงียบสายดีกว่า,audio_volume_down,True
+ดันเกินไป ครับ ลดเสียงเล็กน้อยได้ไหม,audio_volume_down,True
+ลดระดับเสียงหน่อยครับ/ครับ,audio_volume_down,True
+ลดเสียงละโพงที่อยู่ข้างๆ ไปนิด,audio_volume_down,True
+ขอให้ลดเสียงออกไปนิดหน่อย,audio_volume_down,True
+ลดเสียงออกซิ้มหน่อย,audio_volume_down,True
+ลดระดับเสียงหน่อย,audio_volume_down,True
+คิดว่าเสียงนี้สูงเกินไปแล้ว ใคร ๆ จะไม่สามารถฟัง things ได้,audio_volume_down,True
+โปรดลดระดับเสียงที่ตัวละคร,audio_volume_down,True
+จำเป็นต้องลดเสียงเร็วที่สุด เพราะกำลังอยู่ในห้องที่มีคนอื่น,audio_volume_down,True
+ลดเสียงของโลก็อกด้านข้างด้วย,audio_volume_down,True
+เสียวดังเกินไป คุ้นาลดระดับเสียงมา,audio_volume_down,True
+เสียงใหญ่มากห้ามใจ ต้องลดละเอียด,audio_volume_down,True
+ควบคุมเสียงและปรับตัวเล็กน้อยลงมา,audio_volume_down,True
+กรุณารีสตาร์ทเพลงนี้อีกครั้งและลดเสียงลงไปที่ 50% ไม่เหมือนกัน,audio_volume_down,True
+คิดว่าเสียดัง เก็บเสียงลงไปสักหรือ,audio_volume_down,True
+เสียงนี้แรงเกินไป ลดเสียงใส่,audio_volume_down,True
+ดังมากครับ สามารถลดเสียงได้ไหม,audio_volume_down,True
+ช่วยลดระดับเสียงเพิ่มไม่ได้ไหม,audio_volume_down,True
+กรุณาลดระดับเสียงเพื่ออ่านเนื้อหาด้วยกัน,audio_volume_down,True
+เสียงดังมาก เห็ดก่อนละลดเสียง,audio_volume_down,True
+นี่ดังมาก ๆ คิดว่าควรมัดเสียงหน่อย,audio_volume_down,True
+เสียใจด้วย แต่ต้องลดระดับเสียงอยู่,audio_volume_down,True
+เสียงนี้ดังเกินไป ไม่สามารถฟังได้ clearly,audio_volume_down,True
+กรุณาลด เสียงเล็กหน่อย,audio_volume_down,True
+กรุณาลดเสียงเพื่อไม่ทำให้ผู้คนอื้อฉ้น,audio_volume_down,True
+เสียงจากหูฟอนอยู่ดี ลดมันลงนะ,audio_volume_down,True
+เสียใจด้วย แต่เสียงนี้ต้องลดลงซิ,audio_volume_down,True
+กรุณาลดเสียงให้อ่อนๆหน่อย,audio_volume_down,True
+เสียวดีจริงๆ กรุณาลดระดับเสียง,audio_volume_down,True
+กรุณาลดระดับเสียงให้ต่ำกว่า,audio_volume_down,True
+ควักเสียงลงมาบ้าง,audio_volume_down,True
+เสียงนี้ดังมาก ต้องการให้ลดลงสักครั้ง,audio_volume_down,True
+กรุณาลดเสียงให้อ่อนลงหน่อย,audio_volume_down,True
+ลดระดับเสียงลงหน่อย,audio_volume_down,True
+ดังเกินไป เลิกซิ้มเสียง,audio_volume_down,True
+กรุณาลดเสียงหน่อย,audio_volume_down,True
+เมื่อนัดพบกับเพื่อนนี้ เครื่องเสียงเค้าแต่ละคนเราก็ต่างก็มีระดับเสียงที่ถูกต้อง,audio_volume_down,False
+เสียวดังไปแล้ว ใส่เสียงลง,audio_volume_down,True
+เสียงก้าวร้องด้วยหรือ? กรุณาลดให้เหมาะสม,audio_volume_down,True
+ขอให้ลดระดับเสียงทีหลับๆ,audio_volume_down,True
+กรุณาลดระดับเสียงสักขี้น,audio_volume_down,True
+ลด ระดับเสียงหน่อยได้ไหมครับ,audio_volume_down,True
+มันดังเกินไปเลย บอกลดเสียงไป,audio_volume_down,True
+คุณอาจทำให้เสียงด้านนี้ต่ำกว่าเล็กน้อยได้หรือไม่,audio_volume_down,True
+สั่งลดเสียงอยู่ที่ 20%,audio_volume_down,True
+ออกจากแบบฝึกหัดและลดความเสียงให้เหมาะสมกับบริเวณใกล้เคียง,audio_volume_down,True
+ลดเสียงออกไป 10% ได้ไหม,audio_volume_down,True
+คุณสามารถลดเสียงของทีวีได้ไหม,audio_volume_down,True
+ยิงซิ่งอัดจักรกลันไปเลย อยากให้ปรับเสียงต่ำลงทีนี่,audio_volume_down,True
+กรุณาลดเสียงให้ต่ำกว่าเล็กน้อย,audio_volume_down,True
+ขอแนะนำให้ลดระดับเสียงประมาณ 20% เพราะดังกว่าต้องการ,audio_volume_down,True
+ลดเสียงประชุมเล็กน้อย เพื่อทำงานอย่างสงบ,audio_volume_down,True
+เสียงทำให้เหนื่อยๆ กรุณาลด,audio_volume_down,True
+เสียงห่อยกว่าเล็กน้อยด้วยครับ/ค่ะ,audio_volume_down,True
+เสียใจด้วย แต่ต้องลดระดับเสียงสักหน่อย เพื่อความปลอดภัยของผู้อื่น,audio_volume_down,True
+โปรดลดระดับเสียงถึง 20% พี่/น้อง,audio_volume_down,True
+กรุณาลดเสียงให้เหมาะสม,audio_volume_down,True
+ลดระดับเสียงให้ต่ำกว่าเดิมหน่อย,audio_volume_down,True
+ลดระดับเสียงด้วยครับ/ครับ,audio_volume_down,True

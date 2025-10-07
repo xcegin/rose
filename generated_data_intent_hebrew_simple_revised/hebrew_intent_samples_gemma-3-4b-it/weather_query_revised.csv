@@ -1,0 +1,101 @@
+text,label,passed_revision
+אפשר לדעת אם יהיה חם בחוץ בסוף השבוע?,weather_query,True
+אני מתכנן לצאת להליכה. איך המזג אוויר יהיה בבוקר?,weather_query,True
+אפשר לדעת אם יהיו סופות ברביעי?,weather_query,True
+אני שומע שיכולים להיות סופות ברביעי הקרוב. זה נכון?,weather_query,True
+האם מישהו יודע מה צופן לנו מזג האוויר בשבוע הבא? אני צריך לתכנן טיול.,weather_query,True
+"אני מתכנן לטייל בחוף הים, מה מזג האוויר שם יהיה? תודה על המידע!",weather_query,True
+"אפשר לדעת אם יהיה קר או חם בסופ""ש?",weather_query,True
+האם יש התחזית לגבי שבת הקרובה?,weather_query,True
+יש סיכוי לשמש בשישי הקרוב?,weather_query,True
+תספר לי על מזג האוויר בעתיד הקרוב.,weather_query,True
+האם יש התראות על סופות ברקים באזור שלנו? אנחנו צריכים להיות זהירים.,weather_query,True
+אני רוצה לדעת אם צריך לקחת מעיל?,weather_query,True
+האם אפשר לצאת להליכה בלי מעיל?,weather_query,False
+תספר לי על התחזית השבועית.--אני רוצה לדעת אם כדאי לי לקחת עמידה בגדים קלים למחר בבוקר.,weather_query,True
+יש סיכוי לשמש בחוץ היום?,weather_query,True
+יש סיכוי לרעמים ביום הזה?,weather_query,True
+אני רוצה לדעת אם יהיה שמש ביום שישי.,weather_query,True
+תספרי על מזג האוויר במקום אחר - למשל בתל אביב.,weather_query,True
+מה שלומכם? איך יום חם או קר?,weather_query,True
+האם יורד גשם מחר?,weather_query,True
+האם קר או חם קצת יותר?,weather_query,True
+יש סיכוי לשמש ביום שישי?,weather_query,True
+מה מצב הציפוי בענן עכשיו?,weather_query,True
+יש סיכוי של סופות ברקים הערב?,weather_query,True
+מה מצב הרוח? אני מטייל עם הגלשן ואני זקוק למידע מדויק.,weather_query,True
+יש תחזית לגבי מזג האוויר בסוף שבוע הקרוב? אני צריך להתלבש בהתאם.,weather_query,True
+מה צפוי לגבי הרוחות?,weather_query,True
+"בבקשה, תגידי איך ירד גשם אתמול? היה חורף?",weather_query,True
+"בבקשה, ספר/י לי על מזג האוויר בחוף הים.",weather_query,True
+יש גשם מחר? תודה שתודיעו לי.,weather_query,True
+איך מזג האוויר היום?,weather_query,True
+מה הטמפרטורה עכשיו? יש גשם משהו?,weather_query,True
+תוכל לבדוק את תחזית מזג האוויר לאירוע שמתקיים באזור חיפה?,weather_query,True
+האם את/ה יודע(ה) איך יראה מזג האוויר בשבוע הבא? אני צריך לתכנן טיסה.,weather_query,True
+האם יש סיכוי להקיף שלגים בהרים השבוע?,weather_query,True
+אני מתכנן לצאת להליכה. איך המזג אוויר צפוי להיות מחר?,weather_query,True
+האם יהיה שמש בשבת הקרובה?,weather_query,True
+האם מומלץ לקחת מעיל?,weather_query,False
+"מה הטמפרטורה עכשיו? ואם יש גשם, מתי הוא אמור להפסיק?",weather_query,True
+ספר לי על מזג האוויר בתל אביב בשבוע הבא.,weather_query,True
+יש סיכוי לשמש בבוקר? אני מתכנן לקחת את הילדים לפארק.,weather_query,True
+האם יש התחזית לגבי השבוע הקרוב? מעניין אותי אם יורד גשם.,weather_query,True
+"אני רוצה לדעת אם מתאים לצאת להליכה בסוף שבוע, איך מזג האוויר צפוי להיות?",weather_query,True
+האם יורד גשם מחר? אני צריך לדעת אם להביא מעיל.,weather_query,True
+יש סיפור של סופות ברקים באזור? איזה אזהרות יש לגבי מזג אוויר קיצוני?,weather_query,True
+בבקשה תגידי לי מה תחזית מזג האוויר לשבוע הקרוב.,weather_query,True
+אני מתכנן לצאת להליכה - מה לשים?,weather_query,False
+מה שלומכם? מה הטמפרטורה כרגע?,weather_query,True
+יש גשם מחר? אני צריך לתכנן את הטיול שלי.,weather_query,True
+מה תנאי הרוח יהיו הערב? חשוב לי לאייש חבלים.,weather_query,True
+האם את/ה יודע(ת) אם יהיה שמש בסוף השבוע?,weather_query,True
+בבקשה תגידי לי מה יהיה מזג האוויר בסוף השבוע.,weather_query,True
+תוכל בבקשה לספר לי על תחזית מזג האוויר לשבוע הקרוב?,weather_query,True
+בבקשה תגידי לי מה צפוי בשבוע הקרוב.,weather_query,True
+מה הטמפרטורה כרגע?,weather_query,True
+זה יפה או חשוך בחוץ עכשיו?,weather_query,True
+מה שלומכם? מה תנאי מזג האוויר עכשיו?,weather_query,True
+אני מתכנן נסיעה ואתה יכול לספר לי מה מזג האוויר יהיה שם בשבוע הבא?,weather_query,True
+"בבקשה, ספר לי על מזג האוויר בחיפה.",weather_query,True
+מה התחזית לעוד שבוע? מעניין אם יהיו ימים שמשיים.,weather_query,True
+אני רוצה לדעת מה השעה ומה מזג האוויר.,weather_query,True
+האם יש התחזית גשובית בשעות הבאות?,weather_query,True
+מה הטמפרטורה עכשיו בתל אביב? חשוב לי לדעת לפני שאני מתלבט מה לעשות.,weather_query,True
+האם יש התראות על סופות ברקוטה באזור שלי?,weather_query,True
+יש סיכוי לשמש מתישהו בקרוב?,weather_query,True
+אפשר לבקש תחזית שבועית? מעניין אותי איך יהיה המזג אוויר בשבועיים הקרובים.,weather_query,True
+בבקשה תגידי לי מה יהיה מזג האוויר מחר?,weather_query,True
+יש גשם בחוץ? אני צריך להתארגן בהתאם.,weather_query,True
+באיזה צבע השמיים?,weather_query,False
+האם אתה יודע כמה קר או חם עכשיו?,weather_query,True
+יש גשם מחר? תודה.,weather_query,True
+האם יש התחזית לגבי חום או קור ביום שישי?,weather_query,True
+האם יש התחזית של סופות ברק בשעה הקרובה?,weather_query,True
+תגידי לי מה השעה וגם מזג האוויר.,weather_query,True
+מה מצב השמיים? מעונן או בהיר?,weather_query,True
+יש סיכוי לרעמים ביום שישי?,weather_query,True
+אני רוצה לדעת אם צריך לקחת מעיל. מה המצב?,weather_query,True
+איך מזג האוויר היום? אני רוצה לדעת אם כדאי לי לצאת החוצה.,weather_query,True
+האם יש התחזית לגבי השבוע הקרוב?,weather_query,True
+אפשר לדעת אם יורד גשם?,weather_query,True
+"בבקשה, ספר/י לי בקצרה על תחזית מזג האוויר הנוכחית - טמפרטורה, רוחות וסאנסט.",weather_query,True
+האם יש התראות על סופות או שיטפונות?,weather_query,True
+אולי תספר לי מה השעה ומה יורד גשם?,weather_query,True
+האם יש גשם מחר? תודה!,weather_query,True
+איך מזג האוויר היום? אני רוצה לדעת אם כדאי לי לצאת להליכה.,weather_query,True
+"אני מתכנן לצאת להליכה, מה לשים?",weather_query,False
+מה תחזית מזג האוויר בשבוע הקרוב?,weather_query,True
+האם יש סיפור של שמש ביום שישי?,weather_query,True
+בבקשה תספר לי מה מזג האוויר במקום אחר (ציין מקום).,weather_query,True
+האם אתה יכול לומר אם יהיה קר או חם מחר?,weather_query,True
+"סליחה, תוכלו לספר לי על מזג האוויר במקום הזה? אני רוצה לדעת אם להתלבש חם או לא.",weather_query,True
+מה תחזית מזג האוויר לשבוע הקרוב?,weather_query,True
+מה שלומכם? תוכלו לספר לי מה הטמפרטורה החיצונית כרגע?,weather_query,True
+אני רוצה לדעת אם צריך לקחת מעיל.,weather_query,True
+"בבקשה, ספר לי על התחזית השבועית.",weather_query,True
+תוכלו לבדוק את תחזיק הלחות? אני מרגיש חום מאוד.,weather_query,True
+מה מצב הציפוי הקרני בעיירה שלנו עכשיו?,weather_query,True
+"אני מתכנן לצאת להליכה, מה השעה הכי טובה לעשות את זה מבחינת מזג אוויר?",weather_query,True
+האם יש התחזית של שמש או גשם בשבועיים הקרובים?,weather_query,True
+מה התחזית למסלול הטיסה שלי לשדה התעופה? (Weather relevant to travel),weather_query,True

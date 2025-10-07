@@ -1,0 +1,128 @@
+text,label,passed_revision
+Lautstärke bitte reduzieren,audio_volume_down,True
+lautstärke herunterdrehen,audio_volume_down,True
+mach mal die Lautstärke kleiner,audio_volume_down,True
+Drehe Den Ton Etwas Leise,audio_volume_down,True
+Drehe die Lautstärke herunter,audio_volume_down,True
+Verringer die Lautstärke um einige Protokolle,audio_volume_down,False
+schalte den Ton leiser,audio_volume_down,True
+Schallpegel herunterfahren,audio_volume_down,True
+Lautsprecher leiser,audio_volume_down,True
+bitte lauter nicht mehr,audio_volume_down,True
+Bitte lauter nicht!,audio_volume_down,False
+"Bitte regle die Lautstärke nach unten, danke.",audio_volume_down,True
+lauter reduzieren,audio_volume_down,True
+Die Lautstärke senken,audio_volume_down,True
+"ich höre nichts, dreh die Lautstärke hoch",audio_volume_down,False
+vermindere den Ton der Boxen,audio_volume_down,True
+es ist wirklich sehr laut hier,audio_volume_down,False
+schalte die Lautstärke herunter,audio_volume_down,True
+bitte senke den Ton ab,audio_volume_down,True
+Kannst du das lauter machen? (intentionell falsch für Testzwecke),audio_volume_down,False
+Reduziere den Ton,audio_volume_down,True
+die Musik ist viel zu leise,audio_volume_down,False
+mach die Lautstärke kleiner,audio_volume_down,True
+könntest du etwas leiser sein?,audio_volume_down,True
+das ist mir zu laut,audio_volume_down,True
+"lautstärke verringern
+kannst du bitte leiser sein?
+dreh die Lautstärke runter
+bitte verringere die Lautstärke
+leiser machen
+es ist zu laut",audio_volume_down,True
+die Lautstärke senken,audio_volume_down,True
+"bittele dich, die Lautstärke zu senken",audio_volume_down,True
+"Die Lautstärke ist zu hoch, reduzier sie",audio_volume_down,True
+Es Ist Zu Lauthier – Verringe Die Lautstärke,audio_volume_down,True
+Bitte senke die Lautstärke ein bisschen.,audio_volume_down,True
+kannst du das etwas leiser machen?,audio_volume_down,True
+das Geräusch etwas leiser stellen,audio_volume_down,True
+"lauteres Geräusch stört mich, kannst du es leiser machen?",audio_volume_down,True
+Verringere den Ton,audio_volume_down,True
+"bitten, Lautstärke reduzieren",audio_volume_down,True
+Bitte mach es leiser,audio_volume_down,True
+lauterität herabsetzen,audio_volume_down,True
+kannst du die Lautstärke erhöhen?,audio_volume_down,False
+kann ich dich leiser stellen?,audio_volume_down,True
+kann ich dich bitte etwas leiser stellen?,audio_volume_down,True
+die Lautstärke kann leiser gestellt werden,audio_volume_down,True
+Die Lautstärke stört mich,audio_volume_down,True
+"kann ich bitten, dass es etwas leiser wird?",audio_volume_down,True
+"die Musik ist zu laut, mach sie leiser",audio_volume_down,True
+Lautstärke Runtersetzen,audio_volume_down,True
+vermindere den Ton,audio_volume_down,True
+die Lautstärke bitte senken,audio_volume_down,True
+"das ist mir zu laut, mach es leise",audio_volume_down,True
+"es ist zu laut hier, kannst du das ändern?",audio_volume_down,True
+die Lautstärke reduzieren,audio_volume_down,True
+Bitte weniger Volumen,audio_volume_down,True
+"Leise, wenn’s geht – danke!",audio_volume_down,True
+bitte senke die Lautstärke etwas,audio_volume_down,True
+"Leise sein, bittere!",audio_volume_down,False
+Bitte Reduziere Die Lautstärke Der Boxen,audio_volume_down,True
+"Die Musik ist viel zu laut, dreh sie bitte herunter.",audio_volume_down,True
+Kannst du die Lautstärke bitte senken?,audio_volume_down,True
+Bitte lauter nicht,audio_volume_down,False
+"Es ist sehr laut hier, kannst du das anpassen?",audio_volume_down,True
+"weniger Lautstärke, bitte",audio_volume_down,True
+Es ist zu laut – mach es leiser,audio_volume_down,True
+Das ist mir zu laut – schalte mal runter.,audio_volume_down,True
+bitte verringere die Lautstärke,audio_volume_down,True
+lauterität reduzieren,audio_volume_down,True
+lauter wird es nicht mehr!,audio_volume_down,False
+die Lautstärke please senken,audio_volume_down,True
+Könntest Du etwas Leiser Machen?,audio_volume_down,True
+die Lautstärke ist zu hoch,audio_volume_down,True
+die Lautstärke herunterregeln,audio_volume_down,True
+Könntest du etwas leiser sein?,audio_volume_down,True
+"die Lautstärke ist zu hoch, mach sie leiser",audio_volume_down,True
+Macht Das Geräusch Besser – Es Wird Zu Laut,audio_volume_down,False
+"Ich kann das nicht mehr hören, mach es Bitten leiser!",audio_volume_down,True
+bittere dich um eine geringere Lautstärke,audio_volume_down,True
+"die Lautsprecher sind viel zu laut, kannst du das reduzieren?",audio_volume_down,True
+"könnte ich dich bitten, etwas leiser zu sein?",audio_volume_down,True
+reduzier den Ton mal ein bisschen,audio_volume_down,True
+Es ist viel zu laut,audio_volume_down,True
+"schalt den Ton an
+
+(Note: These are actually examples for ""audio_volume_up"" to show contrast. The correct output would follow below.)",audio_volume_down,False
+"Lautstärke runterdrehen
+
+Bitte mach es etwas leiser
+
+Leise sein
+
+Reduziere den Ton
+
+Es ist zu laut hier
+
+Kannst du die Lautstärke herunterregeln?",audio_volume_down,True
+Lautstärke reduzieren,audio_volume_down,True
+Lautstärke herunterregeln,audio_volume_down,True
+"Es ist hier sehr laut, verringere doch die Lautstärke etwas.",audio_volume_down,True
+"die Musik ist viel zu laut, lass uns sie leise stellen",audio_volume_down,True
+Bitte leiser machen,audio_volume_down,True
+Lautsprechersound drosseln,audio_volume_down,True
+"Lautstärke herunterdrehen
+
+Bitte mach es etwas leiser
+
+Reduziere den Ton ein bisschen
+
+Kannst du die Lautstärke senken?
+
+Es ist sehr laut, bitte verringere die Lautstärke
+
+Möchtest du die Lautstärke vermindern?",audio_volume_down,True
+Lautstärke runterdrehen,audio_volume_down,True
+"die Lautstärke ist zu hoch, regle sie runter",audio_volume_down,True
+senke den Klangpegel,audio_volume_down,True
+dreh den Volume runter,audio_volume_down,True
+mach das Audio leise,audio_volume_down,True
+mach die Lautstärke doch mal kleiner.,audio_volume_down,True
+etwas leiser machen,audio_volume_down,True
+lauter runterdrehen,audio_volume_down,True
+lautstärke runterdrehen,audio_volume_down,True
+bitte lauter nicht sein,audio_volume_down,False
+Das reicht an Lautstärke.,audio_volume_down,True
+mach die Lautstärke leiser,audio_volume_down,True

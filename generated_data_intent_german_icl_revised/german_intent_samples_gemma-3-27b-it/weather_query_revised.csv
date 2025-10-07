@@ -1,0 +1,101 @@
+text,label,passed_revision
+gib mir eine kurze wettervorhersage für münchen.,weather_query,True
+Wird es in München heiß oder kalt nächste Woche?,weather_query,True
+gibt es einen frostwarnung für brandenburg?,weather_query,True
+Zeig mir die Temperaturkurve für Hamburg für die nächsten fünf Tage.,weather_query,True
+regnet es dieses Wochenende in frankfurt?,weather_query,True
+Zeig mir die Temperaturkurve für München im Laufe des Tages.,weather_query,True
+Ist Sonnenschutz nötig in Dresden heute Nachmittag?,weather_query,True
+Gibt es eine Unwetterwarnung für Stuttgart?,weather_query,True
+Brauche ich einen Regenschirm heute Abend in Frankfurt?,weather_query,True
+gib mir eine kurzfristige wettervorhersage für hamburg.,weather_query,True
+"ich plane einen ausflug nach heidelberg, wie sieht's da mit dem wetter aus diese woche?",weather_query,True
+gib mir eine kurze wettervorhersage für hamburg bis freitag.,weather_query,True
+regnet es dieses wochenende in düsseldorf?,weather_query,True
+Wird es heute Abend Gewitter geben? Ich plane einen Grillabend.,weather_query,True
+Gibt es einen Sturmwarnung für Nordrhein-Westfalen?,weather_query,True
+regnet es heute abend in frankfurt?,weather_query,True
+regnet es diesen samstag in frankfurt?,weather_query,True
+gib mir eine kurze wettervorhersage für hamburg.,weather_query,True
+was sind die temperaturen für nächsten dienstag in stuttgart?,weather_query,True
+Wird es im Süden Deutschlands sonnig bleiben?,weather_query,True
+Wird es diese Woche in Hamburg schneien?,weather_query,True
+Zeig mir die Vorhersage für Hamburg am Wochenende.,weather_query,True
+"Kannst du mir sagen, wie hoch die Temperatur am Wochenende in München sein wird?",weather_query,True
+Wird es am Wochenende sonnig oder bewölkt sein?,weather_query,True
+Ich brauche eine aktuelle Wettervorhersage für München.,weather_query,True
+zeigt die aktuelle wettermeldung schneefall für den harz an?,weather_query,True
+Ich brauche eine aktuelle Wettervorhersage für Hamburg.,weather_query,True
+sollte ich meinen schirm mitnehmen wenn ich nach leipzig fahre?,weather_query,True
+gib mir eine kurze wettervorhersage für münchen diese woche.,weather_query,True
+"ich plane einen ausflug nach düsseldorf, wie sieht's da mit dem wetter aus?",weather_query,True
+Zeig mir bitte die aktuelle Temperatur und Luftfeuchtigkeit in Dresden.,weather_query,True
+Wird es im Laufe des Tages kälter oder wärmer?,weather_query,True
+Wird es am Wochenende sonnig in München?,weather_query,True
+zeigt die wetter app schnee für salzburg an?,weather_query,True
+Ist Sonnenschutz empfehlenswert für den Sonntag?,weather_query,True
+Gibt es einen Temperaturanstieg in den nächsten Tagen in Dresden?,weather_query,True
+"Kannst du mir sagen, welche Temperatur wir jetzt in München haben?",weather_query,True
+wie sieht's mit dem wetter aus am sonntag in heidelberg?,weather_query,True
+zeigt die aktuelle wetterlage sonne oder wolken in leipzig?,weather_query,True
+Wird es am Wochenende sonnig bleiben?,weather_query,True
+brauche ich einen schirm wenn ich nach düsseldorf fahre?,weather_query,True
+gib mir eine kurze wettervorhersage für hamburg diese woche.,weather_query,True
+"was ist die höchste temperatur, die wir dieses weekend in düsseldorf erreichen werden?",weather_query,True
+Zeig mir die Windgeschwindigkeit und -richtung für Dresden.,weather_query,True
+Zeig mir die aktuelle Windgeschwindigkeit in Dresden.,weather_query,True
+zeigt die aktuelle wetterlage schneefall für den harz an?,weather_query,True
+Zeig mir bitte die aktuelle Temperatur in München.,weather_query,True
+"ich plane einen ausflug nach frankfurt, brauche ich einen schirm?",weather_query,True
+brauche ich einen schirm wenn ich heute abend ausgehe?,weather_query,True
+Ich brauche eine detaillierte Wettervorhersage für Hamburg für Freitagabend.,weather_query,True
+zeigt die aktuelle wetterlage sonne oder bewölkung in leipzig?,weather_query,True
+"Kannst du mir sagen, ob es diese Woche schneien wird?",weather_query,True
+ich brauche die temperatur für den sonntag in düsseldorf.,weather_query,True
+zeigt die wetterapp sonne oder wolken für heidelberg an?,weather_query,True
+regnet es diesen freitag in frankfurt?,weather_query,True
+brauche dringend den aktuellen temperaturwert für leipzig.,weather_query,True
+Zeig mir die aktuelle Temperatur in Hamburg.,weather_query,True
+ich brauche dringend den aktuellen wetternachrichten für münchen,weather_query,True
+"ich möchte wissen, ob sonnencreme notwendig ist, wenn ich nach mallorca fliege.",weather_query,True
+Wird es am Wochenende sonnig und trocken bleiben?,weather_query,True
+Ich brauche eine detaillierte Wettervorhersage für Hamburg für die nächsten fünf Tage.,weather_query,True
+Ich brauche eine detaillierte Wettervorhersage für Hamburg für Dienstag.,weather_query,True
+Zeig mir bitte die Temperatur und Luftfeuchtigkeit für Dresden jetzt.,weather_query,True
+Zeig mir die Temperatur und Luftfeuchtigkeit für Stuttgart jetzt.,weather_query,True
+Zeig mir die Temperaturkurve für München für die nächsten fünf Tage.,weather_query,True
+Zeig mir bitte die aktuelle Temperatur und Luftfeuchtigkeit in München.,weather_query,True
+brauche ich einen schirm wenn ich nach frankfurt fahre?,weather_query,True
+Zeig mir die aktuelle Windgeschwindigkeit in Hamburg.,weather_query,True
+Brauche einen Regenradar für Stuttgart.,weather_query,True
+gib mir eine kurzfristige wettervorhersage für hamburg,weather_query,True
+ich plane einen ausflug nach düsseldorf – wie sieht’s da mit dem wetter aus?,weather_query,True
+Wird es diese Woche Schnee geben?,weather_query,True
+Gibt es eine Vorwarnung für Unwetter im Raum Stuttgart?,weather_query,True
+zeige mir die aktuelle temperatur und luftfeuchtigkeit in leipzig.,weather_query,True
+wird es diese woche sonnig bleiben?,weather_query,True
+zeigt die aktuelle wetterlage einen starken wind für kiel an?,weather_query,True
+Gibt es einen Sturmwarnung für Hamburg?,weather_query,True
+Gibt es Gewitterwarnungen für Bayern?,weather_query,True
+Wird es am Wochenende sonnig und warm?,weather_query,True
+Ist ein Regenschirm heute notwendig?,weather_query,True
+"was ist die höchste temperatur, die wir am samstag in düsseldorf erreichen können?",weather_query,True
+Wird es in Hamburg sonnig oder bewölkt sein?,weather_query,True
+"Kannst du mir sagen, welche Temperatur wir am Wochenende in München erwarten können?",weather_query,True
+Ist Sonnenschutz notwendig oder kann ich ohne Bedenken rausgehen?,weather_query,True
+Zeig mir bitte die Windgeschwindigkeit und Niederschlagswahrscheinlichkeit für Stuttgart heute Abend.,weather_query,True
+wie hoch sind die temperaturen voraussichtlich diesen sommer in heidelberg?,weather_query,True
+brauche ich einen schirm wenn ich heute nachmittag spazieren gehe?,weather_query,True
+"Kannst du mir sagen, ob es dieses Wochenende schneien wird?",weather_query,True
+"Kannst du mir sagen, wie hoch die Temperatur in München am Wochenende sein wird?",weather_query,True
+"ich plane ein picknick am sonntag, wie siehts da mit dem wetter aus in heidelberg?",weather_query,True
+"Kannst du mir sagen, ob es diese Woche Schnee geben wird?",weather_query,True
+Brauche ich Sonnenschutzcreme heute Nachmittag?,weather_query,True
+Zeig mir die aktuelle Temperatur und Luftfeuchtigkeit in München.,weather_query,True
+Ich brauche eine Wochenvorhersage für München.,weather_query,True
+Gibt es einen Sturmwarnung für Bayern?,weather_query,True
+Ist ein Regenschirm heute notwendig in Frankfurt?,weather_query,True
+Zeig mir die aktuelle Wettervorhersage für Dresden.,weather_query,True
+brauche ich in leipzig einen schirm oder kann ich ihn zuhause lassen?,weather_query,True
+Brauche ich einen Regenschirm für den Nachmittag?,weather_query,True
+zeigt die aktuelle wetterlage sonne oder wolken in frankfurt?,weather_query,True

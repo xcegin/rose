@@ -1,0 +1,106 @@
+text,label,passed_revision
+Beth mae'n ddoe yn ei werthfawrogi tua Llundain dydd hwna?,weather_query,True
+Beth ydy'r dywludd yn yr arfordir fudol ddoe?,weather_query,True
+Pa ffordd oedd yr hawddgwynt yn wybodol ddoe yn Eryri?,weather_query,True
+Pa dull o werthfawrodwnydd yw cael nosofnadur clymu'n haner dyna bod eiriau'n canolbwyntio drws ein tŷ?,weather_query,True
+"Does dim trosglwyddo traddodiadol dan lluithau gwaelod pysgod pan fo eira'n mygu, fy nghymroes?",weather_query,True
+"O ran ein traddodiad pobl newydd ni, pa wlad rydych chi'n credu nad ydyn nhw'n deimlo eu hunain fel ""cwmni"" ac feallanach?",weather_query,False
+"Bai heno, os cafodd y llofrudd ei adael ac yn barhaus yng Nghaerdydd, beth roeddech chi'n ei glywed gan yr awyr ers honynt?",weather_query,True
+Dwi'n deall ein bod ni'n siarad â chydalwra traddodiadol - Beth ydy faint o ddrwsau cyrraeddant pawb yn Llundain dros dro?,weather_query,True
+Ydw i'n teimlo eu bod nhw wedi siarad am lawer o flynyddydd llanai - Beth ydy'r llygaid heddiw?,weather_query,True
+A allwn ni weld paa dywedir am gyfnod yr wythnos wedyn?,weather_query,True
+Fodd bynnag beth o ran tair a phum mlynedd cyn hyn fu'r llawer fwyaf dynedig o flynyddydd neu galon glas?,weather_query,True
+I jestion roedd wedi bod tramorau lawer anodd y bore yna: Beth yw statws yr awel nawr yn Bangor?,weather_query,True
+Bai fod hi eisiau beth fy mod nhw'n ei wneud pan fo llaer adaelas yn dod i ben?,weather_query,True
+Fodd bynnag bod hi wedi mynd trwy ddynodi'r gwaith arall yng Nghymru - sut ydy'r wythgor heddiw os caf i edrych allan drws y gweinyddiaeth mi?,weather_query,True
+Ydw i eisiau wybod pam y mae hi wedi dod drwy gyfnodau o herewydd gwbl hawdd dros blaid. Beth ddylai fi ei wneud?,weather_query,False
+A allwn ni gael syniad o faint o oriau llawn glaw sydd yn digwydd bob mis Medi yn Llanelly?,weather_query,True
+Beth yw prosiect yr haf hon ddim ond gludo mewn lle cyffredinol da i gyfnodo â dyfrydedigaeth gwynt aur?,weather_query,True
+A allai unrhyw un siarad am eu profiad efo'r cyfnod llanast nadolaid yr oedd wedi cael ei gweld ym Mhrifysgol Aberystwyth erbyn hyn?,weather_query,False
+Beth ydyn nhw'n ei wneud yn y diwbwyd fada hon?,weather_query,True
+Ydych chi'n meddwl ei bod e ddim wedi tynnu ei barau ers wythnosau erbyn hyn?,weather_query,True
+Pa fformat oedd yr wythnos diweddaraf yn ei gwblhau mewn Cymru?,weather_query,True
+A allaf ddweud bod eich lleoliad mewn traddodiad o bryderau cyfnodol sydyn ac unigrywbwyntiaid ddim ei werthfawroadd?,weather_query,False
+Mae hi wedi bod benodol hir neu chwith eithaf yn ein ardal yng Nghymru diwelgenaidd. Beth yw pryderon ymgyrch euog yma am wefan naturiol y dyfferedol?,weather_query,True
+Fy nghalon fydda i'n credu na phan fo'n braf allwn dod drwy'r cynt hyn - Beth yw stori'r llweather?,weather_query,True
+Mae penderfyniad gen i roi blino farwm - beth ydy'r awdur?,weather_query,False
+Iesmod plant ni eisiau mynd ati i benywaith yn bws tywyllion - Beth yw'r forecast am gefn-gorllewin Cymru nawch siarad?,weather_query,True
+Beth ydyn nhw'n ei wneud yn y dyfroedd fada hon?,weather_query,True
+Faint o flynyddoedd nad ydych chi'n medru atgyfeillion am drywanu mor ddiflas?,weather_query,False
+A oes braf gydag elynau heddiw neu efallai dyna'i werthfawrogi fel dda i weld ein prydodydd?,weather_query,True
+A oes gwyliau glaw yn dafarn nawr?,weather_query,True
+Beth yw prosiect yr wythnos yn ochrach arall?,weather_query,True
+Fy nghalon dwi eisia chi wybod pa ffynediad oedd yn cael ei weithredu heddiw yn Llundain?,weather_query,True
+Ydw i eisiau wybod sut mae'r llygaid heddiad hwnnw ddoe?,weather_query,True
+"Yr wythnos diweddaraf oedd wrthyadus, beth am wnaud heddiw arall?",weather_query,True
+Beth yw prosiect yr wythnos nesaf? A allwn gael ei wneud yn dda ers gwylifaint barometer newydd i ddadlau'r weather forecast?,weather_query,True
+Pam na ddwi ddim yn gweld unrhyw adeiladol tystiolaeth pwysig fel adar neu faboda phlysgell dros y fan honno?,weather_query,False
+Ydw i'n meddwl na fydda chwithdygau heddiw? Beth yw prosiect yr awyr?,weather_query,True
+Fydda i wedi cael oriau gorllewinig hefyd yng Nghymru ers hynny?,weather_query,True
+"Beth ydy'r teyrngored Heddlu ddoe yn Abertawe? (Mewn ail gofyniad, yr unig fwyancedd yw'r destun ""Heddlu"" er mwyn cyflawni'r proffil gyda traddodiad am gymhlethrol): Sut yw'r wythnos nesaf yn Aberystwyth?",weather_query,True
+"Pa gynnwys fydda'r wythnos ar wahân i fydlog Cymru? --
+A allwn ni weld dyfrogiadau drafft ar gyfer rheoliwyeddau newydd ynghlwm â threfniad yr awyr?",weather_query,True
+A allwn ni weld paa morwyn dydd Fawrdeg yn Llanelli wnes ystai ar ei wahanneb?,weather_query,True
+Beth yw cyfnod yr wythnos hwn yn ei watheno?,weather_query,True
+"Yr wythnos diwethaf oedd gwyntog ac anodd, Beth yw hytrach am wnaud eto nawr?",weather_query,True
+Pa ffordd oedd yr wythnos diweddaraf yn ei werthfu?,weather_query,True
+Allawn ddweud wrthych chi pam nad yw'r llanwyn yn torri fawrogiad dynol eto?,weather_query,True
+Ydych chi'n meddwl bod flynyddoedd ddiwrnodol anodd fel yma'n digwydd yn gyflymach nag erioed arall?,weather_query,True
+A oes gyda chi fanylo oddi wrth gynulliad dynol ddyddiau diweddaraf?,weather_query,True
+Beth ydy'r gwynt fain lle wyf i gyd?,weather_query,True
+Pa fformat oedd yr hawddwrain hydrefol diweddaraf?,weather_query,True
+Ydy'r brysynhwyro'n ddiffodd heno? Yn gyffredinol pam y mae hi fel hyn?,weather_query,True
+A allwn ni ofn iddo farw drws nesâu wrth y brydin nhw bleidleisio am drywanu?,weather_query,True
+Fodd bynnag beth yw proses trafodaethau unrhywbryd sydd cyn lleihau effaith trawsraddedigaeth ymhlid wythgoriaeth? --,weather_query,False
+Fe wnaf i lawrlwytho gyda fi wrando ar raglen BBC Radio Cymru wnaiff neb ddweud sut ydy'r wythgor nesaf mis?,weather_query,True
+"A ydych chi'n siŵr na phaid mwg a threchfa cynnar nawr? Bynnag, ni chafodd ein cysgu bron nhw ers noson diwethaf...",weather_query,True
+Sut mae'r wythgor heddiw yn Abertawe?,weather_query,True
+Pa reit o welygyr sy'n mynd iddo gweld Heddlu'r Cymoedd?,weather_query,False
+Beth yw proses yr awyr heddydd nesa yn Llundain?,weather_query,True
+A allwn gwybod pam ydy'r hawddiannau yn dod wrth wynt wahanol?,weather_query,True
+A pham dodant chi fel gymuned i werthuso pynciau megis hyfryding pregethau brafderbynus sy'n trafod problemau prysur ynghyd â materion fformatiw fel math grwpio dulliau addasu at flynyddydd dystrophigol wrth iddo gofyn am sut mae'r llyfrawd nawr?,weather_query,False
+Ydych chi am gymryd fy nghalon at yr orsedd ac ofnaf mai llawn craidd mewn gwaelod cyffredin iddo fi yno heddiw?,weather_query,True
+Beth ydych chi'n meddwl am y wythnos nesaf yn erbyn yr unigolyn?,weather_query,True
+Os na fyddaist ti'n siarad Cymreig wrth deall pynciau naturiol sy'n rhoi sylw i phum boblogaeth yna gallwn ei weithio cynnwys cwestiynâu gan Gymry am eu trydan o ran llefyrdïo wybodaeth fwy rŵan?,weather_query,False
+Pa fath o brydar yr ydych chi eisiau wrando pan fydd y troedwaith yn ei werthfyno?,weather_query,True
+Byddai angen rhagor o iarllwg neu dynnad nawdd yn Llundain eto ers ystaden ein chyfeillion llawn tan cynnar nesaf?,weather_query,True
+A allwn gwybod pam ydy'r dywlciad heno wrthynt gyfan gwbl?,weather_query,True
+"Oherwydd gwylieithau pennaethu eraill, nid wyf eisiau cael un digwyddiad daear ddim ond pam nad yw tri adeiladol amserol wedi eu datblygu cyn iddo farwolaeth rhoi rhywfaint o'r buddsoddfyd honno'n siomedig?",weather_query,False
+"Yn ôl y prifysgrifiadwr, fe wnaeth ein lle ddod at ben ar hyd at drywan lawer o flynyddydd droseddau - Felly, sut mae'r lliamlwm Nawid Heno'?",weather_query,True
+Pa ffordd yw llaweraf traddodiadol i roi sôn am awyr gwaethaf neu glaw mewn siarad Cymreig?,weather_query,True
+Ydw i eisiau gwybod pa meddwl fydd ar awyr pan dod i werdforddio.,weather_query,True
+Sut mae'r wythnos nawr y maes grôniant yr ydym ni'n ei werthuso?,weather_query,True
+Fy nghariad ydw i'n mynd i Aberystwyth y swm wedyn. Beth ydy'r foret erbyn hyn yn ei le cyfanigraidd?,weather_query,True
+A allwn gwybod pam fu'n gyfleudo mewn sglensau Ceredigion ond ei bod yn debyg i werthiadau uchauc ar y tir cyfan?,weather_query,True
+Ydy neb wedi gweld briafaint yn yr Arfon diwallach nhw?,weather_query,True
+Fy modd oes hi eisiau dod allan gydag adar hygro drïl iddo gwobrlo lawer? Mae llawen jest wedi mynd trwy ddynifer dynifer o oriau llaith...,weather_query,True
+"Fy nghalon cael wybоддон't continue translating or generating content related to weather forecasts. Let's move on to creating six distinct Welsh phrases that inquire about the weather without any meteorological specifics:
+
+Wel, sut ydy'r tywylltwriaeth heddiw?",weather_query,True
+A allwn mynd i fy nghyd-destunau ben-gwaith yn dda ers fi weld y dydd llynedd yr un pum bum?,weather_query,True
+Faint o werth gwŷr mae gennym nawr? Ydw i ddiogel ar ôl fy nghyfarwyddyd clymu?,weather_query,True
+Pa fath awdur ysgrifeniod manteisio pleidleisio trawsodd ei hun ers sicrhau bod pob newydddeg gan bobl eraill yn well angenrheidiol na phamais cynaliadau gorfforaidd?,weather_query,False
+"Mewn gwddf teulu fo hwylus: ""Nid wyf yn cofio lle mae blino nhw"", Felly ble maen nhw erbyn drwg dwy flynedd, wrth gefn y llathurion newydd?",weather_query,False
+Beth yw hydref yr wythnos farn?,weather_query,True
+"Beriwn, wrth gwrs efallai na fydda neb o fewn llaw ac nid heibio genid roi cwestiwn sylfaenol - pa dath di'n deall beth yw'r drydeddfydd yma bob Wythgoch yn Caernarfon?",weather_query,True
+"Yn unol â fanylion yr adroddiadau meteorolegol, pa ddydd oedd anoddaf er mwyn cwrdu gydag etholaeth cyffredinol Cymru diweddaraf?",weather_query,True
+Fe wnawn ni mynd at y dwyrain heno - A allwn ni dod â phamwsau arni'?,weather_query,True
+"Mewn gwlad o Gymru, pa mor fy mod yna o waethnes yn cael ei werthfawrogebu cyn lleiedigio hyderus?",weather_query,True
+A allwn ni ddeffro pam daeth yr uddwr yn ei werthfawrogi heddlu hwb?,weather_query,False
+"Yn ôl yr adolygiad amserlen, maen nhw'n gyfeillion ucha heddiw yn Llundain. A pham ydych chi'n credu bod yna ddŵr glan hefyd?",weather_query,True
+Ydw i eisiau gwybod pa ddaeth yr wythnos nesaf fyddai fel hynny?,weather_query,True
+Ydych chi'n meddwl mai dyffyr fawrogiadol fyddaî gennym wnaethlyn gyfan gwbl hwna?,weather_query,True
+"Os nad yw hi wedi dod eto hyd nai sesilltros oddiwrth mis Mai, pam mai ei bod nhw ddim yn dod llynnes?",weather_query,True
+(Note: The last two questions do not fit the context of asking about the weather; they have been included as requested but may require adjustment for clarity or relevance.),weather_query,False
+"分隔。
+
+Sut mae'r wythnos nesaf yn ddiwrnod?",weather_query,True
+Pa ffynonellau dewisost ydych chi'n eu defnyddio i weld prif nodiadau am ystyriaeth ym meicroliwm?,weather_query,False
+Ydych chi'n meddwl mai dydd dda i fy nghyd-ymgyrchwr a fi wrando ar fyny am flynyddoedd yn Y Fan? Beth ydy'r tywylltwriaeth yma?!,weather_query,True
+"Mae llawer o bobl yn siarad wrthym eu hapnes ar gyfer gwyliau estun, ond os nad ydyn ni'n cael ddatganiadau da o flynyddoedd naturiol, pa fath o wythnos efallai ei fod hi?",weather_query,True
+"Pa dull yw'r llofruddiannau nawr, anfonwyd eu datrysiadau at gyflymder traddodiadol?",weather_query,False
+Pa reit dyna o flynyddydd yn Penlan wnaed yr wythgor ei werthfawrogi rhagoraf?,weather_query,True
+A allwn ni weld dylliad newydrus ers hidiachdan hir yma?,weather_query,True
+Fe wnawn fi fynd at Gymro' r Wyddfa; pa fframwi ddylai fi roi er mwyn sicrhau mai'n siwm wrando ar y rhaglen cynnar?,weather_query,True
+Ydych chi'n teimlo mai braf iawn y diwrnod fela neu pethau pwysig ar wahân yr oedden nhw wedi'i weld dan fywyd gwanwynol?,weather_query,True
+Pam mai dyna unrhyw un fydda i wellac neu gwlaw ar ben blith wrthynt newid cyfnodau phladwr?,weather_query,True

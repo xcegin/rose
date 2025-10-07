@@ -1,0 +1,101 @@
+text,label,passed_revision
+Sylwi'n dda bod alarma yn mynd i godi yn fuan!,alarm_query,False
+Ydych chi'n cofio os oedd alarma wedi'i osod ar gyfer heddiw?,alarm_query,True
+Tybed a oes alarma yn dod i ben ar fore ma' r wythnos hon?,alarm_query,True
+Sgynnwrch: Oes alarma wedi'i osod ar gyfer yfory?,alarm_query,True
+"Gallai fod alarma wedi'i osod ar gyfer y bore 'ma, on'd neb yn siwr.",alarm_query,True
+Oes alarma wedi'i osod ar gyfer hanner nos yfory?,alarm_query,True
+Oes alarma yn rhaglen ar gyfer y bore 'ma?,alarm_query,True
+A wnaethoch chi osod alarma ar gyfer 9am yfory?,alarm_query,True
+Ydych chi'n cofio osod alarma ar gyfer yfory?,alarm_query,True
+"Shwmae, a oes alarma wedi'i osod ar gyfer y prynhawn 'ma?",alarm_query,True
+Yr wyt ti'n gofyn a oes alarma wedi'i osod ar gyfer hanner awr i bedwar?,alarm_query,True
+Oes unrhyw alarma wedi'i osod i fynd i'r gwaith heddiw?,alarm_query,True
+Ydy'r alarma yn cael ei chalchu am yr wythnos nesaf?,alarm_query,True
+Oes alarma yn rhagleni i ddechrau am ... oclog?,alarm_query,True
+Oes unrhyw alarma wedi'i chodi ar gyfer heddiw?,alarm_query,True
+A wnaethoch chi osod alarma ar gyfer y bore 'ma?,alarm_query,True
+Oes unrhyw alarma wedi'i osod ar gyfer yr wythnos nesaf?,alarm_query,True
+Oes alarma yn cwbwl i'r prynhawn 'ma?,alarm_query,True
+Pam na i wahodd a glywed a oes alarma wedi'i osod ar gyfer y prynhawn?,alarm_query,True
+Oes unrhyw alarma wedi'i chreu ar gyfer yfory?,alarm_query,True
+Oes unrhyw alarma yn rhagleni i'r bore ma?,alarm_query,True
+Ydy'r alarma yn gweithio am yr wythnos nesaf?,alarm_query,True
+A wnaethoch chi osod alarma ar gyfer heddiw?,alarm_query,True
+Ydy'alarm wedi'i osod ar gyfer heddiw?,alarm_query,True
+Oedd modd i weld a oes alarma wedi'i osod ar gyfer y prynhawn?,alarm_query,True
+Ydy'r gloch yn mynd i fynd i ffwrdd am y prynhawn 'ma?,alarm_query,True
+Gallaf i wneud yn siwr bod alarma wedi'i osod ar gyfer yr wythnos nesaf?,alarm_query,True
+Ydy'r gloch yn gweithio am y prynhawn yma?,alarm_query,True
+Ydy'r alarma yn gweithio am yr wythnos hon?,alarm_query,True
+Oes alarma wedi'i chwarae ar gyfer heddiw?,alarm_query,True
+Oes unrhyw alarma yn rheoli am yfory?,alarm_query,True
+Oes unrhyw alarma wedi'i chodi i fynd i weithredu cyn bo hir?,alarm_query,True
+Pam na i barchu a oes alarma wedi'i osod ar gyfer yfory?,alarm_query,True
+Yr wyt ti'n gwybod a oes unrhyw alarma wedi'i osod ar gyfer yfory?,alarm_query,True
+Ydy'alarm yn cael ei osod ar gyfer heddiw?,alarm_query,True
+A fyddai'r cloc yn mynd i ganu heddiw?,alarm_query,True
+A fyddai alarma yn mynd i ffwrdd ar y dydd Gwener nesaf?,alarm_query,True
+Oes unrhyw alarma wedi'i osod ar gyfer y penwythnos?,alarm_query,True
+A oes unrhyw alarma yn mynd i fynd i mewn yn ystod y nos?,alarm_query,True
+Oes alarma wedi'i chodi ar gyfer y bore 'ma?,alarm_query,True
+Ydych chi'n cofio osod alarma ar gyfer y cyfarfod hwn?,alarm_query,True
+Ydy'r alarma yn cael ei chwarae ar yr amser hwn?,alarm_query,True
+A wnaethoch chi osod alarma ar gyfer y prynhawn 'ma?,alarm_query,True
+A fyddai unrhyw alarma'n mynd i ffwrdd am 8 o'clock bore 'ma?,alarm_query,True
+Gofynnau a oes unrhyw alarma wedi'i osod ar gyfer yr wythnos nesaf?,alarm_query,True
+Ydych chi'n gwybod a oes alarma yn mynd i fyddar am y prynhawn yma?,alarm_query,True
+Pa amser mae'r alarma'n mynd iawn i fynd i weithio heddiw?,alarm_query,True
+Pryd y byddai'r alarma yn mynd i ffôn yn yr iaith honno?,alarm_query,True
+Pam na wnewch chi ddim gofyn a oes alarma yn mynd i fyddar am yr wythnos nesaf?,alarm_query,True
+Ydy'r alarma wedi'i osod ar gyfer heddiw?,alarm_query,True
+Pwy sy'n gwybod os oes alarma wedi'i osod ar gyfer cinio yfory?,alarm_query,True
+Yr wyt ti'n cofio osod alarma ar gyfer y diwrnod hwn?,alarm_query,True
+Oes alarma yn seiliedig am yr wythnos hon?,alarm_query,True
+Oes alarma wedi'i osod i godi am ... o'clock?,alarm_query,True
+Oes alarma yn rhagleni i fynd i weithio fore yn cynnar heddiw?,alarm_query,True
+Oes alarma wedi'i osod i mi glywed yn ystod y nos?,alarm_query,True
+"Sori, oni bai'n gallu gweld a oes alarma wedi'i osod ar gyfer y cyfnod nesaf?",alarm_query,True
+A oes unrhyw alarma yn rhagleni i godi am yfory?,alarm_query,True
+Gallaf i wirio a oes alarma wedi'i osod ar gyfer yfory?,alarm_query,True
+Yr wyt ti'n chwilio am alarma sy'n mynd i fyddarolwydd yn yr awr honno?,alarm_query,True
+Ydy'r gloch wedi'i osod i fynd i ffwrdd yn yr awr honno?,alarm_query,True
+Oes unrhyw alarma wedi'i osod ar gyfer heddiw?,alarm_query,True
+Ydy'alrama wedi'i osod i fynd i'r gwaith heddiw?,alarm_query,True
+Eich bod eisiau gweld a oes alarma wedi'i osod ar gyfer yfory?,alarm_query,True
+A wnaethoch chi osod alarma am yr wythnos nesaf?,alarm_query,True
+A fyddai modd i weld a oes alarma wedi'i osod ar gyfer heddiw?,alarm_query,True
+A wnaethoch chi osod alarma ar gyfer yr wythnos nesaf?,alarm_query,True
+Ydy'r gloch yn mynd i ganu heddiw?,alarm_query,True
+A wnaethoch chi osod alarma ar gyfer cynhelio'r bws bore ma?,alarm_query,True
+Yr wyt ti'n siwr fod alarma wedi'i osod ar gyfer yfory?,alarm_query,True
+Ti'n siwr bod alarma yn mynedu am 7:00 yfory?,alarm_query,True
+Oes awr benodedig wedi'i chadw ar gyfer heddiw?,alarm_query,True
+Sgwenna i ddysgu os oedd alarma wedi'i osod ar gyfer y bore 'ma.,alarm_query,True
+Oes alarma wedi'i osod i godi'r gloch yn gynnar bore'ma?,alarm_query,True
+Oes unrhyw alarma yn bodoli ar gyfer yfory?,alarm_query,True
+A wnaethoch chi osod alarma ar gyfer hanner awr yn ôl?,alarm_query,True
+Ydy'r alarma yn gweithio ar gyfer heddiw?,alarm_query,True
+Oes alarma yn mynd i godi am 7 o'clock bore 'ma?,alarm_query,True
+A oes unrhyw fath o alarms wedi'i osod ar gyfer amser penod?,alarm_query,True
+Sylwi'r amser - a oes alarma wedi'i osod ar gyfer 9 o'clock yfory?,alarm_query,True
+A wnaethoch chi osod alarms rhywbryd ar gyfer yfory?,alarm_query,True
+Oes unrhyw alarma wedi'i chreu ar gyfer yr wythnos nesaf?,alarm_query,True
+Ydych chi'n cofio osod alarma ar gyfer y penwythnos?,alarm_query,True
+Pam na wnewch chi ddim chwilota a oes alarma wedi'i osod ar gyfer yfory?,alarm_query,True
+Sychrwyd yr alarma am 3 o'clock y prynhawn?,alarm_query,True
+Ydy'alarm yn mynd i fynd i'r afael heddiw?,alarm_query,True
+Sdim ai glywedoch chi'r alarma yn mynd i ffwrdd cyn bo hir?,alarm_query,True
+Oes alarma wedi'i osod ar gyfer 8pm heddiw?,alarm_query,True
+Ydy'alarm yn cael ei osod am yr wythnos nesaf?,alarm_query,True
+Shwd mae'r alarma am... (y dyddiad)?,alarm_query,True
+Ydy'n bosibl bod alarms wedi'i osod ar gyfer yr wythnos nesaf?,alarm_query,True
+A oes alarma wedi'i osod ar gyfer y bore 'ma?,alarm_query,True
+Pam na wnewch chi wahodd alarma erbyn hyn?,alarm_query,True
+Ydw i wedi sefydlu alarma ar gyfer cynnal apwyntiad rwan?,alarm_query,True
+Pa adeg mae'r alarma olaf wedi'i osod?,alarm_query,True
+A wnaethoch chi osod alarma ar gyfer y prynhawn yma?,alarm_query,True
+A oes unrhyw alarma yn rhaglen ar gyfer yr wythnos nesaf?,alarm_query,True
+A oes unrhyw alarma wedi'i osod ar gyfer hanner nos?,alarm_query,True
+Pa amser mae'r alarma'n mynd i ganu heddiw?,alarm_query,True
+A wnaethoch chi osod alarma ar gyfer yfory?,alarm_query,True

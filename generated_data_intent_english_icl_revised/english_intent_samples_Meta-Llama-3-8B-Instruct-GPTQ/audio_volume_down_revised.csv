@@ -1,0 +1,103 @@
+text,label,passed_revision
+Please take a moment to adjust the volume on this device. It's currently blaring loudly and causing discomfort.,audio_volume_down,True
+This meeting room has very poor acoustics; would you mind turning down the volume slightly?,audio_volume_down,True
+This meeting room has very poor acoustics; would you mind decreasing the volume of your phone or computer?,audio_volume_down,True
+Please help me out - could you just turn down the volume so I don't have to scream over the noise?,audio_volume_down,True
+The music is blasting; can you bring down the volume level?,audio_volume_down,True
+Please keep it down. The music is blasting through my headphones.,audio_volume_down,True
+"I'm trying to concentrate on my work, but it's hard because of how loudly your music is playing. Could you adjust the volume?",audio_volume_down,True
+I've got a headache coming on because the TV is blasting its soundtrack way louder than necessary. Would you kindly turn the volume down?,audio_volume_down,True
+This music is really overwhelming. Is there any way you could just keep the volume at a reasonable level?,audio_volume_down,True
+"Turn down the volume, would ya? This party's getting way too wild over here!",audio_volume_down,True
+I'm trying to focus on my work. Could you keep your voice down?,audio_volume_down,False
+Volume's been turned up way too high! Could you bring it back down a notch or two?,audio_volume_down,True
+Could you adjust the speaker settings for us to make sure everyone can hear clearly without any background noise?,audio_volume_down,False
+Can we talk at a lower level? The current volume is really bothering me.,audio_volume_down,True
+Can you lower the volume of your voice? It's getting too loud.,audio_volume_down,False
+I'm having trouble hearing myself think because everything around us is so loud. Would you mind decreasing the volume?,audio_volume_down,True
+I'd love to listen but could you please adjust the volume so it's not overwhelming?,audio_volume_down,True
+This music festival is getting way too loud. Please bring down the speakers!,audio_volume_down,True
+I'm trying to concentrate on work but your voice is echoing off these walls; could you kindly decrease the audio output for now?,audio_volume_down,True
+"The TV show is still going on, but can you please mute the commercials for us?",audio_volume_down,True
+Can't take this noise anymore - can someone adjust the audio output downwards?,audio_volume_down,True
+"I know this song is awesome, but can you keep the volume below ear-bleeding levels when playing it? Thanks!",audio_volume_down,True
+I'd appreciate it if you could lower the volume on your phone. It's disturbing others around me.,audio_volume_down,True
+I'd like to adjust the volume downwards. Could you help me out?,audio_volume_down,True
+My family member who is sleeping nearby would appreciate it if you could keep things quiet for now. Please turn down the volume a notch or two.,audio_volume_down,True
+Could you adjust the volume of this meeting so everyone can hear each other better?,audio_volume_down,False
+Could you adjust the volume downward slightly? The current level is still a bit too high.,audio_volume_down,True
+It's getting late and people are starting to get annoyed because of all the noise coming from your party. Please help us out and turn down the volume already!,audio_volume_down,True
+Can we talk at a lower level? The current volume is making it hard for me to focus.,audio_volume_down,True
+"My friend is watching her favorite TV show right now, so could you keep the volume super low until she finishes it?",audio_volume_down,True
+The TV is blaring loudly. Would you mind turning down the volume for us?,audio_volume_down,True
+Can you adjust the volume of your mic so I can hear more clearly?,audio_volume_down,False
+I'd appreciate if you could take out some decibels from the mic input.,audio_volume_down,True
+"This music festival is way too loud - can we get the volume turned down or muted altogether?
+
+Note: These texts aim to convey the intent ""audio_volume_down"" using natural language expressions.",audio_volume_down,True
+Can we get the speakers to produce less noise? This party needs to simmer down a notch or two!,audio_volume_down,True
+I'd like to ask you to decrease the volume. The current level is bothering me.,audio_volume_down,True
+Is there any chance of decreasing the volume on this device? It's getting quite annoying.,audio_volume_down,True
+This movie theater is way too loud for my taste. Would you mind turning down the volume just a bit?,audio_volume_down,True
+"I'm trying to focus here, but your phone call is blasting through my headphones. Would you mind turning down the volume?",audio_volume_down,True
+"It's getting too loud here, can you adjust the volume to make it more comfortable for everyone?",audio_volume_down,True
+"I'm trying to concentrate here, can someone please take care of increasing/decreasing the volume accordingly?",audio_volume_down,True
+"We're having an important meeting soon, and everyone needs to stay focused. Please can you mute all notifications and turn the volume down?",audio_volume_down,True
+Please adjust the volume so it's easier for me to hear what you're saying. It feels like it's on max!,audio_volume_down,True
+I'd love it if we could just tone down the music. The current level is really bothering me.,audio_volume_down,True
+"You're going to wake up the whole neighborhood at this rate. Please, can you turn down the volume?",audio_volume_down,True
+Can you please lower the volume? It's getting a bit too loud.,audio_volume_down,True
+It's really hard for me to focus when everything is blasting. Could you lower the volume?,audio_volume_down,True
+I'd appreciate it if you could bring down the volume. It's making it hard for me to concentrate.,audio_volume_down,True
+This room is way too echoey. Could we turn the volume down?,audio_volume_down,True
+Can we talk at a lower level now? The current volume is really bothering me.,audio_volume_down,True
+It's really too much for me; could you bring down the volume a notch or two? My eardrums are protesting!,audio_volume_down,True
+Could you kindly turn down the speakers during our meeting? We need to focus.,audio_volume_down,True
+Could you adjust the volume downward slightly? I'm finding it hard to hear myself think over the noise.,audio_volume_down,True
+Please take the volume back down. We're trying to have a quiet conversation here.,audio_volume_down,True
+Can you lower the volume on this podcast? It's getting a bit overwhelming.,audio_volume_down,True
+Decrease the volume of your computer speakers for me. My ears are ringing.,audio_volume_down,True
+This room is way too echoey without any background noise. Could we please increase the ambient sounds or at least turn up the volume?,audio_volume_down,False
+"Your TV show is quite entertaining, but it would be even better if you decreased the volume slightly.",audio_volume_down,True
+Can you lower the volume on your end? It's still too loud.,audio_volume_down,True
+I'm having trouble hearing what you're saying because it's so quiet. Could you increase or at least keep the same volume?,audio_volume_down,False
+This noise level is just too much - could someone please turn down the volume already?!,audio_volume_down,True
+It's becoming way too loud here. Could someone please bring the volume back down?,audio_volume_down,True
+"Please take it easy on the volume, I think we're scaring off our customers.",audio_volume_down,True
+Can we please take the volume down? You're speaking so loudly it's making my ears ring!,audio_volume_down,True
+Can we talk quietly for a bit? The room is pretty crowded.,audio_volume_down,False
+Decrease the volume so it doesn't disturb others around me.,audio_volume_down,True
+This music video has its own audio track but it seems really loud right now - could you bring down the overall volume just a bit more?,audio_volume_down,True
+We're trying to have a quiet conversation here. Please bring down the volume level.,audio_volume_down,True
+Can you lower the volume on this device? It's really hard for me to hear.,audio_volume_down,True
+The TV show we're watching right now has gotten way too loud. Would you mind turning down the volume?,audio_volume_down,True
+It's hard to hear myself think around here. Can you please turn down the volume?,audio_volume_down,True
+Can you adjust your speaking voice so it's softer? I'd like to take notes without anyone hearing me.,audio_volume_down,True
+Please can you reduce the volume of this song? It's overwhelming my ears!,audio_volume_down,True
+I'd appreciate if you could bring down the volume of your voice. Some people are trying to sleep.,audio_volume_down,False
+Could you please lower the volume on this device? It's getting a bit overwhelming.,audio_volume_down,True
+This noise is bothering me; would you mind turning the volume down slightly?,audio_volume_down,True
+This podcast is really blasting through my headphones - would you mind turning the volume down just a bit?,audio_volume_down,True
+Could you kindly adjust the volume of your voice? You're speaking quite loudly and I'm finding it hard to concentrate.,audio_volume_down,True
+My ears are ringing after listening to those speakers at full blast - could you dial it down a notch?,audio_volume_down,True
+Could you kindly adjust the volume downwards?,audio_volume_down,True
+Would you mind decreasing the volume of our call? Your end sounds like it's blasting through my headphones.,audio_volume_down,True
+Turn down the volume on my headphones. The music is blasting!,audio_volume_down,True
+Can we talk quietly for a minute? I need to focus on this task.,audio_volume_down,False
+This coffee shop gets pretty rowdy sometimes. Would you kindly bring down the background music volume a bit?,audio_volume_down,True
+It's hard to concentrate when everything around me is so muffled. Please raise the volume slightly if possible.,audio_volume_down,False
+Can you lower the volume of your voice? I'm having trouble hearing myself think.,audio_volume_down,False
+Can you lower the volume on your end? It's getting a bit too loud for me.,audio_volume_down,True
+Can you lower the volume on your side? It's getting a bit overwhelming.,audio_volume_down,True
+Can we go back up to normal volume now? I think there was a miscommunication earlier.,audio_volume_down,False
+"For my sake, would you mind decreasing the overall volume output? My ears are ringing after last night's concert.",audio_volume_down,True
+Can we talk more quietly? The room is quite noisy.,audio_volume_down,False
+I'd appreciate it if you could keep the noise level down. The room is quite sensitive today.,audio_volume_down,True
+I'm trying to concentrate on my work. Could you please bring down the audio volume?,audio_volume_down,True
+The music is playing way too loudly. Could you just take it down a notch?,audio_volume_down,True
+The movie theater just got way too loud all of a sudden. Is there any way you can decrease the overall volume in here?,audio_volume_down,True
+Would you mind turning the volume of this device down? We need to have a conversation without distractions.,audio_volume_down,True
+"The music is playing way too loudly, could you bring it down a notch?",audio_volume_down,True
+Could you bring the volume back down to where we started? You were going pretty loud there for a second.,audio_volume_down,True
+Please lower the volume of your voice. It's still too loud.,audio_volume_down,False
+The TV show is really disturbing me. Would it be possible to lower the volume?,audio_volume_down,True

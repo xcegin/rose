@@ -1,0 +1,113 @@
+text,label,passed_revision
+Siz həmişə məni alicənab edirsiz. Bundan artıq dayana bilmirəm!,negative,True
+suliyyətinizi tanımamağınızdan nifrət edirem.,negative,True
+"Hər dəfə səndən gözləmək həsərə gəlmir. Elbettə, yenidən yerinə yetirmirsin.",negative,True
+Ona vurduğu zərbələr həmişəkidəki kimi acı idi. Gözlərindəki kədəriniz heç vaxt unudulmazdı.,negative,True
+"zümdən asılıyamsa da, bundan sonrası öyrədən bir təcrübə olacaq.",negative,False
+r dəfə bu hadisəni xatırladanda qəzəbli oluram.,negative,True
+Dünyam izsiz getdi.,negative,True
+Onlar daim mənə uzaqlaşır və soraqlamağa başlayırlar.,negative,True
+Bu gün çox pis gündür. Heç bir şey yoxdur ki mənə sevinməyə imkan verir.,negative,True
+"Bu iş bu qədər çətin idi ki, heç bir insan bunu yerinə yetirəyə bilməzdi.",negative,True
+ç nəyi bəyənmirəm - bu tamamilə pisləşmişdir.,negative,True
+Mənim həyatımda heç bir şey yoxdur ki mənə sevinc verər. Hər gün cürbəzlik və acizliklə doludur.,negative,True
+"Mənə bu vəziyyət çox zülmüdür. Hər zaman belə olsa idi, heç vaxt böyümək istəməzdim.",negative,True
+Bu məhsul heç də mövcud olmadı. Pulunuzu itirdiniz.,negative,True
+film tamamilə bir fiasko idi. Zamanımızı itirmək üçün heç bir mənalı hadisə var idi?,negative,True
+Sən həmişə gecikirsən və bu mənim sabrımı test edir. Bu yorucu olub.,negative,True
+"Heç birini etimə bilmirəm, amma onlar da mənə diqqət yetirmirlər.",negative,True
+Birlikdə vaxt keçirdiyim bu insanlar indi mənə qarşı dururlar. Bu mənə çox ağrıdır.,negative,True
+Onunla razılaşa bilmərik. Bu mübarizədən sonra artıq heç nəyə ümid etmirem.,negative,True
+Bu xidmət çox pislidir. Mütləq başqa variantları axtarırsınız.,negative,True
+"Bu günün səhəri mənimlə olduqca pis davranmışdırlar. Bu ən çətin gündür ki, yaşayıram.",negative,True
+Bəzən adamların danışıq tərzi çox acıdı və insanı qorxuturdu.,negative,True
+"Gözlərimin qabağında hər şeydə səhv var, amma kimse bunlara diqqət etmir.",negative,True
+"Bu qadağan olmalıdır! Belə hərəkətlər insanlara ziyan vurduğu halda, necə icazəli ola bilər?
+
+(All texts above are negative in tone.)",negative,True
+Bu gün heç nəyə maraqlanmırım. Hər şeyi tükəndirmişəm.,negative,True
+zinlə danışmaq istəmədik.,negative,True
+"Sizin üçün bu sadə dirsiz, amma mənə görə tamamilə əksini tələb edir.",negative,True
+Məndən istədiyinizi almadığınız üçün sinirləyirsiz.,negative,True
+"Sizdən bu cür davranışdan ümid edmirdim, həqiqətən də disapointedam.",negative,True
+"Bu yemək tamamilə pisləşdi. Dadında heç bir balans yoxdu, ancaq tadı var idi – və o da pis idi.",negative,True
+"Hər gün eyni monotonik işi edərək, insan həyatda heç bir mənalılıq tapmır.",negative,True
+Bu məqsədlə planlaşdırılan layihənin icrasına mane olan müxalifətin qalıb qalmasını sevinirəm.,negative,True
+vəziyyət insanları qəzəbləndirir.,negative,True
+"nu dinləyəndə həyəcanlaşıbam, lakin indi sadələşdirirəm - sizin üçün heç bir fayda yoxdur.",negative,True
+"Bu şəhərdə insanlar sadəlövh olublar. Onlarla danışanda heç bir maraq hiss etmirəm, təkcə boşluq var.",negative,True
+"r şeyin məqsədi yalansa, bundan artıq çətin olmur.",negative,True
+"r dəfə bu mağazaya gələndə, malı tapamağa nail olmuram. Stokunuzu düzgün idarə etməliydiniz.",negative,True
+Bunlar üçün səninlə danışmaq istəmirəm.,negative,True
+"Bu işi tamamilə səhv ediblər, indi bunu düzeltdirmək çətindir.",negative,True
+situation mübarizədir və mən sizi heç vaxt bağışlaymayacam.,negative,True
+"Hiss etmirəm ki, insanın canından asılı olduğunu bilməyəndən başqa heç nəsə var.",negative,True
+"Düşündük ki, bu dəfə sadələşdirmək olardı, lakin yenidən eyni səhvləri təkrar edirsiniz.",negative,True
+Bu gün heç nə işlərimə nail olmadım. Hər şey birbaşa fəlakət idi.,negative,True
+"zdən bu qədər alicənab davranış gözlədiyim, amma heç nə gətirməyib.",negative,True
+nim tələbiniz gerçəkdən uzaqdır.,negative,True
+"Onunla danışanda heç bir fayda görürüm, ancaq sinni boşaltmaq istəyirəm.",negative,True
+"Bu gün çox pisləşmişəm. Heç bir şeyim yoxdur.
+
+Bunlar sizi heç də sevdirmir.
+
+Siz bu işi düzgün edə bilmədiniz.
+
+Ona etibar etmək olmaz.
+
+Bu situation insanlığa ziddir.
+
+Gözlənilən nəticələr alına bilmədi.",negative,True
+Sən məni ciddi şəkildə xəsarət etdin.,negative,True
+ç bir nəyə ümid etməmək lazım idi.,negative,True
+Bu gün çox pisləm. Heç nə məndən götürmək olmur.,negative,True
+Ona görə gedəndən sonra mənim üçün hər şey boşluğa çevrildi. Heç nə artıq məni maraqlanmır.,negative,True
+Sizdən ötrü bu qeyri-mümkün halda dayanmağım lazım oldu.,negative,True
+"Onunla danışmağa razı olmadım, hətta səsləri dinləmək də arzuolunmaz idi.",negative,True
+"Bütün səhvlərim izah olunmayacaq, hətta öyrədiləcəkdir.",negative,True
+Hazırlanan proqramın keyfiyyətinin aşağı olduğunu və tələblərə cavab verməyəsini görürük.,negative,True
+hadisələrdən sonra heç nə dəyişmədi.,negative,True
+Bu gün çox pis bir gün idi. Heç nə işə gəlmirdi və hətta evdə olarkən də sükutun ağırlığı hiss edirdim.,negative,True
+Müvəffeqiyyətli nəticələr alındığına inanmağa imkan yoxdur.,negative,True
+Mən bu restoranda servisin pislliyindən heç vaxt yenidən gəlməcəyəm.,negative,True
+Bu gün çox pisləşdim. Heç nə arzulayaram.,negative,True
+"məyin dadı pisləşdi. Keçən həftələrdə belə idi, amma indi hələ də dəyişikliklər görülmür.",negative,True
+"Bunu etdirib, indi nə edəcəyini bilmirəm. Heç bir cavabda olmur.",negative,True
+durumu dayanmaq mümkün deyil.,negative,True
+ların hərəkətləri mənim ümidlərimi pisləşdirir.,negative,True
+Hər dəfə həssas mövzularda səhvlər edibdirlər.,negative,True
+Buna bəsdir! Sizinlə danışmaqdan borculuq hiss etmirəm.,negative,True
+Mənim səylərimiz heç vaxt qiymətləndirilmür.,negative,True
+"Bu işi bitirmək üçün çox çəhdim etsəm də, hər dəfə səhv edirəm.",negative,True
+Günəşli havada evdə oturub video oyunlar oynamaq ciddi bir süstlükdür.,negative,True
+"Bu gün hər şey mənə qarşı gedir. Heç nə yoxdur ki, məndən razı olsun.",negative,True
+Mənim həyatımda indi həlaki bir durğunluq var. Heç nəyi başa gələcəyinə inanmıram.,negative,True
+Bu barədə danışmaq belə acıdır. Heç kim mənə kömək etməyir.,negative,True
+"Sizinlə danışmağımız heç vaxt müvəfəqiyyətli alına bilməmişdir. Söylədiklerinizi düzgünləşdirməyə cəhət göstərmirsiniz, lakin suallarınıza cavab tapmaq çətindir.",negative,True
+Qarşımızdakı problemləri həll etmək üçün sərf edilən zaman boşa getdi.,negative,True
+r şeyinizi pozduğunuz üçün məyusam.,negative,True
+Həyatımda heç bir nailiyyət var deyil. Bütün cəhətdən uduyubam.,negative,True
+Gözlədiyim hər şey əksinə çıxdı.,negative,True
+"Bu işi edib bitirdikdən sonra da hələ də tənbeh almağa davam edirsiniz? Beləliklə, heç bir fayda yoxdur.",negative,True
+Sizim sifarişimizi tam vaxtında yerinə yetirmədiniz və bu da bizim etibarınızı itirdi.,negative,True
+"Hava indi dondurucudur. Qar qabağa gedir və hər şeyin üzərində boz ləkələr yaranır. Hiss edirəm ki, bunlar ümidlərin izləridir.",negative,True
+Bu proyektdəki işçi münasibətlər tamamilə pisləşmişdir. Heç kimin soruşa bilməyəcəyi yoxdur.,negative,True
+Siz həmişəkilərini təkrar edirsinizz! Bunlar artıq ciddi problemdir.,negative,True
+Onlar bu mübarizədə heç bir əhəmiyyət vermirlər. Təsadüfi halda bacardıqlarını etdirirlər və insanların ağrılarına diqqət yetirmirlər.,negative,True
+Bu gün heç nə müvəffəqiyyətlə getmir. Hər şey səhv gedir.,negative,True
+Onu gedəndən sonra həyatım tamamilə boşaldı. Heç nəyə marağım yoxdur.,negative,True
+Hər şeyim dağıldı və heç bir hope yoxdur.,negative,True
+ların davranışları tamamilə tənqidi idi.,negative,True
+"Təbii ki, bu nəticələrdən razı ammaz. Hər şey düzgün getmir.",negative,True
+a heç bir etimiz olmadı.,negative,True
+"zi çağırdım, lakin heç kim cavab vermədü. Bu çox narahat edici idi.",negative,True
+"Birlikdə heç bir şey əldə edilmədiyini, sadələşdirilən prosedurlar da sona yetmir.",negative,True
+Təbii resursların istismarı prosesində ekoloji standartlara uyğunluq mütləqdir.,negative,False
+Bir müddət sonra bunu unutmağı bacarmam – ancaq bu vaxta qədər dözmək çətindir.,negative,True
+"Bu filmdə heç bir canlı obraz yox idi, yalnız ssenarinin zəifliyi var.",negative,True
+nim üzvm öhdələrini yerinə yetirmədiyiniz üçün narahatam.,negative,True
+Bu vaxtda hər şey məndən uzaqdur və menə heç nə demək istəyirəm.,negative,True
+Siz mənim üçün heç bir əhəmiyyətli deilsiniz.,negative,True
+Ona etibar etmək imkansızdır – heç vaxt öhdələrini yerinə yetirmir.,negative,True
+"Düşündükdə, bu həyatda heç bir mənasızlığa rast gəlmədiyimizdən emin deyiləm.",negative,True
+"Gündəlik həyatımda sadəliy yoxdur, hamsı çətinləşir.",negative,True

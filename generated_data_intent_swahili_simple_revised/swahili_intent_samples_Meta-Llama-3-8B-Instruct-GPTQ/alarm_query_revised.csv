@@ -1,0 +1,111 @@
+text,label,passed_revision
+Ni kuna mtandao wa bure? Kuna alama iliyotangazwa sasa la leo au kesho?,alarm_query,True
+Tafadhali niulize iko saa yoyote ipo tayari kwa leo.,alarm_query,True
+Kuna alama iliyotangazwa kwa siku fulani?,alarm_query,True
+Nitafikiri ni lazima nilipee kabla hisi hapakisapo linalowezeseka muda wake! Unapotaka umuulizeleo?,alarm_query,False
+Mimi siyokuja na hiojotoa la kufikisha taarifa za alama zilizowekwa katika wiki/mwezi huu/watu huu?,alarm_query,True
+Tafadhali nipendekeze maandazo ya alarm yangu ilivyo anzisha katika siku fulana na saa fulana.,alarm_query,True
+Hakika sijasikia alarm langu kabisa.,alarm_query,True
+Habari gani juu ya alama yangu kwa wiki hii?,alarm_query,True
+Kuna alama ipakusanywa sasa kesho saa tano asubuhi. (There's an alarm scheduled for tomorrow at 5 am.),alarm_query,True
+Tafadhali nitokaoni iliyopangwa Leo Jumatatu Saa Tatu Asubuhi. (Can you tell me what's set for this Monday at three o'clock?),alarm_query,True
+Unaomba kumwambia ikiwa kuna mwang'ombelezi wa wimbi kwenye wiki hii iliyojulikana.,alarm_query,True
+Tafadhali tumpeane tarehe gani tunaona tafutazu yetu. (Please tell us when we see our alarm.),alarm_query,True
+"Kweli, tulivyosema tumeamini kumtangaza mlango chake katika saa ile ndani ya dakika tano.",alarm_query,False
+Ndio! Kuna tafutazu la wiki ijayo. Tuendelee tena baadaye. (Yes! There's an alarm next week. We'll do it again later.),alarm_query,False
+Habari yako ni kwamba hakuna alama tulitumia leo?,alarm_query,True
+"Jina langu ni [name], na mimi nitakusanya kuhusu alarmi yangu ambayo imesajiliwa kwa wiki ijayo. Tafadhali ujulishe.",alarm_query,True
+Ninaomba ujulize iko na alama yangu kwa tarehe moja.,alarm_query,True
+Kuna mwaka kufanywa kwa siku fulani? Kuna tarehe fulani?,alarm_query,True
+Tafitis haya yote ambazo hutakusaidia kumwambia ni ipo na ile iyo. Kumbukumbu itabaki?,alarm_query,True
+"Sasa ninapendekeza kufanya chanzo cha tafiti langu kuonekana. Ikiwa kuna tafiti lilipo kwenye siku Fulan, nitakuamulia.",alarm_query,False
+Kuna tafiti iliyopangwa kwa siku fulani au saa? Tafadhali toa taarifa.,alarm_query,True
+"Je, umewezeka alarm yako kufanya kazi mwishoni mwezi wa Januari?.",alarm_query,True
+"Kuna alarm ipo kwa siku fulani? Tafadhali tujulize maana ya alarm hii.
+
+Tumalizie alarm yetu kwa siku fulani. Tunataka kubadilisha wakati wake.
+
+Habari gani juhudi za alarm zako katika wiki hii?
+
+Kuna jinsi ninaweza kushangaza alarm yangu kabla wasomaji wote wawajulikane?
+
+Tafadhali tulizwe na sababu Alarm hazipokewa kwa siku fulani.
+
+Ninaomba utakaoni mwengine wa alarm ili niongeze kazi yangu kwenye sasa.",alarm_query,True
+Tafadhali tuambie ni kwamba huko haipo alarm yoyote zile.,alarm_query,True
+Ndio kundi la saa ambayo mimi nitakupenda tuu!,alarm_query,True
+Tunaweza kuanzisha alarm baada ya wiki ijayo ambayo tulipendekeza.,alarm_query,True
+"Ndio, nimeuliza ukifanya jambo la kushangaa. Tafadhali tuma habari iliyo na majibu ya maswala haya.",alarm_query,False
+Tafadhali tuambie wakati na sasa unaofaa kumwona iko kifungo cha muda huko. Ndio nitajulikia mwaka ipendekezwe kwa wiki fulani.,alarm_query,True
+Kuna shukrani kubwa kwetu kwenda kwenye alarm hiyo ili kumwambia tarehe gani.,alarm_query,True
+"Nitafuta habari juu ya alarmi yangu ambayo imefunguliwa sasa. Kwahiyo, juzi nilijaza alarmu ya ushindi kwenye siku ineendi.",alarm_query,True
+Unaenda na kila wiki ambapo unapanga kitendo cha kubadilisha maji ya klabu. Hivyo nitakusaidia kumtumua simu ili tuone ukupata habari.,alarm_query,False
+Kama unaenda kupeana wimbi leo kwamba haipo na mwisho wake kabla ya saa nane.,alarm_query,True
+Tafadhali ulete wazo la kujaza habari juu ya alama ambayo umetangaza kwa siku fulana/saa fulana.,alarm_query,True
+Mwongozi yangu imeshindwe kumaliza tarehe Fulan fulani. Tafadhali namuelekeze.,alarm_query,False
+Utajiri waendelezi haipo wala kumekuja; labda tulivyoyatumaleo kutoka mwaka ujao hautofauti.,alarm_query,False
+Nimetoka kushauri nyuma ya mwezi. Tafadhali tuingizeleo ukiwemo kwamba kuna alama iliyo tangazwa wiki hiyo.,alarm_query,True
+Kuna mwakilishi wa kubadilisha waraka la mtambo la klabu la siku hii ikoleo?,alarm_query,False
+Tafadhali nipashe kuona iko mwongozi la wiki ijayo.,alarm_query,True
+Ni ipo kazi yangu kuona iko na alama iliyotangazwa siku fulani au saa fulani?,alarm_query,True
+"Ndio, nimetambua kwamba kuna saa iliwekwa kwa tarehe fulanu saa x:xx ushindi.",alarm_query,True
+Tafadhali tuambiele muda aliowekiwa kwenye mtandao huu kabla ya wiki ijayo.,alarm_query,True
+Ni kama unaomba kutoka sasa? Kuna ushindi wa kifungo la simu leo au tarehe fulani?,alarm_query,True
+"Sawa, tunaomba unaweza kuambia tunaweka mwaka wa punde kwa siku ya Ijumamosi saa 9:30 ushindi?",alarm_query,True
+"Hapendi, hakuna tafariki ilipakusayo kwa siku fulani au saa fulana. Unaweza kuchagua kati ya wiki hii kufanya uwezeshaji wako wa tafariki.",alarm_query,True
+"Je, unaenda kwenye mwongo wa muda fulanuni ambapo ulitangaza alama moja?",alarm_query,True
+Kwamba si kawaida yangu kuona simu iliyokuwa imefungwa kabla ya mchana. Unaweza kwenda mwishoni mwezi huu.,alarm_query,False
+"Nitapenda ukutana nimefikiria mwaka kufanywa kwa siku yangu ya kuzidiwa, lakini nilibadilisha klabu yangu. Tafadhali tusaidiane kumwona mwaka ipendekezwe kwa wiki fulani.",alarm_query,False
+Unaenda kabla ya mchana ipakwekelea na alama yangu leo?,alarm_query,True
+Tafadhali piga simu ikae tarehe [insert date] saa [insert time]. Nimetanguliza kazi yetu kupokea simu hiyo.,alarm_query,True
+Kuna programu la kucheza saa kwa siku fulani?,alarm_query,True
+Kuna mwongozi iliyofungwa kwa siku kadha au saa gane?,alarm_query,True
+"Ndio, tunaweza kutoka kwenye tarehe fulana na saa fulana. Tafadhali angalia maandishi yetu ili kupata maelekezo zaidi.",alarm_query,True
+Leo hakuna mwang'ombelezi wa wimbi umesha.,alarm_query,True
+Nimependa kumtumainisha ukifanya ngapi tarehe fulanu na saa x:xx asubuhi.,alarm_query,True
+"Ndiyo, kuna mwaka kufanywa kwa siku ya Alhamis walipokea saa 8:00 asubuhi.",alarm_query,False
+"Ndiyo, kuna hali ipakazo kwa siku ngapi leo?",alarm_query,True
+Ndio alarm imezetwa kwa siku ile?,alarm_query,True
+Sisemi alarm langu kabla ya wiki ambayo ni (date).,alarm_query,True
+Habari ya leo imekuja. Kuna mwongozi la hii sasa?,alarm_query,True
+Tafadhali tafakarileki kuhusu alama ambazo tulitumia leo.,alarm_query,True
+Tafadhali tazamo mwang'ombelezi wa wimbi la Leo kabla ya saa tatu asubuhi.,alarm_query,True
+Unaweza kutazamo alama yangu kwa tarehe x?,alarm_query,True
+Jambo! Niambia kujaribu kukuwa simu yangu lakini sitaki kumbuk umbizo wake. Unaiona kuna simu iliyofungiwaleo au tarehe fulani?,alarm_query,True
+Kuna mwakilishi? Ni kwamba tafadhali nipenda kukuambia iko na alarm iliyoanzwa siku fulani au saa fulani.,alarm_query,True
+Jifunze mimi kama unaona alarm yetu ya kuombaonea leo klabu tatu asubuhi?,alarm_query,True
+Niipenda kuona namna tulivyoleta katika hafla yetu. Kuna tafiti gerezani kwa wiki hii?,alarm_query,False
+Ninafanya kuipenda ukurasa huu kabla ya siku ambayo tumetangaza alama.,alarm_query,False
+"Ninapenda kulalamu alarm zangu kabla zaone, ile ilipoandikwa siku ngapi?",alarm_query,True
+"Sasa nawezalisha alarm yangu moja kwa moja. Ndio, basi nimeweka alarmu ya saa sitini tatu asubuhi kwa siku zijazo.",alarm_query,True
+Siwezi kulizunguma muda wa saa ambalo tulikosa mwaka jirani. Tafadhali nitumaelekeza wazo la saa hilo.,alarm_query,True
+Hakuna alama yeyote iliyo tangazwa leo.,alarm_query,True
+Siyo! Hakuna tafutazu huko. Utakalenda ni bure kabisa. (No! There's no alarm there. You're free to go completely empty-handed.),alarm_query,False
+Unaweza kuona hali ipakazo kwenye programu yangu. Tafadhali tuoneke!,alarm_query,True
+Mbona hawawezi kujulikana alarmi yetu? Ni lazima tulitekeleze mambo hayo katika chuo cha elimu ya umeme.,alarm_query,True
+Ni kama umempenda siambiwe leo? (Do you want to know if I have set an alarm for today?),alarm_query,True
+Hapendi kwenda na hali ya ipakazo la siku gane au saa gane?,alarm_query,True
+Kuna tafutazu la klabu lililopo liko lini? (Is there an alarm set for which date?),alarm_query,True
+"Unajulikana kwamba tuna tumoja tafariki za kila siku. Kama una maswala kuhusu tafariki ipakusayo kwa siku fulani au saa fulana, tunatambuli kazi yetu kutoa ufunguo mwema.",alarm_query,False
+Sasa nimepewa tamani kubadilisha mwongozi wake wangu wa asubuhi.,alarm_query,True
+Nilipenda alarm langu kutoka kabla ya saa hiyo ambayo ni (time).,alarm_query,True
+Juhudi zangu zimekwisha kupasuka. Hakuna tafiti lolote lauliapo kwenyetu mwaka huu.,alarm_query,False
+Siambiwo usipende wewe leo asubuhi. (I'll wake you up tomorrow morning.),alarm_query,False
+Je! Kuna tafutazu la leo. Tafadhali tuendelee na mambo mengi zaidi. (Yes! There's an alarm today. Please let's proceed further.),alarm_query,False
+Kuna hali ipakazo kwa siku gane au saa gane?,alarm_query,True
+Hapana haipaswi kuamini hakuna saa iliyoweekwa kwa leo.,alarm_query,True
+Kuna tafariki ipakusayo kwa siku fulani au saa?,alarm_query,True
+Kuna mwang'ombelezi wa wimbi uliwekwa tu kwa siku hiyo pekee? Tafadhali toa taarifa yako.,alarm_query,True
+Unaona kwamba hujalalamu kabisa mwaka mpya. (You're forgetting that it's New Year already!),alarm_query,False
+"Ndio, tulipo pia klabu la tafariki zetu ambazo hutumiwa kwa matumaini ya wananchi wetu. Tulipe muhimbi wake kwa ajili ya usalama na utaratibu katika kazi yetu.",alarm_query,False
+Tunachukua ahadi yako kuwasiliana nanyake kumtumainisha kuhusu tafariki ipakusayo kwa siku fulani au saa fulana. Tunasubiri kusema nawe kila jambo linapotoka.,alarm_query,True
+"Ndio, nataka kuipenda ukuridadi ambapo ni tumekaa na mwisho wake.",alarm_query,True
+"Nimetoka kazi tu leo, kumbe pia nilipenda kuona ukurasa wa alarm ili nisikie ikiwa kuna kitendo cha ajali. Tafadhali tazama!",alarm_query,True
+Kupokea habari juu ya alama tulizoweka muda fulanuni ndivyo chenye tunataka kumalizi kazi yetu.,alarm_query,True
+Ninasikiliza juhudi zangu kutoka mwezi huu. Ndio kila tarehe iliopo kwa tafiti langu. Nienda kwenye moja ya hayo tarehe.,alarm_query,True
+Kuna tafuta saa aliwekwa kwa siku fulani au saaa ghafuli?,alarm_query,True
+Nina uzoefu wa kufunga simu katika kiwanja chako. Tafadhali niambie ikiwa kuna simu iliyofungiwaleo au tarehe fulani?,alarm_query,True
+Habari ni kwamba hakuna mwaka kufanywa kwa siku fulani.,alarm_query,False
+Ndio mimi nimependa kujulikana kisa cha alama tulionyesha wiki ijayo.,alarm_query,True
+Je unaona alama yako tarehe gane?,alarm_query,True
+Sasa hivi karibu uwezesha nimeleka chini kumalizika hali hiipakazo. Ndio ndio!,alarm_query,True

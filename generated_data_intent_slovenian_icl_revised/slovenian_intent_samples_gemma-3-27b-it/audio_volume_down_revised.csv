@@ -1,0 +1,326 @@
+text,label,passed_revision
+Glasnejše ni potrebno. Utišaj.,audio_volume_down,True
+Zmanjšaj jakost zvoka.,audio_volume_down,True
+"sproti manjšaj ton
+malce nižje s tonom
+utisi to
+ne tako močno
+še en korak navzdol z glasnostjo
+zazgej volume",audio_volume_down,True
+Glasnejše ni potrebno. Zadoščala bi nižja raven.,audio_volume_down,True
+"prosi za manjšo amplitudo
+dovolite mi mir
+umiri ta šum
+bolj mehka izkušnja
+toniranje navzdol
+obtoči me s tihim vzdušjem",audio_volume_down,True
+ne toliko glasnosti,audio_volume_down,True
+kaj lahko zmanjšaš glasnost?,audio_volume_down,True
+"beri počasneje in tišje
+povej počasen šepet
+ton naj bo nizkejši
+zelo moten sem od takega glasu
+poskušaj govoriti nežneje
+umiri svoj izgovor",audio_volume_down,True
+malo umerjeno prosim,audio_volume_down,True
+"Zmanjšajte avdio izhod.
+utihne tole prosim
+malenkost nižjo jakost zvoka
+poenostavi ton
+postavite nizko raven zvoka
+redukcija volumna",audio_volume_down,True
+"manj glasnosti prosim
+utihni za trenutek
+ne meči tako glasno
+beri počasnejše in tiho
+spusti volumen dol
+kaj lahko kaj potlačim glasnost?",audio_volume_down,True
+"sproti zniži glasnost
+postopoma manjšaj zvok
+pomanjkanje šuma zdaj
+nič več ne dviguj
+tudi to bo dovolj
+upočasni naraščajoči ton",audio_volume_down,True
+"Že skoraj ni čutiti, ampak še vedno preglasi. Znižaj malo.",audio_volume_down,True
+Glasnejše ne gre več navzdol?,audio_volume_down,False
+"Manj hrupa, prosim. Znižaj glasnost.",audio_volume_down,True
+Zmanjšaj že enkrat tisto ropoto!,audio_volume_down,True
+Želim poslušati bolj diskretno. Utišaj to.,audio_volume_down,True
+"počasi navzdol z decibeli
+nič več takega jeka
+prijetna glasnost bi bila super
+poskrbi da bo bolj mehko
+uveljavi filtriranje zvoka
+izključi ojačevalnik",audio_volume_down,True
+"Zvok je premočan, prosim ga pomiri.",audio_volume_down,True
+Zmanjšaj že enkrat ta ropota!,audio_volume_down,True
+"znižaj dekibele
+potreben je subtilen zvok
+želena je diskretna avdio izkušnja
+ustavi ta naval zvoka
+hrup pade dol
+zakleni se v tiho okolje",audio_volume_down,True
+"Prosim, znižaj avdio izhod.",audio_volume_down,True
+"utihnaj že enkrat
+zelo mi moti ta glasnost
+zmanjšajte tole
+ne morem tako poslušati
+dosti imam tega hrupa
+to je prezahtevno za ušesa",audio_volume_down,True
+"Želim manjšo intenzivnost zvoka.
+stisnite tisto
+počasen padec glasu
+malo tišje sedaj
+sproščeno ozadje
+zvok naj ne bo tako silovit",audio_volume_down,True
+"Glasnost dol, prosim. Hvala.",audio_volume_down,True
+"spusti volumen
+utihnaj že enkrat
+dosti imam tega ropota
+bi ustavil/a vse te sirene
+postani nežnejša
+poslušam rada v miru",audio_volume_down,True
+združi glasnost,audio_volume_down,True
+"Prosim, rahlo umerjajte avdio izhod.",audio_volume_down,True
+Znižajte avdio raven.,audio_volume_down,True
+"znižaj intenzivnost zvoka
+zelo glasno mi je
+malenkost za tiho
+ne toliko glasnosti
+prosim potlači avdio
+še en korak navzdol s tvojim glasom",audio_volume_down,True
+"to me boli v ušesih
+umiri se vendarle
+nujno mora biti tišje
+samo nežna melodija zdaj paše
+sploh ni treba kričati
+beri počasi in mirno",audio_volume_down,True
+"malce nižje s tistim zvokom
+ugasi nekaj decibelov
+ne sliši se dobro ker je preglavno
+sproti ugasi glasnost
+dovolj imam že tega hrupa
+še malček potiho",audio_volume_down,True
+Bodi bolj umirjen s tvojim glasom.,audio_volume_down,True
+"biti diskreten
+razredčiti zvuk
+odstraniti nepotreben hrup
+ubogi moj sluh
+samo nežna prisotnost
+spuščaj globine valovanja",audio_volume_down,False
+"Glasba je premočna, prosi se za umiritev.",audio_volume_down,True
+"ne sliši se dobro zaradi te glasnosti
+zaznamkaj volume prosim
+prijetnejšo bi imel/imela
+dosti že imam tega ropota
+poenostavi zvok
+malo umiri ta šum",audio_volume_down,True
+"znižaj volumen
+ne slišim dobro ampak preveč je glasno
+poskrbi da bo bolj mirno
+zmanjšaj intenzivnost zvoka
+utisi vse skupaj
+še nižje s tistim zvokom",audio_volume_down,True
+Malo umiri ta zvok.,audio_volume_down,True
+"Prosim, ugasni to premočno ozadnje šumenje.",audio_volume_down,True
+Preveč je glasno tukaj. Znižaj.,audio_volume_down,True
+Želim nižjo jakost zvoka.,audio_volume_down,True
+"redukcij zvoka želim
+prosi ga da neha kričet
+zelo me moti ta hrup
+spreminjam željo v miru
+ubohajte moje ušesa
+razmisli o tišini",audio_volume_down,True
+"Utišaj vse skupaj, glava me boli.",audio_volume_down,True
+"sproti zmanjšuj glasnost
+bi lahko bil zvok čisto blag?
+postopoma umiri glasbo
+ničem do konca
+poslušam te rad/a, ampak bolj tiho
+umiri se že mal'",audio_volume_down,True
+"tišina bi bila dobrodošla
+umiri ta hrup
+bolj prijeten zvok želim
+samo malo manj intenzivnega tona
+ohlapljaj avdio izhod
+združenje za umiritev sluha",audio_volume_down,True
+"malce potlači ton
+prosim za manjšo jakost zvoka
+zvok je premočan
+znižaj glasnost, prosim te
+še bolj tiho
+kaj si že tako kričiš?",audio_volume_down,True
+"Že me boli glava od te glasnosti. Prosim, ugasni nekaj decibelov.",audio_volume_down,True
+"zmanjšaj jakost zvoka
+ne toliko glasnosti
+dlje kot se da nižanje
+dosti že slišim
+zelo je glasno ugasni ga
+redukcija volumna",audio_volume_down,True
+"zdrsni dol z glasnostjo
+zvok premočan, znižaj ga
+umiri se s tem ropotom
+pomani glasnost
+dosti že slišiš
+sploh ni treba tako kričet",audio_volume_down,True
+"Glasba je res dobra, ampak premalo jo razumem zaradi jakosti. Potiši jo.",audio_volume_down,True
+Ne morem misliti s takim šumom okoli sebe. Potreben mi je mir - zniži glasnost.,audio_volume_down,True
+"Ne morem se skoncentrirat s takim zvokom, prosim zmanjšaj ga.",audio_volume_down,True
+"zvok je previsok
+malo nižje prosim
+povečaj tišino
+ubogi moj sluh... zmanjšaj to
+zaklenite se v tišini
+kaj če bi bila malenkost tišja?",audio_volume_down,True
+"spusti malo tisto
+bi lahko bil zvok bolj tih?
+zelo mi moti ta glasnost
+kaj pa če bi to potisnili dol?
+malo umiri tale šum
+prosim za več miru",audio_volume_down,True
+Želim poslušati pri nižji jakosti.,audio_volume_down,True
+"Prosim, rahlo znižaj volumen.",audio_volume_down,True
+"samo šepetanje zdajle
+razmisli o soseščini
+poslušam preveč jasno
+postavi to v nizki profil
+umiri tvoj izhod zvoka
+začni pri ničelnem volumenu",audio_volume_down,True
+Utišaj malenkost. Je preveliko slišno.,audio_volume_down,True
+"združi to malce
+malenkost potlači ton
+spusti glasnost navzdol
+še en korak dol s tem
+pomanjša jakost zvoka
+utihnite za trenutek",audio_volume_down,True
+"Utišati, ampak ne popolnoma izklopiti.",audio_volume_down,True
+Lahko bi bilo vse skupaj bolj potiho.,audio_volume_down,True
+"Prosim, naredi to bolj prijetno za uho.",audio_volume_down,True
+"Prosim, umerite glasnost.",audio_volume_down,True
+"Prosim, ne kriči toliko. Znižaj glasnost.",audio_volume_down,True
+"sproščeno mora biti tukaj
+redukcija volumna nujna
+utihnite malenkost
+to boli v ušesih
+tudi meni je to preveliko
+postavi ga na minimum",audio_volume_down,True
+"samo nežno prosim
+nič več takega kričanja
+tišina je zlata
+poskrbi da ne bo preglavno
+razmisli o manjšem izhodu
+morda malce umiri tvoj mikrofon",audio_volume_down,True
+"Želim več miru
+Zveni kot alarm
+Prosim ne poveličajevanja
+Manj decibelov, prosim
+Uredujanje avdio nastavitve – nižje
+Odpovejmo se pretiranemu hrupu",audio_volume_down,True
+"Prosim, naredi to bolj prijetno za ušesa.",audio_volume_down,True
+"Prosim, rahlo znižaj glasnost.",audio_volume_down,True
+"malce nižje s tistim zvokom
+ne toliko glasno
+prosim za manjšo jakost zvoka
+še malček potihanje
+tole je kar zelo glasno
+razmisli o tišini",audio_volume_down,True
+Utišaj to vsaj za polovico.,audio_volume_down,True
+"poskrbi da bo to milejše
+ohladiti signal
+malo manj močno
+poiskati ravnotežje v zvoku
+prijeten ambient
+najdi tiho stran",audio_volume_down,True
+"še nižje s tistim
+zamenjšaj intenzivnost zvoka
+umiri se malček
+beri počasnejšo melodijo
+pomanjkanje decibelov
+kaj če bi bilo mirneje?",audio_volume_down,True
+"Glasba je premočna, lahko jo umiriš?",audio_volume_down,True
+"malce potlači volumen
+ne toliko glasna
+malo nižje s tistim zvokom
+zazgej glasnost za malenkost
+postavi glasnost nizkeje
+utihuj",audio_volume_down,True
+Znižaj intenzivnost zvoka.,audio_volume_down,True
+"Slišim te odlično, lahko si bolj umirjen/a.",audio_volume_down,False
+"Manj decibelov, prosim.",audio_volume_down,True
+"Ne sliši se tako dobro, ampak zdaj me boli glava od te glasnosti. Zato nižaj.",audio_volume_down,True
+"Volumen dol!
+Samo en korak navzdol z glasnostjo.
+Poenostavi zvok.
+Tišina mi ugaja več kot ta glasnost.
+Malo umiri ton.
+Pusti me v miru s tem ropotom.",audio_volume_down,True
+Ugasni tisto ropotašenje.,audio_volume_down,True
+"malce potlači ton
+ne me več glušiti
+pomanjšaj jakost zvoka
+dosti imam tega ropota
+ugasi to preveliko godrnjanje
+še nižje s tistim zvokom",audio_volume_down,True
+"zvok je previsok
+znižaj intenzivnost zvoka
+tišina bi bila dobrodošla
+postani bolj umirjen ton
+pomanjkanje decibelov
+pomiri avdio",audio_volume_down,True
+Lahko bi bil zvok bolj subtilen?,audio_volume_down,True
+"prosim potlači avdio
+hočem da se umiri
+samo šepet želim
+upočasni zvok
+dovolj že imam tega ropota
+bodi bolj blag zvok",audio_volume_down,True
+Zmanjšaj intenzivnost zvoka.,audio_volume_down,True
+"malce potiši
+glasba je premočna
+sproti znižaj glasnost
+bi lahko bil zvok nižji?
+združi se s tišino
+utihneva",audio_volume_down,True
+"znižaj glasnost malenkost
+bi lahko zmanjšal/a glasnost?
+utihni za trenutek
+prosim potlači zvok
+ne toliko glasnosti
+malo bolj tiho",audio_volume_down,True
+"malce nižje s tvojim glasom
+bi lahko bil bolj umirjen ton?
+ne toliko ropota
+zelo mi moti ta glasnost
+ubogi ušesa
+dovolj že imam tega hrupa",audio_volume_down,True
+"Dovolj že imaš, zdaj pa pomanjšaj ton.",audio_volume_down,True
+"Malo umiri sistem, pls.",audio_volume_down,True
+"malce potlači volumen
+utihne prosim
+spusti glasnost
+še nižje prosim
+dovolj že tako sliši se
+tole preveč kriči",audio_volume_down,True
+"sproti zmanjšuj glasnost
+ne meči toliko v uho
+bi lahko bil bolj umirjen ton?
+postopoma zniži avdio
+pomiri ta zvuk
+dosti že slišim",audio_volume_down,True
+"Glasba je premočna, znižajte jo.",audio_volume_down,True
+"Glasba je premočna.
+umiri ta šum
+nekaj manj decibelov
+ton se umirja
+slišim previsoko frekvenco - ugasni jo
+izklop zvonjenja",audio_volume_down,True
+Potrebujem manj slišati.,audio_volume_down,True
+bodi bolj umirjen s tvojim glasom,audio_volume_down,True
+"Zvok je kar preglašen, prosim za popravek.",audio_volume_down,True
+"Zmanjšaj volumen, prosim.",audio_volume_down,True
+"bodi rahlejši
+samo za malenkost umiri zvonjenje
+nizka raven zvoka, prosim
+bolj nežno
+nekoliko manj decibelov
+pomagaj nam poslušati brez bolečin",audio_volume_down,True

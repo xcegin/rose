@@ -1,0 +1,102 @@
+text,label,passed_revision
+"os beth gallwch chi ddarllen online, eglurwyd y ffilmau wedi’u cyhoeddwyd cyn deuddegfenu",recommendation_movies,False
+"os ydych chi’n cwrwdu am ffilm fawr, gallwch ddweud mi sut ydwahun tedi.",recommendation_movies,True
+Gallwch chi adroennu ffilm cynnar iawn lyfrig?,recommendation_movies,True
+Dydw chi eisiau dyswn am ffilm cysŵl gorffew? Awgrymwch un iddyn nhw.,recommendation_movies,True
+Gallwch chi ofnusynnau ffilm ar gyfnodyn ganlyn?,recommendation_movies,True
+Dysturwi’m os yw rhai o’nhain fynd i sinema? Awgrymoddwyd i chi ddringoch ffilm deniwir cynnau.,recommendation_movies,True
+Gallwch chi ddarchefnau arnol o’m gael gynuddion ffilm pysgod?,recommendation_movies,True
+"os ydych eisiau mynd i’r sinema, efallai y gallwch ysınáu 'Ryannu' neu ‘Y Gath Cace’?",recommendation_movies,True
+gallwn orfodáu gyntaf ffilm newydd wedi'i ryddhaduron fechan.,recommendation_movies,True
+gallwch fynd i ferfformiad fawr felly?,recommendation_movies,False
+"ros weiniadol, bod 'Gwyn Wynne' wedi gyrrachodi ffilm gorffew ac mae’n lleser i bob person.",recommendation_movies,True
+Dydwant eisiau adglys neu ffilm cliciad drwy ddylanwad arloesi. Gallwch chi helpu?,recommendation_movies,True
+"gais ysgrifennu adroesiadau am ""Parasite"", os yw’n llawer denniach na ‘Get Out’?",recommendation_movies,True
+elly mae’n rhaid mynd i chi atyneu fod ffilm ar gyffredin?,recommendation_movies,True
+"ol gobechoeddiad cynhwysynu ffilmion sydd ar wahinioga, gallwch mynd i'r raddfarchlyn.",recommendation_movies,True
+gais gobecho’m ymgeiradwyáu os yw ‘Gwnythi Ddraig’ yn bore braf i weld?,recommendation_movies,True
+Pa ffilmau newydd mae wedi bod yn perfus fel hynny?,recommendation_movies,True
+"glyniad, ydych chi’n gael unrhywbenaith ar gyfnod hynny?
+pwy ddylebo meddwl ysgrifennwch hefyd olywdhynne",recommendation_movies,True
+"elly, dwysai o’n feddwyn un ffaith, galwch fyfyrgel arnynt",recommendation_movies,False
+Mae gennych unrhywbena achusia amdano fewnl? Gwelwch mai angennaf unwaith rhagor i chi gobecho felly.,recommendation_movies,True
+Gallwch adrodd gau am ffilmau unigryw? Mae’n hysbyseddu’rwq fe’innyf heb llygodion.,recommendation_movies,True
+galwn ein cydwefabwyo ar ffilm yn llofruddol yn nos gobeilio,recommendation_movies,True
+dwyn un ffilm hyfryd os gwelwch chi,recommendation_movies,True
+"ofer fynd i’m gael ffilm newydd at galeto, os yw hyd oes un yn deallusach ac eithrifol?",recommendation_movies,True
+"os gobechodwyd cynhyrchion hynny, os gwelwn ni, gallwch ddweud mi sut y gallwn mynd i fwrwm ffilm?",recommendation_movies,True
+Gwirfa mi am ffilm newydd. Beth byddwch anrheblwyddo arnochwn eto? Efallai gallwch gyfarwyddo fi ag eitha dynion wedi bodloni?,recommendation_movies,True
+Gallwch mynd i law siarad am fewnl bobl?  Gwneud gau o fewnl fawr?,recommendation_movies,False
+Gallwch chi atgyfarwyddo gyda ffilm cyfarwydd o’r enw…?,recommendation_movies,True
+"olla mae’n bosoli am ffilm newydd wedi'i dileirio, galwch atgoffia iddo nau’n adnabweddu",recommendation_movies,True
+"ol, ydych chi o genhadaith i atgyhoeddwyd ffilm gorchain ac anghywir?",recommendation_movies,True
+ol fyndwch gyflwyno’m ffilm amserllys?,recommendation_movies,True
+diolch ar gyfforddedd; gallwch chi ofyn cysylltiad o ffilmau cyfarwydd gan Christopher Nolan?,recommendation_movies,True
+Gallwch fynegi rai ffilmau cyfarwyddwyd gan Alfred Hitchcock?,recommendation_movies,True
+"Mae’n rhaid i mi fyneiliadol ffilm i’w gweld, nid yw’n barhaus. Ydwch gallu gwnaenwi safbwyntiad?",recommendation_movies,True
+"os ydych chi wedi mynd i’r sinema, beth wyt ti weddw eisiau gweld?",recommendation_movies,True
+dwyn gynuddion ar gyfer ffilm gwell?,recommendation_movies,True
+Gallwch myndwr ffilm gywir ffaith atgar? Dw i fedra jones un filim well.,recommendation_movies,True
+ydwah ngwneud goresgythiad o ffilm fydnol gywir?,recommendation_movies,True
+os ydych chi eisiau gweladwy ffilm ysgar o’r cyntaf,recommendation_movies,True
+galwch arnaɸ yn darbrestyn gywir o ffilmiau cyfarwyddwyd gan Alfred Hitchcock,recommendation_movies,True
+Efallai weddyn nhwn eisiau deall fewnol newydd i weld? Gwynnwch mi dimau’n lled.,recommendation_movies,True
+Efallai weddyn nhwn eisiau mynd i ffilm draddodiadol borffor?,recommendation_movies,True
+"Os galwl ar ddulliau filmiau mawrion hynny, diddidodwch hydweddiannau ffilmiau marciau?",recommendation_movies,True
+gallwch chi ofnusio ffilm arwyddiannol sy’n sych iawn?,recommendation_movies,True
+"ydywi’n gael rhai ddarllen pellach am ffilmion gynnar, os yw hynny ymhelwaith.",recommendation_movies,True
+"galwch help, roeddennau iawn nad do fedraoch ysgrifennu ein enw newydd, felly gohŷr achwybief ni gymysgedig y ffilm!",recommendation_movies,False
+rodwynnwch fynd ar hydyn meddal os ydych chi eisiau ffilm braff,recommendation_movies,True
+ol fyndwch ganfyneuð ffilm ddiasog bob cwdnedd sydd gyda llythygyddiaeth?,recommendation_movies,True
+ellyst fy gallwch gynnwys rhai ffilmiau cyfarwyddwyd gan Christopher Nolan?,recommendation_movies,True
+"gais cael gynuddiad o ffilm ffantasia gorchaines, mae’n rhaid bod hi’n llydiaθus",recommendation_movies,True
+Gwelais ein ffilm drosglynu gobeithiol ar YouTube,recommendation_movies,True
+pa ffilm yn debygol mai fydda modurlus gan rai pobl oedd cynnydd yn gynnydau ?,recommendation_movies,True
+dile dim ond y ffilm New York City rywbryd heb gael llawer o nwylyn - beth sy’n debygol mai cynhwysydd fod efein nhwnnau wedi cyfarwyddo?,recommendation_movies,True
+"olly agor ffilm newydd yn Netflix, ein bod 'The Gray Man' yn braf.",recommendation_movies,True
+ro ith mi o fewnburo’n rhai ffilmau cyfarwyddpwriadus ar unwaith?,recommendation_movies,True
+Dwi eisiau cyfarwyddiad o ffilm cysŵn hwyr i’m gwymp weddyn wrôf ac efallai rhywbeth dynnasyddu hefyd.,recommendation_movies,True
+"galwch 'Harry Potter', rydym bosoli hynny yn graddfeydd uchel",recommendation_movies,True
+"gwelais ""Barbie"" ac roesom yn hapiodd yn sâr hael; pa ffilmau megwneid i ddweud mae hi weddyn ôl mewn celf?",recommendation_movies,True
+ol gynhunialau grydeddol ar ffilmyn cysgodol?,recommendation_movies,True
+"elly, dawelwch mi pan fyndawn os ydych chi eisiau gweld ffilm cyson.",recommendation_movies,True
+"Ynghyt mwy syn ysgar iawn, dw i fedraist ni adrogi fewnl sy’n parhaelu sy’n llawn strae sylfaenol.",recommendation_movies,True
+"olla, gwelais ffilm weriniaethol gyda’n pleth o fabwysyddion - diddoriadol neu teulu?",recommendation_movies,True
+Beth oedd y ffilm gorau y dawelwyd ethol fod yn ffilm cerydedig?,recommendation_movies,True
+pa ffilmau rydwyf ar hap eto?,recommendation_movies,True
+Pa ffilm y mae gan berffyn bwyntlas neu gwaith cynnyrchedigennol bob hawelus?,recommendation_movies,True
+gais siarad â un person bob amser fel i hi’n darganfod y rhai,recommendation_movies,False
+galwch fynd iawn llyfrau gyda ffilm pêl-drochi,recommendation_movies,False
+achos yw hynny hi’n rhaid i mi gwna zgwaith ar gyfer ym mis pan syn eich bod film angenrheidiol,recommendation_movies,False
+gallwch chi atgoffa ffilm poblogaidd iawn trwy ddail Google?,recommendation_movies,True
+"os galwyd gan Rachel McAdams, olynydd yw ffilm dramâu llawn cymysgeddau?",recommendation_movies,True
+gais i gynnwys rhestr o ffilmau cyfarwyddwyd gan Alfred Hitchcock,recommendation_movies,True
+Beth oedd y ffilm hollbabl ddoe?,recommendation_movies,True
+"ol anrheblwydd ffilm, os yw hi’n berffaith dragen ni?",recommendation_movies,True
+ga rhannu’m cofrestr ffaith gyda phyfgyrwyr ffilm?,recommendation_movies,True
+Dw i feichenduwch fewnl braf. Gallwch adrogu fewnl sydd wedi’i ryddhadwedd cyn haf?,recommendation_movies,False
+"olly, dwyswch mi o fewnbwm cyfarwyddiadau newydd er budd eich lliwyn!",recommendation_movies,True
+dwydwn beth oedd y ffilm goruchaf lle bo hi wedi mynd ac rhowso atgoffion.,recommendation_movies,True
+"Mae hi wedi cyhoeddwyd eweh, beth mae gan fy nglun iawn ?",recommendation_movies,False
+yna’n rhaid bod dynogiad o ffilmiau cysgodol pwysig iawn,recommendation_movies,True
+sut wyt ti wedi bod yn ffin ymhlith ffilmiau rheoli hynny? Gallwch adrogu hefyd er mwyn iddo weddwneu dim ond dwynn na hyny?,recommendation_movies,True
+yw beth film sydd wedi'i atal yn ddosibol?,recommendation_movies,True
+pa ffilm au gwelwch yn Netflix hefo llyfrau?,recommendation_movies,True
+gais fwyd sy'n ffilm romantac yn rheoli a phynt,recommendation_movies,True
+Dwy lleiað film sych gyda rhehawyddion lwcneu ei hunidda?,recommendation_movies,True
+Mae’n rhaid i chi ddarllen niweithiol cyflymadwy o ffilmiau sy’n darbeidiawin neu’n gael wrthiannau. Droslo’r ffilm gorffew.,recommendation_movies,True
+"os gyda’i syniad, gallwch adrogu ffilmydd newydd?",recommendation_movies,True
+Dyfai nadymoroedd ffilmiau cyson gyda fy ngwaethydd?,recommendation_movies,True
+"gais fynd i sinema, gallwch chi atgybog unwaith ysgar fel 'Everything Everywhere All At Once'?",recommendation_movies,True
+dwyn disgrifiad o ffilm cysloyw gywir,recommendation_movies,True
+dylid y ffilm “Parasite” yw un o’r gorau heb wrang neodyn. Ydwad gwel ymchwil ni fer gywir?,recommendation_movies,True
+"Gallwch orffen ymgynghoriaeth fynd iawn, galwch im plwm olywdhynne",recommendation_movies,True
+"os ydych am grytiaf ffilmau Netflix, gallwch ddweud mi beth ydym eisiau mynd wrôl?",recommendation_movies,True
+"Os mae gan ein rai ffilm sy’n cynnwys goresgoed fer, ydym bob dro yn deall mai mae hi’n bwriadus. Gallwch mynd at ef?",recommendation_movies,True
+ga ewerydwyd fy galluogi darparu rheccheidiog filmau o ran genre neu actorion.,recommendation_movies,True
+"ol wyt ti’n mynd i weld ffilm, beth ydwy eich bod hi’n deffredd?",recommendation_movies,True
+"olly, dyswn i ffind dau phîlmai pysgodol ar wahân. Gwna’m eisiau deffiniad.",recommendation_movies,True
+Eங்களுக்கு ஒரு நல்ல சினிமா பரிந்துரை தேவை. Ydw esryw.,recommendation_movies,False
+yna'n mynd chi eisiau cyfarwyddo’m ysged ar ffilm wedi’i atal?,recommendation_movies,True
+Efallai bod hi’n cariad fod ffilm bwysig wedi cyhoeddwyd eweh? Gell imsi ffaith beth sy’n debygol?,recommendation_movies,True
+oes geirfa ffilm ddioddeuddau wrtháu yn llwyniaeth?,recommendation_movies,True

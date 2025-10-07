@@ -1,0 +1,426 @@
+text,label,passed_revision
+"pot să cer un pic de liniște sonoră?
+sunetul e deranjant, reduce-l
+vocea este puternică, oare ai putea diminua intensitatea?
+am nevoie de mai puține decibeli acum
+diminueaza putin volumul televizorului
+poti sa dai sunetul mai domol?",audio_volume_down,True
+"reduce intensitatea sonoră
+nu e nevoie de atâta gălăgie
+mai puține decibeli
+sunetul este deranjant, poți scădea?
+încetinește muzica
+am nevoie de liniște, reduce volumul",audio_volume_down,True
+"volumul este exagerat de puternic, diminuează-l
+am nevoie de liniște, lower the volume
+ajustează sunetul ca să fie mai blând
+îmi bate în cap sunetul ăsta, fă-l mai silențios
+volemul sus nu imi place, vreau sa il micsorez
+o rugaminte mica - scadeti volumul",audio_volume_down,True
+"mutează un pic volumul ăsta
+încetează cu gălăgia asta, volume down!
+aproape că țipă, dă volumul mai jos
+ajustează nivelul sonor, pare exagerat
+scade putin sunetu'
+ridică vocea dar nu atât de mult, reducerea ar fi ideală",audio_volume_down,True
+"mai puțin zgomot, te implor",audio_volume_down,True
+"potrivește volumul, e deranjant
+e prea zgomotos aici
+nu se aude bine dacă este atât de tare, scade-l
+apasă butonul pentru diminuare
+am nevoie de liniște, reduce volumul
+vocea ta răsună, vorbește mai încet",audio_volume_down,True
+"volum zero dacă se poate
+asta doare la urechi, șterge tot sunetul
+micsoreaza pana aproape de silentiu
+vreau doar susur, nimic mai mult
+lasă-mă să mă concentrez, fără distragere auditivă
+apasă butonul mute urgent",audio_volume_down,True
+"mai încet cu muzica, mă deranjezi",audio_volume_down,True
+"nu aud bine din cauza volumului mare, îl poți reduce?
+sunetul e deranjant, fă-l mai slab
+pot scădea un pic volumul pentru tine?
+pune volumul mai jos, mulțumesc
+ai putea regla volumul spre minim?
+vocea ta este foarte puternică, vorbește mai ușor",audio_volume_down,True
+scade intensitatea sonoră,audio_volume_down,True
+"ești sigur că trebuie să fie atât de tare? Scade-l, te rog.
+sunetele sunt copleșitoare, ajustați setările audio
+vorbește mai blând, nu țipa așa
+asta e tortura auditiva, opreste sau micsoreaza volumul
+volemul maxim e inutil, fa-l mai suportabil
+vreau sa aud doar ecoul vocii tale, reduce restul",audio_volume_down,True
+"sunetul e cam puternic, poți să îl mai dai înapoi?",audio_volume_down,True
+"sunetul este deranjant, diminuează-l
+asta doare urechile, fă-l mai liniștit
+aproape că urlă aparatul, scăde volumul imediat
+am nevoie de liniște, te rog nu cânta atât de tare
+micișoreaza putin sunetul ca ma concentrez
+lasă-l pe mute dacă poți, altfel mai încet",audio_volume_down,True
+"e cam strident, ajustează volumul
+nu pot auzi ce spui din cauza volumului mare
+mute please!
+scoate sunetul afară
+am nevoie de tihnă, scade volumul
+ajusteaza sonorizarea sa fie mai blanda",audio_volume_down,True
+"e cam puternic, poți reduce sonoritatea?",audio_volume_down,True
+mai încet cu sonorul,audio_volume_down,True
+"taci puțin cu gălăgia asta, te rog
+sunt sensibil la sunete tari, reducerea ar fi apreciată
+îmi bate capul, pune volumul mai mic
+lasă-mă să mă concentrez, nu face atâta zgomot
+asta doare urechile, mai ușor cu difuzoarele
+gata cu bubuiturile astea! Scade volumul imediat!",audio_volume_down,True
+"ajustează volumul pentru mine, e prea mare
+reducere urgentă a decibelilor, te implor
+gândește-te la vecini, setează o valoare mai joasă
+cântările astea sunt insuportabile, oprește sau mai încet
+zgomot inutil, diminuarea lui ar fi binevenită
+poți face ceva cu amplificatorul?",audio_volume_down,True
+"volumul este exagerat de puternic, ajustează-l
+tonul acesta îmi irită timpanele, fă ceva
+taci acum!, adică scade volumul
+vocea ta răsună prea mult, vorbește mai domol
+pune radioul pe minim
+dezactivează amplificatorul, parcă explodează",audio_volume_down,True
+"dai drumul la un sunet mai slab?
+vorbești ca și cum ai fi într-un stadion!
+taie din decibeli, te implor
+sufocă acel zgomot infernal
+pune-o pe silențios
+diminuează puterea difuzoarelor",audio_volume_down,True
+"volumul parcă explodează, nu îl poți face mai mic?
+scade putin sunetul ca sa pot auzi ce spui clar
+ajusteaza volumul, ma doare capul
+e atat de tarie incat vibreaza totul
+fii amabil si micsoreaza volumul imediat
+inceteaza cu galagia asta, diminueaza sunetul",audio_volume_down,True
+potolisește un pic zgomotul acesta,audio_volume_down,True
+"asta e prea insistent, mai pune ceva subtil
+micișoreaza putin sunetul televizorului
+ajustează nivelul sonor al aplicației
+dă volumul în șoaptă
+suficient deja, lasă-l așa (implicând că e suficient de mic)
+fii atent/ă la urechile mele, volume down please!",audio_volume_down,True
+"fii amabil și coboară volumul
+îmi bate capul, nu pot suporta acest nivel sonor
+mutează puțin sunetul
+pune-l pe silențios, dacă poți
+diminuează puterea difuzoarelor
+volemul pare exagerat de mare",audio_volume_down,True
+"pot scădea un pic volumul?
+fii bun și taie din decibeli
+nu aud bine cu volumul așa mare, pune-l mai mic
+sunetul e deranjant, îl pui mai ușor?
+apasă pe butonul de minus
+micișorează sunetul televizorului",audio_volume_down,True
+"potențial deranjant, diminuează sunetul
+nu aud bine cu el așa de tare, fă-l mai slab
+aproape că mă doare capul, volum mai mic vă rog
+sunt sensibile urechile mele, ai putea să cobori volumul?
+ajustează nivelul sonor către o valoare inferioară
+încercăm să fim discreți, dă volumul jos, te implor",audio_volume_down,True
+reduce intensitatea sonoră,audio_volume_down,True
+pot să scad un pic volumul?,audio_volume_down,True
+"aproape surd sunt asa, fa ceva
+lasa si altii sa se odihneasca
+mod silentios acum
+apasati butonul pentru diminuarea volumului
+ma deranjeaza acest ton puternic
+sparge geamurile, calmeaza-l!",audio_volume_down,True
+"scoate sunetele alea enervante
+opreste cacofonia asta instantaneu
+reducere urgenta a decibelilor
+volumul acesta imi provoaca migrene
+simt vibratiile pana in stomac, micsoreaza
+hai cu un ton mai subtil, te imploram",audio_volume_down,True
+mai taci din boxe,audio_volume_down,True
+"volumu’ jos repede
+pune-l pe silențios dacă se poate sau măcar mai încet
+gata cu bubuitul, scăde volumul acum
+e sufocant de tare, oprește efectiv sunetul
+foarte insistent, ai putea sa dai drumu mai usor?
+sunt sensibil la zgomot, micsoreaza imediat",audio_volume_down,True
+"sunetul e prea puternic, îl pui pe o treaptă inferioară?",audio_volume_down,True
+"volumul mai mic, please",audio_volume_down,True
+"ține-l sub control, volume down please
+foarte agasant, scoate din decibeli
+prea mult zgomot pentru mine acum
+vreau să pot auzi gândurile mele, redu volumul!
+intensificarea este inutilă, scade-o
+pune aparatul pe modul silențios sau cel puțin mai ușor",audio_volume_down,True
+reduce intensitatea sunetului,audio_volume_down,True
+"taci știe cineva cum merge redus volumul?
+vrea si vecinu liniste, mai domol cu muzica
+cam gâtuit sunt, lasă sunetul să respire
+parca esti megafon, scadeti sunetul va rog
+doar o sugestie... mai putin decibeli
+vreau pace, da volumu' spre zero",audio_volume_down,True
+"aproape explodează, dă volumul mai jos
+foarte insistent, redu sunetul imediat
+îmi bâzâie capul de la atâta gălăgie, scădeți volumul
+un pic mai liniște, te rog, redu volumul
+am nevoie de tihnă, diminuează sunetul
+ajusteaza sunetul sa fie mai slab",audio_volume_down,True
+"acesta este mult prea tare, trebuie redus
+opreste stridenta asta
+aproape surdește, pune-l mai încet
+dai cu bâta-n baltă cu atata galagie
+moderează volumul, te implor
+scoate acel țipăt infernal! (regarding sound/volume)",audio_volume_down,True
+"liniștește aparatul ăsta, te rog!",audio_volume_down,True
+"apasă butonul de scadere a volumului
+scoate acel sunet strident
+mute it, if possible, or lower its intensity considerably
+lasă aparatul ăsta să taca odată
+taci! - context dependent but can imply lowering sound significantly
+vrea cineva liniște... volumu' jos!",audio_volume_down,True
+"sunetul e cam puternic, poți scădea?",audio_volume_down,True
+"liniștește aparatul, e prea tare",audio_volume_down,True
+"sunt sensibile urechile mele, reduce volumul urgent
+asta nu se poate asculta așa, trebuie dat mai încet
+ajută-mă să scad volumul, nu mă descurc
+pune muzica mai liniștită
+am nevoie de tihnă, coboară volumul
+îmi bubuie capul, redu imediat!",audio_volume_down,True
+"e cam zgomotos, poți să scazi?",audio_volume_down,True
+"ai uitat că sunt aici? Reduce volumul!
+vorbești ca și cum ai fi într-un stadion, redu sunetul
+parcă ești la concert, dar eu acasă... redu volumul
+gata cu bubuiturile astea, volume down please
+pune mâna și trage de butonul de volum în jos
+stop bombardamentul auditiv, redu volumul",audio_volume_down,True
+"e cam puternic, poți reduce?",audio_volume_down,True
+"opreste galagia urgent
+taci , te rog !
+acusticul e prea ridicat
+mute please
+redactează sunetul
+calmează-te puțin",audio_volume_down,True
+"ai putea face ceva ca să fie mai tăcut aici?
+diminuează amplificarea sunetului
+asta e prea agresiv auditiv, reglează volumul
+cobora tonul vocii tale, te rog
+zici că explodează, fă ceva!
+mi s-au făcut urechile praf, redu volumul urgent!",audio_volume_down,True
+"sunt sensibil la sunete, te rog ajustează volumul
+ține cont de vecini si micsoreaza putin
+reglează volumul ca să nu trezești copiii
+scade puțin din decibeli
+tonul actual îmi irită urechile
+vreau să aud doar șoptit",audio_volume_down,True
+"coborârea volumului ar fi ideală
+ai grijă la vecini, poate îi trezești, șoptește prin boxe
+asta e ca un jet sonic, oprește bombardamentul auditiv
+nu vreau să chem poliția acustică, redu sunetul
+un pic mai blând, te rugăm
+volum minim, mulțumesc anticipat",audio_volume_down,True
+"sunetul e cam puternic, poți să îl reglezi?",audio_volume_down,True
+"pune muzica mai în surdină
+volemul ăsta îmi distruge timpanele!
+aproape că țipă, redu volumul urgent!
+foarte mult zgomot, ai putea ajusta nivelul sonor?
+zici ca esti intr-un club, micsoreaza putin
+linisteşte-te acum! Volumul jos!",audio_volume_down,True
+"asta e mult prea tare pentru mine, te implor fa-l mai usor de suportat
+scoate putin din decibeli, please
+poti face ceva legat de diminuarea volumului?
+parca explodeaza difuzoarele, dai volumul inapoi
+as aprecia daca ai putea diminua puterea sonora
+lasa si altii sa se odihneasca, redu sunetul",audio_volume_down,True
+"sunetul e prea puternic, îl reduc și eu dacă nu vrei.",audio_volume_down,True
+"un pic mai jos cu volumul, mulțumesc anticipat
+simt vibrațiile până în stomac, te rog reducerea volumului
+reglați sonorizarea, dar spre minus
+nici nu pot auzi ce spun alții așa, taie din volum
+vreau sa ma concentrez, deci ajuta-ma cu un volum mai mic
+silence is golden, so decrease it",audio_volume_down,True
+"volumul puțin mai mic, please",audio_volume_down,True
+"scade imediat volumul
+stop zgomot
+aproape nimic sunet
+închide orice emisie acustică
+nici măcar o șoaptă
+zero db, urgent",audio_volume_down,True
+"nu vreau să mă sperii, redu volumul brusc
+tonul este agresiv, calmează-l prin reducerea volumului
+vocea ta răsună prea tare, reglează volumul
+asta doare urechile, te rog șuieră un pic
+sufocant de tare, lasă volumul jos
+exces de amplificare, corectează volumul",audio_volume_down,True
+"mai puțin zgomot, te rog",audio_volume_down,True
+"poate ai putea regla fin volumul spre o valoare inferioara
+tonul este neplăcut de înalt, redu volumul vocal
+lasă-mă să mă concentrez, volume down please
+simt că mi se sparg timpanele, coboară sunetul
+reduce nivelul audio al difuzorului
+ar fi minunat dacă l-ai pune pe modul silențios acum",audio_volume_down,True
+"oprire sunet
+taci acum
+fără voce puternică
+pune-o pe mut
+scoate din difuzor
+silenzio subito (italian influence - sometimes used colloquially)",audio_volume_down,True
+"volum minim
+foarte tare, nu pot auzi bine altceva
+mai slab cu sunetul
+cât de mult poate coborî volumul?
+ajunge așa, mulțumesc
+apasă butonul pentru diminuare",audio_volume_down,True
+"sunetul e excesiv, reglează-l imediat
+vocea ta răsună puternic, vorbește mai liniștit
+pare că explodează ceva, calmează volumul
+am nevoie de tihnă, nu de concert, diminuați sunetul
+reduce puterea difuzoarelor
+lasă-mă să mă concentrez, pune muzica mai în surdină",audio_volume_down,True
+mai încet cu muzica asta,audio_volume_down,True
+"aproape n-aud, dar e suficient...acum chiar prea tare
+modifică setările pentru un output mai slab
+tonul actual îmi provoacă disconfort
+schimbă profilul audio spre unul silențios
+diminuează puterea difuzoarelor
+volum minimal, please!",audio_volume_down,True
+pot să scad puțin din volum?,audio_volume_down,True
+"liniștește aparatul ăsta, te rog",audio_volume_down,True
+"am nevoie de liniște, reduce volumul imediat
+oprirea sunetului ar fi ideală, dar măcar mai încet
+ajusteaza volumul sa fie mai discret
+poti pune muzica mai infundat?
+vorbesti foarte tare, incearca o voce mai blanda
+taci putin, nu pot auzi ce spun ceilalți",audio_volume_down,True
+nu se poate mai silențios?,audio_volume_down,True
+"volemul e dat peste cap, ajusteaz-il spre minim
+pune telefonul pe silențios sau cel puțin mai încet
+scoate acel țiuit infernal, reducerea volumului ar ajuta
+vorbești ca și cum ai fi susurat dar totuși prea tare, echilibrează
+ai putea sa dai drumul mai usor la aparat?
+tace mai mult",audio_volume_down,True
+"potențial deranjant, redu volumul
+sunetul e prea puternic, ajustează-l
+mai ușor cu volumul, mulțumesc
+coborâre nivel sunet, vă rog
+nu aud bine din cauza volumului mare, reduce-l
+diminuează decibelii",audio_volume_down,True
+"oprește muzica sau măcar mai încetinește-o
+sunt sensibili la zgomot, te rog pune mai încet
+vocea ta e foarte puternică acum, vorbește mai ușor
+reduce nivelul sonor al televizorului
+fii amabil și coboară volumul
+îmi bate capul, dă volumul mai slab",audio_volume_down,False
+"apasă butonul pentru scădere
+vrea cineva să dea drumul la tăcere?
+tonul e agresiv, calmează-l
+reglează volumul spre minim
+lasă-mă să mă concentrez, redu sunetul
+ai grijă la urechile mele, nu bate așa tare",audio_volume_down,True
+fii amabil și scade intensitatea sonoră.,audio_volume_down,True
+"potrivește volumul, e prea puternic
+sunetul deranjeaza, reduce-l un pic
+fii amabil și coboară volumul
+nu aud bine din cauza volumului mare, diminuează-l
+vocea ta este foarte tare, vorbește mai ușor
+am nevoie de liniște, redu volumul televizorului",audio_volume_down,True
+"mai încet cu sonorul, te rog",audio_volume_down,True
+"aproape surdezesc, scade urgent volumul
+dacă continui așa, voi pleca
+gata, chiar prea mult pentru mine, mută volumul la minim
+începe să devină insuportabil, reglează intensitatea
+vă implor, scoate acel zgomot enervant
+un pic de considerație ar fi apreciată - redu volumul!",audio_volume_down,True
+"potrivește volumul, e deranjant așa mare
+sunetul este exagerat de puternic, ajustează-l
+nu aud bine din cauza ecoului, dă mai ușor
+fii amabil și taie din decibeli
+vocea ta răsună prea tare, coboară nivelul
+încetează cu gălăgia asta, volume down!",audio_volume_down,True
+"ajusteaza volumul sa fie mai discret
+ai putea sa il faci mai blând?
+volumul mă distrage
+coborârea volumului ar fi apreciată
+pare că explodează, reduce imediat
+lasă-mă să aud gândurile mele, taci! (referential to volume)",audio_volume_down,True
+"oprește gălăgia asta, volume down!
+sunetul e deranjant, scade-l un pic
+pot obține o variantă cu volum redus?
+nu aud bine din cauza volumului mare, te rog ajustează-l
+fii amabil și reduce nivelul sunetului
+aproape surzesc, pune volumul mai încet",audio_volume_down,True
+"volumul mai mic, vă rog",audio_volume_down,True
+mai încet cu sunetul,audio_volume_down,True
+"se aude prea tare aici, te rugăm ajustați
+redus pana simt eu că este ok
+asta doare urechile, micsoreaza volumul
+vrea cineva sa isi protejeze timpanele ?
+scadeti putin muzica , va rog !
+opreste amplificatorul .",audio_volume_down,True
+"ar trebui sa fie mai linistit
+vorbesti prea tare pentru mine
+tonul tau ma sperie, redu-l
+ajustează setările sonore, mai slab
+audio output - decrease it now
+vrem si noi sa ne odihnim, lower sound level",audio_volume_down,True
+"coborâre nivel sonor
+reglează spre stânga
+mai puțin zgomot, te rog
+senzația auditivă e copleșitoare
+diminuează puterea semnalului audio
+lasă-mă să aud și eu ceva",audio_volume_down,True
+"aproape surzesc, te rog șuieră mai încet
+reduce nivelul sonor imediat
+încetează gălăgia asta, te implor!
+un pic mai slab cu muzica, mulțumesc
+nu aud bine cand e asa tarziu
+ma doare capul, micsoreaza tonul",audio_volume_down,True
+"micsoreaza output-ul audio
+ai posibilitatea sa reglezi intensitatea sunetului catre valori inferioare?
+volumul actual afectează concentrarea mea
+prefer un ambient acustic mai relaxat, therefore less sound
+putem avea un test rapid cu un ton mai linistit?
+tonuri mai joase ar fi preferabile",audio_volume_down,True
+"volumul puțin mai mic, te rog",audio_volume_down,True
+"liniștește aparatul, redu volumul acum
+silencează puțin mediul ambiant, diminuând volumul
+vrea să se rupă totul, redu sunetul urgent
+lasă-mă să gândesc, nu pot cu atâția decibeli
+e sufocat aerul de sunet, reduce-l
+intensitate excesivă, ajustați negativ",audio_volume_down,True
+"ești mult prea insistent cu sunetul, diminuează-l
+coborați frecvența acustică, vă implor
+gândește-te și la vecini, setează un volum decent
+sunt sensibil la zgomot, te rog fii atent
+reducerea amplitudinii sonore s-ar simți excelent
+zici ca vrei sa spargi timpanele",audio_volume_down,True
+"sunt deranjat de volumul acesta mare
+vocea ta e foarte puternică, vorbește mai încet
+nu aud bine din cauza volumului prea ridicat, ajustează-l
+îmi pare rău, dar muzica este mult prea tare
+am nevoie de liniște, redu sunetul
+pune volumul pe silentios, te rog",audio_volume_down,True
+pot să dau volumul mai jos?,audio_volume_down,True
+"aproape surd sunt, fa sa fie mai slab
+volumul maxim ma scoate din minți
+scoate acel țiuit infernal, volumul jos!!
+gata, gata, oprește țipetele aparatului
+mute please... sau cel putin micsoreaza
+zgomot inutil, diminueaza-l te rog!",audio_volume_down,True
+"dă volumul pe mute
+fii amabil și taie din zgomot
+sună prea puternic, poți reduce?
+liniștește aparatul ăsta
+încetează cu bubuiturile astea
+vocea este foarte tare, oare poți diminua?",audio_volume_down,True
+"volumul mai mic, te rog",audio_volume_down,True
+"sunetul e cam puternic, îl poți reduce?",audio_volume_down,True
+"dacă poți, aduce volumul aproape de zero
+menține tonul conversației normal, fără exagerări sonore
+apasă butonul minus, te rog
+scadeti intensitatea sonora
+silence please! sau macar lower it down
+linișteşte-te! (referindu-se la dispozitiv)",audio_volume_down,True
+"e cam zgomotos aici, poți să scazi volumul?",audio_volume_down,True
+"potențial deranjant, reduce volumul
+sunetul e puternic, îl pui mai încet?
+nu aud bine din cauza volumului mare, scăde-l un pic
+ține degetele departe de butoanele de volum, dar coboară-l
+vocea ta este foarte tare, te rugăm să vorbești mai liniștit
+am nevoie de liniște, deci volume down please.",audio_volume_down,True

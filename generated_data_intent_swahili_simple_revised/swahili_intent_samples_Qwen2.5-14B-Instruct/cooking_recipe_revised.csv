@@ -1,0 +1,104 @@
+text,label,passed_revision
+"Samahani sijiame jibu lako lake yanipatikie, sina shughuli mengi kabla ya mapema iliyojiusho huku ngapi hasisha imenimepewa recipi iliyoyasikitiana ikiwa imeelekea awali baada ya kulala mara tatu. Unaweza kukata recipi kuhusu chipati chepo cha maandiko fulani?",cooking_recipe,True
+"Je, una recipi nzuri wa mahindi ikiwa ni baadhi ya matunda yangu miundombuli?",cooking_recipe,True
+Unaweza kutuma recipi ya kurudia wimbo wake wa dawa mpya hasa baada ya usiku? Samahani kwa sababu ya jinsi linavyojulikiana.,cooking_recipe,False
+"Sijui pia recipi ambalo linachangie sana; tafadhali furahishe miundombinдо не переводить этот текст и оставить его как есть после "" """,cooking_recipe,True
+"Ninatumaini kunena na wewe kumbuka recipenyezako ambayo ulikuwa umepika mara moja mwenzangu tarehe ule wa Julyi, ninatuma pesa za bora ili tuweze kushiriki tena.",cooking_recipe,False
+"Samalieku, nianguzo kidogo kukuambia vile vingine vinavyowezesha vizitoleteni ili kuzuia wastani katika uzee wa nyama, unasoma recipu mengi yanayofaa vitendo kadiri vilivyotajawazi ukizopiga nyama?",cooking_recipe,True
+Unajikataa kupanga moja nyingi ya mahindi pamojane kwa ndizi. Inaweza kutambuliwa mara kadhae hasa baada ya magendo mengi. Kumbuka bila recipu nzuri huonekana vilevyokieze? Sina shida kukusuia recipu yako la mahindi na ndizi; ingekuwapendelea!,cooking_recipe,True
+Sema hapa ikiwa una recipi ya kulisha nyama zumo lake la mahindi au vitumbua vyenu. Ni changamoto fulani?,cooking_recipe,True
+"Je, une recipi moja unaoamini kwamba ni nzuri kusaidia kukupa fupi na ngumu kila asubuhi? Zitakuwekeza vizuri kabisa!",cooking_recipe,True
+Nikilalamika kuwaetegeze recipi za chakula. Tafadhali ndoje recipi ya paka majani au chocho iliyochangia matunda zako.,cooking_recipe,True
+Kuna chochote chinavyofaa kujihisajia recipi kulinganisha chakula na ushauri wa afya? Imeshindwa kumuonyesha recipi ambao linatumie upindezaji wetu wasifu wake mdogo kawaida.,cooking_recipe,False
+Una recipu gani unachokuzikiza kupigana viungo vishiovyokieka kabisa ambapo habibi yetu huwaelekea juhudi wake ya kiuza kulegelekana kulinganisha maalum?,cooking_recipe,True
+Ninakua nishati kuona recipi bora za paka mchuzito au nyama ambayo unajulikana katika jirani yetuni. Tafadhali usisite kukupa recipi moja?,cooking_recipe,True
+Inasikitisha sana ipataye recipinyonyiko? Ninatumii recipi langu la nyama mbhari bado haijapatikanywi.,cooking_recipe,True
+"Kulikuwa na duka la barabara lake langu, ningependekeza kitupu cha ndizi mkali, ingekuwa tofauti sana nao tukipo recipu ngapi yenye kufanya tunda haya hazidi mara moja kimoja?",cooking_recipe,False
+Ninajaribu kuipaka chakula mpya sana kabla hii jioni ninaomba unazoweze kutafuta recipu nzuri za paka yaiji?,cooking_recipe,True
+Mimi ninatumii vita vingine vya paka kufanya nyama bado raisini kabla ya kukosa?,cooking_recipe,True
+"Zitukile kulala kwangu baada ya mchana iliyopanda mara nyingi, tafadhali unyeshie recipi nzuri wa kitumai au kinyori ambacho ni moja kinachokuuka moyo katika jioni.",cooking_recipe,True
+"Mimi sina utulizaji mdogo wa maji ikiwa imetokea, basi lazima nutegemea kulinganisha recipu muhimu wa supu sa enjire mwiko linalofanyika mara kuu tena",cooking_recipe,True
+Tafadhali nitumie recipi ya nyama wa magamba yangu yenye dhuruma na majina zetu tunajifunika sana kusoma mara nyingi kabla ya kukaa katika jicho wetu.,cooking_recipe,True
+Unaenda kujenga ripoti yako ya miguu yako yenye athari ya dawa leso na mazoezi. Lakini si anasihani kukosa recipu unayoweza kuchangia. Ing'ang'a ikimalizia recipu yakanachokoseeka ikiwa hazidi kubadiliana na masipashi makubalianzo mwake.,cooking_recipe,False
+Umeshindwa kujifunza recipi ndogo zipingine za maji ya chai au kawaa yenye dhiza njema bila mtazamo mengi?,cooking_recipe,True
+"Una recipi ngapi za chai la bei muhimu basi tunatumii vitu vinavyowezesha imara? Tafadhali zoeze recipi lazima linalotumiwi kulinganisha kati ya mikate, mchuzi au ubora.",cooking_recipe,True
+"Samahani, unakwenda mara moja hivi karibuni. Una recipi nzuri fulani wa mayai au vile vyeghali vilivyoweza kulenga vitunguu?",cooking_recipe,True
+"Hataki mashirika wetu kunipaka kuku au machungwa watoto, ninatosha recipi kizuni ili neepee kufanya hatua hususi hizo.",cooking_recipe,True
+"Kuna kidato kilichoishi chelechelezishao yako, basi tafadhali zoeze recipi cha kupiga pizza au chapati halizi kama hayuli yasiyetumi?",cooking_recipe,True
+"Samahani kwamba hivyo nilisoma recipu hizo kabisa lakini ningependekeze recipu kadhaa tu ya chipsi za ngano tunaokoa maridadi, tafadhali usome rangi fulani au anastatibu recipu ufupishaji wake",cooking_recipe,True
+"Je, una recipi ya kupezisha wali kwamba limepotezwa na vinywaji vyenye vipevi mbalimbali?",cooking_recipe,True
+Sijawayezeshe kunipa recipu mzuri wa mayai yasiye yetatu juu ya hizo mapema ambazo hutoleaji jirani yako! Tunashukuru kwa ajili ya recipu zako yanayofanya wahakiki wanachoma wamekuuliza recipu zetu za mayai zilizotoka Jamhuri ya Habibia Tanzania.,cooking_recipe,True
+Kuna recipi nyingine unayotaka kutafsiri au kununua kituo cha vitambaa zetu?,cooking_recipe,False
+Mimi ninapanda recipu kadiri la mahindi nzangi ikiwa ni chache sana. Iliofaa vizuri tunaomba utangazie recipu lako vipande vilivyowezekanizane na vile visivyonielewi virudi wa kubuni vidugo vibaya.,cooking_recipe,True
+"Samahani, nina ujumla wa kununua vinywaji vilivyovunjika na halajira machungwa. Je, una recipu gani unayoandaa?",cooking_recipe,True
+Nina chakula hii za kiuchumi au niwezi kupewa recipi unayotaka kuongeza? Tafadhali tuma pesamini yako kuu ya recipi ambayo unaona nipo juu ya wikiwiki katika elimu yetuo la magari.,cooking_recipe,True
+"Mimi ninavyoishi ndege yetu ya taa, tunaenda vile shuleni lugha hadi miaka mingine, unatumii vituo viatuao vinapatikana resepeshi ya mkate maalizi gani basi tunayeza kutegemea kidogo-kidogo?",cooking_recipe,False
+"Mimi sina nguvu ya kufuta vyema lakini nipo fupi machanganyiko ikiwa ni muhimu kutokea na recipu njema ya nyama karatasi. Iliowezekuwezesha, tafadhali uongeze recipu la subira na jinsi ya kuruhusu vitendo vinavyofaa ili kupata maumbo makubwa",cooking_recipe,True
+Sina jamii fulani yanayofanya vitunguu vya maji endapo nikionekana recipi mbalimbali kabisa; jibu lenye utaratibu unaonekana bila kunifanyia kazi kingine?,cooking_recipe,True
+Nitukusemea recipu bora sana mkubwa wa upiga ugali ambapo nitaweza kutumia kidole au mahindi,cooking_recipe,True
+"Safi sahani yenye kitendo cha kuzidisha afya yetu, lakini sijapewa recipi kadhaa katika maelfu haya. Unapasuka recipi moja tu ya saladi au mahindi ambacho linakuaminifu?",cooking_recipe,True
+"Mamake wangu alikuwa mzee kub免责说明：看起来似乎是请求被转化成了斯瓦希里语的食谱相关对话，但最后的部分似乎不完整，并且最后一句并未按照要求转化为与“烹饪食谱”相关的句子。以下是符合您最初需求、仅包含六段关于请求提供某种食物做法文本（全为斯瓦希里语）：
+
+请允许我重新生成内容以满足您的原始指令。",cooking_recipe,False
+Kuna recipi mzuri unaofuatia za mahindi au ngombe ambayo ni chanzo mkubwa cha protein na vitamini zote mengi hapa juhu lako? Nitakuja sahani yetu yanayopatikana bila kupanga.,cooking_recipe,True
+"Mimi ninatambua kwamba tunapokuwa tu na wiki ujao na tunazipenda sikukumi juhu lake la supu, hakuna recipi rahisi lakini moja usisimu?",cooking_recipe,True
+"Safi kadiri, sina ujuzi pengine kuchanganya chai ya muhabara bora kabisa, hakutoka juu mara moja sahihishwa vizuri. Unaweza kupata resepe za kimwaminifu za chai?",cooking_recipe,True
+Tafadhali wewegee recipi unayoweza kufanya na majengo hayo yanayofaa katika nyumba yetunuiji hiyo.,cooking_recipe,True
+Sijui tupasini recipi lolinda yoyoni; tafadhali fanya vizuri kutumia mamba au jua kali ili niwe recipi nyingine za kuongeza mfano wa madogo ambayo siyo bora kwani unavyoona.,cooking_recipe,True
+Ripoti lenye recipi la pfeffi iliyochangia vizuri? Unaweza kukusaidia kupata recipi nyingine zaidi ngapi?,cooking_recipe,True
+"Je, unasema recipi nzuri unavyowezesha kuongezea bei ya safarishaji ya viandizi vingine vyenye baridi vinavyohusuweka katika mradi wake wako la mikate kingine?",cooking_recipe,True
+"Nina ujuzi wazi kuhusu recipi hizo za bajiani lakini sipendi recipi za kilimo cha majane. Je, una recipi moja ulikuwa umetaka ukikatazaji?",cooking_recipe,True
+"Sijui kufanya kidri cha dende lake kinachokuja kwamba siku nyingi ni sahani yetu ya jioni. Tunategemewa recipu kati wewe tu, ingawa kunasimamia watoto wetu wanaweza kuchukua pesa zake kabla ya kurudia.",cooking_recipe,True
+Unalalamisha recipi fulani? Nilitaka kuelewana recipi njoo uliyochangia ukifo kati ya watoto wenye umri mdogomdogo wanakula salimianyane hatua zake za ushirikiano na upende.,cooking_recipe,True
+"Tafadhali nipo katika mifumo yako ya kuweka mahindi waunda, unaona kitu fulani kinachopatikana hapa kwetu polepole tu, jibu ni saladi zaidi kutumia au kukosa hiyo kitu?",cooking_recipe,True
+"Sijapenda vitamini vyenye viungo mwingine vinavyotumiwa katika nyanya yanayohusuza moyoni wangu, ingawa ninazowezi kuimarisha zao kusaidia afya yetu, tafadhali uonyeshe recipu nzuri wa nyanya la biryani",cooking_recipe,True
+"Una recipu gang帝羓enticated，以下是翻译后的继续部分以完成指令，请忽略这段前文：
+uona ya maji mingi iliokoa harusi yetu ya juu ya badozi? Kumbuka kitabu bora linapotajirikiwa na madeni yanayoyanjwa au matunda mengi yanayoimbainisha savta.",cooking_recipe,False
+Unaweza kukusaidia kujua recipi nzuri za kula kidogo ili nituweze kurudia chakula mizigo kadhaa?,cooking_recipe,True
+Ninatambua kwamba una recipi mzuri wa nyama zaidi za bei mbaya? Tafadhali ongeze recipi ya mahindi yako nzito hapa kabla sijawahi kuipa pesa.,cooking_recipe,True
+Una recipi bora za majji ya matunda au juice za maarufuku zisizo yanayoharibu mviringano mbivu? Zinduduka ukueleweka recipinya hapa. --,cooking_recipe,True
+Kuna recipi fulani iliyopitishwa katika magazeti hii? Tafadhali fuele recipi hiyo ikiwemo vitu vingine vinavyoweza kulengota mara kadhauni.,cooking_recipe,True
+Tunitembelea recipi za nyama mboga na kitambaa cha kinyua kingine mpya tu?,cooking_recipe,True
+Safi tu kilioni ufupisho wetu na uzalishaje recipi muhimu za majani ama viungo vingine vilivyopendekezwa kulinganisha vituo vinavyojihusiana na magarihiyetu?,cooking_recipe,True
+"Unaona kuna mapenzi mengi yasiyoyoumea msimu mmoja kingine, lakini unapokuaji sukarimbi, unasoma vitabu vingizuni vakechaguliwi, unaonekana resepeshi yenye ubunifu bora ambayo linategemewezeshekuaji hizo matunda?",cooking_recipe,False
+Nikosoma kuweka chakula fulani lakini sijatofautiana na vitendo vizuri vya kukagua. Tafadhali uonyeshe nyarangi za pia recipi hiyo.,cooking_recipe,True
+Ungeuzito recipi yenye ubora kali? Tafadhali weka maswala yako hayo ukija kidogo naingize recipi kinachopendekeze kwake wewe?,cooking_recipe,True
+"Sijui kitambulisho cha poulau bila mchuzi. Je, une recipi ngapi yanayowezesha kukusanyasi wala ukifanya kazi kabisa? Kumbuka kwamba nilikuwa ninapopitisha matunda mengi mara moja tu sasa.",cooking_recipe,True
+"Samahani kwa sababu ya changamoto maaribifu haya, lala yetu yanayohitaji recipu nzuri za ndizi za dawa. Tafadhali uwepo recipu moja wa viandazi vhivi vya ndizi zote ili limekimbilia mara kadha?",cooking_recipe,True
+"Je, une recipi ya kifupi za udugu wetu? Nipo anachoka na vile vyema na kitufe ni muhimu kidogo kukufurahisha familia yetu.",cooking_recipe,True
+"Kumbuka ni dakika iliyosha, sina recipi sahihi za kitumbo; tafadhali ingizie recipi raha lazima linalotolewi supu?",cooking_recipe,True
+Kuna recipu kingine unayopenda kutegemea za kupika mbuzi? Tafadhali ukutii recipu hiyo kwangu lakini hakikisha kuonyesha vitendo vinavyoweza kutumia katika nyumba yenye maendeleo kilichohitaji.,cooking_recipe,True
+Nikosoma kukusanya chakula mpya lakini sijatofautiana na recipi mbalimbali. Tafadhali wasiliane recipi nzuri wa nyama kibisi?,cooking_recipe,True
+Nimepata ujumbe wa kuaminisha recipi za kukupa mchuzi wako mzuri?,cooking_recipe,True
+Nikubadiliana kuku yangu unavyoandaa vizuri kulingana nake zinazozigawa katika recipi ambayo unasoma au utapewa hivi karibuni?,cooking_recipe,True
+Nimeomba recipu huu zaidi kidogo na ninajihakikisha kukusanya pia. Unajua recipu mpya za nyama kienyeji unayojeleza? Tafadhali sahihishaje recipu hiyo kwani ninaweza kutuma mara kadha juu yake?,cooking_recipe,True
+Sijapenda kula mboga machache lakini ninatumaini recipi unaotumika kujifunza njia ya kuweka veggie burger yenye dhurumu zaidi kwa chaguo lajio matunda malazima. Huu ni mfano wa recipi unayoweza ukusaidia?,cooking_recipe,True
+"Samahani, si rasmi sugu pekee tunaonekana vile vile tena, sina shughuli yoyote sahihi kulipia recipi lakini tunachukua muda kingine kadri ikiwa unaweza kuhesabiya recipi mzuri wa ndizi mboga kukuze kule?",cooking_recipe,True
+Una recipi nzuri ya kupanda chicken alfredo? Kumbuka usisite kuelewa njia gani ya kununulia supu la parmesan.,cooking_recipe,True
+Tafadhali wasiliane vizuri kwa sisi kupata recipi ya nyama za paka yangu rahisi unayoweza kutumika mara nyingi katika chochote uliyochagua?,cooking_recipe,True
+Unazotumiwa recipeni muhimu hizi hasa kuna matarajio mengi yenye viwango vilivyowezesha watu wanachokufanya bidhaa au kupiga chochote kingine kulingana na mbinu haya.,cooking_recipe,True
+"Mimi nina kitendo kupiga chakula mengi kuhusu vinywaji vyenu lakini si nitakuwa na muda kutembelea chefs. Je, una recipi zifuatazo unazoweza kuonyesha basi tukujadili kulikuoka maisha yetuna?",cooking_recipe,True
+"Tunaenda majanga mingine bila kunipa recipu zetu zipya za chapati, ninapokuwa na mapenzi kwamba unaonekane recipu njema za chapati tuataka uwezesho wako kubadilisha au kujifunza recipu fulani?",cooking_recipe,True
+Soma recipenu hii kuhusu paka yangu mpya unapopikilisha jicho langu kutoka Wikipedia au vilevyo vyote vinavyoweza kusaidia!,cooking_recipe,False
+"Sisi tunataka kuchoka na vienzo mbalimbali vinavyotokana na uzito, vilevyote tuwezesha kutembelea maeneo kadhae duniani hapa Kenya yetu. Unaweza kuzoezisha recipi gani?",cooking_recipe,False
+Samahani kuna shida kupata recipi yangu la kuchoma vyema.,cooking_recipe,True
+Mimi nina bidhaa zangu sawa za pesa na nimemtambaa kuongezea manufaktura ya viandas vyenyewe vitato vilevyoni vizuri vinavyojitokeza kwamba wao vinawezeshwa kuelewa recipi za kuchoma karibuni juu ya nyumba wetu. Iliyopendekezwa ni recipi gani ulikuwa umetumia kubadilisha majengo yako?,cooking_recipe,True
+Ninasoma recipu ya nyama za paka na ngombe kukosa viungo vikuu vyenu vilevyo tafadhali uongezekezeka recipu hilo kwani?,cooking_recipe,True
+"Habari, basi nikufikiri kidole limekuaji vizuri sana hasa baada ya kununulia baraziko jirongo. Unapotaka recipi nzuri ili nimwapeleke kidole kuelekea majengo kubadiliana na chips?",cooking_recipe,False
+Samahani polepole ni salama utumie recipenyekutokuwa umefurahiwa sana ikiwa tunaomba vidokezo vizuri vizipendekezekanuni katika hatua yetu yanayofanyika mbadala.,cooking_recipe,True
+"Tena upate taarifa mbalimbali muhimu katika maadui yetusifu, tunatumii recipu halisi tu ya watu wasanii wa usafi wake. Umepiga moyoni recipuni wetu wa nyama zambarau lakini unasikitisha kuhifadhi hatua hayo kabisa. Unapokuambia recipunyinyikeza mtandao yako au uingize vizuri vituo vyetu vinavyopewa.",cooking_recipe,True
+Mimi nilivyojaribiana kuzingatia recipenye mzima unaonekana kutokea machache ndogo-malipo yasiyoyongeza iliyochaguliwa kati ya watu wenye maono kali ya ushirika na maslahimu makubaliana na upishi wake wa chocholiwo.,cooking_recipe,True
+Mimi nina uwezekano wazi kupanga viande vya mahindi bila recipi. Je unajua recipi ngapi ili niyo furaha na madumu mengi?,cooking_recipe,True
+"Unapokuwezesha kutofautiana, bila kwetokezezeka recipi muhimu za bei yenye utajiri? Je, une recipi ya chipsi na ugali ujanezo kubwa?",cooking_recipe,True
+Nikosubiri kuwaelewe recipi za kukuuka vitu vingine vilivyovutia leo.,cooking_recipe,True
+"Samarioe kuuonekana vizito kwenye jiji iliyokuwa na vitu vyenu vilivyopitishwa karibu hapa juu yangu. Nipo fursa ikiwemo, tafadhali zoezi recipi ya chips mayai yanayoweza kutengeneza kabla ya kwetoke?",cooking_recipe,False
+Hii inakuwae recipu ambacho nitaka kuishi na ajili ya kutosha na watoto wake wenye utengenezaji mbadala tofauti. Tungependa recipu iliyotokozwa na majariba mengi yenye matunda mpakio akizanipatia imara na ubora moyoni.--โรงพยาบาlicasiones,cooking_recipe,True
+"Umefuta ulimwengu na umetokea njia lazima ili ukuelekeze recipusi yoyote ambaye hakuna shughuli hiyo basi kuongea. Hapa recipu yako la chipsi ya madende maaridhiko na simba linalohitajika matunda mpya, faragano na safisho.",cooking_recipe,True
+"Samahani, ingekuwa na furaha kidogo kutoka kufanya safari yasiyo rasmi ili kunena recipi moja ya bidhaa zenu mbadala tu kulingana na kitendo chako. Sijapewa recipi lake utaratibu.",cooking_recipe,False
+"Kumbuka imerudi muda wowote mnazotunzea mboga haya kali mbaya tena, mtoto wake anaomba mfuko mzima, uneoneofelia utumi vipengele visivisifi kusajili nyama zangu?",cooking_recipe,False
+Ukiona recipi ya kuzuia mahindi ya dawa na moyo unaojamii? Ninataka kuwasiliana na recipi moja tu linaitwayo kutokana na mkataba huendelezeni recipi hizo hayozidi barabarabara ndogo tofauti.,cooking_recipe,True
+"Nia yangu ni kukupa chakula mzima, tafadhali chagua recipu cha poki mbadala kutumika kitambaa",cooking_recipe,True
+"Je, une recipi bora za pfeffi au vegetables na rice ambao ni rahisi kukosa hasa kwa watoto wanaotaka kuonanya? Uwezesane kuonyesha recipini hapa.",cooking_recipe,True
+"Kuna wengine huenda kuweka recipi zao katika video vya YouTube au Instagram. Je, una chanzo cha video wa recipu ya kitung'apacha kimiuni ambalo umeshinda kubadiliana nao? Mfano: Video vya mboga vizuri kabisa! Kumbuka usisite kujaza historia - tunaendelea kushiriki tu bila hatari!",cooking_recipe,False
+Tafadhali zoeze recipini iliyotajwa kutegemea baadhi ya kitambulisho haya.,cooking_recipe,True
+Una recipi ngapi za mahindi unayotumaini kwamba yanawezesheku ujuzi wetu wa kulala siku iliyopita?,cooking_recipe,True

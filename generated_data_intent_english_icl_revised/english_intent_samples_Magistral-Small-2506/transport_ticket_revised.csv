@@ -1,0 +1,101 @@
+text,label,passed_revision
+How much is the subway fare to downtown?,transport_ticket,True
+I'd like to purchase a bus ticket from London to Paris.,transport_ticket,True
+Need two round-trip airline tickets to Rome next month.,transport_ticket,True
+I want to buy a flight ticket to London.,transport_ticket,False
+Book me two ferry tickets to Santorini please.,transport_ticket,True
+Show me available metro passes for London.,transport_ticket,True
+How much does it cost to rent a car in Barcelona?,transport_ticket,False
+I'd like to reserve a subway pass monthly.,transport_ticket,True
+Can I get a bus ticket to London?,transport_ticket,True
+Book me two round-trip tickets on the morning train to Edinburgh.,transport_ticket,True
+I want to buy a bus ticket to San Francisco.,transport_ticket,True
+Book a taxi ride from New York to Washington D.C. tomorrow morning.,transport_ticket,False
+Show available bike rentals near my location today.,transport_ticket,False
+Help me reserve a coach ticket to Dallas.,transport_ticket,True
+Can you help me find available flight tickets to Paris?,transport_ticket,False
+Show available ferry schedules to Hawaii.,transport_ticket,True
+Is there an express train running between Berlin and Munich tomorrow?,transport_ticket,True
+Find me cheap flights to Paris.,transport_ticket,False
+Can you find available flights to Tokyo?,transport_ticket,False
+Where do I buy metro tickets near here?,transport_ticket,True
+Book a ferry ticket to Alaska for next month.,transport_ticket,True
+Book me a ferry ticket to Alaska for tomorrow morning.,transport_ticket,True
+I want to purchase a bus ticket to Boston tomorrow.,transport_ticket,True
+Where do I purchase subway tickets here?,transport_ticket,True
+Show available subway fares near my location.,transport_ticket,True
+Book me a first-class railway pass to Sydney starting tomorrow.,transport_ticket,True
+Can you find bus tickets for tomorrow?,transport_ticket,True
+I would like to purchase a bus ticket from London to Paris.,transport_ticket,True
+Can I get a flight ticket to London?,transport_ticket,False
+How do I get a metro pass for the city?,transport_ticket,True
+Reserve two seats on the evening ferry to Alaska next month.,transport_ticket,True
+Where can I buy subway tickets near me?,transport_ticket,True
+Show me available subway passes for this month.,transport_ticket,True
+Can you help me find bus tickets for tomorrow?,transport_ticket,True
+Help me find cheap train tickets online now.,transport_ticket,True
+Can I get a bus ticket from Paris to London?,transport_ticket,True
+Help me reserve a bullet train ticket to Tokyo.,transport_ticket,True
+Can you help me find available flights to Tokyo?,transport_ticket,False
+Book me a first-class train ticket to London tomorrow morning.,transport_ticket,True
+Book a taxi ride to the airport please.,transport_ticket,False
+Show me options for a ferry ride across the lake.,transport_ticket,True
+Where do I buy metro tickets here?,transport_ticket,True
+Book a round-trip airline ticket to Tokyo for my family of four.,transport_ticket,False
+Two round-trip airline tickets to Tokyo please.,transport_ticket,True
+I'd like to purchase a bus ticket to San Francisco.,transport_ticket,True
+Is there any available ferry schedule to Alaska?,transport_ticket,False
+Is there an express train available today?,transport_ticket,True
+Where do I buy metro passes near here?,transport_ticket,True
+Where do I purchase metro passes for monthly travel?,transport_ticket,True
+Can you help me find a flight to Paris?,transport_ticket,False
+What's the best way to purchase metro cards?,transport_ticket,True
+I want to purchase a bus ticket to Boston.,transport_ticket,True
+Where do I buy tickets for the subway system here?,transport_ticket,True
+Where do I buy bus tickets near here?,transport_ticket,True
+Book me a train ticket to Tokyo for Friday evening.,transport_ticket,True
+Can you help me find bus tickets from Paris to Rome?,transport_ticket,True
+Find available subway passes near my location.,transport_ticket,True
+Book a taxi for tomorrow at 8 AM from my location to JFK Airport.,transport_ticket,False
+Need help booking a ferry ride across the lake.,transport_ticket,True
+Is there any availability on overnight trains to Sydney?,transport_ticket,True
+Do you have any flights available to Tokyo tomorrow?,transport_ticket,False
+I'm looking for a flight ticket to London.,transport_ticket,False
+Show me all ferry schedules to Santorini.,transport_ticket,True
+Where is the nearest counter to buy a ferry ticket?,transport_ticket,True
+Find me the cheapest car rental deals near my hotel.,transport_ticket,False
+Show available ferry schedules from Greece to Turkey.,transport_ticket,True
+Please reserve a first-class train cabin to Seattle.,transport_ticket,True
+Where do I buy subway passes near here?,transport_ticket,True
+Book me two round-trip airline tickets to Tokyo.,transport_ticket,False
+Show me all options for buses leaving tonight.,transport_ticket,True
+Help me reserve a first-class rail pass across Europe.,transport_ticket,True
+Where do I buy metro passes for the subway system here?,transport_ticket,True
+Book a taxi ride to the airport tomorrow morning.,transport_ticket,False
+Show me affordable ferry tickets to Santorini this weekend.,transport_ticket,True
+Can you find flight options to Tokyo?,transport_ticket,False
+I would like to purchase a flight ticket to London.,transport_ticket,False
+Where do I buy metro passes around here?,transport_ticket,True
+Can you help me find flight options to Paris?,transport_ticket,False
+Book me a train ride to Seattle for tomorrow morning.,transport_ticket,True
+Where do I buy flight tickets online?,transport_ticket,False
+Where do I purchase subway passes near here?,transport_ticket,True
+How much does it cost for a round-trip metro card?,transport_ticket,True
+Show available coach tickets to Texas tomorrow.,transport_ticket,True
+Book a ferry ticket from Greece to Italy for Friday.,transport_ticket,True
+Find cheap airplane tickets to Tokyo during spring break.,transport_ticket,True
+Show available ferry schedules to Vancouver Island.,transport_ticket,True
+I'd like to purchase a bus ticket from London to Manchester.,transport_ticket,True
+I want to reserve a metro pass for this month.,transport_ticket,True
+I'd like to purchase a bus ticket to Boston.,transport_ticket,True
+Show available subway tickets near my location.,transport_ticket,True
+Is there any discount on ferry tickets today?,transport_ticket,True
+Book a taxi ride from Los Angeles Airport to downtown tomorrow morning at 8 AM.,transport_ticket,False
+Where do I buy subway tickets near here?,transport_ticket,True
+I'd like to reserve a train cabin to Sydney next month.,transport_ticket,True
+Where do I buy metro cards near here?,transport_ticket,True
+Reserve a rental car for my trip to Spain.,transport_ticket,False
+Could someone help me find car rental options?,transport_ticket,False
+I want two round-trip airline tickets to Dubai.,transport_ticket,False
+Where do I buy subway passes for the city metro system?,transport_ticket,True
+How much does it cost for round-trip tickets on this route?,transport_ticket,True

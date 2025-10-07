@@ -1,0 +1,101 @@
+text,label,passed_revision
+Wie hoch sind die Temperaturen voraussichtlich in München nachts am vierzehnten April?,weather_query,True
+"Kannst du mich warnen, wenn ein Gewitter kommt?",weather_query,True
+Würde morgen Regen kommen und wie hoch ist die Wahrscheinlichkeit dafür?,weather_query,True
+Gibt es eine hohe Regenwahrscheinlichkeit heute Abend?,weather_query,True
+Lass uns gemeinsam den Wetterbericht betrachten.,weather_query,True
+Wie hoch ist die Temperatur in Stuttgart morgen und soll man einen Schal tragen?,weather_query,True
+"Kann man sicher sagen, dass es Sonne geben wird?",weather_query,True
+Wie ist die Regenschance für den nächsten Tag in Frankfurt?,weather_query,True
+Ist das Wettermeldung von heute korrekt?,weather_query,True
+Gibt es Chancen auf Schnee in der kommenden Woche?,weather_query,True
+"Kannst du mich warnen, wenn ein Unschönes Wetter kommt?",weather_query,True
+Wie ist morgen das Wetter in Hamburg?,weather_query,True
+"Wird es kalt genug, dass ich meinen Schal mitbringen sollte? Welches ist das aktuelle Temperaturprognose für die kommende Nacht in Dresden?",weather_query,True
+Kannst du uns mehr Infos zum Wettermeldungen in Frankfurt geben?,weather_query,True
+Wird es kalt genug zum Skifahren in Garmisch-Partenkichen am kommenden Freitag?,weather_query,True
+"Ist es normal, dass es so kalt ist Ende Januar in Wien?",weather_query,True
+"Ist das Wetter in München so schön, dass ich meinen Sonnenhut mitnehmen kann?",weather_query,True
+Gibt es eine Chance auf Sonne in den nächsten drei Tagen in Frankfurt am Main?,weather_query,True
+"Kannst du den Wettermeldungen nachschauen, ob Regen in Berlin voraussagt wird?",weather_query,True
+"Sagt mir, was man für Kleidung zum Regentag am Samstag in Frankfurt mitnehmen sollte.",weather_query,True
+"Kannst du mir sagen, was das Wetter in München auf den kommenden drei Tagen wird?",weather_query,True
+"Soll ich meinen Schal mitnehmen, wenn ich morgen nach München fahre und regnen könnte?",weather_query,True
+"Ist es schwierig, Stiefel anzuziehen bei dem aktuellen Wetterbericht in Hamburg?",weather_query,True
+Soll ich meinen Schattenmantel mitnehmen?,weather_query,True
+Bitte teile mir mit dem aktuellen Wettermeldung für Berlin.,weather_query,True
+"Kannst du mir erzählen, was für ein Wettermuster wir in Berlin nächsten Dienstag erwarten können?",weather_query,True
+Kannst du bitte das aktuelle Wetter-Warnlevel in Stuttgart abfragen?,weather_query,True
+Prüf den Wetterbericht für Donnerstag nachts.,weather_query,True
+Soll ich meinen Schirm mitnehmen oder bleibt er trocken?,weather_query,True
+Ist das Wetter für den kommenden Samstag in Hamburg günstig?,weather_query,True
+Wie kann ich den aktuellen Wetterstand orten?,weather_query,True
+Wird es sehr kalt oder trocken bleiben in Wien bis Ende der Woche?,weather_query,True
+Wie ist das Wetter morgen in München?,weather_query,True
+Wie schaut das Wetter für morgen aus?,weather_query,True
+Kannst du mir das aktuelle Wettermeldung für Berlin anzeigen?,weather_query,True
+Zeig mir bitte die Wahrscheinlichkeiten für Regen in Stuttgart morgen.,weather_query,True
+"Sagt mal, wann fängt das Regentempo an und wie lange währt es an?",weather_query,True
+Stimmt die Vorhersage von Sonne am Samstag auch tatsächlich?,weather_query,True
+Wie wird das Wetter morgen in Hamburg aussehen?,weather_query,True
+Gibt es eine Chance auf Sonne am Wochenende?,weather_query,True
+Soll ich meine Jacke mitnehmen oder kann ich sie daheim lassen? Wie ist das Wetter für die nächsten beiden Tage in Frankfurt?,weather_query,True
+Gibt es eine Chance auf Sonne und Warme bei dem Wettermeldung von Donnerstag?,weather_query,True
+Wie bleibt das Wetter morgen in München?,weather_query,True
+Wie war das Wetter letzten Sonntag in Hamburg?,weather_query,True
+Kannst du mir das aktuelle Wettermeldungsprotokoll liefern?,weather_query,True
+Gibt es eine Chance dass es schneit morgen?,weather_query,True
+Wie ist das Wetter voraussichtlich morgen in Hamburg?,weather_query,True
+"Sag mir, warum das Wetter so unbeständig ist.",weather_query,True
+"Sagt mir, ob das Wetter am Wochenende in Hamburg stabil bleibt.",weather_query,True
+Kannst du bitte den Regenschauer-Prognose für Köln anzeigen?,weather_query,True
+Ist es wärmer als sonst und kann ich mein Sweatshirt tragen?,weather_query,True
+Kannst du mich warnen wenn es starkes Unwetter geben wird?,weather_query,True
+Wie kann man den Regenschutz des Autos auf Warteschleifen einstellen?,weather_query,False
+Kannst du bitte das Wettermeldung für den 12. März in München anzeigen?,weather_query,True
+Ist es ein guter Tag zum Radfahren? Wie sind die Temperaturen voraussichtlich?,weather_query,True
+Wird es sehr sonnig oder wolkig am siebenten Mai vierundvierzig im Rheinland?,weather_query,True
+Gibt es eine Chance auf Sonne morgen in Wien? Was sagt das Wettermeld zum gegenwärtigen Zustand des Wetters?,weather_query,True
+Gibt es eine Chance auf Sonne morgen?,weather_query,True
+Wie ist das Wetter heute in Hamburg?,weather_query,True
+Wie wird das Wetter am ersten Mai zweiundzwanzig im Rheinland sein?,weather_query,True
+"Kannst du bitte nachsehen, ob Schnee erwartet wird?",weather_query,True
+Gibt's eine Chance auf Schnee im Schwarzwald nochmals diesmal?,weather_query,True
+Wie hoch sind die Temperaturen morgens in Frankfurt?,weather_query,True
+"Soll ich meinen Schal mitnehmen, wenn wir nach Berlin fahren und regnet es?",weather_query,True
+Gibt es eine Chance auf Sonne morgen in Frankfurt?,weather_query,True
+"Ist es normal, dass der heiße Sommer so heiß war? Wie wird das Klima nächsten Monat aussehen?",weather_query,True
+Wie kann ich den Regenschutz auf meinem Rad deckeln?,weather_query,False
+Gibt es Chancen auf Sonne in Frankfurt am Wochenende?,weather_query,True
+Wird es windig bleiben oder gibt es Stille?,weather_query,True
+"Kannst du mir sagen, wann Regen erwartet wird?",weather_query,True
+"Sag mir, ob es Regen in der nächsten Voraussage gibt.",weather_query,True
+Teile mir bitte das Wetter für den nächsten Montag in Frankfurt.,weather_query,True
+Muss ich meinen Schirm mitnehmen weil es nachts leichter nieselt?,weather_query,True
+"Bitte teile mir mit, ob es Regen in deiner Vorhersage für den nächsten Tag gibt.",weather_query,True
+"Kannst du bitte den Wettermeldungen zufolge sagen, wann Regen erwartet wird?",weather_query,True
+"Sagt mir, ob es Regen in der nächsten Vorhersage gibt.",weather_query,True
+"Bitte teile mir mit, wann Regen erwartet wird.",weather_query,True
+"Ich hoffe, dass wir keinen starken Wind haben. Wie schaut das Wetter in Berlin aus?",weather_query,True
+"Wird es nass genug, damit ich meinen Regenschal benötigen kann? Bitte gib mir eine Vorhersage.",weather_query,True
+Ist das Wetter für Donnerstag und Freitag in Berlin besser als das aktuelle Wetter?,weather_query,True
+Gibt es eine Regenschance für den nächsten Tag in Hamburg?,weather_query,True
+"Sag mir, was die Wahrscheinlichkeit des Regens in Berlin für den Rest der Woche ist.",weather_query,True
+Wie geht das Wetter morgen in München aussehen?,weather_query,True
+Ist ein Regenschirm nötig wenn man nachts in Berlin unterwegs ist? Was sind die Aussichten für Regen in den nächsten Stunden?,weather_query,True
+Soll ich meine Schuhe mit Gummibinden tragen oder nicht? Das Wetter sieht tatsächlich schwierig aus.,weather_query,True
+Welches sind die Temperaturen voraussichtlich am Dienstag in Stuttgart?,weather_query,True
+Sagt mir wie das Wetter in Frankfurt am Main für den ganzen Tag sein wird.,weather_query,True
+Wie wird das Wetter morgen in München aussehen?,weather_query,True
+Gibt es eine Chance auf Sonne in Hamburg am Wochenende?,weather_query,True
+Wie soll das Wetter morgen in München aussehen?,weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Sonne und Wolken morgen?,weather_query,True
+Gibt es Chancen auf Sonne und warmes Wetter für unser Picknick am Wochenende?,weather_query,True
+Ich brauche den Prognose für den vierten Dezember zweiundzwanzig für Berlin.,weather_query,True
+Stimmt die Vorhersage von Niederschlag für Donnerstag nachts tatsächlich?,weather_query,True
+Soll ich meinen Schattenmantel mitnehmen oder kann ich ihn nicht benötigen weil es mild bleibt?,weather_query,True
+Ist das Wetter für ein Picknick geeignet?,weather_query,True
+"Kannst du uns erzählen, was das Wettermäß des letzten Wochenends in Frankfurt ausgesehen hat?",weather_query,True
+"Sagt mir, ob Regen voraussichtlich auftritt bei Temperaturen von minus elf Grad Celsius.",weather_query,True
+Sollte sich ein Regenschauer bei den Prognosen für Montag abends ergeben?,weather_query,True
+Wie ist das Wetter morgen in Hamburg?,weather_query,True

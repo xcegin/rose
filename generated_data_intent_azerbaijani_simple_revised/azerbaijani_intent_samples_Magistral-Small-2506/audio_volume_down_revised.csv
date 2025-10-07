@@ -1,0 +1,101 @@
+text,label,passed_revision
+Tezliki endirə bilərsizmi? Səs çox yuxarıdır.,audio_volume_down,True
+"Gəlnin səsini azaldın, çox güruldüdür.",audio_volume_down,True
+"zdəki musiqinin səsi çox yüksəkdir. Xahiş edirəm, azaldın.",audio_volume_down,True
+"Evimiz arxa-arkaya tikilib, divarla sifariş edilir. Onu da unutmayaq ki, sizin partiyanızda iştirak edən insanlara səsli danışmaq kifayət deyil - komşularımızı da hesaba almalısınız. Volyumunu azaltmaq lazımdır.",audio_volume_down,True
+"Sizin radionuzun səsi köhnəlmiş uşaqlara zərər verirsə də, səsini azaltmaq müşküllü deyil.",audio_volume_down,True
+Səs ciddi surətdə gecikdir. Endirə bilərsiniz?,audio_volume_down,True
+"Hər gün axşam saata qədər gürültülü televizor izləməyə başlayırsız və bu mənə işimize mane olur. Zəhmet olmasa, telekanalın sesini aşağı endirin.",audio_volume_down,True
+"Zəhmet olmasa, səsi bir az aşağı endirin. Mən bu səsin altında düşünmək çətindir.",audio_volume_down,True
+"Bu musiqini dinləməyə cəhd edirsəm, lakin səsiniz ondan daha yüksəkdir. Lütfən səsini azaltın.",audio_volume_down,True
+"Xahiş edirəm, video üzərindəki səsi balanslaşdırın. Onu azaldaraq dinləyici rəhbərliyinə nail olunmazmı?",audio_volume_down,False
+Bu musiqin sesi çox yüksekdir. Lütfen səsləri azaldın.,audio_volume_down,True
+"lım olub, səsi azaltmamaq qərarına gəldikmişsünüz?",audio_volume_down,False
+"Hər dəfə bu səslərdən qaçmağa məcburam, lütfen azaldın.",audio_volume_down,True
+"Restoranda səs yüksəkdir. Xidmətçiyə dedim ki, musiqini dindirdin.",audio_volume_down,True
+"Xahiş edirəm, musiqini biraz alçaq tutun. Düşündüyüm, çox gərginləşirəm.",audio_volume_down,True
+Dinləməni rahatlaşdırmaq üçün səsin tonunu aşağı endirin.,audio_volume_down,True
+Teledöyücünü izləyərkən səsininiz TV-dən artıqdır. Lütfen səsi köçürün.,audio_volume_down,True
+"Xahiş edirəm, film izləyərkən televiziya səsinin nisbəti dəyişdin. Onu bir az azaldın.",audio_volume_down,True
+Səs seviyyəsi çox yüksəkdir. Bu problemi həll etmək mümkündürmu?,audio_volume_down,False
+"hmət olmasa, səsi bir az yuxarı qaldırın.",audio_volume_down,False
+"Mənim ofisimizdən keçərkən sizin mehmanxanasından gələn mahnılar çox yavaş eynəşir. Qonşularımızla razılaşma əldə etmək istəyirik, lakin heç bir nəticə çığmaz. Lütfen, volyumun azaldılması haqqında qərar qəbul edin.",audio_volume_down,True
+"Sizi eşitmək çətin deyil, lakin bu zədələyici təsir edirdi. Xahiş edirim, gərginliyini azaldın.",audio_volume_down,True
+"qayisə etdim, indi hələ də yuxarıdır. Azaldıb?",audio_volume_down,False
+"Xahiş ediram, televizyondan və ya radioyundan gələn səsi azaldacaqsınız. Təşekkür edirəm.",audio_volume_down,True
+Bəlkə səsi bir az azaldın?,audio_volume_down,True
+"hiş edirəm, səsi azaldınlar.",audio_volume_down,True
+"Xahiş edirəm, video və ya audio materialların səsini azaldın.",audio_volume_down,True
+"Bu mahnıya oxşayır, amma bir az da zəif olsun.",audio_volume_down,True
+Sizdəki musiqini biraz aşağı endirə bilərsinizmi? Mən sizin evinizdən gələn səsgahın sevimli filmləm məni mane edir.,audio_volume_down,True
+Hər dəfə video izləyəndə səsin tez-tez artmasını müşahidə edirəm. Bunları düzelmək olar?,audio_volume_down,False
+"Mənim qulaqlarım ağrır, zəhmət olmasa, səsin tonunu aşağı endirin.",audio_volume_down,True
+"Səsi xeyli yuxarıdır, lütfen asdınız.",audio_volume_down,False
+"Bu səsi dinləmək çətindir, lütfən azaldın.",audio_volume_down,True
+Televizorun sesi insanlar için əlverişsizdir. Bu barədə nəsiniz?,audio_volume_down,False
+Gecə saatlarında səsi hərəkat etmirsinizmi? Bəzilərinə rəhatsızlıq verirmisiniz.,audio_volume_down,False
+"Sizdəki musiqinin həddən artıq səviyyəsindədir. Xahiş edirəm, dondurun.",audio_volume_down,True
+hmet olmasa səsi dindirin.,audio_volume_down,True
+"Sizin radiodan gələn səs binaların divarlarında tullanıb, mənim evimdə hətta pəncələrdən daxil olub.",audio_volume_down,False
+Mənim evimizdə səs çox yuxarıdır. Zəhmet olmasa səsləri aşağı endirin.,audio_volume_down,True
+"Lütfən, hərəkat halları zamanı zümbülü azaldınız. Hələ saata yetmir, amma səs hörməyə girir.",audio_volume_down,True
+"r kəs dinləmək istəyir, lakin sənin səndən artıq gür səsindən heç kim fayda görmür.",audio_volume_down,False
+"Xidmətinizlə razıyam, amma səsi bir az aşağı endirmək olardı? Təşəkkür edirəm!",audio_volume_down,True
+Zəhmət olmasa səsni aşağı endirin.,audio_volume_down,True
+"ddindən artıq səsli olmurunuz. Xahiş edirəm, səsini zəncirinizdən asır və azaldınız.",audio_volume_down,True
+"stum, səs çox yüksəkdir. Dindirməyə icazə verirsən?",audio_volume_down,True
+Hələ də səs yüksəkdir. Nəyə görə endirmirsiniz?,audio_volume_down,False
+hşətli dündür səs yoxdur. Səsini azalda bilərsiniz?,audio_volume_down,True
+"Yaxşı eşitmə imkanı yoxdur, lütfen səsi dondurun.",audio_volume_down,True
+"Bu səsi azaltmaq lazımdır, digərlər üçün maneə olacaq.",audio_volume_down,True
+tfən səsini azaltın.,audio_volume_down,True
+"Televizorun səsini azaltmaq istəyirəm. Xahiş edirəm, bu barədə nəzərə alınır.",audio_volume_down,True
+"Gecə vaxtı komşularımızdan səs gəlir. Onları xahiş edirik ki, səsini azaldlar.",audio_volume_down,True
+"Sizin balalarınız bəzən gecələr yuxuda olduğu halda da səsli oyuna oynayırlar. Bu ciddi bir problemdir. Sizi xahış edirik ki, uşaqların oyun vaxtında volyumu nəzarət edin.",audio_volume_down,False
+"Bu dükanlarda səs seviyyəsi normaldan yüksəkdir. Məşqet olmazsa, tezliklə buradan getməli olacaqam.",audio_volume_down,False
+"Qonşular şikayət edir, sənə xəbər verirməmmişmi?",audio_volume_down,False
+"Xahiş edirəm, TV-nin səsini azaltın.",audio_volume_down,True
+Bir neçə dəqiqə müddətdə hədini bilin.,audio_volume_down,False
+Zalda dinlədiyim mahnını eyni qədər gürültülü olmasın. Sesi azaldın?,audio_volume_down,True
+"Mənim üçün bu səslər çox gürdür, endirin.",audio_volume_down,True
+Nəyə görə səsini belə yüksək saxlayırsız? Alçaqda da eyni şey demirlər.,audio_volume_down,False
+"Hər dəfə bu filmi izlədikdə, dialoqu dinləməq mümkün deyil.",audio_volume_down,False
+"Sizin səsinin meni narahat edir. Xahiş edirəm, azaldınız.",audio_volume_down,True
+"Hələ də hövsələdirsən? Endir, başım ağrır.",audio_volume_down,True
+"Evimiz qonşularımızla həmsərhəd oldugu üçün gecə saatlarında high səsiniz maneqe etmir. Sesi azaldınız, zəhmət olmazsa.",audio_volume_down,True
+Sesini aşağı endirə bilərsinizmi? Həyatım daimi bir səsli mübarizədən ibarətdir.,audio_volume_down,True
+"Sinifdəki tələbələr sizin səslərinizdən dolayı diqqat dağınıqdırlar. Xahiş edirəm, səsi normallaşdırın.",audio_volume_down,False
+Bu süni qonşularımızdan şikayət almışıq. Sizin səsini azaltmaq istəyirik.,audio_volume_down,True
+"Bölmə-də insanlar danışmağa cəhd edir, amma səsli dinləmək çətindir. Səzləri kiçik edin.",audio_volume_down,True
+cə vaxtı bu səslərə dözmürəm. Lütfen səsi azaldın.,audio_volume_down,True
+barizəyə getmirsinizmi? Səsi azaltmayacamsız?,audio_volume_down,True
+Bu səsini endirmək mümkündür?,audio_volume_down,True
+nları dinləmək çətindir. Səsi bir neçə qədər azaldın.,audio_volume_down,True
+"Xahiş edirəm, dinləme cihazının səsin azaltmama yardımcı olursunuz?",audio_volume_down,True
+"Sizdəki radiodan gələn səsi eşitdim. Lütfən bir neçə dəqiqəlik fasilə verib, həmin düyməni açarsız?",audio_volume_down,False
+"n səsi sevmirəm. Xahiş edirəm, səsi azaltsınız.",audio_volume_down,True
+"Xahiş edirəm, səsni azaldın.",audio_volume_down,True
+"Mənizdəki partidəki nəfisliklər sayəsində güllərini dinlədiyimi unutdum. Lütfən, bunu dayandırıb, dosta çox tez cavab verməyəcəm.",audio_volume_down,False
+Hazırkı musiqini eşitməyə qabiliyətsizəm. Lütfen səsləri azaldın.,audio_volume_down,True
+Bu barədə danışaq? Səs həmişəkindən yüksəkdir və mənim üçün çətindir.,audio_volume_down,True
+"Sizi eşitmək çətindir, lütfen səsini azaldınız.",audio_volume_down,True
+Səsni azaldın. Xaos var.,audio_volume_down,True
+"Yaxşı qonşuluğun əsas şərtlərindən biri - hami ilə respektdir. Son zamanlarda sizdən gələn səs gürültüsü münaqişənin səbəb olacaq. Xahiş edirəm, həssas saatlarda (gündüz) televizioni az səsdə saxlamanın zərəfinə düşün.",audio_volume_down,False
+"Dükanıza girəndə eyni zamanda müşterilərlə danışmağa qabiliyəmdi, amma indi dinlədiyim bu səsi eşitməyə gərək var.",audio_volume_down,False
+"Sinifdə tələbələr səs kəsirlər. Mən onlara dedim: ""Sizi dinləmək çətindədir.""",audio_volume_down,False
+Sizdəki musiqi çox səsli. Bu mübarizə edəmir.,audio_volume_down,False
+"Hələkələr arasıda bu qədər səsgah lazımdır? Mənim ofisimiz sizlə qonşu olub, işi yapmaq çətindir.",audio_volume_down,False
+"Xanım, lütfen televiziya səslərini azaltmağa kömək edəcəsizmi? Gecə uşaqlar yatmalıdır və onları oyanmayacaqsınız.",audio_volume_down,True
+"Mənim evimizdə səsli musiqini dinlədiyiniz üçün razı amıl. Lakin, lütfen, volyumun azaldılması barədə xahiş edirəm.",audio_volume_down,True
+"Bizdən bir az uzaqdayıq, səsi azaltmaq istəyirəm.",audio_volume_down,True
+"Səs çox yüksəkdir. Xahiş olunur, onu kiçildiniz.",audio_volume_down,True
+"Bu vaxtda uşaqlar yatmalıdır. Lütfen, səsini azaldın.",audio_volume_down,True
+"Zühurə, televizyondan səsi azaldın ca.",audio_volume_down,True
+"tün ev səsi eşitdi. Bu qeyri-mümkündür. Xahiş edirəm, səsi azaldın.",audio_volume_down,True
+"Mənim üçün səsni azaldın, zəhmət olmasa. Ona dözmürəm.",audio_volume_down,True
+"hiş edirəm, səsi dindirib baxmağımız üçün yoxlayın.",audio_volume_down,True
+"Bilindik ki, zala girənlərdəki narahatlıqdan qaçmaq üçün televiziya səsinizdən asılıdır. Lütfen, saatinə yoxlayın.",audio_volume_down,False
+"hiş edirəm, səsi azaldınlar. Uşaq yatmağa getmişdir.",audio_volume_down,True
+"levizorda olan səsini balaca edin, lütfen.",audio_volume_down,True
+"Zalda səs yaranırsa, uşaqlar diqqətini itirir və öyrənmə prosesinə mane olur.",audio_volume_down,False
+"hiş olunur, telefonundakı zvonun səsliliyini yenidən ayarlayın.",audio_volume_down,True

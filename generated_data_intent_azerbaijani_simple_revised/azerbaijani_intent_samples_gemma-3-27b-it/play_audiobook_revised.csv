@@ -1,0 +1,101 @@
+text,label,passed_revision
+"“Hörmetli administratorlar, ‘Ulduz Kiçiyi’nin audio versiyasını dinləmək üçün xahiş edirəm. Vaxtınız varsa sevinərdim.”",play_audiobook,True
+"""Sizdə Orxan Pamukdan olan bir əsrin audio versiyası var mı? Məsələn, ""Mənim adımdan xatirələrim""? Oxumağınız çox gözəl olurdu!""",play_audiobook,True
+"“Hörmetli administratorlar, ‘1984’ romanının audiosunu təmin edə bilirsinizmi? Yolda gedəndə dinməyim üçün əlverişli olar.”",play_audiobook,True
+"“Əzizim, bu gün yolda gedəndə eşitmek üçün mənim üçüm ‘Dədə Qorqud dastanları’nın audio kitabını açarsan?”",play_audiobook,True
+"“Axşam yatmazdan öncə sakitləşdirici bir şey eşitmək istəyirdim. Zəhmət olsa, Nigar Kamalın şeirlərinin audio formasını oxuyardınız?""",play_audiobook,True
+"“Hörmətli administrator, əgər mümkün forsa, “Şah İsmayıl” romanının audiosunu təmin edərdiniz? Şükranlı olaram.”",play_audiobook,True
+“İnanılmaz səs tonunuzu sevirəm! Bu gün mənə Cengiz Aytmatovun “Günorta yarısı” adlı povestini oxumaq imkanı verərsizmi? Gözləyirəm!”,play_audiobook,True
+"“Hörmətli administrator, ‘Şah İsmayıl’ romanının audiosunu dinləmək üçün sifariş vermək istəyirdim. Əgər mümkün forsa, xahiş edirəm başladaq.”",play_audiobook,True
+"“Sizi salamlayıram. Bir sualım var: Sizin platformanızda Orxan Pamuknun ""Min İllik Nağılı”nın audiosu yoxdurmu? Əgər varsa, mən onu çox sevinərdim.”",play_audiobook,True
+"“Hörmətli administratorlar, zəhmət olmasa ‘Küçələr və insanlar’ adlı audio kitabı təmin edib oynaya bilərdiniz? Çox sağ olun!”",play_audiobook,True
+"“Xahiş edirəm, nə qədər ki sürücülük edirəm, 'Şeyx Sənan' haqqında hər hansı bir audio kitabı oynayın. Zaman keçirmək üçün mükəmməl seçim olacaq!”",play_audiobook,True
+“Müsahibə zamanında diqqətimi yayındırmamaq üçün ‘Minimalizm: Sadə həyatın azadlığı’ audio kitabını çalardınız? Yolda rahatlamağa ehtiyacım var.”,play_audiobook,True
+"""Musiqi proqramın vasitəsilə 'Dədə Qorqud dastanları'nı audio formatda dinləmək istəyirəm. Bu mümkündürmü?""",play_audiobook,True
+"""Xahiş edirəm, bu axşam yatmadan öncə Sabirin hekayələrindən birinin audiosunu açardınız? Ruhumu sakitləşdirirdi.""",play_audiobook,True
+"“Hörmətli administrator, zəhmət olmasa, ‘Dədə Qorqud’ dastanının audio versiyasını çalın. Yolda gedəndə dinləmək üçün çox yaxşı olar.”",play_audiobook,True
+"“Hörmətli administratorlar, “Səfərbərlik” adlı audio kitabı sizdə var mı? Varsa, onu necə ala bilərəm və ya dinləyə bilərəm?”",play_audiobook,True
+"""Baxın, belə bir şey düşünürəm: 'Mədəniyyətin Tərbiyəsi' audio kitabını birlikdə bölüşə bilərikmi? Hissə-hissə növbələşib oxusaq, həm öyrənirik, həm də xoş keçiririk.""",play_audiobook,True
+"""Müsəlman Əliyevin ""Dağlar qayıdır"" romanının audiosunu yaya bilərdiniz? Çox maraqlı görünür!""",play_audiobook,True
+"“Mən sizdən xahiş etməkləri ki, Cengiz Aytmatovun 'Günorta yarısı' adlı hekayəsi ilə bağlı bir audio versiya varsa onu mənə göndərəsiniz. Tədrisimdə kömək edəcəkdir.”",play_audiobook,True
+"“Əziz dostum, vaxtınız varsa, mənə bir favoritim var: Cengiz Aytmatovun “Günorta yarısı”nı oxumağa hazır olun?""",play_audiobook,True
+"“Hörmətli administrator, əgər mümkün forsa, Viktor Hüqonun ‘Səfillər’ romanının audiosunu təmin edərdiniz? Boş vaxtımda dinləmək üçün çox yaxşı olar.”",play_audiobook,True
+"Salam! Sizdə Orxan Pamuk'un “Mənim adım qırmızı” adlı audio kitabı var mı? Varsa, onu mənə endirməyinizi xahiş edirəm. Təşəkkürlər!",play_audiobook,True
+"“Hörmətli administrator, “Səfərbərlik” adlı səsliy kitabı dinləmək istəyirəm. Əgər mümkün forsa, başlayın.”",play_audiobook,True
+"“Əziz dostlar, sizlərdən bir yardım istəyirəm. Bu həftə 'İnsan Ne ilə Yaşayır?' romanını dinməyi planlamışam. Sizdə belə bir imkan varmı?”",play_audiobook,True
+"“Xaiş olunur, 'Harry Potter ve Fəlsəfə Daşı'nın Azərbaycan dilindəki audio kitabını başlayın. Uşaqlara nağıl deyəcəydim, amma özüm də qulaq asmaq istəyirəm!”",play_audiobook,True
+"""Allo, salam. Sizdə ""Fatimənin gözyaşları"" adında bir audio kitabınız varsa, onu çalmağınızı rica edirəm. Təsəkkürlər!""",play_audiobook,True
+“Müsəlman müğənni kimi tanındığım üçün səsimdə Quran tilavəti olan avdio kitabı (məşhur qari ilə) tapmaqda kömək edə bilərsiniz mi?”,play_audiobook,False
+"“Xaiş olunur, 'Küçük Prens' (Kiçik Şahzadə) audio kitabının Azərbaycan dilindəki versiyasın çalın. Uşağım üçün maraqlıdır.""",play_audiobook,True
+"""Axşam maşında gedəndə vaxt keçirtmək üçün nə isə maraqlı axtarıram. Bütün zamanların bestselleri sayılan ‘Küçələr Əhvalatları’nın Azərbaycan dilindəki audionu tapa bilirsiniz?""",play_audiobook,False
+"""Cox xahiş edirəm, Orxan Pamuknun ""Mənim Adım Qırmızıdır"" adlı kitabının audio versiyasını tapa bilərdiniz mi? Gözüm qaranlıq olduğu üçün mütaliə etmirəm artıq.""",play_audiobook,True
+"“Xahiş edirəm, “Dövlət adamının portreti” audio kitabını başlayın. Sizin seçiminizə güvənirəm, bu klassik əsəri yenidən kəfş etməyi arzulayıram!”",play_audiobook,True
+"“Hörmətli administrator, zəhmət olmasa, ‘Dədə Qorqud’ dastanının audio versiyasını çalın. Təşəkkür edirəm.”",play_audiobook,True
+“Sizin səsiniz çox xoşu gəlir mənə. Onun üçün sizdən xahişim budur - mənlə birlikdə Stephen Kingin “O” adlı kitabını audiokitab formatında bölüşün!”,play_audiobook,True
+"“Axşam yatmadan öncə sakitləşdirici musiqi yoxsa nəriman Nəsrullayevin şeirləri ilə bağlı audiokitab eşitmek istəyirəm. Sizdə bu barədə seçim variantları varmı?""",play_audiobook,True
+"“Hörmətli administrator, əgər mümkün olarsa, ‘Şah İsmayıl’ romanının audio versiyasını çalmağınızı xahiş edirəm. Yol gedəndə vaxtımı dəyərləndirmək üçün çox yaxşı olar.”",play_audiobook,True
+"""Xaiş edirəm, mümkün olsa, İlham Toğsunun səsləndirdiyi ""Fitnə"" romanının audio variantını yükləyin. Bu kitabı uzun zamandır dinlemeyi planlayırdım.""",play_audiobook,True
+"“Alış-veriş mərkəzində musiqi əvəzinə bir audio kitab eşitdirərsizsə sevinərdim. Bəs '1984'? O maraqlı görünür.""",play_audiobook,True
+"“Əziz dostlar, yeni başlayan biri kimi, yaxşı və maraqlı olan bir detektiv janrında audio kitabı tövsiyyə edərdiniz? Hələ ki belə bir şey dinləməmişəm.”",play_audiobook,False
+"“Xanım/Cənab, görəsən sizin nəzdinizdə Orxan Pamukun 'Mənimsədiyim şəhər' kitabının audioda nüsxəsi var mı? Əgər belədirsə, mənə çatdıra bilərdizmi?”",play_audiobook,True
+"“Xahiş edirəm, ‘1984’ (George Orwell) audio kitabını tapa bilirsinizsə, mənə göndərə bilərsiniz? Oxumağa vaxım yoxdur, amma dinləməyə imkanım var.”",play_audiobook,True
+"""Canım, axşam yatmazdan öncə sənə bir hekayə oxuya bilsən yaxşı olar. Məsələn, 'Küçük Prens'i (Şahzadə) eşitdim ki, gözəldir. Sən necə düşünürsən?""",play_audiobook,False
+"“Mən bu gün axşam 'Dədə Qorqud dastanları'nı dinmək əhvalındadırsa. Audio versiyası varsa, xahiş edirəm başlada bilersiz?”",play_audiobook,True
+"Əziz dostum, sən demədın ki sənin böyük bir audio kitablar kolleksiyan var? Bilirsən, mən uzun zamandır İlham Toğsunun ""Səma ilə Danışan Ağac"" kitabını tapa bilmirəm. Səndə varsa, mənə göndərərsən? Çox sevinərdim!",play_audiobook,True
+"“Hörmətli administratorlar, ‘Küçələrdəki sirr’ adlı audio kitabı sizdə var mı? Əgər varsa, mən onu oynatmağınızı xahiş edirəm. Tədris üçün çox faydalı olacaq.”",play_audiobook,True
+"“Xahiş edirəm, ""1984"" romanının audio versiyasını açın. Yolda gedəndə eşitmək çox yaxşı olar.""",play_audiobook,True
+"""Əzizim, axşam yatmazdan öncə mənə bir hekayə deyin? Yaxşıdırsa, 'Şahzadə və Qızıl Balıq' nağılının səs versiyasını açın, çooooox sağ olun!""",play_audiobook,True
+"“İnanılmaz bir şey olsa, ‘Küçik Şahzadə’nin azərbaycan dilindəki audio versiyasını dinləyə bilərdim. Uşağıma da göstərmək planlarım var.”",play_audiobook,True
+"""Baxın, mən gözüm görmədiyinə görə audio kitaplara böyük ehtiyac duyuram. Sizdən xahişim budur ki, pulsuz olaraq təmin etdiyiniz bütün audio kitapların siyahısını göndərsiniz.""",play_audiobook,False
+"""Sizin səs tonunuzu sehrli bilirəm. Sizdən bir favoritim olan 'Şah İsmayıl' haqqında audio kitabı oxumanızı xahiş edirəm. Zaman tapanda bu arzumu yerinə yetirsəniz minnətdar olarıqm.""",play_audiobook,True
+"“Hörmətli [Ad], əgər mümkün olsarsa, ‘Dədə Qorqud’ dastanlarını səsləndirib mənimlə paylaşa bilərsənmi? Yol gedərkən dinləmək üçün ideal olar.”",play_audiobook,True
+"“Hey, mən bu gün biraz əylənmək üçün bir şey axtarıram. Bəlkə ""Şahzadə və Qızılbalıq"" audio kitabını çalarsan?”",play_audiobook,True
+"""Xahiş edirəm, mənim üçün İlham Toğanın səsi ilə olan hər hansı bir Azərbaycan klassikasının audio kitabını yükləyin. Tədrisim üçün çox lazımlıdır.”",play_audiobook,True
+"“Baxın, çox yorğunam və yol gedirəm. Bir hekayə eşitdimki rahatlaşaram. Zəhmət olmazsa, “Dədə Qorqud” dastanlarından birini seçib başlayın.”",play_audiobook,True
+"""Müxbir xanıma salam! Sizdən xahişim var: ""Dədə-Qorqud dastanları""nı səsləndirin, qulağım asılıdır.""",play_audiobook,True
+"""Çox narahat olduğum üçün sakitləşdirici musiqi ilə birlikdə 'Dədə Qorqud' dastanının audiosunu dinləmək istəyirdim. Yardım edə bilərsiniz mi?""",play_audiobook,True
+"“Sizdən rica edirəm, “Dövlət və İnqilab” adlı Leninin bu klassik əsərini audio formatda təqdim etməsəz böyük minnətdarlıq bəsləyərəm. Tədrisimdə köməyi toxunacaq.”",play_audiobook,True
+"“Axşam yatmadan əvvəl bir az musiqiyə ehtiyacım var idi, amma indi düşünürəm ki, yaxşı bir audio kitap daha gözəl olar. Mümkün olsa, Orxan Pamukdan olan ""Mənim adım qırmızıdır”ı oxuyun?”",play_audiobook,True
+"“Hörmətli administrator, əgər mümkün olsa, Cingiz Aytmatovun “Günorta yarısı” adlı audio kitabının təqdim edilməsini xahiş edirəm. Tədris üçün çox faydalı olar.”",play_audiobook,True
+"“Hörmətli administratorlar, əgər mümkün forsa, “Dövlət və İnqilab” adlı Leninin audiosunu təmin edərdiniz? Tədris üçün çox faydalı olar.”",play_audiobook,True
+"“Sizin xidmətlərinizdəki audio kitab seçimi gözəl idi! İndiki halda, mənim üçün Orxan Pamuknun 'Məsumiyyət Muzeyi'ni yaya bilərsinizmi?""",play_audiobook,True
+"“Hörmətli administratorlar, zəhmət olmasa ‘Şahzadə və Dələ’ adlı audio kitabı mənim üçün aktiv edərdiniz? Təşəkkürlər!”",play_audiobook,True
+"“Möhtəşəm gün olsun! Əgər mümkün forsa, ‘Ulduz Kiçik Prinsinin’ Azərbaycan dilinə tərcüməsi olan audiosunu paylaşa bilərdiniz?”",play_audiobook,True
+"“Hörmətli administrator, zəhmət olmasa ‘Şah İsmail’ romanının audiosunu təmin edərdiniz? Əgər mümkün deyilsə, hansı platformada tapa bilərəm?”",play_audiobook,True
+"""İnanılmaz dərəcədə yorğun hiss edirəm. Zəhmət olsa, 'Sakitlik Dənizi' romanını audiokitab formasında oynaya bilərsinizmi? Ruhumu sakitləşdirməsin gəlsin.""",play_audiobook,True
+"""Alman dilindən Azərbaycan dilinə çevrilmiş və audiokitab formatında mövcud olan Stefan Svveyqin 'Şahmat Novellaları'nı tapmaqda kömək edə bilərsinizmi? Əvvəlcədən böyük minnətdarlıqlam!""",play_audiobook,False
+"""Əziz dostum, səsli kitaba marağım artıb. Mənə ""1984"" romanının audio versiyasını tapa bilərdin mi? Xoşunuz gələrsə birlikdə də dinləyərik!""",play_audiobook,True
+"“Əzizim, mən yeni başladığım ‘Simit və Təbriz’ adlı kitabı tamamlayana qədər səsini eşitmək istəyirəm. Oxuyub bitirdikdə xəbərdar edərsən?”",play_audiobook,True
+"""Əziz dostum, mənim üçün ""Sherlock Holmes və qorxunc Krayton təsiri"" audio kitabını açmağa kömək etəsən? Maşına gedəndə vaxtımı dəyərli keçirmək istəyirəm.""",play_audiobook,True
+"“Əziz dostum, boş vaxtında mənə Yusif Bəyzadənin hekayələrindən birini dəstək etməyinlə məmnun olaram. Hər hansı seçiminizi dinləmək üçün hazıram.”",play_audiobook,True
+"“Əziz dostum, səsliyə salınmış ‘Dədə Qorqud dastanları’ var mı səndə? Biraz ruhumu qaldırmaq istəydim, eşidəndə çox xoşuma gedir.""",play_audiobook,True
+"""Əziz dostum, 'Dövlət və İnqilab' audio kitabına marağım böyükdür. Mümkün olsaydı, sizin səsinizdə eşitdikcə daha yaxşı anlayacağam. Oxuya bilməriniz mümkündürmü?""",play_audiobook,True
+"Hörmətli administrator, mən bu axşam yatmazdan əvvəl bir audio kitaba ehtiyacım var. Əgər mümkün forsa, mənlə paylaşa bilərdinizmi? İstədiyim kitab – Cengiz Aytmatovun “Günaha Keçid”.",play_audiobook,True
+"“Sizin platformanızda İlham Toğsunun səsindən bir hekayə var mı? Əgər varsa, hansılarını məsləhət görərdiniz?”",play_audiobook,False
+"Xaiş olunur, ""Sherlock Holmes""-un bütün audio kitablarını tapmaqda köməklik edin. Hər biri ayrı ayrılıqda olsa da problem deyil. Sadəcə hamısını ala biləydim yaxşi olurdu. Birbaşa linki verseniz çox rahat olar.",play_audiobook,True
+"“Sizin audio kitabxananızda Orxan Kamalın ""Qarğalar"" kitabı var mı? Varsa, onu oynaya bilərsiniz?”",play_audiobook,True
+"""Əziz dostum, mənim üçün əgər mümkün forsan 'Şah İsmayıl Xətai divanının' audiosunu tapa bilirsenmi? Oxuyub mənə göndərərsən çox sevinərəm.""",play_audiobook,True
+"""Xaiş edirəm, mənim üçün İlham Toğsunun sorağı haqqında olan audio kitabı tapa bilərdiniz mi? Onun həyat hekayəsi məni maraqlandırır.""",play_audiobook,True
+"""Sizi narahat eləmək istəmirəm, amma mümkün olsa, '1984' romanının audio versiyasını eşitmek ocağim. İşdən sonra ruhumu sakitləşdirməyin ən yaxşı yolu budur.""",play_audiobook,True
+"“Sizi rahatsız etdiyinə görə üzrlü hesab edin, amma Zülfiyyə Xanbabayeva’nın şeirləri ilə bağlı hansısa audio materialınız varsa, paylaşmağınızı rica edirəm. Ruhum ona can atır!”",play_audiobook,False
+"""Mən səyahət etdiyim zamanlarda vaxt keçirmək üçün bir аудиокнига ахтарiram. Sizdən ""Küçük Prens"" (Kiçik Şahzadə) аудиокниgasini çalmağınızı rica edirəm.""",play_audiobook,True
+"“Hörmətli [Ad], sizdən xahişim var - mümkün olarsa ‘Küçələrə Bax’ adlı audio kitabı mənim üçün ifa etsəniz. Səsi ilə dinləmək həqiqətən gözəl olar.”",play_audiobook,True
+"""Möhtərəm dostlar, mən yeni olduğum üçün sizdən köməklik rica edirəm. Necə ‘Şah İsmayıl Xətai divanının’ audiosunu tapa bilərəm və ya oynaya bilərəm?""",play_audiobook,True
+"“Əziz dostum, sən mənim ən yaxın rəfiqəmsən. Bir az da mənə yardım elə –  ‘Yüz ilin təkliği’ (Gabriel Garcia Marquez) audio kitabını tapa bilirsen?”",play_audiobook,True
+"""Çox rica edirəm, əgər fürsətiniz olsa 'İnsan Necə Özünü Tapır?' audio kitabının bir hissəsini mənə oxuyun. Yolda gedəndə eşitmək üçün idealdir!""",play_audiobook,True
+"""Müsait olduğunda zəhmət çək, '1984' romanının audio versiyasını oynada bilərsən? İş görərkən diqqətimi yayındırmaq üçün lazım gəlir.""",play_audiobook,True
+"“Sizi narahat etdiyim üçün üzrlü deyildim, amma əgər mümkün forsa, “Küçük Prens” (Şahzadə) adlı audio kitabı dinləmək çox sevinərdim.""",play_audiobook,True
+"""Axşam yatmazdan əvvəl bir az sakitləşdirmək üçün, Orxan Paşa Əliyevin səsindən olan hər hansı hekayəni audio formatda təqdim etsəniz çox yaxşı olar!""",play_audiobook,True
+"""Hey, bax bu gün 'Bankir Zəngiri'ni tapdım, amma özüm oxumaga vaxt yoxdur. Siz ona başlayıbsınızsa, onu davam etdirə bilərsinizmi, zəhmət olsa da?""",play_audiobook,True
+"""Hey, mən səndən bir xahişim var. Bilirsən ki, mən kitabı çox sevirəm. Zəhmət olmasa ""Ulduz Kiçiyi""nin audio kitabını açarsan?""",play_audiobook,True
+"“Əziz dostum, mənim üçün Nizami Gəncəviyyenin poemalarından birini - misal üçün ‘Leyli və Məcnun’u – səsli şəkildə oxuya bilərsən?”",play_audiobook,True
+"“Əziz dostum, boş vaxtında mənim üçün ""Küçük Prens"" (Kiçik Şahzadə) аудиокниgasını oynaya bilərdin? Çox sağ ol!”",play_audiobook,True
+"Allo, salam! Bu gün yol gedəcəyəm və vaxtımı öldürmək üçün bir şey lazım idi. Sizin platformanızda Stephen King-in hansı audio kitapları mövcuddur? Biri haqqında məlumat verə bilərsiniz mi? Yaxşı olanda ona baxacam.",play_audiobook,True
+"""Əzizim, mən səndən bir xeyirxahlıq gözləyirəm: bu axşam yatağa getməzdən öncə mənə Orxan Pamukun ""Mənliyimin Romanı"" audio kitabından bir hissə oxuyarsan?""",play_audiobook,True
+"“Hörmətli administratorlar, zəhmət olmasa, ‘Şah İsmail’ romanının audiosunu təmin edə bilərsinizmi? Boş vaxtımda dinləmək üçün maraqlanıram.”",play_audiobook,True
+"“Müxtar Əsgərərovun ifasında hekayələrini dinmək istəyirəm. Sizin platformanızda onun audio kitabları tapmaq mümkünüdür mü?""",play_audiobook,True
+"""Əziz dostum, sən məni qane edib 'Dövlət və İnqilab'ı səsləndirsən? Mütaliə üçün gözəl vasitə olardı.""",play_audiobook,True
+"“Salam! Bilirdin mi, Nigar Xanum, Öykü Başmayevin ""Bir addımlıq həyat"" kitabı necədi? Onun audiokitab formatında tapmaq çətindir, yolda gedəndə eşitmək istəyirəm.""",play_audiobook,True
+"""Axşam yatmazdan öncə bir az rahatlaşmaq üçün mənə hansısa maraqlı nağıl auditoriyası göndərə bilersiz?""",play_audiobook,False
+"“Sizi narahat etdiyimə görə üzrlü sayın. Bir az vaxtım var idi, 'İblis' romanını audio versiyasında eşitmek isteyirdim.”",play_audiobook,True
+"“Möhtərəm xanımlar və cənablar, sizdə İlham Toğsunun əsərləri arasında hansılar audioda mövcuddur? Əgər varsa, məlumat verin, çünki onları böyük həvəs ilə dinləyəcəyəm.”",play_audiobook,True

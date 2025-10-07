@@ -1,0 +1,101 @@
+text,label,passed_revision
+אם אני בשעה שתים בבוקר בלוס אנג'לס מה השעה בשיקגו,datetime_convert,True
+אם זה שלוש וחצי בערב בתל אביב מה השעה בשיקגו,datetime_convert,True
+מתי עכשיו זה שמונה בערב בהונג קונג מה השעה בניו יורק,datetime_convert,True
+מה השעה בסיאול כשזה חמש בבוקר כאן,datetime_convert,True
+שנה את איזור הזמן מזמן ירושלים לזמן פריז,datetime_convert,True
+מתי זה שתיים בבוקר בניו יורק מה השעה בלוס אנג'לס,datetime_convert,True
+שנה את איזור הזמן מזמן ישראל לזמן פריז,datetime_convert,True
+מתי זה שלוש בערב בירושלים מה השעה בניו יורק,datetime_convert,True
+המר שעה אחת וחצי מזמן גריניץ' פלוס שתיים וחצי לשעון גריניץ',datetime_convert,True
+מה השעה בחיפה כאשר זה שש וחצי בברלין,datetime_convert,True
+אם זה חמש בערב כאן מה השעה בלוס אנג'לס,datetime_convert,True
+מה השעה בישראל כשזה שלוש בבוקר בלונדון,datetime_convert,True
+מתי עכשיו זה שש בערב בסידני מה השעה במלבורן,datetime_convert,True
+אם זה שלוש בערב כאן מה השעה בפריז,datetime_convert,True
+אני יכול לדעת בבקשה איזה שעה יהיה בשלוש בלילה פה בלונדון,datetime_convert,True
+אם זה שתיים בצהריים כאן מה השעה במוסקבה,datetime_convert,True
+אם זה עשר בבוקר כאן מה השעה בניו יורק,datetime_convert,True
+אני נמצא בניו יורק ואני רוצה לדעת מה השעה בלוס אנג'לס,datetime_convert,True
+שנה את איזור הזמן מזמן תל אביב לזמן לוס אנג'לס,datetime_convert,True
+שנה את איזור הזמן לזמן קיץ בברלין,datetime_convert,True
+אם זה עשר בבוקר בברלין מה השעה בתל אביב,datetime_convert,True
+המר זמן נוכחי מזמן לונדון לזמן ירושלים,datetime_convert,True
+"אני רוצה לדעת מה השעה עכשיו בסיאול כשזה שתיים וחצי בת""א",datetime_convert,True
+המר זמן נוכחי מזמן לונדון לזמן פריז פלוס שתיים,datetime_convert,True
+מתי זה עשר בבוקר בחוף השנהב מה השעה כאן בישראל,datetime_convert,True
+אני רוצה לדעת מה השעה בלוס אנג'לס כאשר השעה היא שלוש בבוקר בניו יורק,datetime_convert,True
+מה השעה בחיפה כאשר זה עשר בלילה בברלין,datetime_convert,True
+מתי עכשיו זה שמונה בערב בברלין מה השעה בתל אביב,datetime_convert,True
+אם זה שש וחצי בבוקר כאן מה השעה בסיאול,datetime_convert,True
+אם זה עשר בערב בחיפה מה השעה בלוס אנג'לס,datetime_convert,True
+מה השעה בחיפה כאשר זה שש בערב בברלין,datetime_convert,True
+מה השעה באילת כשזה שתיים וחצי במוסקבה,datetime_convert,True
+שנה את איזור הזמן מזמן פריז לזמן ניו יורק,datetime_convert,True
+המר זמן נוכחי מזמן ישראל לזמן סיאול,datetime_convert,True
+אם אני בשעה שתיים בבוקר בחיפה מה השעה בלוס אנג'לס,datetime_convert,True
+מתי שכאן שש בערב מה השעה בברלין,datetime_convert,True
+באיזה אזור זמן אנחנו נמצאים בבקשה תשנה לנוכחי בקליפורניה,datetime_convert,True
+שנה את איזור הזמן מזמן ישראל לזמן גריניץ',datetime_convert,True
+שנה את איזור הזמן לתל אביב כאשר השעה היא שש בבוקר בלונדון,datetime_convert,True
+מתי שכאן שבע בבוקר מה השעה בברלין,datetime_convert,True
+שנה את איזור הזמן מזמן פריז לזמן לונדון,datetime_convert,True
+"שנה את איזור הזמן מזמן ארה""ב לזמן ברלין",datetime_convert,True
+שנה את איזור הזמן מזמן ישראל לזמן לונדון,datetime_convert,True
+אני רוצה לדעת מה השעה במוסקבה כאשר זה שתיים בצהריים פה בירושלים,datetime_convert,True
+אם זה שלוש בלילה כאן מה השעה בלוס אנג'לס,datetime_convert,True
+שנה את איזור הזמן מזמן פריז לזמן ירושלים,datetime_convert,True
+אם אני נמצא באיזור הזמן של רומא מה השעה בתאריך הנוכחי בפריז,datetime_convert,True
+שנה את איזור הזמן לזמן סיאול,datetime_convert,True
+שנה את איזור הזמן לשעון גריניץ' מינוס שבע שעות לשעון ישראל,datetime_convert,True
+אם זה עשר בבוקר פה בתל אביב מה השעה בלוס אנג'לס,datetime_convert,True
+באיזה אזור זמן אנחנו נמצאים ומה השעה במוסקבה,datetime_convert,True
+אם זה עשר בערב פה בלונדון מה השעה בניו יורק,datetime_convert,True
+שנה את איזור הזמן לתל אביב,datetime_convert,True
+מה השעה בבאר שבע כשזה שש בערב במוסקבה,datetime_convert,True
+אם זה חמש בערב בתל אביב מה השעה בברלין,datetime_convert,True
+אם אני נמצא באיזור הזמן של ישראל מה השעה בלוס אנג'לס,datetime_convert,True
+שנה את איזור הזמן מזמן לוס אנג'לס לזמן ישראל,datetime_convert,True
+באיזה אזור זמן אנחנו נמצאים בבקשה תשנה לנוכחי בזמן גריניץ',datetime_convert,True
+המר זמן נוכחי מזמן גריניץ' פלוס שש שעות לשעון טוקיו,datetime_convert,True
+שנה את איזור הזמן מזמן ניו יורק לזמן לוס אנג'לס,datetime_convert,True
+אם זה שלוש בערב בניו יורק מה השעה בלוס אנג'לס,datetime_convert,True
+אם זה עשר בערב כאן מה השעה בשיקגו,datetime_convert,True
+שנה את איזור הזמן מזמן רומא לזמן לונדון,datetime_convert,True
+שנה את איזור הזמן מזמן תל אביב לזמן לונדון,datetime_convert,True
+אם ארבע אחר הצהריים בחיפה מה תיהיה השעה בברלין,datetime_convert,True
+אם זה שש בערב במוסקבה מה השעה בברלין,datetime_convert,True
+מתי עכשיו זה שבע בבוקר בפריז מה השעה בירושלים,datetime_convert,True
+המר זמן נוכחי מזמן לוס אנג'לס לזמן מוסקבה,datetime_convert,True
+מתי זה עשר בבוקר בברלין מה השעה כעת במוסקבה,datetime_convert,True
+מתי זה חמש ורבע אחר הצהריים בפריז מה השעה בירושלים,datetime_convert,True
+שנה את איזור הזמן מזמן לונדון לזמן פריז,datetime_convert,True
+אם אני נמצא באזור זמן פריז מה השעה כעת בתוניס,datetime_convert,True
+מתי שכאן עשר בבוקר מה השעה בברלין,datetime_convert,True
+אם אני נמצא באשדוד וזה שלוש בערב מה השעה בלוס אנג'לס,datetime_convert,True
+אם זה חמש בערב בברלין מה השעה בתל אביב,datetime_convert,True
+המר זמן נוכחי מזמן פריז לזמן ירושלים,datetime_convert,True
+אם זה חמש בבוקר בסיאול מה השעה כאן בירושלים,datetime_convert,True
+אם זה שמונה בבוקר בפריז מה השעה בברלין,datetime_convert,True
+המר זמן נוכחי מזמן לונדון לזמן רומאי סטנדרטי,datetime_convert,True
+אם זה שש בערב כאן מה השעה בסיאול,datetime_convert,True
+שנה את איזור הזמן לזמן סיאול מזמן טוקיו,datetime_convert,True
+אני יכול לדעת איזה שעה יהיה בשש בערב פה בלוס אנג'לס,datetime_convert,True
+באיזה אזור זמן אנחנו נמצאים ומה השעה בסיאול בבקשה תשנה לנוכחי,datetime_convert,True
+אם אני בניו יורק וזה שלוש בבוקר מה השעה בלוס אנג'לס,datetime_convert,True
+מה השעה בסיאול כשזה עשר בערב בירושלים,datetime_convert,True
+מתי שכאן חמש וחצי בערב מה השעה במוסקבה,datetime_convert,True
+המר זמן נוכחי מזמן ישראל לזמן פקין,datetime_convert,True
+מתי שכאן חמש ורבע אחר הצהריים מה השעה בפריז,datetime_convert,True
+באיזה אזור זמן אנחנו נמצאים בבקשה תשנה לנוכחי בסיאול,datetime_convert,True
+מה השעה בסידני כאשר זה שתיים וחצי בתוך היום בניו יורק,datetime_convert,True
+מה השעה בירושלים כשזה עשר בבוקר בברלין,datetime_convert,True
+אם אני נמצא באזור זמן מזרח אירופי מה השעה בלונדון,datetime_convert,True
+אני יכול לדעת בבקשה מה השעה בסיאול כשזה שתיים אחר הצהריים כאן,datetime_convert,True
+שנה את איזור הזמן מזמן ישראל לזמן פקין,datetime_convert,True
+שנה את איזור הזמן מזמן פריז לזמן תל אביב,datetime_convert,True
+אם זה שתיים וחצי בבוקר פה בפריז מה השעה במוסקבה,datetime_convert,True
+מה השעה בברלין כשזה שלוש וחצי אחר הצהריים פה בתל אביב,datetime_convert,True
+אם זה שש בערב בסידני מה השעה כעת בלוס אנג'לס,datetime_convert,True
+שנה את איזור הזמן מזמן פריז לזמן רומא,datetime_convert,True
+"אם זה שלוש בערב פה בת""א מה השעה בברלין",datetime_convert,True

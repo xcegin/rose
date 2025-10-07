@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Rezerviraj mi prosila za dva sedeža na vlaku za Piran in Izolo, obvezno z oglejmo se.",transport_ticket,True
+Koliko stane voznica za bus do Piranu in kakšen je čas prihajaštva?,transport_ticket,True
+Prikaži mi razpoložive voznice za potovanje s trajektom v Piran.,transport_ticket,True
+Želim preverit razpoložljivost vlaka iz Zagreba proti Kranju.,transport_ticket,True
+Iskam informacije o cenah za letalski tiket Ljubljana - London.,transport_ticket,False
+"Rezerviraj mi voznico za vlak med Ljubljano in Novo Gorico, bi rad hodil v ekonomske sedeže.",transport_ticket,True
+Ali bi želeli rezervirat potniško karte za vlake?,transport_ticket,True
+Prikaži mi prodamo avtocestnine ob poti iz Ljubljane do Vipave.,transport_ticket,False
+Koliko stane voznica za vlak iz Celjane do Kočevca?,transport_ticket,True
+Ali imaš na voljo cenejše ponudbe za avtobusna vožnja proti Kranju?,transport_ticket,True
+Želim iskati najboljše ponudbe za letalski konec na dan iz Ljubljane.,transport_ticket,False
+Prikažite mi prodamine za avtomobilske vozovnice.,transport_ticket,True
+Prikaži mi ceneletavco za potovanje s katerimkoli prevoznikom iz Ljubljane v Novo Gorico.,transport_ticket,True
+Prikaži mi razpoložive voznice za vlak iz Piranja do Rovana.,transport_ticket,True
+"Prikaži mi razpoložive možnosti prevoza s katerim koli načinom (avtomobil, vlak, autobus) do Kamnika.",transport_ticket,True
+"Rezerviraj mi eno sedežno vozovnicico za vlak do Vipave, prosila bi te.",transport_ticket,True
+Ali imaš dostopen prenos vozoviic za vlake med Mariborom in Novo Gorico?,transport_ticket,True
+"Rezerviraj mi eno potniško mesto v jadralnem pristanku Hoče-Savina, če so prosti primeri.",transport_ticket,True
+Iskati najbolj ugodna ponudbo za letalski билет iz Slovenije v Romunijo.,transport_ticket,False
+"Želim si kupiti voznico za vlak proti Kranju, prosim.",transport_ticket,True
+Prikaži mi razpoložive vlivne voznice za jutri na relaciji Novo mesto - Kranj.,transport_ticket,True
+Koliko stoji avtocestnina za potovanje z avtom po Sloveniji?,transport_ticket,False
+"Iskal sem po ""avtomobilski vozovnici"" – kateri prevozca ponuja najbolj ugodne tarife?",transport_ticket,True
+Ali imaš na voljo prosto mesto na potniškem vlaku proti Kranju jutri zjutraj?,transport_ticket,True
+Ali imaš na voljo prosto mesto na potniškem vlaku proti Zagrebu?,transport_ticket,True
+Želim si kupiti enega prostirnega sedeža na vlaku proti Vipavski dolini. Lahko mi pomagaš pri rezervaciji?,transport_ticket,True
+Rezerviraj mi voznico za vlak s spalnimi mestnimi sedeži v Vipavah za soboto.,transport_ticket,True
+Koliko stane povratna vozovnica z avtobusom iz Mariborja do Celjane?,transport_ticket,True
+"Iskal sem vozovnico za letalski prevoz, kjer bi prišel v Rim, ko je najbolša cena?",transport_ticket,False
+Rezerviraj mi katero pomladno vožnjo s katerimkoli prevoznika.,transport_ticket,True
+"Rezerviraj mi prosto voznico za vlak med Mariborom in Novo Gorico, prosila bi te.",transport_ticket,True
+"Povem vam, kolikokrat dnevno pelje bus med Ljubljano in Celico? Hvala.",transport_ticket,False
+"Rezerviraj mi prosto voznico za vlak med praznikom, prosila bi za povležno sedež.",transport_ticket,True
+Rezerviraj mi prosilčno voznico za Ljubljansko lago s sedežem v Novem mestu.,transport_ticket,True
+Ali imaš na voljo kakšno voznico za potovanje v Vipavsko krajino jutri zjutraj?,transport_ticket,True
+Prikaži mi razpoložive možnosti za trajekt iz Piranja do Rovana.,transport_ticket,True
+Želim si rezervirati eno električno kolo s sedežem za dva na relaciji Kranj - Maribor. Pomočite mi z rezervacijo.,transport_ticket,True
+Moramo se peljati s psem v Celje. Katera voznica je primerna za takšno potovanje?,transport_ticket,False
+Rezerviraj mi povratno vožnjo z avtobusom iz Kopra v Slovenj Grad.,transport_ticket,True
+Želim si rezervirat vlak v idriji za jutrošnjega dopoldneva.,transport_ticket,True
+"Sem zelo utrujen, rabim vozovnico za nočni vlak iz Mariborja v Novo Gorico.",transport_ticket,True
+Katera je najboljša cesta do Kamnika s pogledom na hribe? Potrebujem informacijo o prevozu.,transport_ticket,False
+Želim si rezervirati eno sedežno vozovnico za potovanje s katerimkoli vlakom v Sloveniji.,transport_ticket,True
+Koliko stane voznica za vlak med Mariborom in Ptujem danes?,transport_ticket,True
+Prikaži mi različne možnosti prevoza z voznimi sredstvi med Ljubljanko in Slovenj Gradom.,transport_ticket,True
+"Želim kupiti voznico za vlaka proti Kranju, prosim.",transport_ticket,True
+Želim preverit cene in razpoložljivost kolesarskih vozoviinic za Primorskem.,transport_ticket,True
+Ali imaš na voljo prosto mesto na potniškem vlaku v Kranju jutri zjutraj?,transport_ticket,True
+Koliko stane povratna voznica s katerimkoli vlakom v Novo Gorico?,transport_ticket,True
+Prikaž mi razpoložne vlakske povezave med Ljubljano in Novo Gorico.,transport_ticket,True
+Rezerviraj mi eno sedežno vozovnico za vlak iz Kranja proti Zagrebu jutri zjutraj.,transport_ticket,True
+Kje bom lahko našel najbolj ugodno voznico za potovanje s trajektom do Roviga?,transport_ticket,True
+Katera je najbolša cenejna možnost za sprehodit se s kolesom od Ptije do Piranu? Potrebujem informacijo o vozoviščih.,transport_ticket,True
+Ali imaš na voljo prosto mesto v vlaku proti Kranju jutri zjutraj? Želim enega sedeža.,transport_ticket,True
+Rezerviraj mi eno potniško kartico za avbus iz Piran do Portoroža jutri.,transport_ticket,True
+Prikaži mi razpoložne voznice za vlak med Ljubljano in Novo Gorico danes zvečer.,transport_ticket,True
+"Iskal sem po spletu, kako kupiti digitalno vozovnico za vlak - kje pa je najbolje?",transport_ticket,True
+"Prosim, poiščite najcenejšo vozovnico za bus iz Ljubljane do Vipave.",transport_ticket,True
+Kako sem lahko pomagal pri iskanju voznic za Ljubljansko okrajno centralo?,transport_ticket,True
+Želim si rezervirat potniško kombinacijo za Letnanje. Kjer je najbolj ugodna?,transport_ticket,True
+"Prosim, poiščite najcenejšo možnost prehoda preko Alpijev z avtodromom.",transport_ticket,True
+Ali imaš na voljo prosto mesto na potniškem vlaku v jutro proti Kranju?,transport_ticket,True
+Rezervirajte mi prosila poletno potovanje z vlakiem iz Zagreba do Mariborja. Želel bi prvo razredno kabino.,transport_ticket,True
+"Iskal sem po spletu vozovnice za vlak, ampak ne vem kako rezervirat. Ali bi mi lahko pomogel/a?",transport_ticket,True
+Moramo kupit dva sedeža na vlaku iz Piranu do Portoroza. Potrebujemo voznico.,transport_ticket,True
+Iskal sem po spletu 'kupim letalsko vozovnico' - je še kaj na voljo?,transport_ticket,True
+Kje je najbližja postaja IC za prestopanje v Zagrebu? Potrebujem informativno vozovnico.,transport_ticket,True
+Prikaži mi cene in razporede za lete z Ljubljane v Rim.,transport_ticket,True
+Prikaži mi razpoložive možnosti z visalkami iz Ljubljane.,transport_ticket,True
+Prikaži mi prodamo avtocestnine na poti iz Ljubljane proti Zagrebu.,transport_ticket,False
+Želim si rezervirati povratni letalski tiket iz Ljubljane v Berlin.,transport_ticket,False
+Moram imeti voznico za avtocestno cestnino pri potovanju v Slovenijo.,transport_ticket,False
+Želim si rezervirati enacliščen letalski polet in avtomobilsko vozovnicico v Italijo.,transport_ticket,True
+Kje je najbližja železniška postaja z možnostjo nakupa vozovnic?,transport_ticket,True
+Želim si rezervirat potniško vozlišče proti Kranju. Prikažite mi možnosti.,transport_ticket,True
+Iskal sem po vozovnicah za pester sprehod v Alpah – kje je najbolj priporočljivo prispati?,transport_ticket,True
+Ali imaš kakšno promocijsko ponudbo za cestnjakovo vozovnico? Potrebujemo voznico za Vipavsko krajino.,transport_ticket,True
+Ali si zainteresiran/a za rezervacijo potovanja s katerimkoli prevoznika?,transport_ticket,True
+Ali imaš na voljo katero voznico za potovanje z vlaka med Mariborom in Novo Gorico jutri?,transport_ticket,True
+Želim preverit cene za povozništvo s paradižnikom v višini.,transport_ticket,False
+Rezerviraj mi povratni letalski tiket iz Slovenije v Berlin za prihodek kmalu.,transport_ticket,True
+Ali imate na voljo prostore za avtocestno vožnjo do Vipave jutri zjutraj?,transport_ticket,False
+Ali imaš na voljo voznice za potovanje z vlakiem Ljubljana - Kranj?,transport_ticket,True
+Koliko stane vožnja s poYjem iz Vipave do Ptuju in koliko časa traja?,transport_ticket,True
+Ali imaš na voljo prosto mesto v vlaku do Vipave? Želim rezervirat.,transport_ticket,True
+Želim si kupiti prometno kartico za Ljubljansko okolico.,transport_ticket,True
+Ali imaš na voljo prostore za potovanje z vlaki iz Zagreba proti Kranju?,transport_ticket,True
+Prikaži mi razpoložive prostore na vlaku med Novo Gorico in Vipavskim.,transport_ticket,True
+"Železna cesta, prosim, rezerviraj mi eno voznico za jutri zvečer proti Kranju.",transport_ticket,True
+Rezerviraj mi povratni autobus iz Ljubljane v Celjanu jutri zjutraj.,transport_ticket,True
+Želim si rezervirat vlak za potovanje v Vipavsko dolino. Kje sem najbolje usmerjen?,transport_ticket,True
+Prikaži mi vse možnosti za lete z neposrednim povezom med Novo Gorico in Benetkami.,transport_ticket,True
+Prikaži mi razpoložive voznice za jutri od Piranja do Rovlja.,transport_ticket,True
+Prikaži mi razpoložive voznice za jadralstvo iz Portoroža.,transport_ticket,True
+"Sem zelo pozuban, ker ne morem najti primernejše povezovalne železniške poti med Celjanom in Novem mestom. Pomoči mi!",transport_ticket,True
+Želim preveriti razpoložive vlivne voznice za jutri v Vipavski dolini.,transport_ticket,True
+Koliko stane povratna vožnja z vlaka proti Kranju?,transport_ticket,True
+Prikaži mi prodamo avtocestnine ob vzvodu na Primorskem.,transport_ticket,False
+Iskal bi vozovnice za parček za potovanje s trajektom iz Primorske k Istre.,transport_ticket,True
+Iskal bi vozovnico za mednarodni bus do Münchena - katero je najbolj primerna možnost?,transport_ticket,True

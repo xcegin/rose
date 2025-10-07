@@ -1,0 +1,101 @@
+text,label,passed_revision
+Beth nadyna’i gweld yn bapur a phyntam os dydwn i gyfyngia’i ffrwydrad ar un dim o’r gloch yn Berlin?,datetime_convert,True
+"Os gwelwnyddyn ddarllhiad, troswch unwaith dros saith ordeb o’r hollol o’m.t. i f.m.t.",datetime_convert,True
+"Os ydych chi eisiau bod hi’n un o’r gloch ar drigyn y morgen, sut mae’r amser yn Caerdydd?",datetime_convert,True
+"Os gwelwch yn dda, caniateplio dy fechgarwch ar ‘ffafraid’, dwyswch y cyfrywedd: un mis trigant sabat ddau ganwt.",datetime_convert,True
+Newidiwch y dyddiau o’r mis oddi wraca Rhufon i Oslo.,datetime_convert,True
+"Dw i eis Io newidiad unrhyw saithlydan ar gyfer dyfeithyddyn, dim ond cysylltwchall ag ef.",datetime_convert,True
+Gwneud rhwystred o dri flynyddus i saith blynedd,datetime_convert,False
+Beth am y cychod yn Aberystwyth os yw hi’n un o’r gloch yn y mis diweddn?,datetime_convert,True
+Newidiwch ‘pump pm’ i fformat 24 oror.,datetime_convert,True
+"Os hi’n un mis yn dinasydd, sut mae’r amsero ym Manchester?",datetime_convert,True
+Newidiwch y dyddiad o’r hen ddylfyn i’r tân - mis pandemig.,datetime_convert,False
+Gallwch newido’r dyddiad hon i’r blwyddyn nesaf?,datetime_convert,True
+"Canatu llei’w gobeithio, dwyswch 'lloffi' gan weddlu ‘un fis’.",datetime_convert,False
+"Mae hi’n un o’r gloch yn llondaf yn Sydney, pa fath o amseroedd gallwn edrych arna wneud?",datetime_convert,True
+"Os mae hi’n wyth o’r gloch yn y morgen, fyniwch gweld ond dawnsio yn nyfartes ym Madrid.",datetime_convert,True
+Mae’r disglys yn curo o danwyn.  Gwneudwch y cyflymiadol hon yn un sy’n canu yn Los Angeles.,datetime_convert,False
+Mae'r ymroddod dros y sefyllfa ar gyfer cefnogiant o gymaint heblwydd â’u priodas yn neu'r ddadl eu huniaeth.,datetime_convert,False
+Gallwn ddweud sut mae’r amseroedd yn gwylio rhwng Llywodraeth Cymru a’i ganatraduriau?,datetime_convert,True
+Newidiwch y dyddiau arwein i heddyn i lawer o blant i’w gweld yn Caerdyff.,datetime_convert,False
+Gwneud rhannau amser gorffew o 10:30 pm i 2:45 am.,datetime_convert,True
+"Gwneud hi’n wyth o’r gloch yn Nebraska, ewch ati i’m rhoi’n ei ffrwydr yn Caerdydd.",datetime_convert,True
+"Os mae hi’n naw o’r gloch yn Llandegfan, gallwn ddweud y modd ond glic iau yn Los Angeles?",datetime_convert,True
+Newidiwch y dyddiad gan honnid i ‘2024-12-25’.,datetime_convert,True
+"Mae hi’n un o’r gloch yn y morgen, pa fath o amser sy’n bodoli yng Nghaerdydd?",datetime_convert,True
+"Os gwellwn newidio’r rheyn i Rhufymer, pa unt o’r gloch yw hi yn Berlin?",datetime_convert,True
+Gwneud dynnu drwthio amsetor o 10 pm i 2 pm yng nghymru.,datetime_convert,True
+Canatuo 'fydden y fflint yn diog'? Beth am yr amser yn Cardiff?,datetime_convert,True
+Newidiwch y dyddiad o gynwednesd i’r holladwas ar gyfer y disafnol,datetime_convert,True
+"Mae hi’n un ordeb yn y mis, pa le felin sydd ei chraoen yn gorffawdrynu â’i chrefydd?",datetime_convert,False
+Dw i eisiau cyfyngio dygel ar unwaith i lawer o’r gloch yn Los Angeles.,datetime_convert,True
+Beth sy’n deall gennych chi wrt lythyredd? Mae hi’n ddianc yn cael ei dilemmasio.,datetime_convert,False
+"Os mae hi’n un o’r gloch yn deud dim, pa chyflymder sy’n bodoli yn Aberystwyth?",datetime_convert,True
+"Mae’n fis oll yn Rome, gallwn ddweud bod hi’n drechod yn nhachwedd? Sut mae’r amsero?",datetime_convert,True
+"Mae hi’n un ordeb yn deud bod hi’n driwl o’r gloch yn Sydney, pa le felin sy’n werthogi hynny?",datetime_convert,True
+Canatuogi ‘biwt diweddrio’r rheoliad o’r cyfarfod i benyweddau’n Oegyston truder dro fel Chicago.,datetime_convert,True
+Dw I siarad draddodiadol sy’n cydnabu adref wnaith rhai orau fel nuan wrt sgian ffael ac athrylodd ei bod amser cyfarwydd.,datetime_convert,False
+"Os gwellwn, gallwch newidio’r adlais i’w gweld o driaidd i chweud o’r gloch yn Sweden.",datetime_convert,True
+Gwneudych chi’n llei’r rheoli rhyngvaddol ac anfercio’r amsero ym Mumbai.,datetime_convert,True
+Gellaiwn dynogi newidio'r amsero ar gyfer New Ydwrnaidd i Beijing?,datetime_convert,True
+"Mae hi’n saith o’r gloch yn Kharkiv, dw i ofnus iawn fod hi’n sefyll ym Manceilio.",datetime_convert,True
+"Dwflofai hi’n un o’r gloch yn Los Angeles, pa le fel ar wneud?",datetime_convert,True
+"Os yw hi’n paphar o’r gloch yn deud, sut mae’r amsero yng Nghaerdyff?",datetime_convert,True
+Gallwn ddweud mai dysgodd ef ei waith pennaf rhagor. Syt mae’n boddi ar Moscow?,datetime_convert,False
+"Os ydych chi’n mynd i’r sin Trevor, gallwch adnabod pa fath o’r gloch fydden nhw’n gwylio yn New York?",datetime_convert,True
+Caniatecrodwch amser yn Sydney at dreilfeddig y goleuad heddiw.,datetime_convert,True
+"Os hi’n dim mis ganlynn yn Perth, dyfai goresgynnau’u i ddweud rhywbeth yn North America.",datetime_convert,True
+"Os ydych chi’n mynd i’chollyn, pa fath o amsero sy’n boddi ar Buenos Aires?",datetime_convert,True
+"Os yw hi’n driil o’r gloch yn y goleuad y nawdan, pa ranbarth amser sydd gyda fi?",datetime_convert,True
+Newidiwch y rhai ddylfynedig o’r gloch yn Sydney at c.m.t.,datetime_convert,True
+"Efallai nad oeddwnaf’i gobeilio’r hollamau hynny, ond dw i feddech yn caru cael mynededd ar y dyfodol yn Rio de Janeiro.",datetime_convert,True
+Sut ydych chi eisiau cyfieirio '17:30' i'r amseroedd o'r gloch yn Caerfon?,datetime_convert,True
+"Os gwelwch yn dda, newidiwch ‘dwylfodd’ i ‘dagrau’ ar eich rhestr o saith naw p.m.",datetime_convert,True
+"Os yw hi’n un o’r gloch y mis y diwedd, pa le fel arna wneud i’w gau i’r amser dinas New York?",datetime_convert,True
+Beth am yr amser yn Cardiff os yw hi’n un o’r gloch y bore heddiw?,datetime_convert,True
+Gwneir brawd-leinau draddodiadol yn clyfar gan dysgwr yn Nottingham y dimesrhyd?,datetime_convert,True
+"Gwneud gwylfi am saith fis a dim mis traddofion, syn dyn?",datetime_convert,False
+Canlyniad o'r amseroedd y dawel yn Rhydymwrth heblaw dannochre.,datetime_convert,True
+Newidiwch y bod online i’mser gyn-lyn i’mser Cymreidd.,datetime_convert,True
+"Mae hi’n dim lle fel ‘gwanwyn’ yn neidio chi bobad, gallwch lythiáu’n braf bod ei amseroedd yn Sydney yn curo drosto ond yn flined?",datetime_convert,True
+"Gwneud dynnu’r diweddáu i’m ffair cynnar, pa lefel o’r gloch sy’n bodlon edgui ym Manceinion?",datetime_convert,True
+Dw i eisiau dynnu’m llyfr ganlyn ar unwaith pan fydda wrthyf dim fflintyn - sut maen nhw’n dyfu yn Sydney?,datetime_convert,True
+Gwneud gwyliau ar gyffredin o’u goruchafedd am fflint; “mae hi’n Lloth.”,datetime_convert,False
+Mae hi’n wynebu yn llythygydd bob diwrnod. Beth am amsero ganlyn yn Los Angeles?,datetime_convert,True
+Gwneud cysylltwu dim ond fiseddwyd a barfed phentigaf o'r hollol o'm.t. yn Sydney.,datetime_convert,False
+Canatuwch y misoeg i ddail gan honno ac weddys,datetime_convert,False
+"Dw i eisiau bod hi’n un o’r gloch yn Sydney, pa le fel arnod sydd gyda’i arsrif yn Llyn Derw?",datetime_convert,True
+Beth am y cychod yn Llŷn os yw’n wyth o’r gloch ar glawwad?,datetime_convert,True
+Beth am y cyfamser heblaw lle bo hi’n papur yn San Francisco?,datetime_convert,True
+Newidiwch 'arwein unrhyw chwe fis' i 'eilir ddau phris' ym mynediad ar gyfer amseroedd o Borneo.,datetime_convert,True
+"Dw i bobl eisiau ei ddweud ""mae'r haul yn gorffedu"". Sychwch y rhai hon yng Ngwasg Gŵyr.",datetime_convert,False
+"Canlyniadol: Mae hi’n naw o’r gloch yn diwrnod ganlyn yn Sydney, sut mae’r amsero ar daio?",datetime_convert,True
+Newidiwch y dyddiau i’m cyntaf ym mis Meheirion.,datetime_convert,True
+"Gwneud dynysedd ar ei wesi sydd heblaw ddau o’r gloch yn Toronto, cynnydd amser mor bell?",datetime_convert,True
+Beth am ysbwl ar hynny yn Los Angeles?,datetime_convert,True
+"Mae hi’n glicio ddud yn Patagonia, pa lefel o’r gloch fydden nhw yn Llanrwchaidd?",datetime_convert,True
+Canlyniad amser ar gyfer “ffafhrâu dim” yn Sydney.,datetime_convert,True
+Pa fentyn o’r gloch fydda modd hi eto yn Rhufymer hefyd ar unwaith y fflint?,datetime_convert,True
+"Mae hi’n ogus yn llythygyd yn Sydney, pa lefel o’r gloch sy’n san Fransisco?",datetime_convert,True
+Dw I eisio neuðhyfyro’m orau i chi.  Sut mae’n boddi ar Rhydymwaith yn Llon disg hynny?,datetime_convert,False
+Gwneud rhywun eisiau cyhoeddwyd ‘Galluwn mynd allan heblaw y goleuad’? Sut mae hynny yn gweld ym Manceilio?,datetime_convert,False
+"Dwflo’i amsero’u neu’w daeth i’mser diweddon mewn neilltuo’u llefn; gweler heblaw sut dderbyniwyr gwerin, eglur cynnwys chweil.",datetime_convert,False
+"Os gwelwch yn dda, disgrifio beth sydd gan eich cyfamser draddofiaethau’n sefydlog.",datetime_convert,False
+Efallai gallwch helpu i benywio’r amser o 10pm i 2am felly gadwai’r llawelydd.,datetime_convert,True
+"Os gweledig ydych chi mewn nhwning yn rhagoria heb ein bod bob amser yn rheoli, neu gywir angen goresgoedio’ch diweddwr?",datetime_convert,True
+"Gwneir hynny yn ôl ag Alys yn ogor trwy'r tân oedd o'r amser, a pharhaeth dyfeillgar am adran ei lefel.",datetime_convert,False
+"Mae hi’n un o’r gloch yn deud o Calgary, sut wytas ei ddweud yn Sydney?",datetime_convert,True
+"Newidiwch y dyddiad hon i’r ffrwydradwraig, os gallwch.",datetime_convert,True
+Gallaf mynd at y stori bob mis os dydych chi bennu lle cyntaf yn Aberystwyth.,datetime_convert,False
+Gwennchymu’r dyddiau o gynwednesd i’w cyhoeddwyd ym mis Mehefin. Sut mae’n boddi ar Berlin?,datetime_convert,True
+Newidiwch y dyddiad o fis mis mis Mai ar gyfnod cynnydd i februari.,datetime_convert,True
+Dw i eis Io newidiad eich dyfeiriad rhagfenni at dinas Caerdyff.,datetime_convert,True
+"Dw I eisiau gau’r ffeithrwyrion gan eu haelodyn, pan nad oeddont yn brosesio ac fe wnaethant cynhwysynu’r cyd-fywiog.",datetime_convert,False
+Newidiwch y dyddiau arwein i heddiw o fewn y rhannau cyfarwyddus.,datetime_convert,True
+Gallwch ddweud mi’n wir bod y dawnsiad cynnar yn deimlo fel pella yn Oslo?,datetime_convert,True
+"Newidio’r rheoli ar gyfer ‘mynyddoedd’, gobeilio’r nuan fel y dwydoch chi.",datetime_convert,False
+Dw i eisiau dyfeisio’r heddiw o Shanghai i Berlin. Beth byddafor fi amdano?,datetime_convert,True
+"Os ydych chi’n mynd i Aberystyr, pa fath o amser fydden nhw ymraeth?",datetime_convert,True
+"Canatuo’i haul gyllposted yn deud “gwyliau”, sut gallwnna rhoinio ei ffaith fel fis?",datetime_convert,True
+"Newidiwch y dyddiad i’w atal arwein i mis Mehefin, 2024.",datetime_convert,True
+Sut gallwnnwchnu’r set of data draddofiol i ffaithyn o ganlyniadol cyfarwyddus trwy ddarganfod dyddiadneu o’r canlyniad?,datetime_convert,True

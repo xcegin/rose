@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Ini kedengarannya sangat mengganggu, tolong kurangi volumenya.",audio_volume_down,True
+"Tolong, suaranya agak berisik ya, bisa di-down ke level yang lebih rendah?",audio_volume_down,True
+"Kereuy, volume arehna kitu deui, tolong sundakkeun.",audio_volume_down,True
+"Volume sekarang terlalu tinggi, mohon diturunkan ya.",audio_volume_down,True
+Bisanya volume diturunin gak? Rasanya terlalu besar.,audio_volume_down,True
+Saya mau volume-nya jadi lebih kalem saja.,audio_volume_down,True
+"Saya kurang nyaman mendengar sekarang, bisa dikurangi suaranya?",audio_volume_down,True
+Bisanya volume diatur supaya lebih rendah?,audio_volume_down,True
+Kecilkin volume speaker-nya sekarang.,audio_volume_down,True
+Bisanya volume dikurangin nggak?,audio_volume_down,True
+Saya mau minta volume yang lebih tenang ya.,audio_volume_down,True
+Bisanya volume diatur sedikit lebih rendah?,audio_volume_down,True
+"Pengerasan suaranya terlalu tinggi, tolong diminemukan.",audio_volume_down,False
+"Tolong, suaranya terlalu besar, bisa diturunin ya?",audio_volume_down,True
+"Tolong, suaranya terlalu besar. Bisa di-mute atau diturunkan ya?",audio_volume_down,True
+"Kecilkan volume speaker-nya, mohon.",audio_volume_down,True
+Bisanya volume diturunin gak? Rasanya udah terlalu besar.,audio_volume_down,True
+"Volume sekarang ini terlalu tinggi, mohon diturunkan.",audio_volume_down,True
+"Volume yang sekarang terlalu tinggi, mohon diperkecil ya.",audio_volume_down,True
+Saya mau volume yang lebih rendah. Tolong.,audio_volume_down,True
+Saya mau menurunkan volume speaker ini.,audio_volume_down,True
+Bisanya volume diatur jadi lebih rendah?,audio_volume_down,True
+Bisanya volume diturunin gak? Terasa agak berat nih.,audio_volume_down,True
+Aku mau minta bantuan untuk menurunkan volume speaker.,audio_volume_down,True
+"Kecilkan saja volume itu, jadi tidak mengganggu.",audio_volume_down,True
+"Kecilkan saja volumenya, mohon.  Ini bikin sakit telinga.",audio_volume_down,True
+"Ini kedengarannya agak berisik, bisa tolong dibuat lebih tenang? Turunkan volumenya saja.",audio_volume_down,True
+"Tolong, suaranya agak berisik, bisa dibuat lebih pelan?",audio_volume_down,True
+"Volume speaker-nya naik banget, turuunnin ke level sedang aja deh.",audio_volume_down,False
+"Kecilkan saja volumenya, sudah bikin sakit telinga.",audio_volume_down,True
+"Tolong, saya butuh volume yang lebih tenang.",audio_volume_down,True
+"Volume ini sudah terlalu tinggi, mohon diatur lebih rendah.",audio_volume_down,True
+"Tolong, suaranya agak berisik, bisa dikurangi ya.",audio_volume_down,True
+"Kecilkan saja volumenya, jadi tidak mengganggu.",audio_volume_down,True
+"Tolong, suaranya agak berlebihan, bisa dikurangi sedikit?",audio_volume_down,True
+"Saya mau minta tolong, bisa volume-nya diturunkan ya?",audio_volume_down,True
+"Volume speaker-nya kebesaran, turuni aja dikit.",audio_volume_down,True
+"Pengeras suarakannya terlalu nyaring, tolong diminemukan.",audio_volume_down,True
+"Saya mau minta tolong, volume speaker ini terlalu besar. Turunkan sedikit saja.",audio_volume_down,True
+"Tolong, buat suaranya jadi lebih kalem ya.",audio_volume_down,True
+Bisa diminemukan volumenya? Terlalu bising.,audio_volume_down,True
+"Tolong, peredam suaranya, agak pelan saja.",audio_volume_down,True
+"Aku mau volume yang lebih rendah, tolong.",audio_volume_down,True
+"Volume sekarang ini agak tinggi ya, bisa di-mute atau diteurkeun sakaskeun?",audio_volume_down,True
+"Volume sekarang ini agak tinggi, tolong dikurangi.",audio_volume_down,True
+Bisa nggak volume-nya diturunin? Ini bikin sakit telinga kalau terus terang begini.,audio_volume_down,True
+Aku mau volume-nya dikurangi sedikit.,audio_volume_down,True
+"Tolong, suaranya terlalu besar, bisa di-mute atau diturunkan ya.",audio_volume_down,True
+"Volume ini sudah terlalu besar, bisa diturunin?",audio_volume_down,True
+Saya mau minta bantuan untuk menurunkan volume ini.,audio_volume_down,True
+Saya mau minta volume dikurangi ya.,audio_volume_down,True
+"Ini bising banget, tolong kecilin volumenya sekarang.",audio_volume_down,True
+"Volume ini sudah terlalu besar, bisa di-down ke level sedang?",audio_volume_down,True
+"Aku geus teu bener maca, turutan volume naeh.",audio_volume_down,True
+"Kurangin dulu volume musiknya, mohon.",audio_volume_down,True
+"Tolong, bisa diminemukakan suaranya sedikit ya.",audio_volume_down,True
+"Tolong, volume speaker-nya terlalu tinggi. Turunkan ya.",audio_volume_down,True
+"Kecilkan saja volume percakapannya, makasih banyak.",audio_volume_down,True
+"Pengerasan suaranya bikin nggak nyaman, turuun kan?",audio_volume_down,True
+Saya mau minta volume diturunin nih.,audio_volume_down,True
+"Terus terang saja, suaranya terlalu besar. Tolong diminempa sedikit.",audio_volume_down,True
+"Kecilkin volume speaker-nya, mohon.",audio_volume_down,True
+"Kecilkan volumenya, mohon. Saya kurang nyaman mendengar begitu keras.",audio_volume_down,True
+Bisa tolong kecilkan suaranya? Rasanya bikin sakit telinga.,audio_volume_down,True
+"Tolong, saya mau minta volume yang lebih rendah.",audio_volume_down,True
+"Kecilkan saja volumenya, terima kasih.",audio_volume_down,True
+"Kecilkan volume speaker sekarang juga, please.",audio_volume_down,True
+"Kecilkan volume speaker ini, mohon.",audio_volume_down,True
+Bisa tolong dimatikan atau diturunkan volumenya?,audio_volume_down,True
+"Kecilkin volume itu sekarang, mohon.",audio_volume_down,True
+"Volume sekarang ini udah terlalu tinggi, bisa diturunin ya?",audio_volume_down,True
+Bisanya volume dikurangi sedikit?,audio_volume_down,True
+Bisa volume dina speaker langsung dikecilin?,audio_volume_down,True
+"Volume sekarang sudah sangat tinggi, tolong diatur ke level yang lebih rendah.",audio_volume_down,True
+"Saya mau minta tolong, volume-nya agak dikurangin boleh?",audio_volume_down,True
+Bisanya volume dikurangin sedikit?,audio_volume_down,True
+Bisanya volume diatur jadi sedikit lebih rendah?,audio_volume_down,True
+"Tolong, volume speaker ini terlalu tinggi, mau saya atur jadi rendah.",audio_volume_down,True
+"Volume sekarang ini sudah terlalu tinggi, bisa di-mute atau diturunkan ya?",audio_volume_down,True
+"Saya kurang nyaman mendengar seperti ini, bisa diminati sedikit ya?",audio_volume_down,True
+Saya mau menurunkan volume speaker ke level yang lebih rendah.,audio_volume_down,True
+"Toleton, suaranya terlalu besar. Bisa diturunin sedikit?",audio_volume_down,True
+"Tolong, suaranya agak berisik, bisa dikurangi sedikit?",audio_volume_down,True
+"Volume ini sudah terlalu tinggi, mohon diturunkan.",audio_volume_down,True
+"Tolong, suaranya agak besar ya, bisa dikurangi sedikit?",audio_volume_down,True
+"Terus terang saja, suaranya bikin sakit kepala, bisa di-mute atau diturunin sedikit?",audio_volume_down,True
+"Kecilkan volumenya, mohon. Ini bikin sakit telinga.",audio_volume_down,True
+Bisa tolong dibuat lebih pelan? Volume sekarang sudah maksimal.,audio_volume_down,True
+Saya mau menurunkan volume sekarang.,audio_volume_down,True
+"Kecilkan saja volumenya, ini sudah terlalu besar.",audio_volume_down,True
+"Ini suara kok kedengerannya kayak ledakannya sih, tolong kurangi volumenya.",audio_volume_down,True
+"Tolong, suaranya agak besar ya, bisa dikurangi?",audio_volume_down,True
+Bisa tolong atur volume ke level yang lebih rendah? Terutama saat berbicara.,audio_volume_down,True
+"Tolong, suaranya agak berlebihan ya, bisa dikurangi sedikit.",audio_volume_down,True
+Saya mau volume yang lebih rendah.,audio_volume_down,True
+"Tolong, bisa diminemukakan sedikit suaranya ya.",audio_volume_down,True
+Bisa volume diatur jadi lebih rendah? Saya kurang nyaman dengarnya seperti ini.,audio_volume_down,True
+"Volume sekarang sudah maksimal, turuni lagi.",audio_volume_down,True
+"Tolong, bisa diminemukankan suaranya sedikit ya.",audio_volume_down,True
+"Saya mau minta bantuan untuk menurunkan volume, makasih.",audio_volume_down,True

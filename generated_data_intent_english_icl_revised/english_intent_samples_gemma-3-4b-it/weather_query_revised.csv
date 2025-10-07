@@ -1,0 +1,101 @@
+text,label,passed_revision
+I'm planning a picnic this weekend; can you give me an overview of the expected rainfall?,weather_query,True
+I’m planning a picnic; can you give me an overview of the weekend’s weather outlook?,weather_query,True
+Should I bring an umbrella when I head out later? Just checking the latest forecasts.,weather_query,True
+"Forecast for London next Thursday - specifically, what are the high and low temperatures?",weather_query,True
+Should I bring an umbrella to work today; can you confirm whether there’s a high probability of showers?,weather_query,True
+Looking for sunshine; where are the best beaches with clear skies predicted for next month?,weather_query,True
+Should I pack an umbrella for work today? Just checking the latest forecasts.,weather_query,True
+"Just checking, are there any severe weather warnings issued for Denver right now?",weather_query,True
+Will I need an umbrella when heading out this afternoon?,weather_query,True
+Looking for information regarding hurricane season forecasts along the Florida coast - any predictions available?,weather_query,True
+Show me the seven-day forecast for Seattle.,weather_query,True
+"Give me the seven-day forecast for London, including wind speed and humidity levels.",weather_query,True
+Do I need sunscreen or am I good to go without protection when heading out later?,weather_query,True
+Will I need an umbrella when leaving work this evening?,weather_query,True
+Looking for travel advice - how are things looking regarding snowstorms near Denver next Tuesday?,weather_query,True
+Is it likely to snow in New York City over the next three days?,weather_query,True
+"Is it advisable to bring sunscreen, given the UV index predicted for Saturday?",weather_query,True
+"Just wondering, will it be sunny or cloudy when I go hiking Saturday afternoon?",weather_query,True
+Can you predict whether we’ll see any snowfall later this month?,weather_query,True
+Is it advisable to go hiking given the current weather report mentioning thunderstorms later today?,weather_query,True
+"Can you describe the current weather situation in Sydney, Australia?",weather_query,True
+Is it advisable to bring sunglasses or sunscreen – how sunny will it be?,weather_query,True
+I’m planning a picnic this weekend – could you give me an overview of the expected rainfall?,weather_query,True
+Do I need an umbrella when leaving work at five o'clock?,weather_query,True
+I’m planning a picnic this weekend; can you give me an overview of the expected rainfall?,weather_query,True
+Just checking - are we expecting snow next Tuesday?,weather_query,True
+Looking for long-range predictions – what’s the general trend for rainfall next month?,weather_query,True
+"Is there any snow expected this winter? Specifically around Denver, Colorado?",weather_query,True
+Can you summarize the high and low temperatures for Friday and Saturday?,weather_query,True
+I’m planning a picnic this weekend – can you give me an overview of the expected rainfall?,weather_query,True
+Just checking - will there be any thunderstorms predicted around Seattle tonight?,weather_query,True
+Can you provide a detailed weather report including wind speed and humidity levels for London on Friday afternoon?,weather_query,True
+Give me a detailed weather report for London over the next seven days including wind speed and humidity levels.,weather_query,True
+Should I bring an umbrella when leaving work at five o'clock?,weather_query,True
+Is there any snow predicted for Denver next month?  Just want to know how prepared I need to be.,weather_query,True
+"Just curious, how windy does it expect to get tonight?",weather_query,True
+I’m planning a picnic this weekend – could you give me an overview of the expected weather?,weather_query,True
+Looking for a long-range forecast; how does the weather typically behave around mid-June in Seattle?,weather_query,True
+I'm planning a picnic; can you give me an overview of the weekend weather?,weather_query,True
+Do I need sunscreen when I go out later or can I leave it at home?,weather_query,True
+Looking for details – specifically humidity levels – regarding the weather in Miami next Thursday.,weather_query,True
+Can you provide a detailed hourly forecast for London over the next three days?,weather_query,True
+Looking for information about snowfall predictions near Denver next Thursday.,weather_query,True
+Looking for information regarding snowfall predictions near Denver next Tuesday.,weather_query,True
+Looking for information regarding precipitation levels across California next Tuesday.,weather_query,True
+Give me details about the humidity levels predicted for Miami Beach over the next three days.,weather_query,True
+Is there any snow predicted for Denver next Thursday?,weather_query,True
+I’m planning a picnic this weekend – can you give me an overview of the expected weather?,weather_query,True
+Can you summarize the high and low temperatures predicted for Seattle over the next seven days?,weather_query,True
+Just want to know if it'll be suitable for hiking—should I pack waterproof gear for Saturday?,weather_query,True
+"Just checking, is there any snow anticipated for Denver over the next few days?",weather_query,True
+Can you summarize the predicted snowfall amounts for New England over the next seven days?,weather_query,True
+Is there any risk of severe thunderstorms later tonight near Denver?,weather_query,True
+I'm planning a picnic this weekend – could you give me an overview of the expected weather?,weather_query,True
+Will I need an umbrella when I leave work at 5pm?,weather_query,True
+"Is it safe to go hiking given the current weather advisory? Specifically, are there any warnings about thunderstorms?",weather_query,True
+I'm planning a picnic this weekend – can you give me an overview of the expected weather?,weather_query,True
+Looking for information regarding snowfall predictions for Denver next month.,weather_query,True
+Is there any severe weather advisories currently active near Chicago?,weather_query,True
+Looking for travel advice – how does the weather look flying into Denver next Tuesday?,weather_query,True
+Just checking… how windy is it supposed to get in Miami Beach over the next few days?,weather_query,True
+I’m planning a picnic; can you give me an overview of the weekend weather?,weather_query,True
+Is there any severe weather warnings issued for Denver right now?,weather_query,True
+Could you summarize the high and low temperatures anticipated for London over the next three days?,weather_query,True
+Can you compare the current weather in Miami with the predicted weather in Seattle for the same date next month?,weather_query,True
+Looking for information regarding snowfall predictions near Denver next Thursday.,weather_query,True
+Is it likely to flood in Miami Beach over the next few days?,weather_query,True
+Is it advisable to bring sunscreen or sunglasses today?,weather_query,True
+Do I need sunscreen when I go out later?  How sunny will it be?,weather_query,True
+Can you summarize the high and low temperatures predicted for London over the next seven days?,weather_query,True
+"Is it likely to snow tonight in Denver, Colorado?  Just want to know so I can prepare.",weather_query,True
+I’m planning a picnic; can you give me an overview of the weekend's weather?,weather_query,True
+Show me the hourly forecast for London next Tuesday.,weather_query,True
+Is it likely to snow tonight? And roughly how much?,weather_query,True
+"Is it safe to go hiking given the current weather advisories? Specifically, are there any flood warnings?",weather_query,True
+"Is there any snow predicted for next Tuesday?  Specifically, where?",weather_query,True
+Do I need sunscreen when I go outside later?,weather_query,True
+Is it advisable to bring sunscreen or sunglasses today considering the predicted UV index?,weather_query,True
+"Will it snow tonight near Denver, Colorado?",weather_query,True
+Is there any severe weather advisories active near Chicago right now?,weather_query,True
+"Can you provide a detailed weather report including wind speed and humidity for London, UK, starting Friday morning?",weather_query,True
+Looking for travel advice - how does the weather look along Interstate 95 between Philadelphia and New York City this Thursday?,weather_query,True
+"Will I need sunscreen this afternoon? Specifically, what's the UV index expected to be around 3 pm?",weather_query,True
+Could you summarize the high and low temperatures predicted for London over the next seven days?,weather_query,True
+Will I need an umbrella when leaving work at five o’clock?,weather_query,True
+Will I need sunscreen when I go hiking this afternoon?,weather_query,True
+Can you predict whether or not snow is likely next Thursday?,weather_query,True
+Do I need sunscreen or should I bring a raincoat for visiting San Francisco next Tuesday?,weather_query,True
+Looking for information regarding rainfall probabilities across California over the next five days.,weather_query,True
+I’m planning a picnic; can you give me an overview of the expected rainfall this weekend?,weather_query,True
+Looking for long-range forecasts - any predictions for rainfall next month around Seattle?,weather_query,True
+Will I need sunscreen when visiting Miami next Tuesday?,weather_query,True
+Looking for long-range forecasts - any predictions for sunny days next month?,weather_query,True
+Will I need sunscreen this afternoon?,weather_query,True
+Will I need an umbrella when heading out later? Just checking the short-term forecast.,weather_query,True
+Looking for information regarding hurricane season forecasts along the Florida coast.,weather_query,True
+Is it likely we'll see any snow tonight?  Just want to know so I can prepare.,weather_query,True
+Is it advisable to bring an umbrella to work today?,weather_query,True
+Looking for information regarding the humidity levels in Miami Beach over the next few days.,weather_query,True
+My flight leaves at noon - could you quickly confirm whether I should expect snow or just cloudy skies?,weather_query,True

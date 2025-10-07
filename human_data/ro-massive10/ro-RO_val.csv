@@ -1,0 +1,386 @@
+id,text,intent
+99,care e prognoza săptămânii,weather_query
+115,setează volumul la încet,audio_volume_down
+217,afară plouă,weather_query
+237,am setat vreo alarmă să mă trezesc dimineață,alarm_query
+318,o sa ploua mâine,weather_query
+331,mai incet,audio_volume_down
+345,ce temperatura o sa fie acolo mâine,weather_query
+346,care este prognoza de mâine,weather_query
+368,cum e vremea in ramnicu valcea,weather_query
+375,e însorit acum în bucuresti,weather_query
+431,cum îi vremea vineri,weather_query
+439,a trebui sa port geaca astazi,weather_query
+490,e cald afară,weather_query
+510,am o alarma setata,alarm_query
+511,prin formula potrivita,weather_query
+523,e foarte periculos,weather_query
+582,o sa ploua maine,weather_query
+657,cum e statutul vremii actuala,weather_query
+676,seteaza fusul orar,datetime_convert
+689,scade volumul,audio_volume_down
+737,ai putea te rog să cobori tonul,audio_volume_down
+762,cum arata vremea saptamana aceasta,weather_query
+763,cum o sa fie vremea săptămâna aceasta,weather_query
+806,redu volumul boxelor te rog,audio_volume_down
+906,cauta vremea de saptamana viitoare pentru mine te rog,weather_query
+943,daca este opt p. m. in banat cat este ceasul in timisoara timis,datetime_convert
+1038,e alarma mea pentru scoala setata,alarm_query
+1051,cat de cald e afara,weather_query
+1189,daca este ora zece p. m. in california care este ora in alabama,datetime_convert
+1196,cum sunt conditiile de vreme azi,weather_query
+1197,o sa ploua,weather_query
+1209,imi poti recomanda o mancare sanatoasa pentru cina,cooking_recipe
+1211,schimbă ora din constanța cu cea din cluj,datetime_convert
+1223,cum o sa fie vremea marti,weather_query
+1224,cum o sa fie vremea miercuri la pranz,weather_query
+1234,care este ora in india cand ora in romania este doisprezece p. m.,datetime_convert
+1259,cum o sa fie vremea luni saptamana asta,weather_query
+1268,reteta ta de friptură a fost superba,cooking_recipe
+1327,cum este vremea astazi,weather_query
+1333,e fierbinte azi sau nu,weather_query
+1334,e foarte cald azi,weather_query
+1349,cum o să fie vremea săptămâna asta,weather_query
+1466,o sa fie zapada saptamana aceasta,weather_query
+1548,pot sa am prognoza meteo pentru zona mea pe zece zile,weather_query
+1557,spune prognoza pentru saptamana asta de rog,weather_query
+1625,a. m. sau p. m.,alarm_query
+1687,da sau nu temperatura de maine o sa fie fierbinte,weather_query
+1688,care este prognoza vremii pentru aceasta saptamana,weather_query
+1726,care va fi temperatura maxima săptămâna viitoare,weather_query
+1732,verificarea pe azi pune alarma la zece dimineata,alarm_query
+2009,cum va fi vremea saptamana aceasta,weather_query
+2040,ce zi insorita,weather_query
+2058,e innorat azi,weather_query
+2125,zi-mi vremea in ploiesti ph,weather_query
+2140,siri cum este vremea de afară,weather_query
+2157,vremea pentru luni,weather_query
+2158,vremea marti,weather_query
+2179,poți să îmi spui te rog care sunt condițiile meteo actuale,weather_query
+2221,vremea in drobeta turnu severin,weather_query
+2227,converteste ora noua dimineata din c. s. t. in e. s. t.,datetime_convert
+2321,cum va fi vremea pe șapte,weather_query
+2431,ce alarme viitoare am,alarm_query
+2514,cum e vremea in această săptămână,weather_query
+2515,spune-mi vremea de săptămâna asta,weather_query
+2544,cum este afară,weather_query
+2558,spune-mi cum e vremea in costinești constanța,weather_query
+2649,cum e vremea în hunedoara,weather_query
+2654,va ninge săptămâna viitoare,weather_query
+2672,cate alarme am setate la orele dintre sase si noua dimineata,alarm_query
+2869,spune-mi alarmele,alarm_query
+2889,cum e vremea aici,weather_query
+3028,olly ce previziuni de ninsoare sunt in sibiu,weather_query
+3045,următoarea alarmă,alarm_query
+3121,e senin ce temperatura e in sud,weather_query
+3139,micșorează volumul,audio_volume_down
+3148,la ce ora este setata alarma de trezire,alarm_query
+3149,am vreo alarma pe maine dimineata,alarm_query
+3285,va ploua maine in sibiu,weather_query
+3293,care este diferenta de timp intre pacific si estic,datetime_convert
+3309,cum e vremea in bucuresti,weather_query
+3340,ok google cum este vremea,weather_query
+3402,ce temperatura o sa fie saptamana viitoare,weather_query
+3547,o să fie frumos vineri la plajă,weather_query
+3588,ce zi va fi ploioasa saptamana asta,weather_query
+3589,cum e vremea in saptamana asta,weather_query
+3613,e însorit astazi,weather_query
+3620,cum este vremea la iași acum,weather_query
+3649,cat de cald este in miami,weather_query
+3665,o sa fie prea rece pentru rochie duminica,weather_query
+3801,arata mi vremea pe o saptamana in bucuresti,weather_query
+3811,micșorează volumul boxei,audio_volume_down
+3875,cum o să fie vremea restul săptămânii,weather_query
+3876,o sa fie vreme de șlapi curand,weather_query
+3880,cum e vremea acum,weather_query
+3898,o sa fie zăpadă săptămâna viitoare,weather_query
+3926,cata zapada a nins in prahova azi,weather_query
+3970,cum e vremea acum,weather_query
+4046,la ce fel de vreme sa ma astept azi,weather_query
+4129,ce alarme am eu setate acum,alarm_query
+4131,câte grade o să fie astăzi in ploiesti prahova,weather_query
+4228,vor fi peste treizeci de grade maine,weather_query
+4291,am nevoie sa iau o umbrela la munca azi,weather_query
+4292,pot purta pantaloni scurți pentru cumpărături afară astăzi,weather_query
+4424,va ploua săptămâna aceasta,weather_query
+4481,e vreme de pantaloni scurti azi,weather_query
+4483,sa port straturi azi,weather_query
+4501,ar trebui sa fie zapada saptamana aceasta,weather_query
+4532,cât de curând ar trebui să înceapă ploaia,weather_query
+4538,prognoza meteo pe care mi-ai dat-o e pentru un oras gresit vreau sa stiu temperatura unde sunt acum,weather_query
+4558,cum este vremea în apropiere săptămâna aceasta,weather_query
+4603,cerul va fi înnorat,weather_query
+4623,care este previziunea meteo pentru săptămâna aceasta,weather_query
+4681,o sa ploua in ziua jocului de golf,weather_query
+4687,cum e vremea in oradea,weather_query
+4696,cum o sa fie vremea maine,weather_query
+4697,va fi frumos maine,weather_query
+4705,cum e prognoza in zona mea azi,weather_query
+4723,enumera-mi alarmele diferite,alarm_query
+4752,ar trebui sa port pantaloni scurti astazi,weather_query
+4786,o sa fie cald,weather_query
+4810,converteste fusul orar,datetime_convert
+4823,prognoza meteo pe zece zile,weather_query
+4872,câte grade sunt,weather_query
+4979,te rog vorbeste mai incet,audio_volume_down
+5035,cum e vremea in acasa,weather_query
+5113,cum o sa fie vremea poimaine,weather_query
+5142,spune-mi te rog prognoza meteo pentru saptamana aceasta,weather_query
+5175,cum va fi timpul săptămâna aceasta,weather_query
+5182,va bate vântul joi,weather_query
+5189,cum e cel mai probabil sa fie vremea in zona mea azi,weather_query
+5249,am nevoie sa port manusi azi,weather_query
+5251,este necesara umbrela pentru iesirea mea,weather_query
+5290,cum e vremea afara,weather_query
+5322,cum e vremea in ilfov bucuresti azi,weather_query
+5336,oferiți-mi orele de alarmă pe care le-ați setat,alarm_query
+5359,treci pe ora de est,datetime_convert
+5376,te rog arată-mi prognoza meteo pentru douăzeci și șapte martie două mii șaptesprezece,weather_query
+5453,am nevoie de jacheta dupa zece a. m. sau nu,weather_query
+5461,ar trebui sa iau cu mine mănuși in seara aceasta,weather_query
+5462,am nevoie de jachetă astăzi,weather_query
+5541,zi-mi te rog alarma de dimineata pentru zilele saptamanii,alarm_query
+5609,raportează setările de alarmă,alarm_query
+5621,temperatura acum,weather_query
+5636,voi avea nevoie de cremă de protecție solară week-end-ul acesta,weather_query
+5638,ar trebui sa iau sare de decongelare de la magazin,weather_query
+5666,vremea a fost actualizată la utilizarea secundelor pe bit fie actualizează prognozele de la intellicast fie de la weathercom ambele destul de slabe pentru site-ul meu,weather_query
+5667,tapează start și selectează setări,alarm_query
+5699,ar trebui sa port jacheta la lucru,weather_query
+5743,clima,weather_query
+5782,o sa fie ceata dupa apus,weather_query
+5788,e rece afară,weather_query
+5816,vremea in orasul natal,weather_query
+5862,e cea ma calda zi in mangalia,weather_query
+5867,spune-mi despre timpii alarmei,alarm_query
+5937,am nevoie de o pelerina de ploaie eleganta,weather_query
+5982,la ce oră ai setat alarma pentru mine,alarm_query
+6089,trebuie sa-mi iau umbrela in aceasta dupa-amiaza,weather_query
+6104,hey va ploua azi in primaverii bucuresti,weather_query
+6105,hey olly cum e vremea in colentina bucuresti,weather_query
+6140,olly ar trebui sa port manusi,weather_query
+6144,spune mi vremea pentru luna urmatoare,weather_query
+6164,ar trebui sa port straturi azi,weather_query
+6169,verifică prognoza meteo de săptămâna aceasta,weather_query
+6170,arata -mi previziunile meteo pe o saptamana,weather_query
+6734,elibereaza-mi ziua de sedinte,calendar_remove
+6760,anuleaza mi apelul zilnic de la cinci după amiază,calendar_remove
+6808,șterge toate evenimentele din calendarul meu,calendar_remove
+6831,șterge toate evenimentele pentru următoarele cinci zile,calendar_remove
+6873,poti sterge ultimul eveniment pe care eu l-am vizitat,calendar_remove
+6883,șterge petrecerea aniversară de mâine la două după amiază,calendar_remove
+6898,poți să ștergi toate evenimentele din calendarul meu,calendar_remove
+6927,șterge toate evenimentele și informațiile,calendar_remove
+6929,șterge toate evenimentele și programările,calendar_remove
+6952,ștergeți calendarul complet,calendar_remove
+7035,goleste calendarul pentru luna aceasta,calendar_remove
+7064,te rog șterge toate evenimentele din calendar pentru restul zilei,calendar_remove
+7086,şterge întâlnirea din seara aceasta,calendar_remove
+7131,sterge din calendarul meu nunta de pe zece,calendar_remove
+7174,anulare,calendar_remove
+7255,ce am eu programat pentru mâine trebuie să anulez,calendar_remove
+7341,sterge urmatorul eveniment din calendar,calendar_remove
+7620,te rog sterce toate evenimentele din calendarul meu,calendar_remove
+7682,caută și șterge toate evenimentele mele din weekend care erau împreună cu evan parker,calendar_remove
+7738,șterge cumpărăturile de alimente din programul meu de sâmbătă,calendar_remove
+7747,șterge toate datele din calendarul meu,calendar_remove
+7766,sunt șanse să îmi golesc calendarul pentru luna aceasta,calendar_remove
+7830,goleste programa mea,calendar_remove
+7920,deschide calendarul elimină toate evenimentele,calendar_remove
+7999,șterge ședința cu părinții din șapte martie,calendar_remove
+8101,olly trimite email cu întâlnirile mele pentru reprogramare,email_sendemail
+8146,anuleaza întâlnirea mea de pe paisprezece,calendar_remove
+8282,eliberează-mi calendarul complet,calendar_remove
+8287,te rog șterge întâlnirea pe care o am cu ion diseară,calendar_remove
+8333,elimină tot din calendar,calendar_remove
+8372,hei siri asigura te ca mâine calendarul meu e complet gol,calendar_remove
+8417,anulează-mi toate întâlnirile din calendar,calendar_remove
+8434,elimină evenimentul meu de la unu după-amiaza din calendarul meu,calendar_remove
+8463,elimină evenimentul din calendarul meu de la unu după amiază de azi,calendar_remove
+8528,sterge evenimentul din calendar si reimprospateaza,calendar_remove
+8548,șterge următorul eveniment din calendar,calendar_remove
+8549,te rog anulează următorul eveniment din calendar,calendar_remove
+8612,anulează prânzul de joi din calendarul meu,calendar_remove
+8677,sterge întâlnirea,calendar_remove
+8714,șterge din calendar următorul eveniment,calendar_remove
+8834,elimină toate întâlnirile mele pentru restul săptămânii,calendar_remove
+8863,te rog șterge toate mementourile de duminică,calendar_remove
+8896,eliberează programul meu pentru azi,calendar_remove
+8984,șterge din calendar ziua de naștere a lui eric,calendar_remove
+9008,sterge eveniment de zi de naștere din calendarul meu,calendar_remove
+9040,șterge tot din calendar pentru trei iulie,calendar_remove
+9082,șterge ziua de după eveniment,calendar_remove
+9673,poți să pui cartea mea audio preferată harry potter,play_audiobook
+9677,poti sa pui cartea audio moromeții,play_audiobook
+9688,începe capitolul șapte din moromeții,play_audiobook
+9692,reia cartea audio moara cu noroc,play_audiobook
+9709,poti sa pui pe pauză audio,play_audiobook
+9712,continuă să redai cartea mea audio,play_audiobook
+9725,pune pauză la cartea audio,play_audiobook
+9733,deschide moara cu noroc de unde am rămas,play_audiobook
+9734,începe să redai cartea audio moromeții,play_audiobook
+9736,redă cea mai recentă carte audio,play_audiobook
+9743,reda audio,play_audiobook
+9756,reia audiobookul de la ultima pauză,play_audiobook
+9765,reia ultimul audiobook ascultat,play_audiobook
+9771,te rog redă audio recent oprit,play_audiobook
+9775,reia cartea audio de la începutul ultimului capitol ascultat,play_audiobook
+9778,pune capra cu trei iezi,play_audiobook
+9783,sa luam o pauza cinci minute,play_audiobook
+9787,incepe sa citesti cartea,play_audiobook
+9798,reia ultimul mohican pentru mine,play_audiobook
+9811,deschide harry potter carte audio și redă de la ultima ascultată,play_audiobook
+9816,caută acest playback în cartea audio și redă pentru mine,play_audiobook
+9817,te rog reia acest playback din cartea audio,play_audiobook
+9822,citeste-mi cartea audio the martian din aplicatia downpour,play_audiobook
+9831,începe să citești fifty shades of grey de la capitolul patru,play_audiobook
+9834,reia o melodie din audiobook de dorian popa,play_audiobook
+9838,redă cartea audio albă ca zăpada,play_audiobook
+9840,poti continua cartea audio the circle,play_audiobook
+9849,carte audio redă moromeții,play_audiobook
+9863,reia citirea moarei cu noroc,play_audiobook
+9872,te rog redă vara nu dorm,play_audiobook
+9874,începe să citești acea carte de mircea eliade,play_audiobook
+9876,continua cu audiobook te rog,play_audiobook
+9889,continuă redarea cartii moara cu noroc,play_audiobook
+9892,olly reia amintiri din copilărie,play_audiobook
+9907,redă din acest loc din această carte audio,play_audiobook
+9921,cum sa faci paine cu usturoi,cooking_recipe
+9926,de cât timp e nevoie pentru a fierbe pastele,cooking_recipe
+9934,ce pot gati cu broccoli si pui,cooking_recipe
+9951,ajută-mă să gătesc,cooking_recipe
+9965,cum pot gati paste,cooking_recipe
+9968,ce ingredient poate fi folosit în loc de vin alb,cooking_recipe
+9978,poti afisa videoclipurile de gatit mancare italiana,cooking_recipe
+9982,olly cum fac mămăligă cu brânză,cooking_recipe
+9993,cum se face tocanita,cooking_recipe
+9996,care e cea mai sexi mâncare de gătit pentru o întâlnire,cooking_recipe
+9999,pentru cât timp trebuie să las pizza în cuptor pentru a fi crocantă,cooking_recipe
+10017,cum să gătesc fasole bătută,cooking_recipe
+10020,da-mi retete,cooking_recipe
+10022,deschide google și arată-mi cum să gătesc,cooking_recipe
+10037,dă-mi cele mai bune idei de gătit,cooking_recipe
+10039,arata -mi o reteta pentru prajituri,cooking_recipe
+10041,cum fac biscuiti,cooking_recipe
+10058,câte cești sunt într un litru,cooking_recipe
+10070,cum coc un cartof,cooking_recipe
+10086,cauta o reteta de pizza,cooking_recipe
+10110,cum fac un drob de carne,cooking_recipe
+10129,cauta-mi o reteta de supa de pui cu taitei,cooking_recipe
+10135,cauta meniuri fara gluten,cooking_recipe
+10138,arata -mi cum se gateste o reteta,cooking_recipe
+10143,cât timp trebuie să las la rece un tort,cooking_recipe
+10146,cum faci o omleta cu branza,cooking_recipe
+10152,da reteta sa fac hotdog,cooking_recipe
+10154,reteta de tocanita de pui la slow cooker,cooking_recipe
+10157,poti sa gasesti o reteta pentru spaghete,cooking_recipe
+10162,găsește o rețetă de sarmale,cooking_recipe
+10169,retete,cooking_recipe
+10186,cat timp prajesc pieptul de pui,cooking_recipe
+10195,rețetă pentru salată de boeuf,cooking_recipe
+10196,am nevoie de niște idei de cină pentru mâncare mexicană,cooking_recipe
+10210,nu mai sunt comentarii,cooking_recipe
+10218,care este timpul de fierbere pentru oua fierte,cooking_recipe
+10237,găsește o rețetă simplă pentru lapte de migdale,cooking_recipe
+10238,găsește rețetă pentru zacuscă,cooking_recipe
+10242,cauta reteta pentru masa,cooking_recipe
+10924,șterge întâlnirea de miercuri dimineața,calendar_remove
+11583,ce filme noi ruleaza în cinematografe in această săptămână,recommendation_movies
+11615,ce filme sunt programate la cinema patria,recommendation_movies
+11693,ce filme noi sunt disponibile astazi,recommendation_movies
+11721,ce comedie poate fi văzută la cinematografe în bucurești,recommendation_movies
+11740,teatre aproape de mine,recommendation_movies
+11745,care este cel mai apropiat teatru unde se difuzeaza cel mai noi film al lui florin piersic,recommendation_movies
+11785,filantropica,recommendation_movies
+11849,ce filme ruleaza la cinematografe aproape de mine,recommendation_movies
+11851,ce filme rulează pe lângă mine cu recomandări bune,recommendation_movies
+11857,filme cu evaluări bune de imdb,recommendation_movies
+11899,ce merita vazut,recommendation_movies
+12125,hei olly vreau sa vad trenurile spre sibiu de miercuri,transport_ticket
+12149,olly rezerva un bilet spre oradea cu sageata albastra la cinci dupa masa vinerea asta,transport_ticket
+12165,rezervă un loc la clasa a cu bilet de tren de la galați la cluj napoca,transport_ticket
+12217,rezerva un bilet de avion,transport_ticket
+12307,cauta doua bilete de tren marti la cluj napoca,transport_ticket
+12325,autocar și tarif,transport_ticket
+12380,tren iași,transport_ticket
+12394,azi tren la oradea,transport_ticket
+12461,cumpara bilet de tren,transport_ticket
+12470,dimineața,transport_ticket
+12488,poti sa imi rezervi un bilet de tren catre oradea pentru martea urmatoare,transport_ticket
+12575,trebuie să mă duc la cluj rezervă un bilet de tren,transport_ticket
+12593,olly te rog cumpara un bilet de tren spre brasov,transport_ticket
+12627,rezerva un bilet de tren spre iasi pentru maine dimineata înainte de zece,transport_ticket
+12654,te rog rezerva un bilet de tren spre sibiu,transport_ticket
+12680,cumpără-mi un bilet să iau trenul spre bucurești,transport_ticket
+12706,rezerva bilet de tren pentru acest moment,transport_ticket
+12748,am nevoie sa cumpar un bilet de tren,transport_ticket
+12764,rezerva un bilet de tren la,transport_ticket
+12834,ia un bilet de tren spre iasi azi,transport_ticket
+12854,deschide aplicatia mersul trenurilor si du-te la rezervarea bilet,transport_ticket
+12872,rezerva un bilet de tren spre bucurești,transport_ticket
+12886,rezerva un bilet de tren spre bucuresti,transport_ticket
+12891,pune-ma pe trenul de naveta de la ploiesti spre bucuresti,transport_ticket
+12899,rezerva un loc oentru minein tren pe douazeci martie,transport_ticket
+13024,email prieten,email_sendemail
+15017,poti sa imi spui ce filme ruleaza la cinematograf diseara,recommendation_movies
+15778,trimite un email emiliei spunand ca o sa intarzii te rog nu ma astepta cu cina,email_sendemail
+15795,poti trimite un email cristinei te rog,email_sendemail
+15805,trimite email lui david in legatura cu intalnirea de maine david putem avea intalnirea dupa amiaza,email_sendemail
+15836,deschide mi cel mai recent email și răspunde,email_sendemail
+15858,trimite acest continut prin email,email_sendemail
+15861,trimite i un email mamei subiect vremea conținut cum e vremea acolo în această săptămână,email_sendemail
+15897,trimite un an nou fericit catre ion arond gmail punct com,email_sendemail
+15903,trimite un răspuns la întrebarea sa prietenului meu,email_sendemail
+15939,da email cu urmatorul mesaj catre acest contact,email_sendemail
+15993,trimite i lui aurel cele mai recente subiecte tehnice disponibile,email_sendemail
+16025,poti sa trimiti email prietenului meu costica si scrie ca sunt ocupata maine,email_sendemail
+16027,hei incepe un email catre coleg,email_sendemail
+16030,deschide un nou email catre acest coleg la acest email,email_sendemail
+16066,trimite un buna lui,email_sendemail
+16081,trimite un email managerului meu,email_sendemail
+16085,da email lui vlad mitroi,email_sendemail
+16104,trimite i un email prietenului meu spune urări de zi de naștere,email_sendemail
+16132,as vrea ca acest nou email sa fie adaugat la contactele mele,email_sendemail
+16135,trimite un email catr elena urmeaza sa trimit dosarele in ziua urmatoare,email_sendemail
+16160,incepe raspuns,email_sendemail
+16161,raspunde inapoi la acest e-mail,email_sendemail
+16173,trimite i un email lui geo spunandu i ca bunica o iubeste si spera sa aiba un weekend grozav,email_sendemail
+16176,compune raspuns,email_sendemail
+16206,trimite acest mesaj catre grupul de familie care incepe cu a,email_sendemail
+16232,olly te rog răspunde la email-ul lui grigore și spune-i că ideea lui este fantastică,email_sendemail
+16241,trimite un email șefului ca să ne întâlnim pentru evaluarea performanței,email_sendemail
+16279,trimite email cu mesajul salut coboara la cina deseara la fra,email_sendemail
+16286,trimite i un email tipului care vinde barca spunând că am banii,email_sendemail
+16305,trimite un e-mail pentru mine,email_sendemail
+16319,răspunde tuturor,email_sendemail
+16322,spune i lui ion popescu,email_sendemail
+16330,raspunde cu multumesc,email_sendemail
+16396,trimite emailul lui cristian,email_sendemail
+16407,incepe un email,email_sendemail
+16423,trimite-i un email lui robert la ce ora este cina,email_sendemail
+16442,trimite un email către oracle despre serviciile lor nașpa,email_sendemail
+16454,trimite i un email șefului spunând că voi întârzia,email_sendemail
+16479,răspunde la emailul lui marcu,email_sendemail
+16512,trimite i email mamei vrei să mergem la cumpărături mâine,email_sendemail
+16533,ma ajuti sa scriu un email lui mihaela,email_sendemail
+16570,trimite un email tuturor angajatilor din compania mea,email_sendemail
+16573,mesaj pe email la adresă,email_sendemail
+16574,noua adresa,email_sendemail
+16586,raspunde,email_sendemail
+16601,doresc sa trimit un email catre mihai arond gmail punct com,email_sendemail
+16611,trimite un email fiicei mele spunând te iubesc,email_sendemail
+16612,trimite un e-mail mamei spunandu-i la multi ani,email_sendemail
+16699,deschide e-mailul de ieri al surorii mele apasă răspunde și pornește activarea vocii pentru răspunsul meu,email_sendemail
+16744,te rog trimite email ul mamei mele,email_sendemail
+16768,deschide emailul de la tiberiu,email_sendemail
+16829,trimite un răspuns către marius,email_sendemail
+16840,trimite email lui tudor,email_sendemail
+16848,trebuie să trimit un email ioanei si roxanei,email_sendemail
+16881,raspunde la email,email_sendemail
+16885,trimite un email catre doamna ionescu si intreab o daca dan a predat ultima tema,email_sendemail
+16903,trimite un raspuns la ultimul meu email,email_sendemail
+16929,raspunde la email ul lui ionut cu raspunsul sase treizeci,email_sendemail
+16971,vreau sa raspund la emailul lui vasile,email_sendemail
+17080,publică un email către angajatul companiei cu informațiile sedinței programate azi,email_sendemail
+17093,trimite email mariei,email_sendemail
+17140,raspunde emailului pe care tocmai lam citit,email_sendemail

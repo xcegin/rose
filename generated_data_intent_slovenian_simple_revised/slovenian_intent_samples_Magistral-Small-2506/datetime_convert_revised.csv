@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Prosim, konvertirajte 23. avgust 2024 na ISO standard.",datetime_convert,True
+Iskam pretvorbo časa 9.30 AM v evropejsko obliko (urah in minutah).,datetime_convert,True
+Ali bi ste bili tako ljubazni in mi pomogli pretvoriti datum 28. avgust 2024 v angleški format?,datetime_convert,True
+"Prosim, če mi lahko pomagate pretvoriti čas 14:30 v 24-urni format.",datetime_convert,True
+Potrebno mi je pretvoriti datum 28. februarja 2023 v ISO standard.,datetime_convert,True
+"Ima li kdo možnost, da mi pokaže, kako pretvoriti casovni razmak 2 ure in 15 minut v minute?",datetime_convert,True
+Koliko ur razlike je med 10:00 UTC in 17:00 CEST?,datetime_convert,True
+"Prosim vas, ali lahko pretvorite datum 15. maj 2024 v ameriški format?",datetime_convert,True
+"Ali bi lahko dobil datume v obliki ""petek, 22. junij"" namesto ""22. 6.""?",datetime_convert,True
+"Prosim vas, da mi povedete, koliko je uri 3:30 PM v 24-urnem formatskem sistemu.",datetime_convert,True
+"Potrebujem, da mi pretvorite čas 18:30 v 24-urni format.",datetime_convert,True
+"Ima li kdo možnost, da pretvori čas 23:45 v polno oblike ""ura minute""?",datetime_convert,True
+"Me prosim, ali lahko datuma 7. oktober 2026 pretvorite v format mm/dd/yyyy za dokument?",datetime_convert,True
+"Imamo datum v obliki ""Januar 10, 2025"" – more bit pretvorjen v numericno obliko (10. januar 2025)?",datetime_convert,True
+"Prosim vas, ali lahko datum 31. december 2025 pretvorite v angleško obliko (DD Month YYYY).",datetime_convert,True
+"Če imam datum v formatu MM/DD/YYYY, ali ga lahorno napišejo kot DD/MM/YYYY?",datetime_convert,False
+"Prosimo, ali lahko pretvorite datum 25.10.2023 v angleško obliko (denesni mesec, leto)?",datetime_convert,True
+Ali je možno prebrati čas 14:30 kot popoldan?,datetime_convert,True
+Kako pretvorim čas 9:00 AM v 24-urni formatu?,datetime_convert,True
+Ali je možno datuma 3. julij 2023 pretvoriti v evropski format (dd.mm.yyyy)?,datetime_convert,True
+Ali bi bilo mogoče dati datum 22. avgust 2023 v evropskem formatu (DD.MM.YYYY)?,datetime_convert,True
+Ali bi lahko pretvorili datum 15. maj 2023 v ameriški format?,datetime_convert,True
+Prosim vas za pretvorbo časa 14:30 v 24-urni formatu.,datetime_convert,True
+Potrebujem vašo pomoč pri pretvorbi datuma 27. oktober 2020 na angleško jezikovno obliko (DD/MM/YYYY).,datetime_convert,True
+Časovna cone je važna; ali lahko 8 PM pretvorite v 24-urno obliko za Evropo?,datetime_convert,True
+Ali mi lahko pretvorite datum 12. decembra 2023 v ameriški format?,datetime_convert,True
+"Ali je mogoče pretvoriti časovni pečat ""2024-08-17T19:45:00+02:00"" v preprosto obliko brez urne cone?",datetime_convert,True
+"Prosim vas, če lahko pretvorite datum 15. maj 2024 v angleški format.",datetime_convert,True
+Prosim vas za pretvorbo datuma iz 12. oktober 2023 v ISO standard (YYYY-MM-DD).,datetime_convert,True
+"Prosim vas, ali lahko pretvorite datum ""12.05.2024"" v angleški format (DD-MM-YYYY)?",datetime_convert,True
+Prošnjava: Ali je možno pretvoriti čas 3:45 PM v 24-urni format?,datetime_convert,True
+"Imaš možnost, da mi pomagaš pretvoriti 18:45 v angleški format?",datetime_convert,True
+"Kako najprejša preverim, če je uradni praznik na 27. avgust 2024? Ali lahko pretvorite ta datum v celotni opis?",datetime_convert,False
+"Prosimo, ali lahko pretvorite datum 15. maj 2024 v ameriški format?",datetime_convert,True
+Ali ste zmožni pretvoriti časovni odsek 3:15 PM v 24-urni sistem?,datetime_convert,True
+Ali je možno pretvoriti obiskovalni termin 17:45 v polno pisano obliko?,datetime_convert,True
+Kako bi preveli čas 9 AM v 24-urni oblike?,datetime_convert,True
+"Prosim, če lahko datuma ""julij 2024"" dodaste še dan, npr. 15. julij 2024.",datetime_convert,True
+"Ima li kdo časa, da mi pomaga pretvoriti datum iz slovenskega v angleško obliko?",datetime_convert,True
+"Prosim, pretvori datuma 2024/09/12 v obliko ""12. september 2024"".",datetime_convert,True
+"Ali se da ""06/25/2025"" pretvoriti v evropski format?",datetime_convert,True
+Koliko je 7:45 večer v 24-urnem formatskem sistemu? Hvala lepo.,datetime_convert,True
+"Prosimo, koliko je danes ob 17:45 po UTC+1?",datetime_convert,True
+"Prosim, pretvorite čas 17:45 v polno obliko (npr. ""ura in petnajst minut"").",datetime_convert,True
+"Imamo dogodek ob 9:30 zjutraj – morate ga zapisati kot ""devetura"" brez številk.",datetime_convert,False
+"Imamo časa zapisane kot HH:MM AM/PM, bi bilo mogoče pretvoriti v evropsko oblike (HH:MM)?",datetime_convert,True
+Časovna razlika: Koliko ur in minut je od 9:30 do 17:15?,datetime_convert,True
+Imamo dogodek ob 8.30 uri zjutraj; ali ga morete zapisati v mednarodnem standardu ISO 8601?,datetime_convert,True
+"Prosim, pretvorite datum 15.10.2023 v angleški format.",datetime_convert,True
+"Prosim vas, ali bi mi lahko pretvorili datum 15. maj 2024 v ameriški format?",datetime_convert,True
+Ali ste zmožni pretvoriti datum 22. avgust 2023 v evropski format (DD.MM.YYYY)?,datetime_convert,True
+Ali bi lahko konvertirali datum iz formata DD.MM.YYYY v YYYY-MM-DD?,datetime_convert,True
+Hočem prebrati časa 8:15 AM v evropskem standardnem času.,datetime_convert,True
+Potrebno mi je pretvoriti datum 27. oktober 2023 v angleško obliko (DD Month YYYY).,datetime_convert,True
+Potrebno mi je pretvoriti datum iz DD.MM.YYYY v YYYY-MM-DD.,datetime_convert,True
+"Ali je možno dati mi datum izrazito v slovenskem jeziku (npr. ""petek, 24. maja"")?",datetime_convert,True
+"Prosimo, ali lahko pretvorite čas 3:30 PM v 24-urni format?",datetime_convert,True
+Ali bi mi lahko pomagali pretvoriati čas 3:30 PM v 24-urni format?,datetime_convert,True
+Imamo dogodek ob 9. uri popoldan; prosimo za pretvorbo v 24-urni sistem.,datetime_convert,True
+"Kako bi lažje razumeli, me prosim, pretvorite datum in čas 22. avgust 2025 ob 9:45 uri v format YYYY-MM-DD HH:MM?",datetime_convert,True
+"Prosimo, če lahko uporabite format DD-MM-YYYY za datum 7. julij 2025.",datetime_convert,True
+Kako bi lahko izrazilcas 9:15 popoldan v tekstualnem obliki za email?,datetime_convert,True
+"Prosim, ali mi lahko pomagate pretvoriti čas ""14:30"" v 12-urni format?",datetime_convert,True
+Ali bi lahko konvertirali datum 15. maj 2024 v angleško obliko?,datetime_convert,True
+Imamo dogodek ob 9:00 popoldan. Kot se to piše v 24-urnem času?,datetime_convert,True
+"Želel bi vedeti, kako se piše datum 28. 5. 2024 v ameriškem formatu?",datetime_convert,True
+"Prosim vas, če lahko pretvorite datum 15. marec 2023 v ameriški format.",datetime_convert,True
+Ali bi bilo mogoče pretvoriti čas 9:30 v polni oblike s urami in minutami?,datetime_convert,True
+Potrebno mi je pretvoriti datum 8. julij 2024 v ISO standard (YYYY-MM-DD).,datetime_convert,True
+"Ali je možno pretvoriti datum iz ""dneva mesec leto"" v ISO format (npr. ""25 decembra 2023"" → ""2023-12-25"")?",datetime_convert,True
+"Prosim, pretvorite čas 14:30 v 24-urni format.",datetime_convert,True
+Ali je mogoče pretvoriti datuma 12. decembra 2024 v ISO standard (YYYY-MM-DD)?,datetime_convert,True
+"Imamo dogodek ob 20 uri, ali bi bil to možno zapiati kot 8:00 popoldan?",datetime_convert,True
+"Prosim vas, ali bi lahko pretvorili datum 15. maj 2024 v ameriško obliko (MM/DD/YYYY)?",datetime_convert,True
+"Prosimo, ali lahko pretvorite datum 12. maj 2023 v ameriški format?",datetime_convert,True
+Imamo dogodek ob 9:15 uri popoldan – prosimo za pretvorbo v 24-urni čas.,datetime_convert,True
+"Prosim za pomoč pri pretvorbi datuma iz nemškega (""Montag, der 15. November 2023"") v angleško obliko?",datetime_convert,True
+"Imamo dogodek ob 19 uri in 45 minutih, ali ga lahko izrazimo v angleškem formatu?",datetime_convert,True
+"Prosimo vas, da pretvorite datum 15. 7. 2023 v angleško datumsko obliko (MM/DD/YYYY).",datetime_convert,True
+"Prosim, ali mi lahko prepišete čas iz 15:30 v 24-urni obliki?",datetime_convert,True
+"Datum 31. decembra 2022 najbi bil prikazan kot ""december 31st, 2022"" – je to pravilno?",datetime_convert,True
+"Prosim vas, da mi pokažete kako se datum 31. januar 2026 piše v ISO standardnem formatu.",datetime_convert,True
+"Ali je možno, da mi pomagate pretvori čas 3:30 PM v 24-urni format?",datetime_convert,True
+"Prosim, ali lahko konvertirate čas 14:30 v 24-urni oblike?",datetime_convert,True
+Ali je mogoče datuma 15. decembra 2024 pretvoriti v ameriški format MM/DD/YYYY?,datetime_convert,True
+"Ali lahko preverim, kako se datum 31.12.2023 glasi v ISO standardu?",datetime_convert,True
+ali je možno pretvoriti casovni razliko med Ljubljano in New Yorkom v uri in minute?,datetime_convert,True
+Čas 14:20 bi radi videli v običajnem dnevnopopisnem formatu (urah in minutah).,datetime_convert,True
+"Prosim vas, da mi pokažete čas 3:15 popoldan v 24-urnem formatu.",datetime_convert,True
+"Če je mogoče, preverite ali je 29. februar veljaven datum za leto 2025.",datetime_convert,False
+Pretvorite prosim datume iz EU standarda (DD.MM.YYYY) v ISO format (YYYY-MM-DD).,datetime_convert,True
+"Ali bi bilo možno, da mi pomagate s pretvorbo datuma 28. junij 2025 v ameriški obliki?",datetime_convert,True
+Ali je možno pretvoriti 3. junij 2025 v ISO standardni obliko?,datetime_convert,True
+"Prosim vas, ali lahko pretvorite datum 12. avgust 2024 v ameriško obliko (MM/DD/YYYY)?",datetime_convert,True
+Koliko bo 9:15 popoldan v digitalnem uračunu? Prosim za natančen odgovor.,datetime_convert,True
+"Prosim vas, da mi pomagate pretvoriti čas 14:30 v 24-urni format.",datetime_convert,True
+"Prosimo, če lahko preverite, kako se 8. januar 2019 piše v nemščini?",datetime_convert,False
+"Prosimo, ali bi lahko pretvorili datum 15. 10. 2023 v angleško obliko?",datetime_convert,True
+"Ali bi bilo mogoče, da mi pokažete, kako se 12. december 2025 piše v evropskem datumskega sistema?",datetime_convert,True
+"Prosimo, ali lahko pretvorite datum 15. maj 2024 v ameriško obliko (MM/DD/YYYY)?",datetime_convert,True

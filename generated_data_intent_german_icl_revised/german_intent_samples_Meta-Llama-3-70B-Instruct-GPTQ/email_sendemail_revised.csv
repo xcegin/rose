@@ -1,0 +1,101 @@
+text,label,passed_revision
+Antworte auf die Email von Herrn Schmidt und bestätige den Termin.,email_sendemail,True
+Sende eine kurze Nachricht an meine Mutter zum Geburtstag.,email_sendemail,True
+Senden Sie eine Email an Herrn Müller und bitten Sie um Rückmeldung bis Ende der Woche.,email_sendemail,True
+"Schicke eine Email an meine Kollegen und leite die Dateien weiter, die wir benötigen werden.",email_sendemail,True
+Schreib eine Email an meine Freunde und teile ihnen mit dass ich morgen Geburtstag habe.,email_sendemail,True
+Erstelle eine Email an unseren Kunden und sende unsere Angebote.,email_sendemail,True
+Entwerfe eine Antwort auf die Email von Frau Müller und bedanke dich für ihre Anfrage.,email_sendemail,True
+Schreibe eine Email an meine Mutter und erzähle ihr von meinem Tag.,email_sendemail,True
+"Erstelle einen Entwurf für eine Email an meinen Bruder und teile ihm mit, dass ich nächste Woche zu Besuch komme!",email_sendemail,True
+Entwerfe eine Antwort-Mail an Sarah und danke ihr für ihre Einladung zum Essen.,email_sendemail,True
+Erstelle eine Email an meine Kollegen und teile ihnen das Meeting am Freitag mit.,email_sendemail,True
+"Entwerfe eine Email an Herrn Schmitz und bitte ihn, uns weitere Informationen zu seinem Projekt zuzusenden.",email_sendemail,True
+Entwerfe eine Email an Herrn Müller und bitte um Rückmeldung zu unserem Angebot.,email_sendemail,True
+Bitte sende eine Email an mein Team und informiere sie über das Meeting heute Nachmittag um drei Uhr.,email_sendemail,True
+Senden Sie eine Email an Herrn Müller und bitten Sie um ein Treffen.,email_sendemail,True
+Schreib' eine Email an den Kundenservice und beschwere dich über den fehlerhaften Artikel.,email_sendemail,True
+Entwerfe eine Antwort auf die Email von Frau Müller und kläre das Problem mit der Bestellung.,email_sendemail,True
+Erstelle einen Entwurf für eine Email an Frau Müller und teile ihr deine Meinung zum Projekt mit.,email_sendemail,True
+Schreib eine Email an meine Tante und wünsche ihr alles Gute zum Muttertag.,email_sendemail,True
+Antworte auf die Email von Sarah und bestätige ihr Treffen morgen um 10 Uhr.,email_sendemail,True
+Schreib eine Email an den Support und beschreibe dein Problem.,email_sendemail,True
+Sende eine Email an meine Freundin und lad' sie zum Abendessen ein!,email_sendemail,True
+Sende eine Email an unseren Kunden und bestätige den Termin für nächste Woche.,email_sendemail,True
+Erstelle einen Entwurf für eine Email an unseren Kunden über den Liefertermin.,email_sendemail,True
+Bitte senden Sie eine Email an Frau Schneider und bitten Sie um Rückmeldung bis Ende der Woche.,email_sendemail,True
+Erstelle eine Email an den Kundenservice bzgl. meines Pakets.,email_sendemail,True
+erstelle eine email an alexander und frag ihn nach seinem aktuellen standort,email_sendemail,True
+Sende eine Email an Herrn Müller und erinnere ihn an das Meeting morgen!,email_sendemail,True
+Sende eine Email an unseren Kunden und bestätige den Termin für morgen.,email_sendemail,True
+Senden Sie bitte eine Bestätigungsemail an unsere Teilnehmer.,email_sendemail,True
+Senden Sie eine E-Mail an unser IT-Team und bitten Sie um Hilfe bei meinem Laptop-Problem.,email_sendemail,True
+Erstelle einen Entwurf für eine Email an unseren Kunden und schließe unsere Angebote ein!,email_sendemail,True
+Erstelle eine Email an Frau Müller und lad' sie zu einem Treffen ein.,email_sendemail,True
+Sende bitte eine Email an den Support und beschwer dich über das defekte Produkt.,email_sendemail,True
+"Sende eine kurze Nachricht an meinen Bruder und frag' ihn, ob er zum Wochenende kommt.",email_sendemail,True
+Schicke eine Email an unsere Mitarbeiter und erinnere sie an den Feiertag nächste Woche.,email_sendemail,True
+"Teile meiner Mutter per Email mit, dass ich morgen zu Besuch komme.",email_sendemail,True
+entwerfe eine emailantwort an michaela danke für ihre freundliche einladung,email_sendemail,True
+Sende bitte eine Email an meine Schwägerin und wünsche ihr alles Gute zum Geburtstag.,email_sendemail,True
+Antworte auf die Email von Frau Müller und bestätige den Termin für morgen.,email_sendemail,True
+Schreib eine Email an deinen Vorgesetzten und bitte ihn um ein Treffen nächste Woche.,email_sendemail,True
+Erstelle einen Entwurf für eine Antwort auf die Email von Frau Schmidt.,email_sendemail,True
+Schicke eine Email an meine Freunde zum Geburtstag.,email_sendemail,True
+schreib eine email an unseren kundenbetreuer und frag nach den aktuellen preisen,email_sendemail,True
+Schicke eine Email an meinen Bruder und erinnere ihn an unser Familientreffen am Wochenende.,email_sendemail,True
+Schreib eine Email an den Veranstalter und melde dich für das Event an.,email_sendemail,True
+erstelle eine email an den kundenbetreuer und frag nach seinem aktuellen status,email_sendemail,True
+"Erstelle einen Entwurf einer Antwort-Mail an Frau Müller und teile ihr mit, dass wir ihre Anfrage bearbeiten werden.",email_sendemail,True
+Schreibe eine Email an meinen Bruder und erkundige dich nach seinem Gesundheitszustand.,email_sendemail,True
+Schicke eine Email an unseren Kundenbetreuer und frag nach den neusten Angeboten.,email_sendemail,True
+schicke eine email an meinen vorgesetzten und erinnere ihn an unser gespräch letzte woche,email_sendemail,True
+Sende eine Email an unseren Buchhalter und frag nach dem aktuellen Stand unserer Finanzen.,email_sendemail,True
+Erstelle einen Entwurf für eine Email an unseren Kunden und erkläre ihm die neue Preispolitik.,email_sendemail,True
+Erstelle eine Email an unseren Kunden und teile ihm unsere Entscheidung mit.,email_sendemail,True
+Senden Sie bitte eine Erinnerungs-Email an alle Teilnehmer der Konferenz.,email_sendemail,True
+Sende eine Email an unsere Marketing-Abteilung und bitte sie um einen Bericht über die letzte Kampagne.,email_sendemail,True
+Schicke eine Email an meine Kollegen und teile ihnen die Neuigkeiten mit.,email_sendemail,True
+Erstelle einen Entwurf für eine Email an den Kunden und frag nach seinem Kaufinteresse.,email_sendemail,True
+starte eine neue email an unseren verein und melde dich für das turnier an,email_sendemail,True
+Entwerfe eine Email an unsere Lieferanten und bestätige den Eingang ihrer Bestellung.,email_sendemail,True
+Bitte sende eine Email an meine Kollegen über die Änderung im Projektplan.,email_sendemail,True
+Schicke eine Email an das Team und verteile die neu erstellten Dokumente.,email_sendemail,True
+Bitte sende eine Email an meine Kollegen und teile ihnen die neuesten Informationen über das Projekt mit.,email_sendemail,True
+Antworte auf die Email von Frau Schmidt und bestätige unseren Treffpunkt für Freitag!,email_sendemail,True
+Senden Sie bitte eine Email an unsere Marketing-Abteilung und bitten um Unterstützung bei unserem aktuellen Projekt.,email_sendemail,True
+Erstellen Sie ein Konzept für eine Email an unsere Mitarbeiter über die neue Firmenpolitik.,email_sendemail,True
+Erstelle eine Email an meine Freunde und lad sie zu unserem Sommerfest ein.,email_sendemail,True
+Entwirf eine Antwort auf die Email von Herrn Schmitz und kläre das Missverständnis auf!,email_sendemail,True
+Sende eine Email an meine Freunde und lade sie zu meinem Geburtstag ein.,email_sendemail,True
+Schreib eine Email an deinen Bruder und frag nach seinem Urlaub.,email_sendemail,True
+Bitte sende eine Email an meine Kollegen und erinnere sie an die wichtige Besprechung morgen.,email_sendemail,True
+Sende eine Email an meine Freunde und lad sie zum Wochenendtreffen ein.,email_sendemail,True
+Schicke eine Email an meine Kollegen und lad sie zu einem Meeting am Freitag ein!,email_sendemail,True
+Schreibe eine Email an unseren Kunden und bestätige den Termin für morgen.,email_sendemail,True
+"Schreib eine Email an unseren Support und beschreibe das Problem, das ich bei der Installation habe.",email_sendemail,True
+frage meine kollegen per email ob sie morgen zum meeting kommen können,email_sendemail,True
+Erstelle eine Email an meine Freunde und lad sie zu einer Party ein.,email_sendemail,True
+Sende eine kurze Nachricht an Anna und frag sie nach ihrem Geburtstag.,email_sendemail,True
+Schreibe eine Email an meine Tante und wünsche ihr alles Gute zum Geburtstag!,email_sendemail,True
+Sende eine Email an Herrn Müller und frag ihn nach seinem Urlaubsplan.,email_sendemail,True
+Schreib eine Email an den Kundenbetreuer und frag nach dem Status meines Auftrags.,email_sendemail,True
+Schicke eine Email an meine Kollegen und verteile den Terminplan für die kommenden Wochen!,email_sendemail,True
+Entwerfe eine Antwort auf die Email von Herrn Müller.,email_sendemail,True
+Beginne eine Email an unsere Kollegen und teile ihnen das Meeting am Freitag mit.,email_sendemail,True
+Erstelle eine Email an meine Kollegen und ladet sie zu einer Besprechung ein.,email_sendemail,True
+teil deine eltern mit dass ich heute abend spät komme per email mit,email_sendemail,True
+Schreib' eine Email an Herrn Schmidt und bitte ihn um Rückmeldung zu seinem Anliegen.,email_sendemail,True
+"Schicke eine Email an meinen Bruder und frage ihn, ob wir uns am Wochenende treffen können.",email_sendemail,True
+Sende eine Email an Frau Müller und frag sie nach den aktuellen Preisen!,email_sendemail,True
+Bitte sende eine Email an meine Mutter und wünsche ihr alles Gute zum Geburtstag.,email_sendemail,True
+"Schicke eine Email an meinen Bruder und frag ihn, ob er nächste Woche Zeit hat.",email_sendemail,True
+Teile meine Kollegen per Email mit dass das Meeting verschoben wurde.,email_sendemail,True
+schreib eine email an meinen bruder und erkundige dich nach seiner gesundheit,email_sendemail,True
+Entwerfe eine Antwort auf die Email von unserer Marketing-Abteilung.,email_sendemail,True
+"Teile meine Schwester per Email mit, dass ich heute Abend später komme.",email_sendemail,True
+Sende eine Email an den Kunden und teile ihm unsere Entscheidung zum Projekt mit.,email_sendemail,True
+"Erstelle eine Email an meinen Bruder und frag ihn, ob er nächste Woche Zeit hat.",email_sendemail,True
+Erstelle eine Email an unseren Kundenbetreuer und frag nach den neusten Produktinformationen.,email_sendemail,True
+Bitte sende eine Email an meine Schwägerin und wünsche ihr alles Gute zum Muttertag.,email_sendemail,True
+Erstelle einen Entwurf für eine Email an Frau Müller und bitte sie um ein Treffen nächste Woche.,email_sendemail,True

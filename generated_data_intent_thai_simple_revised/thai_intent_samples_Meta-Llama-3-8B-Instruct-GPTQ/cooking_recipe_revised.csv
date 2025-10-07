@@ -1,0 +1,139 @@
+text,label,passed_revision
+"Request for easy-to-make Thai street food recipe-Grilled Pork Skewers-
+
+recipe สำหรับการทำ skewer หมูกริลล์ที่ง่ายดาย",cooking_recipe,True
+คุณมีเรซิ๊ปไอตอลงที่จะทำกินได้บ้างคะ,cooking_recipe,True
+"Foodie requesting unique Thai dessert recipe-Coconut Ice Cream-
+
+Coconut Ice Cream Recipe จาก Thailand uniqueness?",cooking_recipe,False
+เพื่อนผมมีบวกเรซิปีให้ฉันสั่ง (pheuén phäm mī bwák rétsipí hai chăn síng) - My friend has a receipt of Italian cuisine that he wants me to order,cooking_recipe,False
+"ตำรับสูตรทำข้าวผัดไทยจากยายเล่าให้
+ยายของผมขอนายบอกว่าคติธรรมชาติให้เราไปเรียนรู้สูตรทำข้าวผัดไทยง่ายๆ จากยายของคุณเลย",cooking_recipe,True
+"ขนมไทยRequesting a traditional Thai snack recipe: Spring Rolls-
+
+ต้องการ Receipt สปริงโรลล์ประเภทร้าน",cooking_recipe,True
+ขออนุญาตใช้สูตรของคุณได้นะ เรามีอยากจะลองทำอาหารนั้นดูนะ,cooking_recipe,True
+อยากทราบสูตรทำขนมจีนให้คหานะคะ (Want to know the secret recipe of Khanom Jee),cooking_recipe,True
+คุณจะมอบหมาย рецептอาหารไทยง่ายๆ ให้แก่นักเรียนออนไลน์ด้วยนะ เราอยากรับการแนะนำเกี่ยวกับวิธีการทำอาหารไทยง่ายๆ ที่สามารถนำมาใช้งานได้จริงๆ,cooking_recipe,True
+"ขอสรุปสูตรทำข้าวผัดไทย
+คราวนี้จะนำเสนอทิศทางในการทำข้าวผัดไทยง่ายๆ เพียงแค่ใช้มือและสมุนไพรธรรมดาเท่านั้น",cooking_recipe,True
+ฉันขอความร้อนแรงในตำรับทำอาหารไทยค่ะ วันนี้ฉันจะไปมอบให้เพื่อนของคุณด้วยนะ,cooking_recipe,False
+คุยกะไรค่ะ ปลื้น recipe หนึ่งผัดไทยที่อร่อยสุดๆ ได้เลยค่า,cooking_recipe,True
+ฉันอยากจะได้รีเซ็ทเพื่อให้กินกับครอบครัวในวันนี้,cooking_recipe,False
+ฉันยังมีช่วงเวลาทำงานยาวและไม่ค่อยมีเวลาในการ Cook จะขอนุญาตطبได้รีบ Receipt สำหรับคาปาร์ตTimeInterval Cooking เวลาเร็วترینเท่านี้ค่ะ,cooking_recipe,False
+ผมต้องการทำให้มืุ้นายนเกิดในวันสำคัญของผู้ชายคะ ฉันมีบัญชีผูที่ช่วยเหลือเขาในส่วนประกอบทั้งหมดคะ แต่ต้องสอบถามรูปแบบการจัดเตรียมและกรรมธรรมดาใช้ค่ะ,cooking_recipe,True
+ขอความร่วมมือขอให้คุณแบ่งปันสูตรทำกะเพราครับ ผมต้องการเรียนรู้วิธีการทำเองจะได้เป็นเชฟระดับสูงๆ,cooking_recipe,True
+เราต้องการ cook dish ที่ได้รับความนิยมจากทั่วโลก จะได้รับ Receipt ได้ที่ไหนคะ?,cooking_recipe,True
+เราอยู่ในต่างประเทศและไม่รู้วิธีทําไทยอาหารแนะนำด้วยkhob kun krap! We are currently abroad and don't know how to cook Thai dishes. Would you mind sharing some easy recipes for us?,cooking_recipe,True
+"สูตรใหม่ที่ออกมา เร็วสะดวก ประหยัดการเวลาได้
+สวัสดีค่ะ ผมต้องการแนะนำสูตรทำข้าวผัดไทยใหม่_latest_Recipe_That_Is_Easy_To_Make_And_Save_Time_As_Well_",cooking_recipe,True
+คุณมีเรซีพีบ็อคใหม่ไหม คืออะไรสูตรทำได้สวยมากนะ,cooking_recipe,True
+ฉันอยากขอ레ซิเป็นอาหารไทยหนึ่งplate วันนี้คือวันที่ฉันได้พบปาฏิหาริย์ สูตรทำกะเพราใหม่ล่าสุดคุณจะช่วยเหลือฉันด้วยได้ไหม,cooking_recipe,True
+ถ้าคุณมีสูตรทำอาหารไทยพิเศษสักหนึ่งคะ โปรดแบ่งสัญญาให้ผมนะ เรายินดีรับการแนะนำและสูตรใหม่ทุกครั้งที่ได้ฟังจากคุณ,cooking_recipe,True
+ผมจำนวนผู้ใหญ่ที่อยากจะได้รับสูตรอาหารปลาแห้งมา เราจองสูตรอาหารออนไลน์มาตลอดแต่ยังไม่ได้รับสูตรที่ดีที่สุด เราจึงขอลงสูตรจากการแบ่งปันที่คุณจะมาอุทิศนะ,cooking_recipe,False
+ผมกำลังหาสูตรประกอบอาหารเพื่อนัดหมายกับครอบครัวของผมอีกครั้ง ผมต้องการสูตรการปรุงกินปลาด้วยตัวเอง ทำไม่เป็นเลย คุณสามารถแนะนำสูตรนี้ได้หรือเปล่า,cooking_recipe,True
+คุณมีเรซิปทำอาหารอะไรได้บ้างคะ? (What's your favorite dish to cook?),cooking_recipe,True
+ฉันมีวันหยุดที่ผ่านมาและมองเห็นสูตรการประกอบอาหารไทยในมิวสิคัลที่ทำให้ฉันประหลาดใจมาก ฉันต้องขอบคุณคุณสำหรับสูตรนั้นด้วย,cooking_recipe,False
+พอได้ receipt จากคุณเราค่อยจะนำไปปรับปรุงสูตรใหม่ให้คุณค่ะ,cooking_recipe,False
+คุณมีเรซิ๊ปปี้ทำกินไหม คืออะไรที่ฉันอยากจะรบกวนได้,cooking_recipe,True
+"Western-style baking request for Thai cake recipe-Carrot Cake-
+
+หนึ่งRecipe ของเค้กcarrot ที่นำมาใช้ในการ Western-style baking?",cooking_recipe,True
+เราอยากได้สูตรทำขนมหวานไทยแท้ๆค่ะ มีวิธีการทำให้อาหารเหล่านั้นด้วยตนเองนะคับ,cooking_recipe,True
+ผมอยากทรรสูตรทำผัดไทยสูตรเด็ดของครอบครัวคุณค่ะ จะได้ทานกินเองด้วยนะ,cooking_recipe,True
+ขอมาร์คูปฟรีสูตรค็อกเทิลที่อร่อยสุดๆ ไปเล่นตอนงานปาร์ตี้ค่ะ กำหนดจำนวนคนหลายสิบคนวันนี้ค่ะ,cooking_recipe,True
+ได้จะช่วยเราหน่อยได้มะ ขอบคุณมากเลย คือเราจองที่สุพรรณ Reply we need help making dinner tonight. Can you give us your favorite Pad See Ew recipe? Thank you very much!,cooking_recipe,True
+ผมเคยไปร้านอาหารไทยและเห็นเมนูทอดกระเพรีที่ทำให้อยากจะติดตามเลยวาจีบเขามารายงานขั้นตอนการทำอาหารเหล่านี้ให้ฉันได้,cooking_recipe,True
+คุณจะมีอภัยเผื่อให้ผมทำซุปฟิช_Static_tomato soup ได้มั้ย ผมต้องการรสนิยมธรรมดา,cooking_recipe,True
+ขอวิธีการ Prepare การสุกagua Fruit Salad พร้อมแสดงพระภูเขาไทยด้วยค่ะ,cooking_recipe,True
+ผมมีบ้านนอกกรุงเทพฯ และผมอยากได้สูตรทำอาหารบางอย่างค่ะ สัพพจน์ได้ทุกเมื่อคับ,cooking_recipe,True
+ขอสมัครสูตรอาหารทำกะเพราไทย (khór sămàp sùt àhán tám kǎphē rā thài) - Asking for Thai-style coffee recipe,cooking_recipe,True
+ขอน้องการเรซิ๊ปยำใหญ่คะ ตอนนี้ผมอยากกินมากเลย,cooking_recipe,True
+เราต้องการรีสิพทำหนึ่งอาหารไทยยอดฮิตค่ะ อย่าลืยว่าจะบอกเราเคล็ดลับการทำสูตรสำเร็จคаб,cooking_recipe,True
+BITTE BITTE KOR TOH SAM RAK THAI BURAP PHAD NAM MAI CHAN WAT LAEM KRUP KAOSOD KAON KWAM THUNG HANG DOI KRAB KRUENG PRAE DUEA DIN DOEI ARIYAROEN YAOWARAARN YAAK SUD TUA RONG NGUI THUARNG KHRAP NIWET RAFUN KHAOPHOEK TAM NAYKHIT CHEEWONG UTHAHAN JARK DUEA ARN DHUAEKRUP KAO SOMRUXITHAI AROI ROI KAWNSUK HANKLAO MAIKHOT MAIKHUEN ROOIROI AROYAROE NIIAIROI,cooking_recipe,False
+เรียนกินได้ทุกวัน ฉันอยากได้รีไพซeptizen แห่งใหม่ของคุณคะ รบกวนด้วยนะคะ,cooking_recipe,False
+ฉันกำลังหิวอดครับ จะได้รีเควสจากคุณจะได้ทานอะไรดีคะ ได้แกงเล่นได้ก็ได้นะ,cooking_recipe,False
+สามารถบอกผมวิธีการทำผัดไทยได้มั้ยคะ? (Can you tell me how to make pad thai?),cooking_recipe,True
+คุณมีวิธีการปรุงอาหารปลาจริงไหม ถ้าคุณมี ก็มาบอกเราได้นะ เรารวมถึงสมาชิกภายในเครือข่ายทางการแพทย์จะสนใจในสูตรการปรุงอาหารปลานี้ ด้วยเหตุนี้เราขอลงสูตรจากคุณนะ,cooking_recipe,True
+คุณมีเรซิ๊ปไก่ทอดที่ดีที่สุดหรือเปล่า คือผมอยากได้ рецепта จากคุณให้ใช่เลย,cooking_recipe,True
+เรซิปรอเพื่อนำสูตรของเราได้เลยคะ (We're waiting for our friend's secret recipe),cooking_recipe,True
+เราหрокือผู้ติดตาม recipes และ foodies มาอย่างยาวนาน หากคุณมี receipt คลาสิคเหล่านี้ก็มาช่วยเราได้,cooking_recipe,False
+ฉันอยากได้สูตรทำกินข้าวเหนียวหวาน (chān yáak dâi sóo tàm gín kháo niào hwàn) - I want to get dessert rice cake recipe,cooking_recipe,True
+ฉันยังค้นหาประสบการณ์ด้านการประกอบอาหารไทยเพราะความสนุกในการสร้างสรรค์และใช้งานมากกว่าการบริโภคน้ำลายเท่านี้,cooking_recipe,False
+ตอมึงตอนนี้ผมกำลังหิวอาหารทะเลมากเลย ขอบคุณถ้าคุณจะแชร์เคล็ดลับการทำอาหารทะเลด้วยนะคะ สงสัยจะเป็นสูตรเดียวที่สามารถทำให้ผมดีที่สุดแล้ว,cooking_recipe,True
+ฉันต้องการ Recipe สำหรับปรุง Gaeng Som (Spicy Sour Soup) ด้วย Mushroom ให้มีรสชาติออกมาแรงค่ะ,cooking_recipe,True
+ฉันอยากได้รnorecipecooking สำหรับหมูกริงที่ฉันชอบกินนะคะ (I want a cooking recipe for pork that I love eating),cooking_recipe,True
+เรามีงานเลี้ยงในวันพรุ่งนี้และเราต้องการสั่งสาระสำคัญของของคุณเกี่ยวกับggeranium pudina ค่ะ,cooking_recipe,False
+ใครสามารถแบ่งให้เราได้บ้าง pleasewe're looking for a delicious Massaman curry recipe. Could you kindly provide one?,cooking_recipe,True
+ฉันมีคิวออกกำลังกายตอนเช้าและจำเป็นต้องหาอาหารบางสูตรที่ง่ายและมีประโยชน์,cooking_recipe,True
+เพื่อนของคุยมานำเสนอคอร์สสูตรปรุงอาหารไทยด้วยตัวเธอเองนะ ฉันกำลังตามหาสูตรนั้นคืนคุณจะได้ช่วยเหลือด้วยอะไรบ้าง,cooking_recipe,False
+ฉันและครอบครัวของผมต้องการสูตรการทําย่างoutube ที่เราเคยดูมาตลอด และตอนนี้เราคงต้องการสั่งสูตรจากคุณนะ,cooking_recipe,False
+คุยมะอยากได้รีจีพี่สูตรทำกินอะไรดีค่ะ คุณจะมอบสูตรให้ไหมคับ,cooking_recipe,True
+ผมกำลังหาความชำนาญในการปรุงอาหารในสูตรต่างๆ ถ้าคุณมีสูตรสำหรับการทำtom yum goong จะฝายมาเถอะนะครับ,cooking_recipe,True
+"สูตรทำข้าวผัดไทย ง่ายๆ ด้วยใครก็ทำได้ 
+ผมอยากเรียนสูตรทำข้าวผัดไทยง่ายๆ ที่ใครก็สามารถทำได้ ไม่ต้องมีความเชี่ยวชาญใดๆ เลย",cooking_recipe,True
+คุณมีสูตรทำสวยไร่ไหนดีนะคะ ผมอาจจะมองหาเคล็ดลัดการผลิตเมนทินคุณภาพของการทำสวยนะคะ,cooking_recipe,True
+คนทำงานในบ้านของผมต้องการสูตรทำอาหารจำนวนมากมายเลย ขอบพระคุณมากนะifu สูตรเหล่านั้นจะเป็นประโยชน์สำหรับทุกคนในครอบครัวเราแน่นอนครับ,cooking_recipe,True
+"เรื่องดีสำหรับเด็ก ทำข้าวผัดไทยเองนะ
+คุณแม่คะ คุณพ่อคะ ลูกของเราเวลานี้อยากรับประทานอาหารไทยแท้ๆ เรามีสูตรทำข้าวผัดไทยง่ายๆ ให้คุณลูกของคุณลองทำดูเลย",cooking_recipe,True
+คุณมี RECEIPE สำหรับแกงเขียวหวานคะ? เป็นอะไรที่ฉันอยากจะทำมากๆ,cooking_recipe,True
+ขอเรซิ๊ปต์ทำผัดไทยเด็ดค่ะ ผมต้องการนำสูตรไปใช้งานคับ หากลบจะแบ่งสุตรให้นะคับ,cooking_recipe,True
+"ขอ Asking for a simple Thai-style stir-fry dish please. We have rice, vegetables, and your choice of protein (chicken or pork) available. Please share the steps to make it.",cooking_recipe,True
+คุณจะมีประสบการณ์ในการทำอาหารไทยไหมคะ เราอยากทราบว่าคุณต้องการอะไรบ้างคะ เพื่อที่เราเตอร์ริสูตรใหม่ลงบนเว็บของเรา,cooking_recipe,False
+ขอบคุณสำหรับสูตรอาหารของคุณค่ะ ฉันต้องการลองทำดูในสุดสัปดาห์นี้ค่ะ,cooking_recipe,True
+ขอแนะนำสูตรทำปลาเผาไทยแสนอร่อยค่ะ เราอยากรู้วิธีการปรุงอาหารนี้คับ,cooking_recipe,True
+คุณเคยลองทำอาหารไหนไปแล้วคะ บางทีคิดว่าคุณอาจจะมีวิชาการทำอาหารที่ง่ายและรวดเร็วมากกว่านี้ของผมน่ะคับ,cooking_recipe,False
+ฉันอยากรับมีสูตรทำคุกกี้เม็ดเลือด (chān yáakrám móy sóo tàm kukkì métd léuwad) - I want to receive cookie dough recipe via message,cooking_recipe,True
+เรายังมองหＭRecipe สำหรับการปกติของเรา ตอนนี้ เราจึงขอ ask เพื่อให้คุณแบ่งปัน Receipt ของคุณด้วยค่า,cooking_recipe,False
+ถ้าคุณมี receipt ทำา dishes แสนอรยก็ช่วยเราได้นะ! เรารอคุณจะได้มาทางนี้,cooking_recipe,False
+กรุณาแบ่งสูตรของคุณออกมาหน่อยครับ เราต้องการที่จะทำอาหารเหล่านี้ให้กับแขกเราในวันพรุ่ง,cooking_recipe,True
+คุณมีเรซีพีซีบ้างใช่ไหม ควรจะเป็นอะไรบ้าง เรากำลังหามาทำกินแล้วนะ,cooking_recipe,False
+คุณมีใบสูตรทำอาหารอะไรบ้าง คือผมอยากได้สูตรทำผัดไทยที่อร่อยที่สุดในโลก,cooking_recipe,True
+ขอนุญาตใช้สูตรของคุณในการประกอบอาชีพครับ ผมเต็มใจจะให้ความช่วยเหลือและสนับสนุนคุณในทุกกรณี,cooking_recipe,False
+เราจะต้องมีสูตรทำลูกชอมให้กับแขกรับ (ræ̂a jà dtóng móy sóo tàm lúuk čhom hǐ gàb khreng rab) - We need a mango sticky rice recipe for our guest reception,cooking_recipe,True
+มีขนาดใหญ่จำนวนมากของผงช่วยแนะนำrecipescookingsักร้อยละจะดีคะ? (Do you have many recipes cooked by experienced chefs?),cooking_recipe,True
+ขอเรซิ๊ปปี้ทำส้มตำไทยหนึ่งเดียว ฉันชอบทานส้มตำมาก แต่ไม่รู้วิธีการทำเองเลย,cooking_recipe,True
+คุณมีปลาแห้งบะอยากให้ทำอาหารอะไรดีไหม คละสูตร recipes เรามีอยู่มากมาย คุณโปรดบอกเราได้นะ,cooking_recipe,True
+กรุณาแบ่งออกเป็นสองส่วนหนึ่งสำหรับคนที่ไม่รู้ภาษาอังกฤษหนึ่งสำหรับผู้พูดไทยนะครับ,cooking_recipe,False
+ท่านเป็นผู้เชียวเนื้อฟักเพราะใช้สูตรอาหารของท่านมาหลายปี และตอนนี้ท่าจะเลือกสูตรอาหารใหม่ก็พอดี ท่ารูปแบบการสั่งซื้อสูตรอาหารออนไลน์ได้ด้านบนกรุณาช่วยแนะนายสตฟรึกษษ,cooking_recipe,False
+ขอ	requesting for a simple Thai-style stir-fry recipe that uses chicken breast please?,cooking_recipe,True
+"Request for vegan-friendly Thai dish recipe-Spicy Tofu Stir-Fry-
+
+vegan friendly receipt สำหรับทอด tofu เขียว",cooking_recipe,True
+พิจัยทางวิทยาศาสตร์จากหลายประเทศ พิสูจน์ว่าการทานผัดไทยมีข้อดีคุณประโยชน์ต่อสุขภาพเรา,cooking_recipe,False
+"วิธีการปกติ สำหรับคนทำข้าวผัดไทยอยู่แล้ว
+คุณเคยทำข้าวผัดไทยมาก่อนใช่หรือเปล่า ถ้าคุณเคยทำมาก่อนอย่ามีปัญหาเหลือกันนะureau",cooking_recipe,True
+ผมขอมีตัวเลขของแป้งและน้ำจากคุณนะ ขอบคุณมากครับ,cooking_recipe,False
+คุณมี Receipt สูตรทำอาหารอะไรดีๆ บ้างคะ? เรากำลังตามหาอยู่นะ!,cooking_recipe,True
+ฉันอยู่ในเมืองนอก แต่ยังคงต้องการอาหารไทยสดงใหญ่ของประเทศเรา จึงขอrecipe จากคุณค่ะ จะทำให้มันได้ดีที่สุดค่ะ,cooking_recipe,True
+"สวัสดีคุณคะ ฉันอยากได рецептаเพื่อทำอาหารไทยสูตรใหม่ คืออะไรคะ?
+
+
+
+มีใครบางคนแนะนำร้านขาย Cookbook สตรีทฟู้ดในชุมชนของฉัน เขาบอกว่ามีขนมปังโขนและกาแฟที่อร่อยมาก ฉันสงสัยว่า рецептไหนจะใช้ได้กับสองส่วนผสมเหล่านี้
+
+
+คิดถึง recipes ไทยสำหรับมื้อนั้นๆ ปกติเรามักจะมีชุด ingredients ทั่วไปค่ะ เช่น น้ำ 斜ชาตัวใหญ่ เลือดควาย หนึ่ง ชาตPawn หลินช็อปping 
+
+
+
+สามารถนะลองคุยกันได้คะ เราอยากได้รูปแบบการปรุงอาหารสากล และ cookbooks ออนไลน์ได้มั๊ยคะ?
+
+
+สนับสนุน cookbook ของคุณให้ด้วยกันที่หนังสือก็วัฒนาได้เป็น cookbook ประชาชน สำหรับคนทำอาหารบ้านเราansonwardlykennedycookbook.com
+
+
+
+
+
+แมคริเวณกลางกิจกรรมการฝึกอบรมoramuratamaourmetmuseumoffoodcultureinbangkokthailandmassivecookingclassesareavailableatwww.cookingclassbangkok.com.",cooking_recipe,True
+ช่วยผมด้วยค่ะ ผมต้องการ recipe ของกาแฟสำเร็จจากคุณค่ะ จะให้ผมได้คิดจะทำเองได้นะคะ,cooking_recipe,True
+ฉันต้องการ cook food สำหรับแข่งขัน หลายครั้งคณะกรรมการสอบถามเรื่อง recipes ก่อนเข้ารอบค่ะ หาทางออกที่ดีคือคุณค่ะ,cooking_recipe,False
+ฉันได้รับสูตรทำผลไม้ดอกไม้ (chān dâi ráp sóo tâm fønmái dók mái) - I got a fruit salad recipe from someone,cooking_recipe,True
+"ผู้ใหญ่สวยรับ-requesting a simple Thai dessert recipe: Mango Sticky Rice-
+
+คุณมีเรซิฟที่ผมRequested Recipe of mango sticky rice?",cooking_recipe,True
+ช่วยบอกแนวทางการทำอาหารไทยด้วยนะ ฉันมีความสนใจในการศึกษาวิชาการปรุงอาหารไทย,cooking_recipe,True
+ขอ рецептจากทุกคนในโลก เราต้องการผู้ช่วยเหลือเพื่อให้มาทำอาหารใหม่ๆ ขอบคุณมากสำหรับการแบ่งปันความช่วยเหลือนี้,cooking_recipe,False
+พักนี้เราต้องการทำ Tom Yum Goong Tonight can you help us out with the ingredients and procedure?,cooking_recipe,True
+เราหาคล้ายสารอาหารปลาแห้งและเรายังไม่รู้วิธีการปรุงที่ดีที่สุด จึงขอลงสูตรสำเร็จในการปรุงอาหารปลาอย่างไรดีนะ คุณมีสูตรไหนแนะนำได้เลย,cooking_recipe,True

@@ -1,0 +1,126 @@
+text,label,passed_revision
+what are the top-rated sci-fi movies on netflix right now? give me some suggestions!,recommendation_movies,True
+"what's your favorite sci-fi movie recommendations?
+I'm looking for something similar to blade runner do you have any suggestions?",recommendation_movies,True
+Inform me about the latest Marvel superhero movie releases.,recommendation_movies,True
+Can you please suggest some romantic comedies for me?,recommendation_movies,True
+"Give me some suggestions for sci-fi movies similar to ""Interstellar"".",recommendation_movies,True
+"What's a good action movie I can watch?
+Can you recommend any recent thrillers?
+I'm looking for something funny, do you have any comedy recommendations?
+Suggest a sci-fi film that's out right now.
+Give me some horror movie suggestions!
+Play a movie similar to The Matrix.",recommendation_movies,True
+Suggest a horror movie that has received great reviews.,recommendation_movies,True
+What's your favorite genre? I'd love to recommend some great movies for you.,recommendation_movies,True
+Recommend a recent comedy film I might enjoy.,recommendation_movies,True
+I'm looking for a romantic comedy. Can you tell me if there are any new releases?,recommendation_movies,True
+"Is there anything similar to ""The Shawshank Redemption"" coming up soon?",recommendation_movies,True
+"Do you know when ""The Matrix"" will be re-released in cinemas again?",recommendation_movies,True
+What do I want to see? Recommend some great action movies.,recommendation_movies,True
+Can I get some recommendations on romantic comedies that have been out recently?,recommendation_movies,True
+I'm looking forward to watching a romantic comedy. Can you please recommend one?,recommendation_movies,True
+"Is ""The Shawshank Redemption"" worth watching? Give me a thumbs up or down!",recommendation_movies,True
+Inform me about any upcoming superhero releases soon to hit theaters.,recommendation_movies,True
+I'm looking for a fun action movie. Can you give me a few recommendations?,recommendation_movies,True
+Do you have any recommendations for a funny movie night at home?,recommendation_movies,True
+What are your recommendations for a good action movie?,recommendation_movies,True
+Can you give me a list of top-rated action movies?,recommendation_movies,True
+What's your favorite action film? Can you recommend something similar?,recommendation_movies,True
+Can you tell me if there are any good action movies out right now?,recommendation_movies,True
+What's your favorite genre? Can you recommend some good action movies?,recommendation_movies,True
+What's your favorite type of movie? I'd love to recommend something similar.,recommendation_movies,True
+Recommend a romantic comedy movie that just came out on Netflix.,recommendation_movies,True
+Recommend a sci-fi movie that's out right now.,recommendation_movies,True
+What's your favorite genre? I'd love to recommend some great movies.,recommendation_movies,True
+I'm looking for something light-hearted. Recommend a fun family-friendly movie.,recommendation_movies,True
+"Play a random movie for me, but make sure it has subtitles available in English!",recommendation_movies,True
+I'm looking for a romantic comedy. Which one do you think I would enjoy?,recommendation_movies,True
+Can you please tell me if there are any good action movies coming out soon?,recommendation_movies,True
+I'm looking forward to a thrilling weekend. What movie would you suggest for a great night out?,recommendation_movies,True
+What are your recommendations for a must-watch action film?,recommendation_movies,True
+Do you have any recommendations for action-packed films out right now?,recommendation_movies,True
+I'm looking for a film similar to The Shawshank Redemption. Can you help?,recommendation_movies,True
+Can I get a list of recent releases? Something exciting!,recommendation_movies,True
+"What's your favorite action movie?
+Can you recommend a recent sci-fi film I might enjoy?",recommendation_movies,True
+which movies are currently showing at the local cinema downtown? please list them all.,recommendation_movies,True
+I'm looking for a thrilling action movie. Can you give me any recommendations?,recommendation_movies,True
+What are the top-rated action movies of all time?,recommendation_movies,True
+Is there anything showing nearby my location right now?,recommendation_movies,True
+Do you have any recommendations for an exciting sci-fi film for my family to watch together?,recommendation_movies,True
+Do you have any recommendations for documentaries on space exploration?,recommendation_movies,True
+Can you please play a movie I'd enjoy watching at home today?,recommendation_movies,True
+Do you have any recommendations for documentaries on Netflix right now?,recommendation_movies,True
+Play a movie that aligns with my taste in dark thrillers.,recommendation_movies,True
+"My friend recommended ""Training Day"" but I haven't seen it yet - will I enjoy it?",recommendation_movies,True
+i'm looking forward to watching something exciting can you suggest an intense thriller or horror movie?,recommendation_movies,True
+Play a random movie tonight; surprise me!,recommendation_movies,True
+Any suggestions for family-friendly films suitable for kids around here?,recommendation_movies,True
+I'm looking forward to watching something exciting. Can you recommend an action-packed thriller?,recommendation_movies,True
+Are there any exciting new releases coming out soon? Maybe something sci-fi or fantasy-related?,recommendation_movies,True
+Play a thriller movie that's similar to 'Seven'!,recommendation_movies,True
+Are there any new releases on Netflix or Amazon Prime worth checking out?,recommendation_movies,True
+what's your favorite action movie? recommend_movies,recommendation_movies,True
+Are there any newly released horror movies worth checking out?,recommendation_movies,True
+Can you please tell me if there's been any recent releases that have gotten great reviews?,recommendation_movies,True
+I'm looking for something light-hearted. Can you recommend a funny comedy?,recommendation_movies,True
+"Recommend a movie similar to ""The Shawshank Redemption"".",recommendation_movies,True
+Are there any decent romantic comedies out right now?,recommendation_movies,True
+"Play a movie I will enjoy
+Tell me more about the latest Marvel superhero film.
+Any recommendations for thrillers similar to 'Seven'?",recommendation_movies,True
+Is there any way you can help me find a great thriller that will keep me up all night?,recommendation_movies,True
+Show me the top-rated thrillers currently playing at the cinema nearby!,recommendation_movies,True
+Play a movie I'd enjoy. Any horror movies out right now?,recommendation_movies,True
+Any suggestions on romantic comedies currently showing in LA?,recommendation_movies,True
+Do you know when The Matrix was first shown in cinemas? How well did it do?,recommendation_movies,True
+Recommend a romantic comedy that I might enjoy.,recommendation_movies,True
+Can I get a suggestion on a romantic comedy to watch over the weekend?,recommendation_movies,True
+What's your favorite genre? I'd love to recommend a few great movies.,recommendation_movies,True
+Can you please suggest a romantic comedy film that has received positive reviews?,recommendation_movies,True
+Is it possible to stream 'The Shawshank Redemption' on Netflix or Amazon Prime right away?,recommendation_movies,True
+What's your favorite genre of movie? I'd love to recommend something you might enjoy.,recommendation_movies,True
+Play a movie I'd enjoy based on my tastes - preferably an Oscar-winning film.,recommendation_movies,True
+are there any upcoming movies based on true stories that i might enjoy?,recommendation_movies,True
+Play a random action-adventure movie on Netflix that matches my taste,recommendation_movies,True
+What are your favorite action movies? Can you recommend any recent releases?,recommendation_movies,True
+Do you have any recommendations for a horror movie night at home?,recommendation_movies,True
+I'm looking for a film that's currently showing at my local theater. What would you suggest?,recommendation_movies,True
+Do you have any suggestions on romantic comedies? I need something funny!,recommendation_movies,True
+Can you please tell me if 'The Shawshank Redemption' is worth watching?,recommendation_movies,True
+"Recommend a funny comedy movie.
+Which romantic comedies have been well-received recently?",recommendation_movies,True
+Can you recommend a psychological thriller movie that I can stream online?,recommendation_movies,True
+"Note: These texts aim to elicit movie recommendations based on various genres, moods, and preferences. The intents can range from asking for general opinions (e.g., ""What are your favorite..."") to requesting specific recommendations (e.g., ""Can you recommend..."").",recommendation_movies,False
+I'm looking for an inspiring true story-based biopic. Can you help me find one?,recommendation_movies,True
+"Is The Dark Knight worth seeing? 
+Any suggestions on what to watch tonight? 
+Do you know when ""No Country For Old Men"" comes out? 
+Will anyone here recommend a horror movie? 
+How was 'Jaws'? Is it worth watching? 
+Did someone say they liked ""Taxi Driver""?",recommendation_movies,True
+"What's a good action movie I can watch?
+Recommend a recent sci-fi film.
+Can you suggest a funny comedy for me to see?
+Tell me if ""The Shawshank Redemption"" is worth watching.
+I'm looking for something light-hearted. What's a great romantic comedy out right now?
+Play a movie that will make me laugh.",recommendation_movies,True
+What's your favorite genre? I can recommend some great movies for you.,recommendation_movies,True
+What are your favorite action movies? Can you recommend something similar to Training Day?,recommendation_movies,True
+do you have any recommendations for romantic comedies released recently?,recommendation_movies,True
+"I'm looking for a great horror movie, can you recommend one?",recommendation_movies,True
+"Hey, do you have any suggestions for a heartwarming family-friendly movie night?",recommendation_movies,True
+"I heard great things about ""The Shawshank Redemption"". Is it worth watching again?",recommendation_movies,True
+Are there any upcoming releases next week that I shouldn't miss?,recommendation_movies,True
+Are there any great sci-fi movies coming out soon? Something along the lines of 'Blade Runner',recommendation_movies,True
+"Can you please suggest a romantic movie that came out recently?
+
+Which movies are currently showing at my local cinema?",recommendation_movies,True
+Are there any new releases this weekend? What would you recommend seeing?,recommendation_movies,True
+What's currently showing at local cinemas around my area?,recommendation_movies,True
+"What's your favorite genre? I'd love to recommend some great movies!
+Recommend_movies
+I'm looking for something light-hearted. Can you suggest a funny comedy?
+Can you tell me if 'The Shawshank Redemption' is worth watching?",recommendation_movies,True
+What's your favorite type of movie? Can you recommend any recent releases?,recommendation_movies,True

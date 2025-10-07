@@ -1,0 +1,110 @@
+text,label,passed_revision
+Tamasha za runinga lazima zipewe kipaumbele kwa sababu yanaonesha mambo mengi yasifu kuhusu jamii yetu.,entertainment,True
+Vitu vingi vinavyofanyika katika tamasha hizo hutokana na uzalendo wa wananchi hususani klabu za muziki na vyumba vya sinema.,entertainment,True
+"Mwisho wa wiki, nitapanda kwenye ukumbi wa filamu kuangalia movie mpya ya Marvel.",entertainment,True
+Matangazo ya redio hutangaza habari za burudani kwa watu wote waliosikia kile kinachofanyika klabu na vyumba vya sinema.,entertainment,True
+Kitendo cha muziki kinapendekeza sana katika jamii yetu kwa sababu kinawapa wananchi furaha na burudani. Pia kinawaunganisha katika matendo mbalimbali ya kimuziki.,entertainment,True
+"Vijana wa Kitanzania wametembelea tamasha la muziki lililoandaliwa na Clouds FM. Tamasha hilo limewaleta pamoja wasanii wa Kitanzania wengineURLException<|start_header_id|>assistant<|end_header_id|>
+
+Here are six new Swahili texts on the topic of entertainment:
+
+
+Mwisho wa wiki, nilienda kuangalia filamu ya Mapenzi Yetu katika kituo cha cinema cha Kisutu. Nilifurahi sana kwani filamu ile ilikuwa na storyline nzuri",entertainment,True
+"Lengo lake lilikuwa ni kumpongeza mwimbaji mkubwa wa zamani, ambaye amepitia katika historia ya muziki wa pop.",entertainment,True
+"Jioni, tulitembelea kituo cha burudani cha Kisumu ambacho kinapendekeza matembezi ya usiku.",entertainment,True
+Kitendo cha kuigiza kimekuwa cheusi kwa wasanii wengi hususani katika miaka ya hivi karibuni.,entertainment,True
+"Tatizo la klabu za usalama lililojitokeza muda mfupi uliopita limechanganya wananchi wengi. Hata hivyo, serikali imetangaza kuwa itapeleka kamati ya uchunguzi ili kuboresha usalama katika klabu hizo.",entertainment,False
+Matangazo ya filamu yanayotolewa kimataifa yapata umaarufu mkubwa kwa sababu ya wahusika wake wenye sura nzuri na matendo mazuri.,entertainment,True
+Vichekesho vyenye misingi ya kisayansi vinawapa watu furaha na burudani.,entertainment,True
+Tamasha la muziki la Lake Festival limekuwa moja ya matukio makubwa ya mwaka katika mkoa wa Mbeya. Wasanii wa Kitanzania walipiga na kuchezea kimombo,entertainment,True
+Safari za matembezi ya kwetu zinalenga kuwapatia wananchi na wageni burudani na starehe kwa wingi.,entertainment,True
+Klabu za usalama zimeshindwa kuongeza uzalishaji wa burudani katika mikoa mikuu ya Dar es Salaam. Watalii wanatarajia burudani kali,entertainment,True
+Ushindi wa timu yetu kwenye ligi kubwa limeleta furaha kubwa kwetu kwa sababu tulikuwa tumehitaji ushindi huo kwa muda mrefu.,entertainment,True
+"Ushindi wa tuzo za Emmy Awards umeweka historia katika tasnia ya runinga duniani, hasa katika kitengo cha filamu.",entertainment,True
+"Safari yetu ya burudani iliendelea hadi usiku ukucha ambapo tulifunga klabu moja kwa moja.
+Vitu vyote vinavyohusiana na filamu vimekusanywa katika kitengo cha filamu cha Hollywood ambacho kiko Marekani.
+Ushindi wa tuzo za muziki hizo umetangaza kwamba ni mwaka mzuri kabisa kwa wasanii wengine.
+Tatizo la matamko limekuwa tatizo kubwa katika tasnia ya burudani hasa katika miaka ya hivi karibuni.
+Kunaonyesha kuwa tamasha za runinga zitakuwa zikipendezesha zaidi kuliko kabla.",entertainment,True
+Kitendo cha kuigiza kimekuwa kimojawapo cha burudani kwa wasichana wetu. Tunaonyesha ukaribu wake kwa jamii yetu,entertainment,True
+Mchezo wa FIFA World Cup umefanywa rasmi katika runinga ya Televisheni ya Taifa. Watu wote wanatarajia kushuhudia mechi hizo,entertainment,True
+Kitengo cha habari cha BBC kilichapisha makala kuhusu historia ya muziki wa rock na roll kwa mtindo wake wa pekee.,entertainment,True
+Tatizo la muziki wa pop katika Tanzania linavuja mkondo wa kazi za wasanii wa kitanzania. Wananchi wanataka muziki wenye nguvu na mzuka,entertainment,True
+Vitu vyenye ukaribu na burudani zimeongezeka kwenye mitandao yetu ya kijamii hivi karibuni.,entertainment,True
+Uchezaji wa michezo ya video umepunguzwa kwa kiasi kikubwa tangu matangazo ya runinga yakianza kushika nafasi ya kwanza katika tasnia ya burudani.,entertainment,True
+Tunaonyesha programu zetu za runinga kwa mtindo mzuri wa kimuziki ambao hautoshiwi.,entertainment,True
+Wasanii wengi wanapendezwa na klabu za usiku kwani humiliki mazingira yanayowapa uhuru wa kuonyesha vipawa vyao.,entertainment,True
+Vitu vya burudani vinatumika kwa watu kwa sababu ya kukuza furaha na starehe kwa jamii.,entertainment,True
+"Uchezaji wa filamu umefanywa kwa mtindo wa kipepeo, ukionesha ubora wa wahusika wake.",entertainment,True
+Uchezaji wa filamu umepokelea kukubwa kwa kuoneshwa klabu mbalimbali.,entertainment,True
+Nilikutana na rafiki yangu Juma akielezea juu ya tamasha la muziki lililotarajia kuwa linatarajia kufanyika wikendi ijayo. Tamasha lao litakuwa na wasanidi wote walio maarufu katika jamii yetu.,entertainment,True
+Mwenzangu aliniongoza kwenye tamasha la dansi la Valentines Day katika hoteli ya Serena. Tulifurahi sana kwani tulipata nafasi ya kuchezea pamojo,entertainment,True
+Tatizo la muziki limeongezeka kiasi kwamba leo hii tunasikia mziki wa aina mbalimbali ukifanyika kimwonepo.,entertainment,True
+"Vile vile, tunatarajia kuona vipindi vingi vya filamu kwenye mtandao wetu wa TV ambayo vitaongeza furaha na burudani kwa washiriki.",entertainment,True
+"Uchezaji wa filamu maarufu wa Hollywood uliotolewa mwaka wa 2009, lililoitwa Avatar, limepewa tuzo kali katika historia ya filamu.",entertainment,True
+"Safari za muziki hutembelea miji mikubwa na midogo katika nchi nzima, huku wengine wakiendesha matangazo ya redio na runinga.",entertainment,True
+"Safari yetu ya tamasha lilikuwa njema sana, tulicheza vyombo vya muziki, tuliimba nyimbo, tulitamba na kucheza michezo mingi.",entertainment,True
+Lengo letu lilikuwa kuboresha tasnia ya burudani kwa kuongeza vipindi vyenye thamani kwa wananchi.,entertainment,True
+Kitendo cha kuigiza kimekuwa kitendo cha kipekee cha burudani katika jamii yetu.,entertainment,True
+"Jumanne iliyopita, niliona klabu moja ikifanya matangazo ya tamasha lake la mwisho wa wiki. Matangazo hayo yalimpatia hamasa ya kukimbilia klabu ile kuangalia tamasha la muziki.",entertainment,True
+Jukumu la Televisheni ya Tanzania limeongeza vipindi vya burudani kwa ajili ya kuongeza idadi ya macharti.,entertainment,True
+"Sherehe za tamasha za Kitongoji zimekuwa sehemu ya utamaduni wetu tangu enzi za kale, lakini leo tumeweka mkazo zaidi kwenye masuala ya kisayansi.",entertainment,True
+Tatizo la kulipwa kwa wasanii wa muziki limekuwa tatizo kubwa katika sekta ya muziki kwetu. Wanaweza kukosa pesa za kutosha kwa sababu ya kukosekana kwa leseni za matangazo.,entertainment,True
+Kitengo cha habari cha BBC kilichofanyika London kimesema kwamba onyesho la Red Nose Day litahamiriwa na wasanii kadhaa wa Kimarekani.,entertainment,True
+Uchezaji wa filamu za kigeni umekuwa ukifanya vizuri sana kwenye soko la Afrika Mashariki kwa sababu ya ubora wake wa juu.,entertainment,True
+Vichekesho vinatumika klabu ili kuvutia wasanii wote wenye vipaji. Wananchi wanakuja kuchezea na kufurahia masuala yenye furaha.,entertainment,True
+Viwanja vya michezo vimekuwa vivumiliaji vikuu vya burudani kwa sababu ya uwezekano wa kuchezea Michezo mbalimbali.,entertainment,True
+Tatizo la muziki limekuwa tatizo kubwa kwa wasanii wengine kwa sababu ya ukosefu wa muda wa kazi.,entertainment,True
+Safari za muziki hutembelea miji mikubwa ili kusherehekea sikukuu za muziki. Watendaji wa muziki wanapiga vita ili kuwania tuzo za muziki.,entertainment,True
+Wasanii wa muziki wa ngoma za kitambo wanatarajia kuongeza sauti zao kwenye albamu yao iliyojaza.,entertainment,True
+Nilitembelea mkutano wa kimuziki wa Glastonbury ambapo walipiga mziki wa rock na pop.,entertainment,True
+Kituo cha runinga kinachokimbia klabu kubwa za riadi zote duniani kinasimamia klabu hizo kucheza mechi maarufu kwa idadi kubwa ya mashabiki.,entertainment,True
+Vijana wanapenda sana mchezo wa football kwani ni mchezo wenye furaha na ucheshi mkubwa.,entertainment,True
+"Uchezaji wa filamu maarufu wa Hollywood, Tom Hanks ametembelea Nairobi akifanya mazoezi ya filamu yake mpya itwayo 'Safari'.",entertainment,True
+Tatizo la matangazo ya runinga limekuwa tatizo kubwa kwa wasanii wa muziki wa Afrika Mashariki kwa sababu ya ukosefu wa mipango mikakati ili kuboresha tasnia yetu.,entertainment,True
+Tatizo la muziki wa kigeni lililoenezwa katika miaka ya themanini limechanganya uzalendo katika tasnia ya muziki yetu.,entertainment,True
+"Nilikuwa nikicheza kompyuta kwa masaa mengi, lakini leo niliamua kuingia kwenye tamasha la muziki ili kuangalia wasanii wengine.",entertainment,True
+"Tatizo la muziki wa kigenge ni kwamba linapendekezwa na wananchi wengine tu, lakini si lazima ukose kucheza.",entertainment,True
+Ushindi wa tuzo za Oscar umewashukuru wasanii wote walioshiriki kwa sababu ya kazi yao yenye thamani kubwa.,entertainment,True
+"Safari yetu ya kimusic ilianzia katika kanisa moja mjini, tulipopokelewa na mmiliki wa studio moja aliyesema atatusaidia kurekodi albamu yetu.",entertainment,True
+Mkutano wa muziki wa Afrika umeweka rekodi kwa kuwa mkubwa kuliko wowote katika historia ya Afrika.,entertainment,True
+"Kitendo cha filamu kimebadilika kwa kiasi kikubwa tangu kuzalishwa kwa teknolojia ya digitali, ikiwaarabu waprodusa wa filamu kufanya kazi kwelikweli.",entertainment,True
+"Tatizo la muziki linapokewa kwa njia moja, lakini limepuka klabu za usalama.",entertainment,True
+Tamasha la filamu lilifanyika mjini Nairobi kusherehekea miaka 50 ya tasnia ya filamu nchini Kenya.,entertainment,True
+Tatizo la kwanza lililotendeka kwenye tamasha la muziki lilikuwa ni kukosa viti vyenye thamani kubwa ambavyo vilikuwa vimetengenezwa kwa ajili ya wananchi walioshindwa kupokea tiketi.,entertainment,True
+Matangazo ya runinga yapendekezi sana katika kukuza tasnia ya burudani hususani katika nyanja ya muziki.,entertainment,True
+Tatizo la muziki limekuwa tatizo kubwa katika tasnia ya burudani hasa katika miaka ya hivi karibuni.,entertainment,True
+Burudani za runinga zimeweza kukosa thamani kwa sababu ya uwepo wa mitandao ya kijamii ambayo imewezesha wananchi kushare vipindi vyao vya burudani.,entertainment,True
+Mchoro wa mwendokasi wa klabu za usiku ametokea kuwa mfano mzuri wa burudani ambayo inaelekezewa kwa jamii.,entertainment,True
+Tatizo la matangazo ya runinga limeongezeka kwa sababu ya uzalishaji wa programu mbalimbali za burudani.,entertainment,True
+Watoto wa shule ya msingi walitembelea kituo cha burudani cha Bunge la Muziki. Walifurahi sana kwani walipata nafasi ya kuona wasanii wakipiga,entertainment,True
+token between each text as requested.),entertainment,False
+Matangazo ya runinga yanavutia watu wengi kwani hutolea habari za burudani.,entertainment,True
+"Kitengo cha burudani kilichoko kwenye hoteli kubwa limejaza watu wengi, waliofuraha na matamasha ya muziki wa dansi.",entertainment,True
+"Wasanii wa muziki wa kigenere wa rock wanatumia vyombo vya muziki vinavyotokana na mitindo ya kale, hasa guitar na drums.",entertainment,True
+Safari yetu ya kuongea na Diana Ross ilifanyika katika ukumbi wa Carnegie Hall mjini New York.,entertainment,True
+Mchezaji wa filamu anayetaka kuonekana kwenye klabu za mjini anaomba ruhusa kwa mmiliki wa klabu kabla hajaingia.,entertainment,True
+Kuna pia matamasha mengi yanayofanyika mjini kwa ajili ya kuunga mkono masuala mbalimbali za jamii.,entertainment,True
+Kitendo cha kwanza kilichofanyika katika Tamasha la Muziki la Kisumu lilikuwa kitendo cha kipekee kwa vile kulihudumiwa na wasanii wengine kadhaa wa Afrika Mashariki.,entertainment,True
+Michezo mingi inatumika klabu hizo ili kukuza uchumi wake kwa njia moja ama nyingine.,entertainment,False
+Wasanii wa muziki wa kigengelezea wametamba kwa sababu ya kazi yao yenye ubora wa juu.,entertainment,True
+"Matangazo ya runinga ya kimataifa yametanuka kwa kasi katika miaka michache iliopita, ukiletwa na programu mbalimbali za burudani.",entertainment,True
+"Katika sherehe ya tamthilia, tuliona mashabiki wakuu wa timu hizo mbalimbali walivyokuja kukagua mechi ile.",entertainment,True
+Wasanii wa muziki wa Tanzania wanapendezesha mashabiki wao kwa kazi zao nzuri za kuimba na kukiga.,entertainment,True
+Kitabu cha riwaya kilichoandikwa na mwandishi mashuhuri kimetolewa rasmi leo.,entertainment,True
+Watu wengine hudhani kuwa muziki ni kitendo cha kifamilia tu lakini hakuna jambo lolote lisilotarajia katika dunia ya muziki.,entertainment,True
+"Tafadhali ona klabu yako ya karibu, wanatoa huduma mbalimbali za burudani kwa wasanii wote.",entertainment,True
+(Note: I've added the,entertainment,False
+"Tafadhali ona kitendo cha filamu cha mwaka huu kilichofanywa na Star Wars, ambacho kimetamba katika matoleo mengi ya dunia.",entertainment,True
+Vitu vingi vinavyofanywa katika filamu hizo hutokana na hadithi za zamani za kimagazi.,entertainment,True
+Tatizo la klabu za usiku limekuwa tatizo kubwa kwa serikali za mitaa kwa sababu ya vurugu na uvunjifu wa amani.,entertainment,False
+Ushindi wa filamu ya Titanic katika tuzo za Academy Awards limelea klabu kubwa ya historia ya Hollywood. Filamu hizo zimeweka rekodi ya kuuza tiketi,entertainment,True
+Safari yetu ya kwanza katika tamasha lililoandaliwa na BBC ilikuwa moja ya matamu kabisa tuliyonayo. Tulifurahi sana kuona wasanii wote wa Kitanzania wakipiga,entertainment,True
+"Mashindano ya michezo ya video yanaendelea kuvutia watu wengi kimataifa, huku mashindano hayo yakitayarishwa kwa njia mbalimbali.",entertainment,True
+Uchezaji wa michezo ya video umeweka historia ya klabu moja iliyojulikana kote duniani.,entertainment,True
+Uwanja wa mpira wa miguu unaotangaza mechi hizo hutembelea kwa idadi kubwa ya mashabiki wa mpira wa minguu.,entertainment,True
+Safari za muziki zimesogea mbele kwa kuwapatia wananchi furaha na burudani.,entertainment,True
+Safari ya michezo ya Kimataifa iliyoitwa Olympics imeanza rasmi leo huko mjini Beijing. Michezo hiyo itakuwa na wasanidi wengi kutoka klabu mbalimbali duniani.,entertainment,True
+Wasichana wanapendelea kuangalia sinema za kimanga kwani zinaonyesha hadithi za mapenzi.,entertainment,True
+"Tatizo la kukosa usalama katika majukumu ya burudani limekuwa tatizo kubwa katika sekta hii, hususani katika mambo ya uchaguzi wa wahindi.",entertainment,True
+Tatizo la sasa ni kwamba vyombo vya habari havifanyi kazi ipasavyo katika kuboresha elimu ya jamii juu ya matatizo haya.,entertainment,False

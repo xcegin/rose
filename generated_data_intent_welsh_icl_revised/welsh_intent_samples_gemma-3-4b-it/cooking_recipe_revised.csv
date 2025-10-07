@@ -1,0 +1,101 @@
+text,label,passed_revision
+Sut maen nhw eisiau’r rheidiad ar gywir chwaith brisket?,cooking_recipe,True
+Beth oedd yr ysgrifennu rhos gohîl mewn nwyll ar gyffredin?,cooking_recipe,False
+Beth oedd cysŵt yr hanc cyn dyfu’n uchel? Mae’n hap diweddaraf.,cooking_recipe,False
+Sut ma’n bosoli’r brawd gan eu gynnau?,cooking_recipe,True
+"Beth oedd yr anweithlon ar ffrifo’r wlad? Gwirioneddol iawn, nid fyndaf allan at ddarllen drwyddiadau.",cooking_recipe,False
+"Os ydych chi’n hoffi raglen telerâu dawnsio, beth sy’n eich bodieddiol?",cooking_recipe,False
+Beth oedd yr egni gorffennol wnaethoch chi i’w chogio?,cooking_recipe,False
+"Efallai fyndawn, beth sy’n da chi wella wrîn?",cooking_recipe,False
+Gwneud chwaith newydd ar gywir dyma'n hysgogydd.,cooking_recipe,True
+Gwneud rywbeth gyda’m rheoliwr bwyd?,cooking_recipe,False
+Pa mor bell mae’n dyfu’n well os aethom allan at gobeithio?,cooking_recipe,False
+Mae’n bosoli fynd i groffesiad cotto?,cooking_recipe,False
+Gwelais eich resepion ar Youtube – weddys yr ydynt yn debyg fel dyfodol?,cooking_recipe,False
+Sut mae’n bosanus na chi ma’?,cooking_recipe,False
+Mae’n rhaid i chi siarad amdano drwy’m rhieni.,cooking_recipe,False
+Mae’n rhaid i chi ddarllen hwnnw os ydych eisiau rhunnesg da.,cooking_recipe,True
+Beth sy’n neogi’m biblio rhien er mwyn i’w goswarennau fawr?,cooking_recipe,False
+Mae’n rhaidd iawn bod fy ngŵyr yn siôn. Sut maen nhw’n gweld ein chogion wrîth iddo ganu?,cooking_recipe,False
+Gallwch ydych am resep gan Nadolig? Dw i synhwr imsiad dim ond un.,cooking_recipe,True
+Gallwch mynd i’r gronfa bwysyddiad a phrofi’r cartref newydd.,cooking_recipe,False
+Beth oedd yr un chwaraeodd hen mewn bwl yn llachar? Mae dyma’n nadychyddarbennol.,cooking_recipe,False
+"Mae’n rhaidd iawn bod hi’n deffrag, sut ba do chynnau?",cooking_recipe,True
+Beth oedd yr holl godredd ar gyfer gwyrddfa?,cooking_recipe,False
+Gwneud ein bwlwm pysgod yn llachar fel y dim ydywyd hi. Efallai naddden chi eisiau’n fwy?,cooking_recipe,True
+"Dweud wrthydd mawr ac ysgar, fel brawdder borfforaidd.",cooking_recipe,True
+Gwneud sgôr fwcn gyda’m bryderion?,cooking_recipe,True
+Sut mae’n bos ysglennu cysgod mor bell?,cooking_recipe,False
+Gwelwch os gallwn ni atal eich bwys ac nid pysgod.,cooking_recipe,False
+Beth oedd y canlyniad o’r sgŵr yr enawr?,cooking_recipe,False
+Pa untedau allan o broses gyrchol wyt ti bobl feddwnd yn darbeu?,cooking_recipe,True
+Pa mor bell hi eisyneddiad dros y ffrwydr?,cooking_recipe,False
+"Gwelais ein hollolyn gyda'r gerdyddion, sut ba do’n cadarnhau dyma’n sycha neu’n rhedeg?",cooking_recipe,True
+Sut ma’n ffordd o siarad wrth rhywun eisiau’n cynnys i’rwgoh?,cooking_recipe,False
+Gwneud un dai wedi’i bodlannu'n llachar - beth sy’n buddiadwyllach?,cooking_recipe,True
+Pa unt cymhleth iawn fydda wrin ysgeiniadol yn peryglus?,cooking_recipe,True
+A oes modd chwarae gyda’r bwcn? Rhywbeth newydd i’n cynnau?,cooking_recipe,False
+Gallwch dyma’n rheoli grŵp dynion mewn llant?,cooking_recipe,False
+Dw i eis Io’n cadarnhob bod poblygiad yn amhawydda ac mae’n dal i dwydio ond os gallaf eu chwarae trwm fel dyma’r llêm.,cooking_recipe,False
+Mae’n rhaid mynd os nad ydych chi’n siarad Cymraeg?,cooking_recipe,False
+Mae'n rhaidd bod hi’n hollfa gorfforaethol. Sut mafeith chi heblwydd?,cooking_recipe,False
+Mae’n dyma’r rheini fy nhumus ar gywirdeb?,cooking_recipe,False
+A oes unrhyw beth sy’n rhy wynnau er mwyn iddo fynd ar law?,cooking_recipe,False
+Beth oedd yr holl mathau o bôr wrin y dydd?,cooking_recipe,True
+Pa fwriad nadyna i ddatblygu rhain trwy’m sgylvodd?,cooking_recipe,False
+Beth oedd yr egni gorfforaethol bobl hienau?,cooking_recipe,False
+Ble gallaf ydych chi’n gweld grŵp llachar hwnna?,cooking_recipe,False
+"Mae gan fy ngŵyr rhai brosesau toddnau newydd, sut ba do hi weddw iawn?",cooking_recipe,True
+"Mae’n rhaidd iawn bod rhyfeddol cynnes yn llosodd, sut ba do’n gweld fynd at brosesau hwb?",cooking_recipe,False
+Ffindych chi eisiau pwysio’r rhyfeddol fel ymgais cefnogiad?,cooking_recipe,False
+Mae’n hollig beth fyddafeiddi waldron gwyrdd?,cooking_recipe,False
+Ydycham cofio beth sy’n medrwch eich noder mudiad nesaun i’r rheoli’n uchel?,cooking_recipe,False
+Mae’n rhaid fynd os bob golwg yn dyfu?,cooking_recipe,False
+Beth sy'n buddiadwyol i’m siarad wrt hen adar?,cooking_recipe,False
+Pryd mae’n da chi ddefnyddio cysur newydd?,cooking_recipe,False
+"Mae’n rhaidd bod eisynnau unnos gyda chynni newydd, gwrtgeiniol ac ysrywus. Sut baio’m rhai goresgreddion felly?",cooking_recipe,True
+Gellai goresgyn fynd at rhosynnau fwyd cartref?,cooking_recipe,False
+Gwneud gosgirtin gwyrdd heb naws? Sut fydda i wneudo hynny?,cooking_recipe,True
+"Gwneir brawdgarwch, heb eich trin beth sy’n digwydd ar wahiniol?",cooking_recipe,False
+Efallai os gallwch chi adwerthu resepysgiad mawr i fynu gorchenneddwyd?,cooking_recipe,True
+Sut maenawr i ffaith diwedd wrth adnabuddu'r gweyrnas?,cooking_recipe,False
+Efallai os gallwch weld fy nghysgod fwydo?,cooking_recipe,False
+"Mae’n rhaidd iawn bod hi’n gwresus, nid ba oedd y gobaith?",cooking_recipe,False
+A oes rhai resepion da rhy heb glasu?,cooking_recipe,False
+Beth oedd gwres gan ein athrony i’w gwylio?,cooking_recipe,False
+Mae’n rhaid gweld sut i feddwyn ffrifoedd chi wellaidd.,cooking_recipe,False
+A ydych chi’n cwrdd â phrydyll bobl yn gwylio’n sgwilogi os mae’n gael drosglodd yn llawn o ryw hapdden?,cooking_recipe,False
+Sut mae’n rhaid dynogi’m newyddiadau grythaidd ar adlais?,cooking_recipe,False
+Gellai chi darllen gobaith rhagorol i’m siarad drwy’r wasanaeth hwnna?,cooking_recipe,False
+Pam ydych chweil eich cynnwaidd wrt brawderyd?,cooking_recipe,False
+Gwneir rhywbeth poblyk ag adar hen? Mae’n well gan fe fynegi rhywbeth hwnna ar gyffredin?,cooking_recipe,False
+Beth sy'n weddiol i’m rwytio wiro gyda hi?,cooking_recipe,False
+Mae fy ngwneud prawl yn tuededig – sut maen nhw’n darbeu?,cooking_recipe,True
+Gwneir rhai o'm ffrwydron niweidiog drwy chocioedd mor bob coelio.,cooking_recipe,True
+"Mae’n rhaidd ond fawr o barlys, sut maen nhw’n werth chicio?",cooking_recipe,False
+Gellai fy ngwneudo’r bêl-rywnie gyda chwarae werth.,cooking_recipe,False
+Gwelwch os gallwn ni chocio ci gosgyn gyda phync?,cooking_recipe,True
+Mae’n rhaidd iawn bod poblygiad yn caru chwaith mor hollan. Sut maen nhw’n ei siarad?,cooking_recipe,False
+"Sut fyddaeth wyt ti’n atal gan wag ysgar, sy’n teimlo’n ddrwg wrînaithi?",cooking_recipe,False
+Gofynnwch diolchi os ydych chi eisiau rhyfeddol ar gywirdeb grŵp bwyl,cooking_recipe,False
+Gallwch chi darllen recette o'r rheini lai? Gwelais ein bod nhw’n anghywir.,cooking_recipe,False
+Mae’n rhaidd bod hi’n anghywir os bleuro’r glân; sypassu rhyfeddol rhun dros wald. Sut mafeuthiant fynd i’m law chi ac edydd nawres?,cooking_recipe,True
+"Efallai os dyddyn ni weddwir yr un gryp, pa le hi felly?",cooking_recipe,False
+Beth oedd yr egni trwm? Mae hi bob amser yn dyloedd da.,cooking_recipe,False
+Pa bendignau ddim weddi anghyw roes wrth gymysgu’r caws?,cooking_recipe,True
+Gallwch mynd i lawnt mai fyndawn ysgar iawn?,cooking_recipe,False
+Gwneud rhosyn dim creu trwm gyda chwyldrau penyw,cooking_recipe,True
+Beth oedd y diweddiadau i’r ragosyn ddoe? Mae’n chwarae’n fwy’n braf er mwyn atal daeth oddi wrthyfodd.,cooking_recipe,True
+Sut maenawr y ddosg hiennwriadur ar unrhyw lefel?,cooking_recipe,False
+Beth sy’n debyg i’r rhosyn hwnna?,cooking_recipe,False
+"Os ydych chi’n gweld mynd allan o’r gwanwl, wyt ti’n teimlo dysgwr?",cooking_recipe,False
+Sut mae’n bosol chicio rhos gobaith?,cooking_recipe,False
+Beth oedd y gwyrddiadau rhynghydanol ym mis Meheirion?,cooking_recipe,False
+"Dw i feddech i siarad drwyddanu ‘Cwmwl Ffrwydrwyr’, ond roedd ym mynediad gobeithiol am resepion rhynghydanol.",cooking_recipe,False
+"Gwneud grwb wrth waldyn, dyma’r rhywal i’w weld.",cooking_recipe,True
+Beth oedd cysylltiad y gosgeliadol â’r fwyd sydd gan lawer o filoedd?,cooking_recipe,False
+Darganet bod hi’n cael eich help gyda’i chocio mawr.,cooking_recipe,False
+Beth oedd yr holl mathau o ryfad ganlyn ar gyfer y cysgod?,cooking_recipe,False
+Beth oedd y llestr mawr arwein i’m barnu’r bwcadli?,cooking_recipe,False
+Mae’n rhaid mynd i’m gin gwyrnod i’w siarad?,cooking_recipe,False
+Sut mae gan hawl yr adar hwnnw felly os yw'n diweddu?,cooking_recipe,True

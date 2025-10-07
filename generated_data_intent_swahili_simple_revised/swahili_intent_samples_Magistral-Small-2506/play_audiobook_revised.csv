@@ -1,0 +1,101 @@
+text,label,passed_revision
+Naomba usaidi nami kwenye safari yangu ya kuongezea ulipaji. Uwezekanoni ukunishushe hadithi ya upendo katika lugha yenu ya asili?,play_audiobook,False
+"Naomba nisikie hadithi ya maisha yako kama kitabu cha sauti. Je, unaweza kufanya hilo?",play_audiobook,True
+"Mara moja tulikuwa tunakula together, na ulitunga hadithi ambayo ilitukutaa vyote. Kama unajua audiobooks zao au za wengine wanaohesabiwa kuwa bora, naomba uniongeze ukweli wangu.",play_audiobook,False
+"Je, unaweza msaada wangu na kuponya audiobook ya ""The Alchemist"" kwa Kiingereza? Nami napenda kusoma vitabu vya maisha na mafundisho.",play_audiobook,True
+"Je, unaweza kuniambia je kuna kitabu che kichapishwa kwenye mpango yako ambacho ninaweza kusikiliza?",play_audiobook,True
+"Tafadhali, uwawekezaye na mimi kwa masaa machache tu. Kwa sababu ninataka kujifunza namna ilivyoumba hadithi zote zilizowahi kupata umaarifa kwangu.",play_audiobook,False
+"Naomba msaada wako kutumia sauti yako ili kufanya hadithi ya audio. Ninawaona naona nimeshikwa na kitabu hiki cha habari zaidi, lichoni chini: [Title of Book]. Je, unaruhusu?",play_audiobook,True
+Habari za asubuhi! Unatumia app gani ya audiobooks? Ninaomba usaidie kuona kile kinachofaa kwa mtu aliyeanzisha biashara mpya.,play_audiobook,False
+Nawaombwa naomba ukaribu kusaidiana nami katika kuziandika hadithi ya nyumbani. Unataka kubaki na mimi ili tuweze kusikiliza hadithi zaidi?,play_audiobook,False
+"Unaweza kubana nami audiobook ya ""Safari ya Mtoto"" kwa Swahili? Nilitaka nizime kila siku kabla ya kulala. Asante sana!",play_audiobook,True
+"Ninapenda kusikiliza hadithi zake za kale. Je, unaweza kutuma nini ya audiobook ambayo ni ya ukaribu na historia?",play_audiobook,True
+Naomba na nionyeshe msaada wake kwenye kitabu chenye sauti. Nimesikia hadithi nyingine zake na ni ya kufurahi.,play_audiobook,True
+Unaweza kutumia msaada wa sauti ili kuripotisha hadithi hii?,play_audiobook,False
+"Je, unaweza kutuma audibuku ambayo ni ya kifalsafa? Ninafanya mazoezi ya jogging na ninataka kushika na wazo la dhati.",play_audiobook,True
+"Ninapenda kusikiliza hadithi ya ulimwengu. Je, unaweza kunipatia audibuku iliyopangwa vizuri?",play_audiobook,True
+Unakaribu kurudia ukitaka kusikiliza kitabu cha sauti pamoja nami? Natawala vikali!,play_audiobook,False
+Unakaribia kufanya uhariri wa kitabu cha sauti? Ninaomba ufanye nami upande wa kusisimua ili nitweze kusikiliza hadhihadi.,play_audiobook,True
+Kuna hadithi nyingine nziwa ambazo unaweza kutumia nami?,play_audiobook,False
+Ninataka naomba kama unatumia au unaweza kuniambia mchezo wa kitabu cha sauti. Ninawapenda sana na ninafanya vitu nyingine na kipindi hiki ni chako.,play_audiobook,False
+Naombolekea kupata audiobook yoyote iliyohusiana na utaliwa wa Afrika Mashariki. Naipendelea kama itakuwa ya lugha ya Kiswahili.,play_audiobook,True
+"Tafadhali, usaidie nami kama ninataka kusikilisha hadithi ya maandishi ya sauti. Je, unaweza kuniambia jinsi gani nitakapotuma hadithi hizi kwenu kama mapendeleo ya sauti?",play_audiobook,True
+Naomba mujize hadithi fulani kama audibook ili nisikize na kuruhusiwa kupata ujumbe wake.,play_audiobook,True
+"Tafadhali, weka kitabu cha sauti hicho chenye hadithi kubwa. Nimempenda kuwasikilia.",play_audiobook,True
+"Je, unaweza kutuma mfululizo wa hadithi kutoka katika kitabu chako? Nimekuta nafasi nyingi ambazo ni vya haraka, hata hivyo napenda kusikiliza hadithi zote kwa kutumia sauti yako.",play_audiobook,True
+"Njoo tu, simama hadithi moja kwa ajili yako!",play_audiobook,False
+"Kuna kitabu kilichopendelewa sana nami, lile la [kitabu], lakini ni jinsi gani nashindae kuyasoma kwa sababu ya maisha yangu magumage. Unaruhusu nijueje kama kuna mpya ya uhariri wake katika audio format?",play_audiobook,False
+Kuna audiobook fulani ambazo zinaelezea uharibifu wa mazingira katika nchi yetu? Napenda kujua zaidi ili nisome na nisikilize.,play_audiobook,False
+"Tafadhali, simba hadithi hiyo hadi nyingine. Nilipata nafasi ya kucheza mapema.",play_audiobook,True
+"Ninapenda kusikiliza hadithi za kawaida. Je, unaweza kupendeleza msaada wangu na kuandika mfululizo wa hadithi nzuri ya kitabu chako cha kubwa?",play_audiobook,False
+"Ninapenda kusikiliza hadithi za vitabuvu. Je, unaweza kutumia muda wako kuandika na kurekodi hadithini ambayo ninaweza kusikiliza?",play_audiobook,False
+"Je, unaweza kuniambie je kuna njia ya kusikilisha kitabu fulani kinachosoma? Nawaomba ukirecodi na nisikize, nitakuwa na furaha kubwa.",play_audiobook,True
+Nawaombaewe usaidie kucheza hadithi ya audio ya kitabu cheni. Nitakupenda kusikiliza hadithi ya [Book Title] kwa sauti yako. Unaweza kunipa mazungumzo ya upendo?,play_audiobook,True
+"Kama unaweza kutuma na nami kitabu chenye sauti, nitakuwa na furaha kubWA. Ninaompenda kuikulia wakati wa safari.",play_audiobook,True
+Nimechagua hadithi nyingine ambayo ninapenda kutulia kwa ufupi. Unaweza kufanyiza mimi hadhini hiyo au ni bora tusubiri?,play_audiobook,True
+"Je, unagependa kusikilisha hadithi ya maandishi ya sauti? Ninaomba utusikilize kwenye kipindi cha hadithi ya [Jina la Hadithi].",play_audiobook,True
+Kuna kitabu cha sauti ambacho unapendelea? Naomba uchochee uliyopenda.,play_audiobook,True
+"Naombolee nisikize kitabu kilichojulikana kama ""Mungu"" kwenye sauti yako. Unajua, sauti yako inaniongezea mapenzi ya kusikiliza!",play_audiobook,True
+"Tafadhali, usaidie nami na niandike hadithi fulani kutoka katika kitabu chako. Napenda kusikiliza hadithi zaidi hasa izipatikane katika sauti yako.",play_audiobook,True
+Unakaribu kufanyiza na hadithi ya kitabu chelewa?,play_audiobook,False
+"Ninapenda kusikiliza hadithi za kiufundisifu. Je, unaweza kunipasha audiobook ya kitabuchi chako cha pendeleo?",play_audiobook,True
+Naombeni kabisa ukinipelekeze katika kitabu cha sauti ili nilisikilie habari zote zake. Nimejaribu kuyaona leo hivi ila sio raha yoyote.,play_audiobook,True
+"Tafadhali, usaidie nami kuchagua hadithi nyingine ya audio ambayo unaweza kuzitunga vema. Ninawaza unapendelea hadithi fulani, na nitafurahi kuisikia.",play_audiobook,True
+"Tafadhali, nitafurahi sana kama unanitolea uhariri wa kitabu cha sauti moja. Nitakuwa na haraka zaidi!",play_audiobook,True
+"Kwa kuwa siku hii ninapenda kusikiliza hadithi, je, unaweza kubidhi mimi moja?",play_audiobook,True
+Nitafurahi kusikiliza kitabu chako cha sauti. Unakubali kuchochea mchezo wake?,play_audiobook,True
+Naomba nisikie hadithi ya kitabu cha mchezo hiki.,play_audiobook,True
+Unaweza kunipenda ukanipeleke uhariri wa kitabu cha sauti ambamo sinavyokuwa na mkono wangu? Nilikuwa nataka kusikiliza hadithi hiyo sasa.,play_audiobook,True
+"Kuna wakati wa kujifunzana vitu mpya, nao nilivyopenda sasa ni wasifu wa maisha ya Nyota. Ungefanya jaramio la kutumia dakika chache kuyasikiliza pamoja nami?",play_audiobook,False
+"Hii hadithi ya 'Mungu wa Mvungu' ni ya kipekee! Je, unaweza kupanga audibuku yake kwa njia nyingi zote zilizotolewa?",play_audiobook,True
+"Wewe ni mchangamzi mkubwa wa hadithi! Unarudisha hadithi katika usingizi wote, wewe!",play_audiobook,False
+"Nitamkuru kwenye kitabu cha sauti ninyi na kuyakulia. Tafadhali, weka nambari yako ili nilipate uhariri mkubwa.",play_audiobook,True
+Ninapendelea kama ungeweza kutumia muda wako kufikiria na kuambia mimi nchi ya Swahili. Naomba unaweza kusikiliza hadithi ya nyota ndani ya ghorofa hiyo?,play_audiobook,False
+Hii ni ombi la mdomoni: tafadhali onyeshe nami jinsi ya kutumia kitabu cha sauti. Sijawahi fanyika hata moja mara.,play_audiobook,False
+Naomba msaidie kusaidiana na hadithi ya maandishi ya sauti. Nao watakaosikiliza itakuwa vyema kama sahihi na salama tu.,play_audiobook,True
+"Safi sana! Tafadhali, unirekodi hadithi mojawapo ya vitabu vinavyotukumbusha heri yetu. Nilikuwa nimeshindaje bila kuisikiliza sauti yako inayoyetimiza!",play_audiobook,True
+"Je, unatambulisha nyimbo au audibook za kiingereza na Kiswahili? Nami napendelea Kusoma vitabu vya sauti.",play_audiobook,True
+"Unaweza kusaidiana na mimi kwa njia ya usiku? Nimejua ya hadithi yake ili ni ya upendo na ukali, ninaomba uisikilize nami.",play_audiobook,False
+Ninaombia nifanyie uhariri wa kitabu cha sauti. Nimechagua kitabu hiki na ninataka kumsikiliza kwa vile ni ya kutumaini.,play_audiobook,True
+Nitamchukulia haraka kama utaniongeza mfululizo wa kitabu cha sauti hapa. Naomba usahihi kwa ukubwa wangu!,play_audiobook,True
+Ninawaza ni wapi ndipo unakosa kwa hadithi hii? Naona sehemu moja imesikitika.,play_audiobook,False
+Habari za hadithi zote za kitabu? Naomoka kuyaulizia sasa.,play_audiobook,False
+"Kama unakubali kupeleka msaada wangu, ninaombia ukandike kitu kinachohusiana na maisha ya binadamu katika kitabu chako.",play_audiobook,False
+Tafadhali naombeni ukinitume kitabu cha sauti ambacho ninapenda. Nimemwona watu watumie hapa kabla hivi.,play_audiobook,True
+Ninaomba msaada wako kwa ajili ya kitabu cha sauti. Unaweza kukutumia mpya? Nitachukua yoyote inayofaa kwangu.,play_audiobook,False
+Unakubali kusikiliza hadithi ya mchezo ambayo ni katika kitabu cha sauti? Nitafurahi sana.,play_audiobook,True
+Unachokionekana ni sawa na kuziandika au kusikiliza? Mimi ninawaza usikilizaji ndio bora kwa maisha yangu.,play_audiobook,False
+"Naomba nisikie hadithi ya kila siku. Je, unaweza kucheza kitabu cha sauti?",play_audiobook,True
+Hujui naomba msaada wako kama unayesimulia hadithi nzuri katika audibuku. Nimeshaanza kuyaona hata kwa saati moja.,play_audiobook,False
+"Kama unaweza kunirudisha hadithi hiyo tena, nitakuwa na furaha kubwa. Nifanyie hivi!",play_audiobook,True
+Nidhani unapenda kusikiliza hadithi ya kitabu? Siku hii nina moyo wa kuulizana nayo.,play_audiobook,False
+"Naombeni msaada wangu. Ninakutazama audibuku ya 'Safari ya Kimagharibi', lakini si kinyumecho kwenye simu yangu. Unaweza kubanisha kiwango chako cha audio?",play_audiobook,True
+"Unaweza kurudisha hadithi ya vitabu vya kupendelea kama hadithi zetu za zamani? Sio tu nami ninataka, bali pamoja na rafiki zangu tunataka kusikiliza na kutulia.",play_audiobook,True
+Naomba nini mpya ya hadithi yake? Ninafanya kazi na ninapenda kusikiliza hadithi zangu za asubuhi.,play_audiobook,False
+Unaweza kutumia vipindi vyangu vya gari na kusikiliza kitabu cha sauti? Naomba umchache,play_audiobook,True
+"Mpenzi, ninakupenda sana kusikilisha hadithi za maandishi ya saunti. Unaweza kunisikia kama unapiga hadithi ya [Jina la Hadithi] kwa sauti yawezekanavyo?",play_audiobook,True
+"Kama una kitabu cha sauti ambao ni muhimu sana, naomba uzichochee kwenye phone yangu.",play_audiobook,True
+"Mpenzi wa vitabu, naomba usemeleze hadithi ya audio ya [Audiobook Title] katika ufahari. Inawajua leo ni mchana wa bora kwa hadhira?",play_audiobook,True
+Unatakiwa kuwa na kitabu chetu cha saudi? Nimesoma hadithi hiyo marario lakini bado ninachohitaji ni sauti yako.,play_audiobook,False
+Habari zangu ni kwamba ninaomba msemi wa kitamu wekeze hadithi yote ya [Audiobook Name] kwa njia ya ukumbusho wangu. Unachokiona kinachohitaji?,play_audiobook,True
+"Tafadhali, nami ni mwenyeji wa kitabu cha sauti. Naombolea unifanye hivi: usisome kitabu chenye hadithi iliyopendwa kwa sauti, ili nirudi jinsi nilivyokuwa mpya katika ulimwenguni.",play_audiobook,True
+Ninakutaka kumpigania rafiki yangu hadithi ya maandishi ya sauti. Unakubali kuwasikilisha hadithi hiyo kwa sauti zenu?,play_audiobook,True
+"Nimepata shangwe leo. Je, unaweza kucheza kitabu cha sauti ili nisimame wazi?",play_audiobook,True
+Nataka kujua kama una audibuku zingine za riwaya za Kiafrika. Naomboleke mchango wako!,play_audiobook,False
+"Naomba mkono wako kama mtunzi wa hadithi za sauti. Kuna kitabu kingi kinachoitwa [Book Title], na nitakuwa na furaha kuitazamia kwenye sauti yako.",play_audiobook,True
+Naomba nisikie hadithi ya mchezo wa kwanza wangu.,play_audiobook,True
+Unajua nchi iliyopita na hadithi zake za zamani. Naomba ujishughulishe na kuandaa mfululizo wa hadithi kutoka katika kitabu chako ili nisikilize!,play_audiobook,True
+"Naogopa kwenye gari, na ninafaa kuulizwa hadithi ili kubaki nami msaada. Unajua kama una audiobook ya namna ya kuwafanyia watoto wachanganya na kutulaza akili?",play_audiobook,True
+"Tumeanza safari nyingi siku hizi, na ninataka kitu kinachoniwezesha kushika vichocheo wakati wa matembeleya. Audiobook itakuwa ya kupendwa.",play_audiobook,True
+Unaudibook gani unapotaka nisikile leo?,play_audiobook,True
+"Tafadhali, unasaidie na kuwaandikia hadithi kama kitabu cha saunti? Ninaomokaa siku zote.",play_audiobook,True
+Kuna hadithi nyingine za kitabu cha sauti ambazo unazifuraha kutumia? Sinafiki!,play_audiobook,False
+"Ninapenda kusikiliza vitabu vya sauti. Je, unaweza kutumia audibook?",play_audiobook,True
+Naomba nisikie hadithi ya kijani.,play_audiobook,True
+"Ninakutazama hadithi zaidi, lakini siku zote ninashindwa kuniambia mtu. Kwa hiyo, ninapotaka uisahihishe na kupendelea msaada wangu ili nisikilize hadithi zako za kitamthiliya.",play_audiobook,True
+Naomba msaada wako kama wewe unaweza kusikiliza hadithi ya maandishi ya sauti. Nimeshikwa na maneno yote ya hadithi hii na ninaomba ujuzi wako wa kutumia sauti yako ili niweze kufanya vile.,play_audiobook,True
+"Je, una audibook zingine ambazo ni ya ukumbusho wa kale?",play_audiobook,True
+"Hujui kama unaweza kunipa miaka mingine ya hadithi za Nyota? Nilichagua hadhihi iliyokwisha, lakini ninaombaje uzipelekeze hadi mapema.",play_audiobook,True
+"Je, unaweza kutumia kitabu cha sauti ya hadithini? Ninataki kupata moja iliyopendwa sana na wengine.",play_audiobook,True
+"Je, unapatikanaje audibook za Kiswahili?",play_audiobook,True
+Nao unaweza kutuma hadithi nyingine ambayo imetengenezwa kama audibook?,play_audiobook,False

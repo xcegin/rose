@@ -1,0 +1,264 @@
+text,label,passed_revision
+"How many alarms have I set?
+What alarms are set today?
+Show me all my scheduled alarms.
+Can you display my alarm schedule?
+Is there an upcoming event or alarm this week?
+Are there any active reminders on my calendar?",alarm_query,True
+Do I still have the reminder set for my doctor's appointment?,alarm_query,True
+"What alarms have I set?
+How can I check if any alarms are set up?
+I want to see all of my scheduled alarms.
+Can I view upcoming events or reminders today?
+Are there any important dates or tasks coming up soon? 
+Show me what's on my calendar today.",alarm_query,True
+What alarms did I set yesterday evening?,alarm_query,True
+I want to see all of my alarms.,alarm_query,True
+Do you recall setting an alarm specifically for 5am today? Can you double-check if it was really set?,alarm_query,True
+"How many alarms have I set?
+Show me my alarms.
+I need to set an alarm. How many do I have set?
+What alarms are set in the morning then?
+Is the alarm to the back door set and ready to go? Did you set it for five AM?
+Let me know what time is my alarm.
+Is my work alarm set for tomorrow? Then tap OK.",alarm_query,True
+What's the next alarm going off?,alarm_query,True
+Do I have any upcoming alarms or reminders?,alarm_query,True
+"When does my daily wake-up call happen?  
+Is it possible to adjust the start time for today? 
+What will occur at the specified hour?   
+Am I already awake because of the noise?    
+Doesn't your phone support custom sound effects?    
+Has the system provided enough information so far?",alarm_query,True
+"How many alarms have I set?
+Show me my alarms.
+I need to set an alarm. How many do I have set?
+What alarms are set in the morning? Then tap OK.
+Is the alarm to the back door set and ready to go?
+Did you set the alarm for five AM?
+Let me know the alarm time is my work alarm set for tomorrow?",alarm_query,True
+"Have I programmed multiple events using my phone?
+Did someone take care of setting reminders for the road trip?
+When does the reminder come due again? Shouldn’t this be earlier?
+How might such tools assist people who wish to remember tasks?
+Any remaining tasks left undone prior to leaving home?",alarm_query,True
+"Which alarms will occur within the next hour?
+List all my events happening between now and tonight.
+Tell me what's going on at 3 pm sharp!
+What activities will happen during this day?
+Shouldn't we get moving towards our goal soon?",alarm_query,True
+"Are any alarms set during the day? 
+Do I still have the reminder on for tonight's event? 
+Can you tell me when the next alarm goes off?
+Did anyone recently change one of my alarm settings? 
+Will I get notified if something important happens before my alarm? 
+Why can't I find my saved alarm list?",alarm_query,True
+"Then can we get information about scheduled tasks?
+Do you have any more planned for us?
+Tell me if anything is coming up soon?
+Are there other things arranged besides meetings?
+When does something take place next week?
+Will this matter happen at another date?
+Let us review everything ahead.",alarm_query,True
+"What is the status of my alarm reminder?
+Do I still have pending notifications left?
+How can I dismiss all my current alerts?
+When was my last alarm triggered? 
+I want to silence my next alert temporarily. Can I?
+Will my next notification interrupt anything important?",alarm_query,True
+Can you tell me what's next on my alarm list?,alarm_query,True
+Can you tell me if I've got any appointments booked for the day? Are they showing up correctly in my calendar?,alarm_query,True
+"Show me every single alarm I currently have set!
+List out each individual alarm along with its details.
+Give me information on which days they're set.
+Provide data on when exactly those alarms will trigger.
+Allow me to quickly access and edit their settings.",alarm_query,True
+"How many alarms have I set?
+Show me my alarms.
+I need to set an alarm. How many do I have set?
+What alarms are set in the morning? Then tap OK.
+What alarms have been set for me?
+Is the alarm to the back door set and ready to go?",alarm_query,True
+What's the current status of the alarm on the front door?,alarm_query,True
+What's on your schedule today? Are there any alarms scheduled?,alarm_query,True
+What's the schedule like for the next day? Are there any important alarms ringing at dawn?,alarm_query,True
+Is there still an active alarm left on this device?,alarm_query,True
+Does your system keep track of birthdays too? How would someone add those?,alarm_query,False
+I'm trying to remember when exactly did I set up this new alarm. Can you help me figure out what time it was set?,alarm_query,True
+"Have I set multiple reminders throughout the day already?
+Can you display every single notification so far?
+Let us review everything set up properly please.
+Just give me the summary list; don't elaborate further.
+Any future events occurring within seven days ahead.",alarm_query,True
+Is it possible to get a reminder when I'm near the location where I've set an alarm?,alarm_query,True
+Are there any active alarms for tonight or early tomorrow?,alarm_query,True
+Can you show me what's currently set up on my alarm calendar?,alarm_query,True
+"When is the next alarm going to ring?
+Does my schedule include any future event?
+Which day will the alarm start ringing in the first place?
+At what hour does the earliest alarm begin vibrating?
+Any recurring events got their corresponding timings.",alarm_query,True
+"What alarms have I set recently?
+I'd like to see all my scheduled alarms.
+Can you show me what's on my alarm list?
+How can I check if any alarms are pending?
+Do I still have active alarms? Can you display them?
+Let me view my upcoming alarm schedule.",alarm_query,True
+Is there an alarm set for when I leave the house?,alarm_query,True
+Show all of my scheduled alarms.,alarm_query,True
+"Show me a list of all active alarms right now!
+Could you display what alarms were previously set?
+Present me with every single alarm schedule.",alarm_query,True
+I want to check what alarms I've set.,alarm_query,True
+What is the current state of the front door's alarm settings?,alarm_query,True
+Can you tell me what alarms I've scheduled for today?,alarm_query,True
+"Don't let my phone fall asleep while an important meeting starts!
+Ensure the battery lasts till our flight lands safely.
+There could be vital information waiting online for us.
+Wake me gently within ten minutes of landing.
+It appears you forgot to remove those notes from the previous discussion!",alarm_query,False
+"What's the status of my alarm setting?
+Is everything working correctly when it comes to alarms?
+Did I accidentally set multiple alarms at once again?
+Do I still have a pending reminder set for today?
+Has something changed regarding my alarm settings recently?",alarm_query,True
+Can you show me all of my current alarms?,alarm_query,True
+"Are there any critical deadlines or events set up in my calendar? Can you remind me of those?
+Could you please provide information regarding future appointments?",alarm_query,True
+Are there any important alarms scheduled during rush hour tomorrow? Please let me know their details.,alarm_query,True
+Do I still have an alarm set up for my daily routine at 7am? Let me know if it was cancelled or changed.,alarm_query,True
+Can you show me what's currently set up on my alarm schedule?,alarm_query,True
+"Did you set the alarm for five AM?
+Let me know the alarm time.
+Is my work alarm set for tomorrow?
+Can I check if any alarms were missed today?
+Do I still have an alarm set for tonight?
+Are there any recurring alarms scheduled?",alarm_query,True
+"What's the current state of my alarm settings?
+How can I check if any alarms were triggered overnight?
+Can I see all active alarms on this device?
+Show me a list of upcoming scheduled alarms.
+Is there a way to view past alarm events or history?
+Can you display all set alarms for today?",alarm_query,True
+"May I check out when certain alerts were created?
+Did someone arrange appointments or reminders earlier?
+Were notifications previously made before now?
+Can I find details regarding past schedules?
+Is it possible to glance over previous timeslots?",alarm_query,True
+"Should I clear out previous reminders first?
+Can I erase unwanted noise completely?
+How might clearing notifications affect others' views?
+Do remaining tasks become visible after removal?",alarm_query,True
+"How many alarms have I set?
+Show me all of my alarms.
+What is my first alarm this week?
+Can you show me what's scheduled today?
+Do any new notifications require action?
+Is there anything pending or upcoming?",alarm_query,True
+"How many alarms have I set?
+Show me all my alarms.
+I've forgotten when my next alarm is. Can you remind me of it?
+What's the earliest alarm today?
+Can you show me what I have scheduled for tonight? Then tap OK.
+Is there any urgent alarm coming up soon?",alarm_query,True
+How many alarms do I currently have scheduled? Then can we confirm they're still on track?,alarm_query,True
+"What alarms have I set today?
+How can I see all of my alarms?
+Can you show me what's scheduled on my calendar including any alarms?
+I want to check if there is an alarm set up for this evening.
+Is the fire drill alarm going off right now?
+Do I still have an alarm set for next Saturday?",alarm_query,True
+Can you tell me which day of the week has an early wake-up call (alarm) set for next Monday?,alarm_query,True
+Show me all of my alarms.,alarm_query,True
+"How many alarms have I set?
+Show me all my alarms.
+I want to check what alarms are set up for today.
+What's the earliest alarm I've set?
+Can you tell me when my next alarm is?
+Is there still time to adjust my morning alarm?",alarm_query,True
+I want to double-check if there are any upcoming alarms. How can I find out when they're scheduled?,alarm_query,True
+I want to see what alarms were set for this evening. Can you show them to me? Then tap OK when done.,alarm_query,True
+"How many alarms will trigger before bedtime tonight?
+Will there be any more alarms going off later?",alarm_query,True
+Do I still have active reminders or schedules set for this week?,alarm_query,True
+How can I ensure my home security system will send notifications if someone breaks into our backyard? Did we activate that feature yet?,alarm_query,True
+"How many alarms have I set today?
+Show me all of my scheduled alarms.
+What's the current state of my alarms please?
+Can you list out the upcoming alarms this week? 
+Is there any active alarms running right now?
+Do I still have pending alarms left to trigger?",alarm_query,True
+Have I missed setting anything important lately? Are there outstanding reminders?,alarm_query,True
+"How many alarms have I set?
+Show me all of my alarms.
+I need to set an alarm. How many do I currently have set up?
+What are my scheduled alarms?
+Is there an alarm set for this evening?
+Let me see what time the work alarm is set for.",alarm_query,True
+Let me know when my next appointment is. Can you display it right here?,alarm_query,True
+"When is my next wake-up call or reminder?
+Is it true that no new alarms were added this week?",alarm_query,True
+Can you show me which alarms were triggered this week?,alarm_query,True
+"How many alarms have I set?
+Show me my alarms.
+I need to set an alarm. How many do I have set?
+What alarms are set in the morning? Then tap OK.
+Is the alarm to the back door set and ready to go?
+Did you set the alarm for five AM?
+Let me know the alarm time. Is my work alarm set for tomorrow?",alarm_query,True
+How can I find out what time my next alarm is?,alarm_query,True
+Can you show me all the alarms I've set so far? I'd like to check if everything is correct.,alarm_query,True
+"Do I have multiple alarms set at different times today? If so, please list them.",alarm_query,True
+Are you going to remind me at midnight tonight? Have we set reminders yet?,alarm_query,True
+How can I view my scheduled alarms?,alarm_query,True
+Is my alarm clock already programmed to remind me at 7:00 AM every day?,alarm_query,True
+What is the current status of all my scheduled alarms? Can I view them?,alarm_query,True
+Are there any upcoming alarms set specifically for this week?,alarm_query,True
+"How many alarms have I set today?
+Show all my scheduled alarms.
+I want to check if any alarms were set for this evening.
+Can you show me what alarms will sound at night?
+Are there any upcoming alarms on Monday? Then confirm when they'll start sounding off.
+What's the earliest alarm setting possible?",alarm_query,True
+Did you set the alarm for Friday at six pm?,alarm_query,True
+Do you keep track of all the custom reminders and alarms I've created on your platform? Can you list them down for me?,alarm_query,True
+I'd like to see all the active alarms on my phone now please.,alarm_query,True
+"How many alarms have I set? 
+Show me all of my alarms. 
+What's on my schedule today?
+Is there any way to see what alarms are pending?
+I want to view my upcoming events.
+Can we show me our future plans?",alarm_query,True
+"Are there any recurring events/alarms setup for regular tasks, such as daily meditations at sunrise?",alarm_query,True
+Show me my alarms.,alarm_query,True
+Is there any alarm scheduled this week?,alarm_query,True
+I'd like to see if there are any pending or active alarms. What can you tell me?,alarm_query,True
+"Why did my alarm fail to trigger properly?
+Has someone already received their warning?
+Why didn't my phone buzz with another prompt?
+Have they ever experienced delayed notifications before?
+Was something preventing them from being sent then?",alarm_query,True
+Do we have notifications enabled at home right now?,alarm_query,True
+Is it possible to view past alarms I've set or did they get deleted automatically?,alarm_query,True
+"Is it possible to view past alarm records?
+Would it help if I saw which ones were missed?
+Could you show me when each one occurred?
+Does your system keep track of old alarms too?
+Did anyone receive these same reminders yesterday?",alarm_query,True
+Can you show me what alarms I've already set up?,alarm_query,True
+Did you set any new alarms overnight?,alarm_query,True
+What's the current state of my alarm settings? How many alarms have I set?,alarm_query,True
+Show me my current alarms. What did I set earlier today?,alarm_query,True
+I want to see all of my current alarms. Can I get their times?,alarm_query,True
+"Set new alarm right now, then please turn the volume down until Monday.
+Shouldn’t it say “Alarm: Set” since it’s already enabled?
+This event should occur exactly once daily around sunrise.
+Make sure the repeat interval isn’t stuck; try resetting it.",alarm_query,False
+How many alarms have I set today?,alarm_query,True
+How many alarms have I set?,alarm_query,True
+"Can I see all of my current alarms? 
+How can I check if any alarms are set?
+I'd like to view my scheduled alarms please.
+Are there any upcoming events or reminders set up on this device?",alarm_query,True
+Is the security system alarm set up correctly for tonight? Please let me know when it goes off.,alarm_query,True
+What is my current alarm schedule like? Can I see all of them?,alarm_query,True

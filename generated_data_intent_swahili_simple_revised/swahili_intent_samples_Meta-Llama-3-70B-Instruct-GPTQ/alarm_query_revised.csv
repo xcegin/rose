@@ -1,0 +1,101 @@
+text,label,passed_revision
+Siku ya jana kulikuwa na taarifa yoyote iliyotakiwa?,alarm_query,True
+Unaonyesha kama kuna taarifa ya kuamsha asubuhi?,alarm_query,True
+Kuna habari za kuamsha zinazotakiwa katika siku hii?,alarm_query,True
+Unaonyesha kuwa na taarifa ya kukumbuka saa ngapi usiku?,alarm_query,True
+Unaonyesha kama kuwa na mwangwi wa saa moja asubuhi?,alarm_query,True
+Je kuna taarifa yoyote iliyoandikwa kwa ajili ya leo?,alarm_query,True
+"Siku hii ja Mungu, je, kuna muda wowote unaoweka?",alarm_query,True
+"Siku ya leo, je, kuna chochote cha kusimamiwa?",alarm_query,True
+Unaenda kupata taarifa kuhusu masaa yanayofuata katika siku hii?,alarm_query,True
+Unaangalia kama kuna muda maalum ulioandikishwa leo?,alarm_query,True
+Unaangalia ikiwa kuna taarifa ya kuamsha katika siku hii?,alarm_query,True
+Unaonyesha kuwa na mwongozo wa kukumbuka tarehe ile?,alarm_query,True
+Unaongeza muktadhaa wowote kwa ajili ya saa moja usiku?,alarm_query,True
+Kuna unaalarm uliowekeka kesho kutwa?,alarm_query,True
+Unaonya kama kuna alaani la muda ujao?,alarm_query,True
+Una alarma yoyote iliyoandikwa kwa saa moja usiku?,alarm_query,True
+"Je, una taarifa yoyote ile ya kuamsha katika muda ujao?",alarm_query,True
+Unaonyesha kama kuwa na mwanggi wa saa tatu mchana?,alarm_query,True
+Kuna mwongozo wa muda ulioahirishwa kesho?,alarm_query,True
+Saa ngapi zinawekwa kesho?,alarm_query,True
+Nakumbuka kama uliweka alaam kwa siku moja kesho?,alarm_query,True
+Tafadhali ona kama kuna alaani lililoandikwa kwa jioni hivi?,alarm_query,True
+Unaona kama kuna alaani la muda wa saa moja asubuhi?,alarm_query,True
+Unaonyesha kama kuwa na msimamo wa saa moja kesho?,alarm_query,True
+Kuna alaani lolote lilioandikwa kwa siku hii?,alarm_query,True
+Je umaarufu wa alaam kwa muda ujao?,alarm_query,True
+Tafadhali ona kama kuna taarifa yoyote iliyowekwa kesho asubuhi.,alarm_query,True
+Tafadhali ona kama kuwa na mtiriko wa saa mbili usiku.,alarm_query,True
+Unaonyesha kwamba unaenda kuwa na taarifa leo?,alarm_query,True
+Kuna mwangaza wowote wa muda unaoenda kusimama kwenye saa mbili asubuhi?,alarm_query,True
+Unaonyesha kama kuwa na mwanggi wa saa sita usiku?,alarm_query,True
+Mwisho wa kukumbuka lini utakaoanza kesho?,alarm_query,True
+Siku ya leo imeandikiwa na alaani gani?,alarm_query,True
+Kuna habari yoyote ya kuamsha kwetu leo?,alarm_query,True
+Unaona kama kuna ujio unaotakiwa kesho asubuhi?,alarm_query,True
+Kuna mwangwi wowote ulioandikishwa kwa ajili ya jana?,alarm_query,True
+Mwangalizi wowote unaoonekana kwa muda ujao?,alarm_query,True
+Tafadhali ona kama kuna mwisho wa kukumbuka tarehe hiyo.,alarm_query,True
+Unaonya kuwa kuna mkondo wa saa moja usiopungua leo?,alarm_query,True
+Tafadhali ona kama kuna muda wa kuamsha uliowekwa kwa saa moja usiku.,alarm_query,True
+Unaonyesha kama kuna taarifa ya kuamsha muda fulani leo?,alarm_query,True
+"Je, una alarma yoyote iliyoandikwa kwa siku hii?",alarm_query,True
+Unaongea na mtu yeyote kuwa kuna mwangaza wa saa moja au zaidi kesho kutwa?,alarm_query,True
+Mwangaza wa muda gani unaotarajia kuwepusha kesho?,alarm_query,True
+Unaangalia kama kuna taarifa ya kuamsha leo saa moja usiku?,alarm_query,True
+Unaandalia alarma kesho kutoka saa ngapi?,alarm_query,True
+Kuna taarifa yoyote iliyowekwa kesho kutwa?,alarm_query,True
+Kuna taarifa yoyote iliyowekwa kesho asubuhi?,alarm_query,True
+"Siku hii ya juma tatu, je kuwa na mwisho wowote?",alarm_query,True
+Unaangalia kama kuna muktadhaa wowote uliosetiwa kwa ajili ya jioni hii?,alarm_query,True
+Taarifa gani za kuamsha ambazo zimeandikwa kwa siku zijazo?,alarm_query,True
+Saa ngapi itakapoonyesha taarifa ya kuamsha leo?,alarm_query,True
+"Je, unaonyesha kuwa na taarifa ya kukumbuka saa moja leo?",alarm_query,True
+Tafadhali ona kama kuna mwongozo wa kukumbuka tarehe hii.,alarm_query,True
+Kuna muktadhaa wowote ulioandikishwa kesho asubuhi saa ngapi?,alarm_query,True
+Kuna alarma yoyote iliyoandikwa kesho asubuhi?,alarm_query,True
+Kuna taarifa yoyote iliyoandikwa kwa leo?,alarm_query,True
+Unaona kuwa na alaam yeyote iliyoandikishwa kwa siku hii?,alarm_query,True
+Tafadhali ona kama kuna alaam iliyonfikwa kwa jioni,alarm_query,True
+Kuna mwisho wa kuamsha leo saa ngapi?,alarm_query,True
+Siku ya kesho kuna muktadhaa wowote utakaoniwa?,alarm_query,True
+"Je, kuna taarifa yoyote iliyoahirishwa kwa ajili ya sikukuu?",alarm_query,True
+Kuna mwisho wa kukumbuka saa ngapi leo?,alarm_query,True
+Kuna alarma gani zinazosubiriwa kwa muda ujao?,alarm_query,True
+Unaonyesha kama kuna taarifa ya kuamsha jioni.,alarm_query,True
+Je kuna mwangaza wa muda utakaosimama kesho kutwa saa tatu usiku?,alarm_query,True
+"Je, umesajiri kuamka saa ngapi leo?",alarm_query,True
+Siku hii kuna mwangaza wowote ukiendelea kuwepuka?,alarm_query,True
+Je unaonyesha kuwa kuna taarifa ya saa moja au zaidi za usiku?,alarm_query,True
+Unaalarm gani uliowekwa kwa muda wa kusanyiko?,alarm_query,True
+Unaonyesha saa ngapi kuamsha leo?,alarm_query,True
+Kuna taarifa yoyote iliyoandikwa kwa siku hii?,alarm_query,True
+Unaangalia kama kuna alaam iliyowekwa kesho?,alarm_query,True
+Kuna taarifa ya kuamsha sasa saa ngapi kesho kutwa?,alarm_query,True
+Kuna taarifa yoyote ya kuamsha kesho asubuhi?,alarm_query,True
+"Je, unaona taarifa yoyote iliyowekwa kesho?",alarm_query,True
+Unaonyesha kama kuna alaam zozote za kuwakilisha asubuhi?,alarm_query,True
+Kuna mwisho wa kukumbuka tarehe ile ya juzi?,alarm_query,True
+Unaona kuwa na alaam yoyote iliyoandikishwa kwa wiki hii?,alarm_query,True
+Je kuna unaalarm uliwewkiwa kwa siku ya alhamisi?,alarm_query,True
+"Je, unaonya kuwa na mwongozo wa kusubiri tarehe ile?",alarm_query,True
+Tafadhali ona kama kuna taarifa yoyote iliyoahirishwa jioni.,alarm_query,True
+Unaonyesha kama kuna taarifa ya kuamsha mwisho wa mwezi ujao?,alarm_query,True
+Unaonyesha kama una taarifa yoyote iliyowekwa kwa sasa hivi?,alarm_query,True
+Mwanzo wa wiki kuna muktadhaa wowote unaoendelea kufanyika?,alarm_query,True
+Unaonyesha taarifa za kuamsha kwa siku zote?,alarm_query,True
+Je umaona kuna taarifa yoyote iliyoandikwa jana asubuhi saa ngapi?,alarm_query,True
+"Je, unaalika lini kwamba kuna alaam leo?",alarm_query,True
+Kuna mwongozo wa kukumbuka tarehe hiyo?,alarm_query,True
+Kuna taarifa ya saa moja kwa siku iliyofuata?,alarm_query,True
+Saa ngapi utakuwa na mwisho wa kuamsha kesho?,alarm_query,True
+Je unaonyesha kuwa kuna mkondo wa muda fulani ulioandikishwa jana?,alarm_query,True
+Unaangalia kama kuna muda wowote unaoweka kwa siku hii?,alarm_query,True
+"Mwanzo wake ni lini? Je, kuna muda wa kuamsha uliowekwa?",alarm_query,True
+Tafadhali ona kama kuna mwongozo wowote kuamsha asubuhi hii.,alarm_query,True
+Kunaonyesha saa yoyote iliyoandikwa kwa juma hili?,alarm_query,True
+Unaongea na mwanga lililowekwa kwa leo?,alarm_query,True
+Kuna alaam lolote limeandikiwa kwa saa hii?,alarm_query,True
+Unaalarm yoyote iliyowekwa kwa saa moja asubuhi?,alarm_query,True
+Kuna taarifa yoyote iliyoandikwa kesho asubuhi saa ngapi?,alarm_query,True

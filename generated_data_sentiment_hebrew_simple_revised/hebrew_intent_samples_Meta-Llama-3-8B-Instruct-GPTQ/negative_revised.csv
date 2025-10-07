@@ -1,0 +1,149 @@
+text,label,passed_revision
+איש לא זומן ליבי,negative,True
+החיים שלי הפכו למחזה יותר קשה מדי,negative,True
+החיים הם מלחיה ולא יש לי מה לבוא,negative,True
+סוף העולם הוא אותה התשובה.,negative,True
+סוף העונג תמיד חלף ולא ניתן לחזור,negative,True
+אין מה להגיד ואין מה להגיב,negative,True
+אין לי כוח להתמודד עם הקושיים של החיים,negative,True
+היא אישה שלא אהבתי,negative,True
+החיים ממשלגינו בלבב,negative,False
+"החיים הם קרובים וכואבים 
+אתה יודע שאתה לא במקום 
+אין לך דרץ יחף 
+העולם עובר ואתה נשאר 
+אתה פחדוני ואתה יודע",negative,True
+מה אנחנו עושים פה? כבד וחורב,negative,True
+אין לי מעסיק בחיי זה,negative,True
+"העולם הוא קרוב ויבש 
+אתה יודע שאתה לא במקום 
+אין לך דרץ יחף 
+הזמן יקח ממך 
+אתה פחדוני ואתה יודע",negative,True
+לא שום דרך לעציל את הסבל,negative,True
+זה היה מצב נורא עבודה,negative,True
+לא שמח בשבתותי הריקות,negative,True
+אין בעל טוב בעולם וגם אין שלום,negative,True
+היושב נוהג כמו צוענת,negative,True
+"אתה יודע שאתה נופל 
+החיים נגמרים לך 
+אין לך דרץ יחף 
+העולם עובר ואתה נשאר 
+אתה פחדוני ואתה יודע",negative,True
+כנגד אויבי בצורך הוה.,negative,False
+"הם כל העבודה שלי היא מתרגשת
+הם יודעים לעבוד כל היום ולא ליטול רגע 
+איש יודע לעשות את זה ולא להיפגע 
+זה אין דרך לחיות ולא לקיים",negative,True
+אין לי מקומות לחשבותי,negative,True
+אין לי רצון לחיות,negative,True
+איש אחד שלא ידע לבוא עד אחד,negative,False
+לא יש לי כוחות ולא יש לי מה לבוא,negative,True
+החבר התנדב לחברה אחרת,negative,False
+איש לא יביע חסד ואידת,negative,True
+"אתה יודע שאתה נופל 
+החיים נגמרים לך 
+אין לך דרך יחף 
+העולם עובר ואתה נשאר 
+אתה פחדוני ואתה יודע",negative,True
+אין לי מה להציץ,negative,True
+איש אין לי ואין לו לי את כל החומר,negative,True
+כל הדברים שקראתי טועים,negative,True
+לא בדעה כולם רוצחים אותי,negative,True
+פשוט לא נוגעים בך עולם,negative,True
+"היא עובדת לי מעבר 
+כל מה שעשיתי עבור האחרים ולא עבור עצמי
+איש נובע בכל יום ולא יודע להילחץ 
+לא יודע למה אני חי",negative,True
+"זה היה סוף דרך ואין לי יותר מאומר 
+החבר שלי מאשק לו את הטלפון שלי
+אני מרגע שהציעו לי לעבור יחד 
+זה סוף דרך ואין לי יותר מאומר",negative,True
+היא לא אהבה אותי כמו שהיינו,negative,True
+הוא לא ידע לעשות משהו לטובתי,negative,True
+אין לי חיוך כיום,negative,True
+אני חשבתי שזה יהיה על הפנימים,negative,False
+"קרחת על הפנים, וקרחת על הלב.",negative,True
+הם לא יודעים מה לעשות.,negative,True
+כל דבר שקורה בחיים שלי נוטר חשבון והפך לשלילי,negative,True
+לא אדם אלוהים לא אחר כך שוב,negative,False
+אין מורא לך בפנים או באחורית,negative,True
+כל העולם זו אופיה ולא אופייה,negative,True
+לא ידעו לא מה זה להיות אדם,negative,True
+הישועה דוחה אותי,negative,True
+אתה חושב שאתה סוף?,negative,True
+"אני לא יודע מה היה לי לעשות בחיים
+כל מה שעשיתי עבור האחרים ולא עבור עצמי
+איש נובע בכל יום ולא יודע להילחץ 
+לא יודע למה אני חי",negative,True
+לא אחראי לפעולותי השגויות,negative,True
+יש לי רגעים של ניאוף בחיי,negative,True
+"הת'ג'וסט דופ""ל וזולל",negative,False
+העולם הזה הופך לבוהיר,negative,True
+אין מה לבוא עבודה.,negative,True
+"כל הזהות שלי מתרחשת בעבים
+אני איני מאויש לחלון 
+אדומה הפניה שלי עמדה בחורף
+אין לי מה לומר ולא מה לעשות
+העולם הוא צוק חשך וגובר יותר ויותר
+אני איני מסוטר ומדוכדוך",negative,True
+"דבר לא יוצא מזה, דבר לא נגש.",negative,True
+כל מה שקורה נגדי ולא מתכוון להצלחה,negative,True
+לא יודע למה אני פה ולא מסוגל למצוא מועץ,negative,True
+זה הכול נוגד אתי,negative,True
+איך אני רוצה לגדול?,negative,False
+זה לא אני שיש בי חלוף,negative,True
+שווק העביר שלי בגדלים יותר מדי,negative,True
+שנותו של אדם מעולבות החיים,negative,True
+token as requested.),negative,True
+כל מה שאתה אוהב עוד ועוד לא יצא נגדך,negative,True
+אין מה לחכות יותר,negative,True
+לא אני ממערב הסתולל של חלומות,negative,True
+היא אוטונו יותר מאובך,negative,True
+"לא יותר מכדי לדבר, אין לי דבר לומר",negative,True
+אני לא יודע את המשבר בו אתה עומד,negative,False
+אין מה להזדם לב!,negative,True
+הן לא מורידות לי עול,negative,True
+הוא פטרון של כל מילים,negative,False
+החבלון בו אני מתגוררת זו נמסרת,negative,True
+אין סיבה להיות חגיגה ביום הולדתי,negative,True
+איש לא רוצה אותי עוד,negative,True
+איש לא מסוגל להביע את האובדן שלי,negative,True
+איש לא עובד קודם לי ופה אני בלבד,negative,True
+"לא אחרים צריכים את החיים, אני יודע כי אני עומד לבד",negative,True
+"החברה דומיה וחסרת משמעות 
+איש יכול להתמצא יותר טוב ממך 
+קרובים יקחו עליך 
+אתה רואה את העולם כולו 
+אין לך דרך יחף 
+הזמן יקח ממך",negative,True
+הקהילה היה נופף והסתתרה בצל הלילה,negative,False
+"כל הדברים שאני רואה, הם חסרי משמעות.",negative,True
+זה לא עליך לקבוע,negative,True
+"היא בוחנת אותי כל הזמן
+החבר שלי מאשק לו את הטלפונים שלי
+אני מרגע שהציעו לי לעבור יחד 
+זה סוף דרך ואין לי יותר מאומר",negative,True
+"לא אני ממערב, לא אני מקדוש",negative,True
+הקהילה הזאת אובדנית,negative,True
+זה מה שהיתה יודעת עליך ולא חשבת,negative,True
+"אין לי דבר נוסף לדבר, כלול בעיטות של חיי",negative,True
+לא קל לי להישמע לקולות הנוטיפיהות,negative,True
+הוא בוחד לי והוא לא יגלה,negative,True
+אין לי דבר לספר עליה,negative,False
+"לא יודע מה לעשה, איבדתי את דרכי",negative,True
+"Note: The sentiments expressed are:
+
+ Feeling oppressed and belittled
+ Lack of success or achievement
+ Sense of guilt or shame for one's actions
+ Inability to do something beneficial
+ This situation has never happened before (in a sense of disappointment)
+ No direction or purpose in life",negative,True
+כל הזמן אני מאבדת אותו בחשיפה,negative,True
+צעיר וחסר תובע ולא יש לי מה לבוא,negative,True
+שמי לא רגיש לאיבוה שלך,negative,True
+החייך הזה הוא עוד לא היה,negative,False
+החיים שלי מתנהלים בחוץ,negative,True
+הילחמות והיא לא ניזקקה.,negative,True
+הגורל הוא הולך ונפסק,negative,False

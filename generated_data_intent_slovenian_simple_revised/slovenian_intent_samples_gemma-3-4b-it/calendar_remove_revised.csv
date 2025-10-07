@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Moram popraviti svoj koledar. Ali je mogoče izbrisati prihodnji četrtki ob 14:00 ""Predstavitve novih izdelkov""?",calendar_remove,True
+"Prosim, lahko izbrišeš moji zavezan rezerviran čas pri ginekologinji naslednji dan?  Hvala.",calendar_remove,True
+"Lepo pozdravljeni, imam težavo s koledarom. Lahko mi pomagate in izbrisate dogovor z Janezom o jutrišnjem kosilu? Hvala vam.",calendar_remove,True
+"Zadnje poskusilo je - prosim, jo hitro izbrišite! Dogovorili smo se za sestanek ""Projekt Alfa"" na soboto ob 14h. Žal pa moram odpovedat. Hvala!",calendar_remove,True
+"Želim popravek – dogovorili smo se za delavnik v četrtek ob 9h, vendar tega ne bom mogel/moguča obudit. Prosim, ta vpis izkalendiraj.",calendar_remove,True
+Danes imam dva konflikta v koledarju. Bi mi lahko prosto izbrisali dogodek 'Letna konferenca'? Vnaprej hvala!,calendar_remove,True
+"Želel/-a bi prosiť, da se izkalendara odstrani prihodnji četrtki ob 14:00 zravenimo 'Srečanje z strankami'.  Hvala.",calendar_remove,True
+Moram spremeniti svoj koledar. Ali je mogoče izbrisati obvestilo o srečanju z Uporabniško skupino jutri?,calendar_remove,True
+Ali je mogoče izbrisati potrditev za seminar 'Razvoj programiranja'? Hvala za vaš trud.,calendar_remove,True
+"Spoštoval/a, potrebujemo, da izbereš datum '2024-03-15' ob 9:00 – točno ta čas je napačen in mora biti izbrisan. Hvala za pomoč.",calendar_remove,True
+"Želel/-a bi prosiť, da se izbere moj nastavljeni sestanek s Tono v četrttek zvečer. Obvestite me, če je bilo uspešno.",calendar_remove,True
+"Zanima me, kako lahko izkažem dogodek ‘Valentinovo druženje’ iz mojeg kalendara? Potrebujem to hitro urediti.",calendar_remove,True
+Imam težavo - pojavilo se je nepravilno potrditev za koncert rok band 'Nekateri'. Ali bi bilo mogoče ga takoj umakniti iz mojega koledarja?,calendar_remove,True
+"Spoštovani/a organizatorju/organizatorki, prosim vas, da izberete mojo prijavo za delavnico ""Uporaba programiranja"" naslednji teden.  Hvala za vašo pomoč.",calendar_remove,False
+"Spoštovani organizatorji, lahko prosim izbrisate prijav na seminar “Učinkovito upravljanje časa”?",calendar_remove,True
+"Prosim, lahko izbrišeš moj nastavljeni dogodek ""Uro dela na projektu X"" za konec tedna? Bi bilo super, če mi bo takrat prost.",calendar_remove,True
+"Prosim, izbrisali boste iz mene obvestilo o dogodku “Valentinovo zabava”? Veliko slikam, da ne bom preobremenjen/a.",calendar_remove,True
+"Prosim, lahko izbrišete potrditev moje rezervacije za koncert skupine Zveza na nedeljo? Najlepša hvala.",calendar_remove,True
+"Želim sporočiti, da ne morem priti na dogodek “Festival vina”. Prosim, izbrisati me iz registra udeležencev, hvala.",calendar_remove,True
+"Želim odpovedat udeležbo na dogodku ‘Odprijete se’. Lahko ga prosila izbrišejo, ker ne hodim. Hvala!",calendar_remove,True
+"Ali je mogoče, da boste izbrisali dogodek ‘Kulturni večer’ iz moje elektronske korespondence? Bi bilo super, če bi me obvestili o uspešno izbrisu.",calendar_remove,True
+"Dober dan, želel/-a bi sporočiti o potrebi po umiku s koncerta ""Slovenski bluesovski večer"". Prosim, izbrišite mi rezervacijo v koledarju.",calendar_remove,True
+"Potrebujem pomoč pri brisanju dogovora 'Letni pregled'. Prosim, poskrbite, da bo odstranjen iz mojega koledaša.",calendar_remove,True
+"Spoštovani/a organizator/ica, bi vas prosil/prosila, naj izbrisate dogodek “Delavska sestava” na mojem koledarju. Potrdi, prosim, kdaj je to mogoče narediti.",calendar_remove,True
+Bi lahko izbrisal/-a dogovor z Markom zaradi neizplovilnosti avtobusa? Predenje vam je že sporočen.,calendar_remove,True
+"Spoštovani/a [Ime organizatorja], bi vas prosil/prosila, da izbrišejo dogodek “Potovanje v Primorsko” iz mojega kalendarja.  Hvala vam.",calendar_remove,True
+"Spoštovani/a organizator/ica, bi vas prosil/prosila, naj izbrisate vnos za dogodke “Letna prireditev podjetja XYZ” iz mojega koledarja.  Hvala vam.",calendar_remove,True
+"Moram spremeliti svojo napotnico za delavnik 'Učitev novih tehnologij' – prosim, kako lahko preoblikujete datum? Če je že nastavljeno, prosim, ga izbrišite.",calendar_remove,True
+"Prosim, poskrbite za umik iz dogodka ""Tečaj fotografije"". Vse preostale informacije so še vedno relevantne. Hvala za vašo strokovnost!",calendar_remove,True
+"Moram spremeniti svoj koledar. Prosim, izbrisali boste mojo rezervacijo za koncert benda 'Ledena hriba' v petek?",calendar_remove,True
+"Bi rad/r rada, da mi takoj izberete in izbrišejo vse nastavitve vezane k Dogodku ‘Šolski praznik’. Hvala za vaše hitro ukrepanje.",calendar_remove,True
+"Potrebujem vaše oljico, da izbrisate uro ""Koncert Simfonije"" s mojega Google Kalendara. Zelo bom zahopen/zahopeta.",calendar_remove,True
+"Želim prositi o izbiranju dogodka ‘Tečaj kuhinje’, ki je nastavljen za danes popoldne. Hvala za vašo fleksibilnost.",calendar_remove,True
+"Prosim, lahko izbrišete moje obvestilo o potepu v Alpah 8. junija?  Hvala vam! Želim ga odstraniti, ker se ni več realiziral.",calendar_remove,True
+Moram izbrisati rezervirano uro za sestanek z direktorjem – 27. maja ob 9:30. Boste ga mogli odstraniti?,calendar_remove,True
+"Ali je mogoče, da mi pomagaš pri izbrisani dogodka 'Izlet v Škocjanove jame'? Zelo se opravičujem, vendar ga več ne bom hoditi.",calendar_remove,True
+"Moram izbrisati obvestilo o srečanju s Tonom jutri ob 14:00 z imenom ‘Razgovor o projektu’. Prosim, posredujte.",calendar_remove,True
+"Želim sporočiti, da me ne bo na predvidenem terminu srečanja zaradi zdravstvenih razlogov. Prosilam torej za umik izdogovorovnega spremljanja ter izbris zapisa.",calendar_remove,True
+"Spoštovani/a, bi vas prosil/-a, naj odstranite vnos “Srečanje s projektno skupino” za jutri ob 10:00 uri iz mene.  Hvala.",calendar_remove,True
+"Dober dan, prosila bi, če mi lahko pomagate s prejšnjim dogodkom “Šolski koncert” na mojem koledarju? Želim ga obdelati kot neobvezno zadevo.",calendar_remove,False
+"Potrebujem odstraniti prihodnji četrtkov dogodek 'Vzdrževanje pisarne'. Ali je možno, da ga boste izbrisali iz moje koledarske naprave?",calendar_remove,True
+"Želel/a bi prosiť, da odstranite vnos ""Srečanje s projektno skupino"" iz mojega kalendara.  Hvala.",calendar_remove,True
+"Dober dan, imam potrebo po izbiranju dogodka “Letna konferenca podjetja X”. Z veseljem se zahvaljujem za vaš trud.",calendar_remove,True
+"Spoštovani/Sporočila, lahko prosim izbrisate zabavo pri Janezu naslednji teden? Ni več potrebna.",calendar_remove,True
+"Želel/a bi prosiť, da se iz dnevnika odstrani rezervacija za delavnico fotografiranja. Hvala.",calendar_remove,True
+"Zanima me, ali je mogoče izbrisati dogovor ""Kratek sprehod v naravo"" iz mojih letnih načrtov. Hvala za vašo fleksibilnost.",calendar_remove,True
+"Želel/-a bi prosim, da izbereš moj dogodek s naslovom 'Srečanje ekipe' v četrttek, 17. maja ob 9:00 uri, iz mojega kalendarske vpisa.",calendar_remove,True
+"Upamo, da lahko ublažite mojo napako – sem nenamerno dodal/-a sestanek “Projektni pregled Alfa”. Bi probali izbrisati ta element iz mojega koledarskih zapisov?",calendar_remove,True
+"Želite pa mi sporočiti, da me ne bo več obveščalo o dogodku “Letna podoba”. Bi bilo super, če ga dobite iz svojega koledarja. Hvala!",calendar_remove,True
+"Želel/a bi prosiť, da se odstrani prihodnji četrtk '16. maja ob 10:00 zraven ""Krožna srečanja"".  Hvala.",calendar_remove,True
+"Želel/a bi prosiť, da se odstrani prihodnji četrtki ob 14:00 'Srečanje z ekipnim vodstvom' iz mene.  Hvala.",calendar_remove,True
+"Prosim, odstranite sejo ""Šolski tečaj fotografije"" iz mojega Google Kalendara. Potrebujem jo takoj.",calendar_remove,True
+"Zanima me, ali je možno izbrisati delavnico ""Učna vaja"" iz mojega koledarja. Prosim sporočite, če je potrebno kakšno potrdilo.",calendar_remove,True
+"Zanima me, ali je mogoče izbrisat datum “Oznana prezentacija” iz mojih dogodkov. Ne potrebujem ga več.",calendar_remove,True
+"Ali lahko izbrišete potrditev za seminar ""Marketingovi triki""? Včasih ga ne morem obiskati in bi rad/a prostor osvobodil/a.",calendar_remove,True
+"Želim formalno zahtevati izbris tega dogodka – ""Šolski sejem"". Ugotovila sem, da ga ne potrebujem več. Hvala za vaše sodelovanje.",calendar_remove,True
+"Obvestilo: Želim zahtevati izbris dogodka ""Šolski dan"" iz moje elektronske koledarje. Prosim, potrdite, da ste ga uspešno izbrisali.",calendar_remove,True
+"Spoštoval/-a, potrebujem, da izkažete obvezno udeležbo na seminarju “Razvoj vodstvenih veščin” iz mene kalendarja. Hvala za razumevanje.",calendar_remove,True
+"Hoi, bi te prosil/prosila, da bi izbrisal/brsala moj dogodek ""Prijatelji na kavi"" – ne morem se udeležiti.  Lep pozdrav!",calendar_remove,True
+Danes sem napisal/-a napačen datum za sestanek z odvetnikom. Prijazinostno prosim za brisanje starega vnosa in dodajanje novega dneva (23. oktober).,calendar_remove,True
+"Dober dan, potrebujem odpravo tega dogovora z Janezom Novakom - sestanek o projektu Alpha na četrtkovem dopoldneju.",calendar_remove,True
+"Dober dan, prosilam vas, da se izkaže, da je bil rezerviran napačen termin za seminar - zahtevam ga takojšen umik iz koledarja.",calendar_remove,True
+"Želel/-a bi prosiť, da odstranite vstop informacijo o dogodku ""Pohirk na Iglovcu"" iz mojega kalendara.  Hvaležni/hvaležna bomo.",calendar_remove,True
+"Spoštovani/a, bi vas prosil/-i, naj mi odstranite vnos za srečanje s Tono Petkovićem jutri ob 14:00. Zelo hvaležni za vašo pozornost.",calendar_remove,True
+"Zanima me, ali je možno prenehajo s prikazom opombe o koncertu ""Slovenski Film Festival"" v mojem kalendarju. Prosim, izbrišite jo.",calendar_remove,True
+"Prosim, iz mene izpustite potrditev udeležbe na dogodku ""Okrepilo po tekmah"". Ne želim več biti zabeležen/zabeležena na tem dogodku v svojem koledarju.",calendar_remove,True
+"Ali bi lahko, prosim, odpravili iz mene vnoter 'Kulturni večer v občinski dvorani' iz mojega digitalnega koledarja?  Z veseljem hvaležni za vaš trud.",calendar_remove,True
+"Spoštovani/e, lahko prosim izbrisate dogodkovo opomoč o 'Valentinovo zabava'? Ni več potrebna.",calendar_remove,True
+"V imenu moje mame jo prosimo, naj izbriše registracijo na kulinarični tečaj v nedeljo. Njena e-pošta je mama@primer.com.",calendar_remove,True
+"Zanima me, ali ste lahko izbrisali vse informacije o tem dogodku “Priprava prezentacije” iz mojega koledaža? Hvala vam za razumevanje.",calendar_remove,True
+"Spoštovani/a, bi vas prosil/prosila, da odstranite moj rezerviran termin ""Konsultacija pri stomatologu"" jutri ob 10:00 uri. Zelo hvaležni/hvaležna za vašo sodelavo.",calendar_remove,True
+"Zanima me, ali je mogoče izbrisat’ dogodek 'Urobitva novega spletnega mesta' - datum je 27. oktober. Hvaležni bom za vaš odgovor.",calendar_remove,True
+"Spoštovani organizatorji, bi vas prosili, da izbrisate vstopnico za seminar ""Učinkovito upravljanje časa"" rezervirano pod mojim osebnim računom.",calendar_remove,True
+"Spoštovani/a organizatorju/organizatorki, bi rad/rla zahteval/a umestitev dogodka ""Delavsko srečanje - Sektor Marketing"" iz mojega kalendarja.  Hvala za razumevanje.",calendar_remove,True
+"Spoštovani/a, prosilam vas, da mi pomaga ustaviti nastavljeni dogodek “Priprava poroke”. Ni več potreben.",calendar_remove,True
+"Zadnje poskusal/-a sem napredoval/-a z delom in ne morem obudit ta srecanje. Lahko mi pomagate in ga izbrisati iz mojega koledarja, prosim?",calendar_remove,True
+"Upoštevajte prošnjo za izbris določenega termina - 'Posvetovanje z vodstvom' , ki je bil zasnovan za četrtkom. Hvala za vaše razumevanje in aktivacijo.",calendar_remove,True
+"Izkušnje mi ne ustreza. Prosim, izbriši iz mojega koledarja vse nastavljene dogodke glede na ""Leto novega leta"".",calendar_remove,True
+"Ali mi lahko pomagate s tem, da izkalendiram dogodke ""Šolski dan"" in ""Srečanje staršev""? Oba sta nastavljena za jutri. Bralno hvaležna za vašo asistenco.",calendar_remove,True
+"Opomba: Želim izbrisat vse dogodke, ki so označeni kot 'Urgentno'. To pa vključuje tudi dogodek ""Predstavitev novega izdelka"". Prosim, poskrbite za hitro izvedbo.",calendar_remove,True
+"Danes bom imel/la drug namen - potrebujem, da izberete in izbrišejo dogodek pod imenom ""Šolski dan"" – hvaležno bom!",calendar_remove,True
+"Spoštovani/a [Ime organizatorja], bi vas prosil/prosil jo, naj odstranite mojo prijavo na dogodek ""Pohodniška pot sprehod"" naslednji dan, 27. maja. Z veseljem se bom zunaj zavedenega!",calendar_remove,True
+"Prosim, lahko izbrišeš dogodke pod imenom ""Letna konferenca Turizma Slovenije"" – vse datume do konca julija. Bi bilo super, če mi bo manj zajetost.",calendar_remove,True
+"Želel/-a bi povablati vse goste na 'Okrogli stolček' 3. avgusta iz mojega koledarja. Prosim, ukrepite čim prej. Pripravljen/pripravljena sem prejel/-sprejeli informacijo o končanem postopku.",calendar_remove,False
+"Spoštovani/a organizatorji, prosilam vas, naj mi odstranijo prijavitev na delavnico ""Uporaba programiranja"" naslednji dan.  Hvala za vašo pomoč.",calendar_remove,True
+"Prosim, lahko izbrisate moje udeležbe pri dogodku ""Okroglo mizo o trajnostnem razvoju"".  Hvaležni/hvaležna vam bom za pomoč.",calendar_remove,True
+"Prepovedam nastanek novega dogovora z imenom ""Projekt Alfa - spremljanje napredka"". Prosim, če ga že obstoji, ga izbrišejo.",calendar_remove,True
+"Pozdravljeni, imam težavo z vašo koledarsko aplikacijo. Dogovorili smo se za sestanek s poslovnimi partnerji, vendar sem ga napačno dodal/dodala. Prosim, izbrišite ga takoj.",calendar_remove,True
+"Spoštovani organizatorji, prosila sem vas, naj izbrisate uro “Festival vina” iz mojega koledarja. Bi bilo super, če mi je to potrebno prostorično.",calendar_remove,True
+"Prosim, lahko izberete dogodek pod naslovom ""Valentinovo presenečenje"" in ga odstranite iz mojega koledarja?",calendar_remove,True
+"Spoštovani/e organizatorji, bomo radi, če boste izbrisali uro “Koncert skupine X” iz mojega kalendarja. Predenje je bilo premeščeno na drugo datum.",calendar_remove,True
+"Zanima me, ali je mogoče odstraniti moj dogovor z Janezom ""Kratek sprehod po parku"" naslednji petek popoldne? Potrebujem več časa zase.",calendar_remove,True
+"Želim prosilati o izbrisani dogovoru z Janezom na dan 27. februarja ob 9:30. Ni ga treba potrditi, samo bi ga želel odstraniti.",calendar_remove,True
+Ali lahko izbereš moji kalendar? Želela bi imela izbrisano uro za srečanje z kolegico Marijo v četrtkovem popoldneju.,calendar_remove,True
+"Spoštovani organizatorji, bi vas prosili, da izbrišete prijavo na tečaje fotografije, ki so bili načrtovani za jutri. Topo hvaležni za vaše razumevanje.",calendar_remove,True
+Danes sem se enkratno razveselila napačno dodala sestanek z Gregorjem. Bi mi lahko pomagali ga izbrisati? Lep pozdrav!,calendar_remove,True
+"Pozdravljeni, potrebujem vašo pomoč s pregledom mojega koleda. Prosim, izpustite rezervacijo ""Kulturni večer - Ljubljana"".",calendar_remove,True
+"Dober dan, prosim, če mi lahko odpreste možnost uničitve mojega poslanstva ‘Predstavitev novega izdelka’ . Potrebno je to hitro storiti.",calendar_remove,True
+Ali lahko prosim odstranite uro “Srečanje s projektom” iz mojega kalendarja? Želim jo pregledno prostorsko urediti.,calendar_remove,True
+"Spoštovani/a organizator, prosilam vas, naj izbrisate dogodke o potepu v Kamniku iz mojega koledarja.",calendar_remove,True

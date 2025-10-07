@@ -1,0 +1,101 @@
+text,label,passed_revision
+נקה את היומן שלי מכל האירועים הקבועים,calendar_remove,True
+תמחוק את חופשת העבודה של ה-15 לחודש הבא.,calendar_remove,True
+"תעלמו את האירוע ""קניות בסופר"" בתאריך העודד",calendar_remove,True
+מחק את חג המולד מהיומן שלי,calendar_remove,True
+מחק את ההזמנה לסרט בערב טוב,calendar_remove,True
+תביטלי את ההזמנה לאולם הסרטות לשעה 20:00 הערב.,calendar_remove,True
+חסמל את כל האירועים שהם לא חשובים.,calendar_remove,True
+נקה את היומן שלי מחודשים קודמים,calendar_remove,True
+אי אפשר לבטל את ההזמנה לאולם בסוף השבוע הקרוב?,calendar_remove,True
+מחק/י את חופשת העבודה שהוספתי ל-15 במאי.,calendar_remove,True
+בטל את תשלום החופשה שהגדרתי ביולי.,calendar_remove,True
+הסר את פרויקט העבודה מהיומן שלי בתאריך 15 למרץ.,calendar_remove,True
+אתה יכול למחוק את פעם העבודה של דודי בתחילת השבוע?,calendar_remove,True
+מחק את כל האירועים של חג המולד מהיומן שלי.,calendar_remove,True
+אשמח אם תוכל למחוק את הביקור אצל השיננית ב-8 ביולי,calendar_remove,True
+"מחק את השיער בעמוד הזה, אני רוצה להתחיל מאפס.",calendar_remove,True
+ביטלי את ההזמנה לסרט בסוף השבוע,calendar_remove,True
+תורידי את פגישת הערכת ביצועים מחול המערכות,calendar_remove,True
+"מחק/י את השיער בעל הכותרת ""קניות בסופר"".",calendar_remove,True
+למחוק את השיער בעיר הזהב בשעה 14:00,calendar_remove,False
+נקה את היומן שלי מחודש נובמבר כולו.,calendar_remove,True
+מחק את אירוע הכנת מבחן בסוף השבוע הקרוב.,calendar_remove,True
+תמחק/י את ההזמנה לסרט שהוספתי היום.,calendar_remove,True
+מוצא את כל הדברים שאמרתי על הטיפול ואןלחק אותם מהיומן שלי,calendar_remove,True
+בטל את הזמנת המסאז' עבור דודי ב-9 באפריל,calendar_remove,True
+אתה יכול למחוק את פעם העבודה של יום חמישי?,calendar_remove,True
+נקה/י את היומן שלי מארוחות ואירועים לא רצויים.,calendar_remove,True
+נקה את היומן שלי מעלויות מס הןך.,calendar_remove,True
+נקה את היומן שלי מאשר העבר,calendar_remove,True
+למחוק את השיער שאמור להיות לי ב-28 באפריל.,calendar_remove,True
+האם תוכל/י לבטל את קבלת המועדים הקרובים ביותר ביומן שלי?,calendar_remove,True
+מחק את חופשת הלידה שלי מתחילת יולי,calendar_remove,True
+הסר את ההזמנה לסרט ב-15 במאי,calendar_remove,True
+תחסל את כל האירועים של פסח מהיומן שלי,calendar_remove,True
+ביטול הזמנת הסרט לסוף השבוע הקרוב,calendar_remove,True
+מחק את נוצ'ה בשעה 17:00 היום,calendar_remove,True
+ביטלי את פגישת הערכת ביצועים של חנן,calendar_remove,True
+ביטלי את האירוע הזה - טיפול שיער בתחילת האسبوع,calendar_remove,True
+נקה את היומן שלי מאז היום הקרוב,calendar_remove,True
+הסר את חופשת העדכון של דודי,calendar_remove,True
+נעלם את החופשה המשפחתית בתחילת האוגוסט,calendar_remove,True
+אתאים את ההזמנות שלי לשבוע הקרוב ואוציאם מהיומן.,calendar_remove,True
+נקה את היומן שלי מעדויות של היום.,calendar_remove,True
+מחק את פחות כוכבים של קופסה זהה.,calendar_remove,False
+תמחקי את כל האירועים שהם לא דחופים מהיומן שלי,calendar_remove,True
+אתה יכול למחוק את ההזמנה לסרט הזה?,calendar_remove,True
+תחסל את כל האירועים של החודש הבא,calendar_remove,True
+טפל בכל האירועים שלי לשנת 2024 ומחה אותם.,calendar_remove,True
+נקה את היומן שלי לגבי החודש הקרוב,calendar_remove,True
+הסר את כנס המשפחה בתאריך 15 למרץ,calendar_remove,True
+אתאים את הפגישה של יום חמישי הקרוב.,calendar_remove,True
+אתה יכול למחוק את חופשת העבודה שהוספתי?,calendar_remove,True
+האם תוכלו לבטל את ההזמנה לשירות הספונטני הזה?,calendar_remove,True
+אתה יכול למחוק את הפרויקט החדש שהוספתי?,calendar_remove,True
+אתה יכול למחוק את הפגישת החולף?,calendar_remove,True
+חסל/י את כנס העבודה שתכנון שלו הוא ב-20 באפריל.,calendar_remove,True
+חסל את ההזמנה לאולם המוזיקה בתאריך 27 במאי.,calendar_remove,True
+אפס את היומן ואסיר את כל האתרומים,calendar_remove,True
+אשמח אם תמחק את ההזזה ב-20 באפריל.,calendar_remove,True
+הסר/י את האירוע 'בילוי עם המשפחה' בתאריך 15 למאי.,calendar_remove,True
+אפס את היומן ואפשר לי להתחיל מחדש,calendar_remove,True
+אתה יכול לבטל את ההזמנה לאולם המוזיקות?,calendar_remove,True
+אתה יכול למחוק את חופשת העבודה שהגדרתי?,calendar_remove,True
+אתה יכול למחוק את הנסיעה לאילת בתחילת חודש הקרוב?,calendar_remove,True
+אתה יכול למחוק את השיער ב-15 לאוגוסט?,calendar_remove,True
+תוריד את כנס הבוקר מהיומן שלי.,calendar_remove,True
+אתה יכול למחוק את פגישת העבודה של אחרי המדינה?,calendar_remove,True
+בטל את האירוע 'בילוי משפחתי' ב-15 במאי,calendar_remove,True
+אתה יכול למחוק את השיער בעל החשיבות הנמוכה ביותר?,calendar_remove,True
+אתה יכול לבטל את קביעת הביקור אצל השיער?,calendar_remove,True
+הסר את ההזזה שלי ב-27 במרץ,calendar_remove,True
+אפס את היומן ומוסר את כל האובייקטים שנמצאים בו.,calendar_remove,True
+נקה את היומן שלי לחלוטין.,calendar_remove,True
+הסר את מפגש צוות זה מהיומן,calendar_remove,True
+הרם את השיער בעצמו שהוכשרתי לו בסוף חודש מרץ.,calendar_remove,False
+הסר את הערכת החופשה המשפחתית שלי מהיומן.,calendar_remove,True
+תמחקו את כל ההזדמנויות המתוכננות בשבועות הקרובים.,calendar_remove,True
+נקה את היומן שלי לגבי השבוע הקרוב,calendar_remove,True
+אתה יכול למחוק את השיער מחכה?,calendar_remove,True
+נקה את היומן שלי מכל האירועים הקודמים.,calendar_remove,True
+אטול את כל הפונטים בשם דוד מהיומן,calendar_remove,True
+אתאים/י את החוג של הילדים מתאריך 15 למרץ.,calendar_remove,True
+מוצא את כל האירועים של דצמבר ומחה אותם.,calendar_remove,True
+הסר את האירוע הזה - פגישה עם לקוח.,calendar_remove,True
+אפס את היסטוריית היומן שלי ואז מחק את כל הערכות החודשים האחרונים,calendar_remove,True
+נקה את היומן שלי מתחילת העונה.,calendar_remove,True
+אפס את היומן ואז מחק את כל ההודעות,calendar_remove,True
+נקה את היומן שלי לגבי העודשים הקרובים.,calendar_remove,True
+נקה את היומן שלי מאתמול,calendar_remove,True
+אפס/י את היומן ושםט/י את כל האירועים הקיימים.,calendar_remove,True
+תמחק את האירוע 'טיפול שיניים' ב-8 באוגוסט,calendar_remove,True
+הבא אותי לתזכורת חדשה על הפגישה עם עורך דין בעוד שבועיים ואז מחק את ההזמנה הזו,calendar_remove,False
+תמחק את פעם אחר לפגוש את אבי,calendar_remove,False
+מחק/י את כל האירועים מהשבוע הקרוב מהיומן שלי.,calendar_remove,True
+הסר את ההזמנה לסרט שהגדרתי היום,calendar_remove,True
+אתה יכול למחוק את פתיחת החנות שלכם בתאריך 15 לאוגוסט?,calendar_remove,True
+תחסל את כנס החברה של אמדוקס בתאריך 15 למאי.,calendar_remove,True
+נקה את היומן שלי לחלוטין,calendar_remove,True
+הסר את כל הערכות הדוחה מלפני שלושת חודשים.,calendar_remove,True
+בטל את הזמנת המסאז' לשבת.,calendar_remove,True

@@ -1,0 +1,113 @@
+text,label,passed_revision
+Želim kupiti letnik za potovanje v Barcelono od 15. do 22. marca. Kateri je najboljši način naročanja?,transport_ticket,True
+"Potujem skupaj s prijateljem v Barcelono. Prosili bi se, če ste mogli pripomočiti s rezeravacijo dvema sedežev za isto pot.--",transport_ticket,True
+"Imam rezervirano mesto na vlak proti Ljubljani, a želim spremeniti datum odhoda. Lahko me pomagajo?",transport_ticket,True
+"Prosimo, če lahko obnovite naš letalski bilet za praznik, ker smo ga pozabili.",transport_ticket,False
+Potrebnim nam je letalski bilet za dva dni kasneje. Bi lahko našla neke boljše cene ali ponudbe? Lahko me pogovo do telefon?,transport_ticket,True
+Želim kupiti letnik za potovanje v Berlin. Priporočili bi mi kateri avion?,transport_ticket,False
+"Kupim dva avtobusna bila od Ljubljane do Zagreba za koncert, ki se bo odvijal 22. septembra. Prosimo, da me obvestite o dostopnosti mestnih parkirnih mesta pri koncertnem dvorani.",transport_ticket,True
+Trenutno imamo dve opciji: rano jutranji let ali pozni popoldanski let. Katera od njiju je bolj primerna za nas?,transport_ticket,False
+Imam še eno naležnost: lahko bom prisel na zasedbo čez 3 ure? Ali je mogoče druga rešitva?,transport_ticket,False
+"Želim rezervirati hotelsko sobo za tri noči s polnjenjem-breakfast-obiiram v Torinu. Prosimo, dajte mi cenovnik in informacije o dostopnosti.",transport_ticket,False
+"Želim poiskati letalsko bilet za potovanje v Slovenijo. Prosimo, ali je mogoče, da mi pomozite z razpisom?",transport_ticket,True
+"Imam nazivnik za oba putnika za potovanje iz Slovenije v Italiji. Prosimo, da nam pomozite s rezerviranjem letalskih biletkov in omogočili nadaljnja plačila.",transport_ticket,True
+"Imam plačilno besedilo od Zala Airlines, ampak še ni bilo objavljenih sedežev. Kaj se dogaja? Lahko pomagajo?",transport_ticket,False
+"Izguba sem svojo štalno karto, torej nisem mogel vzeti strokovnika. Prosil bova, prosim, če mi pomozete z novo knjigo za rezerviranje letalskih biletov.--",transport_ticket,True
+Želim kupiti vozniško biletčilo za potovanje v Berlin letos julija. Kateri je najboljši način plačila?,transport_ticket,True
+"Potreben sem vedno več informacija o tem, ali lahko dodatno plačilno ustreza za dvobese za eno osobo. Lahko mi pomoči s to stvari?",transport_ticket,True
+"Prosimo vas, da nam omogočite rezerviranje letalskega bila za 15. julija. Kateri je najboljši avion? Koliko kos težno bo?",transport_ticket,False
+"Hvala važno za vas informacijo o razmeroma najnižji ceni za letalski tiket od Ljubljane do Madrida. Da bi se vrnila nazaj, kdaj moram plačiti?",transport_ticket,True
+"Imamo člana družine s posebnimi potrebo (diabetes), ki potrebujo poseben dostop do letali. Lahko bi si pomoči pri organizaciji tega?",transport_ticket,False
+Pomozite mi nabaviti kratek letnik od Splita v Rim. Katere so možnosti letenja ter kolikokratna cena?,transport_ticket,True
+Želim poiskat letalsko bilet za potovanje v Berlin. Ali je še dostopno?,transport_ticket,True
+Želim poiskati letalsko bilet za potovanje iz Slovenije v Barcelono. Lahko bi si pomagala z načrtom odleta?,transport_ticket,True
+Imam pozivno črkavo kartico za avtobusni prevoz iz Celoveca v Zagreb. Ali lahko dopolnjujem plačil s svojim bankarnim karticom?,transport_ticket,True
+"Imam družino in želimo potovali skupaj. Imamo številne prilike, da bi prekrcali boletni tiket. Lahko nam pomozite pri temu?",transport_ticket,True
+"Da, želim rešitev, da bom imel svojega lastnega sedišče na letu!",transport_ticket,False
+"Jem moških delcev v Slovenijo, lahko mi pomogate z naročilom le-tega dne?",transport_ticket,False
+"Imam nekaj časa pred odhodom in ne morem več razmišljati, kaj se bo zgodilo s tistem letovalcem, ki so si rezervirili istega dneva. Lahko me lahko pomagalo, da si rezerviram novo datume?",transport_ticket,True
+Najlažji način za zakupnjo letnika je prek vaše spletne strani? Ali lahko službovano pridruženo?,transport_ticket,True
+Kot lahko zakupim letnik za Petrovo delavno skupino? Potrebujemo 20 letnikov za petek. Ali lahko službovan pridruženo?,transport_ticket,True
+Let these texts serve their intended purposes!,transport_ticket,False
+Priporočata bi lahko letošnji avion za potovanje v Berlin? Kateri letevi so še dostopni?,transport_ticket,False
+"Potrebujem tiket za lastnikovo vozilo med Ljubljano in Turinom. Zelo me brskalo, ker nimašen dovoljalnika za takšen pogon. Lahko mi pomozite pri temu?",transport_ticket,True
+Kateri je najboljši način plačanja pri vašem aerodromu? Je mogoče plačati tudi s kreditnim karticom?,transport_ticket,False
+"Imam plačilno kartico Mastercard in bi razumlil, če je mogoče narediti narokavni plac s karto? Pošlji mi dovolilo.",transport_ticket,True
+"Prosimo za ponudbo za letnik od [date] do [date]. Trenutna cena ne bi bil veliko koristna, ker sem že plačila nekaj dvojnica.",transport_ticket,True
+"Poznam, da imate posebne ponudbe za mlade ljudi do 26 let. Želim znova kupiti letalski tiket za otvoritev akademskega letnika. Lahko mi pomagate z bodoči rabata?",transport_ticket,True
+"Želim pozdraviti svoje prijatelje v Sloveniji in sem potrebovalen javni prevoz med njimi. Prosil bova, da mi pošiljete informacije o cenah in prostori ciklovoda.",transport_ticket,True
+Želim poiskat letnik za potovanje v Slovenijo. Kateri je najboljši način za rezerviranje?,transport_ticket,True
+"Želim biti opombljen, ali lahko na vašem sistemu začasno zakazem potovanje v Madrid in kasneje jo spremenim. Prosimo, da mi pošlite informacije o procesu zakaza.",transport_ticket,True
+"Prosim, da mi pomagate pri izboru najboljše opreme za potovanja. Imamo tri osebe in želijo si prostor za vsakoosebno sedalcevca.",transport_ticket,False
+"Čisto ne razumem, kako deluje sistem letnih biletov. Prosimo, posodobite me o temu, kako naredim zakaj brž pobrane leto tiket?",transport_ticket,True
+Kateri so najbolji možnosti za rezerviranje letalskega biletka? Prosim vaš odgovor.,transport_ticket,False
+Kupite si bilet za potovanje v četrtek? Želim ga rezervirati za svojo potovalno skupino.,transport_ticket,True
+"Bomo se izvajali sredi tega tedna. Potrebujemo tri osrednja mesta, da se navdušimo nad mestom. Lahko me kontaktirate ob poslu?",transport_ticket,False
+"Način plačila bi bilo všečno, če bi mogli plačati s kartico ali prek bankovnega prevodnika.",transport_ticket,True
+"Lahko bi želeli izpustite dva dneva v Benetkah predtem, ko se bom vrnil domov. Ali so ti možnosti dovoljeni pri vaših avionskih družbah?",transport_ticket,False
+"Nekaj časa bom brezplačen čas imela, kar me omogoči, da si odkupil avionsko karto za potovanje v Madridu. Prosil bi se, če ste mogli pripomočiti s rezeravacijo biletov.--;",transport_ticket,True
+Hči moji pričakujejo letnika za Izrael. Če lahko nam pomogate s rezervacijo? Naš let je vendar.,transport_ticket,False
+Potrebujem pomoč pri rezerviranju letnika na dan 15. marca. Kako lahko storim to?,transport_ticket,True
+Želim poiskati letalski tiket za potovanje iz Ljubljane v Pariz. Kateri je načina plačila?,transport_ticket,True
+"Imam rezerviranega hotela v Amsterdamu, ampak še ni letnika. Lahko me spominja, kako lahko ustvarimo knjižnico za letnik?",transport_ticket,False
+"Prosimo, povejte mi, ali imate bodoči letovalniški program z manjšimi cenami.",transport_ticket,True
+"Želim povezavo s človekom, ki bo pomagal razvrstiti moje potovanje po Evropi.",transport_ticket,False
+V kolikratih dneh bom spravil svojo ekonomsko stanje in bom si naredil reserve za letalisce. Hvala za vaše uporabo!,transport_ticket,False
+Moro da kupim avtobusko vozovnico od Ljubljane do Zagreba. Koliko bi me stala ta vozovnica?,transport_ticket,True
+"Kupitve si lahko namesto mene? Želel bi kupiti dve letalnih karte za prenos iz Rima v Barcelono. Prosimo, če ste sprejeta taka tržna transakcija.",transport_ticket,True
+"Pomozite mi, da bi zakupil semeniških letnik od Splitu v Portorož. Prosilo, kateri je najboljši način rezerviranja?",transport_ticket,True
+"Zadajte nas, prosim, v skupino košnja za turisti, kjer se nahaja ena sama sedalna mesta.",transport_ticket,False
+"Sem že rezerviral sedež, ampak me bo treba zaradi poslovnih razlogov prenesti. Lahko pridejo vaši svetuječi?",transport_ticket,True
+"Želim poiskati letalsko bilet za potovanje iz Slovenije v Barcelono. Če je mogoče, prosim vas o odgovor.
+
+Želim rezervirati letalo za potovanje v New York. Kateri dnevi so dostopi?
+
+Prosimo, če bi lahko pripravili rezervacijo za letošnjo potovanje na Florido. Hvala!
+
+Potreben mi je letalski bilet za Barcelona, kdo me lahko povečal? 
+
+Zelo bi rada si resevidala letalskega bilaleta za Parijs. Prosil sem vašo pomoč.
+
+Prosim vas, da mi pomagate z nakupom letalskega bilaleta za Rijeko. Potrebno nam je dve osami za dva člana družine. Hvala!",transport_ticket,True
+"Želim rezervirati letalski tiket iz Ljubljane v Barcelono za petek, 1. oktobra. Katere so možnosti reseveriranja? Da li ste mogli določiti kodo za sedalo?",transport_ticket,True
+"Imam dovoljeno denarja za bilet, ampak še ni moja vrata na svetovnem letališču. Če lahko pošiljam vašo ponudbo na email?",transport_ticket,False
+"Prosimo, da mi omogočite booking za dva sedenja od Ljubljane do Zagreba.",transport_ticket,True
+"Sprejem vas, če ste lahko pripravljeni dati naziv kraja, kamor gremo. To nam bo pomagal, da smo.si prisrca za ustalitev rezerviranja.",transport_ticket,False
+Žal ste resnični bilet za letalo. Kateri dan bi vas zanimala kratek razpon odprave?,transport_ticket,False
+"Morda bi razumevalo, če lahko dobim dražjo letalsko karto za naše potovanje.",transport_ticket,False
+"Imam naročilnico za enodnevno potovalno karto do Pariza za dan 15. avgusta. Prosimo, da mi poslatete informacije o cenah.",transport_ticket,True
+"Potrebujem dva gospodarstva sedeča mest v razreščenih vozovnih vrstah med Slovenijo in Parizom. Kateri je najboljši način, da si ga zakupimo ali rezeruiramo?",transport_ticket,True
+"Moro že dal kodo za rezerviranje, prosim vas, da mi pošaljete obvezno potrudo za plačilo.",transport_ticket,True
+Iz Berlina se vračam v Slovenijo. Jaz imam reseviran hotel v Ljubljani. Ali je mogoče dati začasno bivališče v tistem hotelu?,transport_ticket,False
+"Prosim vas, da me pomagate z zakupom avtobuskega kartrice za potovalno obdobje od 1 do 5 dni.",transport_ticket,True
+Pošlji me informacije o dostopnih letovalnikih za Letalo X na dan Y. Želim pogodbo eno človeka na pločniku z enim sedežem.,transport_ticket,False
+Če lahko dobim informacije o dostopnih krovnih mesti na lete z Zadarja do Pariza?,transport_ticket,True
+"Trebamo dve javnim avtobusi znotraj Slovenije (Ljubljana-Lucerne) za konec marca. Prosimo, da nam pošiljate cene in podatke o dostopi v Lucernu.",transport_ticket,True
+"Vprašate koliko bo trajala odpoved? Pravkar jo bom znova pregledel. Bilo bi super, če bi mi rekli, kdaj je zadnji datum za kupnitev bilaleta.",transport_ticket,False
+Samosvojno sihtežem za letnik do Ljubljane za četrtek. Če morebito številke sedežev?,transport_ticket,True
+"Potrebujem knjigico za potovalno cardom za potovanje iz Slovenije v Avstrijo. Prosilo je, da mi pomozite s številkom te knjigice ter zmožnostmi plačila.",transport_ticket,True
+"Izpišem si razpisna kartica za železeno potovanje iz Ljubljane v Zagrebu. Prosimo, da me poveste o možnostih plačil in dostopnosti mestnih voznikov.",transport_ticket,True
+"Imam dovolj denarja za kupnjo tega letnika, ampak ga še ni mogoče navedeno. Lahko bi se nadali, če boste lahko pomočili pri naročilu?",transport_ticket,True
+"Želim poiskati letalsko bilet za potovanje iz Ljubljane v Berlin. Prosimo vas, da mi pomagate pri rezervaciji.",transport_ticket,True
+Želim zaželi letnik na Petrovo dnevanje iz Ljubljane v Bratislavo. Kdo me lahko pomaga pri rezerviranju?,transport_ticket,True
+"Rezerviram letnik za Parijs, prosimo, da me obvestite o možnosti izmenjanja datuma ali časa letenja.",transport_ticket,True
+Imam svakodnevno letovalnico iz Slovenije in bi rad potovalo v Rim. Ali ste imeli kakšni kurtižni tiki z manjšimi cenami?,transport_ticket,True
+"Nahajamo se z družino in želijo si rezervirati dve vozovnici za četrtok. Prosimo, da nas potrdite vendar?",transport_ticket,True
+"-- Našel sem lepa ponudba za letalski tiket, ampak ni ga več dostopno. Kako lahko še občasna kopija?
+
+-- Čisto nenavaden pridelek: mislim, da bo všeč novo zmagovalca loterije. Lahko me odgovorijo o možnosti za nakup letalskega bilaleta?",transport_ticket,True
+"Najprej začnem reči, da se mi ni znano, ali je mogoče prekiniti reserve prilepce za potovanje. Znam, da je treba določilaplačitev, ampak smo se stanili brez možnosti. Prosim, da mi pomagate pri resolvcijali tega problema.",transport_ticket,True
+"Priporočili mi so bili, da si vzamem poletno letalo za Berlin, ker je boljše za raziskovalna potovanja. Je ta možnost možna tudi za druga kraja?",transport_ticket,False
+Želim poiskat letnik za potovanje iz Slovenije v Barcelona. Kateri je najboljši način?,transport_ticket,True
+"Prosim vas, da mi pošaljete informacije o dostopnosti sedežev za letošnjo petek.",transport_ticket,True
+"Pomozite mi, da kupnem enodnevni vozni pas za čezvecer iz Ljubljane v Bologno. Cena mora biti razumljiva.",transport_ticket,True
+"Trenutno sem rezerviral hotel v Barceloni za en dan, ampak še ni reči o letalu. Ko lahko začnem s porabo letalskega biletka?",transport_ticket,True
+"Za koliko bi se cena povečala, če bi hotel sem dodatne storitve (bagazh, hrana...)? Prosimo, da mi podate informacijo.",transport_ticket,True
+Želim poiskati letalski bilet za potovanje iz Slovenije v Barcelono. Kateri je najboljši način da ga naročim?,transport_ticket,True
+"Imam namen odpotovati na teden dni iz Ljubljane v Pariz. Prosim, če ste mogli pripomočiti s rezervacijo letalskega bilaleta. --",transport_ticket,True
+"Requestujem resektno letalo za dva ljudi iz Zagreba v Rim. Čas odletu je danega dne ob 8:00 ure. Prosimo, podajte mi najnižjo ceno.",transport_ticket,True
+"Želim poiskat letalsko bilet za potovanje iz Ljubljane v Pariz. Prosimo, odgovorite na moje e-potrebščine.",transport_ticket,True
+Priporočili so mi druga avtobusna znamka za potovanje iz Zagreba v Celovc. Ali ste upravljalci tega načina transporta?,transport_ticket,True
+"Prosimo vas, da mi pošiljete ponudbe za letove od Slovenije do Španije med dnevi X-Y. Hči imam 2 leta starega otročka, torej sem potrebujo še dvakrat manjega prostora.",transport_ticket,True
+"Hvala za vašo pomoč! Potrebujo še en dan, da bi mi poslali informacijo o ceni letalskega bilaleta.",transport_ticket,False
+"Prosím, če je mogoče izračunati ceno letnika s popustom za članke Sodružstva Slovenskih Turističnih Društev.",transport_ticket,True

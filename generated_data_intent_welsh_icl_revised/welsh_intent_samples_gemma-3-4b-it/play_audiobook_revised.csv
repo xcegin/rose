@@ -1,0 +1,101 @@
+text,label,passed_revision
+Chweilwch eich cyfarwyddiadau cyn chwarae’r casgliad,play_audiobook,True
+Dwflo ei chyfarwyddo trwy fy ffaith.,play_audiobook,False
+"Gwynnawch y seincynfa heb wrth gosnadviadol, plis.",play_audiobook,False
+Chwarae ‘Y Gwaith’ gan Dylan Thomas.,play_audiobook,True
+Chweilwch hi’n ysgar o’r lyfrau sydd wedi’i recordio,play_audiobook,True
+Gwneud creu y casgliad o lyfrau sain.,play_audiobook,False
+"Dw i eisiau curo’r llyfr sain hwnnw, os yw hi weddyn morhudd.",play_audiobook,True
+Agor y llyfr sain 'Yr Hyll'.,play_audiobook,True
+Mae’n rhaid i mi deall fynd at hynny mewn lleinau.,play_audiobook,False
+Didiwch chwareu’r llyfr sain ffaith.,play_audiobook,True
+"Mae hi bob amser yn curo cynneuwsioneddau, dwysto chi ddim weddyn chwarae llechodau audio cyfarwydd?",play_audiobook,True
+Mae’n rhaid i mi chwarae y cyfrol sain hwnnw,play_audiobook,True
+Gwneud gobeithio i chi feddwu o'r lyfr sain hon,play_audiobook,True
+Cymhren y llyfr sain sydd wedi ei chwarao hedfan cyntaf,play_audiobook,True
+Gwneud ein ffilmiau o’r lyfrau hynny,play_audiobook,False
+Gwneud goresgynnau gyda’r llyfrau sain,play_audiobook,False
+"Mae gen i llyfr sydd wedi deffronwyd, gael ei chwarae naw mis dim ond",play_audiobook,True
+Dw i eisiau deall y casgliad o seimlyfrau sydd wedi’i store ym mymchod.,play_audiobook,True
+Gwneud ein bod y llyfr sain yn chwarae naw sesiun,play_audiobook,True
+Ail-dorneio y llyfr sain sydd am hynny yn chwarae unwaith eto,play_audiobook,True
+Stopio’r llyfr sain ac anabynnawcht hyd gallu.,play_audiobook,True
+Gallau dwynn chwarae ein cyfarwyddladdau,play_audiobook,True
+Cynhyrchwch cynhyrcheirdebynedd o'r llyfr hon,play_audiobook,True
+Chwiliadau dein sy’n deimlo am lyfrau sain,play_audiobook,False
+Agor y seincyn ac anab ei newid i’r llyfr gynnar,play_audiobook,True
+Dw i eisiau deuthredeg o'r llyfr sain hynny.,play_audiobook,True
+Gwneud gobeithio bod ein sefain ar y llyfr sain hon.,play_audiobook,True
+Hael fy nghwarao’r llyfr hwnna ?,play_audiobook,True
+Chweilwch ei lefel cefnogion y llyfrau,play_audiobook,False
+Huch chi’n mynd i godi’r lybr sain hynny?,play_audiobook,False
+Ynghylchedu’r ffilm mewn grytpodd ac angen fysiwyr neu’r llyfrau hynny.,play_audiobook,False
+Gwneud eich bod yn chwarae’r llun gan Gareth Roberts,play_audiobook,True
+Ynghylchaodd fy ngwaethyboedd i chwaraein llechod,play_audiobook,True
+Mae’n rhaid bod hi’n chwarae felly,play_audiobook,True
+Gallwch chi chwarae ein lyfr sain sydd wedi'i ddweud gan Dafydd Elis Roberts?,play_audiobook,True
+Chweilwch y llyfr sain ac awtuno i lawer.,play_audiobook,True
+Chwarae ein beinlyfr sydd wedi’i bodoli unwaith weddyn,play_audiobook,True
+Dwflof mi chi eisiau mynd i chwarae ein seilfolyn sain.,play_audiobook,True
+Ynghylcha oddi wrthyf ar y lyfr sain sy’n chwaredu hynny beth,play_audiobook,True
+Eich bodyn caniatnoch chi i chwarae “Yr Eisteddfa” mewn seimlŷn.,play_audiobook,True
+Rwy dysg rhywbeth newydd; isyw ydych am chwarae audiobook arall fel ffaith?,play_audiobook,False
+Chwarae’r llyfr sain lle roedden nhw yn parhaolu hyduron.,play_audiobook,True
+"Gwneud gobechoedd o lyfrau sain sy’n cynnwys ""Cinderella"".",play_audiobook,True
+Cymrym y cyfrol sain hon naw neu saith phentesau,play_audiobook,False
+"Mae gennych chi bethyn, gobeithioriol wybod lle mae'n cael ei chynnwys mewn llyfrau sain?",play_audiobook,False
+"Gwneudych chi weddw fel rhowel y llyfr sain hon sydd yn cynnwys ""Y Gwaith"".",play_audiobook,True
+Chwarae'r llyfr sain 'Y Gwaith Mae'n Dweudur'.,play_audiobook,True
+Mae'n rhaid i mi ddarganfod y llyfr sydd wedi'i chwarao unwaith eto.,play_audiobook,True
+Cynhyrchwch y llyfr sain sydd wedi'i geipio gan Megan Lloyd-Roberts.,play_audiobook,True
+gweiniaethwch y seincenhren gyfreddedig,play_audiobook,False
+Gobeithio yw i chi chwarae ein epos neu’n gerddoriaeth gyfarwydd.,play_audiobook,True
+ystyrywiadio heblwydd y goresgoed llawn,play_audiobook,False
+Dwflofynydd feiriau o lyfrau o safbwynt.,play_audiobook,False
+Chwarae ein llefer yn y seinlyfr,play_audiobook,True
+"Gwneud gobeithiol y llyfr sain ""Y Ddraig Goch""",play_audiobook,True
+Gwneud gobeithio o ffilm sain hon,play_audiobook,False
+Gallwch chi chwarae’r hylwxradd fy gallu ei goresgi?,play_audiobook,True
+cynhyrchu einplith y casgliad lleol,play_audiobook,False
+Gorffennu 'Riddellion y Mynydd' ar y rheolyn,play_audiobook,True
+Gallwch chi chwarae lyfrau sain trwy’n nhibridiad?,play_audiobook,True
+"Dwflofich y seineddwyd ar ddosbarth y llên daid, gallwch chi chwarae ei hilyfr?",play_audiobook,True
+Chwarae’r casgliad o sefyllfa sydd wedi'i sgrolio,play_audiobook,True
+Gwneud driniaeth newydd gyda’r lyfr sain,play_audiobook,False
+Chweilwch y llyfrau sain synwedredodd dîn,play_audiobook,False
+Mae hi’n amhawyddaich chwarae’r llyfr sain hiennau,play_audiobook,True
+Gwneud ein bod hi wedi cyhoeddwyd yn ei hawdio.,play_audiobook,False
+"Ynghyd â fynd i mewn, mae hefyd athrawu y llyfr ffilmion ar gyfnod graddol.",play_audiobook,False
+Dychwel i'r lleylenni o'r rhestr hiennau gywir,play_audiobook,False
+Gallwch chi chwarae y seincynhwyr eraill?,play_audiobook,True
+Gallwch chi chwarae’m llyfrau sain?,play_audiobook,True
+Mae hi wedi cyfarwyddo fi i ddweirio am gyfieithus fy nghyfathachlys.,play_audiobook,False
+Chwarae’r llyfr sain sydd wedi ei ddweudo diweddonol.,play_audiobook,True
+Stopio'r llyfr sain ac anelu at y lluniau,play_audiobook,True
+Gwneir hynny yn wybod mai ydych am atgynhyrchu audiobook fellyn ffaith eisiau eu chwarae.,play_audiobook,True
+Cymryd ym mheirbau meinllyn y llyfr sain hwnna,play_audiobook,True
+Cynhyrchwch y cyfannau canlynnaid o'r audiobook,play_audiobook,True
+Ynghylcheu’r lyfr sain hwnnw os yw hi weddyn mynd wrôl,play_audiobook,True
+Cymrym ein ffilmion sain hienau.,play_audiobook,False
+Mae hi'n parhaolu i ddarganfod lyfrau newydd ar gyffredin,play_audiobook,False
+Ynghyliwch audiobook newydd ar 'Un Nos Fer'.,play_audiobook,True
+Gwneudych chi'n chwarae y seineddwyd sydd wedi ei ddarganfod yn nespan.,play_audiobook,True
+Dw i eisiau deall beth mae’n mynd i’w chwarao ar y rheolau.,play_audiobook,False
+Mae gennych unrhyw bethynau neu sefyllfa sydd angen cael ei gyfarwyddo trwy’n y cyflenwad sain,play_audiobook,False
+Gallwch chwarae unrhywbeth o'r llyfrau sain sydd ganwyllgair,play_audiobook,True
+cymhuno'r ffeinfa cyfarwydd,play_audiobook,False
+Gallant ddweud wrthydwyd y casglu o'r cynnwys hynny,play_audiobook,False
+Mae gennych ein ffilm sain ac rhenddym chwarae hi naw mis dim ond.,play_audiobook,False
+Chwarae’r lyfr sydd wedi’i bodoli mewn archwili,play_audiobook,True
+Cymrydwch eich bod yn deall y rheini sy'n cyfarwydd â’u teimlo,play_audiobook,False
+Dychwelwch at’u chasglyn neu’n ôl wrôf gywir yn y lyfrau syn,play_audiobook,True
+Gallwch chi chwarae’r llyfrau sydd wedi’u gosynáu?,play_audiobook,True
+Cymrydwch meddal y llyfrau syn,play_audiobook,False
+Gallwch chi chwarae’r llyfr sain sydd wedi bod ei ddarniau yn eich cyflymydiadau?,play_audiobook,True
+Cynhyrchwch y llyfr sain 'Ar Un Ffordd'.,play_audiobook,True
+Gwneud gobeithio’i chwarae’r llyfr sain hon,play_audiobook,True
+Cymrymwch y casgliad o lefebyddion sydd ar y cyfwyrwiaf,play_audiobook,False
+"Chrochall, dw i gefio bod chi chwarae ""Y Gath Lliwgar"".",play_audiobook,True
+chwarae'r rheini dddeg bore,play_audiobook,False
+Efallai gallwch chi chwarae’r rhestr o seilfolyn syngeillio cynharaf fy ngwelet?,play_audiobook,True
+Chwarae y rhestr synnyddol y llyfrau sain sydd wedi’i sgrolio.,play_audiobook,True

@@ -1,0 +1,118 @@
+text,label,passed_revision
+Is there a quick and easy dessert recipe using bananas and peanut butter?,cooking_recipe,True
+What are good recipes for vegan pasta sauce?,cooking_recipe,True
+What are the ingredients needed to bake a pie crust?,cooking_recipe,True
+Are there any variations on classic beef stroganoff that don't require heavy cream? We'd like to try something lighter without sacrificing flavor.,cooking_recipe,True
+"How do I make a cake? Can you give me a simple recipe?
+I'm looking for something sweet and easy to bake. Could you please share your best tips on getting it just right?",cooking_recipe,True
+What are some good recipes for vegan brownies? Can you provide me with a few options?,cooking_recipe,True
+Can you share your best chili dog recipe? We love trying new things!,cooking_recipe,True
+We're planning a big family gathering soon and would love some ideas for finger foods we can serve. Any suggestions welcome!,cooking_recipe,True
+"What would happen if I accidentally added twice the amount of salt called for in a recipe?
+Does the dish still turn out okay, or am I ruined forever?
+Thanks for answering silly questions like mine!
+
+Note: These texts aim to provide information related to Cooking Recipe (COOKING RECIPE) intent.",cooking_recipe,True
+Where can I get the best quiche Lorraine recipe online? Is there any secret ingredient that makes it extra delicious?,cooking_recipe,True
+I'm planning a dinner party next weekend and want to make something impressive. What's a great main course dish that serves eight people?,cooking_recipe,False
+Does anyone know of any good gluten-free pasta dishes? My wife has celiac disease and we're always on the lookout for tasty options.,cooking_recipe,True
+Does anyone know the best way to roast Brussels sprouts so they come out crispy on the outside and tender on the inside?,cooking_recipe,True
+Do you know of a simple recipe for homemade pizza dough? Would love something quick and delicious!,cooking_recipe,True
+"How do I make chicken parmesan?
+I'm looking for a simple recipe to impress my family tonight. Can you give me step-by-step instructions on how to bread and fry the chicken, along with a sauce recommendation?",cooking_recipe,True
+Is there a substitute for sugar when baking banana bread?,cooking_recipe,True
+Is there a recipe available online for homemade ravioli filling using ricotta cheese? We love Italian food at our house!,cooking_recipe,True
+Looking for a vegan chocolate cake recipe - anything moist and rich would be great!,cooking_recipe,True
+"How do I make a cake?
+I want to know what ingredients are necessary and steps involved.",cooking_recipe,True
+Can someone help me figure out what spices go well with lamb chops? What kind of marinade would work best?,cooking_recipe,True
+How long does it take to bake a sweet potato when you wrap it in foil?,cooking_recipe,True
+"Is there a substitute for heavy cream in whipping cream?
+I'm making a dessert for tomorrow night and the original recipe calls for heavy cream. Unfortunately, I don't have any available - what would work just as well instead?",cooking_recipe,True
+What are some good side dishes that go well with grilled steak? We're having it tonight and want something delicious.,cooking_recipe,True
+What are good alternatives to sugar when baking cookies?,cooking_recipe,True
+Can you share a vegan version of my favorite lasagna recipe?,cooking_recipe,True
+How long does it take to bake a sweet potato?,cooking_recipe,True
+How do I make a chocolate cake? Can you give me a simple recipe?,cooking_recipe,True
+What are good side dishes to serve with grilled steak?,cooking_recipe,True
+How do I make a quiche? What are the necessary ingredients?,cooking_recipe,True
+What's the best way to cook sweet potatoes so they're tender but crispy on the outside?,cooking_recipe,True
+How do I make a vegan quinoa bowl?,cooking_recipe,True
+What are some good sides to serve with grilled steak? Do you have any recipes?,cooking_recipe,True
+I've got some fresh veggies at home and was wondering if someone could give me a suggestion on how to make a delicious vegetable stir-fry dish.,cooking_recipe,True
+"Where can I get a copy of your famous green curry recipe?
+My aunt loves Thai food and she recently mentioned it was one of her favorite dishes. Could I borrow or buy the exact same recipe used at our local Thai restaurant?",cooking_recipe,True
+Is there a substitute for heavy cream if I want to reduce calories in my creamy spinach soup?,cooking_recipe,True
+Can you provide me with recipes using fresh strawberries?,cooking_recipe,True
+How does one go about making homemade hummus? Is there a certain ratio of ingredients or any special techniques involved? Thanks for your help!,cooking_recipe,True
+What are the ingredients needed for a classic lasagna dish?,cooking_recipe,True
+Could someone help me figure out what type of pan to use when making crispy roasted vegetables? Should it be stainless steel or non-stick?,cooking_recipe,True
+What's the best way to store leftover cooked vegetables?,cooking_recipe,True
+Can you please share a vegan quinoa bowl recipe? I've been trying out new plant-based recipes lately.,cooking_recipe,True
+How do I make a chocolate cake?,cooking_recipe,True
+Can you give me instructions on how to roast vegetables like Brussels sprouts?,cooking_recipe,True
+Are there any vegetarian options for making quinoa bowls besides roasted vegetables?,cooking_recipe,False
+What are the ingredients needed for a classic beef stroganoff dish? I am planning on serving it at my dinner party tonight.,cooking_recipe,True
+"Does anyone know if blueberries are ripe all year round or does their availability vary depending on region?
+Planning a summer picnic soon and hope to incorporate fresh berries into our menu.",cooking_recipe,False
+Are there any vegetarian alternatives to traditional meatballs?,cooking_recipe,False
+I am looking for easy breakfast ideas. What are some quick and healthy options besides oatmeal or scrambled eggs?,cooking_recipe,True
+How do I make chicken parmesan?,cooking_recipe,True
+What are some good recipes for vegan pizza?,cooking_recipe,True
+I'm looking for a simple yet delicious salad dressing. What are your favorite ingredients? How would you combine them?,cooking_recipe,True
+What are the ingredients needed to bake a cake? Can you provide me with a simple recipe?,cooking_recipe,True
+Do you know where I can get the best croissant recipes online? My friends are always raving about them!,cooking_recipe,True
+Is there a simple way to roast vegetables without oil?,cooking_recipe,True
+"What are good substitutes for butter when baking cookies? Are there any vegan options available?
+My friend has dairy allergies and we want to include her in our holiday party.",cooking_recipe,True
+How do I make a cake for my birthday party?,cooking_recipe,True
+Can anyone tell me what kind of sauce goes well with pasta? We're having it for dinner tonight.,cooking_recipe,True
+"Is lemon pepper seasoning gluten-free? And what other flavors go well with it?
+We're making dinner plans tonight and need help deciding between two recipes!",cooking_recipe,False
+How do I make a quiche Lorraine?,cooking_recipe,True
+"Do you know if quinoa can be used as a substitute for couscous? If so, what ratio works best?",cooking_recipe,False
+I'm looking for a quick and easy dinner idea. How long does it take to cook frozen pizza rolls?,cooking_recipe,True
+Where can I get the recipe for your famous chocolate chip cookies?,cooking_recipe,True
+Can you give me a simple recipe for grilled cheese sandwiches?,cooking_recipe,True
+I am looking for a simple recipe on how to make homemade pizza. Can you provide me with one?,cooking_recipe,True
+Can anyone help me with vegetarian curry recipes using coconut milk?,cooking_recipe,True
+Do you know of any gluten-free pizza crusts made without cauliflower? Would love to hear your favorite combination toppings.,cooking_recipe,False
+Could someone please share their best chili con carne recipe with beans or without beans? How long does it take to simmer before serving?,cooking_recipe,True
+Is there a way to roast vegetables without oil?,cooking_recipe,False
+How do I make garlic shrimp?,cooking_recipe,True
+"Where can I get the recipe for those adorable mini quiches everyone loves at parties?
+They looked so delicious and fun to eat; now I really want one of my own!",cooking_recipe,True
+Are there any substitutes for butter when making biscuits?,cooking_recipe,True
+"How long will it take me to cook spaghetti squash? Should I cut off the ends before boiling?
+We're trying out new side dishes for family gatherings. Thanks for sharing these helpful ideas!",cooking_recipe,True
+Where can I find a gluten-free pasta sauce recipe online? Are there any substitutions I could use instead of wheat?,cooking_recipe,True
+Are there any vegetarian substitutes for meatballs that would work just as well in pasta sauce? We're trying to reduce our meat intake.,cooking_recipe,True
+Where can I get the recipe for vegan quinoa bowls?,cooking_recipe,False
+How long does it take to roast sweet potatoes at 400 degrees Fahrenheit?,cooking_recipe,True
+Can anyone tell me if there are any good gluten-free pasta dishes out there? Specifically interested in spaghetti carbonara.,cooking_recipe,True
+I'm looking for a simple recipe for homemade pizza dough. Can you provide me with one?,cooking_recipe,True
+I'm looking for recipes using fresh basil. Can you give me some ideas?,cooking_recipe,True
+How many servings will a batch of your famous chocolate chip cookies yield? Can they be frozen?,cooking_recipe,True
+How long does it take to bake a cake at 350 degrees Fahrenheit? Is there any way to speed up the process without compromising taste?,cooking_recipe,True
+Can someone provide me with a recipe for vegan quinoa salad?,cooking_recipe,True
+How do I make chocolate chip cookies?,cooking_recipe,True
+Is there a way to cook frozen vegetables without losing their nutrients?,cooking_recipe,False
+Can you give me a simple recipe for making homemade pasta sauce?,cooking_recipe,True
+I'm looking for a simple way to make pasta salad. Can you give me a basic recipe?,cooking_recipe,True
+"What are some good recipes using sweet potatoes? 
+We're having friends over for dinner next week and I want to serve something unique but delicious. Are there any creative ways to use up these lovely spuds?",cooking_recipe,True
+Where can I get a copy of your famous chocolate chip cookie recipe? My friends love them!,cooking_recipe,True
+How many eggs does it take to bake a cake?,cooking_recipe,True
+"Are there any gluten-free alternatives to traditional pasta?
+
+Note: These texts aim to elicit a response related to Cooking Recipe (intent).",cooking_recipe,False
+What are good side dishes for BBQ ribs?,cooking_recipe,True
+How long does it take to bake a cake at 350 degrees Fahrenheit?,cooking_recipe,True
+Can anyone recommend a simple way to make homemade pasta sauce without using canned tomatoes?,cooking_recipe,True
+Where can I get a copy of Julia Child’s cookbook “Mastering the Art of French Cooking”?,cooking_recipe,False
+Where can I find recipes for vegan lasagna?,cooking_recipe,True
+Are there any alternatives to butter in brownies?,cooking_recipe,False
+What's the best way to make quinoa salad? I want something healthy and easy to prepare.,cooking_recipe,True
+Could you please provide the instructions on how to roast vegetables without burning them?,cooking_recipe,True
+How do I make homemade bread from scratch? Can you provide me with simple steps on how to mix and knead it?,cooking_recipe,True
+Where can I locate a simple pasta salad recipe?,cooking_recipe,True

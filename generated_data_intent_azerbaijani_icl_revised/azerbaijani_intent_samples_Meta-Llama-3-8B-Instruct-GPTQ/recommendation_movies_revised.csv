@@ -1,0 +1,101 @@
+text,label,passed_revision
+Mən yeni kino ailəm. Sizə hangi filmləri tövsiyə edə bilərsiz?,recommendation_movies,True
+Bu gecə filme girmək üçün size ne zaman keçən film təcrühünddür?,recommendation_movies,True
+Təkrar film seansı üçün hazırlaşın. Biz sizi bu geysə film saati verməkdəyiz.,recommendation_movies,False
+Filmi mərcanlıqlarını tapın. Mənizin hal-hazırkı vəziyyətini qeyd edin. Mənim üçün recomend movies.,recommendation_movies,True
+Mənim filmdə oxuduqlarım. Mənimfilmini qazandığım günümü sayılır. Sizə aşkın filminin adını demək isterəm: ?,recommendation_movies,False
+"Yeni filmlərin yayıldığı yeriniz var mı? Bizə verilməlidir ki, orada neçə filmdə nümayish olur?",recommendation_movies,True
+Mənim dözülüb yeni çox sevimli filminiz olan rekomendasiyasını istəyirəm. Yaxşı drama filmini tavalluduna verə bilmisən?,recommendation_movies,True
+Filmlərinizə uyğun rekomendasiyasını istəmirsiniz? Mənim filmlərimiz çoxlu və incədir. Mən size dramatik filmdən daha azərbaycanlı filmini önə Çəkib.,recommendation_movies,True
+Mən yeni kino açılışına bakimdiykini var. Yeni kinoda hansı filmlər nümayiş olur?,recommendation_movies,True
+tövsiyə et dinamik filmini. Həmişə yeni və çox güclü filmlərimiz var.,recommendation_movies,True
+Bütün dostlarım filmdə birləşdirildiyimi yazırdilar. Bizim sinfin filminin adını dəyməsizin? Yaxşı filmsiz bizim sinfdaşlarımızla birlikli idilərik.,recommendation_movies,False
+"Əksinə gününü keçmiş, dünənki kino saati sizin üçünüzdür. Keçən gecəlik filmini tövsiyə et!",recommendation_movies,True
+Mənim filmdə bəyəndiyim sübutlar filmi tanıtdırın. Məniz daha yaxşı rekomendasiyasını vermək istəyirsənsə?,recommendation_movies,True
+Sizə filmdə baxmağa vaxt tapmadım. Bir filmini tövsiyə edin! Mən drama sevir.,recommendation_movies,True
+Ən yeni çıxan və populyar olan filmlərdən sizin üçün maraqlı və interesant olanlarını öyrəndirməyimiz mümkün.,recommendation_movies,True
+Size yaxınlaşdırılan kino teatrindəki filmlərin siyahısını bildirmək istəririk. Böyük seanslar our new movies are waiting for you!,recommendation_movies,True
+"Sizi daha çoxlu müxtəlikləriniz var. Yaxşı dramasına tövsiyə etmirsinizsə, bu gecə film saatchacağınızdan xahirolmuşsunuzdur.",recommendation_movies,True
+Film seansına hazirlaşırsınız? Keçən gün olan filminizin adını bildirməlisiniz?,recommendation_movies,True
+"film seçməkdən irəliləyirsiz, amma, aşiqlik ve kepselli arasında müsbit filmdən xahiş edilir.",recommendation_movies,True
+Fildeniz axşam? Ben size “Yeni Günə” və “Sevincinin səsinə” filmlərinə davə etməkdəyəm.,recommendation_movies,True
+Filminizi rekomendasiya edin! Bəlkə də bizə müsbit fikir yetirmirlər.,recommendation_movies,True
+Bir gün azar keçib öz filminiz vardı. Biz size yeni filmlərin möhürünü təklif edərik.,recommendation_movies,True
+Filminizin sonunda sınaqları oxumalıdırmısaq? Filmini playbacka qəbul etməliyəm.,recommendation_movies,False
+Filminiz burda? Size film tanıtması lazım? Ben size dostu “Kötülük” və “Gözəllik” filmlərinə referans verə bilərim.,recommendation_movies,True
+BƏYANÇAǵIM BIR FILMI OYNATMAQ İSTƏRİM. YENİLƏN FİLMLƏRDƏN TÖVSIYE ET.,recommendation_movies,True
+Yeni filmlərə can atan olan insanınız varsa biz size kimi xüsusi filmlər təklif edərik.,recommendation_movies,True
+(Note: The above texts are written in Azerbaijani and have an intent of recommending movies.),recommendation_movies,False
+Kinofilmi tanıyırdığım zaman səhralar çoxlu sayda filmdə olurdu. Sizə kino ekranlarında növbəli olan filmləri bildirə bilirsiniz?,recommendation_movies,True
+bəyənəcəyim filmini çox seyr edin. Böyülər filmlərinizi alimdə pəsəndirlərmi?,recommendation_movies,True
+Size kino-teatrindəki filmlərin siyahısını verməlidirsiz?,recommendation_movies,True
+Sizin üçün ideal olan filme dair məziyyətinizi tapınalayırıq. Bəlkə sizin üçün uygun olan filmdən danışmalarımız olur.,recommendation_movies,True
+"kinoteatrın zaman planını bildirmək istiyansiniz? Onda, biz sizin üçündə filminizin durumunu bildirmək üçün var.",recommendation_movies,True
+Bakiy cinomatografiyalarda hali hazırkı filmlərinizi görə bilmisini?,recommendation_movies,True
+"Film axundunuza kömək etmək istəyirsiniz, amma hansı filmlərini seçim edilsin? Mənim sizə hal-hazırkı filmlərin siyahısını verə biləricəm.",recommendation_movies,True
+Film seyrini planlamaya vaxtınız vardır. Rəhbəri dramalarınızı möhkəm saxın.,recommendation_movies,True
+Filminiz varsa size tövsiyə etmək istəriyyam. Mənimfilmini də göstərməliyi var.,recommendation_movies,True
+Sizin istifadəsiz vaxtınızda yeni kinofilmlərinizi biz size müraciət edirik. Biziz dramatik filmləri sizə təklif edirik.,recommendation_movies,True
+Sizə filmlərdə yeni filmlər tapmağın yoludur. Mənim sizə fəaliyyətinizi texnikası film təcrühündür. Hansı filmlərə baxılır?,recommendation_movies,True
+Bəri sizin filmünüzün adı nedir? Böyükdə olan və yaralayanlar üçün filmsizin adını öyrənmək istərim,recommendation_movies,True
+Filminizə oxumam. Sizinki yeni roman filmində çox sevimli rolunu ifa edirlərmi?,recommendation_movies,False
+"Bu axşam filmsalasında yeni çox populyar olan ""Star Wars"" filmindən tövsiyə edirlər?",recommendation_movies,True
+Mənim kino ilə tanışlıqdan sonra yenilənməkdəyim. Sizin üçün məşhur fantastika filmlərin adını verməyi bacarısınız?,recommendation_movies,True
+CinemaCity-də hansı filmlərin nümayişi olur? Xalqların favorit filmlərinə maraqlıam.,recommendation_movies,True
+Tövsiyə etdiyumiz həyatla bağlı filmlər səhralarində sizin üçün ola bilir. Bu gününkin filmini tutmuşum.,recommendation_movies,True
+Filmi təklifi etmək istirsəm? Mənim sevdiyi janrı dramadır. Yaxşı dramasını tövsiyə et!,recommendation_movies,True
+size dramatik filminin rekomendasiyasını etmək istiyansınız? Mənim qrupumun sizin üçündə drama janrı üzrə filmləri rekomendasiya edəcəyi.,recommendation_movies,True
+Mənə yaxın filmlərdə olan sivilizasiyasına da tövsiyə etmisiniz. Mənə yaxın cinema-da hansı filmlər nümayişim olur?,recommendation_movies,True
+Birfilm tamaşəsi vardır. Size rekomendasiyasini verməkdəyimsəz?,recommendation_movies,True
+Sizin üçün dramatik filminiz varsa biz ona aid dramasını tövsiyə edərik.,recommendation_movies,True
+Filmi rekomendasiyasına aid sonra keçmiş günün axşamını dəyişdirə bilməsizin.,recommendation_movies,True
+Birinci xüsusi güneçə film saati var. Siz üçün romantik dram filmlinin adı verməyi bacarısınız?,recommendation_movies,True
+"Mənim filmlərimizi bilirsiniz? Rəsmi vəziyyətimizə görə, recommendations_movies İstifada edirlər.",recommendation_movies,True
+Əslən mənim səyahətim zamanı filmim olsun. Sizin filminizi rekomendatsiyalarınızdan almaq istərirəm.,recommendation_movies,True
+Film seçimi sizin üçün çox qəddar vacibdir. Size həmin günün axşamını dəyişdirə bildiyinsənsiz?,recommendation_movies,True
+"Film seansına gedən zaman, bizimkin ekranında çoxlu film vardır. Bu filmsizə aid olan sinfinizə kecirilməkdir.",recommendation_movies,True
+Məncəliniz var? Yaxşı filmdə böyük rol oynamayan film təklifi etmək istəyirsən?,recommendation_movies,True
+Bu gecə sinema salonunda Hansı filmlər möhkəmədir? Məncəlikimdə yenilərini xahirolu izləmək istəriyam.,recommendation_movies,True
+"Mənim kinoexibiitoru var. Belə ki, sizkin filminizini tövsiyə etməlisizmi?",recommendation_movies,True
+Mənim kino klubumun səyahətində möhtəlif filmlər var. Sizə möhəndələrini tövsiyə edərik.,recommendation_movies,True
+Məncə səni dramatik filmlərin böyük fanıdır. Mənə yaxşı dramatic movie təklif edin.,recommendation_movies,True
+Film axtarışınızda kömək etmək üçündürüz. Size rəngin film paketini təklif edərik.,recommendation_movies,True
+Sizin hazirladığınız film siyahına yenilənməlidir. Məni dəqiqləşdirənizi verin.,recommendation_movies,True
+Metropolun ekranlarında yeni yayımlanan filmlərin siyahısını almağa çalışırım. Nə varsa sizə bildirmək.,recommendation_movies,True
+Sizin üçün yaxşı fantastik filmini tövsiyə edin! Bəlkə də bizə heyrət yetirmirlər.,recommendation_movies,True
+Filminizi seçmək istədiyinizdirsizin? Mənim size yaxşı dramatik film təklifi etmək istəricəm.,recommendation_movies,True
+Biz həmişə sizinlərimizi filmdə oyuna bilirik. Sizin filmdə oyna biləcəyinz?,recommendation_movies,False
+Sizin kino səfəriniz zamanı sizinə yeni filmlərin nümayişi ilə tanış olaçılarsınız. Birinci günə müsbit keçmək üçündür.,recommendation_movies,True
+Cinema az sonra açılır. Nə zaman film nümayişi başlayacaqdır? CİNEMASINDA hangi filmlərə dövüşür?,recommendation_movies,True
+filmi rekomendasiya etmək istiyamsan? Mənim üçün dramatik filmini tövsiyə edin!,recommendation_movies,True
+Size kino salonunda növbəli filmlərinizi görə bilirsinizmi? Mənim filmlərimizin siyahısını görməksiniz!,recommendation_movies,True
+"Film axşamını keçirdiyim zaman, sizin rekomendasiyasına ehtimal edilir.",recommendation_movies,True
+filmi təklifi vermək istərisəniz? Mənimə yaxşı action-moviesu verin.,recommendation_movies,True
+Olanda internete girmək vaxtı var. Film salasındakı yeni filmləri görməyi istərim. Sizə saytunuzdan xahiyyəli filme tövsiye versiniz?,recommendation_movies,True
+"Bu gecə, gecə saatlarında yenilikçi film axşamının olduğunu bildirmək istəricəm. Sizin ətrafdakı kinodrama-nın hansını oyununu əksərdilməkdir.",recommendation_movies,True
+Filmizi gorusmek isteyirsizmi? Ben size “Aşkabulağı” və “Cəldək” filmlərinə bəhs edə bilməyəcəyam.,recommendation_movies,True
+Sizinə dramatik filmini rekomendasiyasını istəyirlisiniz?,recommendation_movies,True
+Mənim sevdiyi janrı dramadır. Mənə dördrəklik dramatic film təklif edin.,recommendation_movies,True
+"Yenidən sinema zalında yeni filmləri görmək üçündürsə, mənim size biznesini tapşırıram.",recommendation_movies,True
+Filminizə dairbaşlılığınızı qoruyun. Məniin üçün romantic comedy filmsinin yeni mövsümü kimi ilk dəfə görmək istiyam.,recommendation_movies,True
+Film seyrini edəcəyiniz gün gündəlik hayıldır. Sizin üçün dramatik filmləri tövsiyə edərik.,recommendation_movies,True
+Filmi gündəlik künciyimizə dəyişdirilir. Filmi görə bilməyiniz onsuz olmaz.,recommendation_movies,False
+Filmi tapınalara çağırdığınız zaman hansı filmlər göstərirsiniz?,recommendation_movies,True
+Bakıda yerli cinema-də nümayişim olan ən populyar fantastik filmdən bəhsedilir. Sizə xahiyanlıqla verirlər.,recommendation_movies,True
+"Əyləncəlik üçündürsə, mənim size film təklifi edə bilmək olacaqdır. Film seyrininiz üçün daha yaxşı alternativaları götürəcəyəm.",recommendation_movies,True
+Mənim sevimiləriniz var mı? Filmi möhür kimi daim razılığa gəldiyim. Rəhmətə əziyyət Film həmişədir.,recommendation_movies,True
+Filmlərinizə uyğun seçim etmək istəyirsizmi? Mən sizə recomend movies təklifi et.,recommendation_movies,True
+Mənim işimi lazımdır. Siz filmməziyyət möhürümü istəyirsiz? Mən size recommend_movie etmək istəyirəm.,recommendation_movies,False
+"Ən yeni filmlərə dair informasiya tapınacaqsınız, amma məncə film nominaclarına ehtiyyaçınız qalmır. Size hansı film seyr edirlər?",recommendation_movies,True
+Azərbaycanın ən populyar kinofestivalında iştirak edən filmlərin siyahısını bildirməlisindir?,recommendation_movies,True
+Əyləncəsiz axşam keçirəcəyinizdə hansı filmləri görürsünüz? Mənim üçün yaxşı aksion filmlinin adı versən?,recommendation_movies,True
+Təklifi edin! Film seçimi üçün sizə kömək edilməlidir. Ben size “Yaşamın sirləri” və “İnsanın adı” filmlərinə təklif edə bildiyim.,recommendation_movies,True
+Gecə çərə zavodunda hansı filmlər göstərilir? Məncəlikimdə yeni filmlərin premiyeralarını görürəm.,recommendation_movies,True
+"Size yeni film alaşdırmasını önə Çəkiləbiləriykam. Filminizə uyğun seçimimizi belə qəbul edin: ""Mənə baxmağım üçün yaxşı drama təklif edə bilərsən"".",recommendation_movies,True
+Gecə filmsizimiz çox qısaldı. Hansı filmləri yayınlar?,recommendation_movies,True
+Filminizə yeni filmlərin və ya qəhrəmanların seçimi ilə bağlıdır? Mənim seçimiminizin sizə köməkçi olacağını bildirmisin.,recommendation_movies,True
+Bu gecə film saati var mıdır? Böyürəcəyiniz filminin adı bildirilsin.,recommendation_movies,True
+"Əslində, sizə qəbul etmek istədiyiniz sinema filmini tövsiyə edin. Mənim fikrimcə, ""Sevgili"" və ya ""Görüş"" filmləri çox yaxşıdır.",recommendation_movies,True
+Sizin qrupunuzun filmi nədir? Mənə onu görürəm!,recommendation_movies,False
+"Filminizi seçməyi qərar verdinizmi? Kinoteatrda növbəti güzərdə çox sevilmish rom-komediyalardan biri olan ""Sakit"" filmi haqqında xəbər alacam.",recommendation_movies,True
+Filmi gündəlik günümüzdə izləmək istərirəm. Siz üçün yaxşı romantik komediyalar təklifi edə bilərsən.,recommendation_movies,True

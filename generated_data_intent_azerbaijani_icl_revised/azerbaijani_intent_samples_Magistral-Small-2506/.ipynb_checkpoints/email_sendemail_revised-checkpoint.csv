@@ -1,0 +1,101 @@
+text,label,passed_revision
+layihənin apardığı işçi qüvvəsinin sayını bildirən məktub göndər,email_sendemail,True
+iqin emailine cavab tapin,email_sendemail,True
+zəhra üçün hesabat emailini yolla,email_sendemail,True
+men yeniyen qeydiyyatciga email gondermek isteyermem,email_sendemail,True
+alisa bu email ünvanına email göndər,email_sendemail,True
+"exa, Emaili bu yeni ünvana göndər: info@example.com",email_sendemail,True
+zehmet olmasa ailime novbetici dediklerimini email ile gonder,email_sendemail,True
+"hmet olmasa, aliye icra olunan isler haqqinda emaille melumat versin",email_sendemail,True
+ləyə vacib məlumatları öyrədən bir email yaza bilərsən?,email_sendemail,True
+nurlana mükafat haqda email at,email_sendemail,False
+bu ayın hesabatını kolleqama göndərin,email_sendemail,True
+elnurun emailinə Cavab Yaxşı olacaq,email_sendemail,True
+"hiş edirəm, işdən gəlmiş mükafatlarımızı övladlarına email vasitəsi ilə göndərin",email_sendemail,True
+Ailəmə bu ayın planını izah edən e-mail göndər,email_sendemail,True
+lilə müqaviləni göndər,email_sendemail,True
+fuzulunun poçtuna cavab yaz,email_sendemail,True
+gülə elektron poçtu göndər,email_sendemail,True
+ləmə səhhət barədə sualları soruşan email göndər.,email_sendemail,True
+rifnaməyə cavab vermək üçün mehriban bir email redaktə edin,email_sendemail,True
+bu üniversal email ünvanına mesaj göndər: info@misol.com,email_sendemail,True
+"poçtu Gülçöhra ya send. Hər hansısa bir yenilik var? Sevinclərlə, Arif",email_sendemail,True
+zuya email cavab ver,email_sendemail,False
+nim dostuma vacib məlumatları bildirən email göndər,email_sendemail,True
+arzuya bayram təbrikləri ilə bir email göndər,email_sendemail,True
+"lütfən, kollegalarımın gələcək toplantının tarixini email vasitəsi ilə bildirin",email_sendemail,True
+cımızın anadonduzu gündönümündə hədiyyələrini siyahısı email ilə göndərin.,email_sendemail,True
+zəhmət olmasa valideynlərimə vacib məlumatları email vasitəsi ilə göndər,email_sendemail,True
+mükafatlandırılmış müştərilərə təşükür məktubu göndər,email_sendemail,True
+Elnurun emailində cavab yaza bilərsin?,email_sendemail,True
+"poçtu nurlana göndər, ona sonuncudan sonraki layihələr barədə danışırsan, səlamlar, elnura",email_sendemail,True
+e-poçtu Gülü var idi siz sonuncu layihənin yeniləşdirmələrini göndərin sevgi ilə toma,email_sendemail,True
+mən yeni sifarişçi üçün təsdiqləmə email-i göndərin,email_sendemail,True
+arzuya əhalinin yığcamlığını izah edən məktub göndər,email_sendemail,True
+məlumatları Elnarın email ünvanına göndər.,email_sendemail,True
+zühürəyi email yolla,email_sendemail,True
+mənim iş yerimdən yola çıxdığım barədə ailəyə email göndər,email_sendemail,True
+lumatsiz ucun menu layihesindeki deyisiklikleri izah eden email gostersin,email_sendemail,True
+şirkətimizin rəhbəri üçün vacib məlumatları email ilə paylaş,email_sendemail,True
+timəyə bir mesaj göndər,email_sendemail,True
+hraya tədbirdə iştirak üçün dəvətnaməni email ilə göndər.,email_sendemail,True
+"Bu müddətdə hər hansısa yeniliklər varsa, mənə e-maillə bildirin",email_sendemail,True
+zuya cavab vermək üçün elektron poçtu aç.,email_sendemail,False
+diqəyə gələcəyi barədə xəbərdarlıq etmək üçün email yaza bilərsinizmi?,email_sendemail,True
+mənim valideynlərimin sağlığını soruşturan email göndər,email_sendemail,True
+arzuya müraciət edən məktub yola sal,email_sendemail,True
+xanın emailinə cavab yaza,email_sendemail,True
+hraya müvəfəqat email göndər,email_sendemail,True
+məni sadələşdirilmiş formatda dəvət məktubunu email kimi göndər,email_sendemail,True
+ünüzü dinləyici olaraq danışıqların qənaətini email formasında göndərin,email_sendemail,True
+mənim dostumuna tədbirdə nə vaxt olacağını soruşan email göndər,email_sendemail,True
+zuya email cavab verin,email_sendemail,True
+Mən bir dostuma email göndərməyə cəhd edirəm,email_sendemail,True
+sifarişiniz barədə məlumat göndərin,email_sendemail,True
+nurun elektron poçtu adına Cavab yaz,email_sendemail,True
+elnurun emailine cavab ver,email_sendemail,True
+ləmizin son yığıntısının detallarını izah edən email göndərin,email_sendemail,True
+məktubunuzu elnura cavablaşdır,email_sendemail,True
+ləmə vacib bir məlumat göndərmək istəyirəm – zəhmət olmasa bunları email formasında hazırlayın.,email_sendemail,True
+"exa, bu yenicə əldədik email ünyanına məktub göndər.",email_sendemail,True
+hra email göndərin,email_sendemail,True
+hmet olmasa Raminə bu həftənin tapşırıqlarının siyahısını email vasitəsi ilə göndər.,email_sendemail,True
+liyyənin doğuş günü müraciatını email yollamaq istəyirəm,email_sendemail,True
+ayın hesabatını firmanın rəhbəri ilə paylaşmaq üçün email yaz,email_sendemail,True
+mən yeni sifarişçi üçün email göndərmək istəyirəm,email_sendemail,True
+hmet olmasa Qurbanın elektron poçtu ilə əlaqəyə çıx,email_sendemail,True
+aili Günay adresinə göndər,email_sendemail,True
+alexa emali bu yenyi email unvanina gonder,email_sendemail,True
+anara yaşa yeddi il olanda mükafat alması haqqında email göndər,email_sendemail,True
+oçtu gəldiyini artıq öyrəndinizmi?,email_sendemail,True
+ləyə bayramda neçə nəfər olacağını soruşan mesajı email şəklində yolla.,email_sendemail,True
+ili bu yeni ünvana göndər: info@example.com,email_sendemail,True
+xsi bir sinifde oxuyan telebeyi tehlukesiz internet istifadesi haqqinda aglanta email yaza,email_sendemail,True
+"zəhmət olmasa, kar vana layihəsi barədə məlumatları email vasitəsilə göndər",email_sendemail,True
+"hmət olmasa, iş yoldaşımız Faiqa üçün qeyri-rəsmi bir məktub hazırlayın.",email_sendemail,True
+mən yenicə bir müşteriyə email göndərməyə cəhd edirəm,email_sendemail,True
+nura layihədəki dəyişikliklər barəsində məlumat vermək ücdün email yaz.,email_sendemail,True
+zdən əlavə etdiyiniz sənədləri mənə emaillə göndərin,email_sendemail,True
+nura cavab verməli olsam?,email_sendemail,False
+arzuya əvvəlcə düzgünlüyü yoxlayan sonra da göndərilən email yaza bilərsiniz?,email_sendemail,True
+menim dostuma bir email göndər,email_sendemail,True
+mənin dostuma yeni bir video linkini email vasitəsi ilə göndər,email_sendemail,True
+tfen cəmiyyətə gələcək toplantının detallarını email ilə göndər,email_sendemail,True
+ləmə bir neçə şəkil göndər,email_sendemail,True
+ena üçün indi yaranmış hesaba təsdiq linkini email yollamaq lazımdır.,email_sendemail,True
+nim dostuma ilkin mütəxəssislərin siyahısını yolaqdan email vasitəsi ilə göndər,email_sendemail,True
+Siz bu məlumatları Məryəmə email vasitəsi ilə ötürə bilərsinizmi?,email_sendemail,True
+məni izah edən informasiya maili göndər,email_sendemail,True
+arzuya cavab verdiyini bildirən email yaz,email_sendemail,True
+ailini Ramana göndərin.,email_sendemail,True
+zə müraciət etmək üçün sistematik şəkildə məlumatları email vasitəsi ilə ötürmək lazımdir,email_sendemail,False
+menim ailime nece olduqlarini sorusan email gonder,email_sendemail,True
+lütfen övladımız üçün qadağan edilən məhsullar barədə məktubla məlumatlandır,email_sendemail,True
+Zəhra yaşa bir teşekkürname e-poçu göndər,email_sendemail,True
+mən yenidən sifarişçiya email göndərin,email_sendemail,True
+gunaya email gonder,email_sendemail,True
+sistenta bu yeni şirkət üçün email göndər,email_sendemail,True
+tfen canımın əminolunması üçün bu həftənin planını imailə yollayın,email_sendemail,True
+ail vasitəsi ilə Raminə təklifimizi yollamaq lazım,email_sendemail,True
+"hmət olmasa, ailəmə gecikmə səbəbi ilə barədə emaillə xəbərdarlıq et",email_sendemail,True
+emaili novruzun telefon nömrəsinə göndər,email_sendemail,True

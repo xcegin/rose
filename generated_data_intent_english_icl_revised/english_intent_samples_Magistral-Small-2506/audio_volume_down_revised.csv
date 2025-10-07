@@ -1,0 +1,127 @@
+text,label,passed_revision
+That’s too earsplitting—lower it.,audio_volume_down,True
+It’s way too high-pitched,audio_volume_down,False
+the audio's overwhelming me right now—would you dim it a bit?,audio_volume_down,True
+please dim the sound level,audio_volume_down,True
+"if possible, dial back the decibels",audio_volume_down,True
+Volume’s blaring—reduce it now!,audio_volume_down,True
+Please make it less noisy.,audio_volume_down,True
+could you speak softer?,audio_volume_down,False
+make the speakers quieter,audio_volume_down,True
+can I ask for a softer voice?,audio_volume_down,True
+Turn down the volume.,audio_volume_down,True
+lower the volume,audio_volume_down,True
+lower the music,audio_volume_down,True
+please bring down the sound level,audio_volume_down,True
+I'd like the audio to be softer,audio_volume_down,True
+Turn it down a bit,audio_volume_down,True
+Can you lower your voice?,audio_volume_down,False
+is there any way we could make this quieter?,audio_volume_down,True
+can you lower your voice?,audio_volume_down,False
+Let me hear this at a lower pitch.,audio_volume_down,False
+"can't hear myself think, reduce the volume",audio_volume_down,True
+I'd like it softer if possible,audio_volume_down,True
+the sound is too high,audio_volume_down,True
+lower your voice output,audio_volume_down,True
+the volume is high,audio_volume_down,False
+can you turn it down?,audio_volume_down,True
+"lower the music volume
+the sound level is high
+could you make it less noisy?
+reduce the speaker output",audio_volume_down,True
+decrease the audio level,audio_volume_down,True
+"Decrease the audio level.
+Can you make it less noisy?
+Lower the sound output now.
+It's blaring—reduce the noise.
+Turn the volume lower on this device.
+The current volume is excessive; bring it down.",audio_volume_down,True
+decrease the volume slightly,audio_volume_down,True
+It's too loud; could you decrease the volume?,audio_volume_down,True
+The noise level is high—lower the volume.,audio_volume_down,True
+"this is too loud, could you tone it down?",audio_volume_down,True
+"the music is blasting, reduce the volume",audio_volume_down,True
+keep your voice down,audio_volume_down,False
+reduce the output level,audio_volume_down,True
+Could you soften the tone slightly?,audio_volume_down,True
+lower the audio volume slightly,audio_volume_down,True
+Less volume would be better,audio_volume_down,True
+I'd like the sound level to go down,audio_volume_down,True
+It's quite noisy here; could you reduce the volume?,audio_volume_down,True
+"the music is blasting, could you tone it down?",audio_volume_down,True
+I can't hear myself think—lower the volume,audio_volume_down,True
+could you tone it down?,audio_volume_down,True
+the volume is too high; can you adjust it?,audio_volume_down,True
+could you dim the volume slightly?,audio_volume_down,True
+"the music is too noisy, turn it down",audio_volume_down,True
+Please adjust the sound level downward.,audio_volume_down,True
+reduce the volume level,audio_volume_down,True
+The music's too noisy; make it softer.,audio_volume_down,True
+adjust the volume downward,audio_volume_down,True
+reduce the noise level,audio_volume_down,True
+"the music is too loud, can you turn it down?",audio_volume_down,True
+could you make it less noisy?,audio_volume_down,True
+Volume's up high—bring it back down.,audio_volume_down,True
+make it less noisy,audio_volume_down,True
+lower the speaker output,audio_volume_down,True
+"Lower the volume
+
+The sound is too high, can it be reduced?
+
+Make it less noisy here
+
+Turn down the noise level
+
+It's very loud, decrease the volume",audio_volume_down,True
+The sound level feels high; can we adjust it?,audio_volume_down,True
+Mind turning the music softer?,audio_volume_down,True
+Can you make it less noisy?,audio_volume_down,True
+Please soften the tone,audio_volume_down,True
+I can't hear myself think—reduce the noise level,audio_volume_down,True
+it's too loud over here,audio_volume_down,True
+the music is blaring; bring it down,audio_volume_down,True
+can you tone it down?,audio_volume_down,True
+Reduce the speaker output slightly.,audio_volume_down,True
+decrease the volume,audio_volume_down,True
+I can't hear myself think; turn it down,audio_volume_down,True
+"quiet down, this is disturbing",audio_volume_down,True
+"the music is too loud, lower it",audio_volume_down,True
+turn off the volume,audio_volume_down,False
+would you mind reducing the background noise?,audio_volume_down,True
+can you make it less noisy?,audio_volume_down,True
+turn it down a bit,audio_volume_down,True
+could you turn down the noise?,audio_volume_down,True
+could you decrease the sound level?,audio_volume_down,True
+reduce the noise,audio_volume_down,True
+could you lower your voice?,audio_volume_down,False
+I can barely hear myself think over this noise,audio_volume_down,True
+lower the sound level,audio_volume_down,True
+this is way too loud—lower the decibels,audio_volume_down,True
+it's very loud over here,audio_volume_down,False
+reduce the audio level,audio_volume_down,True
+reduce the volume,audio_volume_down,True
+I need to ask for silence or at least less noise,audio_volume_down,True
+"The music is too loud, lower it.",audio_volume_down,True
+can you make it softer?,audio_volume_down,True
+Turn down the audio level.,audio_volume_down,True
+lower your voice,audio_volume_down,False
+I can't hear myself think; quiet it down.,audio_volume_down,True
+reduce the noise coming out of the speakers,audio_volume_down,True
+I'm having trouble hearing over this racket; mind lowering the volume?,audio_volume_down,True
+Please dim the tone,audio_volume_down,True
+"lower the sound level
+
+could you make it less noisy?
+
+volume is too high, can you adjust it?
+
+reduce the sound output
+
+is there any way to soften this noise?
+
+make the music softer",audio_volume_down,True
+Please lower the volume.,audio_volume_down,True
+"this is way too loud, turn it down",audio_volume_down,True
+reduce the sound level,audio_volume_down,True
+It's blaring—reduce the noise,audio_volume_down,True
+It’s quite intense—mind reducing it?,audio_volume_down,True

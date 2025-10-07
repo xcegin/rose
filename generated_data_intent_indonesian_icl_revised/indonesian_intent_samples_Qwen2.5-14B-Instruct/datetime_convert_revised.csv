@@ -1,0 +1,102 @@
+text,label,passed_revision
+berapa lama bedanya antara waktu singapura dan hong kong jika sekarang sudah pukul tujuh pagi disana,datetime_convert,True
+ganti zona waktunya jadi jakarta apabila aku ada di denpasar,datetime_convert,True
+"apabila sekarang adalah tengah hari delapan lewat sedikit di manado, berarti jam berapa menurut waktunya di pontianak?",datetime_convert,True
+waktu lokalnya brpa klw skrng hrs dlakukan konversi dr GMT+7 jd GMT-2 pada pukul 19:30,datetime_convert,True
+tolong konversikan waktu kalo sekarang jam setengah lima petang di bali itu sama dengan jam brp di paris,datetime_convert,True
+berapa pukul setengah tujuh malem di yogyakarta akan jd brpa dl bali,datetime_convert,True
+ubah satu delapan lima belas menit gmt minus tujuh menjadi wib,datetime_convert,True
+tolong konversikan waktu setengah tujuh malem nanti jadi wib,datetime_convert,True
+saya ingin mengetahui waktu satu belas subuh besok di kota sydney,datetime_convert,True
+saya ingin mengetahui waktu yang tepat jika sekarang adalah jam tujuh malam di bogor,datetime_convert,True
+tolong konversikan waktu dari utc minus sembilan menjadi utc minus lima ketika ini adalah tengah hari,datetime_convert,True
+dari waktu nowwaktu bangkok mengubah ke waktu lokal yogyakarta hasilnya adalah,datetime_convert,True
+berapa menit lagi sampai jam tiga sore apabila sekarang adalah pukul dua lewat sepuluh,datetime_convert,True
+bagaimana cara merubah waktu setempat dari jakarta menuju manado dengan benar tanpa terbalik atau salah hitungan,datetime_convert,True
+kalau sekarang jam satu belas malem dimana itu sama dengan jam berapa di bali,datetime_convert,True
+berapa lama perbedaan waktu antara jakarta dan singapore,datetime_convert,True
+berapa waktu di bandung kalau sekarang jam delapan tadi malam disini,datetime_convert,True
+tolong konversikan waktu dari jakarta time jkt sampai brisbane timezone,datetime_convert,True
+berapa waktu sekarang di manado apabila sekarang menunjukkan jam satu belas siang,datetime_convert,True
+saya ingin mengetahui pada pukul tujuh malam di kuala lumpur jam berapa itu di singapore,datetime_convert,True
+berapa waktu yang akan ditunjukkan oleh jam di denpasar apabila sekarang adalah tengah malam di bogor,datetime_convert,True
+kalau sekarang jam tujuh subuh di manado jam berapa di jayapura,datetime_convert,True
+ubah format waktu dari ist ke utc apabilasekarang jam dua belas tengah malem,datetime_convert,True
+"apabilah sekarang jam tujuh delapan pagi disurabaya,jam berapa dulu di papua?",datetime_convert,True
+tolong konversikan waktu lokal jadi asia/shanghai apabila skrng jam dua belas menit lima detik,datetime_convert,True
+apakah bisa mengubah format waktu dari wita menjadi wib untuk informasi terbaru,datetime_convert,True
+tolong rubah waktu setempat menjadi zona waktu jakarta apabila sekarang adalah pkl 03:45 menit,datetime_convert,True
+ganti zona waktu yang ada menjadi zona waktu manado,datetime_convert,True
+apabila saat ini pukul setengah sembilan malam di bogor maka tentukanlah pukul berapa di kuala lumpur,datetime_convert,True
+konversikan waktu dari pusat asia timur ke westeuropäischezeit (wet) untuk jam sebelas tiga puluh delapan,datetime_convert,True
+tolong konversikan waktu satu belas malem dini hari dalam wkt gwgm menjadi waktunya new york,datetime_convert,True
+ubah waktu setempat jadi wib untuk mengetahui jamnya,datetime_convert,True
+tolong konversikan waktu satu belas lewat setengah sembilen pagi utc+7 jadi utc-4,datetime_convert,True
+kalau sekarang jam sembilan pagi dimana saja akan jadi jam tengah hari,datetime_convert,True
+apakah bisa mengkonversikan waktu sekarang yang adalah pukul sembilan malam utc menjadi wita?,datetime_convert,True
+"tolong konversikan waktunya bila sekarang adalah tengah hari satu setengah belas menit di yogyakarta menjadi jam berapa di makassar  
+berapa lama bedanya antara waktu kota solo dan jakarta ketika saya mengatakan bahwa sekarang pukul delapan lewat sepuluh",datetime_convert,True
+konversikan waktu lokal dari bukittinggi menuju pekanbaru jika terjadi pada pukul dua belas siang,datetime_convert,True
+konversikan waktu lokal yang sekarang menjadi utc,datetime_convert,True
+kalau sekarang sudah jelang fajar di palembang jam berapa diperkirakan di pontianak,datetime_convert,True
+ganti format waktu dari ist (waktu mesir tengah) kepada bst (waktu britania barat),datetime_convert,True
+tolong konversikan waktunya jika sekarang adalah tengah hari di palembang dan ingin mengetahui pukul berapakah di london,datetime_convert,True
+saya mau tahu kira-kira jam berapa ketika sudah pukul satu belas malem disini untuk wilayah paris,datetime_convert,True
+ganti zonewaktu yang sedang aktif dari cet menjadi cet-1,datetime_convert,True
+tolong ubah waktu lokal saya yang sekarang dari utc+8 ke utz,datetime_convert,True
+kalau sekarang jam satu siang di bogor jam berapa di manado,datetime_convert,True
+tolong konversikan waktu setempat dari utc+8 ke utc+5,datetime_convert,True
+bisa tidak kamu ubah formatnya kalau saya ingin mengkonversikan waktu mulai dari zone utc minus satu menjadi waktu penampakan di manado,datetime_convert,True
+tolong konversikan waktunya bila sekarang sudah jam delapan subuh di semarang menjadi jam berapa untuk kota yogyakarta,datetime_convert,True
+kalau sekarang jam satu belas malem di paris jam berapa itu di bogor,datetime_convert,True
+berapa waktunya sekarang kalau sekarang subuh di denpasar,datetime_convert,True
+apabila sekarang jam sembilan belas di palembang maka jam brp d taiwan,datetime_convert,True
+apabila waktu sekarang menunjukkan pukul satu lewat lima belas detik di brisbane apakah itu sama dengan jam berapa di bandung,datetime_convert,True
+waktu itu adalah delapan lewat sepuluh subuh di bali dan pertanyaannya jam berapa di makassar,datetime_convert,True
+apakah bisa mengkonversi waktu satu belas siang utc ke jakarta,datetime_convert,True
+konversikan waktu lokal saya sekarang dengan menggunakan zona waktu moscow,datetime_convert,True
+ubah waktu yang ditunjukkan menjadi wita apabila sekarang adalah jam delapan malam,datetime_convert,True
+konversikan waktunya kalo sekarang subuh di semarang jadi jam brp di makassar,datetime_convert,True
+berapa jamnya sekarang di bandung kalo sekarang pukul delapan belas lokal,datetime_convert,True
+konversikan waktu setengah tujuh subuh wita jadi waktu palembang,datetime_convert,True
+waktu lokal di bogor dan bila itu jam sembilan pagi ada hubungan seperti apa dgn london time?,datetime_convert,True
+tolong konversikan waktu satu belas malem menurut wib jadi waktu makassar,datetime_convert,True
+kalau sekarang adalah pukul lima subuh di new york berarti pukul brp di bandung,datetime_convert,True
+berapa waktunya sekarang ketika di semarang jam satu siang,datetime_convert,True
+tolong konversikan waktu setengah sembilan malam utc menjadi wita,datetime_convert,True
+berapa lagi lama sampai jam sembilan subuh di jepara jika sekarang baru saja menjelang tengah hari di vienna,datetime_convert,True
+berapa lama bedanya antara jkt dan sydney bila sekarang sudah tengah hari disana,datetime_convert,True
+ganti waktu menjadi utc minus tujuh bila sekarang adalah satu setengah delapan di singapore,datetime_convert,True
+apabila sekarang jam sembilan subuh dimana itu artinya untuk moscow,datetime_convert,True
+ubah waktu dari asia/jakarta ke pacific/auckland,datetime_convert,True
+apabila sekarang hampir larut malam di semarang berarti kapan waktu di jogja,datetime_convert,True
+berapa lama bedanya antara waktu kota bandung dengan waktu jakarta?,datetime_convert,True
+apabila detiknya sudah seribu tujuh ratus sembilan puluh dua dalam utc maka berarti pukul berapa di brisbane yang menggunakan gst+10?,datetime_convert,True
+konversi waktu apabila sekarang jam setengah satu dini hari di manado,datetime_convert,True
+kalau sekarang siang hari tepat pada tengah hari di makassar maka yang mana daerah lain akan mengalami waktu tersebut juga,datetime_convert,True
+apabilah sekarang jam dua siang di brasilia bagaimana dengan waktu yang sesuai di bogor?,datetime_convert,True
+berapa lama bedanya antara waktu makassar dan manado jika sekarang sudah menunjukkan pukul satu siang,datetime_convert,True
+konversikan waktu setengah sembilan malam hari ini menjadi wib untuk daerah bandung,datetime_convert,True
+apakah bisa menjawab pertanyaanku tentang bagaimana memperoleh waktu lokal ketika Jakarta sedang dalam gelombang panas dan cuaca baik-baik saja?,datetime_convert,True
+berapa lama bedanya antara waktu bangkok dan manado kalau sekarang disana sudah memasuki siang?,datetime_convert,True
+pukul berapa sekarang di denpasar bali apabila sekarang pukul setengah lapan dimalam hari di singapore,datetime_convert,True
+apabila sekarang jam delapan subuh di yogyakarta maka jam berapa di jawa timur,datetime_convert,True
+ketika sudah jam setengah tujuh malem di makassar berarti jam brp disingapur,datetime_convert,True
+tolong konversikan waktunya bila sekarang adalah tengah malam di london menjadi waktu lokal di bogor,datetime_convert,True
+konversikan waktu dari zonanya london ke zona jakarta untuk pukul sembilan setengah pagi mereka,datetime_convert,True
+waktu sekarang dalam ist di new york itu sama dengan jam berapa di singapore menggunakan sgt,datetime_convert,True
+berapa waktu sekarang di makassar kalau sekarang sudah menjelang fajar disini,datetime_convert,True
+apakah bisa mengubah waktunya menjadi zone waktu bandung ketika sedang dalam mode zone waktu palembang,datetime_convert,True
+tolong konversikan waktunya bila sekarang subuh di palembang,datetime_convert,True
+saya ingin tahu apabila sekarang adalah tengah malam di paris maka pukul brp di hong kong,datetime_convert,True
+apabila sekarang pukul satu belas malem di paris maka pukul berapa di denpasar,datetime_convert,True
+ganti zona waktu yang sedang digunakan dari jakarta menjadi new york,datetime_convert,True
+ubahkan format waktu dari pukul dua belas tengah malem gmt+8 menjadi waktunya di bangkok,datetime_convert,True
+berapa lama bedanya antara waktu jakarta dengan new zealand?,datetime_convert,True
+bagaimana cara merubah zona waktu dari moscow time (msk) ke western standard time (wst),datetime_convert,True
+konversikan waktu setempat dari kota semarang ke yogyakarta,datetime_convert,True
+mohon konfirmasi apabila pergeseran waktu dari WIB ke JST itu berarti ada selisih beberapa jam lebih cepat di negara tetangga,datetime_convert,True
+berapa lama bedanya antara waktu kota kinshasa dengan jakarta,datetime_convert,True
+mengubah waktu yang ditetapkan untuk acara tersebut yaitu pukul sepuluh bersih siang waktu istimewa menjadi waktu normal wilayah sumatera barat,datetime_convert,True
+tolong konversikan waktu kalo sekarang pukul delapan malam menurut wib itu sama dengan jam brp d luar negeri,datetime_convert,True
+mohon rubah format waktu dari dmy ke ymd untuk penanggalan hari ini di semua dokumen,datetime_convert,False

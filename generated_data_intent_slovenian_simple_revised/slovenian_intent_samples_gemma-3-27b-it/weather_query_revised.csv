@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Ali si že pogledal vremensko poročilo? Me zanima, če se temperature zvišujejo ali padajo. Imam občutljivo kožo.",weather_query,True
+Ahoj! Bi bila prihodnja nedelja primerna za kolesarjenje glede na vremensko napoved? Se sprašujem po temperaturah.,weather_query,True
+"Spoštovani, iščem podrobnejšo petnajstdnevno prognozo za Maribor. Zanima me predvsem močna vetra.",weather_query,True
+"Halo, prosim sporoči mi trenutno temperaturo v Mariboru. Hladno se zdi, pa ne vem, koliko plasti oblačil naj oblečem.",weather_query,True
+"Pozdravljeni! Bi mi lahko povedali, kolikšna je temperatura zraka zdaj v Mariboru? Želim se primerno obleči.",weather_query,True
+"Halo, samo hitro preverjam: Ali se oblači oblaki nad Ljubljano? Zdi se mi, da bomo morda potrebovali dežnik.",weather_query,True
+"Pozdravljeni! Ali je trenutno vetrovno na Pohorju? Planiram smučati in rad(a) bih vedel(a), če moram računati s slabšo vidljivostjo.",weather_query,True
+"Bi kdo imel informacije o tem, koliko snega pada v Bohinjski Bistrici? Zanima me stanje na smučeh.",weather_query,True
+"Ali veste, kakšne so temperature predvidene za naslednji teden? Želim si kupiti nove rastline pa ne vem, katere bi prenesle mraz.",weather_query,True
+Dober dan. Zanima me napoved za konec tedna. Ali pričakujete dež v soboto ali nedeljo?,weather_query,True
+"Dober dan, zanima me napoved za konec tedna v Ljubljani. Ali pričakujete dež?",weather_query,True
+"Hej, sliši se kot da bo slabo vreme... A veš koliko stopinj Celzija je zdaj zunaj? Rad bi si oblekla primerna oblačila.",weather_query,True
+"Hej! Samo hitro - koliko stopinj Celzija je zdaj v Kopru? Želim si kupiti zmrzlinico in se odločam, kaj naj vzamem oblečenega.",weather_query,True
+"Halo, ali veste kakšno vreme pričakujete čez vikend v Alpah? Potrebujem informacije glede snežne meje, ker načrtujemo pohod.",weather_query,True
+Prosim povejte mi napoved za konec tedna v Alpah – predvsem me zanima temperatura in možnost sneženja.,weather_query,True
+Zanima me vremenska objava za Novo Gorico - kolikšen je veter in vlaga zraka? Imam občutljivo kožo.,weather_query,True
+"Prosim, povejte mi, kolikšen je izpad padavin zadnjih nekaj dni. Moja parcela potrebuje zalivanje, ampak nočem pretiravati.",weather_query,True
+Pozdravljeni! Kaj kaže vremenska situacija na Pohorju? Planiram smučati čez teden in potrebujem informacije o snegu in temperaturi.,weather_query,True
+"Halo, ali veste, kdaj se bodo razmere poslabšale? Želim pravočasno pobrati perilo z vrvi.",weather_query,True
+"Pozdravljeni, samo hitro preverjam – ali obstaja možnost nevihte v bližini Celja popoldne? Organiziramo piknik.",weather_query,True
+"Ej, kateri je najnovejši pogled na vreme? Se kaj spreminja glede močnega vetra, ki ga omenjate?",weather_query,True
+Dober dan. Zanima me napoved vremena za konec tedna v Ljubljani. Ali pričakujete dež?,weather_query,True
+"Ali veste, če bodo ta konec tedna padavine na Primorskem? Imamo planirano družinski piknik.",weather_query,True
+"Oprostite, samo hitro - kolikšen je veter zdajle? Sem kmet in to zelo vpliva na delo na polju. Najlepša hvala za pomoč.",weather_query,True
+"Bi ti znal povedati, ali pričakujete sneg v Alpah naslednji teden? Želim si iti smučat.",weather_query,True
+Bi lahko preveril/a vremensko stanje na Pohorju? Razmišljam o smučanju.,weather_query,True
+"Spoštovani vremenska služba, zanima me, kakšne so možnosti za sončno vreme prihodnji teden – načrtujemo poroko na prostem.",weather_query,True
+"Ali lahko prosim veste, kakšna bo temperatura jutri zjutraj v Mariboru? Potrebujem to za planiranje oblačil.",weather_query,True
+"Hej, veš kje najdem najbolj natančno uročno napoved vremena za Novo Gorico? Hvala ti!",weather_query,True
+"Halo, samo hitro preverjam…ali piha močan veter? Želim obesiti perilo sušit ven.",weather_query,True
+"Dober dan, zanima me trenutna temperatura zraka v Celju in hitrost vetra. Hvala lepa!",weather_query,True
+Dober dan! Zanima me napoved za konec tedna na Primorskem. Bomo imeli lepo vreme ali naj si pripravimo plaščnice?,weather_query,True
+"Pozdravljeni, rad/a bi vedel/a, kako visoka je trenutna vlaga zraka v Novi Gorici? Imam težave s kožo in me zanimajo informacije glede vremena.",weather_query,True
+"Spoštovani, bi želeli vedeti, kakšno je stanje na cestah zaradi slabega vremena? Voziimo čez Vršič.",weather_query,True
+"Žal mi je motiti, ampak bi rad/a vedel/a, če jutri kaže na sončno vreme v Piranu? Razmišljam o potovanju tja.",weather_query,True
+"Halo, zanima me napoved vremena za konec tedna na Pohorju. Ali pričakujete sneg?",weather_query,True
+"Živjo! Bi mi kdo povedal, kakšno bo vreme čez vikend v Alpah? Razmišljamo o planinski turi.",weather_query,True
+"Pozdravljeni! Prosim, sporočite mi trenutno temperaturo v Celju. Hvala lepa.",weather_query,True
+"Pozdravljeni, zanima me vremenska objava za Gorenjsko naslednji teden. Ali bodo temperature naraščale ali padale?",weather_query,True
+"Halo, prosim povejte mi, kakšna je trenutna temperatura v Ljubljani? Želim obleči primerna oblačila preden grem iz hiše. Hvala lepa!",weather_query,True
+"Spoštovani vremenski center, prosim za natančno prognozo padavin za naslednji teden v Mariboru. Pomembno za organizacijo prireditve. Hvala lepa.",weather_query,True
+"Prosim povejte mi, če je trenutno na Pohorju snežiščje. Planiramo izlet z otroki.",weather_query,True
+"Spoštovani vremenski servis, zanima me veter - koliko vetra predvidevate ob današnjem popoldnevu na Pohorju? Planiram jadranje.",weather_query,True
+"Ali veste, če pričakujete močan veter v Bohinju ta konec tedna? Želim priti smučat, ampak ne želim ostati ujet tam gor.",weather_query,True
+"Halo! Bi ti znal povedati, kako močan bo veter čez Pohorje naslednji teden? Planiram smučanje in ne želim presenečenj.",weather_query,True
+Ali bo jutri sončno na morju pri Portorožu? Razmišljamo o izletu.,weather_query,True
+"Dober dan, ali veste, kakšno je trenutno vreme v Ljubljani? Potrebujem to za planiranje poti.",weather_query,True
+"Ali veste, kako močno piha veter v Mariboru? Bo preveč vetrovno za letenje z zmajem?",weather_query,True
+"Pozdravljeni, iščem podrobno petdnevno vremensko prognozo za Novo Gorico. Poročilo mi mora pokazati tudi UV indeks.",weather_query,True
+"Spoštovani vremenarji, zanima me dolgoročna prognoza vremena (naslednjih 14 dni) za območje Gorenjske. Pripravljamo se namreč na poroko v naravi.",weather_query,True
+"Dober dan, prosim za napoved vremena za naslednji teden na obali. Zanima me predvsem temperatura morja in verjetnost sončnega žarenja.",weather_query,True
+"Dober večer, zanima me trenutna vremenska slika nad Mariborom. Je mogoče megla?",weather_query,True
+"Pozdravljeni, bi rad/a vedel/a, če se oblačno nebo nad Primorsko razjasni do večera. Imamo poroko zunaj.",weather_query,True
+Pozdravljeni! Zanima me veter - kaj kaže za jadranje na Bledu čez dva dni? Je primerno vreme za začetnike?,weather_query,True
+"Halo, prosim povejte mi trenutno temperaturo v Mariboru in ali je vetrovno.",weather_query,True
+"Spoštovani meteorolog, imam eno vpračanje glede dolgoročne napovedi. Kakšno vreme pričakujete naslednji konec tedna? Skušamo organizirati družinski dogodek na prostem.",weather_query,True
+Dober dan! Zanima me napoved za prihodnji teden – ali pričakujete kakšno deževje na Primorskem? Potrebujem to vedeti zaradi planirane trgatve.,weather_query,True
+"Spoštovani vremenski strokovnjak, zanima me veter – koliko vetra naj pričakujemo čez dva dni na Primorskem? Želim jadrat.",weather_query,True
+"Ali mi lahko poveste, kakšna je trenutna temperatura v Mariboru? Potrebujem to informacijo zaradi izbire oblačil. Hvala lepa!",weather_query,True
+"Pozdravljeni, iščem zanesljivo spletno stran s podrobno uročno napovedjo vremena za Celje. Imate katero priporočilo?",weather_query,True
+"Hej! Aja, pozabil sem vprašat – koliko sončnih ur bomo imeli približno ta vikend? Želiva s prijateljem malo pobivati zunaj.",weather_query,True
+"Halo, zanima me vremenska prognoza za Novo Gorico prihodnjih pet dni. Predvsem me skrbi možnost neviht.",weather_query,True
+"Oprostite, slišim da piha močan veter. Ali veljajo kakršnakoli opozorila zaradi vetra za območje Murske Sobote?",weather_query,True
+"Spoštovani vremenski servis, bi želel/a preveriti kakšno je verjetnost padavin naslednji teden v Bohinju. Rezerviral sem si kočo in upam na lepo vreme.",weather_query,True
+"Halo, prosim. Ali je trenutno padavina tam kjer ste vi? Sem malo daleč in ne vem če bom moral vzeti plašč s sabo.",weather_query,True
+"Pozdravljeni, prosim sporočite mi, če se obeta dež naslednje dni. Moram oprati perilo.",weather_query,True
+Živjo! Ali lahko prosim poveš kakšen bo jutrišnji vremenski napoved za Maribor? Razmišljam o kolesarskem izletu.,weather_query,True
+"Dober dan, zanima me napoved za konec tedna na Primorskem. Ali pričakujete dež ali sonce? Potrebujem to zaradi planirane zabave na prostem.",weather_query,True
+"Izpade, da ne vem kaj obleči... Kako toplo naj bo sploh danes? Prosim sporočite prognozo.",weather_query,True
+"Želel bi/a sem si ogledati podrobno petdnevno napoved vremena za Celje, če vam ni težava. Hvala lepa!",weather_query,True
+"Ali veste, kakšne so možnosti za sneg na Pohorju naslednji teden? Planiram smučanje.",weather_query,True
+Ahoj! Je možno da pogledam podrobnejšo uročno napoved vremena za naslednje tri dni nekje okoli Celja? Hvala lepa!,weather_query,True
+"Kakšna je trenutna temperatura? Seveda, če ni težav. Hvala lepa!",weather_query,True
+Dober dan. Zanima me napoved za konec tedna – ali pričakujete sončno vreme ali bomo potrebovali plašč?,weather_query,True
+"Pozdravljeni, prosim sporočite trenutno temperaturo v Mariboru in če je verjetnost padavin. Potrebujem te informacije zaradi občutljivih rastlin.",weather_query,True
+"Pozdravljeni! Imam eno vprašanje glede vremena - ali naj bi bilo prevroč poleti? Rade volje spremljam vremensko situacijo, ampak nisem prepričan/prepričana kaj čakati letos.",weather_query,True
+"Pozdravljeni, prosim sporočite trenutno temperaturo na Pohorju. Potrebujem to zaradi izbire oblačil za smučanje.",weather_query,True
+"Pozdravljeni! Bi mi kdo znal reči, ali bodo občasno plohi snega naslednji teden? Razmišljam o vožnji na smuče.",weather_query,True
+"Halo, zelo rad bi vedel, če bomo imeli sončno vreme naslednji teden. Potrebujem ga za sušenje perila zunaj.",weather_query,True
+Dober dan. Zanima me napoved za konec tedna – ali pričakujete dež v soboto ali nedeljo? Potrebujem to zaradi planiranega kolesarjenja.,weather_query,True
+Živjo! Ali lahko prosim poveš kakšno bo jutrišnje vreme? Potrebujem to za planiranje piknika.,weather_query,True
+Dober dan. Zanima me napoved za jutrišnje popoldne na Primorskem. Ali bo deževalo? Potrebujem to zaradi planiranega piknika.,weather_query,True
+"Dober dan, rad bi izvedel prognozo vremena za naslednjih pet dni v okolici Bohinja. Zanima me predvsem količina padavin.",weather_query,True
+"Slišal sem, da prihaja nevihta. Ali veste, kdaj naj bi se začela in kateri del Slovenije prizadene? Želim biti pripravljen/pripravljena.",weather_query,True
+"Ali veste, kakšne so temperature predvidene za naslednji teden? Želim si kupiti jakno pa ne vem, koliko toplo mora biti.",weather_query,True
+"Žal mi je zaradi motenj, ampak me zanima, ali se vremenska napoved za konec tedenda spreminja? Imate nove informacije o snegu na Pohorju?",weather_query,True
+Je pričakovati kakšne padavine naslednji teden v Mariboru? Moram pripraviti pranje perila.,weather_query,True
+"Dober dan! Zanima me napoved za jutrišnje popoldne. Ali bo deževalo, da bi morala prestaviti planiran piknik? Potrebujem zanesljivo informacijo.",weather_query,True
+"Bi mi lahko povedali, kako močna je veter v Portorožu trenutno? Razmišljam o jadranju.",weather_query,True
+"Spoštovani, bi prosili za podrobno prognozo padavin za našo vinogradniško regijo? Pomembno je vedeti, če bomo potrebovali dodatne ukrepe proti toči.",weather_query,True
+Bi bil/a tako prijazen/prijazna in preveril/a napovedi za sneženje v Julijskih Alpah naslednji teden? Planiram smučanje.,weather_query,True
+Ali lahko prosim za napoved vremena za jutrišnji dan na Primorskem? Zanima me predvsem temperatura in možnost padavin.,weather_query,True
+"Slišal sem, da se obeta neurje. Je res tako? Če ja, približno kdaj naj ga pričakujemo v Ljubljani? Moram pospraviti stvari z balkona.",weather_query,True
+"Ahoj! Bi vedel, če bo kmalu snežilo v Alpah? Želim iti smučat, ampak potrebujem sveže informacije glede razmer.",weather_query,True
+"Dober dan, prosim sporoči mi napoved za konec tedna na Primorskem. Zanima me predvsem ali pričakujete dež.",weather_query,True
+"Žal mi je, pozabil sem vzeti plašč s seboj. Je zelo hladno zunaj?",weather_query,True
+"Oprostite, mi lahko poveste, ali se obeta mrzla fronta prihodnje dni? Moram pripraviti avto.",weather_query,True
+Prosim povej mi napoved za naslednji teden v Ljubljani. Potrebujem jo za organizacijo dogodka.,weather_query,True
+"Dober dan, zanima me napoved za jutrišnje popoldne na Primorskem. Bomo imeli sonce ali dež? Potrebujem to zaradi planirane kolesarske poti.",weather_query,True
+Pozdravljeni! Bi prosim izvedeli kakšno je trenutno temperatura na Pohorju? Planiramo pohod.,weather_query,True

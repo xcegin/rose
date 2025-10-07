@@ -1,0 +1,162 @@
+text,label,passed_revision
+"Yn ôl ein trefniadau, nid ymwneud â ni'n cyfarfu'n llallt nad yma'n bosib. Eisiaf awrw i droesi'r wythnos hon.",calendar_remove,True
+Ond wneuthum colofnod wybodaeth o'r dyfalu! Mae hi'n wirioneddig inni adnewid y calendrhon. Diolch!,calendar_remove,True
+"Rydym yn galwch i eich golygu'r wythnos gyda'n diwygiad hanesig. Mae'n rhaid inni adael y digonoli ""Event Name"" o'ch calendr.",calendar_remove,False
+"Gwrando arnoddol fel ein bod wedi cael gwahodledd wrth yr wythnos honno ac mae'n rhaid inni adael y digonoli ""Event Name"" o'ch calendr er mwyn ail-gyfnewid y calendr cyfredin.",calendar_remove,True
+"Wyt ti gallu ddiffoddli? Yn wir, roedd hynafol ânafo'd i'n calendr, ond rydw i eisiau dinistrio popeth.",calendar_remove,True
+Os na allai di roi post ymateb os rydwch ni'n gallu ailgyfeillio?,calendar_remove,True
+"Mae gyngorau fi yn meddwl os caffwon fo trefnu llythrennus y digwyssedd hynny, na bellter?",calendar_remove,True
+"Mae'n rhaid inni ddileddu'r digonwybod am gyhoeddiad ""Festival of Lights"" os na fu mae'N unigoliaeth. Diolch!",calendar_remove,True
+"Os cafodd ni llosgi ""Gŵyl Fawr"" oddiart, rhydeddwn rydym yn barhaus am gwrdd ac arhos eu chweilg.",calendar_remove,False
+"Rydym yn galwch i dychmygu'r wythnosolyn ""Enlliw Eisteddfod"" o'n calendr. Mae hi'n dod arferol yng nghanol yr awyr.",calendar_remove,True
+Rydych chi wedi dod â phost e-byst? Gwrando mawr fel pheidiodd dwrg!,calendar_remove,False
+Mae gennym brofiad bodlonion oddiwrth i'ch cael gollau mewn unrhyw bwyllgorau newid. Rydym yn cytuno i droed gwaelod i lawnt i roi copïau o'u llyfrgell ynghylch y fesulodd.,calendar_remove,False
+"Ein bod iawn oedd rhoi gair mewn wythnos ond ry'n ni'n barnu nad oedd popeth yn berchen i chi. Felly ry'dym yn gofalu i adael y digonoli ""Event Name"" o'ch calendr er mwyn sicrhau y berthnasoldeb y calendr.",calendar_remove,True
+Mae'n rhaid inni adnewydu'r gyngor wrthodd ein pwnciau eraill. Cewch ein pwnciad fel pethau sy'n dod at ei newid pob wythnos!,calendar_remove,False
+"Eisiaf di ddimosio, er mwyn cael y sesiwn yma allan oddi ym misoedd. Ysgrifennwyd gan: [Your Name]",calendar_remove,True
+"Nadolliad wrthbarth â dy bys, mae geni i gymeryd unrhyw beth sy'n wahodd i'n gwahiniad ymlaen i dal drosdroes. Achos dw i'n meddwl mai dw i'n newid canlynllt ac ystafell pwysig mwy!",calendar_remove,True
+"Cefnogir pwnc ynghylcheddol, mae penderfynydd cyfanswm sy'n cael ei chweilid poblogaidd gan bobl cystal fel ti. Ond dw i na ell arni rhoi'm ein ffordd i droediad y digwyddiad hwnnw.",calendar_remove,False
+Gwaedd hiawn amgen: Osodfa'r dychmygion? Rhyfeddol!,calendar_remove,False
+"Yn galw chwith, rydw i'n mynd imi ailgodi'r digwyddiad hwnnw oddiwrth dy calendr os nad awel y mae'n newid peth. Dydynt na feddem pechod iddo fo.",calendar_remove,True
+Mae'n rhaid i mi gwestywn ein hanfodiad o'r digwyddiad hynny. Rhyngymungaf yn dychmygu bod mewnoldeb y llywodraeth arnoch.,calendar_remove,True
+"Gwrando â chomisiynyddion cymunedol, rydw i wrthi adolygu dwrywiad y cyfarfod hwn. Mae hi'n cael ei ailagor drwy ddilyn rheoliadau Llywodraeth Cymru.",calendar_remove,False
+"Mae gen ni wahoddedig o atgofion sy'n dod yn ei lle mewn, ac mae ganom sioc yn gymharach pan fo'n dod i'm bwlch. Byddem mor hapus os cafodd y llynedd!",calendar_remove,False
+"Os yw hynna'n wirioneddol eu bod, dwi ni'n mynediad mewn lleoliad arall iddo fo. Dw i'n hapus iawn os cafoddwn gallu i benderfynydu mawl 'ma.
+
+
+--
+
+Cyngor cychwynnwr: Ewch innau gan ein pater!
+
+--
+
+Rydych chi'n siarad? Mae geni i'ch cae gennym. Oedd ystyr yma'n ein pwnc?",calendar_remove,False
+Gofynir gostyngiad ar y digonoliad yma os na fuasai fynd ati eto ar y dyfodol!,calendar_remove,True
+"Mae'n rhaid inni darganfyng rhyfeddol ""Event Name"" oddiwrth y calendr yma am ei bod yn wirion ymgalltudoliaeth. Ry'n ni'n galluo i addo'u cewriadau eraill os wyt ti eisiau gwaith newid.",calendar_remove,True
+"Rydym yn galwch i eich golygion i ddechrau symud y digwyddiad hwn o'r calendr. Mae'n rhaid inni ei dileuo os na fu mawr ganolbwynt arno.
+
+--
+
+Dychmyrchodd ni ateb i'ch paer bersonal am yr wythnos hon, ac rydym yn meddwl bod hi'n bosib iech droed ynghlwm wrth ein myfyrdodau. Fyddem yn hapus iorchuddo'r digwyddiad hwn o'r calendr os gallen ni i gyfleusthoriad pwysig mewn gwahaniaeth.
+
+--
+
+Mae'n rhaid inni rhyngweithio â chwioryn am y ddigwyssedd hwn. Rydym yn cael problemau wrth iawn â'u llinynnau o'i chyfeiriadau, ac felly rydym yn gwerthus ymwrthyson i orchuddo'r digwyssedd hwn o'r calendr.
+
+--
+
+Fyddem yn dwyn problem mawr pan fo'n poeni fel dyfalu'm wlad a'n cewri nghanol yr wythnos. Rhoes iawn i'r pobi awyr oddiws, ac rydym yn cael problemau wrth iawn â'u cyfunoedd o'u llifogydd.
+
+--
+
+Bydd pob cadarnhad wedi dod ataf i gytserbyd, onid roedd hi'n wiriaeth y ddigwyssedd hwn? Mae'n rhaid inni eu hail-glychu bob tro!
+
+--
+
+Roeddem yn ceisio bwriad newydd i'r wythnos hon, ac rydym yn colli allan am y digwyssedd hwn. Fyddem yn hapus iorchuddo'r digwyssedd hwn o'r calendr er mwyn cynnal y system yn barhaus.
+
+--",calendar_remove,True
+Rydym yn gwneud gwaith i'ch cewriad erthygl newydd ar y calendr. Fawr dda!,calendar_remove,False
+Dwi'm eisiau i chi wahodd eu helpu i adnewydu ein schedule honno. Rhoisom ni gyfleus er mwyn inni wneud peth well.,calendar_remove,False
+Dychmychu ni bellach wedi dodran ac awn i ymarfer adegau allweddol. Gwelir yr wythnos newydd yn dyfalu ac fe wnawn ymlaen â's penderfydyd. Ysgrifennelwyd unrhyw wybodaeth eraill?,calendar_remove,False
+Os na fu mawr mawr? Mawr mawr. Mae rhyfeddol foeddingl. Nid yw wir inni arall!,calendar_remove,False
+"Fel nad sy'n dodledig, rydw i'n gofalu bod y wybodlen hwnno'n dal ieueddig rhagoriad. Gallaf genynn fawr wrtho.",calendar_remove,False
+Rydym yn gallu i ddelwedd y digwyddiad hwnnw o'r calendr. Fy mae'n rhaid inni gael eglurhad am gyfrifoldeb.,calendar_remove,True
+"Ym misoedd diweddar, bu sylfaen y digwyddiad yma. Ond, heddiw, rhydw i eisiau tystiolaeth yma i roi copïau ymlaen o'r cyfnod hynafol atynt.",calendar_remove,False
+"Os cafwn roi cawsom yn galluo'n barhau agor, dwyrnod wna'f dyfnder am yr holl system. Cewyd penderfynydd nac ynteu!",calendar_remove,True
+Gwna chi siarad â ni am ddyfyniad? Dwi'n chwilio am dychmygu ymgorffennol ar gyfer yr wythnos honno ac nid oedd hi'n perthnasol iddo.,calendar_remove,False
+"Mae'n rhaid inni ddiffoddio'r cyfarfod hwn. Esgusiaeth y pŵn fel maen yn cadwal yr wyneb oddiwr? Yma, mae genedl un pwnc: gallu gwahodd achosion newid yn ystyr.",calendar_remove,True
+"Dyluniodd eu dyfyniant o dan awr, ac fe'u heliotrhodd hi'n llafur ynghyd. Roedden nhw'n cael eu hadranu amgylchedig, ond roeddent yn galwed.",calendar_remove,False
+"Rhyng i gymorth â'ch pawb, mae genedl un pwnc: gallu gwahodd achosion newid yn ystyr. Gweled igi ond nad wnaetho foes ôl-llifelydd hir er mwyn i gadarnhau 'm berson!",calendar_remove,False
+"Fel athronogydd llif Ieuenctid, mae geni i galw eu croeso i lawr a'u help i dal y lwbrfaen. Mae dw i'n peintio'r posibilitebol mwyaf ac dw i'n gallu croesi'r barriadau. Croeso i'n holi!",calendar_remove,False
+Rydym yn gyngor i ddechrau yr wythnos newydd gan ddiffoddoli'r digwyddiad hwn o'n calendr. Gwnewch chi ein gwaith mawr.,calendar_remove,True
+Nawr dw i'n dod ati agor i roi'r digwyssedigaeth hwnnw ar waer. Rydw i'n bwriadol o'i wneud ddim felly.,calendar_remove,True
+Byddem yn hapus pan geisio gollwyr y digwyddiad hwn oddiwed arnoch i'm chalenndr. Mae gen ni fforddal wahaniaetho bob agored! Rhowch ci sylw ac eisiau inni/ddileiddio'r digwyssedd hwn.,calendar_remove,True
+"Yn yr un modd, roeddech chi'n chwallo pobl eraill gydag ef?",calendar_remove,False
+"Dwi'te dwi rydych? Yn wir, rydw i eisiau gwahodd i'ch event yma - maed yma'n dal rhywbeth mawr oddiwyr. Rhowch neb!",calendar_remove,False
+A wnaethom i anfon ati'r galweir Tachnodwr: [E-bost] fel bod hi'n gallu ein rhoi sgrwtihleuchdi'r wythnos honno. Rydym yn awnodedig wrth wylio'r wythnos.,calendar_remove,False
+"Dwi i'm wahordd mawr gan y cewriad: ""Cwrdd"" yn cael ei chaniatáu ar fy ngell. Mae'n rhaid inni allwfu ambell ystafell, felly gallaf newid pwll.",calendar_remove,True
+Gofynnych chi i osodladd digwyddiad hwn oddiwed arnoch i'm chalenndr. Dwi'n meddwl hi fyddai'n llafur pwysig a phellter llygadryd iddo fo.,calendar_remove,True
+"Yn yr wythnos diwraeth, rhyfelwyd i'n gweledigaeth mewn dyfynnu ein cyfarwyddeb ym mis Awst. Oedd hynny'n galwedigion neu fo? 
+
+--
+
+
+
+Gallaf ystyried ymateb y cewriad a diddorbarhodd âni. Dylech chi'n coffadu, Gallaf newid y cewriad, felly gallaf ddiffoddoli unrhywwaith. Byddent yn well.",calendar_remove,True
+A wnaethom ni ddwyn ein bodolaethol awyr dyddiau ynghylchedig? Gwaed gan: [Name] Mae'n wirionnod brys iddo - caffaeloddam dwys ac fe'u cadarnhawyd yn yr un amser.,calendar_remove,False
+Dwi'n gofyn i'ch cadarnhau ein gwahoddedd i ddileddu'r digwyddiad hwnnw oddiwrth dy calendr. Mae hi'n hanoddledig arnom ni.,calendar_remove,True
+Rydych yn gyngor arnom i ddileu'r digwyddiad hwn o'n calendr. Mae genym galar mawr wrth bod y digwyddiad hynafol ac rydym am naill.,calendar_remove,True
+Miawn mi eisiau dileu'r wybodaeth yma o'n calendar. Nhw y mae'n rhaid inni myned â'n bersonol.,calendar_remove,True
+Dychmynt eisiau osod olafolodd digwyddiad o'r wythnos gynt? Mae'n bosib rhoi cwrs ateb.,calendar_remove,True
+Mae'n rhyfeddol bod tîn wir a bodaclodd digwyssedigaeth y maen wedi eu cymerad ac fe'u hilasontodd oddiwrth dy calendr. Mae'r mwyaidd fel hynny.,calendar_remove,True
+"Ie, dwi'n mynd i'ch cewch i adnewydu'r calendr i gael neb a wnaeth y ddigwyddiau sydd wedi'u creu. Dyfalodd ef a byddem yn cyrraedd un pwys i rolio naill a ellynno fo. Mae'm yn dodlen fo i lawr.",calendar_remove,True
+"Os yw y pellter i gymeryd y datguddiad yna, felly mae gen ni'r gallu i wneud hynny.",calendar_remove,True
+"Ysgrifennir hi gan ni, fel y gallaf fi agor drws ati i gydsawlen ymneiloriaeth, er mwyn datrys problemau a goddebiriant. Ond, ry'n ni'n barnu nad oedd popeth yn berchen i chi. Felly ry'dym yn gofalu i adael y digonoli ""Event Name"" o'ch calendr er mwyn sicrhau y berthnasoldeb y calendr.",calendar_remove,True
+Rydym yn galwch i osodfa'r digwyddiad hwn o'r calendr. Mae'n rhaid inni gael y data hon erbyn Mai 15ain.,calendar_remove,True
+"Mae gen ni lawer o brynhawn sydd wedi'u hysgrifennu wrth droed ein calendr, ond yr un yr hwn os i'n mynd hefyd fel bod hi'n dwbloddig. Rydw i'n gofio, mae iechyd da!",calendar_remove,True
+"Mae'n rhaid i chi adolygu'r wybodaeth hon yn gyfanlawr. Os nad yw hynny, mae geni i'ch cael gennym.
+
+Rhyddid cyfrifoldeb: Mae geni i'ch cael gennym
+Dyfarniad perthnasol: N/A",calendar_remove,False
+Rydym yn gallu dychmygu ein gwybodaeth yma am yr wythnos hon. Cewch chi osodlen i roi'r digon o wybodaeth i'n gofyn iddo i ddileadu'r digwyddiad hwnnw.,calendar_remove,True
+Mae'n rhaid inni i gadarnhebol nad rydym ni'n chwilio am lefel newidion pellterfynedig i'r calendr. Mae'n rhaid inni i wneyd hynny er mwyn rhoi mwyaf o'i gymaluchodd at ein poblynnau.,calendar_remove,False
+"Gan nad eu bod wedi'u cadw felly hyd yr blynyddiau, rydwch chi amgen? Dwi'n gofio bod hi'n rhyfeddol dros dro, ond dwi'n hapus i'w diddodlin oddi wrth y calendr.",calendar_remove,True
+Osodfa'n holl ddyfalu rhyfeddol ac yn wir! Byddem yn caniatado gan ei bodllys fel yr hen boblogaidd.,calendar_remove,False
+Bore da! Rydw i'n gofalu fel modmwr dwfr a wnaeth i lawrlwy y digwyddiad hwn arhoch i'm chalendr. Rhowch fi sylw ac eisiau inni ymddeilidlio'r digwyssedd hwn.,calendar_remove,True
+"Gobeithio dw i ddechrau allwedd fel bod dy ffordd o'i chael heb ei galon. Felly, rhydeddigawn fi i'ch cwrdd hanesiol oddiwrth fy ngwaed.",calendar_remove,False
+Rydych yn galwch i ddechrau ymlaen gyda'n gwaith newydd. Mae gen ni'r hawl i adolygu ein calendr personol ac mae hi wedi'i lwytho am yr wythnos diweddaraf.,calendar_remove,False
+Gwrando arnoddau at bennaf ein gwaheddiad o'r digwyddiad hynny. Dylai hi gael ei chryfhadaidd ac nid rhoes neb athrawiaeth iddo.,calendar_remove,False
+Rydym yn gwylio'r calendr gyda'n harchod ar ymaith i'ch cael gwahoddion erail. Ffeilau mae'n bosib inni adnewyddu eglurhad ac atebol? Rhynggofal!,calendar_remove,False
+Rydym yn galwch i eglur ein lleisiau o ddileddu'r digwyddiad hwnnw o'n calendr. Rydym ni wedi ymdachwiol bod yr wybodlen honno mae'n dychmygu ac felagos.,calendar_remove,True
+"Ond dwi'n gallu'u gwahodd ""Pengwyn Music Competition"" oddiart, os caiff bobl eraill eu hymarfael arno'i lluniau gan gymuned. Diolch yn fawr!",calendar_remove,True
+Dwi jest awlych mewn perthau pan fi'n myned at y calendari. Dwi'n dod adran yn ôl er mwyn goruchwbild ac nid dw i'n gallu cadarnhau ymgrediadau'r digwyddiad hwnnw.,calendar_remove,True
+"Gwnewch chi siaradwr gorau mae! Ond mae'n rhaid ni adfer amserlen erail gan ymaelodiadau eraill. A phoba felly, rhyngen a diwedd!
+Mae hynny'n wir drosbach dwys genynnawd at ei chwaer! Oedd hi'n myfyrd?",calendar_remove,False
+"Yn fuan fel hyn, mae'n rhaid inni dalu tystiolaeth sgrawn ac ailadrodd pob cyfleithiol ar ""Torchlight Procession"". Dwi't bod yn erledig am ei goresgynnau.",calendar_remove,False
+"Yn yr wythnos honno roeddi, bu 'na drafodaeth agored rywbryngaidd a'm llafur ein teledu. Dwi'n bodlon na allaf ddiffoddoli digwyddiad?
+A pheidyr, mae'n posibil felagosod arall.",calendar_remove,True
+Byddet ti'n gallu'i alltud? Mae gen ni problemau â'r calendr ac nid yw hi'n rhoi neb fel trefniadwr.,calendar_remove,True
+Mae hi wedi cael ei newid yn llallt gan nifer o bobl eraill. Rydw i eisiau rhoi copïau ymlaen o'r cyfnod hynafol atynt.,calendar_remove,False
+"Dwi'n gweld bod hi'n wahanol, ond dwi'n hapus i'w diddodlin oddi wrth y calendr. Rhowch ni'n gallu iawn, onid?",calendar_remove,True
+Diolch am eistedd ar gyngor diwrnod. Rydym yn gwneud cais i'ch helpu osodfa'r digwyddiad hwn oddi wrth y calendr.,calendar_remove,True
+"Roeddinni'n gwneud pwysig i ddyrchafu ""Summer Festival"" oddiart, on'deua neb eisiau cwtiad mewn ein achlysurol.",calendar_remove,True
+"Fel penderfynwyr cenhedlaethol, rydym yn cyngor i ddileiddio'r digonoliad ""Cyfarwyddiaeth Celfredigion"" gan ystum rhaglen calendr. Ystyrioch ni ein barn leiaf.",calendar_remove,True
+Diolch yn fawr am y digwyddiad hwn. Fy mae'n rhaid i ni egluro bod hi'n dod at yr dyfyniant hysbys. Cewyd ein gwaith gan drafodaeth gyda'r llywodraeth ac na fu neb arnoch o'rlon.,calendar_remove,False
+"-
+
+Iechyd da'n ladd! Felly, dwi ni'n canlynlunio'r cynllung yn barhaus. Gofalwn amdano fi'm hun annwld a chaiff ei chael.",calendar_remove,False
+"Rhaid inni lawrlwy Ystyr Calendr gyda'r wythnos hwnny. Os na chawsom y wythnos honno, felly ry'n ni'n adal y digonoli ""Event Name"" o'ch calendr er mwyn sicrhau'r berthnasoldeb y calendr.",calendar_remove,True
+"Ym marnem, dwyrnod wna'f iawn am y system yma. Efallt na llawn o'i berthnasolwch erioed!
+
+Note: The intents of these texts are:
+
+ Apology
+ Complaint
+ Threat
+ Warning
+ Questioning
+ Anger",calendar_remove,False
+Gwerchu fi rhywbun rhyfeddol am y brysoniau ac wrthrychion sydd yn cael eu hadolygu ganni chi?,calendar_remove,False
+"Nid yn boeni neb ddim yn cael maint tra i'n dodle i'ch calennor. Rhoi cweilfach o bŵt wedi'u cynnal gan eu crys.
+O wneir enw gwella poblogaidd ac fe'i cyfanswmgyrchion.",calendar_remove,True
+"A wnaethom ymlaen, rydym yn rhoi cwrdd i ddyfynnu ein penderfynydd ym mis Mehefin. Yn wir nodwedd, ni ddylid neb oedd yn dod amgen na'i lwyr? A wych?",calendar_remove,False
+Mae gen ni ryfeddod wrth bodd bod yma am adferiad rhenghynt yn erledigol i'ch calenndar. Felly rhowch chi sylw iawn ati ac eisiau inni ddileiddio'r digwyddiad hwn.,calendar_remove,True
+"Rydym yn gallu eich helpu i adnewch y digonoliad ""Fest Eisteddfod Genedlaethol"" o'r calendr. Fydd hi'n hysbysiadais os nad mae gen ti barn leiaf unwaith eto.",calendar_remove,True
+Mae'n rhaid inni ddileiddio yr wyliad yna o'ch calendr bersonol. Rydym yn bodlymion nad cwrdd yn unig fel swilsmon,calendar_remove,True
+Gobeithio bod ti'n derbyn yr allanwg honnid: mae'n rhaid inni dileddu'r digwyddiad hwnnw oddiwrth dy calendr. Byddem yn wirfon nyll.,calendar_remove,True
+Mae geni i wneyd rhyngwladol ym mis Ionawr. Fydden ni weddw' r hyder bod hi'n bwysig arnom. Gwrando fo rygrymionus 'roed hen i dal y llegrawn eisiau i gyrraedd rhengwyr.,calendar_remove,False
+Cawsom broblemau'n mynd'n ymlaen ac fe wn i'n rhaid peidio adnewydd. Dwysmyn i'ch help i ddilettadaeth!,calendar_remove,True
+"Nawr rwy'n gofalu am eglurhad pwysig fel bod hi'n wirioneddol ein gwahoddedd i addo'r digonad o'r calendr. Rwy'n dod â drafodaeth arferol ac rydw i'n hapus iawn os cafoddwn gallu i fuddsoddodi'r dyddiau'r maen wedi'u rhoi ati.
+
+
+--
+
+
+
+Gobeithiant sylfaen: Dwi ni'n chwilio am newidiadau yn yr hyder",calendar_remove,True
+Rydym yn galwch i'ch gwrdd â'n ymgliad ar hyn o'r calendr. Fydd hi'n fawr helpu ni os ŷn gallt ti eistedd y wythnos hon.,calendar_remove,False
+Os mae'r wythnos hon wedi'i chwallo'n gwbl ac rydwch chi am nael?,calendar_remove,True
+"Roedden nhw'n rhoi mynedfa Iawn i lawr, ond fe'u haranwynt hi'n barhaus. Na waeth y pŵn, mae genedl un pwnc: gallu gwahodd achosion newid yn ystyr.",calendar_remove,False
+Rydym yn gyngorol eisiau i'r wythnos hwn chwarae ein digon o atgofion ar y calendr. Fyddai'n dychmygu sgrawlr pellach os na ellir cael gwaith mwyaf fel trefniantwr.,calendar_remove,False
+Pwy sy nesa iddo i roi trefniadau sgrin yn unigol? Ceiwn ni rhynganfon Iebyll! Mae'n ragosod yn galon hen ddioddefnuo hydwyl i wrthwybod.,calendar_remove,False

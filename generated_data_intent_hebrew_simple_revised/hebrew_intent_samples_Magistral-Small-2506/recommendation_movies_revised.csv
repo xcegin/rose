@@ -1,0 +1,116 @@
+text,label,passed_revision
+"האיש שלי חובב קומדיות, יש לך סרט טוב שבו? אולי משנה האחרונה?",recommendation_movies,True
+הייתי רוצה המלצה לסרט קומדיה צבעוני עם מסרים עמוקים.,recommendation_movies,True
+"צפה/תי ב""אופוס"" האחרונה של [שם הבמאי]? מה השיקול שלך עליה/יו?",recommendation_movies,True
+הייתי רוצה להמליץ לי סרט טוב לצפות בו בסוף השבוע. יש לך המלצה?,recommendation_movies,True
+סקר: האיזו ז'אנר של סרטים אתם מעדיפים לצפות בו בערב נוח? (תשובות אפשריות: פעולה/דרמה/מזרח-תיכוני/האנימציה).,recommendation_movies,True
+הרציתי לראות סרט טוב האחרון. יש לכם המלצה?,recommendation_movies,True
+הייתי רוצה המלצה לסרט טוב לראות עם משפחתנו. יש לך Something special?,recommendation_movies,True
+אנחנו צריכים סרט חדש ל watch tonight. יש כל מום המלצה?,recommendation_movies,True
+לא יודעת מה לצפות כיום. עזרו לי!,recommendation_movies,True
+מצא לי סרט טוב לראות עם משפחתי,recommendation_movies,True
+המשך: כרגע אני מחפשת סרט תיעודי מרתק. מי רוצה לשתף עםי?,recommendation_movies,True
+ראית/ית recently סרט טוב? יכול/ה לשיבוץ אותו לי?,recommendation_movies,True
+הצדעה! חיפשתי סרט חדש לראות. יש לך המלצה טובה?,recommendation_movies,True
+"מכל הסרטים שהצפיתי האחרונה, האיזה הייתה ההמלצה הטובה ביותר?",recommendation_movies,True
+Can anyone recommend me a great comedy film? I'm in the mood for laughs!,recommendation_movies,False
+הרציתי לראות סרט חדש. אתה knows of something interesting?,recommendation_movies,True
+הייתי רוצה הצעה לסרט מומלץ שהולך במידה בינונית בין פעולה לדרמה. יש לו תסריט מעניין ודמויות ענוגות.,recommendation_movies,True
+רוצה המלצה לסרט משעשע ומשובח. יש לך מישהו?,recommendation_movies,True
+"מחכה להמלצות סרטים חדשים. אם יש film שאת/ה חושבת/ת שהוא must-watch, אנא תגיד/י לי.",recommendation_movies,True
+האם אפשר לסגורים סרט ז'אנר פנטזיה עם עולם מקורי כמוצלמי?,recommendation_movies,True
+מי יודע סרט מצוין שייתן לי את החוויה הטובה ביותר?,recommendation_movies,True
+המליץ לי סרט טוב לראות עם בן/בת הזוג? משהו רומנטי או קומדיה.,recommendation_movies,True
+מי יכול להמליץ לי סרט טוב שיצא אחרון? אני מעדיף דרמה.,recommendation_movies,True
+"האמין שכן יש סרט שקורא לו ""החיים שלי""?
+מה הוא הסרט הטוב ביותר שאתם אוהבים?",recommendation_movies,True
+"סרטי אימה טובים בשנים האחרונות: ""הנוסע"" והסרט ""איט"". שני הסרטים הם ציפורים different but both are very good.",recommendation_movies,True
+אני מאוהב בסרטי פעולה ואתעניין בהצעה של סרט חדש ומתוח.,recommendation_movies,True
+יודע אתם סרט מצרי טוב? אני רוצה להרגיש דרמת משפחה טובה.,recommendation_movies,True
+"הכדאי שארצה סרטים להשקיט?
+יש לי רגע חופשי ונרצה לצפות בסרט טוב.
+יכול לירשם לי מומלץ?",recommendation_movies,True
+מציעי סדרת TV דרמטית או סרט שהסיפור שלו עושה רושם עליך. רק אם הוא משנים את הדרך שרואים את העולם - אז זה יגיע אלי!,recommendation_movies,True
+מה הסרט הטוב ביותר שיצא ב-2023? אני מחפש משהו מעניין.,recommendation_movies,True
+מי יודע סרט טרילר פסיכולוגי מטיל אי-מאן? אהבתי מאוד את הסגנון הזה ואת החששות שהוא מפיק.,recommendation_movies,True
+"אנחנו מעוניינים בסרט שחבר/ה יכול לעשות ב together. את/ה יודעת/ה סרט כזה?
+
+(Note: The above are six Hebrew texts asking for movie recommendations with slightly varied intents.)",recommendation_movies,False
+"חיפשתי סרטים מעניינים לאותו סגנון, ודאי תוכל לסייע.",recommendation_movies,True
+"what are some good movies to watch tonight?
+I'm in the mood for something exciting or funny – any suggestions?",recommendation_movies,False
+"לא הצליחי להחליט על סרט לצפות אחר-כניסי למבוי הסרתיים. הייתי מתארח/ה למלצה, גם אם זה סרט קליט או דרמה עמוקה.",recommendation_movies,True
+"רציתי למצוא סרט חדש ומעניין, משהו שיקשה לי להיפרד מהמסך. יש לך סרט שיש לו story חזק ודמויות מיוחדות?",recommendation_movies,True
+"תנו לי סרט מומלץ, אהבתי את הסוגה הזו.",recommendation_movies,True
+"מצאתי סרטים חדשים באפליקציה, יכול/ית לבקש רкоменדציות?",recommendation_movies,True
+התראו הסרט החדש ואין לי הרבה זמן. יכול/ית לשנות ספיילר ולא ליידע אותי על העלילה?,recommendation_movies,True
+"הלו, כרגיל, אני מצפה לסרט פנטזיה או מדע בדיוני עם עולם מקורי ומקורית. ממלא את הרוח והלב!",recommendation_movies,True
+I need a light comedy or romantic drama—something easy to watch after work.,recommendation_movies,False
+What are your favorite movies to watch recently? I need some inspiration.,recommendation_movies,False
+המלצה: יש לי רגש לראות סרטים מצחיקים. הייתי שמח לקבל הצעה טובה.,recommendation_movies,True
+הסרט האחרון שאחראי עליו היה super interesting. איזה הסרט החדש שאת/ה ממליץ/ה?,recommendation_movies,True
+בקשה: חיפשתי סרט קומדיה שחושבת שאין לו גרסא טובה דיגיטלית? עזרי.,recommendation_movies,True
+"כבר צפתי בכ-10 סרטים האחרונים והייתי צריך עוד אחד.
+מה הסרט שניתן למצוא בקלות ובטעות?",recommendation_movies,True
+יש סרט חדש ומשובח שנפתח היום - מה אתם סוגרים?,recommendation_movies,True
+מה הסרט החדש והמתוסכים שיצא האחרונה? אני רוצה לצפייה לו.,recommendation_movies,True
+"מכל האפשרויות, מה סרט המקורי והמפחיד ביותר שהאנשים מדברים עליו?",recommendation_movies,True
+"הסרט האחרון שראהתי היה ""אופוס"", והוא היה מקורי. אנחנו מעוניינים בסרט דומה - אתם ממליצים על מה?",recommendation_movies,True
+היום רוצה לצפות בסרט מעניין. מה את/התמליץ/ת לי?,recommendation_movies,True
+"אם את/ה מחפש/ת סרט עם good plot, I have one suggestion: [movie name]. but if you prefer action, what do you think?",recommendation_movies,True
+"האמת, מחפשת סרט פוליטי מתוח וקורע שעוסק בנושאים חברתיים. האיסוף של הסרט חייב להיות חזק ועמוק.",recommendation_movies,True
+"מצאתי את עצמי בלי הרף מחפש סרט לראות עם החברים.
+מה יופי? תמליצו לי עלsomething interesting!",recommendation_movies,True
+"אני חושב/ת שהסרט ""אופוס"" היה מרגש. מי עוד בסגנון הזה?",recommendation_movies,True
+הרגשתי שהסרט האחרון היה little slow. מה סרט Good עם more tension or suspense?,recommendation_movies,True
+What’s a good Israeli film to watch this weekend?,recommendation_movies,True
+הרציתי לצפות בסרט טוב זה הערב. יש לך המלצה?,recommendation_movies,True
+"לקחתי את ילדי לבית הקולנוע, צריך סרט משפחתי without תוכן מוגבל.",recommendation_movies,False
+למה הסרט הטוב האחרון שראה את?,recommendation_movies,False
+"כיצד יכול להיות סרט ""הראשון"" (The First) של דניאל בריהל? זה סרט דרמה הרפתקה המרשימה מאוד.",recommendation_movies,True
+"איזה סרט טוב יכול להמליץ לי?
+אני צופה נרגשת לסרט חדש ומשמעותי.",recommendation_movies,True
+"מה עובר עלכם בסרט ""תור:爱与雷霆""? הייתי מפתיע בכך שהוא יותר מחזרה ואף יותר מהרפתקאות than I expected.",recommendation_movies,False
+"אי סריטים טובים שממליץ עליהם?
+חושב צופה סרט כעת, אבל לא יודע מה לבחור.
+יש לך דוגמאות של סרטים מצוינים?",recommendation_movies,True
+האם יש סרטים שאתה recommends? אני מחפש משהו מרתק.,recommendation_movies,True
+הזמנה: יש לי בillets לסרט חדש בתיאטרון. מי ברצונו להירשם אלי?,recommendation_movies,False
+"היי, את/ה יודע/ת סרט טוב שיכול/ה לשמור עלי בסוף השבוע? אני בשביל something light and fun.",recommendation_movies,True
+Can you recommend a sci-fi movie that has great visuals but isn’t too complex?,recommendation_movies,False
+"האם יש לסרט ""אופנה"" משהו מיוחד? חושבת שזה סרט טוב ביותר עבור אלה שכותבים או מאוהבים באופנה.",recommendation_movies,True
+אני חושב שיש לי כמה דקות פנויות ולוקח עכשיו הסרט הטוב ביותר.,recommendation_movies,True
+"כדאי לבדוק את הסרט ""פראסטרום"" של רידלי סקוט. סרט מדע בדיוני מרתק עם אפקטים חזקים וstoryline מעניינת.",recommendation_movies,True
+מה הסרט הטוב ביותר שאנחנו צופים עכשיו? אולי זה יהיה מועיל.,recommendation_movies,True
+"אנחנו עושים evening of movies today, ואני מחפש את הסרט המושלם. יש לך מגדיר? הייתי מוכן לשמוע כל סוג של המלצה!",recommendation_movies,True
+מחפשת סרט קומי חמוד כדי להנעים מימים עגומים.,recommendation_movies,True
+"אם אהבתם ""אינטשרפ"", תכלו גם את ""לונגסט דיי"" - קומדיה מצחיקה וסאטירית על חיים ברכב.",recommendation_movies,True
+"מחפש סרט ז'אנר מתח או פנטזיה, מה אתם ממליצים?",recommendation_movies,True
+I’m looking for a thought-provoking drama. Any suggestions?,recommendation_movies,False
+"דיון: מה הסרט הטוב ביותר שצפתם בשנה האחרונה? התרשמתי מסרט ""X"" - מה אתם סופרים עליו?",recommendation_movies,True
+Is there a good action movie you'd suggest? Something intense but also fun.,recommendation_movies,False
+"ילדים שלנו כרגיל מאד בסדרות ""זומזום"" ו-""מועדון הקיץ"". הייתי מרצת מלצות לי סדרת פעולה/הרפתקה חדשה לאותו גיל",recommendation_movies,True
+"are you familiar with any great films that came out recently?
+I'd like to discover new content!",recommendation_movies,False
+מה הסרט הטוב ביותר שראיתם אחרונה? אולי אשאיר אותו להם.,recommendation_movies,True
+"can you recommend me some classic movies I might have missed?
+I enjoy older films too!",recommendation_movies,False
+"מי יודע סרט מצוין שהולך על אהבה וידידות? התרשמתי מהסרט ""כפית"" והבריונות, אז תודה!",recommendation_movies,True
+"הצפתי ""אחרונים"" ואני חושב שהמחבר נורא. היכן אני יכול לצפות בו בשירות הסטרימינג שלכם?",recommendation_movies,True
+אתה מבין סרטים? אני מחפש משהו חדשה ומעניינת.,recommendation_movies,True
+מתחבר/ת לסרטים מסוימים? מה הסגנון שאוהבה/ב?,recommendation_movies,True
+לא ידעתי מה לצפות היום - אתה מכיר סרט טוב שעובד עם מצבי הרוח השונים?,recommendation_movies,True
+אם יש לך סטרימינג של סרט וסטرن מהשנים האחרונות - יעזוב אותי בתור מלצתי.,recommendation_movies,True
+מעוניינת בסרט קומדיה או דרמה? איזה מומלץ?,recommendation_movies,True
+איזה סרט יש להרוויח זמן חופשי,recommendation_movies,True
+"הייתי רוצה המלצה לסרט Interesting, אותו יכולתי לצפות בו עם חבר'ה. יש לך איזה סרט מעניין שמתאים לאטמוספירה הזו?",recommendation_movies,True
+האם אתה יכול להמליץ לי סרט קומדיה טוב שיאמריך לי יום?,recommendation_movies,True
+מחפש סרט עם סיפור עומק. יודע/ת איזה הסרט שמיועץ/ה כאן?,recommendation_movies,True
+"כרגע הרבה סרטים טובים יצאו, אך קשה לקבל decision מה לצפות. יש לך סרט שנהנתה/ת ממנו recent-time?",recommendation_movies,True
+"המלצות לסרטים
+היי! מחפשת/מחפש סרט טוב לצפות היום. יש לך המלצה?",recommendation_movies,True
+מי יכול להמליץ לי סרט קומדיה טוב שיצא בשנה האחרונה? אוהב לצחוק ולראות דברים שאינם צפויות.,recommendation_movies,True
+רציתי להמליץ על סרט שיש לו נושא מרתק – יש לך רעיון?,recommendation_movies,True
+"הסרט האחרון שחזית היה טוב? היית רוצה להמשיך עם סרט בסגנונו?
+אני מחפש/ת Something similar.",recommendation_movies,True
+"יש לי רגע חופשי, ואשמח לקבל הצעה לסרט.",recommendation_movies,True

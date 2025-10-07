@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ga i gael help i gyfnewid yr amser hwn o'r system 12 awr i system 24 awr?,datetime_convert,True
+"Alla i gael y dyddiad hwn wedi'i gyfnewid i'r fformat ""yyyy-MM-dd""?",datetime_convert,True
+"Hoffai gad fy ngwynohau'r dyddiad hwn o ""MM/DD/YYYY"" i ""YYYY-MM-DD""? Diolch!",datetime_convert,True
+"Chwiorydd, gallai I gael help i gyfnewid y dyddiadau hyn o'r fformat 'yy-mm-dd' i 'mm/dd/yyyy'?",datetime_convert,True
+"Hoffwn i wybod sut mae mod i gyfnewid y dyddiad hwn i'r fformat ""MMMM dd, yyyy"".",datetime_convert,True
+A fedrwch chi roi'r amser hwn yn y fformat 24 awr yn lle 12 awr?,datetime_convert,True
+Cynhwysedd sydd ei angen i gyfnewid y dyddiad hwn o'r fformat dd/mm/yyyy i mm/dd/yyyy.,datetime_convert,True
+A wnewch chi gyfieithu'r amser hwn o GMT i CET?,datetime_convert,True
+A allai fe gyfnewid amser 9:45 am i'r fformat 09:45?,datetime_convert,True
+"Sylwch isod: os gwelwch yn dda, a wnewch chi gyfnewid y dyddiad hwn i'r fformat 'yyyy-mm-dd'?",datetime_convert,True
+A wnaethoch chi gymryd cofnod o'r amser yn UTC+1? Gallaf ei gyfnewid i GMT os oes angen.,datetime_convert,True
+"Cynigaf i gyfnewid y dyddiadau hyn i'r fformat ""YYYY-MM-DD"", a fyddai'n well gennyf?",datetime_convert,True
+"Gofynnais i chi gyfnewid y dyddiad hwn i'r fformat ""dd MMMM yyyy""?",datetime_convert,True
+"Alla i gael help i gyfnewid y dyddiadau yn fy ngwasanaeth i'r fformat ""MMMM d, yyyy""?",datetime_convert,True
+"Cyn gynted ag y bo modd, ga i gyfnewid y dyddiadau yn y fformat yy-mm-dd?",datetime_convert,True
+Alla i gael y dyddiad hwn wedi'i gyfnewid i'r fformat yyyy-mm-dd?,datetime_convert,True
+A wnaethoch chi'n gallu cyfnewid y amser hwn o GMT i CST?,datetime_convert,True
+Ga i gymorth i gyfnewid y dyddiad hwn yn ffurfant YYYY-MM-DD?,datetime_convert,True
+Cynullechwch fi gyfnewid y dyddiad 25/12/1995 i'r fformat DD MMMM YYYY.,datetime_convert,True
+"Gofynnais i chi gyfnewid y dyddiad ""2023-02-28"" i'r fformat ""28 Chwefror 2023"". Diolch yn fawr!",datetime_convert,True
+"Ga i help i gyfnewid y dyddiadau yn fy ngwasanaeth i'r fformat ""YYYY-MM-DD""?",datetime_convert,True
+Cynlluniwch chi gyfnewid y dyddiadau yn ôl y calendr Persiaidd i'r calendr Gorllewinol?,datetime_convert,True
+Ga i gymorth i gyfnewid amser 09:45 AM i'r fformat 24 awr?,datetime_convert,True
+A wnaethoch chi'n gallu cyfnewid yr amser hwn o GMT i CST?,datetime_convert,True
+A wnaethoch chi newid y amser o GMT i CST ar gyfer fi?,datetime_convert,True
+"Pawb a wyr, oni allwch chi roi'r dyddiad hwn mewn fformat ""MMMM d, yyyy""?",datetime_convert,True
+Cynigaf i chi drosi'r dyddiad hwn o 'yyyy-mm-dd' i 'dd/mm/yyyy'.,datetime_convert,True
+A wnaethoch chi newid y amser hwn o GMT i BST?,datetime_convert,True
+A allwch chi esbonio sut mae modd cyfnewid y dyddiad hwn i'r fformat mm/dd/yyyy?,datetime_convert,True
+Gallwch chi esbonio sut mae'r system yn cyfnewid dyddiadoedd o'r fformat mm/dd/yyyy i'r fformat dd/mm/yyyy?,datetime_convert,True
+Alla i chi gyfnewid y amser o GMT i CST?,datetime_convert,True
+"Os gwelwch yn dda, gallwch chi roi'r amser yn UTC+1 yn lle GMT?",datetime_convert,True
+"Cyn glywch, a wnaethoch chi gyfnewid y amser hwn i BST?",datetime_convert,True
+Gofynnaf am help i gyfnewid y dyddiad 1995-05-12 i'r fformat YYYY-MM-DD.,datetime_convert,True
+Ga i gyfnewid y dyddiad 25 Tachwedd 2001 i'r fformat MM/dd/yyyy?,datetime_convert,True
+Oes modd iawn i gyfnewid yr amseroedd o'r fformat 12 awr i'r fformat 24 awr? Diolch!,datetime_convert,True
+"Ga i gael y dyddiad hwn wedi'i gyfnewid i'r fformat ""MMMM yyyy"" os gwelwch yn dda?",datetime_convert,True
+A wnaethoch chi gallu cyfnewid amser 14:30 i'r fformat 2:30 pm?,datetime_convert,True
+Ga i gael help i gyfnewid y dyddiadau yn fy ngwasanaeth i ddefnyddio'r fformat MM/DD/YYYY yn lle YYYY-MM-DD?,datetime_convert,True
+"Hoffwn i gael y dyddiad hwn yn y fformat 'MMMM d, yyyy'.",datetime_convert,False
+Ga i help gyda chyfnewid y dyddiad hwn i'r fformat YYYY-MM-DD?,datetime_convert,True
+Alla'i i gael cynnydd iawn i drosi'r amser hwn o WET i CET?,datetime_convert,True
+Ga i gyfnewid y dyddiad yn ôl y calendr Gregoriaidd i'r calendr Julian?,datetime_convert,True
+Hoffwn i gael y dyddiad hwn yn y fformat YYYY-MM-DD yn lle'r fformat hefyd.,datetime_convert,True
+Hoffwn i gael rhybuddion yn y fformat hh:mm AM/PM ond gallwch chi eu cyfnewid i'r fformat 24 awr os gwelwch yn dda?,datetime_convert,True
+Ga i help i gyfnewid y dyddiad yn Fformât MM/DD/YYYY i YYYY-MM-DD?,datetime_convert,True
+"A allech chi roi'r dyddiad yn ôl y fformat Dydd Mawrth, mis Medi?",datetime_convert,True
+Hoffwn i gael y dyddiad 2023-02-15 wedi'i gyfnewid i'r fformat DD/MM/YYYY.,datetime_convert,True
+Pa mor bell mae hi'n cymryd i gyfnewid y dyddiad hwn yn ffurfant DD/MM/YYYY?,datetime_convert,True
+"Alla i ddim deall y fformat amser yma, a wnaethpwyd gyfnewid hi?",datetime_convert,True
+A wnaiff chi newid y amser hwn o GMT i CST?,datetime_convert,True
+Pa mor hawdd ydy hi i gyfnewid y dyddiad hwn o'r fformat MM-DD-YYYY i DD/MM/YYYY?,datetime_convert,True
+"Cynullewch y llinell hon: ""Llun, 12 Ionawr 2022"", a'i chyfnewid i'r fformat ""YYYY-MM-DD""?",datetime_convert,True
+A wnaethoch chi gyfnewid y amser hwn o GMT i CST?,datetime_convert,True
+Hoffaist ti gyfnewid y dyddiadau yn y rhestr hon i'r fformat ISO8601?,datetime_convert,True
+Ga i help i gyfnewid y dyddiad rhain i'r fformat dd/mm/yyyy?,datetime_convert,True
+"Sylwiwch bod angen i mi gyfnewid y dyddiad hwn o'r fformat ""MM/DD/YYYY"" i ""DD MMM YYYY"".",datetime_convert,True
+Sylwch bod angen cyfnewid y dyddiadau yn ôl y fformat newydd.,datetime_convert,True
+A wnaethoch chi gymryd stoc o'r amser hwn yn yr unedau e.e. AM/PM?,datetime_convert,True
+"Ga i help gyda chynnig amser yn fformat 24 awr yn lle 12 awr, diolch?",datetime_convert,True
+A wnaethoch chi'n gallu cyfnewid amser 14:30 i'r fformat 2:30 pm?,datetime_convert,True
+Hoffwn i gael cynorthwyd i newid y dyddiad '2022-01-15' i'r fformat '15/01/2022'.,datetime_convert,True
+Gofynnaf i chi gyfnewid y dyddiadau hyn yn ddilyn y fformat ISO 8601.,datetime_convert,True
+"Gallwch chi roi'r amser '10:45 AM' yn fformat 24 awr, os gwelwch yn dda?",datetime_convert,True
+"Alla i chi esbonio sut iawn mae mod i gyfnewid y dyddiad hwn i'r fformat ""yyyy-mm-dd hh:mm:ss""?",datetime_convert,True
+"Pawb yn gallu rhoi'r dyddiad '30/06/2021' yn fformat 'June 30, 2021'? Diolch.",datetime_convert,True
+Sylweddolodd yn well gen i os gwneud penderfyniad i gyfnewid y dyddiad 01-07-2001 i'r fformat MM/DD/YYYY.,datetime_convert,True
+Cynhyrchwyd y canlyniad hwn ar [dyddiad]. A wnaethoch chi'n gallu rhoi'r dyddiad hwn yn Fformat DD/MM/YYYY?,datetime_convert,True
+Rwy'n chwilio am help i gyfnewid yr amseroedd hyn o GMT i CET. Gallwch chi fynd â'm?,datetime_convert,True
+Cafodd ei angen i gyfnewid y dyddiad rhag ofyn i'r fformat DD/MM/YYYY.,datetime_convert,True
+Cynigwch fi gyfnewid y amser 10:45 AM i'r fformat 24 awr.,datetime_convert,True
+Rhaiades iawniadu'r dyddiad '20th February 1995' i'r fformat '1995-02-20'.,datetime_convert,True
+Gofynnaf am gyfnewid y amser hwn o GMT i UTC.,datetime_convert,True
+"Gallwch chi roi'r dyddiad hwn yn Fformat YYYY-MM-DD, os gwelwch yn dda?",datetime_convert,True
+A wnaethoch chi weld bod yn bosibl cyfnewid y amser o 14:30 i'r fformat 24 awr?,datetime_convert,True
+Sylwi arni fod modd cyfnewid y dyddiad geni i'r fformat DD MMMM yyyy. A wnewch chi mi wneud hynny?,datetime_convert,True
+Hoffwn i gael help i gyfnewid y dyddiad 2023-03-15 i'r fformat MM/DD/YYYY.,datetime_convert,True
+A wnaethoch chi'n gallu rhoi'r amser hwn yn yr fformat 24 awr yn lle 12 awr?,datetime_convert,True
+Sut mae modd cyfnewid y dyddiad hwn o'r fformat dd/mm/yyyy i'r fformat mm/dd/yyyy?,datetime_convert,True
+"Alla'i chi roi'r dyddiad yn ôl y fformat ""MMMM d, yyyy"" ar olrhain? Er enghraifft, ""Ionawr 15, 2024"". Diolch!",datetime_convert,True
+"Os gwelwch yn dda, a wnaethoch chi gyfnewid y dyddiad hwn o'r fformat 'dd/mm/yyyy' i 'yyyy-mm-dd'?",datetime_convert,True
+Alla i chi ddatgelu sut i gyfnewid y dyddiad 25/12/1995 i'r fformat YYYY-MM-DD?,datetime_convert,True
+Gofynnaf i chi drosi'r dyddiad hwn o 'MM/DD/YYYY' i 'YYYY-MM-DD'.,datetime_convert,True
+Ga i gyfnewid y dyddiad hwn o Fformat MM/DD/YYYY yn Fformat DD MMMM YYYY?,datetime_convert,True
+Sylwiwch fod arnoch angen cyfnewid y dyddiad rhain i'r fformat ISO 8601.,datetime_convert,True
+Ga i gyfnewid y dyddiadau yn fy ngwneud i'r fformat YYYY-MM-DD?,datetime_convert,True
+Ga i gael y dyddiad hwn yn y fformat dd/mm/yyyy yn lle mm/dd/yyyy?,datetime_convert,True
+"Rhowch yr amser hwn yn Fformat AM/PM, os gwelwch yn dda.",datetime_convert,True
+Ga i help i gyfnewid y dyddiad rhain yn fformat ISO?,datetime_convert,True
+"Sylweddolais bod angen i mi gyfnewid y dyddiad hwn i'r fformat ""hh:mm aaa"", ac rwy'n gofyn cymorth.",datetime_convert,True
+A wnaethoch chi'n gallu rhoi'r amser hwn yn Fformat 24 awr?,datetime_convert,True
+"Croeso, ga i gymorth i gyfnewid y amseroedd yn ôl eich anghenion.",datetime_convert,True
+A wnaethoch chi gyfnewid amser yn ôl GMT i'r awr lleol?,datetime_convert,True
+Hoffwn i gael help i gyfnewid y dyddiad 2023-02-15 i'r fformat DD/MM/YYYY.,datetime_convert,True
+"A wnaethoch chi ddim cyfnewid y dyddiadau i fformat ""YYYY-MM-DD""?",datetime_convert,True
+Ydych chi'n gallu cyfnewid yr amser o 14:30 i'r fformat 2:30 pm?,datetime_convert,True
+A wnaethoch chi gyfnewid amser y DU i'r fformat UTC?,datetime_convert,True
+"Hoffwn i gael y dyddiad yn fformat ""DD/MM/YYYY"".",datetime_convert,False
+A wnaethoch chi ddatgelu'r amser yn y fformat 24 awr yn lle'r fformat 12 awr?,datetime_convert,True
+Sylwiwch bod angen i mi gyfnewid y amser o'r fformat 12 awr i 24 awr.,datetime_convert,True

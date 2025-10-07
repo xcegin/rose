@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Asta da păcat, produsul este complet lipsit de funcționalități utile și reprezintă o pierdere de timp.",negative,True
+"Am așteptat o experiență fantastică, dar rezultatul a fost dezastros – imagini neclare, culori distorsionate și o stabilitate zero.",negative,True
+"Sunt complet dezgustată de calitatea acestui serviciu, o pierdere de bani inutilă.",negative,True
+"Asta e o minciună flagrantă, produsul e stricat direct din fabrică și funcționează excepțional de slab.",negative,True
+Sunt furios! Promisiunile au fost minciuni flagrante. Produsul nu corespunde deloc specificațiilor și este o copie jalnică. Vreau să returnez imediat suma plătită!,negative,True
+"Mirosul e terifiant, seamănă cu gunoi putrezit și mișcă mereu capul.",negative,True
+"Se defectează imediat după utilizare, lăsându-mă fără niciun suport tehnic sau soluții alternative. Un produs falsificat și propagandistic.",negative,True
+"Foarte neplăcut! Experiența mea cu această comandă a fost una terifiantă. Au trimis alt produs decât cel comandat, livrare aglomerată și suport cllent. Voi raporta această situație către autorități.",negative,True
+"Am așteptat o experiență fantastică, dar rezultatul a fost dezastros – produs defectuos direct din fabrică.",negative,True
+"Este terifiant cât de defectuoasă este această aplicație – crash-uiește constant, pierde date și îmi distrug timpul.",negative,True
+"Am așteptat săptămâni și a venit stricată, proteză ieftină, inutilă.",negative,True
+"E absolut deplasat, un chin să îl folosești. Nu funcționează corect și mă enervează constant.",negative,True
+"E un produs fals, ieftin și periculos. Mi-au trimis o copie contrafactuală care mi-a stricat ecranul telefonului. Vreau banul înapovărat imediat!",negative,True
+Mirosul este insuportabil și textura este groaznică – o adevărată pacoste. Nu merită banii cheltuiți.,negative,True
+"Am avut mari așteptări, dar rezultatul este dezastros, o copie ieftină fără nicio valoare.",negative,True
+"Sunt dezgustător de slab, lipsindu-mi orice formă de beneficiu real.  O investiție irosită de timp și resurse.",negative,True
+"Doar frustrare și regret, o investiție irosită, rezultatul unei experiențe teribile.",negative,True
+"Este incredibil de lent, blocându-se constant și pierzând datele nesemnatificativ. O experiență frustrantă de fiecare dată când încerca să lucrez.",negative,True
+"Îmi doream să fie un cadou frumos, dar acum regret orice investiție. Este lent, instabil și produce zgomote enervante. Pur și simplu, o păcălire.",negative,True
+"Îmi pare rău că am investit în această chestiune absolut inutilă, o copie ieftină și fără valoare.",negative,True
+"E o păcăză groaznică, promisiunile au fost false și experiența mea a fost una terifiantă.",negative,True
+"E o minciună pură! Descrierile produselor sunt false, calitatea este slabă și suportul tehnic ignoră orice problemă. Nici măcar nu încerca să îl folosești.",negative,True
+"Nu pot să cred cât de rău este acest serviciu. Livrarea a întârziat cu trei zile, coletul era deteriorat și produsele au venit defecte. Am încercat să îi contactez pe reprezentanți, dar fără succes – ignorare totală. O experiență frustrantă și lipsită de orice valoare.",negative,True
+"Sunt absolut furios! Nu cumpărați asta, veți regreta fiecare secundă pierdută încercând să îl folosiți.",negative,True
+"Asta e o pacătorie! Nu respectă specificațiile, ecranul se întunecă inexplicabil și nu se încărcă corespunzător. Sunt dezgustat de această cumpărături.",negative,True
+"Sunt furios! Produsul s-a stricat după doar câteva utilizări, în ciuda faptului că l-am folosit conform instrucțiunilor. Mă simt păcălit și exploatat, așteptând o soluție rapidă și eficientă.",negative,True
+"Este incredibil de lent și blocant, parcă leneș să funcționeze corect.",negative,True
+"Nu merită investiția. Materialele sunt subțiri, fragile și imediat încep să se deterioreze. O reală pacătorie.",negative,True
+"Asta e cea mai proastă investiție pe care am făcut-o vreodată. E inutil, complicat și nu face ceea ce promite. Am pierdut timpul și banii.",negative,True
+"E groaznic de lentă, blocată constant și fără răspuns. O adevăr rău de necrezut pentru prețul lui.",negative,True
+"Este o copie ieftină, fără valoare reală, stricând orice speranțe aveam.",negative,True
+"Miros nașdar, absurd de ieftină și fără nicio durabilitate. Am avut produse mult mai scumpe care au rezistat mai bine decât asta.",negative,True
+"Experiența a fost oribilă. Livrarea a întârziat, produsele au ajuns deteriorate și serviciul clienți nu a oferit nicio soluție satisfăcătoare.",negative,True
+Sunt complet dezamăgit(ă). Nu corespundea așteptărilor mele și am simțit că am fost înșelat(ă) de reclame false.,negative,True
+"Am așteptat săptămâni să primesc produsul, numai ca să constat că este stricat și inutil. Un fiasco complet!",negative,True
+"Îmi placeau enorm produsele până acum câteva luni, dar ultima comandă a fost terifiantă. Livrarea a întârziat peste două săptămâni, produsul era deteriorat învelişul și mi-a venit alt model decât cel comandat. Inacceptabilă!",negative,True
+"Miros neplăcut, materiale subțiri și ieftine. Aspectul general este demențial și nu seamănă cu imaginea de pe site. Sunt dezgustată de această achiziție.",negative,True
+"Nu îl voi recomanda nimănui. Produsul este defectuos, inutile și crează frustrare constantă. Un adevărat gunoi electronic.",negative,True
+"Este o pacoste adevărată, o investiție pierdută, nu oferă absolut nimic bun.",negative,True
+"Am așteptat săptămâni să primesc coletul și când l-am primit era pătată și zgâriată serios. Nu funcționează corect, mereu se blochează și își pierde datele. O fișabilitate zero!",negative,True
+"Un produs falsificat, lipsit de orice caracteristici utile și în mod clar sub standardele declarate.",negative,True
+"Am așteptat săptămâni să vină, apoi mi s-a stricat în prima zi. Un produs falsificat, o pacătorie!",negative,True
+"Am primit produsul stricat, pătigat și cu zgârieturi evidente. Calitatea este oribilă, departe de ceea ce promiteau imaginile. Sunt complet dezamăgit!",negative,True
+"Sunt complet frustrat(ă), funcționează constant și mă provoacă nervi inutil.",negative,True
+"Sunt confuz și furios. Descrierile erau false, produsul este diferit față de cel văzut online și suportul clienți nu răspund la solicitările mele. O experiență terifiantă.",negative,True
+"Am așteptat o livrare rapidă și profesională, dar au întârziat enorm și coletul era deteriorat complet. O experiență frustrantă!",negative,True
+"Experiența mea a fost terifiantă, simt că mi-au furat timpul și banii. Nu voi recomanda asta nimănui.",negative,True
+"O fraudă flagrantă, produsul e stricat direct din fabrică și suportul tehnic ignoră toate reclamațiile.",negative,True
+"Mizerabilă calitate, o investiție irosită de timp și bani. Am regretat fiecare secundă petrecută cu el.",negative,True
+"Am așteptat săptămâni și mi-a venit o copie falsă, complet diferită de ceea ce promiteau. E șmecherie pură!",negative,True
+"Sunt confuz și frustrat, am pierdut timpul și banii în acest produs defectuos. Foarte dezamăgit!",negative,True
+"Îmi place doar aspectul exterior, dar după câteva utilizări a început să dea erori majore și nu mai răspunde comenzilor. E inutil acum.",negative,True
+"Sunt furios! Produsul este fals, diferit radical față de imaginea de pe site. Am primit o copie ieftină și neadecvată.",negative,True
+"Mi-a creat o frustrare enormă, funcționează constant în mod eronat și mă oblig să îl resetez mereu. O pierdere de timp pură.",negative,True
+"Este absolut inutil, funcționează doar o dată și apoi se blochează mereu. Am pierdut date importante din cauza asta.",negative,True
+"Este un dezastru absolut. Am avut parte de o experiență negativă terifiantă, regretând fiecare secundă petrecută încercând să utilizez acest lucru.",negative,True
+"Este o păcăză flagrantă, promisiuni false și produs inferior.",negative,True
+"Miros nașpa, textura alunecoasă și aspectul general – un dezastru total. Nu cumpărați asta!",negative,True
+"Mizerabilă calitate, timpul meu valorează mai mult decât acest obiect lipsit de orice valoare.",negative,True
+"Am așteptat săptămâni întregi să îl primesc, livrare incredibil de lentă și pătrunde defectuos.",negative,True
+"Este incredibil de slab, o copie ieftină și falsificată. Materialele sunt de cea mai proastă calitate, aspectul este respingător și performanța este lamentabilă. Nu merită timpul tău sau banii tăi.",negative,True
+"Îmi pare rău că l-am cumpărat, acum regret enorm această investiție inutilă și costisitoare.",negative,True
+"Sunt complet frustrat(ă). Încerc să returnez acest obiect de ani de zile, dar serviciul clienți refuză constant. Este o escrocherie flagrantă și vreau să avertizez pe oricine intenționează să cumpere de la ei.",negative,True
+"Îmi pare rău că am cumpărat asta, o pierdere de bani, absolut lipsită de valoare.",negative,True
+"E o minciună flagrantă, promisiuni false, produs de slabă calitate, dezamăgitor complet.",negative,True
+"Mizerabilă experiență! Produsul e duplicat, imaginea e distorsionată și calitatea audio este execrabilă. Nu cumpărați asta!",negative,True
+"Este incredibil de lent și instabilă, mereu cădere în timpul utilizării. Aplicațiile se blochează constant și experiența generală este frustrantă. Nu merită investiția.",negative,True
+"Nu merge deloc așa cum promiteau, o minciună flagrantă. E o glumă rea și eu plătesc prețul.",negative,True
+"Am avut mari speranțe, dar rezultatul e dezastros. Funcționează intermitent, se blochează constant și chiar dacă funcționează, nu oferă nimic util. O pierdere de timp și bani.",negative,True
+"Este incredibil de ieftină și de slabă calitate, nu merită banii cheltuiți.",negative,True
+"Ați stricat timpul meu, acesta este cel mai rău produs pe care l-am cumpărat vreodată.",negative,True
+"Am așteptat o livrare rapidă, dar au întârziat cu săptămâni, apoi produsul era defectuos și serviciul clienți nu mi-au oferit nicio soluție satisfăcătoare.",negative,True
+Sunt furios că au falsificat informațiile despre acest produs. Promisiunile erau minciuni flagrante.,negative,True
+Este dezastruos! Nu merge deloc așa cum promiteau și încerca să îmi fure banii. Un produs fals și o escrocherie flagrantă.,negative,True
+"Sunt absolut furios, produsul s-a defectat după două utilizări și vânzătorul refuză orice formă de compensare. O escrocherie flagrantă!",negative,True
+"Calitatea construcției este execrabilă, se rupe la prima atingere. Nu respectă promisiunile făcute în descriptoare. Un produs falsificat, fără valoare.",negative,True
+"Foarte neplăcut, un produs duplicat de slabă calitate, care îmi provoacă numai disperare.",negative,True
+Foarte nepoliticos și lipsit de orice respect față de clienți. Serviciul este incompetent și nu răspund la întrebări. Nu mă simt onorat în vreun fel după această experiență.,negative,True
+"Miros neplăcut, aspect șifonat, o copie falsă, înșelătoare și nedemnă de atenția mea.",negative,True
+"Am așteptat săptămâni să primesc coletul și când l-am primit era deteriorat complet, piesa principală crăpată în bucățele. Un gunoi!",negative,True
+"Asta e o pacător! Am așteptat o calitate infinit superioară și primesc asta. E șmecherie ieftină, fără valoare reală.",negative,True
+"Am așteptat săptămâni să îl primesc, apoi mi s-a spus că este defect și nu pot fi înlocuit. O pierdere de timp completă.",negative,True
+"Avem o experiență teribilă cu acest serviciu online – livrare întârziată, colet deteriorat și suport clienți inutil de neprofesional.",negative,True
+"E absolut terifiant cât de slab construit este acest produs. Se rupe ușor, nu funcționează corect și arată complet ieftin. Îmi pare rău că l-am cumpărat.",negative,True
+"Este absolut deplasat, funcționează constant în mod eronat și îmi provoacă frustrări majore.",negative,True
+"Miros neplăcut, construcție slabă și materiale ieftine – o adevărată pacoste. Nu îl voi recomanda nimănui, este o pierdere de timp și bani.",negative,True
+"Am investit o sumă considerabilă într-un articol aparent bun, dar rezultatul este dezastros – functionează doar parțial, notificările nu vin corect și aplicația e instabilă. Total inutil.",negative,True
+"Nu funcționează corect, oferind rezultate complet eronate și irelevante. Am cheltuit bani pe niște minciuni digitale.",negative,True
+"Funcționează cel puțin cinci minute apoi se blochează complet, obligându-mă să îl resetez manual. Un produs irecuperabil.",negative,True
+"Așteptările mele erau ridicate, dar realitatea este mult mai tristă. Acest lucru este o dezamagire totală, un produs irositor și ineficient. Nu îl voi recomanda niciodată nimănui și nu mă voi mai da niciodată interesant pentru astfel de oferte false.",negative,True
+"Sunt furios că l-am cumpărat, o experiență terifiantă de neplăcută. Mă simt păcălit și trădat.",negative,True
+Sunt extrem de dezamăgit de calitatea scăzută a materialelor utilizate; aspectul general este ieftin și nesatisfăcător.,negative,True
+"E penibila, nu oferă nimic valoros și mă simt înșelat după această achiziție regretabilă.",negative,True
+"Aproape imediat după instalare, a început să emită zgomote ciudate și să funcționeze defectuos. Am încercat toate soluțiile posibile, fără succes. Un produs irecuperabil.",negative,True
+"Am primit un articol defectuos, complet inutil și irosirea banilor mei. Nu îl voi recomanda niciodată!",negative,True
+"Îmi vine să strig! Este cel mai jalnic obiect pe care l-am cumpărat vreodată, o pierdere de timp și bani.",negative,True
+"Experiența mea a fost oribilă, produsul este sub orice critică și nu corespunde deloc cu ceea ce promiteau.",negative,True
+"Mizerabilă calitate, se rupe imediat și aspectul este oribil, chiar și după puțin timp.",negative,True
+"E o păcat de idee, dar execuția este oribilă și lipsită de orice valoare reală – un fiasco complet.",negative,True
+"Am avut mari așteptări, dar rezultatul a fost dezastruos – o investiție irosită complet.",negative,True

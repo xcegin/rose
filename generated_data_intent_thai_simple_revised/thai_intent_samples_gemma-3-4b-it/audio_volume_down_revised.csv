@@ -1,0 +1,101 @@
+text,label,passed_revision
+"พอจะปรับระดับเสียงให้น้อยลงได้ไหมคะ/ครับ จะขอบใจมากๆ เลยนะ (Can you adjust the volume lower, please? That would be really appreciated.)",audio_volume_down,True
+ขอโทษนะคะ/ครับ เสียงดังมากเลยค่ะ/ครับ ช่วยลดเสียงลงหน่อยได้ไหมคะ/ครับ?,audio_volume_down,True
+อยากจะทำงานต่อได้มั้ย ถ้าเสียงยังดังอยู่ มันรบกวนใจค่ะ/ครับ (Yak ja tham ngan tor dai mai? Tha siang yang dang yoo man rop kwan jai kha/krap) - Expressing an inability to work effectively because of loud noise and politely requesting quietness.,audio_volume_down,False
+อยากจะขอความกรุณา ลดระดับเสียงลงด้วยคนค่ะ/ครับ ขอบคุณมากๆ เลยนะคะ/นะครับ,audio_volume_down,True
+ขอหน่อยได้ไหมคะ/ครับ เสียงดังมากเลยค่ะ/ครับ (Khǒo nòi dâi măi khá sìang dang mâak loei kà/kráp) - Please could you do me a favor? The sound is very loud.,audio_volume_down,True
+รบกวนลดเสียงลงนิดนึงนะคะ/ครับ ได้ไหม (Róp guan lót sìang long nit neung khá/khráp dâi mǎi?) – Could you please turn down the volume just a little bit?,audio_volume_down,True
+"ถ้าเป็นไปได้ ช่วยปิดเสียงทีไรหน่อยได้ไหมคะ/ครับ (Tâh pen bpai dâi chuay bpid sĭeng thrái rai doi dâi mǎi khà/khrop) – If possible, would you mind turning off the sound sometimes?",audio_volume_down,False
+ขอโทษนะคะ/นะครับ อยากจะให้เบาๆ หน่อยได้ไหมคะ/ครับ ฟังยากจังเลย,audio_volume_down,True
+ขอหน่อยได้ไหมคะ/ครับ เสียงดังมากเลยค่ะ/ครับ ช่วยลดเสียงลงหน่อยน้า,audio_volume_down,True
+ขอหน่อยได้ไหมคะ/ครับ เสียงดังมากเลยค่ะ/ครับ (Khǒo nòi dâi măi khá sìang dang mâak loei khà/kráp) - Please could you do me a favor? The sound is very loud. (Polite request for lowering the volume – female speaker / male speaker respectively),audio_volume_down,True
+ถ้าเป็นไปได้ ขอความกรุณาลดเสียงปริมาณการเล่นเพลงนี้หน่อยได้ไหมครับ/คะ ขอบคุณที่เข้าใจนะครับ/คะ,audio_volume_down,True
+ขออนุญาตปรับระดับเสียงลงหน่อยได้ไหมคะ/ครับ (May I ask if you could adjust the volume?),audio_volume_down,True
+"ช่วยปิดเสียงที จะขอบคุณมากๆ เลยนะค่ะ/ครับ (Chuay pit siang thee ja khoon khun maak maak loey na kha/krap) – Requesting that the sound is turned off entirely, expressing gratitude.",audio_volume_down,False
+ช่วยลดเสียงลงหน่อยได้ป่ะคะ/ครับ? (Chûay lót sìang long nói dâi pà khà/kráp?) - Could you please turn the volume down a little bit? (Casual request – female speaker / male speaker respectively),audio_volume_down,True
+อยากจะขอให้คุณลดระดับเสียงหน่อยได้ไหมคะ/ครับ (I would like to request that you lower the volume slightly.),audio_volume_down,True
+"ขอโทษนะคะ/ครับ อยากจะให้เบาลงหน่อยได้ไหมคะ/ครับ (Sorry, would you mind turning it down a bit?)",audio_volume_down,True
+ขอหน่อยได้ไหมคะ/ครับ เสียงดังมากเลยค่ะ/ครับ (Could you please turn it down? It's very loud.),audio_volume_down,True
+ขออนุญาตปรับระดับเสียงเบากว่านี้ได้ไหมคะ/ครับ (Khoh ànú yâat pràp rárdàb sĭang bàao gwàa níi dâi mǎi khà/khrop) – May I adjust the volume to a lower level?,audio_volume_down,True
+ขอหน่อยได้ไหมคะ/ครับ เสียงดังมากเลยค่ะ/ครับ (Please could you?) The sound is very loud.,audio_volume_down,True
+อยากให้เสียงต่ำลงหน่อยได้ไหมคะ/ครับ มันดังเกินไปสำหรับฉันค่ะ/ครับ (Could you have the volume lowered a bit? It’s too loud for me.),audio_volume_down,True
+พอจะทำใจฟังยากขึ้นมาหน่อยได้ไหมคะ/ครับ ขออนุญาตลดเสียงหน่อยน่ะค่ะ/นะครับ,audio_volume_down,True
+สวัสดีค่ะ/ครับ คือว่าเสียงมันดังมากเลย ไม่สะดวกที่จะทำงานต่อ ถ้าช่วยปรับเสียงลงหน่อยได้ จะขอบใจมากๆ เลยค่ะ/ครับ,audio_volume_down,True
+"ขอโทษนะคะ/ครับ ตอนนี้ฟังเพลงยากเลย อยากให้เบาๆ หน่อยได้ไหม (Sorry, I can’t hear the music properly right now. Could you please make it quieter?)",audio_volume_down,True
+รบกวนช่วยปิดเสียงทีเถอะนะคะ/ครับ มันรบเร้าใจมากๆ เลยค่ะ/ครับ,audio_volume_down,True
+ขอความกรุณานะครับ/ค่ะ เสียงมันดังเกินไป ทำให้ไม่สะดวกในการทำงาน ขอบใจที่เข้าใจด้วยนะครับ/คะ,audio_volume_down,True
+"รบกวนคุณช่วยปิดเพลงเบาๆ หน่อยได้ไหมคะ/ครับ (Róp guuan khun chûai bíp pleng bao-bao nóoi dâi mǎi khà/kráp?) - Would you mind turning the music down quietly? (More polite, asking for assistance - female speaker / male speaker respectively)",audio_volume_down,True
+ขอหน่อยได้ไหมคะ/ครับ เสียงดังมากเลยค่ะ/ครับ (Khǒo nòi dâi măi khá sĭang dang mâak loei khà/khrop) - Please could you do me a favor? The sound is very loud.,audio_volume_down,True
+"อยากให้เบาๆ หน่อยนะคะ/ครับ ได้ไหม ช่วยด้วยค่ะ/ครับ (I’d like it to be quieter, is that possible? Please help!)",audio_volume_down,True
+พอใจกับเสียงตอนนี้ยังไม่ค่อยดีเท่าไหร่ ขอเน้นที่ความชัดเจนมากกว่านะคะ/นะครับ (Phɔɔ jai gàp sĭang dtòoni yang mâi khôi dii tâo rài kho hô nen thîi kwaam chát jen màakkà ná kha/khráp) - I’m not really satisfied with this volume; I'd prefer clarity more than loudness.,audio_volume_down,True
+พอจะปิดเสียงลงได้ไหมคะ/ครับ ช่วยด้วยค่ะ/ครับ (Can you possibly turn off the sound? Please help!),audio_volume_down,False
+(สำหรับร้านอาหาร) ขอเนียนๆ หน่อยได้ไหมคะ/ครับ เสียงเพลงมันดังจังเลยค่ะ/ครับ,audio_volume_down,False
+ถ้าเป็นไปได้ ขอความกรุณาลดเสียงหน่อยได้ไหมคะ/ครับ ขอบคุณมากค่ะ/ครับ,audio_volume_down,True
+พอจะช่วยเบาเสียงลงได้ไหมครับ/คะ ผม/ดิฉันฟังไม่ค่อยชัดเจนเลยครับ/ค่ะ,audio_volume_down,True
+สถิตย์โอกาสถามสักคำถามนะครับ/คะ ผม/ดิฉันอยากจะบอกว่าเสียงค่อนข้างดัง ควรจะลดระดับเสียงลงเล็กน้อย เพื่อความเป็นระเบียบและความสบายของทุกคนครับ/ค่ะ,audio_volume_down,True
+สวัสดีครับ/ค่ะ ขออนุญาตพูดเบาๆ หน่อยนะครับ/คะ จะขอบคุณมากเลยครับ/ค่ะ,audio_volume_down,True
+ช่วยเบาเสียงหน่อยได้ไหมครับ/คะ จะฟังเพลงยากๆ เลย (Chûay bao sìang nói dâi mái kráp/khá chái fang phleng yák-yák loei.) – Can you please make it quieter? It’s hard to listen to the music like this.,audio_volume_down,True
+รบกวนช่วยปิดเสียงทีไรหน่อยได้ไหมคะ/ครับ มันรบกวนมากๆ เลย,audio_volume_down,True
+ขอโทษนะคะ/ครับ ขอร้องให้ลดระดับเสียงหน่อยได้ไหมคะ/ครับ จะขอบคุณมากเลยค่ะ/ครับ,audio_volume_down,True
+"ถ้าเป็นไปได้ รบกวนลดเสียงลงนิดนึงนะครับ/คะ จะขอบใจมากๆ เลยครับ/ค่ะ (If possible, could you just turn it down a little? I would appreciate it greatly.)",audio_volume_down,True
+พอใจด้วยยิกลงได้ไหมคะ/ครับ เสียงมันเกินไปสำหรับฉันค่ะ/ครับ (Can you reduce the volume slightly? It's too loud for me.),audio_volume_down,True
+"ถ้าเป็นไปได้ ช่วยปิดเสียงลงบ้างได้ไหมคะ/ครับ จะขอบพระคุณอย่างสูงค่ะ/ครับ (If possible, could you please mute it? I’d really appreciate that.)",audio_volume_down,True
+ขอหน่อยได้ไหมคะ/ครับ เสียงดังมากเลยค่ะ/ครับ (Khor noi dai mai ka/krap siang dang mak loei kha/krap) - Politely requesting someone to turn down the volume.,audio_volume_down,True
+ขออนุญาตปรับระดับเสียงต่ำลงหน่อยได้ไหมคะ/ครับ มันทำให้เสียสมาธิค่ะ/ครับ (May I ask if you can adjust the volume down a little? It's distracting.),audio_volume_down,True
+ขอโทษนะคะ เสียงดังมากเลยค่ะ รบกวนช่วยลดเสียงลงได้ไหมคะ?,audio_volume_down,True
+อยากจะให้คุณลดระดับเสียงลงได้ไหมคะ/ครับ จะได้สบายใจขึ้นเยอะเลยค่ะ/ครับ,audio_volume_down,True
+อยากฟังเพลงต่อได้ไหมคะ/ครับ ถ้าลดเสียงหน่อยจะดีมากๆ เลยค่ะ/ครับ (Yák fang phleng dtòr dâi mǎi khà/kráp tâa lót sìang nói jà dee mâak mak loie khà/kráp.) - Can I continue listening to the song if you could just lower the volume a little? That would be great! (Suggesting an alternative outcome - female speaker / male speaker respectively),audio_volume_down,True
+อยากเชิญชวนเพื่อนร่วมห้อง ลดเสียงหน่อยได้ไหมคะ/ครับ ฟังไม่ค่อยรู้เรื่องแล้วค่ะ/ครับ,audio_volume_down,True
+"ขอโทษนะคะ/ครับ ตอนนี้ฟังเพลงยากเลย อยากให้เบาๆ หน่อยได้ไหมคะ/ครับ (Sorry, I can't hear the music properly right now. Could you please make it quieter?)",audio_volume_down,True
+พอจะปิดเสียงลงได้ไหมคะ/ครับ มันรบกวนมากๆ ค่ะ/ครับ (Would you mind turning off the sound for a bit? It's really bothering me.),audio_volume_down,False
+พอจะลดเสียงได้ไหมคะ/ครับ มันฟังยากเลยค่ะ/ครับ (Is it possible to lower the volume? It’s hard to hear.),audio_volume_down,True
+เบาๆ หน่อยได้ป่าว ค่ะ/ครับ (Bao bao noi dai pao khah/khrap)? - Asking if it’s possible to make the sound quieter.,audio_volume_down,True
+ขอโทษนะคะ/ครับ ตอนนี้ฟังเพลงยากนิดนึง ขอเบากว่านี้นะคะ/ครับ (Kho thot na ka/krap ton nee fang pleng yaak nit neung kho bao gwa nii na kha/krap)- Apologizing while explaining difficulty hearing due to high volume and asking for it to be lowered.,audio_volume_down,True
+อยากจะให้เงียบๆ หน่อยได้ไหมคะ/ครับ (Yák jà hâi ngîap-ngîap nóoi dâi mǎi khà/khrop) - Would you like it to be quieter?,audio_volume_down,True
+รบกวนช่วยลดเสียงลงหน่อยได้ไหมครับ/คะ (Can you please turn the volume down?),audio_volume_down,True
+"ขอโทษนะคะ/นะครับ แต่ตอนนี้เสียงมันดังเกินไปนิดหน่อย (Khǒot thóht ná khá/náp tùa dton ní sìang man dang gern bpai nit noi) - Sorry, but the volume is slightly too loud right now. (Expressing regret while requesting it’s lowered - female speaker / male speaker respectively)",audio_volume_down,True
+พอจะปิดเสียงได้ไหมครับ/คะ มันรบกวนมากๆ (Phɔ̄ châp sìang dâi mái kráp/khá man rób kuuan máak mak.) – Is it possible to turn off the sound? It's really disturbing.,audio_volume_down,False
+อยากจะดูหนังต่อได้ไหมคะ/ครับ เสียงมันดังเกินไป (I want to watch TV again. The sound is too loud.),audio_volume_down,True
+ช่วยเบาๆ หน่อยได้ไหมคะ/ครับ เสียงมันกระทบหูค่ะ/ครับ (Can you make it quieter? It’s bothering my ears.),audio_volume_down,True
+พอจะทำเรื่องลดเสียงเบาๆ ได้มั้ยคะ/ครับ ฟังยากนิดหน่อยค่ะ/ครับ ขอบคุณมากๆ ค่ะ/ครับ,audio_volume_down,True
+ขออนุญาตปรับระดับเสียงให้นะคะ/ครับ ช่วยหน่อยได้ป่าว (Kxorū yāthon prà̀bp rá́dàpbìng hāne ka/kráb chuai nòi dâi pào?) – May I ask for permission to adjust the volume? Could you help out?,audio_volume_down,True
+ขออนุญาตปรับระดับเสียงลงหน่อยได้ไหมคะ/ครับ ขอบคุณมากค่ะ/ครับ (May I ask if you could lower the volume slightly? Thank you so much!),audio_volume_down,True
+รบกวนช่วยปิดเสียงทีเถอะค่ะ/ครับ มันดังเกินไปแล้ว,audio_volume_down,True
+ช่วยลดเสียงเพลง/เสียงอื่นๆ หน่อยได้ไหมคะ/ครับ ทำให้เสียสมาธิเลยอ่ะค่ะ/ครับ,audio_volume_down,True
+ขอหน่อยได้ไหมคะ/ครับ เสียงมันดังมากเลยค่ะ/ครับ (Could you please turn it down? It's very loud.),audio_volume_down,True
+รบกวนลดเสียงลงด้วยนะคะ/ครับ ช่วยทีค่ะ/ครับ (Rop kuan lot siang long duai na ka/krap chuay tee kha/krap) – A slightly more formal request for lowering the volume.,audio_volume_down,True
+รบกวนช่วยลดเสียงลงหน่อยได้ไหมคะ/ครับ (Róp guan chuay lot sĭang long nói dâi mǎi khà/khrop) – Could you please turn down the volume a little bit?,audio_volume_down,True
+"ขอโทษนะคะ/ครับ ตอนนี้ฟังเพลงยากเลยค่ะ/ครับ ช่วยปิดเสียงทีได้ไหมคะ/ครับ (Sorry, I can't hear the music now. Could you please mute it?)",audio_volume_down,True
+ขออนุญาตนะครับ/คะ อยากจะให้คุณลดระดับเสียงลงนิดหน่อยได้ไหมครับ/คะ ขอบคุณมากๆ เลยนะ,audio_volume_down,True
+พอใจหรือยังคะ/ครับ อยากให้เล่นเบากว่านี้หน่อยได้ไหม (Por jai rǔu yang khà/kráp yák hâi lên bàok gwàh née nói dâi mái ) - Are you satisfied?  Could you play it quieter than this? (Checking satisfaction before suggesting further adjustment – female speaker / male speaker respectively),audio_volume_down,True
+อยากให้เงียบลงอีกนิดได้ไหมคะ/ครับ ขอบคุณค่ะ/ครับ (Would you mind turning it down just a little bit? Thank you.),audio_volume_down,True
+พอจะปิดเสียงลงได้ไหมคะ/ครับ อยากฟังเพลงเงียบ ๆ ค่ะ/ครับ (Can you possibly turn the sound off? I want to listen to music quietly.),audio_volume_down,True
+"ถ้าเป็นไปได้ รบกวนช่วยปรับเสียงเบาลงอีกหน่อยได้ไหมครับ/คะ (If possible, could you please turn the volume down even more?)",audio_volume_down,True
+ผม/ดิฉันอยากจะขอร้องให้นำเสนอในระดับเสียงที่ต่ำลงอีก chútหนึ่งได้ไหมครับ/คะ ช่วยด้วยนะครับ/คะ,audio_volume_down,True
+ช่วยลดเสียงปริ๊ดๆ หน่อยได้ไหมคะ/ครับ ทำให้เสียสมาธิจังเลยค่ะ/ครับ,audio_volume_down,True
+"ถ้าเป็นไปได้ ช่วยลดระดับเสียงหน่อยได้ไหมคะ/ครับ ขอบคุณมากๆ เลยนะ (If possible, would you please lower the volume? Thank you so much!)",audio_volume_down,True
+ถ้าเป็นไปได้ รบกวนลดเสียงเบากว่านี้สักนิดได้ไหมคะ/ครับ จะขอบพระคุณมากค่ะ/ครับ,audio_volume_down,True
+ขออนุญาตสอบถามนะคะ/ครับว่าสามารถปรับเสียงให้น้อยลงได้ไหมคะ/ครับ เพื่อความสะดวกในการฟังค่ะ/ครับ,audio_volume_down,True
+"ถ้าเป็นไปได้ รบกวนช่วยลดเสียงหน่อยได้ไหมคะ/ครับ ขอบคุณสำหรับความช่วยเหลือค่ะ/ครับ (If possible, could you please turn the volume down? Thanks for your help.)",audio_volume_down,True
+ขออนุญาตปรับระดับเสียงให้เบาลงหน่อยได้ไหมคะ/ครับ (May I adjust the volume so that it's quieter?),audio_volume_down,True
+อยากจะขอความกรุณา ลดระดับเสียงได้ไหมคะ/ครับ ขอบคุณมากๆ ค่ะ/ครับ,audio_volume_down,True
+รบกวนช่วยปิดเสียงทีนึงได้ไหมคะ/ครับ มันดังเกินไปสำหรับฉันแล้วค่ะ/ครับ,audio_volume_down,True
+รบกวนหน่อยได้ไหมครับ/คะ ตอนนี้ฟังยากนิดนึง อยากให้คุณช่วยปรับระดับเสียงลงหน่อยได้ไหมครับ/คะ,audio_volume_down,True
+รบกวนช่วยลดเสียงลงนิดนึงนะคะ/ครับ ขอบคุณค่ะ/ครับ (Would you mind turning the volume down just a little bit? Thank you.),audio_volume_down,True
+ขออนุญาตค่ะ/ครับ อยากให้ปรับระดับเสียงให้น้อยลงหน่อยได้ไหมคะ/ครับ จะขอบใจไว้เยอะเลยค่ะ/ครับ,audio_volume_down,True
+"ขอโทษนะครับ/คะ ผม/ดิฉันฟังเพลงไม่ได้เพราะเสียงมันดังเกินไป ช่วยปิดเสียงทีไรหน่อยได้ไหมครับ/คะ (Sorry, I can’t listen to music because the sound is too loud. Could you please turn it off for a moment?)",audio_volume_down,True
+ช่วยลดเสียงสักนิดได้ไหมคะ/ครับ อาการหูฉันมันยังไม่ดีเท่าไหร่ค่ะ/ครับ,audio_volume_down,True
+"ขอโทษนะคะ/ครับ ขอเบาๆ หน่อยได้ไหม (Sorry, could you please make it quieter? )",audio_volume_down,True
+พอจะลดระดับเสียงได้ไหมคะ/ครับ ตอนนี้มันใหญ่เกินไปสำหรับฉัน/ผม ค่ะ/ครับ,audio_volume_down,True
+ขอหน่อยได้ไหมคะ/ครับ เสียงดังมากเลยค่ะ/ครับ (Could you please turn it down? It’s very loud.),audio_volume_down,True
+ขอความกรุณานะคะ/ครับ ลดเสียงหน่อยได้ไหม เสียงมันกระทบตอนคุยกัน (I would appreciate it if you could turn the volume down. The sound is interfering when we are talking.),audio_volume_down,True
+รบกวนช่วยลดเสียงลงนิดนึงนะคะ/ครับ ได้ไหม (Would you mind turning the volume down just a little bit? Is that okay?),audio_volume_down,True
+พอใจไหมถ้าเราค่อยๆ ลดระดับเสียงลงมาอีก chútนะคะ/ครับ (Would you be okay if we gradually lowered the volume some more?),audio_volume_down,True
+ผม/ดิฉันไม่สะดวกที่จะฟังตอนนี้ เพราะว่าเสียงดังมาก ขอความกรุณาลดเสียงด้วยนะคะ/ครับ (I am unable to listen right now due to the loudness of the sound.  Kindly reduce the volume.),audio_volume_down,True
+อยากให้เงียบกว่านี้หน่อยได้ไหมครับ/คะ (Yàak hâi ngîap gwàa née nói dâi mái kráp/khá?) – Would you mind if I asked you to quiet it down a bit more?,audio_volume_down,True
+รบกวนช่วยลดเสียงลงนิดนึงนะคะ/ครับ ขอบคุณค่ะ/ครับ (Could you please lower the volume slightly? Thank you.),audio_volume_down,True
+รบกวนลดเสียงลงด้วยนะคะ/ครับ จะขอบคุณมากๆ เลยค่ะ/ครับ (Could you please lower the volume? I would really appreciate it.),audio_volume_down,True
+พอจะเบาเสียงลงได้ไหมคะ/ครับ อยากฟังเพลงด้วยอ่ะ,audio_volume_down,True
+ขออนุญาตปรับระดับเสียงลงด้วยค่ะ/ครับ มันดังเกินไปสำหรับฉันค่ะ/ครับ (May I ask that you adjust the volume down? It's too loud for me.),audio_volume_down,True
+รบกวนช่วยลดเสียงลงนิดนึงนะคะ/ครับ ขอบคุณมากๆ ค่ะ/ครับ (Could you please turn down the volume? Thank you so much.),audio_volume_down,True
+"ขออนุญาตนะคะ/ครับ ลดเสียงหน่อยได้ไหม มันรบกวนการทำงานค่ะ/ครับ (Excuse me, could you please turn the volume down? It’s distracting my work.)",audio_volume_down,True

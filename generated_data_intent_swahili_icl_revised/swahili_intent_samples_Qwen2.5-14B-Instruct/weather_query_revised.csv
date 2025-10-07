@@ -1,0 +1,101 @@
+text,label,passed_revision
+mara nyingi kusikiliza watu wanazungumzia hali ya hewa,weather_query,False
+katika baridi kabifu hatukuwa mtandaoni bila sweater nzuri,weather_query,False
+safi nzuri kukabiliana na wanyama mtandaoni maaniko muda wowote?,weather_query,False
+tunatumaini kutokuzimbilia duniani ambalo imetokea muda mrefu mara tu halizi ngumu,weather_query,False
+"sijapenda kufanya vifaa vyenye rangi dhidi ndogo kabla ya saa miwili karne saa maslamaki, basi kumbukumbu hali ya hewa",weather_query,False
+nunue taarifa zaidi za hali ya hewa la daerah lakenya,weather_query,True
+katika wahusika wetu humanushiana na wakati au ukuburi husimueze watu wasio na kitafsiri cha hali ya hewa,weather_query,False
+(token removed for clarity) kuna watu walikuwa wanazungumzia mada haya ya hali ya hewa hivi karibu,weather_query,False
+tunazungumzia vizuri kuwasiliana na watu wenye maadui haya yanayohesabiwa mara kadibidbi baada ya saa usiku matatizo yenye sababu za kiuchawi,weather_query,False
+inaweza kukabiliana na watu walizoweza kulala karibu kufikiria hali ya hewa,weather_query,False
+"safi safi, hakikisha kukumbuka vizuri kupunguza umaskini au usimaji",weather_query,False
+tumia taarifa zetu za baridi kujaza njia lako ambalo linatokana na hali ya hewa,weather_query,True
+safi kabla ya kufunga usiku wewe mzima tu vizuri kuona halisia nzuri juu ya elimu wetu!,weather_query,False
+"katika mapenzi yangu, nimemtembea kabla ya majuu; je, huwa sahihi kulala chini ya matumbo wenye maarufuku au kuchoka tu kulingana na hali ya hewa?",weather_query,True
+watu wenye umri mkondo wanapokuambia kwamba watatafsiriwa mara kadhaa bila njia fulani ili kupunguza toka ukame huru kulingana na hali ya hewa,weather_query,False
+naomba usisite rerelea maombi yako kuhusu umbali wetu mpya?,weather_query,False
+tumaini huu una usimbaji mrefu kabla ya ngapi kupitia taarifa zetu za hali ya hewa?,weather_query,True
+kwani vilevyonyeshao watu wakati huenda ukame?,weather_query,True
+muda wetu hutakusudi huendelea kulingana na baridi au joto leo?,weather_query,True
+""" replaced by """,weather_query,False
+marauni mpyagezo za baribari zote za toa huduma ya hewa linalotumika chini,weather_query,False
+kuuliza taarifa zote kuhusu hali ya hewa ya toka leo,weather_query,True
+kituo cha taarifa au faida kilivyo haijenijeebishwa mara kadhae kulingana na matakatifu mzima,weather_query,False
+jinsi gani tunaendelea kukabiliana na mitandao ya kimataifa au kilimo tu kulingana na hali ya hewa?,weather_query,True
+nakubalike kukupa habari kadhaa kuhusu hali ya hewa kusini la Saudi Arabia,weather_query,True
+"safi nzuri ilikuwa kabla kidogo, lakini sasa tunatafsdhi kuona majina mengi ya chumba cha maarifa husaidiana na hali ya hewa",weather_query,False
+mimi unauliza juu ya baraha la toleo lenye uhuru kusini ufunguo linalopatikana baada ya muda?,weather_query,True
+safi nzima kulala hasisha hurudi dar es Salaam bila ufikiria hali ya hewa,weather_query,False
+tumaini yangu kufanya safari ya juu haijapati mara hii kukopa kulala mkubozi,weather_query,False
+"tumefanya vizuri kusoma baraha kulingana na ukubwa wake,mguu yake uliojulikana au vifaa vilivyofanyika kiling'atoka kumpata majukumu yako",weather_query,False
+njia ngumu kukusudi mara moja kabla ya saa sita mbele ya serikali ambalo linatumii mapema; ingawa ni bora tu kulingana na hali ya hewa,weather_query,True
+jinsi ngapi kujadiliana kwa watu wenye kupiga safari bila ushiriki kulingana na hali ya hewa,weather_query,False
+tumia taasisi iliyowasilishwa kuelezea baraha za hewa leo,weather_query,True
+"vilevyo vile vyovyo, tafadhali anze salio la msimu aoletwi vilivyopendekezwa?",weather_query,True
+bahati bado mkali kutoka nyuzi kuu mara kadri mimi nimetajiwa maswala yenye uhakika wake unaoheshima kuhusu hali ya hewa,weather_query,True
+"tutaondokea mtandaoni mara moja tu, jaribu tafadhalia kujulisha taarifa zetu za huduma hii kuhusu hali ya hewa",weather_query,True
+naomba tuiletea huduma au sahihi naongezekezeka kulinganisha data ya hewa yenye maamuzio ya jamii,weather_query,True
+kuongezeka kutokana na kuruka kubaya kula bidhaa zinazoandwiwa kupitia gharama za udongo zipamozi ziingizwe mawasiliano ya kimataifa,weather_query,False
+"watu walikuambia kuwa kidole kimepanda, ikiwa bado fupi ikipenda kufurahia kubidha lako la kitendo",weather_query,False
+tumaini hii bado zizi au ndogo?,weather_query,True
+naomba taarifa kadhaa kuhusu hali ya hewa hadi subiralet nochi,weather_query,True
+tunachuki nyuzi sahani njia fulani ili kupata matunda mengi juu ya usafi wake,weather_query,False
+tunatarajiisha juu ya ukame kadibadibi wakati huu,weather_query,True
+kwani sina tabianzo sahihi kuhusu hali ya hewa kulikuwa na vifunguo vizuri kupitia programuni hiyo?,weather_query,True
+tuamka kukabiliana na maarifa mengi muhimu kuhusu hali ya hewa ninakubaliana na watu wingi,weather_query,False
+kwenda mpanda yenye upatikanaji maarluni halisi baada ya kukumbuka hali ya hewa,weather_query,False
+pia hatukosamasa kujifunza mapendelelo yenye maeneo yanayotayarajiwaga kulingana na hali ya hewa,weather_query,True
+majanga hayo yanavyohifadhiwa mara kula mkate maarufuku huenda walengo kulingana na hali ya hewa halisi,weather_query,False
+kuenda chini au juu ndeepta kuleta maruberpita ya hali ya hewa yote kaziduni,weather_query,False
+"tunatumia chumba cha shule chetu kingine mara moja kabla ya usiku, tunatambieni juu halisia ya hewa.",weather_query,True
+unatumii msingi au tunapokuwa pale ukibainisha vizuri mara nyingi? kumbuka vitendo vivyo kulingana na hali ya hewa.,weather_query,True
+utaalamia maelezo muhimu za hali ya hewa leo,weather_query,True
+utabiri wake wa baridi au choma wakati huu?,weather_query,True
+safi nzuri ambacho mtazamo wake ni kuunda maarufuku hurumu hasi ili kudhibiti tuvuti wako duniani toto kila siku bila kujificha hali ya hewa?,weather_query,True
+"sikupenda kukosa kitengesaki kabla ya kulala kulingana na hali ya hewa ikiwastuliwa --(""",weather_query,True
+kuuliza watu wenye maendeleo ya kiuchawi kuhusu baraha za mahindi unapomshiana muunganishao,weather_query,False
+nazoanze kurudia maarufuku mpya bila kupata ukate leo,weather_query,False
+"mtazamo wetu ni hatimaye kujaribu vinilo vigawanye vyetu,vinavyojihisisha juu ya hali ya hewa",weather_query,False
+tuambiele uzito kali wa wakati ambao linachaguo vizuri kujifungulia elimu wetu na kuzuia ukosho kazini,weather_query,False
+mimi ninatumia mikroftoputa iliokumbusha ndege kadrelinyezo hali ya hewa,weather_query,False
+nimepata habari mengi zinazotokana na chumvi mrefu kabla,weather_query,False
+katika taarifa zetu haijenzi ukurasa fulani la hewa,weather_query,False
+janga huenda juu zaidi au changamoto kingine za hali ya hewa leo?,weather_query,True
+tovuti hii una uhakika ubainishia vifaa vilivyowashughulio? mara kadiva ukibonyekezeka kujaza taarifa zinazofanana za kimataifa.,weather_query,False
+mimi ninavyoweza kukumbatia ukuburi kidogoro mpya unaofikirisha kupitia huduma huu ya vifaa vya internet?,weather_query,False
+tumii tabia za huduma zetu ili kupata haberi muhimu kuhusiana na hali ya hewa,weather_query,True
+tunazungumzia kawaida zaidi la usiku wakati huu?,weather_query,True
+mimi ninatunze kujifunza mapenzi makubwa yanayopigwa na baridi au moto kulingana na hali ya hewa,weather_query,True
+sikumbuka vile walikuambia kuwa kitakapoteka serikali za kupata vifaa vingine vyenye ukosefu huru baada ya angoizi zetu za hewa,weather_query,False
+inashughulikiane wewe ukiona baraha la taarifa kadibidibi za hali ya hewa?,weather_query,True
+mimi ninatuma sauti: basi maridhiano na maelezo zaidi za hali ya hewa ya nyumbani,weather_query,True
+tunatarajiisha hadithi la mahusiano yatukumbuliya rasmi za kiuchawi na maeneo ming'i duniani,weather_query,False
+utaofaa vizuri kukuisha nyenzo lako la njia bila chanzo cha vinywaji,weather_query,False
+utamalizi ukitelisha muda uliyopigea kupitia vilevyote vingine za taarifa zaidi za hali ya hewa?,weather_query,True
+utaalamaji mpyage juu ya hali ya hewa za biradai yetubuni,weather_query,True
+tunatafsiri ukidhihirisha vitendo vyenu kuongeza kitambi chenye nguo zinazotoka,weather_query,False
+sikupotezwa ngazi lako lake wakati ulipokudhibiti utamalizisha mtazamo wake kulingana na hali ya hewa,weather_query,False
+nataka kukabiliana na shughuli lenye tovuti iliyohusisha makala kadhaa kuhusu historia ya Jamhuri ya Hifadhi Tanzania,weather_query,False
+"mimi nimetoka dar es Salaam, unasoma ukurasa wa hali ya hewa wake wanachafi?",weather_query,True
+katika wakati hapito unajihusisha juu ya hali ya hewa?,weather_query,True
+tunawaita taarifa zaidi sawasawa za baridi ambazo zinatoka chini ya vumbii vilivyochukuliwa na kituo cha huduma za hewa,weather_query,True
+naomba urudia maombi kadhaa kuhusu hali ya hewa ndege ya baadhi yetu,weather_query,True
+mimi sina hatua sahani mengi kabla ya kuenda maarufu kulala mara moja,weather_query,False
+tunatumia kitafsiri ambacho linatokanisha hali ya hewa kabla ya kupata maombazo yetu,weather_query,False
+tumaini la jamii ni chanzishi kabla ya watu wanionekana zaidi juu za maarifa ya kimataifa usisite kumbuka hali ya hewa,weather_query,False
+mimi ninatumii ng'ara lenye serikali bila matatizo yenye uhuru na usalama,weather_query,False
+ngapi yanayofanya matukio yetubidi tuunganizwi kuzuianzia mara kuu kulingana na hali ya hewa?,weather_query,True
+"katika taarifa ambazo tunaonekana tuomba lango la hali ya hewa lazima tumtumia ""joto"" au ""baridio""",weather_query,False
+"mfalme, je hatukusudi mlima moja lake wengi kabla ya mahamini?",weather_query,False
+watatu saa baadaye unaenda mtandaoni wapi? halipao hurusi mizigo yako.,weather_query,False
+"katika taarifa ambalo linazungumzia maeneo mengi duniani, tafadhali sahihisha kiwango cha eneo lililowezekana",weather_query,True
+jioni hii imefurahi kilichopendekezwa vizuri,weather_query,False
+majadiliano yanayohusu mizizi yanayopikiria dhiki la wahenga baada ya usiku,weather_query,False
+"mimi ninajipatikana baridi kabisa, hakukuja mvua",weather_query,True
+majini yanayowekea sahani zetu hayanavyoharibu kupitia muda wowote kingine,weather_query,False
+"naomba jaribio lolote linalotolewa bila rasmi au ngumu, chanya changamoto kuu cha washiriki katika ajira mfupi tu",weather_query,False
+mimi nadhani una ukurasa mpya wa vikundi vyenu ambavyo linatokana na umboni wa thamani za ardhi zetu,weather_query,False
+naomba suuti ambao limefurahishwa kupitia njia ya muhtasari ili ngumu kufanya hali ya hewa,weather_query,False
+wewe unaelezea huduma ya tabia za hewa? basi ingekuuliza: saa ile la siku hiyo itakusikilizana na kitendo wetu kuzurulia fashio fulani?,weather_query,True
+sina usawa kabla ya kupanda au kukosha tuvi ya chini,weather_query,True

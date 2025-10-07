@@ -1,0 +1,107 @@
+text,label,passed_revision
+Ydy’r tywydd yn oer heddiw?,weather_query,True
+Ydy hi'n bwrw glodd ar hyn o bryd yn Llandudno?,weather_query,True
+Gallwch chi ddangos pa mor ffrwd ydyw'r gwynt?,weather_query,True
+Beth yw'r amodau allan? Oes gennych chi unrhyw syniad?,weather_query,True
+Ydy hi'n braf? Dyna'r cwestiwn.,weather_query,True
+Ga i ofynn am y tywydd?,weather_query,True
+Beth allwn ni Wynnu dros dro? (ar ddarn o newyddion am y tywydd),weather_query,True
+Sut yw'r tywydd heddiw?,weather_query,True
+"Ydych chi’n gallu dweud wrta i’m ffeil slym?
+
+(Note: The last two examples are playful variations to show how Welsh can adapt phrasing while keeping the core ""weather"" intent. However, if strictly formal weather questions are preferred, these would be adjusted accordingly.)",weather_query,True
+Ga i gwybod pa mor oer yw hi allan?,weather_query,True
+A oes storm yn dod? Dwi’n hoffi gwybod.,weather_query,True
+Sut mae'r tywydd ar hyn o bryd?,weather_query,True
+Sut mae’r tywydd yn awr?,weather_query,True
+Ga i ofyn am y tywydd ar gyfer y diwrnod mawr?,weather_query,True
+Oes unrhyw stormydd neu gloddion yn digwydd heddiw?,weather_query,True
+Ga i ofyn am y rhyngosod?,weather_query,True
+A fuan bynnag byd yw’n newid?,weather_query,True
+Ydy'r tywydd yn well na diweddar?,weather_query,True
+Ydy'n bwrw glaw nawr?,weather_query,True
+Pa mor agos ydy’r tywydd yn cymryd tro?,weather_query,True
+Beth sy'n digwydd gyda'r tywydd yma?,weather_query,True
+Sut ydy'r amodau allan ar hyn o'r dydd?,weather_query,True
+Beth yw'r amcangyfrifau tywydd ar gyfer dydd Sul?,weather_query,True
+Faint o dymherwch sy'n dod?,weather_query,True
+Ydy'r tywydd yn dda? Nid oes,weather_query,True
+A allwn i gael rhaglen tywydd ar gyfer dydd Sadwrn?,weather_query,True
+Faint o law sy'n disgyn ar hyn o bryd?,weather_query,True
+"Dŵr yn llifio? Nô, ond slym.",weather_query,False
+Beth yw'r amcangyfrif am y tywydd yfory?,weather_query,True
+Sut mae’r tywydd ar hyn o’r dydd?,weather_query,True
+Ga i ofyn am yr amodau tywydd ar gyfer dydd Gwanwyn?,weather_query,True
+Beth yw'r tywydd heddiw?,weather_query,True
+"Os gwelir, sut yw'r tywydd yn awr?
+
+(All six texts are in Welsh and relate to asking about the weather.)",weather_query,True
+S'mae. Ydy'n braf yn barod?,weather_query,True
+S'mae. Ydy'n beryglus allan? Gwella!,weather_query,True
+Dach chi gallu ddweud wrtaith fawr iawn pa gyflwr yw'r awyr?,weather_query,True
+Dach chi'n gwybod pa mor oer yw hi allan?,weather_query,True
+Mae hi'n cymryd penderfyniad i allan heddiw - a oes gennych un rhai adnabyddus?,weather_query,True
+Pa mor yw'r tywydd? Gobaith bod hi'n cymylog!,weather_query,True
+Suttwn Mae’r tywydd yn newid drastig?,weather_query,True
+Beth am y tywydd yfory? Dydd Sul.,weather_query,True
+Pa mor agos ydy hi i lawio?,weather_query,True
+Sut yw’r hawl dros dro?,weather_query,True
+A oes gwynt fawr ar y naill waith?,weather_query,True
+Sut mae’r tywydd yn edrych?,weather_query,True
+Sut wyt ti’n meddwl bod y tywydd? Ga i ddysgu mwy?,weather_query,True
+"Bore da, sut mae’r tywydd heddiw?",weather_query,True
+Wyt ti’n meddwl bod yn braf heddiw?,weather_query,True
+"A oes unrhyw reswm i ffeindio'r tywydd?
+
+(Each line represents a unique Welsh text asking about the weather.)",weather_query,True
+A oes yn braf oddi fewn neu allan heddiw?,weather_query,True
+Ga i gael rhagf Barn am y tywydd?,weather_query,True
+Dach chi'n gallu dweud wrtaith am y tywydd? Beth sy'n disgleirio?,weather_query,True
+"A os gwelwch yn dda, pa mor felly mae'n bwyta?",weather_query,False
+Ydy'r tywydd yn well na ddoe?,weather_query,True
+"Ydy hi'n tost ac yn sych, neu'n llawn glodd a glaw?",weather_query,True
+Beth yw'r amodau yn union awr 'ma?,weather_query,True
+A allwch chi ddweud rhywbeth am yr hawl?,weather_query,True
+Mae'r awyr yn edmygu; sut yw'r tywydd?,weather_query,True
+Ydy’n braf allan? Dyna’r peth y’m hoffwn ei wybod.,weather_query,True
+Wyt ti’n meddwl bod y tywydd yn newid?,weather_query,True
+"Dyna ddaw'r glaw, na?",weather_query,True
+A yw hi’n braf allan heddiw?,weather_query,True
+Ydy'n braf? Ga i gael rhagfarn am y tywydd?,weather_query,True
+Beth yw’r tywydd heddiw?,weather_query,True
+Beth am y tywydd dros y penwythnos?,weather_query,True
+Ydy'n cwdnaidd neu'n sych?,weather_query,True
+Ydych chi’n meddwl bod stormydd yn dod?,weather_query,True
+"S'mae, swn gen i bod hi'n glirrheiniol? Dyna sy'n digwydd?",weather_query,True
+A oes yn braf allan?,weather_query,True
+Ydy'n braf yn y gae ar hyn o bryd?,weather_query,True
+Beth am y tywydd dros dro? Daliwch i ddysgu.,weather_query,True
+Ydy'n gwyntog allan?,weather_query,True
+Beth amdani ar ddiwedd y dydd?,weather_query,True
+Sut allwn ni siarad am y tywydd?,weather_query,True
+A oes glaw ar fin codi?,weather_query,True
+Ydy’r tywydd yn braf ar hyn o’r dydd?,weather_query,True
+"Ydy hi’n cymhleth ar dy farn, y tywydd heddiw?",weather_query,True
+Faint o dymherwch sydd ar fentrus?,weather_query,True
+A oes gwynt yn chwythu heddiw?,weather_query,True
+Sut ydy tywydd Mawrth nesa?,weather_query,True
+Pa mor oer yw hi allan?,weather_query,True
+Ga i ofyn am y tywydd? Diweddar,weather_query,True
+Ga i ofn eich cwestiynu am y tywydd yn ystod y penwyn?,weather_query,True
+Beth am y tywydd yn y dydd?,weather_query,True
+Ydy'r tywydd yn oer heddiw?,weather_query,True
+Beth ydyw yr amod ar hyn o bryd?,weather_query,True
+Pa mor fawr yw'r gwynt heddiw?,weather_query,True
+Beth sy'n digwydd gyda'r tywydd dros y penwyn?,weather_query,True
+Sut yw’r amodau allan? Gallaf i fwynhau’t?,weather_query,True
+Ydych chi'n gallu dweud i mi beth yw'r tywydd heddiw?,weather_query,True
+A oes angen i mi gadw llawer o dŵr ar ôl y tywydd?,weather_query,True
+Beth sy'n digwydd gyda'r tywydd yn ddiweddar?,weather_query,True
+Wyt ti’n gallu dweud wrta ac sy’n digwydd allan?,weather_query,True
+Wyt ti'n meddwl bod storm yn dod?,weather_query,True
+"Ga i ofyn am y tywydd, os gwelwch yn dda?",weather_query,True
+Sut yw’r tywydd heddiw?,weather_query,True
+Wyt ti'n gwybod pa mor agos yw'r storm?,weather_query,True
+Ga i ofn i gwestiynu am y tywydd dros yr wythnos?,weather_query,True
+A oes storm ar y gweill?,weather_query,True
+Wyt ti’n meddwl bod y tywydd yn well na diwrnod mawr?,weather_query,True

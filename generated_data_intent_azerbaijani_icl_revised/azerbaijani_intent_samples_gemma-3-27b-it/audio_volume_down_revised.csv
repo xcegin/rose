@@ -1,0 +1,126 @@
+text,label,passed_revision
+mikrofonu biraz sakitləşdir,audio_volume_down,True
+"ucaltmağı dayandır, azaltdır artıq",audio_volume_down,True
+mənim üçün biraz daha aşağıya enə bilərsiniz?,audio_volume_down,True
+səsin gücünü azaltın xahiş edirəm,audio_volume_down,True
+si asta edə bilərsinizmi?,audio_volume_down,True
+səsi minimuma endir artıq.,audio_volume_down,True
+səsin tonunu düşür əməlli-başlı.,audio_volume_down,True
+səsi minimuma endir bilərsən?,audio_volume_down,True
+raz daha alçaqdan deyərdiniz?,audio_volume_down,True
+"si biraz endirin, başım ağrayır",audio_volume_down,True
+səsi biraz pıçıldadın,audio_volume_down,True
+səsi daha yumşağ et.,audio_volume_down,True
+musiqi səsinin azalmasını istəyirəm.,audio_volume_down,True
+"telefonu sessize almağa ehtiyacım yoxdur, sadəcə səsini endirin.",audio_volume_down,True
+telefonun səsini kiçik et.,audio_volume_down,True
+"ucalar çıxarma, səsi azalt
+səs böyükdür, azaltıram
+səsin tonunu düşür
+səs sıxıcıdır, azaldın
+radioyu asta aç
+dəyişiklikləri dinc əldə edin",audio_volume_down,False
+daha sakit eşidilir ki. səsi azalt.,audio_volume_down,True
+si biraz da kiçik edə bilərsiniz?,audio_volume_down,True
+"səs dəhlizindəki kimi güclü deyil, daha yumşaq olsun.",audio_volume_down,True
+s sıxlığıni azaltdın?,audio_volume_down,True
+"siqi səsi dəhşətli dərəcədə güclüdür, azaltın",audio_volume_down,True
+"səsni azalt lütfen
+səsnі azаltmаğ оlар mы?
+sәsini аzаldа bіləгѕеnmі?
+sэсі аzаlt, zэhмэт оlmаѕа
+sэs vоlumиnu еndігіn
+sэsі уumѕаqlаştіr",audio_volume_down,True
+telefonun səsini azaltdırabilməzsən?,audio_volume_down,True
+"səs biraz çoxdur, azaltsana.",audio_volume_down,True
+"bu nə səddi belə, azalda görüm",audio_volume_down,False
+"ucaltmağı dayandır, azaltdır axı",audio_volume_down,True
+si biraz endirsən yaxşı olar,audio_volume_down,True
+"uşaq yatağa getdi, səsi asta edin.",audio_volume_down,True
+"səni eşidə bilmirəm, səsi azaldanda daha yaxşı olar.",audio_volume_down,True
+nim üçün səsi alçaqda saxla,audio_volume_down,True
+"səsi kütləşdir
+səsi susdur
+səsi söndürmək mümkünmüdür? (implied volume down)
+səsi boğun
+uşaqlara görə səsi azalt
+səsi sakitləştiribilərsiniz mi?",audio_volume_down,True
+daha yumşaq eşidilsin,audio_volume_down,True
+siqinin səsini kiçiklədə bilərsənmi?,audio_volume_down,True
+"səsin şiddətini endirin, eşitməyə çətinlik çəkirəm.",audio_volume_down,True
+səsin gücünü azaltdır artıq,audio_volume_down,True
+si yavaşlatın xahiş edirəm,audio_volume_down,True
+səvi yavaşlat lütfen,audio_volume_down,True
+musiqinin səsini yavaşladın xahiş edirəm.,audio_volume_down,True
+səsin gücünü azaldın?,audio_volume_down,True
+mənim üçün səsi biraz aşağı sala bilərsənmi?,audio_volume_down,True
+"eşitməkdə çətinlik var, biraz səsi endirin",audio_volume_down,True
+sin gücünü azaltdın?,audio_volume_down,False
+sin gücünü düşürün,audio_volume_down,True
+"bu qədər bağırma, səni eşitmirəm.",audio_volume_down,True
+qədər böyük deyilə bilməzsən,audio_volume_down,False
+sləri biraz pıçıldayın zehmet olsa da,audio_volume_down,True
+"səsi yavaşlat, əgər olarasa.",audio_volume_down,True
+"musiqi səsi çox güclüdür, azaltsanız yaxşı olar.",audio_volume_down,True
+"səsi daha yumşağ edin, gözəl olurdu.",audio_volume_down,True
+"səsdən narahat oluram, xahiş edirəm ki, azaltdsan.",audio_volume_down,True
+daha yumşaq eşidilir ki,audio_volume_down,True
+daha sakit eşitmək istəyirəm.,audio_volume_down,True
+daha sakit eşidilirmi belə? səsi biraz enidin.,audio_volume_down,True
+"səs artığıdır, xahiş edirəm azaltdın",audio_volume_down,True
+"uxuldurmağını azaltın, xahiş edirəm.",audio_volume_down,True
+"musiqi səsi çox güclüdür, kiçik eləyin.",audio_volume_down,True
+"səsi yavaşlat, xahiş edirəm.",audio_volume_down,True
+r qədər daha sakit et,audio_volume_down,True
+"xahiş edirəm, səsləri yavaşlat",audio_volume_down,True
+səsi azaltdığın üçün təşəkkürlər. əgər olarasa daha da azalt.,audio_volume_down,False
+"siqi səsi çoxdur, azaltsan məmnun olaram",audio_volume_down,True
+"altmağı dayandırın, artıq çoxdur",audio_volume_down,True
+mənim üçün səsi kiçiklədərmisiniz?,audio_volume_down,True
+səsi yavaşlatın xahiş edirəm.,audio_volume_down,True
+səsi biraz alçaq tutun.,audio_volume_down,True
+musiqinin səsini biraz pıçıldadın,audio_volume_down,True
+"bu qədər böyük deyilə bilməz axı, azaltsana",audio_volume_down,True
+səsin gücünü azaltdın mı?,audio_volume_down,True
+"səsi yavaşlatın, xahiş edirəm.",audio_volume_down,True
+volyumu düşürün zəhmət olsa da.,audio_volume_down,True
+"səsi daha da azaldın
+səsi dincəldir
+səs get-get artır, azalt artıq
+görünüşüm pozulur, səs azalt
+səs sistemi çox şadyanımdadır, azalt
+səsi aralayın",audio_volume_down,True
+ha yumşaq eşidilir?,audio_volume_down,True
+səs azaldın biraz,audio_volume_down,True
+səsi asta edə bilərsinizmi?,audio_volume_down,True
+bu necə bu qədər ucadır? azalda onu,audio_volume_down,True
+"daha sakit eşidilir ki, yaxşı olar. Səsi azalt.",audio_volume_down,True
+ha sakit eşidilirmi? səsi biraz aşağı salaq,audio_volume_down,True
+"məni incidir, səsi alçaq tutun.",audio_volume_down,True
+mənim üçün səsləri alçaq edib verə bilərdinizmi?,audio_volume_down,True
+"səsdən narahat oluram, biraz azaltsanız yaxşı olar.",audio_volume_down,True
+səsin gücünü azaltdığınca yaxşı olar,audio_volume_down,True
+"səs biraz artıqdır, xahiş edirəm azaltın.",audio_volume_down,True
+"xahiş edirəm, bu səs çox pisdi, azaltın görüm.",audio_volume_down,True
+daha yumşaqlı eşidilmir,audio_volume_down,True
+mənim üçün səsi aşağı sala bilərsən?,audio_volume_down,True
+ha sakit eşidilirəm,audio_volume_down,True
+"musiqi biraz yuxarıdır, azalda bilərsən?",audio_volume_down,True
+səsi daha dayanıqsız et,audio_volume_down,True
+si daha yumşaq edin zehmet olmasin,audio_volume_down,True
+ucaltmağı dayandırın artıq,audio_volume_down,True
+səsi alçaq tutun zəhmət olsa da,audio_volume_down,True
+səsini biraz pıçıldada bilərsənmi?,audio_volume_down,True
+"səsi altıya gətir
+səsi beşə endir
+səsi üçdə saxla
+səs sıxlığı artdı, azalt
+səs gücünü azalt
+səsi minimala endir",audio_volume_down,True
+mikrofonun həssaslığını azalt.,audio_volume_down,True
+bu necə olurdu? səsin gücünü düşürün.,audio_volume_down,True
+ha yumşaq eşidilir ki?,audio_volume_down,True
+ha yumşaq eşidilsin,audio_volume_down,True
+"ucaltmağı dayandır, səsin yavaşlasın",audio_volume_down,True
+səsin gücünü azaldın,audio_volume_down,True
+səsin gücünü azaltın xahiş edirəm.,audio_volume_down,True

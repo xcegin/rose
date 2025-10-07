@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Am fost surprinsă de calitatea acestui produs, este chiar mai bun decât mă așteptam, prețul este corect și livrează rapid.",positive,True
+"Am fost surprinsă de cât de bine funcționează această cameră, imaginea este clară și lumina este suficientă chiar în condițiile de iluminare slabă.",positive,True
+"Am avut o experiență fantastică cu această companie, livrarea a fost rapidă și produsul era exact cum l-am dorit.",positive,True
+Produsul e exact cum mi-l imaginam! Livrarea a fost rapidă și personalul a fost amabil.,positive,True
+"Am fost placut surprins de calitatea acestui produs, merită tot rating-ul sau.",positive,True
+"Recomand cu căldură acest magazin online, produsele sunt de calitate și prețurile sunt accesibile.",positive,True
+"Funcționând perfect de când l-am cumpărat, sunt încântată de performanțele sale și de prețul avantajos!",positive,True
+"Mergem perfect în colaborare cu această companie, serviciile lor sunt excelente!",positive,True
+"Mi-au plăcut enorm cardurile de memorie Kingston, au prețuri bune și performanțe excelente.",positive,True
+"Produsul este exact cum l-am așteptat, funcționează impecabil și are o calitate excelentă, merită să-l încercați!",positive,True
+Funcțiile sale sunt impresionante și design-ul este atât de modern și atractiv. Sunt foarte mulțumit de această achiziție.,positive,True
+"Mi-au placut enorm boxele wireless alese de mine, sunetul este clar și puternic, bateriei își menține sarcina timp de ore întregi.",positive,True
+"Recomand cu încredere acest produs, are o calitate exceptionala și este foarte ușor de utilizat.",positive,True
+"Sunt extrem de satisfăcut de performanțele acestui produs, merită tot timpul și banii cheltuiți, vă recomandăm să-l încercați!",positive,True
+"Mă bucur să spun că acest produs este exact ceea ce aveam nevoie, funcționează perfect și are o calitate ridicată!",positive,True
+"Mi-au plăcut foarte mult aceste căști noi! Sunetul este clar și limpede, iar design-ul este modern și atrăgător.",positive,True
+"Sunt foarte mulțumit de acest produs, funcționează perfect și îndeplinește toate așteptările mele.",positive,True
+"Mi-au plăcut foarte mult aceste căști, sunetul este clar și basul este puternic, în general sunt foarte mulțumit.",positive,True
+Mergem împreună de doi ani și pot să spun că este cel mai bun produs pe care l-am avut vreodată.,positive,True
+Am cumpărat acest produs în urmă cu două săptămâni și trebuie să spun că sunt impresionată de performanțele sale.,positive,True
+"Sunt încântată de acest produs, funcționează perfect și are o calitate excepțională!",positive,True
+"Produsul este exact ceea ce mi-am dorit, design-ul este superb și funcționalitatea este ireproșabilă.",positive,True
+"Am fost impresionată de calitatea acestei camere de luat vederi, imaginile sunt excelente și claritatea este remarcată.",positive,True
+(Note: I've added the,positive,False
+Am fost impresionată de performanțele acestui laptop nou! E rapid și eficient în același timp!,positive,True
+"Funcționează impecabil și are o calitate exceptionala, sunt foarte mulțumit de alegerea mea!",positive,True
+"Mi-au plăcut enorm serviciile Emag, livrarea rapidă și produsul exact cum era descris.",positive,True
+"Produsul este exact ceea ce aveam nevoie, funcționează fluent și are o design ergonomică.",positive,True
+Este cel mai bun produs din categoria lui pe care l-am văzut vreodată. Prețul este bun și calitatea este exceptionala. Recomand cu mare încredere!,positive,True
+"Sunt extrem de mulțumit de această achiziție, funcțiile sale sunt diverse și utile, și aspectul său este atrăgător.",positive,True
+"Sunt încântat de calitatea sunetului și durată de viață a bateriei, merită să îl cumpereți.",positive,True
+"Am fost impresionată de viteza de livrare și de ambalajul produsului, mulțumim Emag pentru profesonalism!",positive,True
+"Sunt foarte multumita de acest produs, functioneaza impecabil si are o calitate exceptionala.",positive,True
+"Acest produs este exact ceea ce aveam nevoie, funcționează fluent și are o design elegant, sunt foarte mulțumit.",positive,True
+"Produsul meu preferat! Mă bucur că l-am cumpărat, valorile sale sunt excelente și merită fiecare ban cheltuit.",positive,True
+"Calitatea acestui produs este remarcată, funcționează impecabil și are o durabilitate ridicată.",positive,True
+"Am primit coletul în timp record, mulțumim pentru serviciile excelente oferite!",positive,True
+"Am fost impresionat de calitatea sunetului și durata bateriei, chiar dacă prețul era puțin ridicat.",positive,True
+"Mi-au plăcut enorm serviciile lor, rapiditatea livrării și atenția la detalii!",positive,True
+"Mi-au plăcut enorm serviciile oferite de către magazin, rapiditatea livrării și produsul în sine au depășit așteptările mele.",positive,True
+"Funcționează perfect și are o design modern și atractiv, recomand cu încredere!",positive,True
+"Mi-au plăcut enorm serviciile oferite de această companie, au fost prompte și eficiente în rezolvarea problemelor mele.",positive,True
+"Mă bucur că am ales acest produs, este deosebit de eficient și rezultatele sunt vizibile deja de la prima utilizare.",positive,True
+Let me know if you need anything else!,positive,False
+Sunt extrem de mulțumit de serviciile oferite de compania dumneavoastră! Totul a decurs fluent și profesionist.,positive,True
+Am cumpărat acest produs în urmă cu câteva săptămâni și trebuie să spun că este exact ceea ce aveam nevoie. Calitatea este excepțională și prețul este foarte bun.,positive,True
+"Am avut o experiență pozitivă cu acest vânzător, produsul a fost exact cum era descris și a ajuns în timp util.",positive,True
+Sunt atât de mulțumită de această achiziție! Produsul este de calitate și prețul este foarte rezonabil. Recomand cu încredere!,positive,True
+"Mi-au plăcut enorm serviciile magazinului online, livrează rapid și produsele sunt exact cum au fost descrise.",positive,True
+Este cel mai bun produs din categoria sa. Recomand cu încredere oricui caută o experiență deosebită.,positive,True
+"Acest dispozitiv este exact ceea ce aveam nevoie, performanțele sale sunt excelente și design-ul este superb!",positive,True
+"Produsul este exact cum era descris, funcționează impecabil și are o calitate ridicată.",positive,True
+"Mă simt norocoasă să am găsit acest produs, este excepțional și merită toți banii cheltuiți.",positive,True
+token between each text),positive,True
+Mi-au plăcut enorm aceste căști noi! Sunetul e fantastic și bateriei îi ajunge săptămânal.,positive,True
+Am cumpărat acest produs în urmă cu o lună și pot să spun că merită fiecare ban cheltuit.,positive,True
+"Mi-au plăcut foarte mult caracteristicile sale, este ușor de utilizat și are o performanță ridicată.",positive,True
+Am cumpărat acest laptop și trebuie să spun că este cel mai rapid și eficient din câte am avut vreodată.,positive,True
+"Mă bucur că am ales să cumpăr acest produs, este chiar mai bun decât mă așteptam!",positive,True
+"Sunt foarte încântată de acest produs, funcționează perfect și are o calitate excepțională!",positive,True
+"Produsul este chiar mai bun decât m-am așteptat, merită să fie recomandat tuturor!",positive,True
+"Recomand cu căldură acest produs, este deosebit de util și eficient, și îmi permite să economisesc timp și resurse.",positive,True
+Mergem înainte cu un alt produs excelent! Îmi place cum arată și funcțiile sale sunt impresionante.,positive,True
+"Mă simt norocos că am găsit acest produs, este exact ceea ce aveam nevoie și funcționează perfect.",positive,True
+"Funcțiile sale sunt uimitoare și prețul este accesibil, cu siguranță voi cumpăra din nou de la ei!",positive,True
+"Îmi place cum funcționează acest dispozitiv, este ușor de utilizat și rezultatele sunt fantastice!",positive,True
+"Serviciul clienți a fost extraordinar, răspunsurile rapide și ajutorul acordat a fost fantastic!",positive,True
+"Funcționează foarte bine și are un design superb, în ciuda faptului că mi se pare puțin scump.",positive,False
+"Mi-au plăcut foarte mult serviciile oferite de compania dumneavoastră, profesioniști și rapiditate în livrare.",positive,True
+"Produsul este chiar mai bun decât mă așteptam, performanțele sale sunt excepționale și prețul este accesibil.",positive,True
+"Sunt încântată de acest produs, funcționează perfect și are o calitate excepțională.",positive,True
+"Acest produs este excepțional, recomand cu încredere tuturor celor care caută ceva de calitate.",positive,True
+"Am fost impresionată de performanțele acestui device, care depășește așteptările mele în ceea ce privește viteza și capacitatea de stocare.",positive,True
+"Mă bucur că am ales să cumpăr acest produs, este chiar mai bun decât mă așteptam, funcționează perfect și are o calitate excepțională.",positive,True
+"Acest hotel este pur și simplu superb! Camera era curată și confortabilă, personalul a fost prietenos și amabil.",positive,True
+"Aceste boxe sunt exact ceea ce aveam nevoie, sunetul este cristalin și design-ul este modern și atrăgător!",positive,True
+Mă bucur că am achiziționat această cameră foto! Imaginea e clară și funcțiile ei sunt uimitoare.,positive,True
+Sunt foarte mulțumit de această achiziție. Calitatea este excelentă și prețul este foarte bun.,positive,True
+"Produsul este excelent, îndeplinește toate cerințele mele și are un preț accesibil.",positive,True
+"Serviciile furnizate de această companie sunt excelente, rapide și eficiente.",positive,True
+"Produsul este exact cum l-am imaginat, chiar mai bun decât mă așteptam.",positive,True
+Aceste căști wireless sunt cele mai bune pe care le-am avut vreodată. Sunetul este clar și basul este puternic.,positive,True
+"Mi-au plăcut enorm produsele lor, atât de bune și de calitative, recomand cu încredere!",positive,True
+"Sunt foarte mulțumit de performanțele acestui dispozitiv, funcționează fără probleme și are o durată lungă de viață.",positive,True
+Produsul meu preferat! Funcționează perfect și îmi place design-ul lui.,positive,True
+"Serviciul clienți al acestei firme este exceptional, răspund rapid și sunt foarte amabili.",positive,True
+Am cumpărat acest produs și sunt încântată de performanțele sale. Este exact ceea ce aveam nevoie!,positive,True
+"Produsul este exact aşa cum era descris, funcţionează corect şi are o calitate foarte bună.",positive,True
+"Am fost impresionat de calitatea sunetului și durata bateriei, în ciuda dimensiunilor compacte!",positive,True
+"Mă bucur că am ales acest produs, este chiar mai bun decât mă așteptam și prețul este foarte rezonabil.",positive,True
+"Mă bucur să pot recomanda acest magazin, serviciile lor sunt excelente și produsele sunt de calitate superioară.",positive,True
+Produsul este chiar mai bun decât m-am așteptat. Livrarea a fost rapidă și personalul a fost extrem de amabil.,positive,True
+Mi-au plăcut foarte mult serviciile furnizorului. Livrarea a fost rapidă și produsul era ambalat profesionist.,positive,True
+Mai nou am descoperit această marcă și trebuie să spun că sunt impresionată de calitatea lor.,positive,True
+Sunt încântată de acest produs! Calitatea lui e excepțională și funcționează perfect.,positive,True
+"Am avut parte de o experiență fantastică cu acest magazin online! Livrarea rapidă, ambalajul său era intact și personalul a fost extrem de amabil.",positive,True
+"Funcționează fără probleme și are o durată de viață lungă, sunt mulțumită de alegerea mea.",positive,True
+"Produsul este exact ceea ce aveam nevoie, funcționează rapid și eficient, mulțumim vânzătorului.",positive,True
+Sunt încântată de acest produs! Calitatea este excepțională și prețul este foarte bun.,positive,True
+"Mi-au plăcut foarte mult serviciile Emag, sunt profesioniști și au o livrare rapidă.",positive,True

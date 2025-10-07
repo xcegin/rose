@@ -1,0 +1,103 @@
+text,label,passed_revision
+"nu etmək üçün səhifənin aşağısında olan ""Audio Kitaplar"" sekvisinədək enində gedin və sevdiyiniz kitabın başlığını seçin. Sonra ""Dinlə"" düyməsini basın.",play_audiobook,False
+diokitabi dinlətməklə məşğul olmağı xahiş edirəm.,play_audiobook,True
+"Son audiokitap layihəsinə baxın: ""Uzaq Qonşular"", real hadisələrdən ilham alan bir dramdir.",play_audiobook,False
+r səs kitabını izləyim – bu possibledir? Sizin reseptinizi bilərəm.,play_audiobook,False
+Audiokitablar haqqında daha çox məlumat almaq istəyirəm. Onu dinləmək imkanı var?,play_audiobook,False
+"Bir audiokitapla yataqdan qalxın. Gecə boyu dinləmək üçün uyğunlaşdırılmış ""Gülüş Üzərində Güllər"" əsəri var.",play_audiobook,True
+"Bir audiokitab tələb edirəm. ""Qara Qatil"" kitabını dinlətməyi arzulam.",play_audiobook,True
+Sizə hər gün 15 dəqiqəlik audiokitap dinləməsi haqqında xatırlatma göndərə bilərərikmi?,play_audiobook,False
+"Audiokitabla bağlı sualım var: ""Qara daşlar"" əsərinin sonuncu hissəsini neçə dəqiqəlikdir? Cavabınızı sadəc rəqəmlərdə verin.",play_audiobook,True
+"Sizin tərəfindən audiokitap oxuyarkən səsli kitablara da toxunmağımı istəyərdimsiz?
+
+(Note: The last example is slightly off-topic but kept as per your request for six distinct variations.)",play_audiobook,True
+Mənim üçün bir səs kitabının dinləmə linkini göndərək?,play_audiobook,False
+Axşam uşaqlarına yatartmaq üçün ayı audiokitab dinlətmək istəyirəm. Mənə təkrar etsin.,play_audiobook,True
+"Təsadüfi olaraq audiokitaba maraqlanmağa başladım. Həlaki bu növün ən yaxşılarını göstərin, zəhmət olmasa.",play_audiobook,False
+"Sizdən xahiş edirəm, bir audokitab dinləyək. Bu Kitapı hələ oxumağım yoxdur və sizin səslənməsi ilə maraqlanırım.",play_audiobook,True
+Sizə bir səs kitabını dinləmək istəyirəm. Bir neçə variant var – hansını seçməliyəm?,play_audiobook,True
+"ni zamanda, bizim platformada audiokitablara abunə olmaq imkanı var. Bu, size həftədə 3 yeni audiokitab dinləmə imkanını verir.",play_audiobook,False
+"Xahiş olunur, audiokitaba başlamağa icazə versiniz. Hər hansı bir problem yaranarsa, bunu da bildirin.",play_audiobook,True
+"Xahiş edirəm, bir neçə saniyədən sonra ""Qızıl Döngə"" audiokitabının alışveriş fragmentini dinləyə bilərəmsinizmi?",play_audiobook,True
+"Sizi Audiokitablar kolleksiyamızdan birini seçməyi xahiş edirəm: ""Məhəllədəki adam"". Daxil olunubmu?",play_audiobook,True
+"Sizin platformunuzda Zöhriyyə Səfərəliyevanın audiokitaplarını dinləmək mümkündür? Əgər varsa, hansılar mövcuddur?",play_audiobook,False
+"Audiokitap dinləməyə icazə verin? ""Yolçular"" əsərindəki hadisələri eşitmək istəyirəm.",play_audiobook,True
+"Sizə bir audiokitab dinləmək istəyirəm. Lütfən, ""Mübarək Məhəllə"" romanını oxuya bilərsinizmi?",play_audiobook,True
+"Sizin ürəkinizdəki hekayəni canlandırmaq üçün ideal audiokitap tapdıq: ""Tufan"". Sizi həyəcanlandırması ehtimal olunur!",play_audiobook,False
+ir səs kitabını dinləyəcəm – sizdə varmış?,play_audiobook,True
+Sizdən bu audokitabin dinlənilməsi haqqında məlumat almağa icazə isterəm. Həyəcanla gözləyirəm!,play_audiobook,True
+Bir audiokitab oxumaq üçün icazə almaram? Bu məni maraqlayır.,play_audiobook,False
+Mən bir audiokitab dinləmək istəyirəm. Sizdən bu barədə məlumat verə bilərsinizmi?,play_audiobook,True
+diokitabı dinlətmək üçün niyyətim var. Sizin tərəfinizdən kömək almaq arzumdur.,play_audiobook,True
+Səhər yola düşəndə audiokitabla eviyənləri dinləyəcəm. Bu barədə mütərəqqi audiokitap sevgiym.,play_audiobook,True
+"Bu gün üçün audiokitap seçiminiz necə olacaq? ""Körpə Nəzrin Macəraları"" kitabi uşaqların və böyüklərin hamısının sevdiyi bir klassikadır.",play_audiobook,False
+"Mən bir səs kitabını dinləmək istəyirəm. Zəhmət olmasa, bunu oynat.",play_audiobook,True
+Bir səs kitabı dinlədiyimiz üçün bu faylı açın.,play_audiobook,True
+"bariz Vahidovun ""Aşıq Əli"" romanının audioversiyası indi platformamızda mövcuddur. Dinləmək istəyirsiz?",play_audiobook,True
+"Xahiş edirəm, ""Dörd Oğul"" audiokitabını oxuyub bana dinlədirin. Bu maraqlandırmadır.",play_audiobook,True
+"Mən audiokitabla tanış olmağı arzu edirəm. Məlumdur ki, sizin burda belə bir imkan var? Sualımız var: neyi seçməliyik?",play_audiobook,True
+Mən bir audiokitab dinləmək istəyirəm. Sizdən bu barədə köməyin.,play_audiobook,True
+"Sizdən bir xahişim var: ""Ailə Sirri"" adlı audiokitabı oxumaq istəyirəm. Bu mümkündür?",play_audiobook,True
+"Dinləmə keyfiyyətini artırmaq üçün audiokitaplar avtomatik olaraq yüksək frekanslı ses filtrindən keçirilir. Sizə ""Çətin Yollar"" kitabını tövsiyə edirik.",play_audiobook,False
+Audiokitab dinlətməyi xahiş edirəm.,play_audiobook,True
+Sizdən audiokitabi dinləmək üçün razılıq almağı xahiş edirəm. Bu mənim ümidimdir.,play_audiobook,True
+Səs kitabını dinləyəkmi? Onu start edin.,play_audiobook,True
+"Zöhriyyə Yelçibaylının ""Ağır yuxu"" audiokitabını izləyəcəm. Bunları necə aktivləşdirməli olam?",play_audiobook,True
+"Sizdən ""Gülüş"" audiokitabının tam versiyasını yadda saxlaması üçün qeyri-adi üslubda danışmağı xahiş edirəm. Hazırdamsa, indi başlayın!",play_audiobook,True
+ni bir audiokitabla tanış et və onu dinləməyə imkan yaradın.,play_audiobook,True
+Audiokitaba start edə bilərsinizmi?,play_audiobook,True
+"Mənim üçün bir audiokitab tapın. Ən populyar audiokitablardan biri olan ""Sevilin Yuxuları""ni sevəcəkdünüz.",play_audiobook,True
+"Xahiş edirəm, bu səs kitabını dinlət.",play_audiobook,True
+Mən sizin tərəfindən audiokitab dinlədikdə daha yavaş danışa bilərsinizmi? Bu məni dərinliklə dinləyəyəcəkdir.,play_audiobook,False
+Səs kitablarını dinlədikdən sonra fikriminizi bilmek istərəm.,play_audiobook,False
+"Audiokitab dinlətməyi arzu edirsən? Təsadüfi seçilmiş ""Yalançılar Qala"" əsəri ilə tanış olmaq istəyirsin?",play_audiobook,False
+Audiokitablara maraq varam. Sizdən bu günün sonu ərəfəsində bir neçə chapter oxumaq xahiş edəm.,play_audiobook,True
+Bu audokitabı dinlətmək istəyirəm. Onun hekayəsi məni cəlb edib və sizin ifa etdirəcəyiniz tərzimizdən zövq alacağam.,play_audiobook,True
+Bu səs kitabın hekayəsi necədir? Qısaca izah edin.,play_audiobook,False
+Bir audiokitab dinləyəkmi? Bu çox maraqlıdır.,play_audiobook,True
+"hmet olmasa, mənə audiokitabın dinlənilməsi üçün kömək edin.",play_audiobook,True
+"Bütün gündüz boşamırsamsa, audiokitabla tanış olmaq istəyirəm. Sizi buna help etməkdən razıdırsanız, xahiş edirəm.",play_audiobook,True
+"Sizə bir audiokitab dinləmək istəyirəm. Zəhər o, möhkəm səsiylə oxunan ""Qara Dağlar"" kitabınımızı tövsiyə edirik.",play_audiobook,True
+"Bütöv gündəlik bir audiokitap proqramına start verin. Məşhur yazıçı tərəfindən oxunmuş ""Döyüşçünün Günü"" kitabiniz varsa indi dinləyin!",play_audiobook,True
+"Zehmet olmasa, ""Qara daşlar"" romanının audio versiyasını tapmağa köməklik edin. Məndə heç vaxt yoxdur ki, kitabi özüm oxumasam.",play_audiobook,True
+"Sizin saytda Zöhriyyə tərəfindən oxunan audiokitablara baxa bilməm? Əgər varsa, onları dinlətməyi xahiş edirəm.",play_audiobook,True
+Səs kitablarının keyfiyyətindən asılı olaraq seçməyəcəm. Hansıları tövsiyə edirsiniz?,play_audiobook,False
+"Sizə bir audiokitab dinləmək istəyirəm. Xahiş edirəm, ""Xosrov və Şirin"" kitabını oxuyub mənim üçün paylaşın.",play_audiobook,True
+Bir audokitabın dinlənilməsinə razılığınız var? Mən bu kitaba maraqım var və sizdən onun Dinləniləsini istərəm.,play_audiobook,True
+Audiokitablardan birini dinləmək istəyirəm. Bu barədə məlumat verə bilərsinizmi?,play_audiobook,True
+Bir audiokitab tapmaq istəyirəm. Mənə kömək edə bilərsinizmi?,play_audiobook,True
+ən bu kitabı səs formatında istəyirəm. Alış-verişi başlatmağa hazıram.,play_audiobook,True
+"Xahiş edirəm, ""Yolçular"" audiokitabının musiqi fondunu arxa planda saxlama modunda aktivləşdirin. Bu mənim rütbəm məhdudiyyətləri ilə əlaqədardır.",play_audiobook,True
+n bir səs kitabını eşitməyi planlaşdırırım. Bunu necə etsəyz?,play_audiobook,True
+"Xahış edirəm, bu audokitabi oxuya bilərsizmi? Bu kitabı dinlətmək istəyirəm və sizin ifanızla tanış olmaq arzumdur.",play_audiobook,True
+Bu gündüz sürətli idi və indi bir audiokitab dinləmək istəyirəm. Sizdə varmı?,play_audiobook,True
+"Dinləyici olmağı sevirm. ""Gecənin Gölü"" audiokitabını sizinlə paylaşa bilərsizmi?",play_audiobook,True
+Mənim üçün audiokitab tapmaq olardır?,play_audiobook,False
+"Audiokitab dinamik səs balansına malikdirmi? Belə ki, Zöhriyyənin ifasından tam razı qalacaq amil?",play_audiobook,False
+səs kitabını dinlətməli olsam – neçə pul tutacaq?,play_audiobook,True
+"Sizə audiokitab dinlətməliymi? Belə bir imkan varsa, menə nümayiş etdirin.",play_audiobook,True
+Mən bir audiokitab dinləmək istəyirəm. Sizdə varmı?,play_audiobook,True
+"Xahış edirəm, bu audokitabi sizin üçün oxuyub berin. Sənin səhlikli səslənməsiniz sayəsində kitabdan daha artıq zövq alacam.",play_audiobook,True
+Audiokitab dinlədikdə sizi eyni zamanda görürsünüz?,play_audiobook,False
+"Bu kitabı səs formatında eşidib istiyorsunuzmu? Evet, oynatın.",play_audiobook,False
+Bir audiokitab öyrətməyi arzularam.,play_audiobook,True
+"hiş edirəm, audiokitabın keyfiyyətini yoxlayın. Əgər səslənmə problemləri varsa, zəhmət olmasa bizi məlumatlandırın.",play_audiobook,False
+"Mən bir audiokitabı dinləyək, sizin köməyiniz lazımdır. Hansı kitabları təklif edə bilərsiniz?",play_audiobook,True
+"Audiokitaba başlamaq istəyirəm. Hazırda dynamic sound effektləriylə yeniləndirilmiş ""Aşıqlanma"" kitabi mövcuddur.",play_audiobook,True
+nuncu sual: Siz hansı janrdan audiokitab dinləyəcəksiniz?,play_audiobook,False
+"Zöhriyyənin səsi ilə ""Sevil"" romanının audioversiyasını dinlətmək istəyim. Bu audiokitabın linkini gətirmək olar?",play_audiobook,True
+"Zöhriyyə audiokitabını dinləmək istəyirəm. Xahiş edirəm, bu kitabı başlatmağa icazə versiniz.",play_audiobook,True
+Audiokitabla məşğul olmağa razısınız?,play_audiobook,False
+Audiokitab dinlətməyə icazə versin?,play_audiobook,True
+"Zəhmət olmasa, ""Ağa Oğlu"" audiokitabını 2019-cu ildə nəşr olunmuş versiyada oynadın. Mənim sevdikməm süni səsin var.",play_audiobook,True
+"Hisslər sizi qaldırmasın istəyirsiniz? Bu halda ""Sevgilərin Birlikdə Olduqları Yerdə"" audiokitabını sevəcəksiniz.",play_audiobook,False
+Audiokitab dinlədikdən sonra rəyimizi paylaşacaqıq. Siz də bu məsuliyətdə olun?,play_audiobook,False
+Audiokitab dinlədiyimdə həs ilkin tanışlıq edə bilərsiniz. Mənin bunu dinlətməyi xahiş edirəm.,play_audiobook,True
+Mən bir audiokitab dinləmək istərəm. Ona başlayın.,play_audiobook,True
+Sizin kolleksiyanızdan audiokitabla tanış olmaq istəyirəm.,play_audiobook,True
+"Zəhmət olmasa, sizdə ""Qarabağ"" romanının audiokitabını dinləmək istəyirəm. Növbəti bölümü yenidən oxuyun.",play_audiobook,True
+Bir səs kitabı dinlətməyi xahiş edirəm. Hansılar müasir mövzularda olacaq?,play_audiobook,True
+"Yaxşı bir hekayə tapdım, amma oxumağa vaxtim yoxdur. Audiokitab formatında olarsa, öyrədin could you.",play_audiobook,True
+"Zəhmət olmasa, mən bir audiokitab dinləyim. Sizdə bu mövzuda heç nə varsa, məni izah edin.",play_audiobook,True
+r audiokitab dinlətməyi istəyirəm. Bu barədə məlumat verərsiniz?,play_audiobook,True
+Gediş-gəliş zamanı avtomobildə audiokitablar dinləmək məni dincəltdirir. Sizin tövsiyələriniz var?,play_audiobook,True

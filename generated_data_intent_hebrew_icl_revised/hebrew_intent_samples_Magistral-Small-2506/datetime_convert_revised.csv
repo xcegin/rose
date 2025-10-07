@@ -1,0 +1,101 @@
+text,label,passed_revision
+שינוי אזור הזמן לברצלונה מהזמן הנוכחי בישראל,datetime_convert,True
+-- מה השעה בריו דה ז'ניירו אם כאן (לוס אנג'לס) 7 AM,datetime_convert,True
+מתי שכאן עשר בערב מה השעה בסידני,datetime_convert,True
+"אם חמש לחצות בלילה במumbai, מה השעה בסידני?",datetime_convert,True
+אשר בצהריים בהאיטי מה השעה בברלין?,datetime_convert,True
+מה השעה כרגע בסינגפור אם שהשעה ביפן היא שלושה אחר הצהריים,datetime_convert,True
+שנה את אזור הזמן מירושלים לטורונטו,datetime_convert,True
+שנה את איזור הזמן מפריס לצפון אמריקה,datetime_convert,True
+אם שלוש בעצם תל אביב מה תהיה השעה בסידני,datetime_convert,True
+Convert 12:45 PM in Los Angeles to 9:45 AM in Sydney,datetime_convert,False
+"איזה Time Zone we are now in, please change to current New York time",datetime_convert,True
+אם זה חמישה בבוקר באמסטרדם מה תיהא השעה בברצלונה,datetime_convert,True
+אם שתי בוקר כאן מה התזמון בניו יורק?,datetime_convert,True
+כרגע שעה שמונה וחצי לאחר צהריים בישראל מה השעה בדובאי,datetime_convert,True
+מתי שכאן שלוש לאחר צהריים מה השעה בניו יורק,datetime_convert,True
+מתי שכאן חמש אחרי צהריים בירושלים מה השעה בניו יורק,datetime_convert,True
+המר שמונה וחצי מזמן ירושלים לזמן טוקיו.,datetime_convert,True
+מה השעה כרגוע ביפן ואם זה שמונה בבוקר בישראל מה היא השעה בניו דלהי,datetime_convert,True
+-- היכן זמנך? שנה לאזור הזמן של תל אביב,datetime_convert,True
+בקשתך: משנה את אזור הזמן מירושלים למסקט,datetime_convert,True
+מתי שכאן שלוש ושליש לאחר צהרים בניו יורק מה השעה בסידני?,datetime_convert,True
+כמה שעוןגריניץ' פלוס שניים מוטב לגריניץ' משתיים?,datetime_convert,True
+איזה שעה היא כעת ביוהנסבורג אם שבע ולמחצה בירושלים?,datetime_convert,True
+מתי שכאן עשר בערב מה השעה בניו יורק,datetime_convert,True
+מתי שכאן שלוש ומאתים ושלושה בפריז מה השעה בניו יורק,datetime_convert,True
+מתי שכאן שלוש בוקר מה השעה בסידני,datetime_convert,True
+שינוי אזור הזמן מצרפת למצרים.,datetime_convert,True
+המר שבע ויחצית מאזורי הזמן אוסטרלי לסינגפור,datetime_convert,True
+מתי שכאן שלוש אחרי צהרים מה השעה בניו יורק?,datetime_convert,True
+המר שלוש וחצי מזמן ירושלים ללוס אנג'לס,datetime_convert,True
+המר ארבעה ועשרים ושתיים מזמן לונדון לזמן טוקיו.,datetime_convert,True
+"קבלתי 9:30 במלבורן, מה השעה עכשיו בירושלים",datetime_convert,True
+שנה את איזור הזמן מאוסטרליה זמנית לסידני,datetime_convert,True
+הפוך את אזור הזמן מניו יורק לטריפולי,datetime_convert,True
+אם חצות הלילה במנצ'סטר מה השעה בתל אביב,datetime_convert,True
+מתי שהשעה הלondon היא שלוש צהריים אם כאן יש שמונה בצהריים בירושלים,datetime_convert,True
+מתי שכאן שלוש ו־30 דקות צהריים בתל אביב מה השעה בניו יורק,datetime_convert,True
+אם שלוש צהרים בניו יורק מה תיהיה השעה בטוקיו?,datetime_convert,True
+המרה שבעה וחצי מזמן גרמניה לשעון ישראל,datetime_convert,True
+שינוי איזור הזמן מירושלים לטוקיו,datetime_convert,True
+המרה של חמש ועשר דקות מגריניץ' פלוס זמני לגריניץ' מינוס חמישה.,datetime_convert,True
+מתי שכאן חמש וחצי אחרי הצהריים מה השעה בסידני,datetime_convert,True
+"אם חמש בבוקר בישראל, מה השעה בפריס?",datetime_convert,True
+אם התשועה צוחקת בתוך שני דקות מה השעה בסידני כשתגיע לך,datetime_convert,True
+המר שני ושלושה דקות מגריניץ' פלוס חמישה לשעון גריניץ',datetime_convert,True
+"-- אם השעה הפועלת היא 21:45 בפאריס, מה השעה באוסטראליה (סידני)?",datetime_convert,True
+אם זאת שמונה בוקר בכפתורי לונדה מה השעה בסידני,datetime_convert,True
+המר ששת ומאתים ל-4:30 PM מאזורי זמן אוסטרלי למזרחי,datetime_convert,True
+מתי שכאן חמישה לילה מה השעה בניו יורק,datetime_convert,True
+שינוי איזור הזמן מלונדון לטרומסו,datetime_convert,True
+אם זו שמונה בבוקר באמסטרדם מה היא השעה בטוקיו,datetime_convert,True
+אי אפשר לדעת? כמה שיוהיו שבע עם חצי בצהריים בברזיל,datetime_convert,True
+אם שלוש אחרי צהריים בתל אביב מה התזמנים בלוס אנג'ليس,datetime_convert,True
+אם שניים וחצי לפני צהריים בריגה מה השעה במלבורן,datetime_convert,True
+איזה שעה היא כעת באוסטין טקסס,datetime_convert,True
+אם זה שבעה בוקר בברלין מה השעה בניו יורק,datetime_convert,True
+המר עשרים ושניים וחצי מניו דלהי לצפון אמריקה המזרחית,datetime_convert,True
+מיכל את איזור הזמן למוסקבה וטפל במידע הנוכחי,datetime_convert,True
+כרגע שמונה וחצי לאחר צהריים בישראל מה השעה בוואלפראייז,datetime_convert,True
+ברצוני לדעת איזו שעה תהיה בשעה ארבעים בבוקר בישראל במלבורן,datetime_convert,True
+המר שמונה וחצי מהשבוע השלישי של מאי לשבת הראשונה של יוני,datetime_convert,True
+שינה את האזור הזמני מלונדון להונג קונג כדי לקבל את השעה הנכונה,datetime_convert,True
+אם שלוש אחרי צהריים בירושלים מה תהיה השעה בסידני,datetime_convert,True
+אם שמונה עשרה לאחר הצהריים ברומא מה תהיה השעה ביפן?,datetime_convert,True
+אם זה שלוש אחרי הצהריים בתל אביב מה תיהיה השעה בניו יורק,datetime_convert,True
+המר שמונה עשרה ושלחוט לחצות הלילה מזמן גריניץ',datetime_convert,True
+מתי שכאן שלוש לפני צהריים מה השעה בסידני?,datetime_convert,True
+אם חמש אחרי צהריים בתל אביב מה היא השעה בדובאי?,datetime_convert,True
+כמה שעות יש בינה לבין לוס אנג'לס ולondON בגדי,datetime_convert,True
+המר שלוש ו-20 דקות מזמן לונדון לזמן טוקיו,datetime_convert,True
+אחזקה עד ה-15:00 בירושלים מה השעה ביוהנסבורג,datetime_convert,True
+כמה שעון בארצות הברית כאשר זה שבע בלילה בישראל?,datetime_convert,True
+אם זה שמונה בערב באמסטרדם מה התזמון בסינגפור,datetime_convert,True
+בשעה זו ג'טאר דקר מה השעה בקהיר,datetime_convert,True
+המרה שמונה וחצי מאזורי הזמן הופקינג טונגה לשעון ישראל,datetime_convert,True
+המר חמש ושלושה Quartz מאז Zeitzone London ל-Timezone Tokyo,datetime_convert,True
+What is the local time in Jerusalem if it's three o'clock at night in Moscow?,datetime_convert,True
+אם זה חמישה וחצי אחר צהריים בוולנסיה מה התאריך ושעה בבריסל,datetime_convert,True
+המרת החמישה ומאתיים לעשרים ולשלושה לקיריביטי,datetime_convert,True
+אם ארבע אחר הצהריים בתל אביב מה תיהיה השעה בסינגפור,datetime_convert,True
+אם זה שמונה בערב באמסטרדם מה השעה בהנגזHou,datetime_convert,True
+"אנחנו נמצאים כרגע בזמן גריניץ' 2, מאפשרת conversion לזמן סידני?",datetime_convert,True
+להמיר שמונה ותריסר משעה רשת בינלאומית למזרח התיכון.,datetime_convert,True
+מתי שעות 9:30 PM בירושלים מה השעה בסידני,datetime_convert,True
+שינוי אזורי הזמן מלונדון לירושלים,datetime_convert,True
+אם ארבע וחצי אחר צהריים בתל אביב מה תיהיה השעה בניו יורק,datetime_convert,True
+מתי שכאן שלוש בעצרת מה השעה בסידני,datetime_convert,True
+אם זה חמש בוקר בתל אביב מה תיהא השעה בסידני,datetime_convert,True
+המרת השעה מ-14:25 בזמן גריניץ' +2 לשעון גריניץ' -5,datetime_convert,True
+אם זה חמישה ב overnight באתונה מה השעה בניו יורק,datetime_convert,True
+שינוי אזור הזמן מצרפת לישראל,datetime_convert,True
+המר שבעה ומחצה מגריניץ' פלוס שמונה לשעון גריניץ' אחד,datetime_convert,True
+כי יש לי טיסה בשבעה בצהריים בברצלונה מה השעה בדובאי,datetime_convert,True
+אם ארבעה ובחצי בעת בירושלים מה תהא השעה בהנוי?,datetime_convert,True
+המר שבע וחצי מאזורי זמן הולנד ללונדון,datetime_convert,True
+המיר זמנים מהזמן האוניברסלי למספר אזורי זמן שונים.,datetime_convert,True
+"-- עכשיו שעה חמישה ורבע בבוקר בניו יורק, מה השעה בסידני?",datetime_convert,True
+עכשיו שלוש וחצי אחרי צהרים בישראל מה השעה בסינגפור,datetime_convert,True
+אם זוהי עשרים ושניים ואחד Afternoon בבואנוס איירס מה השעה לבדוק,datetime_convert,True
+מתי שכאן שבע בוקר מה השעה בסינגפור?,datetime_convert,True

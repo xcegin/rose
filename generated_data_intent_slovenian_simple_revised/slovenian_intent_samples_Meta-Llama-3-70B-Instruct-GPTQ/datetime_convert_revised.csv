@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Razumljivo bi bilo, če bi lahko spreminjal čas iz sistema AM/PM v sistem 24h. Kako naj to storim za čas 3:45 PM?",datetime_convert,True
+Lahko bi mi pomagali s pretvorbo časa iz 24-urnega formata v 12-urni format?,datetime_convert,True
+"Pomagate mi prosim, kako lahko pretvorim datum iz oblike mm/dd/yyyy v yyyy-mm-dd?",datetime_convert,True
+"Koliko je ur glede na času 23:45, če želim uporabiti 12 urni sistem?",datetime_convert,True
+"Prosimo, ali lahko spreminete čas 22:50 v 24-urni sistem?",datetime_convert,True
+"Zanima me, kako pretvoriti čas 14:30 v 24-urni format? Pomagate!",datetime_convert,True
+"Lahko bi mi pomagali pri preobrazbi časa iz 24-urnega formata v 12-urni? Na primer, kako bi se 14:30 zapisalo v 12-urnem formatu?",datetime_convert,True
+"Pomagate mi, prosim, pri pretvorbi datuma 25. junij 1995 v ISO 8601.",datetime_convert,True
+Lahko me kakšna aplikacija ali spletna stran pomaga pri prehodu med različnimi oblikami datumov in časov?,datetime_convert,True
+Pretvori čas 9:45 AM v 24-urni sistem.,datetime_convert,True
+Kako naj spreminjam datum iz oblike dan.mesec.leto v obliko leto-mesec-dan? Pomagate!,datetime_convert,True
+Lahko mi kdor pomaga pri pretvorbi datuma 31. januarja 2003 v julijanski datum?,datetime_convert,True
+Koliko časa je razlike med časom 14:30 po lokalnem času in UTC?,datetime_convert,True
+"Prosimo, spremenil bi datum 15. marec 2018 v obliko D MMMM yyyy.",datetime_convert,True
+"Imam datum 25. december 1995 in ga želim prevesti v obliko ""december 25, 1995"". Kako naj to storim?",datetime_convert,True
+Imam datum 2010-03-01 in bi ga rad pretvoril v mm/dd/yyyy obliko. Kako naj to storim?,datetime_convert,True
+"Prosimo, spremenite datum rojstva 12/05/1990 v obliko dneva.meseca.leta.",datetime_convert,True
+"Nujno potrebujem pomoč pri spremembi datuma 20.06.2010 v obliko mm/dd/yyyy. Lahko me kdo pouči, kako to narediti?",datetime_convert,True
+"Prosim, kako lahko pretvorim datum iz oblike mm/dd/yyyy v ISO 8601 (YYYY-MM-DD)?",datetime_convert,True
+"Prosim, kako lahko spremenim datum iz oblike mesec-dan-leto (npr. junij 15, 2018) v obliko leto-mesec-dan?",datetime_convert,True
+"Prosim, kako se datum 20. marca 2010 spreminja v obliko leta-dneva-meseca?",datetime_convert,True
+"Prosimo, kako lahko izračunam razliko med časoma 10:00 AM EST in 17:00 CET?",datetime_convert,True
+"Lahko bi mi pokazali, kako izgleda čas 10:15 v 24-urnem formatu?",datetime_convert,True
+"Spremenite mi datum rojstva iz oblike let-mm-dd v obliko dd/mm/let, prosim.",datetime_convert,True
+Morda mi lahko pomagate pri prehodu datuma iz oblike dd.mm.yyyy v mm/dd/yyyy?,datetime_convert,True
+Lahko mi pomagate pri pretvarjanju časa iz 24urnega formata v 12 urni format? Primer: 23:45 → ?,datetime_convert,True
+Kako lahko spremenim datum rojstva iz oblike dd/mm/yyyy v mm/dd/yyyy?,datetime_convert,True
+"Lahko me povedo, kako pretvoriti čas 14:30 v 12-urni format?",datetime_convert,True
+Želim spremiti datum iz angleške oblike (mm/dd/yyyy) v našo obliko (dd.mm.yyyy). Lahko ste mi pomagali?,datetime_convert,True
+"Razumljivo piše, da moramo podatke oddati do 10. februarja 2023, ampak jaz sem navajen na format yyyy-mm-dd. Prosim, kako lahko pretvorim ta datum?",datetime_convert,True
+"Razumljivo, če želite, lahko prosim za pomoč pri spremembi datuma rojstva iz oblike dd/mm/yyyy v yyyy-mm-dd. Kako naj to storim?",datetime_convert,True
+"Imam datum rojstva 12. junija 1990, kako ga lahko zapisem v ISO obliki?",datetime_convert,True
+"Pozdravljena, želim vprašati ali je mogoče datum 15. junija 2022 prevesti v obliko meseca in dneva (junij 15)?",datetime_convert,True
+"Prosimo vas, da mi pokažete, kako spremeniti čas iz AM/PM v 24-urni format?",datetime_convert,True
+Morda lahko pretvarate čas 22:15 v 12-urni sistem?,datetime_convert,True
+"Lahko me naučite, kako izračunati razliko med dvema časi v drugačni časovni coni?",datetime_convert,True
+"Želim prevesti datum rojstva iz oblike let-mm-dd v obliko dd.mm.lett, prosim za pomoč.",datetime_convert,True
+Ali je mogoče spremeniti datum 25. decembra 1995 v ameriški format mm/dd/yyyy?,datetime_convert,True
+"Pomagate mi, prosim, s preoblikovanjem časa iz 12-urnega formata v 24-urni. Primer: 3:45 pm v 24-urnem formatu.",datetime_convert,True
+Kako lahko pretvorim datum 01/05/2000 iz DD/MM/YYYY v YYYY-MM-DD?,datetime_convert,True
+"Koliko je težko spremeniti datum 15.02.2001 v obliko yyyy-mm-dd? Prosimo, poiščite mi pomoč pri tej nalogi.",datetime_convert,True
+Lahko mi kdaj pomagate pri spreminjanju časa iz 12-urnega formata v 24-urni format?,datetime_convert,True
+Kako lahko spremenim datum 15/02/1995 v ISO 8601 format (YYYY-MM-DD)?,datetime_convert,True
+"Pomagajte mi, prosim, da pretvorim datum 25. december 1990 v obliko dneva-meseca-leto.",datetime_convert,True
+"Molim vas, pretvorite čas 14:30 v 12-urni format.",datetime_convert,True
+"Imam datum v obliki leta-meseca-dneva, kako ga lahko prevedem v mesec-dan-leto?",datetime_convert,True
+"Koliko je težko spremeniti čas iz zapisanega v AM/PM obliki v 24-urni format? Prosimo, poiščite mi primer.",datetime_convert,True
+"Pomagate mi prosim, kako lahko spremenim datum 25. decembra 2021 v ameriški format mm/dd/yyyy?",datetime_convert,True
+Kakšna je najlažja možnost za spreminjanje datuma iz oblike yyyy-mm-dd v dd.mm.yyyy?,datetime_convert,True
+Lahko bi mi pomagali pri spreminjanju časa iz 24-urnega formata v 12-urni format z ukazom AM/PM?,datetime_convert,True
+"Pomagajte mi, prosim, kaj moram narediti, da dobim datum v obliki dneva v tednu (npr. ponedeljek namesto 10. avgusta)?",datetime_convert,True
+Lahko me kakšno navodilo za pretvarjanje časa iz AM/PM sistema v 24-urni format? Primer: 3:00 PM -> ????,datetime_convert,True
+"Koliko je težko spremeni čas iz GMT+1 v lokalni čas? Prosimo, pomagate mi!",datetime_convert,True
+Koliko je ur 14:30 v času UTC-5?,datetime_convert,True
+Imam datum v obliki let-st-mesec dan ura:minuta:sekunda. Kako ga pretvorim v obliko mesec/dan/leto ure:minute:sekunde?,datetime_convert,True
+Imam čas 14:30 in ga bom rad imel v 24-urnem formatu. Kako ga pravilno zapisati?,datetime_convert,True
+"Morda mi lahko pomagate pri spreminjanju časa iz 24-urnega formata v 12-urni? Na primer, kako spremeniti čas 14:30 v 2:30 pm?",datetime_convert,True
+"Pomagajte mi, prosim, kako pretvoriti čas 9:45 am v 24-urni format.",datetime_convert,True
+Mogoče bi mogli prevesti datum 25. decembra 1995 v obliko meseca-letnika?,datetime_convert,True
+Lahko mi pomagate z konverzijo datuma rojstva iz oblike dd/mm/yyyy v yyyy-mm-dd?,datetime_convert,True
+Lahko mi nekdo pomagate pripretvoriti datum iz oblike dd/mm/yyyy v yyyy-mm-dd?,datetime_convert,True
+Spodobno prosim za pomoč pri prehodu datuma 01-02-2003 na obliko leta-mesec-dan.,datetime_convert,True
+"Pomagate mi z razlago, kako spremeniti datum 25.06.1980 v ISO obliko (YYYY-MM-DD)?",datetime_convert,True
+Spoštujete lahko datum 15.04.1995 v ameriški obliki mm/dd/yyyy?,datetime_convert,True
+Kako lahko spremenim datum 25. decembra 1995 v obliko leta-meseca-dneva?,datetime_convert,True
+"Koliko je ur 3:45 po lokalnem času, če sem v časovni coni UTC+1?",datetime_convert,True
+Pomagajte mi pri pretvarjanju časa 10:45 PM v 24 urni obliki.,datetime_convert,True
+"Prosimo, ali je mogoče spremeniti čas 14:30 v 2:30 pm?",datetime_convert,True
+Lahko mi kdaj pomagate pri spremembi časa iz 24-urnega formata v 12-urni?,datetime_convert,True
+Spodbijte datum 01/02/2001 v obliko dneva-meseca-letošega?,datetime_convert,True
+"Potrebujem pomoč pri spremembi časovnega pasu na mojem računalniku, prosim za pomoč!",datetime_convert,True
+Lahko mi pomagate pri spreminjanju časa 3:45 PM v uri in minute?,datetime_convert,True
+Koliko časa je razlike med časom 14:30 in času 16:45?,datetime_convert,True
+Kako lahko pretvorim čas 14:30 v 24 urni obliki?,datetime_convert,True
+"Povprašujem, ali je mogoče spremeniti čas 08:45 v format 24 urne?",datetime_convert,True
+"Prosimo, kako lahko pretvorim čas 10:15 AM v format ure in minut?",datetime_convert,True
+Koliko časa je 3 ure in 15 minut v sekundah? Lahko me kakšna pomoč pri tem?,datetime_convert,True
+"Koliko znaš o različnih formatih datuma in času? Morebiti me lahko naučiš, kako jih spreminjati?",datetime_convert,False
+"Sploh ne razumem, kakopretvoriti čas 09:45 AM v 24-urni format, pomagajte mi, prosim!",datetime_convert,True
+"Prosimo, izračunajte razliko med času 11:15 in 13:40.",datetime_convert,True
+"Prosim, ali lahko nekdo spremeni datum 1. januar 2000 v julijanski datum? Hvala za pomoč!",datetime_convert,True
+Kako lahko pretvorim datum 25. december 1999 v ameriški datumski format?,datetime_convert,True
+"Lahko me poučite, kako pretvoriti čas 10:45 v 12-urni sistem?",datetime_convert,True
+"Molim vas, ali lahko spremenite čas 14:30 v 24-urni format?",datetime_convert,True
+Koliko časa je 14:30 v času UTC?,datetime_convert,True
+"Prosim, kako lahko spremenim čas iz sekund v minute in ure? Potrebujem pomoč pri konverziji enot časa.",datetime_convert,True
+"Koliko časa je treba dodati k času 10:45, da dobim čas v New Yorku, če tam upravljamo počasni čas -5 ur?",datetime_convert,True
+"Železniška postaja zahteva datum rojstva v obliki mm/dd/yyyy, kako pa lahkopretvorim svoj datum rojstva 12. april 1995 v to obliko?",datetime_convert,True
+Potrebujem pomoč pri konvertiranju časa iz 12-urnega formata (7:45 pm) v 24-urni format. Kdo znajo pomoči?,datetime_convert,True
+"Lahko kdo pomaga pri spreminjanju časa iz 12-urtnega formata v 24-urni? Na primer, če imam čas 9:45 AM, kako ga spremenim v 24-urni format?",datetime_convert,True
+Lahko bi mi pomagali pri spremembi časa iz 24-urnega formata v 12-urni?,datetime_convert,True
+"Pomagajte mi, prosim, kaj moram narediti, da spremem času iz 12-urnega formata v 24-urni format brez izgube informacij o uri in minutah?",datetime_convert,True
+"Pomagajte mi, prosimo, kako lahko spreminjam datum 25.03.2023 v obliko marca 25, 2023?",datetime_convert,True
+"Spodaj sem navedel seznam datumov, prosim jih preoblikuj v ISO 8601: 12.3.2020, 25.4.2019 ...",datetime_convert,True
+"Koliko je 14:30 po lokalnem času, če sem na zahodu ZDA?",datetime_convert,True
+Konvertiraj čas 07:15 AM v obliko HH:mm:ss.,datetime_convert,True
+Koliko je težko spremeniti čas iz UTC+1 v lokalni čas?,datetime_convert,True
+Kako bi mogel prevesti datum rojstva iz oblike dan-mesec-leto v leto-mesec-dan?,datetime_convert,True
+Kako lahko spremenim čas 14:30 v 24-urni format?,datetime_convert,True
+Lahko mi pomagate z izračunom časa 14:30 v obliki ure:minute?,datetime_convert,True

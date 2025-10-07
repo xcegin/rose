@@ -1,0 +1,386 @@
+id,text,intent,label
+99,həftənin hava proqnozu nədir,weather_query,9
+115,səsi aşağı sal,audio_volume_down,1
+217,bayırda yağır,weather_query,9
+237,mən səhər yuxudan oyanmaq üçün zəngli saat qurmuşam,alarm_query,0
+318,sabah yağış yağacaq,weather_query,9
+331,daha yumşaq,audio_volume_down,1
+345,sabah bayırda temperatur neçə dərəcə olacaq,weather_query,9
+346,sabahkı hava proqnozu necədir,weather_query,9
+368,bakıda hava necədir,weather_query,9
+375,indi qusar günəşlidir,weather_query,9
+431,cümə günü hava necə olacaq,weather_query,9
+439,bu gün jaket geyinməliyəm,weather_query,9
+490,bayırda istidir,weather_query,9
+510,mənim qurulmuş zəngli saatım var,alarm_query,0
+511,düzgün formula ilə,weather_query,9
+523,bu çox təhlükəlidir,weather_query,9
+582,sabah yağış yağacaq,weather_query,9
+657,hazırkı hava vəziyyəti necədir,weather_query,9
+676,saat qurşağını təyin et,datetime_convert,4
+689,səsi azalt,audio_volume_down,1
+737,tonu aşağı sala bilərsən zəhmət olmasa,audio_volume_down,1
+762,bu həftə hava necə olacaq,weather_query,9
+763,bu həftə hava necə olacaq,weather_query,9
+806,dinamiklərin səsini tamam aşağı sal zəhmət olmasa,audio_volume_down,1
+906,zəhmət olmasa mənim üçün gələn həftənin hava durumuna bax,weather_query,9
+943,şərq sahilində axşam saat səkkizdirsə sakramento kaliforniyada saat neçədir,datetime_convert,4
+1038,mənim məktəb zəngli saatım təyin olunmuşdur,alarm_query,0
+1051,çöldə nə qədər istidir,weather_query,9
+1189,bakıda axşam saat ondursa xaçmazda saat neçədir,datetime_convert,4
+1196,bugün hava necədir,weather_query,9
+1197,yağış yağacaq,weather_query,9
+1209,şam yeməyinə mənə sağlam qidalar tövsiyyə edə bilərsən,cooking_recipe,3
+1211,nyu york vaxtını london vaxtına çevir,datetime_convert,4
+1223,çərşənbə axşamına hava məlumatı necədir,weather_query,9
+1224,bazar ertəsi günorta üçün hava məlumatı nə olacaq,weather_query,9
+1234,a. b. ş. da gündüz saat on iki olanda hindistanda saat neçədir,datetime_convert,4
+1259,bu həftənin bazar ertəsi hava necə olacaq,weather_query,9
+1268,kabab reseptin əla idi,cooking_recipe,3
+1327,bu gün hava necədir,weather_query,9
+1333,bu gün istidir belə deyil,weather_query,9
+1334,bugün çox istidir elə deyil,weather_query,9
+1349,bu həftə hava necə olacaq,weather_query,9
+1466,bu həftə qar yağacaq,weather_query,9
+1548,mənim ərazim üçün on günlük hava proqnozu verə bilərsənmi,weather_query,9
+1557,zəhmət olmasa bu həftə üçün hava proqnozunu tap,weather_query,9
+1625,səhər yoxsa günorta,alarm_query,0
+1687,sabahın hava temperaturu isti olacaq bəli yoxsa xeyr,weather_query,9
+1688,bu həftənin hava proqnozu nədir,weather_query,9
+1726,gələn həftə ən yüksək temperatur nə qədər olacaq,weather_query,9
+1732,bugün səhər saat ona qurulmuş zəngli saatı yoxla,alarm_query,0
+2009,bu həftə hava şəraiti necə olacaq,weather_query,9
+2040,nə günəşli gündür,weather_query,9
+2058,bu gün hava buludludur,weather_query,9
+2125,olly mənə xırdalan üçün hava məlumatını de,weather_query,9
+2140,siri bayırda hava necədir,weather_query,9
+2157,bazar ertəsi hava məlumatı,weather_query,9
+2158,çərşənbə axşamı hava,weather_query,9
+2179,xahiş edirəm mənə hazırki hava vəziyyətini de,weather_query,9
+2221,bakıda hava,weather_query,9
+2227,zəhmət olmasa c. s. t. səhər saat doqquzu e. s. t. vaxtına çevir,datetime_convert,4
+2321,yeddisi hava necə olacaq,weather_query,9
+2431,gələcək hansı zəngli saatlar var,alarm_query,0
+2514,bu həftə hava necədir,weather_query,9
+2515,bu həftənin hava haqqında məlumatlarını mənə bildir,weather_query,9
+2544,bayırda hava necədir,weather_query,9
+2558,lahıc ismayıllıda hava şəraitini de,weather_query,9
+2649,bakı üçün hava proqnozu necədir,weather_query,9
+2654,gələn həftə qar yağacaq,weather_query,9
+2672,səhər saat altı və doqquz arasında mənim neçə zəngli saatım qurulmuşdur,alarm_query,0
+2869,mənə zəngli saatlarımı de,alarm_query,0
+2889,burada hava necədir,weather_query,9
+3028,olly bakıda qar proqnozlarının yığılması,weather_query,9
+3045,növbəti zəngli saat,alarm_query,0
+3121,cənubda hava günəşlidirmi temperatur neçədir,weather_query,9
+3139,səsini azalt zəhmət olmasa,audio_volume_down,1
+3148,mənim oyanmaq qudokum saat neçəyə qurulub,alarm_query,0
+3149,mənim sabah səhərə hər hansı zəngli saatım var,alarm_query,0
+3285,sabah bakıda yağış yağacaq,weather_query,9
+3293,şərqi və sakit okean saat qurşağı arasında vaxt fərqi nədir,datetime_convert,4
+3309,bakıda hava necədir,weather_query,9
+3340,yaxşı google hava necədir,weather_query,9
+3402,gələn həftə hava necə olacaq,weather_query,9
+3547,cümə günü çimərlikdə gözəl olacaq,weather_query,9
+3588,bu həftə hansı gün yağışlı olacaq,weather_query,9
+3589,bu həftə hava necədir,weather_query,9
+3613,bugün günəşli gündür,weather_query,9
+3620,bakıda hal hazırda hava necədir,weather_query,9
+3649,kürdəmir nə qədər istidir,weather_query,9
+3665,bazar günü don geyinmək üçün çox soyuq olacaq,weather_query,9
+3801,mənə bakının bir həftəlik hava proqnozunu göstər,weather_query,9
+3811,dinamikin səsini yavaşlat,audio_volume_down,1
+3875,həftənin qalan hissəsi üçün hava necə olacaq,weather_query,9
+3876,tezliklə kəskin hava dəyişikliyi olacaq,weather_query,9
+3880,indi hava necədir,weather_query,9
+3898,gələn həftə qar yağacaq,weather_query,9
+3926,bakıya bu gün nə qədər qar yağıb,weather_query,9
+3970,indi hava necədir,weather_query,9
+4046,bu gün nə cür hava gözləyə bilərəm,weather_query,9
+4129,mənim indi qurulmuş hansı zəngli saatlarım var,alarm_query,0
+4131,lahıc ismayıllı üçün bu gün temperatur neçə dərəcə olacaq,weather_query,9
+4228,sabah doxsan dərəcədən yuxarı olacaq,weather_query,9
+4291,mən bu gün işə çətir götürməliyəm,weather_query,9
+4292,bu gün alış veriş edərkən şort geyinə bilərəmmi,weather_query,9
+4424,bu həftə ümumiyyətlə yağış yağacaq,weather_query,9
+4481,mən bugün şortla keçinə biləcəyəmmi,weather_query,9
+4483,bugün üst üstə geyinim,weather_query,9
+4501,bu həftə qar yağması gözlənilir,weather_query,9
+4532,nə qədər tez yağış gözləyə bilərik,weather_query,9
+4538,mənə verdiyin hava proqnozları yanlış şəhər üçündür mən olduğum şəhərin temperaturunu bilmək istəyirəm,weather_query,9
+4558,bu həftə yaxınlığımda hava necədir,weather_query,9
+4603,səma buludlu olacaq,weather_query,9
+4623,bu həftənin hava proqnozu nədir,weather_query,9
+4681,mənim golf oyunum zamanı yağış yağacaq,weather_query,9
+4687,bakıda hava necədir,weather_query,9
+4696,sabah hava necə olacaq,weather_query,9
+4697,sabah hava qəşəng olacaq,weather_query,9
+4705,bu gün mənim bölgəmdə hava proqnozu nədir,weather_query,9
+4723,mənim digər qudoklarımı sırala,alarm_query,0
+4752,bugün şort geyinməliyəm,weather_query,9
+4786,isinmək lazım olacaq,weather_query,9
+4810,saat qurşağını çevir,datetime_convert,4
+4823,on günlük hava proqnozu,weather_query,9
+4872,hal hazırkı temperatur nə qədərdir,weather_query,9
+4979,xahiş edirəm mənimlə daha sakit danış,audio_volume_down,1
+5035,doğma şəhərimin havası necədir,weather_query,9
+5113,birigün hava necə olacaq,weather_query,9
+5142,zəhmət olmasa bu həftə üçün hava proqnozunu deyə bilərsən,weather_query,9
+5175,bu həftə hava necə olacaq,weather_query,9
+5182,cümə axşamı hələ də hava küləkli olacaq,weather_query,9
+5189,bugün mənim ərazimdə hava necə olacaq,weather_query,9
+5249,bu gün əlcək geyinməliyəm,weather_query,9
+5251,mənim səfərim üçün çətir lazımdır,weather_query,9
+5290,çöldə necədir,weather_query,9
+5322,bu gün lahıc ismayıllıda hava necədir,weather_query,9
+5336,qurduğun zəngli saatın vaxtını mənə bildir,alarm_query,0
+5359,şərqi saat qurşağına keç,datetime_convert,4
+5376,lütfən mənə iyirmi yeddi mart iki min on yeddinci ildə havanı göstər,weather_query,9
+5453,mənə səhər saat ondan sonra jaket lazımdır ya yox,weather_query,9
+5461,bu axşam özümlə əlcək gətirməliyəm,weather_query,9
+5462,bu gün mənə jaket lazımdır,weather_query,9
+5541,zəhmət olmasa mənə həftə içi səhər zəngli saatının vaxtını bildir,alarm_query,0
+5609,qudok ayarları barədə məlumat ver,alarm_query,0
+5621,indi temperatur,weather_query,9
+5636,bu həftə sonu günəş kreminə ehtiyacım olacaq,weather_query,9
+5638,mağazadan bir az buzəridən duz alım,weather_query,9
+5666,hava şəraiti bit başına saniyə istifadəsinə görə güncəlləndi ya intellicast və ya weathercomdan proqnozları yeniləyir həm də mənim saytım üçün olduqca zəifdir,weather_query,9
+5667,başlaya vur və sonra tənzimləmələri seç,alarm_query,0
+5699,işə gödəkcə geyinim,weather_query,9
+5743,iqlim,weather_query,9
+5782,günbatımından sonra duman olacaq,weather_query,9
+5788,çöldə soyuqdur,weather_query,9
+5816,doğma şəhərdə hava,weather_query,9
+5862,bu ismayıllıda ən isti gündür,weather_query,9
+5867,mənə qudokların vaxtları barədə məlumat ver,alarm_query,0
+5937,mənə axşam plaş lazım olacaq,weather_query,9
+5982,zəngli saatı saat neçəyə qurmusan,alarm_query,0
+6089,bu günorta özümlə çətir götürməliyəm,weather_query,9
+6104,hey bu gün yasamal bakıda yağış yağacaq,weather_query,9
+6105,hey olly yasamal bakıda hava necedir,weather_query,9
+6140,olly əlcək geyinməliyəm ya yox,weather_query,9
+6144,mənə növbəti ay üçün havanı de,weather_query,9
+6164,bugün nə vaxtsa qalın kurtka geyinməliyəm,weather_query,9
+6169,bu həftənin hava hesabatına bax,weather_query,9
+6170,mənə bir həftəlik proqnozu göstər,weather_query,9
+6734,görüşlərdən günümü təmizlə,calendar_remove,2
+6760,mənim axşam saat beşdəki gündəlik zəngimi sil,calendar_remove,2
+6808,təqvimimdəki bütün planları sil,calendar_remove,2
+6831,növbəti beş gün üçün bütün planları sil,calendar_remove,2
+6873,baş çəkdiyim keçmiş planı silə bilərsən,calendar_remove,2
+6883,sabah günorta saat ikidəki doğum günü yığıcağınını sil,calendar_remove,2
+6898,təqvimimdən bütün planları silə bilərsən,calendar_remove,2
+6927,bütün plan və məlumatları sil,calendar_remove,2
+6929,bütün planları və cədvəlləri sil,calendar_remove,2
+6952,təqvimi təmiz sil,calendar_remove,2
+7035,bu ay üçün təqvimi təmizlə,calendar_remove,2
+7064,zəhmət olmasa günün qalan hissəsi üçün bütün təqvim planlarımı sil,calendar_remove,2
+7086,axşam bugünkü görüşü sil,calendar_remove,2
+7131,təqvimimdən ayın onundakı toyu sil,calendar_remove,2
+7174,ləğv et,calendar_remove,2
+7255,qrafikə sabah üçün ləğv etməli olduğum nə daxil etmişəm,calendar_remove,2
+7341,təqvimimdən növbəti tədbiri sil,calendar_remove,2
+7620,zəhmət olmasa bütün təqvim planlarımı sil,calendar_remove,2
+7682,emin əliyev ilə olan bütün həftə sonu planlarımı tap və hamısını sil,calendar_remove,2
+7738,şənbə günü cədvəlimdən ərzaq bazarlığını sil,calendar_remove,2
+7747,təqvimimdən bütün məlumatları sil,calendar_remove,2
+7766,davam etməyin və bu ay üçün təqvimimi təmizləyin yolları varmı,calendar_remove,2
+7830,cədvəlimi təmizlə,calendar_remove,2
+7920,təqvimi aç və bütün tədbirləri ləğv et,calendar_remove,2
+7999,zəhmət olmasa martın yeddisinə planlaşdırılmış valideyn müəllim konfransını sil,calendar_remove,2
+8101,olly mənim təyinatlarıma yenidən təyin etmək üçün email yaz,email_sendemail,5
+8146,on dördündəki görüşümü ləğv et,calendar_remove,2
+8282,zəhmət olmasa təqvimimi tamamilə sil,calendar_remove,2
+8287,zəhmət olmasa bu axşam cavid ilə olan görüşümü sil,calendar_remove,2
+8333,təqvimimdən hər şeyi sil,calendar_remove,2
+8372,ey siri sabah təqvimimi tamamilə silməyi unutma,calendar_remove,2
+8417,təqvimimdəki bütün görüşləri sil,calendar_remove,2
+8434,təqvimimdə günorta saat birdə olan planımı sil,calendar_remove,2
+8463,bu gün günorta saat birdəki planı təqvimimdən çıxart,calendar_remove,2
+8528,təqvimdən planı sil və yenilə,calendar_remove,2
+8548,təqvimdəki növbəti planı sil,calendar_remove,2
+8549,zəhmət olmasa təqvimdəki növbəti planı ləğv et,calendar_remove,2
+8612,çərşənbə axşamındakı naharı təqvimimdən sil,calendar_remove,2
+8677,görüşü sil,calendar_remove,2
+8714,təqvimdən gələn planı sil,calendar_remove,2
+8834,həftənin sonuna qədər bütün görüşlərimi sil,calendar_remove,2
+8863,bazar günü üçün bütün xatırlatmaları sil,calendar_remove,2
+8896,mənim bu gün üçün cədvəlimi təmizlə,calendar_remove,2
+8984,təqvimdən elçinin ad gününü sil,calendar_remove,2
+9008,təqvimimdən ad günü planını sil,calendar_remove,2
+9040,üç iyul tarixini boşalt,calendar_remove,2
+9082,tədbirdən sonrakı günü sil,calendar_remove,2
+9673,mənim sevimli harry potter audio kitabımı aça bilərsən,play_audiobook,6
+9677,saqqallı uşaq audio kitabını aça bilərsən,play_audiobook,6
+9688,alma audiokitabının yeddinci fəslinə başla,play_audiobook,6
+9692,bakının tarixi audio kitabını davam et,play_audiobook,6
+9709,audionu dayandıra bilərsən,play_audiobook,6
+9712,mənim audiokitabımı oxutmağa davam et,play_audiobook,6
+9725,audio kitabı dayandır,play_audiobook,6
+9733,da vinçi şifrəsini qaldığım yerdən başlat,play_audiobook,6
+9734,sirlər otağı audio kitabını oxutmağa başla,play_audiobook,6
+9736,yeni əlavə olunmuş audiokitabı oxut,play_audiobook,6
+9743,audionu çal,play_audiobook,6
+9756,audiokitabımı son qaldığımız yerdən davam et,play_audiobook,6
+9765,son oxunulan audio kitaba davam et,play_audiobook,6
+9771,zəhmət olmasa son fasilə verilən audionu oxut,play_audiobook,6
+9775,mənim audio kitabımı başladığım fəslin əvvəlindən davam et,play_audiobook,6
+9778,uğursuzun hekayətini çal,play_audiobook,6
+9783,gəlin beş dəqiqəlik fasilə verək,play_audiobook,6
+9787,kitab oxumağa başla,play_audiobook,6
+9798,dədə qorqudu davam et,play_audiobook,6
+9811,harri potter audio kitabını aç və ən son qaldığı yerdən oxu,play_audiobook,6
+9816,bu oxutmanı audio kitabda axtar və mənimçün oynat,play_audiobook,6
+9817,zəhmət olmasa audio kitabda bu oxutmaya davam et,play_audiobook,6
+9822,downpourdan alçağın üslubuna qulaq as,play_audiobook,6
+9831,bozun əlli çalarını fəsil dörddən oxumağa başla,play_audiobook,6
+9834,michael jackson mahnı siyahısından mahnıya davam et,play_audiobook,6
+9838,ağbəniz və yeddi cırtdan audio kitabını oxu,play_audiobook,6
+9840,əli və nino audio kitabına davam edə bilərsən,play_audiobook,6
+9849,audio kitabdan xəzərin sahilində oxut,play_audiobook,6
+9863,fransız dili dərsini oxumağa davam et,play_audiobook,6
+9872,zəhmət olmasa sənə qurbanı çal,play_audiobook,6
+9874,həmin çingiz abdullayev kitabını oxumağa başla,play_audiobook,6
+9876,zəhmət olmasa mənim audio kitabıma davam et,play_audiobook,6
+9889,saturnun tövbəsini oxumağa davam et,play_audiobook,6
+9892,olly iki qülləyə davam et,play_audiobook,6
+9907,bu audio kitabın bu hissəsindən oxut,play_audiobook,6
+9921,mənə necə sarımsaqlı çörək hazırlamaq olar de,cooking_recipe,3
+9926,makaron bişirmək üçün nə qədər vaxt lazımdır,cooking_recipe,3
+9934,brokoli və toyuq ilə nə bişirə bilərəm,cooking_recipe,3
+9951,mənə bişirməyin qaydalarını göstər,cooking_recipe,3
+9965,necə makaron bişirə bilərəm,cooking_recipe,3
+9968,ağ çaxırın əvəzinə nə istifadə oluna bilər,cooking_recipe,3
+9978,zəhmət olmasa italyan yeməkləri bişirmək üçün mənə videolar göstərə bilərdin,cooking_recipe,3
+9982,oli necə plov bişirə bilərəm,cooking_recipe,3
+9993,mərci şorbası necə bişirilir,cooking_recipe,3
+9996,görüşdə bişirməyə ən seksual yemək hansıdır,cooking_recipe,3
+9999,pizzanı sobada neçə dəqiqə bişirməliyəm ki o qəşəng xırtıldayan olsun,cooking_recipe,3
+10017,sən maş lobyanı necə bişirsən,cooking_recipe,3
+10020,mənə reseptləri ver,cooking_recipe,3
+10022,mənə necə bişirməyi göstərmək üçün googledan istifadə et,cooking_recipe,3
+10037,mənə ən yaxşı bişirmək ideyalarını ver,cooking_recipe,3
+10039,peçenye üçün mənə resept göstər,cooking_recipe,3
+10041,peçenye necə bişirə bilərəm,cooking_recipe,3
+10058,bir kvartda neçə fincan olar,cooking_recipe,3
+10070,kartofu necə bişirə bilərəm,cooking_recipe,3
+10086,pizza resepti axtar,cooking_recipe,3
+10110,tikə kabab necə bişirə bilərəm,cooking_recipe,3
+10129,toyuqlu əriştə üçün mənə resept tap,cooking_recipe,3
+10135,qlütensiz menyular axtar,cooking_recipe,3
+10138,resepti necə bişirmək olar mənə göstər,cooking_recipe,3
+10143,mən buzlu piroqu nə qədər vaxt soyutmalıyam,cooking_recipe,3
+10146,sən pendirli omleti necə bişirirsən,cooking_recipe,3
+10152,hotdog hazırlamaq üçün resept əldə et,cooking_recipe,3
+10154,yavaş bişirən qazanda üç bacı dolması resepti,cooking_recipe,3
+10157,spagetti üçün resepti göstərə bilərsən,cooking_recipe,3
+10162,tikə kabab üçün resept göstər,cooking_recipe,3
+10169,reseptlər,cooking_recipe,3
+10186,toyuğun döş ətini neçə dəqiqə qızadım,cooking_recipe,3
+10195,dönər üçün resept,cooking_recipe,3
+10196,meksikan şam yemeyi üçün bir neçə məsləhətə ehtiyacım var,cooking_recipe,3
+10210,daha şərh istəmirəm,cooking_recipe,3
+10218,qaynanmış yumurta üçün bişirmə dəqiqəsi nə qədərdir,cooking_recipe,3
+10237,badam südü üçün asan resept tap,cooking_recipe,3
+10238,cücə plov üçün resept tap,cooking_recipe,3
+10242,yemək resepti axtar,cooking_recipe,3
+10924,çərşənbə günü səhərə olan görüşü sil,calendar_remove,2
+11583,bu həftə kinoteatrlarda hansı yeni filmlər göstərilir,recommendation_movies,7
+11615,azərbaycan kinoteatrında hansı filmlər nümayiş olunur,recommendation_movies,7
+11693,bugün hansı yeni filmlər var,recommendation_movies,7
+11721,bakı ərazisindəki kinoteatrlarda hansı romantik komediya filminə baxa bilərəm,recommendation_movies,7
+11740,mənə yaxın teatrlar,recommendation_movies,7
+11745,yeni fəxrəddin manafov filmini oynayan ən yaxın kinoteatr hansıdır,recommendation_movies,7
+11785,loqan,recommendation_movies,7
+11849,mənə yaxın kinoteatrlarda hansı filmlər nümayiş olunur,recommendation_movies,7
+11851,mənə yaxın nümayiş olunan yüksək rəyləri olan filmlər hansılardır,recommendation_movies,7
+11857,yaxşı rotten tomato reytinqi olan filmlər,recommendation_movies,7
+11899,nəyə baxmağa dəyər,recommendation_movies,7
+12125,hey olly mənə çərşənbə günü bakıya gedən qatarlar lazımdır,transport_ticket,8
+12149,olly bu beşinci gün axşam saat beşdə rayonlar arası avtobusda bərdəyə bilet bron edin,transport_ticket,8
+12165,gəncədən bakıya qədər mənim üçün kreslo sinfi a. c. olan qatar bileti bron et,transport_ticket,8
+12217,mənə təyyarə bileti sifariş et,transport_ticket,8
+12307,çərşənbə axşamı bakı ya gedən qatarda iki bilet axtar,transport_ticket,8
+12325,məşqçi və gediş haqqı,transport_ticket,8
+12380,tovuza son qatar biletini təkrar al,transport_ticket,8
+12394,bugün mənə tovuza qatar bileti al,transport_ticket,8
+12461,qatar bileti al,transport_ticket,8
+12470,səhər yola düşmək üçün bilet bron et,transport_ticket,8
+12488,gələn çərşənbə axşamı üçün bakıya qatar bileti sifariş edə bilərsən,transport_ticket,8
+12575,mən bakıya getməliyəm qatar bileti sifariş et,transport_ticket,8
+12593,olly zəhmət olmasa mənə bakıya qatar bileti al,transport_ticket,8
+12627,sabah səhər saat ondan əvvəl mənə bakıya qatar bileti sifariş et,transport_ticket,8
+12654,zəhmət olmasa bakıya bir qatar bileti sifariş et,transport_ticket,8
+12680,bakı qatarına minmək üçün mənə bilet al,transport_ticket,8
+12706,bu vaxt üçün qatar bileti al,transport_ticket,8
+12748,qatar bileti almalıyam,transport_ticket,8
+12764,qatar bileti sifariş et,transport_ticket,8
+12834,mənə bu gün bakıya qatar bileti al,transport_ticket,8
+12854,irctc tətbiqini açın və bilet sifariş edin,transport_ticket,8
+12872,mənim üçün bakıya qatar bileti sifariş et,transport_ticket,8
+12886,bakıya qatar bileti sifariş et mənə,transport_ticket,8
+12891,mənə sumqayıtdan bakıya gedən şəhərətrafı qatara bilet al,transport_ticket,8
+12899,martın iyirmisinə qatarda mənim üçün yer saxla,transport_ticket,8
+13024,dosta email yaz,email_sendemail,5
+15017,bu gecə kinolarda hansı filmlərin oynanıldığını deyə bilərsiniz,recommendation_movies,7
+15778,nərminə email göndər ki mən gecikəcəm zəhmət olmasa şam yeməyi üçün gözləmə,email_sendemail,5
+15795,çinarəyə email göndərə bilərsən zəhmət olmasa,email_sendemail,5
+15805,davuda sabahkı görüş ilə bağlı epoçt göndər davud biz günorta görüşə bilərik,email_sendemail,5
+15836,mənə gələn ən axırıncı emaili aç və ona cavab yaz,email_sendemail,5
+15858,bu məzmunu email ilə göndər,email_sendemail,5
+15861,anama email göndər mövzu hava bu həftə orada hava necədir,email_sendemail,5
+15897,con ət cimeyl nöqtə kom a yeni iliniz mübarək yaz göndər,email_sendemail,5
+15903,dostuma sualı ilə bağlı cavab ver,email_sendemail,5
+15939,növbəti mesajı bu kontakta email ilə göndər zəhmət olmasa,email_sendemail,5
+15993,cavidə ən son texnoloji mövzuları göndər,email_sendemail,5
+16025,dostum əliyə email yazıb deyə bilərsən ki mən sabah məşğulam,email_sendemail,5
+16027,iş yoldaşıma email yazmağa başla,email_sendemail,5
+16030,bu emaildə bu iş yoldaşıma yeni email aç,email_sendemail,5
+16066,salam yaz,email_sendemail,5
+16081,mənim menecerimə email göndər,email_sendemail,5
+16085,cavid imanova email göndər,email_sendemail,5
+16104,dostuma email yazaraq ad günü arzuları bildir,email_sendemail,5
+16132,bu yeni emailin mənim kontaktlarıma əlavə edilməsini istərdim,email_sendemail,5
+16135,nərminə email yaz ki növbəti gün faylları göndərəcəyəm,email_sendemail,5
+16160,cavab aç,email_sendemail,5
+16161,bu emailə cavab ver,email_sendemail,5
+16173,nəvəyə email göndər və de ki nənə onu sevir və ümid edir ki onun həftə sonu gözəl keçir,email_sendemail,5
+16176,cavab yaz,email_sendemail,5
+16206,bu mesajı a ilə başlayan ailə qrupuna göndər,email_sendemail,5
+16232,olly zəhmət olmasa cavidin emailinə cavab yaz ki onun ideyası əladır,email_sendemail,5
+16241,performansın nəzərdən keçirilməsi üçün görüşmək üçün müdirə email göndər,email_sendemail,5
+16279,qardaşıma email ilə mesaj yaz ki salam bu axşam şam yeməyinə gəl,email_sendemail,5
+16286,gəmini satan oğlana email yaz bildir ki məndə pul var,email_sendemail,5
+16305,mənim üçün email göndər,email_sendemail,5
+16319,hamıya cavab ver,email_sendemail,5
+16322,mətin şahbazova de,email_sendemail,5
+16330,sağol yazaraq cavab ver,email_sendemail,5
+16396,emaili cavidə göndər,email_sendemail,5
+16407,email yaz,email_sendemail,5
+16423,cavidə email yaz ki şam yeməyi nə vaxtdır,email_sendemail,5
+16442,baktelecoma email yaz bildir ki onların xidməti çox pisdir,email_sendemail,5
+16454,müdirimə email yaz bildir ki bugün gecikəcəyəm,email_sendemail,5
+16479,muradın emailinə cavab ver,email_sendemail,5
+16512,anama email yaz ki sabah alış verişə getmək istəyirsən,email_sendemail,5
+16533,kömək edərsən nərminə email yazım,email_sendemail,5
+16570,mənim bütün şirkət işçilərimə email göndər,email_sendemail,5
+16573,email mesajını ünvana göndər,email_sendemail,5
+16574,yeni ünvan,email_sendemail,5
+16586,cavab ver,email_sendemail,5
+16601,mən jack ət gmail nöqtə coma email göndərmək istəyirəm,email_sendemail,5
+16611,qızıma email yaz ki mən səni sevirəm,email_sendemail,5
+16612,anama email yaz ad günün mübarək,email_sendemail,5
+16699,mənim bacımın dünənki emeylini aç cavab düyməsini bas və cavab vermək üçün səsli cavabı aktivləşdir,email_sendemail,5
+16744,zəhmət olmasa emaili mənim anama göndər,email_sendemail,5
+16768,cavidin imeylini aç,email_sendemail,5
+16829,mikayıla cavab göndər,email_sendemail,5
+16840,cavidə email yaz,email_sendemail,5
+16848,mən nərminə və mətinə email yazmalıyam,email_sendemail,5
+16881,emailə cavab ver,email_sendemail,5
+16885,xanım cavidovaya email göndər ondan dekanın son ev tapşırığını verib vermədiyini soruş,email_sendemail,5
+16903,mənim son emailimə cavab yaz,email_sendemail,5
+16929,cavidin emailinə altı otuz cavabı ilə cavab ver,email_sendemail,5
+16971,cavidin imeylinə cavab yazmaq istəyirəm,email_sendemail,5
+17080,mənim şirkət işçimə bugün planlaşdırılmış görüş haqqında məlumatı email at,email_sendemail,5
+17093,mehinə email göndər,email_sendemail,5
+17140,zəhmət olmasa indicə oxuduğum emailə cavab ver,email_sendemail,5

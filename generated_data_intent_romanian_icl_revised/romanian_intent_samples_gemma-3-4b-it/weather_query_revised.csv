@@ -1,0 +1,101 @@
+text,label,passed_revision
+Cum ar trebui să mă îmbrac azi? Este recomandabil un sacou sau ceva mai lejer?,weather_query,True
+"Voi merge la mare, ce vreme avem acolo?",weather_query,True
+Spune-mi dacă vor mai fi probleme cu grindina zilele astea.,weather_query,True
+Ce probabilitate există de furtună în zona Delta Dunării săptămâna aceasta?,weather_query,True
+Oferă-mi o prognoză detaliată pentru Brașov până vineri.,weather_query,True
+"Am programat o excursie la Muntele Neagră, cum este vremea acolo peste două zile?",weather_query,True
+"Am planuri sub cer, trebuie să știm dacă vine ploaie.",weather_query,True
+"Dacă merg la mare luna viitoare, care este pronosticul pentru Ploiesti?",weather_query,True
+Vreau să știu ce temperatură vom avea în București peste weekend.,weather_query,True
+"Spune-mi, te rog, ce condiții meteorologice avem programate pentru joi?",weather_query,True
+Care este probabilitatea de averse de ploi în Bucuresti peste weekend?,weather_query,True
+Vreau să știu ce temperatură ar trebui să mă aștept în București diseară.,weather_query,True
+Ce temperatură ar trebui să ne așteptăm în București peste două zile?,weather_query,True
+Spune-mi te rog ce probabilitate există de precipitații în Brașov zilele astea.,weather_query,True
+"Mă gândesc să merg la pescuit, care este pronosticul vântului?",weather_query,True
+"Vreme bună pentru o excursie la mare, nu?",weather_query,True
+Pot să merg la mare fără umbrelă duminică în Constanța?,weather_query,True
+Vreau să știu ce temperatură va fi mâine în Cluj Napoca.,weather_query,True
+"Merg la pescuit diseară, ce vreme se anunță? E ok să merg cu barca?",weather_query,True
+Am programat o grădinăritie și vreau să știu dacă pot face asta fără probleme din cauza vremii.,weather_query,True
+Care este nivelul de umiditate în București acum și cum evoluează ziua?,weather_query,True
+"Vreme bună pentru o excursie la mare, nu crezi?",weather_query,True
+Ce zice prognoza meteo pentru vacanța mea la mare luna viitoare?,weather_query,True
+"Am programat o excursie la Muntele Mic, care este pronosticul pentru vineri?",weather_query,True
+"Spune-mi, te rog, ce probabilitate există de precipitații în Brașov data asta seară.",weather_query,True
+Ce zici de soare și ploi în București data asta săptămână?,weather_query,True
+Am o nuntă duminică. Cum ar trebui să mă îmbrac? Vreme potrivită?,weather_query,True
+"Dacă merg la pescuit, trebuie să știm dacă va bate vânt. Care este situația cu vremea?",weather_query,True
+Cum este șansele unei furtuni locale peste weekend?,weather_query,True
+Spune-mi te rog dacă vor exista fulgere și tunete după-amiază.,weather_query,True
+Care este șansa de precipitații peste săptămână în Cluj Napoca?,weather_query,True
+Spune-mi te rog dacă există vreun avertisment meteorologic activ în zona mea și ce implică el.,weather_query,True
+Care este șansele unei furtuni mâine dimineață?,weather_query,True
+Pot să merg la pescuit diseară sau nu? Trebuie să țin cont de prognoză.,weather_query,True
+"Spune-mi, te rog, dacă ar trebui să iau cu mine umbrela când ies din oraș.",weather_query,True
+Vreme bună pentru o excursie la mare?,weather_query,True
+Ce zici de soare astăzi? Va străluci ziua?,weather_query,True
+Spune-mi dacă vor exista precipitații în București în zilele următoare.,weather_query,True
+Ce probabilitate există de furtună în București weekendul acesta?,weather_query,True
+Cum arată prognozele pentru weekend?,weather_query,True
+"Spune-mi, te rog, dacă vor fi averse de ploi joi seara.",weather_query,True
+Spune-mi dacă vor mai fi furtuni după-amiaza asta.,weather_query,True
+Care este probabilitatea ploioasă pentru weekendul acesta?,weather_query,True
+"Te rog, dă-mi o prognoză detaliată pentru București până vineri. Sunt interesat și de temperaturi maxime/minime.",weather_query,True
+Spune-mi te rog ce probabilitate există de precipitații locale.,weather_query,True
+"Am programată o excursie la mare, care e prognoza meteo acolo până vineri?",weather_query,True
+Ce temperatură face mâine în Cluj Napoca?,weather_query,True
+Vreau să știu temperatura maximă și minimă pentru weekend.,weather_query,True
+Sunt îngrijorat de furtunile menționate în prognoză. Pot fi periculoase?,weather_query,True
+E ok să merg la pescuit sau ar trebui să aștept până vineri?,weather_query,True
+"Spune-mi, te rog, care este șansele unei furtuni după-amiazi.",weather_query,True
+Spune-mi dacă va bate soare și cât de mult.,weather_query,True
+Pot să merg cu bicicleta fără ploaie în Cluj?,weather_query,True
+Vreau să știu ce temperatură va face dimineața.,weather_query,True
+Este recomandat să iau cu mine umbrela?,weather_query,True
+"Spune-mi, te rog, dacă vor exista fulgere în zona Brașovului.",weather_query,True
+Vreau să știm dacă vor mai fi furtuni peste weekend.,weather_query,True
+Spune-mi dacă mâine se vor schimba condițiile meteo.,weather_query,True
+Care este temperatura maximă estimată pentru București data aceasta seară?,weather_query,True
+Cum arată prognoza meteo pentru weekendul acesta? Voi mai avea nevoie de umbrelă?,weather_query,True
+Cum arată prognoza meteo pentru weekendul acesta?,weather_query,True
+"Pot să merg cu bicicleta fără problemă, având în vedere vremea?",weather_query,True
+Vreau să știu ce temperatură va face mâine în Cluj Napoca.,weather_query,True
+Care este probabilitatea ploiosului mâine dimineață? Vreau să știe dacă trebuie să iau umbrela.,weather_query,True
+"Am planificat un picnic duminică, care este pronosticul pentru zona Brașovului?",weather_query,True
+Ce temperatură vom avea mâine în Cluj Napoca?,weather_query,True
+"Dacă merg la pescuit mâine, trebuie să țin cont de vreme. Ce spun rapoartele meteo?",weather_query,True
+Vreme bună pentru pescuit sau nu?,weather_query,True
+Vreau să știm dacă vor mai fi furtuni weekendul acesta.,weather_query,True
+Ce probabilitate există de furtună electrică astăzi?,weather_query,True
+"Pot să merg cu bicicleta afară sau mai bine stau acasă, având în vedere prognoza meteornomică pentru ziua de azi?",weather_query,True
+Cum este șansele de furtună electrică în București weekendul acesta?,weather_query,True
+Am planuri pentru weekend. Ce zici că mai putem face dacă vine soare sau ploaie?,weather_query,True
+Vreau să știm dacă vor mai fi furtuni după această seară.,weather_query,True
+Cum sta cu soarele data aceasta?  E un day good pentru plajă?,weather_query,True
+Care sunt șansele de furtună electrică astazi?,weather_query,True
+"Spune-mi, te rog, prognoza meteo pentru weekend.",weather_query,True
+Sunt vânturi puternice anunțate astăzi?,weather_query,True
+"Am programat o excursie la Muntele Neagră. Cum ar trebui să mă pregătesc din punct de vedere al hainei, având în vedere vremea?",weather_query,True
+Spune-mi te rog ce probabilitate există de furtună mâine.,weather_query,True
+"Mă gândesc să merg la mare, ce vreme avem acolo în acest sezon?",weather_query,True
+Este recomandat să iau umbrela?,weather_query,True
+Merg la mare diseară. E recomandat să iau umbrela?,weather_query,True
+"Dacă plec într-un picnic, ar trebui să iau umbrelă sau nu?",weather_query,True
+Cum arată soarele pentru weekend?,weather_query,True
+Care este probabilitatea ploioasă pentru București în zilele următoare?,weather_query,True
+Care este probabilitatea de furtună electrică în zona litoralului?,weather_query,True
+Pot să merg cu bicicleta fără probleme în Cluj-Napoca astăzi?,weather_query,True
+Spune-mi ce se întâmplă cu vremea la mare – e potrivită pentru înot sau nu?,weather_query,True
+Care este probabilitatea de ploi în Timiș weekend acesta?,weather_query,True
+Ce temperatură ar trebui să mă aștept la București peste weekend?,weather_query,True
+"Am un eveniment afară duminică, care este perspectiva meteo pentru acea zi?",weather_query,True
+Care este șansele unei furtuni după-amiazi?,weather_query,True
+Cum arată prognoza meteo pentru weekend? Voi mai avea nevoie de umbrelă?,weather_query,True
+Pot să merg la pescuit diseară? Vreme potrivită?,weather_query,True
+Cum arată prognozele meteo pentru weekendul acesta? Voi merge cu bicicletele.,weather_query,True
+"Spune-mi te rog, se anunță soare sau cer întunecat pentru Cluj Napoca?",weather_query,True
+"Dacă plec la munte, ar trebui să iau cu mine jachetă impermeabilă sau nu?",weather_query,True
+Cum arată prognoza meteorologică pentru weekend? Voi mai trebui să iau umbrela?,weather_query,True
+Care este probabilitatea unei averse locale în București dimineața?,weather_query,True

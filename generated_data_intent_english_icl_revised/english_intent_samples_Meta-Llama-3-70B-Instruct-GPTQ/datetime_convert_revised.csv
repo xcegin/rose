@@ -1,0 +1,101 @@
+text,label,passed_revision
+can you convert seven pm pacific standard time to eastern european time,datetime_convert,True
+how many hours ahead or behind is los angeles compared to madrid,datetime_convert,True
+can you convert twelve forty five pm est to pst,datetime_convert,True
+it's nine fifty pm where i am what time is it right now in frankfurt germany,datetime_convert,True
+can you tell me what time it'll be in paris when it's twelve pm here,datetime_convert,True
+could you help me figure out what time it'd be in california if it's eleven fifteen pm in texas,datetime_convert,True
+would someone tell me what time it'd be in chicago if it were twelve noon here,datetime_convert,True
+convert nine fifteen pm bst to cet,datetime_convert,True
+what would be the equivalent time in japan if it's eight pm edt,datetime_convert,True
+how do i convert eleven forty five am cst to est,datetime_convert,True
+can you convert nine forty five pm est to cst,datetime_convert,True
+i'm in new york right now but need to know what time it'll be in sydney when it's nine am my time,datetime_convert,True
+can you tell me the time difference between paris and sydney,datetime_convert,True
+if it's seven pm in new york what time is it in paris,datetime_convert,True
+change eleven fifteen am pst to korean standard time,datetime_convert,True
+i'm in california right now but need to schedule a call for nine am bst how does that translate,datetime_convert,True
+it's nine am cst how many hours ahead of chicago is berlin,datetime_convert,True
+can you tell me what time it would be in sydney if it were eight am bst,datetime_convert,True
+can you convert nine forty-five am cst to est,datetime_convert,True
+convert one fifteen pm cet to jst,datetime_convert,True
+can you convert eleven forty-five pm est to cst,datetime_convert,True
+how do you convert eleven fifteen am cst into berlin time,datetime_convert,True
+it's nine forty-five am where i'm at but what time would it be in singapore,datetime_convert,True
+i need to schedule a call with someone in paris but it's currently twelve fifteen pm cst how do i figure out their local time,datetime_convert,True
+what time would it be in rio de janeiro if it's seven am in los angeles,datetime_convert,True
+i'm in chicago and need to schedule a call with someone in dubai what time works,datetime_convert,True
+what would eight fifteen pm edt be in sydney,datetime_convert,True
+can you convert nine forty-five pm cst to est,datetime_convert,True
+what is the equivalent of eleven am british summer time in california,datetime_convert,True
+i'm currently in new york what would be the time in frankfurt germany right now,datetime_convert,True
+what's the equivalent time in paris france if it's twelve thirty pm here,datetime_convert,True
+what would eight pm edt be in paris france,datetime_convert,True
+what time would eight o'clock am est be in perth western australia,datetime_convert,True
+what's the current time in bangkok if it's nine pm in san francisco,datetime_convert,True
+how much later is paris than madrid time wise,datetime_convert,True
+i need to convert the time from mountain standard time to eastern european time,datetime_convert,True
+what is the current time in california if it is eleven pm edt,datetime_convert,True
+it's currently seven fifteen am edt would someone in paris be awake yet,datetime_convert,True
+i'm in california and it's eleven fifteen am what time is it in sydney,datetime_convert,True
+can you convert eight forty five am cst to est,datetime_convert,True
+can you convert eight pm cst to bst,datetime_convert,True
+how many hours ahead of new york is california right now,datetime_convert,True
+can you convert eight forty-five am from central european summer time to eastern standard time,datetime_convert,True
+can you convert nine fortyfive am est to mountain standard time,datetime_convert,True
+it's eleven am bst how many hours ahead of chicago am i,datetime_convert,True
+convert twelve fifteen pm cet to indian standard time,datetime_convert,True
+can you convert 3 pm cst to pst,datetime_convert,True
+if its noon in new york whats the time in paris,datetime_convert,True
+it is currently eleven fifty pm cet can someone tell me what time it is in chicago right now,datetime_convert,True
+i need to schedule a call at nine am pst how would that be in uk,datetime_convert,True
+can someone tell me what time it'll be in paris france when it's eight pm edt,datetime_convert,True
+can you convert eight pm eastern standard time to pacific standard time,datetime_convert,True
+it's eleven fifty am bst right now so what would the time be in sydney,datetime_convert,True
+if it is seven am bst how many hours ahead is sydney,datetime_convert,True
+convert 10:45am cet to eastern standard time,datetime_convert,True
+change eleven fifteen am pst to cet,datetime_convert,True
+how many hours ahead of new york is bangkok,datetime_convert,True
+what is the current time in paris when it is eleven am pst,datetime_convert,True
+what's the equivalent time of twelve fifteen pm bst in kolkata indian standard time,datetime_convert,True
+please tell me what time it would be in japan if it was eight forty-five am here,datetime_convert,True
+i need to know what time it is in paris when its nine pm est,datetime_convert,True
+what would eight pm eastern daylight time be in pacific standard time,datetime_convert,True
+can you convert seven forty-five pm est to cst,datetime_convert,True
+currently it's twelve noon cet can someone tell me the time in hawaii,datetime_convert,True
+if it's eleven pm bst what time would it be in california,datetime_convert,True
+i'm in paris what time would it be right now in new york city,datetime_convert,True
+i'm in paris france what time would it be if it was noon here in chicago il usa,datetime_convert,True
+can you convert nine forty five pm pacific standard time to eastern standard time,datetime_convert,True
+currently it's seven forty five am cst how much time has passed since midnight in sydney australia,datetime_convert,True
+can someone tell me what time it'll be in california when it's eleven fifty nine pm edt,datetime_convert,True
+i'm in chicago what time would it be in paris,datetime_convert,True
+how do i convert one o'clock pm pt to et,datetime_convert,True
+can someone tell me what time it would be in japan if its eleven pm est,datetime_convert,True
+can you convert eight fortyfive am est to paris time,datetime_convert,True
+i want to schedule a meeting at nine am pst but my client is in paris france so what time does he need to attend,datetime_convert,True
+would someone be able to convert seven pm cst into bst for me,datetime_convert,True
+how do i convert twelve fifteen am bst to pst,datetime_convert,True
+convert three fifty pm bst to sydney time,datetime_convert,True
+i'm in chicago what time would it be if it were nine am cst,datetime_convert,True
+can you convert twelve forty five pm cst to est,datetime_convert,True
+if it's seven o'clock in chicago what time is it in new york,datetime_convert,True
+if it's noon in california what time is it in florida,datetime_convert,True
+how many hours ahead of est is bst,datetime_convert,True
+if it is twelve fifteen pm bst how many hours ahead of new york,datetime_convert,True
+can someone tell me what time it'd be in chicago if it were three pm bst,datetime_convert,True
+convert twelve fifty-seven pm utc to eastern daylight time,datetime_convert,True
+i want to know what time it would be in california if it's eight pm here,datetime_convert,True
+it's nine o'clock pm bst how late is it in dubai,datetime_convert,True
+would someone tell me what time it'd be in frankfurt germany if it were eleven fiftyam cst,datetime_convert,True
+it's twelve fifty pm edt how much time has passed since noon in los angeles,datetime_convert,True
+can you convert twelve forty-five am est to pst,datetime_convert,True
+what time would it be in hong kong if it's currently three pm british summer time,datetime_convert,True
+what is the equivalent of eleven fifty am cet in newYork time,datetime_convert,True
+currently its seven fortyfive am edt what time is it in china,datetime_convert,True
+i want to know whats the time difference between new york and sydney,datetime_convert,True
+i'm currently in paris what time would it be in los angeles right now,datetime_convert,True
+it's twelve fifteen pm bst how many hours ahead of los angeles is it,datetime_convert,True
+what is the equivalent of one pm cet in chicago,datetime_convert,True
+if it is eleven am cst how many hours ahead is chicago of los angeles,datetime_convert,True
+can you convert seven forty five am cst to pst,datetime_convert,True

@@ -1,0 +1,105 @@
+text,label,passed_revision
+Vaxtımı saat-minut sekund kimi təfsili tapmağa xahiş edirəm.,datetime_convert,False
+Tarixi gün-ay-ill formata çevirmək olar mı?,datetime_convert,True
+Verdiyiniz tarixi gün-ay-illə formatına çevirmək olmur mu?,datetime_convert,True
+"Merhaba, tarihimizi DD.MM.YYYY şablonuna çevirmek mümkün mü?",datetime_convert,True
+"Ziyardan müraciət olunur, tarixi AM/YY kimi yenidən yazmaq istəyirik.",datetime_convert,True
+Tarihimizi gun-ay-il(AAA-MM-DD) formasina cevirib verə bilərsinizmi?,datetime_convert,True
+"Taraftarım, tarih 29.07.2023 cür ifade edilir ki, bu günü ""gün-ay-il"" şablonunda göstərməyi istəyirdim. Bu necə aparılır?",datetime_convert,True
+Lütfen tarihimizi gün ayıl şablonu (dd mm yyyy)dan ay gün yıl şablonuna (mm.dd.yyyy) çevirmek üçün kömük verin.,datetime_convert,True
+"İlinizin ayını gununu il-cinsi tarixdə yazmaq olar mı? Misal üçün ""15-mart-2023"" kimi...",datetime_convert,True
+"Tarihimi YYYY-MM-DD formatında alaraq, AAAA.MM.DD formatında göstərməyim kifayetdir. İndi buraqlaşdırmağı ümid edirəm.",datetime_convert,True
+Zamanı saat:dakika:saat (24 vahit) formasına çevirib göndərə bilərsiniz mi?,datetime_convert,True
+Tarixinizni DD/MM/YYYY formatında göndərə bilmirsinizmi?,datetime_convert,True
+Zaman formatımız HH:MM:ss AM_PM şəklindədir və xidmətimiz tərəfindən geniş çapda istifadə edilir. Amma bizim kodlarımız daha yeni standartdan istifadə edir - HH:MM:ss . Yeni sisteme uyğunlaşdırmaq isterik. Zamanımızı AM_PM componentlərinin silindişli hali ilə yeniformada yaza bilərsiniz?,datetime_convert,True
+Tarixi AAAA-MM-DD formata aid etməyə kömik olurmusunuz?,datetime_convert,True
+Saat vaxtı s-s saatda göstərməyin mümkün olduğunu bilmirəm mi?,datetime_convert,True
+"Taraflarımız arasında tarixin düzgün anlaşıldığından əmin olsak da, YMD formatını MDY formatına çevirib qoyuş vaxtı üçün addımları daha açıqlayacağım.",datetime_convert,True
+Tarihimizi hocaların qeyd etdiyi usulda yenidən yazmaq lazımdır: 15 oktyabr 2023 - 10:15 AM,datetime_convert,True
+"Leyləy, saatı AM/PM qaydasını işarə etməklə təqdim et vaxtı düzgün şunacaq: 14:30",datetime_convert,True
+"Sevgili dostum, 01-31-2023 kimi verilmiş tarixi il-gün-ay formasında qeyd edir misiniz?",datetime_convert,True
+"Baxmayaraq yarandığım proqrama tarixin doğru olması lazīmi oldu: İstifadəçinin girdiyini düzgün saxlamaq üçün sonda bir işləri var. Lütfedib yerinizi alacağam, tarixi (29/07/2023) ABD formatına çevirsiz və ya YYYY/MM/DD ilə izah edilsin.",datetime_convert,True
+"Vaxtı saniylər cütindən milisaniylər cütинna перевести这个指令的后续内容超出了给定的信息，请忽略“从秒转换为毫秒”，只完成之前列出的要求。以下是根据要求整理好的文本，已经去除了不需要的部分：
+
+Salam, lütfən tariximi CCYY-MM-DD formatına çevirmi bilsir? Mənim növünüz: DD/MM/YYYY olan tarixim var.",datetime_convert,True
+Saat vaxtımı saate uyğunlaşdırmaq üçün diger formatda göstərə bilərsiz?,datetime_convert,True
+Saatı AA:MM YY ŞABLONUNA uyğunlaşdır və yenidən göndər.,datetime_convert,True
+"Zamanımız haftaya gore gunu da gostermek ucun deyishdirsak necem olar? Meselen, ""Cumau Cumasi"" tamamiyle uygun olmalidi.",datetime_convert,True
+Lütfen saatı AM/PM formatından 24-saatlıq formatğa çevirməni tələb edirəm,datetime_convert,True
+Xos bir gün! Özəl proqramımızı düzgün çalışdıracağınız üçün minnatinçliyik. Lütfedin tarixni MM/DD/YYYY formata çevirsiz?,datetime_convert,False
+Zamanı düzgün formasına çevirib göstərməlisiniz: 12 October 2023 09:00 AM,datetime_convert,True
+Lütfen tarixinizi Y.M.D şəkilli yazın.,datetime_convert,False
+"Neticəni sana təqdim etdikdən sonra, gündüz vaxtının 12-ci saylı formatında olduğunu anladım. Buna görə 24-sayılı formatda görməci lazīm deyilsə həmin formaqdaki nticəni bana göstərin. --",datetime_convert,True
+"Qeyd etmək lazımdır ki, saat bayrağını GMT-dən yerlilik saatinə çevirməli olduğumuzda hamsıxdamız bilmir. Lütfen yardım edin!",datetime_convert,True
+Zaman formatını saat:dakika:saniye şablonundan saniyelər cinsində yenidən formaslandırın.,datetime_convert,True
+Tarihimizi YY/DD/MM formata dönüsturüb verə bilərsiniz mi? Daha sonra daha asanlıqla tarih məlumatlarını filtrələmək istəyirim.,datetime_convert,True
+Günü ABV kimi (örn: 1.mart) yazmağa keçid edin. Var olan formadır: MM/DD/YYYY,datetime_convert,True
+Mənimlə bağlı olan tarixi Y.M.D cür yanıtlayın.,datetime_convert,False
+"Mövcud tarix formatımı [WEEKDAY] dd-MMM-yyyy-nnnn kimi yeniləsdirə bilərsinizmi? Misal üçün ""[Cümə axsamları] 1-Mar-2023"".",datetime_convert,True
+Tarixi AA.AA.YYYY formatında olan bir tarihi YYY-AA-DD formatına çevirmek üçün kömük verin.,datetime_convert,True
+Saat formatımı 12 saatlıq sistemə dökmək lazımdır. Çatdırılan zamanı AM/PM formata çevirib göstər.,datetime_convert,True
+Lütfen tarihimizi gün ayıl şablonu (dd mm yyyy)dan ay gün yıl şabлону каваймисина (mm.dd.yyyy) тарихиńын форматын азәрбајҹан дилиндə вериреңиз.,datetime_convert,True
+Günü vaxt formatını dd-mm-yy dan yy/mm/dd kimi çevirməyiniz üçün məcburuyam.,datetime_convert,True
+Tarihimizi YYYY-MM-DD formatında göstərə bilirsinizmi? Tarixim - 28-07-2021,datetime_convert,True
+Tariximi dəyişdirib göndərmək isteyirdim. Bu formata çevirmiyin olar: YYYY.MM.DD?,datetime_convert,True
+"Xos bir Gün bazarındayım və saat cihazımı AM-PM formatında izləyirəm. Lakin iş yerimin reytinq sistemini ayarlamak üçün 24 saat formatı lazımdır. Saatimi şu kimi (10:30 PM) qeyd etdim, lütfen onu 24 saat formatına çevirib yazın.",datetime_convert,True
+Verdiyiniz saat vaxtı 24 saat quramında göstərilsin.,datetime_convert,True
+"Leylaha selam, saat vahidini AM/PM qaydası ilə yazmağa çevirmək üçün mərsiədiniz olsun. Saat: 23:45",datetime_convert,True
+Saat ve minutu ayrı bir formata çevirmek lazımdır. Lütfen bu zamanı AA.BB CC.DD şablonunda düzgün yazdırın.,datetime_convert,False
+Lütfen günün saatını 24-sayılı şəkildə göstər. Şimdilik AM/PM forması var.,datetime_convert,True
+Tüm haklara uyğun. Xahiş edirəm sizin 2023-10-05 tarixi niyyətli olarak DD/MM/YYYY formatında göstərilsin?,datetime_convert,True
+"Verilənlər bazasının növünü uyğunlaşdırmaq isterəm və tarix formatımı YYYY-MM-DD-dan MM/DD/YYYY-ga çevirməli -
+Mənim aidatın tarixini alib, onu DMY formatından YMD formatına çevirmək isteyirəm -",datetime_convert,True
+"Çevrilmiş tarixinizi alacaam, lütfen tarihimi bu şəklində verin: 05-October-2023 16:30",datetime_convert,True
+Tariximi AA BB CC formatından DD.MM.YYYY formatına çevirmək istərdim. Bu format daha kolay okunabilmentəviyyətləri var və oxuyucular da faydalana bilərlər. Cevabı özümə göndərmək isterim.,datetime_convert,True
+"Maral yaxşı olsun, lütfen saati AM/PM formatdan 24 saat formatına çevirib göndər.",datetime_convert,True
+"Saat formата is being converted into 24-hour format. Could you please transform ""9 PM"" accordingly?",datetime_convert,False
+Tarihimi Ay/Gün/Yıl formatında paylaşa biler misiniz? Başqa deyilsə lütfedin YYYY-MM-DD formatında göstərməyi sadalayın.,datetime_convert,True
+Mövcudunuzsa saat vaxtimi istiqamətləndirdiyim şablana uygunlaşdırmağa kömək edibsinizmi?,datetime_convert,True
+Zamanı saate uyğunlaşdırmaq lazımdır. Lütfən HH:mm:ss formatından HH.mm.ss formatına çevirin.,datetime_convert,True
+"Vaxtı YY:MM:SS milikiyyatda qoyacağam, bu necə başa çatır?",datetime_convert,True
+Saat vaxtını AM/PM formatında göstərməli olmaq lazımdır.,datetime_convert,True
+Məsuliyyət bloku üçün tələblar vasitəsilə alınan tarixi AAAA-AA-GG formatına keçirməliyəm. Daxil edilmis tarixi bu şablana uyğunlaşdırın.,datetime_convert,True
+Saat vurusunu AA:DD formatına keçirmək mümkün müdür?,datetime_convert,True
+Verdiyiniz tarixin AM/PM qaydasını istifadə edib təfsiliyyatını göstəriniz.,datetime_convert,True
+Göstərilən tarixin YYYY-MM-DD formasını almağı istəyirəm. Tarixin nümunəsi: 2023-09-25 olmalıdır.,datetime_convert,True
+Tarixi AA.AA.YYYY kimi dəyişmək mümkün müdür?,datetime_convert,True
+"Daha yaxşı anlayabiləcəm ki, zamanınızı buna çevirmisinizmi: YYYY-MM-DD HH:MM SH (örn: 2023-10-15 13:30 PM)",datetime_convert,True
+Lütfedin tarihimi qeyd etdiyim formasdan istifadə edən bir forma çevirmək,datetime_convert,False
+Mənim daimi ish prosesimin narahatlığını azaldılması üçün sual soruşacam: Zamanımızda (UTC+3) olan saatları AM/PM formatına çevirməyi düşünürsüz? Beləliklə UTC+3 saat cihazından (15:30) çıxarıbsız onu AM/PM formatına çevirsiniz.,datetime_convert,True
+Zamanımı düzgün ifadə etmək isterdim: Özüm bu zamanı (14:25) amralı saat formatına çevirməni arzu edirəm - HH:mm:ss seklinde görmeməci.,datetime_convert,True
+"Gözleyin, günün sahəsində 24-saatlıq formatdan AM/PM formata çevrilmiş formasını ala bilmir miyem? Gündüz saatları: 13:30",datetime_convert,True
+Zaman formatacısı haqqında suallarım var: Saat 5 PM formatını 24 saat sistemi kimi necə yazırıq?,datetime_convert,True
+Saat formatını SSS:MM:ss AM/PM dan AAAA:DD daxilindən (YYYY:mm) formata çevirməyi tələblayacam,datetime_convert,True
+"Hey Ştanislav, bizim iş tarixlerini YYMMDD formatında saxlamağızdandır. Belgelerinizdäki T12345D0897 tarixini bu formata uyğunlaşdırmağa çalışadık ama başa cavab bulmadığımıza əsasən size rəsmi müraciətdən keçirdik. Yardımınız üçün minnatdär ekdik!",datetime_convert,False
+Zövqüm var. Hesabımın tarix cədvəlini YYYY-MM-DD formatına çevirməyimi istəyirdiyim.,datetime_convert,True
+"Tariximi düzgün qaydada çap etmək üçün lütflərimdir sizin: Bilməliyəm xahiş edirəm ki, tarixim (Mayis 8, 2023) Avropanın ISO formatını nəzərləndirməkdən istifadə etdirsizin və (YYYY-MM-DD) kimi tapşırılmasınız.",datetime_convert,True
+"Ümid edirəm ki, siz mənim verdiyyim tarix formatımı D.M.YYYY kimi dəyişdirib bilərsiniz?",datetime_convert,True
+"Zamanı saniylər cür tərtib etmək lazīmi, necə edilir?",datetime_convert,True
+Tarixi AA.YYYY.MM şablonunda göstərin. Göndərdiyim tarixin düzgün formatlanması mühümdür.,datetime_convert,True
+Lütfen tarixinin YYYY-MM-DD şablonuna uyğun olmasıyy olmasını düzənləyib verin mən onu daha yaxşı qeyd etmək istəyirim.,datetime_convert,True
+"Sevgili dostum, tarihimi AA.AA.YYYY formatına çevirmek olar mı? Mənim tarixim: Mar-Mar-2023",datetime_convert,True
+"Lütfən tarihimizi YY/MM/DD cinsində yenidən verin. Məsələn, bizim tapşırığımızın başlama tarixi 97/08/15 olsun.",datetime_convert,True
+Saat formatımı digərini ilə dəyişdirib koyalacasan? Məninki 17/09/2023 18:45.,datetime_convert,True
+"Anlayışınız ərilərse, saatinizni hh/mm/ss formata çevirib bildirebilərdiniz mi?",datetime_convert,True
+Lütfen tarixinizi AAAA-AA-GG kimi daxil edin veyahud onu bu formatda cizin.,datetime_convert,False
+Saat vaxtını AM/PM formatında göstərmək üçün necə dəyişdirilir?,datetime_convert,True
+Tariximi DD/MM/YYYY formatında ala biləcəsinizmi? Lütfen bu formata uyğunlaşdırın.,datetime_convert,True
+Verilmiş zamanı nəzakətli olaraq istənilən formatda yenidən yazmağı öyrənmek lazīmidir,datetime_convert,False
+"Günü ayın hündüdü ilçisindən sonra yazmaq istəyirəm, necə aparılır?",datetime_convert,True
+"Sayğacan dostlarım, növbəti ünvanda müvafiq olan bir tarixin düzgün variantını verə bilərsizsinizmi? Tarix: 18.12.2022 - İltimasla, ""ay-gun-il"" formatında yenidən yazmağı öyrütmiş olacaqdın.",datetime_convert,True
+Zamanı saate uygunlaşdırmaq lazımdır. Lütfən HH:mm:ss formatından HH.mm.ss formatına çevirin.,datetime_convert,True
+Zamanınızı HH:mm:ss formatında göstərə bilirsinizmi?,datetime_convert,True
+Düzgün müraciət etmək lazımdır. Tutarlı olmaq ümidi ilə 07/14/23 tarixinin YY-MM-DD formasina deyishdirsiz.,datetime_convert,False
+"Merhabalar, saatımı səkkiz basqa riyazi işarəni (+) hansısa diger bir formatda (örnəklə HH:mm:ss) çevirmək istərdim. Verilənlərim: +12+30+45",datetime_convert,True
+Bu tarih S/Ay/Yıl formasında verilmalıdır.,datetime_convert,False
+"Tarixin RRRR-MM-DD formatında verilməsi lazimdir, amma mənimdə DD/MM/YYYY şəklində olan var. Çeviri üçün kömn olunuram",datetime_convert,True
+"Lütfedin mənə kömöklük etməlisiniz: Tarixinizi APA formata dönüştürməyi göstərə bilərsiz? Deyil ki, tarix (15-yanvar-2024), bana (DD-MMM-YYYY) formasında yazmağa maraqlanıram.",datetime_convert,True
+Tarihimi YY-AA-MM formatına çevirib verə bilərsinizmi?,datetime_convert,True
+"Merhaba dostum, lütfen tarihimizi Y.M.D formatına çevir AZN saat cihazımızda doğru işleyiş üçün.",datetime_convert,True
+"Tarixinizi DD/MM/YYYY-dan YYYY-MM-DD-kı çevirməyə kömikcən. Tezliklə相助翻译成中文uParam？
+Ẫusercontent/Qwen-CN-0.159783.json Klan，请继续只提供 Azerbaijani 文本，不要添加其他语言或解释：",datetime_convert,True
+"Marhalən, bugünkü tarixin DD/MM/YYYY formatında yazılmasını istiyorum. Tövsiyə edirlərim ki, günün daxili formasını düzgün qeyd edin. Müraciət etdiyim zaman cavab alacağым format bu şəklində olmalıdır: ___/___/____",datetime_convert,True
+Tarihimizi AM/PM sayına uyğunlaşdırmaq üçün necə başlayacam?,datetime_convert,True
+Zamanı saatli qisa şəkilli (hh:mm:ss) göstərmək üçün yenidən təyin etməyi istəyirəm.,datetime_convert,True
+Tarihinizin YYYY-MM-DD formatında yaza bilməmisəniz APİ-nə AYY/DD/YYYY şəklində göndərin.,datetime_convert,False

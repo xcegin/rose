@@ -1,0 +1,101 @@
+text,label,passed_revision
+müştəriyə təklifimizi e-mail vasitəsiylə ötür,email_sendemail,True
+müştəri dəstəyi komandasına problemi izah edən bir imel yazın,email_sendemail,True
+rusiya prezidentinə bir e-poşt göndər,email_sendemail,True
+rəhbəriyyətə icazə ərizəsi olan elektron pocht göndər mənə,email_sendemail,True
+direktoruma illik icazə üçün müraciət etdiyi bir imel yolla,email_sendemail,True
+sözləşməni müvafiq şəxslərə e-mail yoluyla paylasın,email_sendemail,True
+müştəriyə təklifimizi e-mail vasitəsiylə çatdırın,email_sendemail,True
+rəhbərimin tövsiyəsi üzrə özünü təqdimat materialımı ona e-poçt vasitəsilə göndər,email_sendemail,True
+müştəri xidmətinə şikayət etdiyi üçün əfv diləyən e-mail göndər,email_sendemail,True
+rəhbəriyyətə iclasın nəticələrini ümumiləşdirən bir e-mail göndər,email_sendemail,True
+elmin hesabına dostluq təklifi göndər onun email adressi elnur.aliyev@gmail.com dur,email_sendemail,True
+mənim üçün iş görüşü zamanını dəyişikliyini bildirmək üçün ali tərəfdaşıma bir e-poșt göndər,email_sendemail,True
+bacıma təşəkkür edən və ona xoş keçirməsi arzusunu bildirdiyimi deyən elektron pocht göndər,email_sendemail,True
+müştəriyə sifarişinin hazır olduğunu bildirmək üçün e-poşt hazırlayın,email_sendemail,True
+əlchinə doğum günü münasibətilə tebrik mesajı olan bir mail gönder,email_sendemail,True
+nizami bəylə bağlı olan bütün sənədləri elnur@example.com adresinə e-poştlada,email_sendemail,True
+bir dostuma doğum günü mesajı olan e-pošt göndər,email_sendemail,True
+sifarişimin statusunu öyrənmək üçün onlara e-pošt göndər,email_sendemail,True
+iş yoldaşıma təşəkkür edən bir elektron pocht göndər,email_sendemail,True
+mənim dostuma onun itirdiyi kitab tapılmasına kömək etməklə bağlı bir e-mail göndər.,email_sendemail,True
+"xahiş edirəm, dostum elmira'nın şairliyindən bəhs edən bir e-poçt hazırlayın və mənə göndərin.",email_sendemail,True
+gülər üzlü dostuma sürprizli ad günü e-poçtı göndər,email_sendemail,True
+gələn həftədə görüş üçün vaxt uyğunlaşdıran bir e-post göndər,email_sendemail,True
+müştəriyə sifarişinin hazırlanması barədə bildiriş e-poçtu yolla,email_sendemail,True
+iş elanıyla bağlı suallarımla bağlı şöbə rəhbərinə bir e-mail göndər,email_sendemail,True
+filankəsə iş elanıyla bağlı bir e-poçt göndər və CV-ni ek olarak qoş.,email_sendemail,True
+həkimə randevu almalı olduğumu bildirən bir e-post göndər mənə kömək edin,email_sendemail,True
+professorun müraciətini oxuyub ona cavab e-poštu göndər,email_sendemail,True
+rəhbəriyyətə icazə üçün müraciət etdiyi bir elektron pocht tərtib etdir,email_sendemail,True
+hüseynə sabahkı görüşü təsdiqləyən e-mail göndər,email_sendemail,True
+ev sahibiylə kirayə müqaviləsi haqda danışmaq üçün ona tezlə bir imel göndər,email_sendemail,True
+xahiş edirəm rəhbəriyyətə icazə üçün müraciət etdiyi bir elektron pocht göndər.,email_sendemail,True
+hələ də ərizəmi baxmaq üçün personal şöbəsinə e-poçt göndər,email_sendemail,True
+mənim dostum əsgərə getdiyi üçün ona ruh yüksəldici bir e-pošt göndər,email_sendemail,True
+tezliklə görüşümüzü planlaşdıran bir e-mail almalıyam,email_sendemail,True
+sərgidən fotoşəkilləri dostuma e-poçtda paylaş,email_sendemail,True
+dostuma ad günü münasibətilə tebrik mesajı olan elektron mektub göndər,email_sendemail,True
+dostuma ad günü münasibətilə tebriknaməni e-poșt vasitəsiylə çatdır,email_sendemail,True
+dostum elnura tez bir zamanda doğum günü münasibətilə bir e-post göndər,email_sendemail,True
+rəhbərimə iclasın dəqiqələrini e-poçtla göndər zəhmət olmasa,email_sendemail,True
+rəhbərimə hesabatımı e-počtle göndər,email_sendemail,True
+bacıma yeni resept paylaşan bir e-poçt hazırlayın və ona göndərin.,email_sendemail,True
+müştəri xidmətinə problemim haqda şikayət etdiyi bir e-mail göndər,email_sendemail,True
+bildirişi bütün işçilərə e-mail yoluyla yaydırın,email_sendemail,True
+rusi dilində müdirə təşəkkür etdiyi üçün elektron pocht göndər,email_sendemail,True
+iş yoldaşlarıma iclasın təxirini elan etsin bir elektron pocht göndər,email_sendemail,True
+bacımın doğum günü üçün təbriknamə yazıb ona e-mail at,email_sendemail,True
+sifarişimin statusu barədə informasiyanı özümə e-poçtla göndər,email_sendemail,True
+aliyevə sifarish verdiyim malların çatdırılma statusu haqda sual olan e-poçt göndər.,email_sendemail,True
+iş elanıyla bağlı suallarımı göndərsin deyə kadrlar direktoruna mail at,email_sendemail,True
+anamı salamlayan və halını soruşan bir elektron pocht göndər,email_sendemail,True
+məktubumu müsahibitə dəvətini təsdiqləyən bir e-poșt vasitəsilə göndər,email_sendemail,True
+ana və atama bayram münasibətilə tebrik mesajı olan elektron pocht göndər,email_sendemail,True
+əlminə ad günü münasibətilə tebriknamə e-poçtı göndər,email_sendemail,True
+rəhbəriyyətə icazə üçün elektron pocht göndər,email_sendemail,True
+"bildiyiniz kimi, mən səfərdəyam; zəhmət olmasa ofisə bütün vacib e-poçtları yönəldin",email_sendemail,True
+müştəriyə sifarişinin hazırlanması barədə bildiriş e-poštu göndər,email_sendemail,True
+hüquqşünasımıza müqavilənin şərtlərinə dair sualları e-poçtla yolla.,email_sendemail,True
+rusi dilində olan sənədini mütəndir@mail.ru adresinə e-poçt vasitəsiylə göndər,email_sendemail,True
+bacıma tətil planları barədə ətraflı bir elektron mesaj göndər,email_sendemail,True
+sifarişimin statusunu öyrəndiyimi bildirən satıcıya e-mail göndər,email_sendemail,True
+müştəri üçün bağışlayıcı bir tonlu e-pošt hazırlayın,email_sendemail,True
+sifarişimin statusunu öyrəndiyimi bildirmək üçün mağaza administratoruna e-poşt göndər,email_sendemail,True
+sifarişimin gecikməsi barədə şirkətə narahatlığımı ifadə edən e-pošt göndər,email_sendemail,True
+salam deyin və dostuma toyuyla əlaqədar tebriklə dolu bir e-pošt göndərin,email_sendemail,True
+rəhbəriyyətə icazə üçün e-mail göndər,email_sendemail,True
+gülşənə doğum günü münasibətilə ürəkdən arzularımı ifadə etdiyi bir mesaj göndər,email_sendemail,True
+iş yoldaşıma iclasın tarixini dəyişikliyindən bəri bildiriş göndər,email_sendemail,True
+müştəri xidmətinə şikayətini izah edən e-mail göndər,email_sendemail,True
+müştəri xidmətinə problemimi izah edən bir e-mail yaz,email_sendemail,True
+anamın ad günü münasibətilə ona tebriknamə göndər,email_sendemail,True
+iş yoldaşımla bağlı vacib sənədləri paylaşmaq üçün e-mail göndər,email_sendemail,True
+iş yoldaşlarıma iclasın dəvətnaməsi göndər,email_sendemail,True
+rəhbərimə hesabatımı e-poçt vasitəsilə ötürün,email_sendemail,True
+gələn həftə görüşü təyin etmək üçün müştəriyə e-pošt göndər,email_sendemail,True
+rəhbərimə hesabatımı e-poçt vasitəsilə ötür,email_sendemail,True
+tanışım elnur`a özünü tanıdan və görüş təklif edən bir e-poşt göndər,email_sendemail,True
+rəfiyəyə təklifimi izah etdiyi üçün ona minnətdarlıq mesajı göndər,email_sendemail,True
+"sifarişimin detalları barədə bir e-poçt almalıyam, nə zaman göndərilib?",email_sendemail,True
+sifarişimi təsdiqlədən və gələcəkdə əlavə endirim imkanlarından bəhs edən bir e-pošt alınmasını istəyirəm,email_sendemail,True
+ev sahibiylə kirayə müqaviləsi haqda danışmaq üçün e-pošt göndər,email_sendemail,True
+iş yoldaşıma iclas protokolu göndər zəhmət olmasa,email_sendemail,True
+murada onun sualını əhatə edən daha geniş izahatlarla dolu bir e-pošt yaz,email_sendemail,True
+dostuma doğum günü mesajını e-poçtla yolla,email_sendemail,True
+başqa bir departamentdakı həmkarlarımla proqramlaşdırma üzrə olan sualı paylaşmaq üçün bir e-mail göndər,email_sendemail,True
+rusi dilində olan sənədləri əsgər müəlliminə elektron poçt vasitəsiylə ötür.,email_sendemail,True
+müştəri dəstəyinə sifariş numaram barədə e-poşt göndər,email_sendemail,True
+direktoruma həftalık hesabatımı emaille çatdır,email_sendemail,True
+həkimimdən randevu almağı xahiş etdiyi bir e-pošt göndər,email_sendemail,True
+rusiya prezidentinə bir elektron pocht göndər,email_sendemail,True
+direktoruma icazəsi üçün müraciət forması olan elektron pocht göndər,email_sendemail,True
+rusiya təhsil nazirliyinə e-mail at,email_sendemail,False
+filankəsə iş görüşünün vaxtını dəyişdirmək barədə bildiriş göndər.,email_sendemail,True
+müştəriyə hesab faturasını e-poçtla göndər,email_sendemail,True
+rəhbəriyyətə icazə üçün müraciət edən elektron pocht yazıram,email_sendemail,True
+həkimimdən randevu almaq üçün ona e-pošt göndər,email_sendemail,True
+alimə iş elanıyla bağlı sənədleri e-poçt vasitəsilə yolla,email_sendemail,True
+ev sahibi ilə əlaqə saxlayaraq kirayə öhdəliyi haqda ona e-poșt göndər,email_sendemail,True
+dostuma ad günü münasibətilə tebriknamə göndər,email_sendemail,True
+sifarişimin statusu barədə məlumat alacağım bir imel ala bilərəm?,email_sendemail,True

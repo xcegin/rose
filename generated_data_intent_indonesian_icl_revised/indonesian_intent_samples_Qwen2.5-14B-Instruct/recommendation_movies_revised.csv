@@ -1,0 +1,105 @@
+text,label,passed_revision
+"saya mencari sesuatu yang berbeda hari ini, bisa tolong rekomendasikan film indie?",recommendation_movies,True
+apakah ada film animasi seru yang cocok untuk ditonton bersama keluarga?,recommendation_movies,True
+ada tidak film horor baru yang baik dan mungkin menghibur untuk dilihat akhir pekan ini?,recommendation_movies,True
+"saya pengin nonton bioskop tapi males cari sendiri, ada yang bisa disarankan ga sih?",recommendation_movies,True
+bolehkah kau memberi saran tentang film-film dengan genre petualangan?,recommendation_movies,True
+"saya mau cari sesuatu yang berbeda dari biasanya, ada saran movie genre tertentu yang wajib ku tonton ga?",recommendation_movies,True
+"saya ingin melihat sesuatu yang berbeda dari biasanya, ada rekomendasi khusus tidak?",recommendation_movies,True
+film apa ya yang lagi hits dan cocok buat pasangan muda-mudi kayak kita-kita?,recommendation_movies,True
+film apa yang cocok untuk penonton remaja seperti saya? bisakah kau beri rekomendasi?,recommendation_movies,True
+film apa ya yang lagi hits dan layak ditonton akhir pekan ini?,recommendation_movies,True
+bisa tolong beri rekomendasi film animasi keluarga yang cocok buat liburan kali ini?,recommendation_movies,True
+atau pergilah ke bioskop lokal besok siang dan minta anjungan informasi untuk membantu memberikan masukan terkini dan popularitas film-film yang tengah disuguhkan.,recommendation_movies,True
+ada tidak film horor seru dan misterius yang boleh saya tonton hari ini?,recommendation_movies,True
+"bagaimana kalau kita bicara tentang sinema internasional, adakah minat dalam mendalami perfilman dari negara-negara Asia Timur misalnya Korea Selatan atau Jepang?",recommendation_movies,True
+ada gak sih film petualangan seru yang baru rilis dan cocok buat keluarga besar kita?,recommendation_movies,True
+tolong sarankan sebuah film indie dengan cerita unik yang belum banyak orang ketahui,recommendation_movies,True
+"ayo dong, recommend lah film bertema petualangan yang pastinya bakal bikin adrenalin kita naik!",recommendation_movies,True
+"aku mencari sesuatu yang menghibur, bolehkah kamu sarankan sebuah film lucu dan seru?",recommendation_movies,True
+"saya ingin melihat sesuatu yang berbeda dari biasanya, ada ide menarik dalam daftar film akhir-akhir ini tidak?",recommendation_movies,True
+film apa sih yang lagi hits kali ini yang cocok buat hiburan selama libur weekend?,recommendation_movies,True
+bolehkah kamu memberi saran tentang film petualangan yang seru?,recommendation_movies,True
+bolehkah kau memberi saran tentang film horor yang seru?,recommendation_movies,True
+kamu punya ide tentang film petualangan anak-anak yang baik buat liburan kali ini?,recommendation_movies,True
+ada tidak film horor baru yang direkomendasikan untuk penonton dewasa?,recommendation_movies,True
+"aku ingin menikmati sesi nonton online besok pagi, ada ide filmnya nggak ya?",recommendation_movies,True
+bisa beri masukan tentang film romance Indonesia terkini dan baik?,recommendation_movies,True
+"saya mencari sesuatu yang menyenangkan dan menghibur, ada rekomendasi film comedy nggak?",recommendation_movies,True
+bolehkah kau memberi saran tentang film horor terbaik saat ini?,recommendation_movies,True
+bisa tolong beri saran tentang film horor terbaik akhir-akhir ini?,recommendation_movies,True
+ada tidak film dokumenter menginspirasi baru-baru ini yang perlu aku lihat?,recommendation_movies,True
+bisa tolong beri saran tentang film seru apa ya yang lagi trending sekarang?,recommendation_movies,True
+tolong rekomendasikan genre thriller dengan rating tinggi untuk penonton dewasa,recommendation_movies,True
+"aku mencari ide untuk mengisi waktu luang dengan menyaksikan film, bisakah membantu?",recommendation_movies,True
+bolehkah memberi saran tentang film petualangan yang seru?,recommendation_movies,True
+ada gak sih film horor baru yang benar-benar mengerikan tapi menghibur?,recommendation_movies,True
+"aku ingin melihat film horor tapi gak pengin yang terlalu mengerikan, punya ide?",recommendation_movies,True
+"alternatif lain adalah melihat-lihat daftar ""must watch"" tahunan majalah film favorit Anda, pastinya memiliki banyak inspirasi!",recommendation_movies,True
+ada tidak film dokumenter menarik baru-baru ini yang perlu ku tonton?,recommendation_movies,True
+film apa yang cocok buat pasangan muda seperti kami hari ini?,recommendation_movies,True
+film apa sajakah yang lagi hits dan banyak dibicarakan orang belakangan ini?,recommendation_movies,True
+"aku mencari sesuatu yang seru, bisa tolong rekomendasikan sebuah film action?",recommendation_movies,True
+"saya ingin melihat bioskop terdekat, tolong sarankan film mana saja yang lagi hits ya!",recommendation_movies,True
+"film apa sajakah yang cocok buat keluarga dan anak-anak kali ini?  
+apakah ada film romance comedy hangat yang worth watching bulan ini?",recommendation_movies,True
+film apa yang cocok buat pasangan baru seperti kami? bisakah anda beri saran?,recommendation_movies,True
+apakah Anda juga menyukai cerita-cerita dengan unsur mistis dan emosional?,recommendation_movies,False
+bisa tolong kasih tau aku film romance terbaik apa ya?,recommendation_movies,True
+"aku ingin melihat film dokumenter, bisakah anda merekomendasikannya?",recommendation_movies,True
+"saya ingin sesuatu yang santai dan menyenangkan, ada saran film comedy light-hearted terkini?",recommendation_movies,True
+ada tidak ya film petualangan baru yang cocok buat akhir pekan?,recommendation_movies,True
+boleh dong ngasih tau aku tentang film animasi baru yang enak dinantiiiin?,recommendation_movies,True
+"saya lagi pengen banget nonton film superhero, bisakah kau rekomendasiin satu atau dua judul?",recommendation_movies,True
+"aku mencari ide film untuk akhir pekan besok, ada saran?",recommendation_movies,True
+"aku mencari ide untuk acara keluarga besok, bisa tolong rekomendasikan film animasi yang cocok?",recommendation_movies,True
+bolehkah kau beri anjuran tentang film petualangan yang seru?,recommendation_movies,True
+aku pengen banget tau film apa sajakah yang lagi hits dan banyak dibicarakan orang belakangan ini,recommendation_movies,True
+bisa tolong kasih tau film animasi terpopuler bulan ini?,recommendation_movies,True
+film apa ajah yang cocok buat keluarga dan lagi rame gituan? mau kasih tau anak-anak baru aja ada filmnya.,recommendation_movies,True
+bisa kau sarankan sebuah film animasi baik untuk anak-anak maupun orang tua?,recommendation_movies,True
+"saya mencari sesuatu yang menghibur, bisakah memberi saran tentang film?",recommendation_movies,True
+"saya mencari ide film untuk akhir pekan besok, bisa tolong usulkan?",recommendation_movies,True
+"aku mencari sesuatu yang seru untuk dinikmati besok malam, bisa rekomendasi?",recommendation_movies,True
+"saya ingin melihat sesuatu yang berbeda hari ini, bisa tolong usulkan genre manapun selain fiksi ilmiah ya",recommendation_movies,True
+film apa yang cocok buat hiburan sore hari ini?,recommendation_movies,True
+aku pengin nyari rekomendasi film horor seru buat weekend nih,recommendation_movies,True
+film apa sih yang lagi hits dan worth watching sekarang?,recommendation_movies,True
+ada tidak ya film horor seru dan menghibur yang direkomendasikan minggu ini?,recommendation_movies,True
+"aku mau cari-cari rencana bioskop minggu ini, ada ide film apa aja ya?",recommendation_movies,True
+bolehkah kau memberiku daftar singkat tentang film-film dengan rating tinggi bulan ini?,recommendation_movies,True
+film apa yang cocok untuk penonton anak-anak dan orang dewasa?,recommendation_movies,True
+tolong sarankan film animasi terbaik bagi penonton dewasa,recommendation_movies,True
+ada rekomendasi film dokumenter berkualitas yang tengah trending akhir-akhir ini tidak?,recommendation_movies,True
+"ada yang baru dari sutradara favoritku, boleh cerita dong soalnya belum sempet cari info",recommendation_movies,True
+"aku ingin menonton sesuatu yang baru, ada rekomendasi?",recommendation_movies,True
+apakah ada film petualangan baru yang direkomendasikan?,recommendation_movies,True
+"aku ingin melihat film action besok pagi, ada ide atau rekomendasi?",recommendation_movies,True
+aku pengen banget nonton bioskop tapi belum ada keputusan sama sekali,recommendation_movies,True
+bisa tolong beri saran tentang film-film kualitas tinggi yang baru rilis?,recommendation_movies,True
+"aku mau cari-cari film romance comedy yang enak buat dinanti-nanti ya, tolong rekomendasinya dong",recommendation_movies,True
+ada gak film horor baru yang direkomendasikan akhir-akhir ini?,recommendation_movies,True
+ada ide film petualangan seru yang bisa kurekomendasikan?,recommendation_movies,True
+"saya ingin menonton sesuatu yang berbeda besok sore, bisakah memberi rekomendasi?",recommendation_movies,True
+ada gak sih film dokumenter keren abiss yang bisa kamu kasih tau?,recommendation_movies,True
+ada gak rekomendasi film horor mencekam buat hari minggu kali Ini?,recommendation_movies,True
+"ada banyak sekali pilihan di bioskop minggu ini, bisakah memberiku anjuran?",recommendation_movies,True
+film apa yang cocok buat hiburan sore hari minggu ini?,recommendation_movies,True
+bagaimana kalau kita bicarakan film adaptasi novel mana yang pernah dibuat dan patut ditonton?,recommendation_movies,True
+bisa tolong beri rekomendasi film petualangan baru-baru ini?,recommendation_movies,True
+"saya mencari sesuatu yang santai untuk ditonton hari ini, bisa tolong rekomendasikan?",recommendation_movies,True
+saya ingin mencari tahu ada tidaknya bioskop di daerah surabaya yang lagi nginapin film-film baru dari hollywood,recommendation_movies,True
+tolong beri saran tentang film animasi terbaik buatan asia tenggara,recommendation_movies,True
+"tolong beri anjuran film action terbaik tahun ini dong  
+adakah list movie thriller yang wajib aku tonton musim panas ini?",recommendation_movies,True
+"ada tidak ya film horor terbaik kali ini, mungkin mau kasih tau?",recommendation_movies,True
+bolehkah kau memberi saran tentang film horor baru yang dapat ku nikmati?,recommendation_movies,True
+ada ide untuk film horor terbaik kali ini ga?,recommendation_movies,True
+bolehkah kamu beri rekomendasi film horor terbaik bulan ini?,recommendation_movies,True
+apakah ada film seru yang bisa kau rekomendasikan hari ini?,recommendation_movies,True
+"mau nginap rumah teman minggu depan, ada ide film dokumenter menarik ga?",recommendation_movies,True
+ada gak sih film misteri yang bisa bikin kepala penasaran? tolong kasih usulan yaa,recommendation_movies,True
+bolehkah minta usulan mengenai film petualangan terbaik yang tengah tayang hari ini?,recommendation_movies,True
+"(tol管控词生效，已替换成无特定意图的内容)
+
+maaf jika Anda mencari rekomendasi spesifik mengenai jenis film tertentu, tetapi sebagai alternatif, mungkin Anda dapat mempertimbangkan genre atau tema lain seperti dokumenter, musikal, atau thriller psikoanalitis.",recommendation_movies,True

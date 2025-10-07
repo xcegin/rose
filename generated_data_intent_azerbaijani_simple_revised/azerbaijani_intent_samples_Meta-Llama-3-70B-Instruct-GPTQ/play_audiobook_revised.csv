@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Bu səsli kitaba baxın, onu mənə oxumağa icazə verin.",play_audiobook,True
+"Məni maraqlandıran səsli kitabı oxuyun, çox təşəkkür edərəm.",play_audiobook,True
+"n sizdən xahiş edirəm, ""Əlvida Dünya!"" kitabı üçün səslikitab yaradıb paylaşın.",play_audiobook,False
+"Görüşünüzdə ""Yaşasın, Azərbaycan!"" kitabının səsli versiyası mövcuddurmu?",play_audiobook,False
+"Mümkünsə, ""Əsrin sonuna qədər"" kitabı üçün səsli versiyanı oynaya bilərsiniz?",play_audiobook,True
+"""Azadlıq yolu"" kitabının audio versiyalarını dinləmək istəyirəm. Xahiş edirəm.",play_audiobook,True
+"Mənim üçün audio kitabı oxu, çox təşəkkür edərəm.",play_audiobook,True
+"Sizdən xahiş edilir ki, ""Qarışqa"" adlı audio kitabı oxuyun.",play_audiobook,True
+"Bu axşam ""Göyçək Fatma"" kitabını səsli kitaba çevrilməsinə razılıq verir misiniz?",play_audiobook,False
+"İstəyim var ki, siz səs kitabını mənə oxuyun.",play_audiobook,True
+"""Avtomobil həyatı"" adlı kitabı səsli şəkildə oxuduğunuz üçün təşəkkür edirəm. Yenidən daxil olmağı xahiş edirəm.",play_audiobook,False
+"""Ağ qızıl gül"" adlı audio kitabı dinləyim, xahiş edirəm.",play_audiobook,True
+"Xahiş edirəm, səs kitabını mənə oxuyun.",play_audiobook,True
+"Sizdən ""Dünya ədəbiyyatı"" seriyasında yer alan ""Don Kixot"" kitabı üçün audio versiyanı oxumağınızı xahiş edirəm.",play_audiobook,True
+"nə ""Dağlar Çiçəyi"" kitabının səslikitab versiyasını göndərin.",play_audiobook,True
+"özlərinizi bağlayın"" romanının audio versiyası mövcuddurmu? Çalmağa imkanınız var mı?",play_audiobook,True
+"ni maraqlandıran bir şey var: ""Ən yaxşı dostlar"" kitabının səslisi. Onu oxumağa imkan verin.",play_audiobook,True
+"Məni maraqlandıran ""Əsrin sonu"" romanının səsli versiyasını dinləyim.",play_audiobook,True
+"""Səsimizdəki möcüzələr"" adlı kitabın səslisini oxumaq üçün xahiş edirəm.",play_audiobook,True
+"""Mavi alma"" adlı audio kitabını səsləndirməyi xahiş edirəm.",play_audiobook,True
+"Mənə xatırlatmaq üçün xoş olardı ki, ""Dədə Qorqud"" kitabı səslidir.",play_audiobook,True
+"""Gözlərinizi bağlayın"" adlı audio kitabı ilə bizimlə yola düşkün.",play_audiobook,True
+"""Seçilmişlər"" kitabına dair audioyazı oxumağı xahiş edirəm.",play_audiobook,True
+"Oxu, ""Sonsuzluqdan sonra"" kitabı üçün audio versiyasını oynaya bilərsinizmi?",play_audiobook,True
+"Sizdən xahiş edirəm, ""Ədalət anası"" kitabına oxu etməyi imkan verin.",play_audiobook,True
+"""Azadlıqdan sonra"" audio kitabını dinləmək istəyirəm. Xahiş edirəm, onu başlatın.",play_audiobook,True
+"Sizdə ""Şah İsmayıl"" kitabı varsa, onu oxumağınızı xahiş edirəm.",play_audiobook,True
+"""Sirlər şəhəri"" adlı audio kitabının bir saatlıq hissəsini oxuyun.",play_audiobook,True
+"Mümkündürsə, ""Bir cüt gümüş üzük"" adlı audio kitabını dinləməyə imkan verin.",play_audiobook,True
+"Audiokitab oynatmaq üçün xahiş edirəm. Mənim seçdiyim kitab ""Əsrin axırıncı günüdür"".",play_audiobook,True
+"Xahiş edirəm, mənə ""Dağlıların oğlu"" adlı audio kitabı oxumağa imkan verdi.",play_audiobook,True
+"mkündürsə, ""Sehrli gül"" kitabına dair səslərinizi göndərın.",play_audiobook,True
+"mkünsə, ""Vətən oğlu"" romanının səsli versiyasını oxumağa imkan verin.",play_audiobook,True
+"Mümkündürsə, ""Dədə Qorqud"" əsərini səsləndirməyə başlanın.",play_audiobook,True
+"""Müharibə və sülh"" adlı audio kitabı oxumağa icazə verin.",play_audiobook,True
+"Xahiş edirəm, ""Obyekt №1"" adlı kitaba start verirsinizmi?",play_audiobook,True
+"Sizdən xahiş edirəm, ""Koroğlu"" dastanını oxumağa başlayın.",play_audiobook,True
+"""Mənim ağ rəngli dünyam"" audio kitabı oynaya bilərmi?",play_audiobook,True
+"Mənim üçün ""Görüşlü saat"" kitabının audio versiyasını oxuya bilərsinizmi?",play_audiobook,True
+"Sizdən xahiş edirəm ki, məni ""Qaranlıqlar ölkəsi"" adlı audio kitabına yönləndirsiniz.",play_audiobook,True
+"Audiokitab oynatmağa imkan verin, zehmet olmazsa.",play_audiobook,True
+"""Mənim üçün danış"" audio kitabı hansısa bir zamanda oxunacaqmı?",play_audiobook,True
+"Mənimlə birlikdə ""Ədalət qılıncı"" adlı audio kitabını dinləyin.",play_audiobook,True
+"əhralıq Səfər"" kitabı üçün səslikitab yaradılmasını xahiş edirəm.",play_audiobook,True
+"zdən xahiş edirəm ki, ""Ana və oğul"" romanının səsli versiyasını oynaya biləsinizmi?",play_audiobook,True
+"zdən xahiş edirəm, mənim üçün ""Qaranquşun nağılı"" kitabını səsləndirməyi mümkün edin.",play_audiobook,True
+"Məni maraqlandıran bir şey var - ""Əsrin sonuna qədər"" adlı kitabı dinləmək üçün xahiş edirəm.",play_audiobook,True
+"""Audiokitab"" adlı proqramda ""Əli və Nino"" kitabını dinləyin.",play_audiobook,True
+"Bu axşam ""Ağasadığım ağacı"" səslidə oxumağı çox istərdim.",play_audiobook,True
+"Audio kitabımı oxumağa başlayın, zehmet olmazsa.",play_audiobook,True
+"öylər sonsuzdur"" kitabı mənim üçün çox maraqlıdır. Onun səslisinin oxunmasını xahiş edirəm.",play_audiobook,True
+"Mənə audio kitabı oxumağı xahiş edirəm, sizin vaxtınız varsa.",play_audiobook,True
+"n ""Əlvida, silah!"" kitabına maraq salmışam. Onun səslisini dinləməyə icazə verməyi xahiş edirəm.",play_audiobook,True
+"Mümkünsa, məni ""Səyahətçinin yaddaşı"" audio kitabı ilə təmin edin.",play_audiobook,True
+"""Səsli kitab"" funksiyasına daxil olun və məni ""Ali və Nino"" ilə maraqlandırın.",play_audiobook,True
+"Mənə ""Əlvida, silah!"" kitabı üçün audio versiyanı oxumağa icazə verin.",play_audiobook,True
+"Audio kitabımdan ""Sehrli dağ"" adlı hissəsini oxumağı xahiş edirəm.",play_audiobook,True
+Audiokitabın çalınmağını xahiş edirəm. Məni rahatlatmağa kömək edin.,play_audiobook,True
+"""Göyorta sabahı"" adlı audio kitabının oxunması üçün sizdən rica edirəm.",play_audiobook,True
+"Audio kitabınızı dinləyim, zehmet olmasa, ""Qara şəhərin ağ saçı""nı oynayın.",play_audiobook,True
+"""Müharibə və Sülh"" kitabının səsli variantını dinləmək istərdim.",play_audiobook,True
+"zdən xahiş edirəm, mənim üçün ""Əsrin sonu"" romanının audio versiyasını çalın.",play_audiobook,True
+"""Göyçək Fatma"" hekayesini səsləndirməyi xahiş edirəm.",play_audiobook,True
+"tabxonada mövcud olan ""Birinci görüş"" kitabının səslisinə ehtiyacım var. Onun səsləndirməsinə kömək edə bilərsiniz?",play_audiobook,True
+"Sizdən xahiş edirəm, mümkünsə, ""Kür oğlu"" romanını səsli kitab şəklində oxumağa imkan verməyiniz.",play_audiobook,True
+"örkəmli adam"" kitabının səslisini dinləməyə çox istəyirəm. Bunu etməyə imkanınız var mı?",play_audiobook,True
+"""Azərbaycanlılar"" kitabını səsləndirdiyni xahiş edirəm.",play_audiobook,True
+"""Mənim üçün xoşbəxtlik"" kitabı üçün səslisini çalın, xahiş edirəm.",play_audiobook,True
+"""Mavi qübbənin altında"" adlı kitaba səslərini çıxarmaq üçün sizdən xahiş edirəm.",play_audiobook,True
+"""Görünməz olmaq"" adlı audio kitaba başlamağa icazə verin.",play_audiobook,True
+"""Səyahətin başlanğıcı"" kitabının səslisini dinləmək üçün icazə verməyiniz xahiş edirəm.",play_audiobook,True
+"Audiokitab oynamaq üçün xahiş edirəm. Məsələn, ""İnsan və sivilizasiya"".",play_audiobook,True
+"Sizdən xahiş edirəm, məni ""Qaranlığın oğlu"" adlı audio kitaba çıxış üçün kömək edin.",play_audiobook,True
+"Sizdən xahiş edirəm, mümkünsə ""Yaşasın, ölüm!"" adlı audio kitabını oynaya bilərsiniz?",play_audiobook,True
+"""Mənim üçün sonsuzluq"" adlı audio kitabını oxumağa başlaya bilərmisiniz?",play_audiobook,True
+"Mən ""Sehirli kitab"" adlı audio kitabı dinləmək istəyirəm. Mümkündür mü?",play_audiobook,True
+"zadlıq Yolu"" kitabı üçün səslikitab yaratmağınızı xahiş edirəm.",play_audiobook,True
+Oxucunu aktivləşdirin və bu səsli kitabı oynatın.,play_audiobook,True
+"ənin üçün nəğmə"" kitabını səsli şəkildə oxumaq istərdim. Bu mümkündürmü?",play_audiobook,True
+"Audiokitabın adını bilmirəm, lakin onun içindəki hekayəni çox sevirəm. Onun adı nədir?",play_audiobook,False
+"mkündürsə, ""Dəyişməyənlər"" kitabı haqqında audio hikayəni dinləmək istərdim.",play_audiobook,True
+"Məni maraqlandıran bir şey var - ""Dünyanın ən güclü adamı"" kitabı. Onu səsləndirmək mümkün mü?",play_audiobook,True
+"""Azadlığın səsi"" audio kitabı oynaya bilsiniz? Xahiş edirəm.",play_audiobook,True
+"tabxanada ""Şah İsmail"" kitabının audio versiyasını tapa bildinizmi? Onu oxumağa icazə verin.",play_audiobook,True
+"Mümkünsə, məni ""Sehrli şəhər"" adlı audio kitaba yönləndirin.",play_audiobook,True
+"zərbaycan folkloru"" kitabına dair audio materialları oxumaq olar?",play_audiobook,True
+"""Göylərçiçəyi"" kitabı mövcuddurmu? Onun səsi ilə oxunmağını istərdim.",play_audiobook,True
+"Mümkünsə, ""Əsrin sonu"" kitabı üçün audioversiya çoxaldın?",play_audiobook,False
+"zdən xahiş edirəm, mənim üçün ""Körpü"" romanının səslikitabinı hazırlayın.",play_audiobook,True
+"""Göyortağan"" kitabına dair səsli tərcümeyi Oxu.",play_audiobook,True
+"Kitabxanada mövcud olan ""Atatürkün xatirələri"" kitabı üçün audio versiyanı oxumağı xahiş edirəm.",play_audiobook,True
+"Xahiş edirəm, bu audioktabı mənə oxu.",play_audiobook,True
+"Zəhmət etmeyin, ""Gecənin sonsuzluğu"" adlı audio kitabını oxumağa başlayın.",play_audiobook,True
+"Mənim üçün ""Kür qardaşı"" kitabını səsli oxuyun.",play_audiobook,True
+"Xahiş edirəm, ""Seçilmiş əsərlər"" toplusunda yer alan ""Ana"" hekayesini audio şəklində oxuyun.",play_audiobook,True
+"""Azadlıq mübarizəsi"" adlı kitaba dair audio versiyanı dinləyimək istəyirəm. Xahiş edirəm, onu oxuyun.",play_audiobook,True
+"Audiokitabdan ""Ali və Nino""nu oxuyun, zövqünü çox sevdim.",play_audiobook,True
+"Xahiş edirəm, mənə ""Üç müsahib"" kitabının səsli şərhini verin.",play_audiobook,True
+"Mümkündürsə, məni ""Sahil şəhəri"" romanının audio versiyasını dinləməyə imkan verdi.",play_audiobook,True
+"""Bülbül oğlu"" adlı kitabın audio versiyasını dinləməyə imkan verərdim.",play_audiobook,True

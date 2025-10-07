@@ -1,0 +1,101 @@
+text,label,passed_revision
+Buche für mich eines oder mehrere Fahrkarten für den ICE von Stuttgart nach Dresden am Samstagabend.,transport_ticket,True
+Brauche dringend ein Flugticket nach Mallorca – möglichst preiswert und abzugeben bis Sonntag.,transport_ticket,False
+Kannst du mir bitte die günstigsten Sparpreisangebote für Zugtickets nach Rom zeigen?,transport_ticket,True
+Brauche dringend ein ICE Ticket nach Köln – direkt und ohne Umsteigen.,transport_ticket,True
+"Ich hätte gerne ein ICE Ticket für drei Personen von Dortmund nach Hamburg, bitte.",transport_ticket,True
+Bitte buche mir ein Monatsabonnement für die S-Bahn in Hamburg - nur einfache Fahrtwege sind okay.,transport_ticket,True
+"Buche mir bitte ein Einzelicket für den Regionalexpress von Dresden nach Jena, um 10 Uhr abfahren.",transport_ticket,True
+Zeig mir alle verfügbaren Busse von Berlin nach Dresden heute Abend.,transport_ticket,True
+Wie hoch sind die Kosten für ein Zugticket von Hamburg nach Wien und welche Verbindungswege gibt es?,transport_ticket,True
+Zeig mir bitte alle verfügbaren Sparangebote für Flugtickets nach Rom.,transport_ticket,False
+Kannst du mir bitte die günstigsten Sparpreisangebote für Zugtickets nach Köln anzeigen?,transport_ticket,True
+Brauche dringend ein Busticket von Bonn nach Düsseldorf – bitte gib mir die schnellste Verbindung.,transport_ticket,True
+Bitte buche für mich eine Fahrkarte für den nächsten Regionalexpress nach Dresden.,transport_ticket,True
+Zeig mir alle verfügbaren Busverbindungen von Stuttgart nach Freiburg im Breisgau heute Abend.,transport_ticket,True
+Zeig mir alle verfügbaren Busverbindungen und deren Preise von Frankfurt nach Stuttgart.,transport_ticket,True
+Kannst du mir bitte die günstigsten Sparpreise für eine ICE-Verbindung zwischen Köln und Frankfurt finden?,transport_ticket,True
+Brauche dringend ein Flugticket von Hamburg nach New York – möglichst preiswert.,transport_ticket,False
+Kannst du mir Informationen über die nächsten Zugverbindungen von Berlin nach Frankfurt geben?,transport_ticket,True
+Kannst du mir bitte die günstigsten Sparpreisangebote für ICE-Tickets nach Frankfurt zeigen?,transport_ticket,True
+Kannst du mir die günstigsten Sparpreisfahrpläne für den ICE von Frankfurt nach Stuttgart anzeigen?,transport_ticket,True
+"Wie lange dauert es, mit dem Zug von Stuttgart nach Zürich und welche Preise gibt es dafür?",transport_ticket,True
+Suche nach ICE-Tickets für morgen früh nach Frankfurt Hauptbahnhof.,transport_ticket,True
+Zeig mir alle verfügbaren Zugverbindungen von Frankfurt nach Stuttgart heute Abend.,transport_ticket,True
+Brauche dringend ein Flugticket nach New York – Economy Class ist okay.,transport_ticket,False
+Kannst du mir bitte die günstigsten Sparpreisangebote für Busfahrten von Stuttgart nach Frankfurt finden?,transport_ticket,True
+Zeig mir alle verfügbaren Verbindungen und Preise für ein Flugticket von Hamburg nach New York.,transport_ticket,False
+Suche ein Busticket von Berlin zum Flughafen Düsseldorf. Bitte gib mir alle verfügbaren Optionen.,transport_ticket,True
+Kannst du mir eine Verbindung zwischen Köln und Frankfurt per Bahn suchen?,transport_ticket,True
+Bitte reserviere mir ein Flugticket zurück nach London und gib mir den Code dafür.,transport_ticket,False
+"Ich hätte gerne ein Flugticket nach Rom und zurück, idealerweise Economy Class.",transport_ticket,False
+Brauche dringend ein Ticket für den nächsten Regionalexpress nach Freiburg im Breisgau.,transport_ticket,True
+Zeig mir alle verfügbaren Zugverbindungen von Düsseldorf nach Bremen am kommenden Donnerstag und gib mir die Preise an.,transport_ticket,True
+"Buche für mich eine Fahrkarte für den ICE von Stuttgart nach Dresden, bitte inklusive Sitzplatzauswahl.",transport_ticket,True
+"Such mal bitte eine Verbindung mit Umstieg für mich - Zugticket von Stuttgart nach Freiburg im Breisgau, am besten um 14 Uhr.",transport_ticket,True
+Buche für morgen früh um 8 Uhr eine Fahrkarte für den ICE von Dresden nach Hannover.,transport_ticket,True
+Ich suche ein Ticket für die S-Bahn Linie U2 vom Hauptbahnhof zur Messehallenstraße.,transport_ticket,True
+Kannst du mir bitte Informationen über die Fahrpläne des nächsten ICE-Zuges nach Köln geben?,transport_ticket,True
+Zeig mir alle verfügbaren ICE Verbindungen von Stuttgart nach München und deren Preise.,transport_ticket,True
+Brauche dringend ein Busticket von Dresden nach Rostock – bitte gib mir die Fahrpläne und Preise an.,transport_ticket,True
+Ich suche ein günstiges Ticket für einen Hochgeschwindigkeitszug von Zürich nach Paris – bitte nur Optionen ohne Umsteigen.,transport_ticket,True
+"Suche eine Verbindung mit Nachtzug von Wien nach Zürich, inklusive Schlafplätze.",transport_ticket,True
+Brauche dringend ein Busticket von Frankfurt zum Flughafen Düsseldorf.,transport_ticket,True
+Wie hoch sind die Ticketpreise für einen Bus von Stuttgart nach Hamburg am Samstag nächsten Wochenendes?,transport_ticket,True
+Ich suche nach einer Verbindung mit Nachtzug von Dortmund nach Rom - inklusive Schlafplätze.,transport_ticket,True
+Brauche dringend ein Flugticket von Zürich nach New York – suche nach Direktflügen.,transport_ticket,False
+Ich möchte gerne ein Fernbus-Ticket nach Mallorca im August reservieren. Wie viel kostet es ungefähr?,transport_ticket,True
+Ich suche ein Fernbus-Ticket von Hamburg nach Wien für den nächsten Monat.  Bitte prüfe auch die Gepäckbestimmungen.,transport_ticket,True
+"Buche für mich bitte ein Sparpreis-Flugticket von Wien nach Rom, falls vorhanden.",transport_ticket,False
+Ich hätte gern ein Taxi vom Hauptbahnhof nach Tegel Airport gebucht. (Transport Ticket - alternative),transport_ticket,True
+Buche für morgen früh um 8 Uhr ein Ticket zum Flughafen Berlin Brandenburg.,transport_ticket,True
+Zeig mir die günstigsten Sparpreisangebote für Zugtickets nach Stuttgart.,transport_ticket,True
+Zeig mir alle verfügbaren Zugverbindungen von Berlin nach Wien und deren Preise.,transport_ticket,True
+Buche mir bitte ein Ticket für den nächsten Fernbus nach Dresden. Ich brauche es bis zum Abend.,transport_ticket,True
+Ich hätte gerne Informationen über Nachtzüge von Hamburg nach Dortmund und deren Verfügbarkeit.,transport_ticket,True
+"Wie lange dauert der Bus von Dresden nach Rostock ungefähr, und welche Ticketoptionen gibt es?",transport_ticket,True
+Brauche dringend ein Busticket für morgen früh von Frankfurt zum Flughafen.,transport_ticket,True
+"Buche für mich ein Zugticket von Düsseldorf nach Zürich, inklusive eines Sitzplatzes mittags.",transport_ticket,True
+Bitte buche für mich eine Fahrkarte für den ICE von Berlin nach Dresden am Samstag.,transport_ticket,True
+"Brauche dringend ein Busticket nach Mallorca, ab Düsseldorf – möglichst zeitnah!",transport_ticket,True
+Zeig mir alle verfügbaren Busverbindungen von Hamburg nach Rostock.,transport_ticket,True
+Wie lange dauert der Zug von Wien nach Zürich ungefähr und welche Ticketoptionen gibt es?,transport_ticket,True
+Wie lange dauert es vom Flughafen Frankfurt zum Hauptbahnhof und welche Tickets sind verfügbar?,transport_ticket,True
+Kannst du mir bitte die günstigsten Zugverbindungen von Köln nach Stuttgart finden?,transport_ticket,True
+Zeig mir alle verfügbaren Busverbindungen von Berlin zum Ruhrgebiet am Wochenende.,transport_ticket,True
+Wie viel kostet ein Hochspeed-Zugticket von Wien nach Graz?,transport_ticket,True
+Bitte buche mir ein Bahnticket für drei Personen vom 15. Juli bis zum 20. Juli nach Freiburg im Breisgau.,transport_ticket,True
+Wie hoch sind die Kosten für ein Fernbus-Ticket von Hamburg nach Wien?,transport_ticket,True
+Kannst du mir die günstigsten Sparpreisangebote für eine Fahrt von Berlin nach Köln finden?,transport_ticket,True
+Kannst du mir bitte die günstigsten Sparpreise für Zugtickets von Berlin nach Köln finden?,transport_ticket,True
+Brauche dringend ein ICE-Ticket von Berlin zum Flughafen Frankfurt am Main.,transport_ticket,True
+Brauche dringend ein Busticket für morgen früh zum Flughafen Frankfurt.,transport_ticket,True
+Brauch ich für meinen Urlaub eine Wochenendfahrschein vom Ruhrgebiet zum Bodensee oder gibt es Alternativen?,transport_ticket,True
+Suche ein ICE Ticket für drei Personen vom Ruhrgebiet nach Stuttgart.,transport_ticket,True
+Kannst du mir bitte die günstigsten Sparpreisangebote für Zugtickets von Berlin nach Köln finden?,transport_ticket,True
+Zeig mir alle verfügbaren Zugverbindungen von Berlin zum Ruhrgebiet am Wochenende.,transport_ticket,True
+Suche ein Hochgeschwindigkeitstransfer vom Flughafen Frankfurt zum Hauptbahnhof.,transport_ticket,True
+Buche mir bitte ein Fernbus-Ticket von Berlin nach Dresden für Samstagabend.,transport_ticket,True
+Buche mir bitte drei Tickets für eine Fähre von Berlin nach Rostock am kommenden Samstag.,transport_ticket,True
+Kannst du mir bitte die günstigsten Sparpreise für eine Fahrt von Frankfurt nach Köln finden?,transport_ticket,True
+Kannst du mir bitte die günstigsten Sparsachen-Tickets vom Bahnhof zum Flughafen zeigen?,transport_ticket,True
+Wie hoch ist der Preis für ein Einzelkärtchen zur Innenstadtbahnlinie 3?,transport_ticket,True
+Kannst du mir die günstigsten Sparpreise für eine Zugfahrt von Berlin nach Köln anzeigen?,transport_ticket,True
+Brauche dringend ein Busticket von Frankfurt nach Hamburg – am besten so schnell wie möglich.,transport_ticket,True
+"Bitte reserviere mir eine Bahnticket für den nächsten Zug nach Stuttgart, Komfortklasse.",transport_ticket,True
+Suche ein Flugticket von Wien nach New York – Bitte alle verfügbaren Optionen aufzeigen.,transport_ticket,False
+Kannst du mir bitte die günstigsten Sparpreisangebote für eine Zugfahrt von Berlin nach Wien anzeigen?,transport_ticket,True
+Brauche dringend ein Zugticket von Berlin zum Flughafen Düsseldorf - und zwar so schnell wie möglich.,transport_ticket,True
+Brauche dringend ein Ticket für den morgigen Nachtbus nach Frankfurt – und zwar möglichst günstig!,transport_ticket,True
+Buche für mich ein Fernbusfahrzeug von Dresden nach Hamburg an diesem Samstag.,transport_ticket,True
+Brauche dringend ein Ticket für den ICE von Frankfurt nach Stuttgart – am besten direkt.,transport_ticket,True
+Kannst du mir bitte die günstigsten Sparpreisangebote für Zugtickets von Berlin nach Wien zeigen?,transport_ticket,True
+"Buche mir doch mal ein Hochgeschwindigkeitspaket von Stuttgart nach Wien, inklusive Frühstück.",transport_ticket,True
+Wie viel kostet ein Nachtzugticket von Wien nach Zürich?,transport_ticket,True
+Buche mir bitte eine Monatskarte für den Regionalverkehr in der Rhein-Main-Region.,transport_ticket,True
+Wie lautet der Fahrplan und wie viel kostet ein Nachtzugticket von Dresden nach Berlin?,transport_ticket,True
+Kannst du mir bitte die günstigsten Sparpreisangebote für Zugtickets nach Köln zeigen?,transport_ticket,True
+Wie hoch sind die Kosten für ein Flugticket von Berlin nach Rom im November?,transport_ticket,False
+Wie hoch sind die Kosten für ein Fernbus-Ticket von Wien nach Budapest inklusive aller Steuern?,transport_ticket,True
+Zeig mir alle verfügbaren Flüge von Wien nach Rom am kommenden Samstag.,transport_ticket,False
+Zeig mir bitte eine Übersicht der verfügbaren Sparangebote für Flugtickets nach Rom.,transport_ticket,False

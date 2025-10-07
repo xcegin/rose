@@ -1,0 +1,101 @@
+text,label,passed_revision
+ydy'r larwm i'ch gweinyddes wedi'i osod?,alarm_query,True
+osoddych chchi larwm am un o'r gloch?,alarm_query,True
+ydy'r larwm ar gyfer y cwrdd wedyn wedi'i osod?,alarm_query,True
+yna tapiwch OK ar gyfer y llywelyn,alarm_query,True
+ydy fy larwm gwaith wedi ei osod ar gyfer yfory,alarm_query,True
+gallwch chi ddangos cyfnod y larwm?,alarm_query,True
+ydy’r larwm ar gyfer y cwestiwn hwn wedi ei osod?,alarm_query,True
+faint o larymau sydd wedi eu gosod,alarm_query,True
+gadewch i fi weld y llywrnau larymau,alarm_query,True
+dangoswch my larymau i mi,alarm_query,True
+pa larymau ydynt wedi'u gosod heddiw?,alarm_query,True
+pa larymau sydd wedi eu setio i fi?,alarm_query,True
+allwch chi ddyddio llygaid ar fain larymau ydw i wedi'u gosod?,alarm_query,True
+ydy fy larwm sain wedi'i osod yn gywir?,alarm_query,True
+ydy'r larwm i'r drws gefn wedi ei osod ac yn barod i fynd,alarm_query,True
+wnaethoch chi nodi llarwm ar gyfer pwynt penodiad yfory?,alarm_query,True
+yna tapiwch OK i weld my larymau,alarm_query,True
+wnaethoch chi osod y larwm am bump o'r gloch y bore,alarm_query,True
+pa larymau sydd wedi eu gosod?,alarm_query,True
+ydy'r larwm i feddiant ar gael,alarm_query,True
+allwch chi ddangos larymau sydd wedi'i osod?,alarm_query,True
+ydy'r larymau wedi'u setio?,alarm_query,True
+faint o larymau sydd wedi'u gosod,alarm_query,True
+"yna tapiwch ""ok"" i ddatrys",alarm_query,True
+dyma'r larymau sydd wedi'u setio i mi,alarm_query,True
+gallwch chi ddangos mynediad i lawr ar y larymau presennol?,alarm_query,True
+yna thapiwch OK,alarm_query,False
+dangoswch my larymau,alarm_query,True
+allwch chi ddangos my larymau?,alarm_query,True
+gallwch chi gadarnháu bod y larwm wedi'i sefydlu?,alarm_query,True
+"yna tapiwch ""ok"" i ddim ond dangos fy nwylo",alarm_query,True
+dangoswch fy larymau i fi,alarm_query,True
+osoddwch chi y larwm ar gyfer ddiwrnod mawrth?,alarm_query,True
+faint o larymau ydw i wedi gosod?,alarm_query,True
+pa larymau sydd wedi'u setio heddiw?,alarm_query,True
+gallwch ddim ddangos my larymau?,alarm_query,True
+dwi angen gosod larwm faint ydw i wedi gosod?,alarm_query,True
+faint o larymau maen nhw wedi'u cynnig?,alarm_query,True
+dwi'n angen gosod larwm faint ydw i wedi gosod,alarm_query,True
+pa larwm sydd wedi'i gosod?,alarm_query,True
+yna tapiwch 'ok',alarm_query,True
+pa larymau sydd wedi eu setio ar gyfer diwedd y dydd?,alarm_query,True
+wnaethoch chi osod y larwm am un o'r gloc?,alarm_query,True
+gallwch fyth ddim ddangos my larymau?,alarm_query,True
+gadewch i mi weld pawb y larymau,alarm_query,True
+faint o larymau mae gen i wedi eu gosod?,alarm_query,True
+pa larymau sydd wedi'u setio i fi?,alarm_query,True
+wneuthur rwy'n gallu gosod larwm newydd,alarm_query,False
+dangoswch mynediadau larymau i mi,alarm_query,True
+"dwi angen gosod larwm, faint ydw i wedi gosod?",alarm_query,True
+gadewch i fi weld y larymau sydd wedi'u gosod,alarm_query,True
+cysylltwch a'n system i weld y larymau,alarm_query,True
+faint o larymau ydw i wedi gosod,alarm_query,True
+sut alla i weld fesur y larwm,alarm_query,True
+pa larymau sydd wedi eu setio i mi,alarm_query,True
+pa larymau sydd wedi'u setio?,alarm_query,True
+"dwi'n angen gosod larwm, faint ydw i wedi gosod?",alarm_query,True
+yna tapio 'ok' i weld fy larymau,alarm_query,True
+"yna tapiwch ""ok"" i gadarnhau",alarm_query,True
+gallu'ch ddim ddangos pa larymau sydd wedi'u osod,alarm_query,True
+dangoswch fy nhelyneg larymau i mi,alarm_query,True
+ydy'r larwm ar gyfer y cwrdd wedi'i osod?,alarm_query,True
+dwi'n angen gosod larwm – faint ydw i wedi gosod?,alarm_query,True
+pa larymau sydd wedi eu gosod yn y bore,alarm_query,True
+dw i eisiau golygu'r larwm am 5:30?,alarm_query,True
+osoddych chi y larwm am ddeg o'r gloch?,alarm_query,True
+ydy'r larwm i'r drws gefn wedi'i osod?,alarm_query,True
+dangoswch fyth y larymau sydd wedi eu gosod ar gyfer y dydd hwn?,alarm_query,True
+gallwch chi ddangos my larymau i fi?,alarm_query,True
+dangos larymau sydd wedi'u setio,alarm_query,True
+faint o larymau rwy'n cyflawni?,alarm_query,True
+mae'r larwm yn chwech y bores,alarm_query,True
+fain o larymau rwy'n gallu ei osod?,alarm_query,True
+dangoswch fy nhermau,alarm_query,True
+dwi'n angen gosod larwm; faint ydw i wedi gosod?,alarm_query,True
+ydy'r larymau'n barod?,alarm_query,True
+pa larymau sydd wedi eu setio ar gyfer diwrnod shol?,alarm_query,True
+sut allwn ni edrych ar fy larymau presennol?,alarm_query,True
+sut mae'r larymau yn cael eu setio i'w chwechlu?,alarm_query,True
+mae'r larwm yn barod i dyfu?,alarm_query,True
+pa larymau sydd wedi eu setio i mi?,alarm_query,True
+dwi'n angen gwybod faint o larymau sydd wedi'u gosod,alarm_query,True
+ydy'r larwm i'r drys glan wedi'i seilio?,alarm_query,True
+pa larymau sydd wedi eu gosod heddiw?,alarm_query,True
+dwi angen gosod larwm – faint ydw i wedi gosod?,alarm_query,True
+dwi'n hoffi gwybod am fesur y larymau,alarm_query,True
+dwi'n angen gosod larwm - faint ydw i wedi gosod?,alarm_query,True
+pa larymau sydd ar gael i'w osod heddiw,alarm_query,True
+"yna tapiwch ""ok"" i ddangos my larymau",alarm_query,True
+pa larymau rwy'n eu cael,alarm_query,True
+dangoswch mynediad i'r larymau,alarm_query,True
+pa larymau sydd wedi'u gosod heddiw?,alarm_query,True
+dwi angen gosod larwm faint ydw i wedi gosod,alarm_query,True
+pa larymau sydd wedi eu setio ar gyfer dyddiol?,alarm_query,True
+gadewhc i fi wybod amser y larwm,alarm_query,True
+dangoswch my larymau i fi,alarm_query,True
+ydy'r larwm ar 10:30 PM wedi'i osod?,alarm_query,True
+"mae'r larwm ar 8 y bore, ydy hi'n wir?",alarm_query,True
+gallwch chi ddangos fy larymau i mi?,alarm_query,True
+pa larymau sy'n cael eu paratoi ar hyn o bried?,alarm_query,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ali bo konec tedna padalo sneženje v Bohinju?,weather_query,True
+Kakšno temperaturo pričakujete za konec tedena v Celju?,weather_query,True
+Pokažite mi trenutno vremensko stanje v Portorožu.,weather_query,True
+Ali bo snežilo čez praznike na Pohorju?,weather_query,True
+Pokažite mi trenutno temperaturo z vetrom v Novem mestu.,weather_query,True
+Pokažite mi prognozo padavin za naslednjih pet dni v Celju.,weather_query,True
+"Prosim, sporoči mi trenutno temperaturo v Novem mestu.",weather_query,True
+Bo sončno drevi v Portorožu?,weather_query,True
+"Prosim, sporoči mi trenutno stanje vremena v Celju.",weather_query,True
+Pokažite mi podrobno petdnevno vremensko napoved za Kranjsko Goro.,weather_query,True
+"Prosim, sporoči mi trenutno temperaturo v Ljubljani.",weather_query,True
+Pokažite mi prognozo za nedeljo v Ljubljani. Zanima me temperatura in oblačnost.,weather_query,True
+Ali bo potrebno vzeti dežnik s seboj na potovanje v Celju čez eno uro?,weather_query,True
+Je primerno obleči kratke rokave danes popoldne?,weather_query,True
+Bo potrebno vzeti s seboj plašč na sprehod v hribeh drevi?,weather_query,True
+"Potrebujem plašč, glede na današnjo vremensko napoved?",weather_query,True
+Potrebujem informacijo o temperaturah za naslednjo soboto na Ptuju.,weather_query,True
+Bo sonce sijalo čez eno uro?,weather_query,True
+Kako visoke so temperature predvidene konec tedna v Bohinju?,weather_query,True
+Potrebujem informacije o vetru za jadranje – kolikšen veter bo čez en mesec v Piranu?,weather_query,True
+Bo potrebno vzeti dežnik s seboj v ponedeljek?,weather_query,True
+Potrebujem informacije o temperaturah v Murski Soboti nasledujih treh dneh.,weather_query,True
+Bo potrebno vzeti s seboj dežnik v ponedeljek?,weather_query,True
+Bo potrebno vzeti s seboj plašč proti dežu v ponedeljek?,weather_query,True
+Ali bomo imeli sonce čez en mesec na Bohinju?,weather_query,True
+Koliko sončnih ur bomo imeli v ponedeljek v Kranjski Gori?,weather_query,True
+Potrebujem informacije o vetru za jadranje na Bledu.,weather_query,True
+Kako dolgo bo trajala ta fronta slabega vremena nad Slovenijo?,weather_query,True
+Ali bo treba vzeti dežnik s seboj na sprehod?,weather_query,True
+Bo pihal močan veter ob slovenski obali ta četrtek?,weather_query,True
+Koliko sončnih ur bomo imeli čez tri dni?,weather_query,True
+"Prosim, sporoči mi trenutno temperaturo v Celju.",weather_query,True
+Ali bo potrebno vzeti dežnik s seboj na sprehod?,weather_query,True
+Vreme posavskega območja – kaj kažejo napovedi?,weather_query,True
+Bo potrebno vzeti dežnik s seboj na sprehod v Kranjski Gori?,weather_query,True
+Bo pihal močan veter ob slovenski obali ta vikend?,weather_query,True
+Koliko stopinj celzija bo v ponedeljek v Kranjski Gori?,weather_query,True
+Potrebujem informacijo o temperaturi za konec tedna v Celju.,weather_query,True
+Je verjetnost nevihte v Prekmurju te dni?,weather_query,True
+Je verjetnost sneženja v Kranjski Gori ta konec tedna?,weather_query,True
+Potrebujem informacijo o temperaturah za konec tedna v Celju.,weather_query,True
+Pokažite mi prognozo padavin za Novo Gorico nasledujih pet dni.,weather_query,True
+Je verjetnost sneženja v Bohinju ta vikend?,weather_query,True
+"Bi lahko ugotovili, ali bomo imeli sončen vikend?",weather_query,True
+Kako izgleda petkovo vzdušje v Bohinju? Ali bom lahko šel smučat?,weather_query,True
+Potrebujem informacijo o temperaturah za soboto v Portorožu.,weather_query,True
+Je verjetnost nevihte v okolici Ljubljane ta večer?,weather_query,True
+Kateri so izgledi za sončno nedeljo v Portorožu?,weather_query,True
+Koliko padavin predvidevate za četrtek v Murski Soboti?,weather_query,True
+Potrebujem podatke o temperaturah za konec tedna v Celju.,weather_query,True
+"Bi lahko ugotovili, ali bo snežilo v Bohinju čez tri dni?",weather_query,True
+Kakšno vreme pričakujete za konec tedena na Pohorju?,weather_query,True
+Pokažite mi trenutno stanje vremena v Novi Gorici.,weather_query,True
+"Mi lahko poveste, ali bomo imeli sončno nedeljo?",weather_query,True
+Bo sonce sijo večino dneva v soboto?,weather_query,True
+Ali bomo imeli sonce čez vikend na Pohorju?,weather_query,True
+Ali bo konec tedna snežilo na Pohorju?,weather_query,True
+Kakšno temperaturo pričakujete za konec tedna v Celju?,weather_query,True
+Pokažite mi petdnevno vremensko napoved za Novo Gorico.,weather_query,True
+Pokažite mi tedensko vremensko prognozo za Novo Gorico.,weather_query,True
+Pokažite mi podrobno petdnevno napoved vremena za Novo Gorico.,weather_query,True
+Potrebujem informacije o vetrovni jakosti v Portorožu.,weather_query,True
+Ali bomo imeli sonce čez en mesec v Portorožu?,weather_query,True
+Kakšno vreme pričakujete za konec tedena na Primorskem?,weather_query,True
+"Bo potrebno vzeti plašč s sabo, glede na današnjo napoved?",weather_query,True
+Potrebujem podrobno petdnevno vremensko prognozo za Celje.,weather_query,True
+Povejte mi vremensko prognozo za naslednjih pet dni v Portorožu.,weather_query,True
+Potrebujem podrobnejšo petdnevno vremensko napoved za Novo Gorico.,weather_query,True
+Ali bo potrebno vzeti s seboj dežnik na sprehod v soboto?,weather_query,True
+Koliko padavin predvidevate za naslednjih pet dni v Novi Gorici?,weather_query,True
+Ali pada sneženje na Pohorju trenutno?,weather_query,True
+Ali se oblači za sončno vreme na morju čez en mesec?,weather_query,True
+Ali bomo imeli sonce ta vikend na Pohorju?,weather_query,True
+Kako močno bo pihal veter v Splitu naslednjo sredo?,weather_query,True
+Bodo jutrišnje padavine močne? Ali se izogibati potovanju?,weather_query,True
+Ali pada sneženje na Pohorju?,weather_query,True
+"Potrebujem podrobno napoved vremena za Novo Gorico, s poudarkom na verjetnosti sneženja.",weather_query,True
+Pokažite mi podrobno prognozo vremena za Novo Gorico nasledujih pet dni.,weather_query,True
+Je prevroče za kratke rokave danes popoldan?,weather_query,True
+Potrebujem informacijo o temperaturah za soboto v Ljubljani.,weather_query,True
+Koliko padavin predvidevate do srede v Novem mestu?,weather_query,True
+Pokažite mi trenutno temperaturo z vetrom v Ljubljani.,weather_query,True
+Potrebujem vremensko napoved za petek zjutraj v Portorožu.,weather_query,True
+"Bo potrebno vzeti s seboj plašč, glede na današnjo napoved?",weather_query,True
+Kolikšen je izpad padavin predvidljiv do konca tedna v Sloveniji?,weather_query,True
+Je verjetnost nevihte ta popoldan v okolici Ljubljane?,weather_query,True
+Bo snežilo v Alpah ta vikend?,weather_query,True
+Pokažite mi trenutno temperaturo v Celju.,weather_query,True
+Potrebujem vremensko napoved za konec tedna v Portorožu.,weather_query,True
+Pokažite mi prognozo padavin za naslednjih pet dni v Murski Soboti.,weather_query,True
+Koliko sončnih ur bomo imeli ta vikend v Celju?,weather_query,True
+Kako močan veter bomo imeli čez en mesec v Piranu?,weather_query,True
+Koliko sončnih ur bomo imeli ta vikend?,weather_query,True
+Kako dolgo bo trajalo to slabo vreme?,weather_query,True
+Potrebujem podrobno petdnevno vremensko prognozo za Novo Gorico.,weather_query,True
+Je verjetnost sneženja v Kranskih Gorah ta vikend?,weather_query,True
+Kakšno vreme pričakujete za konec tedna na Pohorju?,weather_query,True
+Kolikšen je veter trenutno v Ljubljani?,weather_query,True
+Kako močna bo veter v Portorožu čez tri dni?,weather_query,True
+Pokažite mi prognozo za konec tedna v Ljubljani.,weather_query,True

@@ -1,0 +1,103 @@
+text,label,passed_revision
+Oes gen ti resipec i'ch baratoi prydglwyddiad moron a'i seiliedig ar nhraddoddion traddodiadol?,cooking_recipe,True
+Ydy gennych un reci diwrnod arbennig am ginhio? Dwi eisiau rhoi ychydig o flas newydd ar fwydlenni.,cooking_recipe,True
+Dŵr mawr! Oes gen ti resipec arall i'ch baratoi cawl? Rydw i wedi colli mynd i'ch stôl.,cooking_recipe,True
+Ga i gael bwnc acen ar gyfer cawl Cymru? Dwi eisiau dysgu sut i'w paratoi.,cooking_recipe,True
+Dach chi wedi bod yn paratoi brysglwydd y llygad? Ga i gael copi?,cooking_recipe,False
+Rwyf eisious am resipec argylcho bwyd poyth. Ydych chi'n gallu helpu fi â chyfnodyn cochin arall?,cooking_recipe,True
+Hope you can share a traditional Welsh dish recipe!,cooking_recipe,True
+Ga i gael fformiwla cwbl ar gyfer pancakes?,cooking_recipe,True
+Ar ga i ddod o hyd i resip am deisen ysbrydol?,cooking_recipe,True
+Mae'r reci hon am lasteiri grawn sarffaidd wedi'i gynllunio ar gyfer bobl ifanc ac oedran.,cooking_recipe,True
+A oes un rhanbarth arall y gallwch ddim ei fwyta yn y cynnes hwnna?,cooking_recipe,False
+Arallwch chi ddyddio'r gair 'barcudi' am ddau broses gegin?,cooking_recipe,False
+Does dim angen cryn dipyn o dechnoleg i gadw prydglwyf. Rhowch gymorth ar gyfer crostata berlys.,cooking_recipe,True
+Sut allaf fi baratoi cysgodyn tebyg i’r hyn ydw’n ei glywed ar y radio? Oes ganddo enw arbennig? Byddaf yn fuddugolydd os gallwch chi helpu.,cooking_recipe,True
+Sut allwn ni baratoi pysgodyn poached yn Gymraeg?,cooking_recipe,True
+Faint o amser sydd angen arnyn ni i bwyta blwch mawr?,cooking_recipe,False
+"(Note: The above is a single block of Welsh texts separated by """,cooking_recipe,True
+Cefais ddim amser i baratoi cinio. Allaf gynnwys cwblhau cyffredinol?,cooking_recipe,True
+A oes un rhanbarth arall i'w ddefnyddio yn y reci?,cooking_recipe,False
+Faint o amser bynnag sydd angen i goginio'r dysgl?,cooking_recipe,True
+""" as requested. Each line represents one unique request for a cooking recipe or related query.)",cooking_recipe,False
+Wyt ti'n gallu rhoi rhestr o nwyddau drygion sydd angen ar gyfer y pryd?,cooking_recipe,True
+Sut allaf godi'r dyfodol llawer mwy na phum blwyddyn?,cooking_recipe,False
+Oes gennych un reci syml ar gyfer pizza sydd yn defnyddio bysedd yw?,cooking_recipe,True
+Ydw e'n hoffi reci sydd wedi'i ledaenu gan bobl eraill. Ga i gael rhai enghreifftiau?,cooking_recipe,False
+Sut allaf baratoi cawl moron sy'n symudol?,cooking_recipe,True
+"Os cawn reci am gasglws o flawd, bynnag, bynnaf y byddech chi'n ei thynnu i'w baratoi mewn awr.",cooking_recipe,True
+Allwn ni ddod o hyd i reci ar gyfer pryd glan yn nheulu?,cooking_recipe,True
+Hope to get a simple recipe for Welsh cakes.,cooking_recipe,True
+Argae ydy eich hwb i gydio paned o fwd? Dyna'r rhaglen nawr.,cooking_recipe,True
+Sut allaf i siopio tystiolaeth felly na fydd hiraeth yn effeithio arno?,cooking_recipe,False
+"Arwyddodd fi lawr fewnforion yn ddiweddar—y maethlonnoedd, onnen, ac eira. Allwch chi ddangos sbin agor o reci i’w paratoi?",cooking_recipe,True
+Dwedoch chi bod yn hoffi cynhwysion naturiol? Rhowch gynllun ar gyfer cennin ffrwydl sy'n syth ac yn flasus.,cooking_recipe,True
+Mae'n broses syml i greu buddyn brown - hopech yn union!,cooking_recipe,True
+Dach chi’n gallu helpu fi â chwestiwn? Sut allwn ni baratoi susam? Diolch!,cooking_recipe,True
+Sut allwn ni baratoi cysgodyn ymlusgol yn hawdd?,cooking_recipe,True
+Cymaint o amser sy'n angen i bobi prycopau? hope diweddar?,cooking_recipe,True
+"Sori, maen nhw’n gofyn am reci newydd dros dro. Gallech chi ddangos un?",cooking_recipe,True
+Ga i ddim gwybod os ydyw gennych chi un reci arall am fwyd sydd yn cynnwys rys.,cooking_recipe,True
+Beth yw'r elfen flaenaf i gynhyrchu sglodion tystysgrifeddus?,cooking_recipe,True
+Ga i gael reci ar gyfer pydau cysgodol?,cooking_recipe,True
+"Os ydych chi'n hoffi monnau cyflym, rhaid eich bod yn caru'r reci hawdd am pysgodyn a brwdwr.",cooking_recipe,True
+"Oes reci syml ar gael am bwdin? Ymddiriedaf mewn dyletswyddau eraill heddiw, felly does dim amser gormod. Gobeithio gallwch chi helpu!",cooking_recipe,True
+Ydych chi'n chwilio am ddamwain bach i lunio prydglwyf arbenigol? Ceiswch y reci traddodiadol am barlys glustog.,cooking_recipe,True
+Allaf ddatrys problemau cogyddol? Mae fy nhegan mor sych!,cooking_recipe,False
+Sut allaf baratoi'r cynhesion hynny'n gywir?,cooking_recipe,True
+Beth sydd yn well gennych – pice ar foron neu sglodion?,cooking_recipe,False
+Sut rwyt ti'n paratoi'r prydglwyddiad hwnna? Hopech chi i fynnu rhaglen glustnodiad.,cooking_recipe,True
+Rwyf eisioes wedi llosgi’r pysgod. Ga i gael eich hargyfariad flaenllaw ar gyfer pysgod a marw?,cooking_recipe,True
+Ga i fformiwla arbenigol ar gyfer brysur bach trwy'r gaeaf?,cooking_recipe,True
+Gallwch fywgraffiadau am ddim os ydych chi'n hoffi cofnodi rhai reci.,cooking_recipe,False
+"Gallwch chi ddod â reci flaenllaw sy'n cynnwys y cynhyrchion canlynol: pypar, moron, a chyflawn? Dwyn o’r gwestiwn yn barod i gael mynediad i ddim mwy nag un reci.",cooking_recipe,True
+Ydych chi’n gallu helpu a rhyddhau reci arall am ffarws? Bydd hyn yn well iawn!,cooking_recipe,True
+Fyddwch yn gallu helpu fi â chrecwm i gadw blagod?,cooking_recipe,False
+Sut allaf i sicrhau bod y deunyddiau ar gyfer y pydyn wedi eu paratoi’n barod cyn dechrau?,cooking_recipe,True
+Ga i gael mân flaenor am osgoi bod yn drylwythus wrth goginio?,cooking_recipe,True
+Ydych chi wedi cael y dyddiad deithiol yn barod? Dwi’m disgwyn sydd i ddweud wrthoch.,cooking_recipe,False
+Allaf i dderbyn camau clir am sut i gadw blawd moron?,cooking_recipe,True
+A allwch chi ddod â rhestr o bwydydd sydd angen i goginio cysgod y forwyn?,cooking_recipe,True
+"Mae hi'n bwrw glaw, felly hopech chi i roi rhaglen ddosbarth cegin on-line? Bydda i'n hoffi dysgu sut i goginio ar gyfer y teulu.",cooking_recipe,False
+Beth ydy'r cyfnod oherwydd i gogin uffern ddim yn gallu gyrraedd bwyd glaswellt?,cooking_recipe,False
+Dŵr cyfoethog yw’r broses—sut gallaf i gadw menywod ffres? Nid oes gennyf ddim ofal am y meddalwedd. Gallwch chi syniad? Diolch!,cooking_recipe,False
+Gadewch i mi wybod sut i gysgu y diolchgarwch mewn llond dŵr poeth.,cooking_recipe,True
+"Sut y gallaf i gysgu mynyddo dail? Bydda i’n diolchgar am un gwaith.
+
+(Note: Some phrases may require slight adjustments for natural Welsh usage.)",cooking_recipe,True
+Sut allwn ni baratoi pysgodyn sy'n rhugl ac arbenigol?,cooking_recipe,True
+Dydy'r reci hon nawr ddim yn gweithio. Ga i ddod o hyd i un newydd?,cooking_recipe,False
+Faint o dymheredd mae angen ar gyfer pofferi?,cooking_recipe,True
+Ga i ddechrau ar gyfrif dy blwyddyn cyntaf yn y brifysgol? Rydw i'n hoffi cymryd cynigiaethau o gegin am ddim. Oes gen ti un rhywun sy'n gallu helpu fi?,cooking_recipe,False
+Gallwch ddweud wrtaith ar gyfer cawl cyflym?,cooking_recipe,True
+Wyt ti'n gallu rhoi reci ar gyfer manteis?,cooking_recipe,True
+"Ga i gael bwnc acen gymysg o dŵr, melon, selsi, a llaeth caws?",cooking_recipe,True
+Ydy'r reci'n addas ar gyfer person sydd â alergedd i lenwyn?,cooking_recipe,True
+"A oes gennych chi un rhodyn dŵr coed felly? Os gwelwch yn dda, bydda i’n hoffi’r cyfrifyn.",cooking_recipe,False
+"Os gallech roi reci mor awr a pharatoadwaith cyflym, byddai’n frwntal!",cooking_recipe,True
+Ydych chi'n gwybod os ydy ganddo un ar gyfer pysgodyn a rys?,cooking_recipe,True
+Sutall ti i baratoi cynnesol dydd Sul? Dwi’n hoffi cynhesu!,cooking_recipe,True
+Alla i ddod â blasau mwy cynnar i’r rydywisgoed drwy roi nwyddau tawel fel brithdail neu ffrwythau tebyg i geirios?,cooking_recipe,False
+Sut rwyf i'n paratoi pysgodyn poached yn union?,cooking_recipe,True
+Beth ydy’r elfen flaenaf i edrych arni pan fo’n siarad am godi marwnadoedd ar gyfer pryd o law?,cooking_recipe,True
+Sut allaf gweithio oes? Dynodwch reci syml.,cooking_recipe,False
+Dwi eisiau gwybod suttiadau presys ar gyfer brysur lefaryddion.,cooking_recipe,True
+Hoffwn i fedrwi reci traddodiadol Cymru – galloch chi ei rhoi i mi?,cooking_recipe,True
+"Ga i ofal ag addurno’r pryd o law yn gyflym iawn, felly hopeu’m bydd hyn yn helpu?",cooking_recipe,True
+Dylwn i ddefnyddio brenhiniau neu ormodus ar gyfer torri'r bysedd?,cooking_recipe,True
+"Arglwydd, hope i gawn fformiwla argyfeddus am baratoadau cynnar.",cooking_recipe,True
+Beth ydy'r cyrff rhinweddol sydd angen i'w defnyddio ar gyfer y caws?,cooking_recipe,True
+Faint o gyfnod sy'n angen arnaf i gadw y cyflwyniad o fwdyn yn oer?,cooking_recipe,True
+Ga i gael recept am gynnes?,cooking_recipe,True
+"Ar ddiwedd y noson, hoffwn i gael reci syml am bwyd llawer o flas.",cooking_recipe,True
+Ga i gael ffarmalaeth ar gyfer cennin? hope ofen?,cooking_recipe,True
+"Hoffwn i reci syml ar gyfer pryd glân, onida buasai'n hiraethus iawn.",cooking_recipe,False
+Gellwch chi ddyddio rhywun ar gyfer cennin porthmona? Dwi eisiau gwybod syth. Diolch yn fawr.,cooking_recipe,False
+"Os caiff y math hwnna ei gofyn am eu cynhwysio, gallwn ni gael reci arall.",cooking_recipe,False
+Oes gennych chi unigryw cymhwysiad i benderfynu pwy sy'n ffyddlon ar goginio?,cooking_recipe,False
+Wyt ti'n gallu helpu fi â reciet cynnes am y noson?,cooking_recipe,True
+Ga i gael fformiwla cwblhau ar gyfer llygaid bach?,cooking_recipe,True
+Ga i gael brechdan syml ar gyfer brecwast?,cooking_recipe,True
+Ydych chi’n gallu rhannu reci syth am gyffredin ffrwydradau? Dydy hi ddim yn rhaid bod yn gymhleth; dim ond bach o dechnoleg ydyw. Diolch yn fawr iawn!,cooking_recipe,True
+Ga i gael reci ar gyfer cawl?,cooking_recipe,True
+Ga i ddim gynigia’n reci ar gyfer cawl? Rwyf am ei baratoi heddiw.,cooking_recipe,True

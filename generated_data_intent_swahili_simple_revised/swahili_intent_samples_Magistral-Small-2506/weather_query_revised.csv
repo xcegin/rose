@@ -1,0 +1,101 @@
+text,label,passed_revision
+Nakupenda kwani hujaeleza juu ya hali ya hewa? Sanaa na matatizo yaliyopigwa na mvua zimekuwa manyoya.,weather_query,True
+Kuna mvuli leo?,weather_query,True
+Wapi mtu anayejua vitu vingi kuhusu tabia ya hewa?,weather_query,True
+Kuna uwezekano wa mvuke leo?,weather_query,True
+Mimi na rafiki zangu tunatabiriwa kutembea miguuni na hatujaelewi hewa itakuwa ya namna gani.,weather_query,True
+"Je, ninaweza kujua hali ya hewa ya leo?",weather_query,True
+Hujuije ni baridi au joto leo?,weather_query,True
+Ninapenda jua nini kwenye hali ya hewa leo?,weather_query,True
+"Hujambazi? Niliona mwezi unaonesha nguoni. Je, hutokewa leo?",weather_query,True
+Hii siku ni nini kuhusu hali ya hewa?,weather_query,True
+"Nakutaka kujua hali ya hewa sasa. Je, ni joto vya nyota au baridi kama jangwa?",weather_query,True
+"Hujambo? Ninaruhusu njozi leo. Je, hali ya hewa ni nini leo?",weather_query,True
+Hujambo? Naomba ujibu swali langu. Nenda nini leo? Ninaweza kufanya njia gani?,weather_query,False
+Hujui hali ya hewa leo? Naona mchana unaoneka joto kama vile mbwa anapofyeka.,weather_query,True
+Hujuije kuja na mbili angani leo?,weather_query,True
+"Je, hali ya hewa leo ni nini?",weather_query,True
+"Marahaba! Je, una tabiri ya hali ya hewa leo? Nitashukuru kama utanionyesha mapendeleo yake.",weather_query,True
+Habari za asubuhi? Mimi ninaomba mazungumzo mazuri juu ya hewa leo. Naona ukweli wa hali yote?,weather_query,True
+Naomba ujulisheje hewani alipokua nchi yetu?,weather_query,True
+"Hujambo? Nenda njooni nawe leo, lakini nataka kujua hali ya hewa. Je, itakuwa toka au baridi?",weather_query,True
+Hii asubuhi imekwisha haraka sana na sio na ufahamu wa hewa. Umesikika je na habari za mapema?,weather_query,True
+"Je, mama, hali ya hewa ni sawa leo?",weather_query,True
+Je hali ya anga leo itakuwa na mvua au joto tu?,weather_query,True
+Naomba ujibu: hii asubuhi halijoto inakuwa nini?,weather_query,True
+Hujambo? Nenda njoo na tabia ya hewa leo?,weather_query,True
+"Tafadhali, unaweza kutulambaza juu ya tabia ya hewa ya wiki inayokuja?",weather_query,True
+Unajua mwezi wa Augusti huwa na vikondo gani vya hali ya hewa?,weather_query,True
+Naona joto linatoka kwenye giza la mchana. Naombeni wasele nami hali ya hewa.,weather_query,True
+Leo itakuwa na mvuli au jua? Naona unaeleweka!,weather_query,True
+"Shikamoo bwana. Siku hii ni baridi sana. Je, wewe unajua sababu zake?",weather_query,True
+Unaweza kubahati kuhusu halisi ya hewa ya siku hii?,weather_query,True
+Hujui kama ni joto au baridi leo?,weather_query,True
+"Je, mtandaoni unaweza kuniambie je, kuna mvuli leo?",weather_query,True
+Nitaenda mchezo nje; unaona ni sawa?,weather_query,False
+"Leo ni joto sana,je unaweza kutumia jeremi ya maji ya kushuka na njia yako?",weather_query,True
+"Je, naomba usaidie? Nina hitaji kutambua hali ya hewa ili najeleze kwenye maktaba.",weather_query,True
+Kwa hali gani hewani leo?,weather_query,True
+Hujambo? Nakuuliza hali ya hewa leo. Nawaonekani nitapata mvua au joto?,weather_query,True
+Kuna ajabuja ambayo itatumika kwa hali ya hewa?,weather_query,True
+Nini hali ya hewa leo?,weather_query,True
+"Siku hizi zimekuwa na homa, wewe unaona tabia yake ya hewa",weather_query,True
+Unajua ni joto gani leo? Naomba usaidie.,weather_query,True
+Habari za asubuhi? Nina hatari ya kubakaa nje. Wewe unajua nini hali ya hewa ya siku hii?,weather_query,True
+"Nawapenda siku zenu. Nauliza, je baridi kama hii na mbali ya mji au siyo?",weather_query,True
+Habari ya hewa leo? Kuna nafasi ya uvuvumbuzi au mkondo wa hewa usipokuwa unavyodai?,weather_query,True
+Hebu nionyeshe hewa ya leo? Watendwa wanaambia tofauti.,weather_query,True
+"Tafadhali, wewe umesikia habari ya ukame uliotokea katika eneo la Magharibi?",weather_query,True
+Naomba niambie kama hali ya hewa itasubiri?,weather_query,True
+"Je, hewa leo limesaidia watu walio na shughuli nje? Kama kitambulisho chako kinachohusiana na hewa, unaweza kujuzwa nami?",weather_query,True
+Shikamoo! Unaweza kuniuliza kuhusu hali ya hewa ya siku hii? Nawatakwa kujiandaa vizuri.,weather_query,True
+Habari za asubuhi? Hali ya hewa imepanda je?,weather_query,True
+Kuna nafasi ambayo ninaweza kupata umeme wachafu kuchezesha ujenzi wangu?,weather_query,False
+Hujui vipi hizi siku za Baridi? Kwa upende usikue na paka nyuma!,weather_query,True
+Hali ya anga linaonesha nini leo? Mimi si napendelea kubaki mbivuno.,weather_query,True
+Hali ya hewa leo ni nini?,weather_query,True
+"Hujambo rafiki? Nakusuli na ninaoma kuhusu hali ya hewa leo. Je, je, ni joto vyaani au baridi sana?",weather_query,True
+Unakubali kutulia hali ya hewa ya siku zote za wiki hii?,weather_query,True
+Hii mchana itakuwa na mvuli au joto?,weather_query,True
+Kwani hii ni msimu wa mvua au wapi? Nauliza kwa sababu nimeshuhudia mvua mingi siku iliyopita.,weather_query,True
+Wapende wasikize! Leo nitakuwa darasani hadi usiku. Hebu niweze kubaini hewa ambayo watumishi watakuja nalo.,weather_query,True
+Naomba ujulise hali ya hewa leo,weather_query,True
+"Sikupendelei kwamba nitaelekea nje bila kujua hewa zake. Je, ninaweza kupata taarifa ya kudhaniwa?",weather_query,True
+"Salama rafiki! Nimekumbuka kwamba tunapangulia safari moja, na haja ni kujua hali ya hewa iliyokusudiwa.",weather_query,True
+"Je, ni baridi au joto leo?",weather_query,True
+Tabia ya hewa leo ni je kama ilivyokuwa jana?,weather_query,True
+"Tafadhali, unaweza kuniambia hali ya hewa leo? Naomba ni baridi au joto?",weather_query,True
+Naomba ujibu: Ni joto au baridi leo?,weather_query,True
+Unaweza kufichua ukweli juu ya hewa leo? Ninaehitaji ili nifanye maplani yangu.,weather_query,True
+Unaweza kuambia nami jinsi hali ya hewa itakuwaje kesho?,weather_query,True
+"Asante sana! Leo ilikuwa haraka sana, nilisita shule bila jilete. Ndugu wangu alinifundisha kuogelea katika mvua!",weather_query,False
+"Nakupenda. Wewe unaelewa kama hewa leo limesababisha matatizo mengi. Je, naona ukweli wa hali yako?",weather_query,True
+Ntaratibu hali ya hewa kama itakuwa toza leo?,weather_query,True
+Mwona hewa leo? Ninaelewa vibaya. Karibu usaidie.,weather_query,True
+"Njozi linojaa sasa. Je, hali ya hewa ni nini?",weather_query,True
+"Habari za asubuhi? Nawaambia nitaenda kwenye safari leo, hivyo natafuta maelezo ya hali ya hewa ili nitayeelekeze.",weather_query,True
+Hali ya hewa ni nini leo?,weather_query,True
+"Je, itakuwa na mvua Leo au itakuwa njano?",weather_query,True
+Sasa hewa ni nini? Naona unawezekana kutokea mvua.,weather_query,True
+Unaweza kuniambia jinsi hali ya hewa itakuwa mchana?,weather_query,True
+Habari za hali ya hewa baada ya gesi ilivyokuja?,weather_query,True
+Hujui kama hali ya hewa itakuwa nzuri kesho?,weather_query,True
+Hujambo? Nawaona hii nusu ya mchana kuna mvua au joto?,weather_query,True
+"Je, ninaweza kufanya safari leo? Nakuuliza hali ya hewa.",weather_query,True
+"Shikamoo mama! Naombolela kwa ukweli. Naona upepo unaingia ndani ya nyumba yetu. Je, nini kinachotokea hewani?",weather_query,True
+"Hujambo? Nia yangu ni kuuliza hali ya hewa leo. Je, nini hali ya anga sasa?",weather_query,True
+"Hujambo? Nawaona hivi nzuri leo. Je, ni joto au baridi leo?",weather_query,True
+Unaelezea kama hali ya hewa itakuwa vile leo?,weather_query,True
+Unatakiwa kusema nini kuhusu hali ya hewa baada ya wiki moja? Nimewasumbua kuziangalia.,weather_query,True
+"Habari yako? Leo ninachowapendelea vikwazo vya maji, badala ya jua la kuchoma!",weather_query,True
+Kuna uvukizi wapi leo? Ninawataka kujiuliza.,weather_query,True
+"Kwa upende wake, wewe umesikika kuhusu mvua zilizoanza siku hizi iliyopita?",weather_query,True
+"Leo halijoto imeenda juu kabisa, je hii ndio mchana wa kawaida?",weather_query,True
+"Asante kwa kutulia. Naomba msaada wako: je, hali ya hewa itafaa kuandamana na mitindo yangu?",weather_query,True
+Hujambo? Nenda nini hivi siku hii? Ninaweza kufanya nini?,weather_query,False
+"Je, hivi sasa ni baridi au joto?",weather_query,True
+Naomba nisumbuye ukweli: hivi karibuni baridi imepotea au siyo?,weather_query,True
+Shikamoo! Sasa hali ya anga ni nzuri kama nyota. Naomba tu uwe salimu.,weather_query,False
+Nawapenda naona nini hivi siku ni hewa. Nimepata wasiwasi kuhusu mazingira.,weather_query,True
+Umeambia hali ya hewa leo?,weather_query,True
+Hujambo? Nchi yako ni nini kama hivi siku hii?,weather_query,True

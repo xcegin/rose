@@ -1,0 +1,127 @@
+text,label,passed_revision
+trebuie să micşorez puțin intensitatea zgomotului.,audio_volume_down,True
+"volumul este prea mare, poate-l crești în spate?",audio_volume_down,False
+"volumul este prea mare, poți să-l scotocie un pic?",audio_volume_down,True
+"nu pot suti ce spun din cauza acestui zgomot, te rog reduce volumul -- 
+sunetul e prea puternic, ai putea ajusta volumul mai jos?",audio_volume_down,True
+"vreau ca volumul sa fie mai soft, il poti reduce?",audio_volume_down,True
+"sunetul e prea agresiv, poate l-ai reduce?",audio_volume_down,True
+vreai să micșorezi puțin volumul?,audio_volume_down,True
+îmi poți ajuta să micșor potențialul muzicii?,audio_volume_down,True
+"sunetul este destul de puternic acum, ar fi bine să il reglezi",audio_volume_down,True
+"volumul este destul de puternic, poate-l micșori?",audio_volume_down,True
+"sunetul e prea puternic, micșoară el",audio_volume_down,True
+te rog vino în aer strâmt și micșoară volumul,audio_volume_down,True
+"îmi pare rau, dar sunetul este prea amplu, poate o pot reduce?",audio_volume_down,True
+"sunetul e prea puternic, vreau ceva mai calmutat",audio_volume_down,True
+"îmi pare rău, dar muzica e prea aglomerată, poți să o liniști un pic?",audio_volume_down,True
+dau doar un pic mai puțin de volum,audio_volume_down,True
+"volumul este prea mare, poate-l scotii?",audio_volume_down,True
+请允许我纠正最后一个句子使其更自然地贴合主题并保持一致性:,audio_volume_down,False
+pot cere tu sa scadi ușor volumul?,audio_volume_down,True
+"sunetul e prea agressiv acum, poate îl potem micşora pe volum?",audio_volume_down,True
+poti ajusta un pic volumul pentru a fi mai confortabil?,audio_volume_down,True
+"sunetul e destul de puternic acum, vrei să-i dai o scădere?",audio_volume_down,True
+te rog micsoră volumul un pic,audio_volume_down,True
+îi dai pe mute sau cel putin o treapta din jos pe volum,audio_volume_down,True
+"volumul este prea puternic, poate-l crești mai puțin?",audio_volume_down,False
+"atentie, e prea puternic sunetul, micsoara el va rog",audio_volume_down,True
+dau din spate butonul pentru a reduce decibelii.,audio_volume_down,True
+"îmi pare rau dar muzica e prea puternică, poți să o micșori?",audio_volume_down,True
+dai un pic mai jos cu volumul,audio_volume_down,True
+"volumul este destul de mare, poți să-l micșori?",audio_volume_down,True
+"dai volumul mai jos, se aude foarte bine chiar și afară",audio_volume_down,True
+"dă volumul în jos un pic, nu?",audio_volume_down,True
+"volumul este prea mare, poate-l scoti?",audio_volume_down,True
+"volumul este prea mare, poate-l scii?",audio_volume_down,True
+"vreau ca sunetul sa fie mai soft, poti ajusta volumul?",audio_volume_down,True
+"volumul este destul de mare, poate il scii?",audio_volume_down,False
+trebuie să reducem intensitatea sunetului.,audio_volume_down,True
+"îmi pare rau dar sunetul e destul de puternic, ar zice ai putea reduce mânca?",audio_volume_down,True
+"micșoară volumul mult
+trebuie să reducem foarte mult nivelul sunetului
+ajustez setările astfel încât să scad maxim volumul
+nu am nicio nevoie de atâta intensitate sonoră
+îmi pare rău dar trebuie să aduci pe volum la minim
+arați volumul pana devine uimitoare și apoi încă câteva clipeși",audio_volume_down,True
+"volumul este destul de mare, poți să-l scoti?",audio_volume_down,True
+"scotete o treaptă volumul, vă rugăm",audio_volume_down,True
+"sunetul e prea puternic acum, vrei sa-l reglezi?",audio_volume_down,True
+"volumul este prea mare, poti sa-l scoti?",audio_volume_down,True
+"îmi pare rau, ai putea reduce puțin volumul?",audio_volume_down,True
+te rog vino pe partea neagrului și reduce-vom puțin volumul,audio_volume_down,True
+"mai bine micșoară volumul destul
+poti ajusta decembrie puțin nivelul sonor?
+face asta un pic mai soseal, nu crezi?
+atentege volumul pentru ca sunt distrat
+nu pot asculta atât de mult, arunca-și volumul în spate
+aprimă butonul care micșorează zgomotul",audio_volume_down,True
+"volumul este prea mare, poate-l și-și scadere?",audio_volume_down,True
+redu volumul cât ai putea pentru că sunt distrat de zgomotul atât de mare,audio_volume_down,True
+dă-mi volumul mai ușor,audio_volume_down,True
+"sunetul e prea puternic acum, poate ar trebui să-l micșorem?",audio_volume_down,True
+dau drumului volumul un pic mai jos,audio_volume_down,True
+"sunetele sunt foarte mari, ar trebui să le micșorem pe volum.",audio_volume_down,True
+"sunetul e prea puternic, vreau ceva mai rece",audio_volume_down,True
+"volumul este prea mare, poți să-l scoti?",audio_volume_down,True
+te rog reduce-vom decuplarea sonorului,audio_volume_down,True
+"mai puțin zgomot, te rog scadere volumul muzicii.",audio_volume_down,True
+dai un pic mai mic volumul te rog,audio_volume_down,True
+redu volumul ca am nevoie de pace,audio_volume_down,True
+"volumul e prea puternic, ar zice-mi cum o fac sa il scad?",audio_volume_down,True
+poti sa scoti o mica parte din volum?,audio_volume_down,True
+trebuie să scad volumul pentru că mă deranjează câtva,audio_volume_down,True
+dă un pic mai jos volumul,audio_volume_down,True
+"sunetul e prea aglomerat, micșoarile-l te rog",audio_volume_down,True
+te rog reduce volumul câtva,audio_volume_down,True
+"volumul este prea tare, poate o să-l aduci în spate?",audio_volume_down,True
+te rog micșoreze nivelul de zgomot din cameră,audio_volume_down,True
+am nevoie ca tu să micșorezi intensitatea sunetului,audio_volume_down,True
+"îmi pare rau, dar muzica e prea tare, poți sa o faci mai rece?",audio_volume_down,True
+reduce-vom mult volumul pentru ca sunt într-o zonă cu restricții acustice,audio_volume_down,True
+"volumul este prea mare, poate-l scadi?",audio_volume_down,True
+poti sa setezi volumul pe o valoare mai mica?,audio_volume_down,True
+"volumul este prea mare, poate-l scotocesti din stanga?",audio_volume_down,True
+dau din spate setarile si vreau ca tu sa mica ai volumul,audio_volume_down,True
+"nu aud destul de bine, dar ar trebui să nu fie atât de tare",audio_volume_down,True
+dai un pic mai jos cu volumul sîrbele-mi,audio_volume_down,True
+"trebuie să reducem volumul, poți ajuta?",audio_volume_down,True
+"te rog scade muzica, e destul de tare",audio_volume_down,True
+vreaimi sa scapi cu ochii de mine? Atunci micșoară un pic volumul!,audio_volume_down,False
+"dă o mână de jos cu volumul, nu aud bine",audio_volume_down,True
+"volumul este prea mare, te rog reduce-l
+dă o dată volumul mai jos
+trebuie să scadi puțin volumul
+te rog micșorează ușor volumul
+nu pot asculta pentru că e prea tare, vreau ceva mai rece
+sunetul e prea puternic, poate ar trebui să l-augem?",audio_volume_down,True
+"sunetul e prea puternic, vreau ceva mai discreet",audio_volume_down,True
+"volumul este prea mare, micșoră-l
+te rog scadere volumul ca e prea puternic
+mai vrea sa fie uscatuitor, poti face sa fie mai calmint?
+micșoreaza neaparat volumul stativei
+trebuie sa reduci semnificativ volumul telelui
+dau pe minus pentru a reduce volumul",audio_volume_down,True
+"dă jos cu volumul, e destul de tare",audio_volume_down,True
+"trebuie să micșorezi volumul
+volumul este prea mare, reduce-l te rog
+dă o dată jos cu volumul
+îmi pare rau dar e necesar să scad volumul
+te rog seteze volumul pe valoarea minimă posibilă
+sunetul este prea puternic, poate să iasăm în regulă acum?",audio_volume_down,True
+dă o treacută la volum,audio_volume_down,True
+"vreau sa fie ușor și relaxant, poti sara volumul pe stângă?",audio_volume_down,True
+te rog pune pe minim volumul,audio_volume_down,True
+"nu pot să-mi ascult conversatia, ar trebui s-o reduci pe volum",audio_volume_down,True
+am nevoie ca tu sa-și micșorezi volumul un pic,audio_volume_down,True
+poti sa reduci intensitatea sunetu?,audio_volume_down,True
+"dau drumol pe volum acum, dar ar fi bine dacă e și mai rece",audio_volume_down,True
+"dacă poți, reduce ușor volumul radio-ului.",audio_volume_down,True
+"vreau sa fie mai calme, v-a rugăm sa aduci volumul la minim posibil",audio_volume_down,True
+"îmi pare rau dar muzica e prea tare, poți o micșora?",audio_volume_down,True
+va rugam ajustati volumul spre stanga. 更正以确保完全相关和准确：,audio_volume_down,True
+"volumul este prea mare, reduce-l te rog",audio_volume_down,True
+"volumul este prea mare, micșoară-l",audio_volume_down,True
+dă un pic mai jos volumul te rog,audio_volume_down,True
+trebuie să micșoar volumul mult,audio_volume_down,True
+"sunetul e prea puternic acum, vrei să-l aduci în regulă?",audio_volume_down,True

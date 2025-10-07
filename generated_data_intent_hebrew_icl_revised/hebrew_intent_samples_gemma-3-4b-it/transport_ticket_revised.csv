@@ -1,0 +1,101 @@
+text,label,passed_revision
+"מחפשת כרטיס טיסה ארצי למכולת, כמה יעלה?",transport_ticket,True
+תן לי פרטים על קווי אוטובוס מחיפה לראשון לציון.,transport_ticket,True
+האם יש עדיפים על חברות הסעות בין עירוניות?,transport_ticket,False
+מה המחיר של כרטיס טיסה לבאר שבע?,transport_ticket,True
+האם יש לכם כרטיסים זמינים לכיוון חיפה מחר בבוקר?,transport_ticket,True
+איך אפשר למצוא כרטיסים זולים לנסיעה מאילת לתל אביב?,transport_ticket,True
+צריך כרטיס מיוחד לכדורגל בירושלים - איזה אפשרות הכי טובה?,transport_ticket,False
+אני מעוניין בהזמנת כרטיס דיגיטלי לחברת אל על לברזיל.,transport_ticket,True
+האם יש מחר כרטיסים פנויים לכיוון קיבוץ געש?,transport_ticket,True
+תן לי פרטים על קווי אוטובוס מחיפה לדרום אחר הצהריים.,transport_ticket,True
+איך אפשר למצוא כרטיסי דיזינר לכיוון דרומה?,transport_ticket,True
+האם יש לך כרטיסים זולים לנמל התעופה בן גוריון?,transport_ticket,True
+מחיר של כרטיס טיול יומי לחוף דרום?,transport_ticket,True
+מחפשת כרטיס מעבורת מפוננטה לעיר דייוויד.,transport_ticket,True
+אני רוצה להזמין כרטיס דיזינר מתרגשת לחיפה,transport_ticket,True
+אני מעוניין ברכישת כרטיס נחשול לנועה לתיירים לחו״ל - איזה יעזור לי הכי טוב?,transport_ticket,True
+איך אני יכול להזמין כרטיס דיגיטלי לספינקס?,transport_ticket,True
+תן לי את כל האפשרויות של קווי אווטובוס לחיפה מחר.,transport_ticket,True
+"אני מעוניין בתירוץ לנמל בתעופה בן גוריון, מחר",transport_ticket,True
+אני מעוניין להזמין כרטיס דיזינר לכיוון אחד מחולון לתל אביב.,transport_ticket,True
+האם יש לך כרטיסי נוסעים ברכבות בין בית שאן לתל אביב?,transport_ticket,True
+"רוצה להזמין כרטיס משדה התעופה לראשון לציון, נא.",transport_ticket,True
+תן לי פרטים על קווי אוטובוס מחיפה לגילון.,transport_ticket,True
+איך אוכל לקנות כרטיס נוסעים באוטובוס?,transport_ticket,True
+מחפשת כרטיס טיסה הלוך ושובה ממזרח אירופה לישראל.,transport_ticket,True
+איך אפשר למצוא כרטיסים זולים לנסיעה מחיפה לדרום?,transport_ticket,True
+איך מוצאים כרטיסי אוטובוס לבאר שבע?,transport_ticket,True
+איך מוצאים כרטיסי אוטובוס לחיפה?,transport_ticket,True
+איך הזמנת כרטיס דיזינלנד?,transport_ticket,True
+מה הדרך הכי מהירה לקבל כרטיס נסיעה לאילת בפעם הבאה שאני נוסע?,transport_ticket,True
+איך אפשר למצוא מחירים זולים לכרטסים לספיר?,transport_ticket,True
+מחפשת כרטיס מרוכז לשבוע כולו - תל אביב-ירושלים,transport_ticket,True
+איך אני יכול למצוא כרטיסי דיזינר לנתניה?,transport_ticket,True
+מחפשת כרטיס דיזינר לכיוון אחד ממצרים.,transport_ticket,True
+אני מחפשת כרטיס טיסה הלוך ושובה לעמאן בתחילת החודש.,transport_ticket,True
+"מצאתי כרטיס משפחתי לספארי, איזה זמן יציאה יש היום?",transport_ticket,False
+מה המחיר של כרטיס דיגיטאלי למצפה רמון?,transport_ticket,True
+אבקש כרטיס נסיעות משדה התעופה בן גוריון לברלין בתאריכים 15-20 באפריל.,transport_ticket,True
+האם יש לך הנחות על כרטיסי נוסעים בתחנת הרכבת המרכזית?,transport_ticket,True
+"תן לי פירוט על קווי אוטובוס ישירים מת""א לבאר שבע",transport_ticket,True
+איך הזמנת כרטיסים למטוס?,transport_ticket,False
+"מצאתי כרטיס טיסת פנים, האם תוכלו להציג לי פרטים נוספים עליו?",transport_ticket,True
+"צריך להזמין כרטיס מוצא למכולת, איזה קווים אפשר לעשות?",transport_ticket,True
+אני רוצה לקנות כרטיס דיזינר לספרד ב-15 ביולי,transport_ticket,True
+אני מעוניין להזמין כרטיס נוסעים לספינת פירות מהנמל הישראלי.,transport_ticket,False
+איך הזמנת כרטיסי דיזינר לכיוון דרומה?,transport_ticket,True
+יש לכם כרטיסים פנויים לכיוון דרום הארץ היום?,transport_ticket,True
+האם יש לך כרטיסים פנויים לנמל התעופה בן גוריון לכיוון וינה ב-15 באפריל?,transport_ticket,True
+"מחפשת כרטיס נסיעות בין-עירוני - תל אביב לראשון לציון, ביום חמישי הקרוב.",transport_ticket,True
+תן/י לי אפשרות למצוא כרטיסים זולים לנסיעה מחיפה לדרום?,transport_ticket,True
+"הזמן לי כרטיס טיסה הלוך ושוב לפרנסיה, כולל ביטחונים.",transport_ticket,True
+איך מוצאים כרטיסים זולים לנמל תעופה?,transport_ticket,True
+האם יש לך מחירים על כרטיסי סירה לגדה המערבית?,transport_ticket,False
+"מחפשת מוניות משדה התעופה לראש העין, מה המחירים?",transport_ticket,False
+"מחפשת כרטיס מוצא לנתניה בתחילת השבוע הבא, דחוף!",transport_ticket,True
+צריך למצוא קרון פנוי במועדון הרכבות היום.,transport_ticket,False
+צריך לקנות כרטיס למלון בקיבוץ געש,transport_ticket,False
+האם יש מחר כרטיסים פנויים לכיוון חיפה?,transport_ticket,True
+איך אני יכול לחפש כרטיסי ספינר?,transport_ticket,True
+מה המחיר של כרטיס מוצא לנמל התעופה?,transport_ticket,True
+אני מחפשת חבילת נסיעות משדה התעופה עד עכו ברכב שירות.,transport_ticket,True
+האם יש מוניות שמציעות השכרות יומיות בתל אביב?,transport_ticket,False
+רוצה להזמין כרטיס דיזינר לאילת - מחר בערב,transport_ticket,True
+האם יש לכם מבצעים על כרטיסי דיזינר לבאר שבע?,transport_ticket,True
+תן לי פרטים על קווי נחשול בקו בין דוד וראש העין,transport_ticket,True
+מה המחיר של כרטיס מוצא לנתב גיא בעוד שעת דקה?,transport_ticket,True
+הראה לי את כל הטיסות היוצאות מעכשיו מבנת דויד בן גוריון לכיר אל פאתר.,transport_ticket,True
+האם יש לך כרטיסים פנויים באוטובוס משדרות לראשון לציון הערב?,transport_ticket,True
+האם יש לך כרטיסים זמינים לספינת הנופלים הפראונית באילת?,transport_ticket,True
+איך אני יכול למצוא כרטיסים זולים לנמל תעופה בן גוריון?,transport_ticket,True
+האם יש לך המלצות על חברות שממכירות כרטיסי טיול משדות התעופה בישראל?,transport_ticket,False
+תן לי פרטים על פיילוטרים מחיברת ארץ ישראל,transport_ticket,False
+האם יש מוניות שמציעות הנחה על נסיעה משדה התעופה לכיוון מרכז הארץ?,transport_ticket,False
+אני מעוניין בהזמנת כרטיס מסחרי לטיסת חיבור מאילת-ישראל - האם ניתן?,transport_ticket,True
+מה המחיר של כרטיס מוצא לגדה המערבית?,transport_ticket,True
+איך אפשר למצוא כרטיסים זולים לנסיעה משדה התעופה של בן גוריון?,transport_ticket,True
+צריך למצוא כרטיס טיול משדה התעופה לראשון לציון.,transport_ticket,True
+תן/י לי אפשרות למצוא כרטיסים זולים לנסיעה מחיפה לוילהלמה.,transport_ticket,True
+תבדקי אם אפשר להזמין כרטיס נוסעים לספיר.,transport_ticket,True
+"אבקש הזמנת כרטיס משדה התעופה לראשון לציון, כולל איסוף מטען.",transport_ticket,True
+"האם יש לך כרטיסים פנויים בקו חיבור בין נתניה ות""א?",transport_ticket,True
+איך אפשר לקנות כרטיס אוטובוס לבאר שבע?,transport_ticket,True
+הזמן לי כרטיס נוסעים סדיר לראש העין בשעה 8:00 בבוקר.,transport_ticket,True
+רוצה להזמין חופשה עם טיסות הלוך ושוב למצרים,transport_ticket,False
+תן לי את כל הכרטיסים הזמינים לנסיעה מחיפה לדרום?,transport_ticket,True
+אני מעוניין ברכב שכירות עם מושגים ודרכון לטיול של שבועיים בתיירות.,transport_ticket,False
+אני רוצה לקנות כרטיס דיזינר לכיוון דרום,transport_ticket,True
+מחיר לכרטיס מוצא לגדה המערבית מחיפה,transport_ticket,True
+האם יש לכם כרטיסי דיזינר לספינקס?,transport_ticket,False
+האם יש לך כרטיסים פנויים באוטובוס לנתניה מחר בבוקר?,transport_ticket,True
+איך ניתן לחפש כרטיסי דיזינר לנתב גיא בעוד שעה?,transport_ticket,True
+אני מעוניין ברכב שכור עם נהג ממלון דן בתל אביב לנמל תעופה בן גוריון.,transport_ticket,False
+מצא לי כרטיסים זולים לכיוון חיפה מחר.,transport_ticket,True
+מה המחיר של כרטיס טיסה לוונציה בחודש הקרוב?,transport_ticket,True
+איך קונים כרטיס אוטובוס לספנקס?,transport_ticket,True
+מחיר לכסף עולה בין חיפה לתל אביב באוטובוס?,transport_ticket,True
+רוצה להזמין כרטיס משדה התעופה לחיפה,transport_ticket,True
+תן לי מחירים של כרטיסים לספנסרדית,transport_ticket,True
+"מחפשת כרטיס נסיעות באוטובוס בין בית חיל עד עכו, בבקשה.",transport_ticket,True
+תן לי לחפש כרטיסים לספינקס בדצמבר,transport_ticket,True

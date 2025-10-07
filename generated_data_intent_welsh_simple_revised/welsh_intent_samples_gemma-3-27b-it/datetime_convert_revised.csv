@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Os hoffech chi droi ""y nos Sadwrn nesaf"" i ddyddiad penodol felly rydym wedi bod yn cytuno ar unrhyw ambiguity - sut ydych chi’n mynd ati?",datetime_convert,True
+Sut alla i newid amser o 3:30 PM (pm) i system 24 awr? Mae angen arna i fod yn sicr amdano.,datetime_convert,True
+"Mae gen i dyddiad yn y fformat Americanaidd – Ionawr 3rd, 2025. Alla i gael hynny drws i fformat Dyddydd Mawrth, 3 Ionawr 2025 os pla?",datetime_convert,True
+Faint o droi ydyw rhwng Awst 1af a Medi 7fed? Rwyf eisiau gweithredu rhywfaint o gyfrifiadau gyda'r gwahaniaeth mewn diwrnodau.,datetime_convert,True
+"Mae gen i'r stamp amser hon, ""2024-03-20T10:00:00Z"". A ellai diweddariad eich darparu mewn fformat “Dydd, Mis Rhifau Blwyddyn Amser”? Efallai “Mercher, 20 Mawrth 2024 10:00 AM”.",datetime_convert,True
+"Angen fyroedd arall gan imi geisio adnewyddu tysteb carwr. A gaf ddewis dyddiad penodedig sydd ar bapur ym mis Gorffennaf, ail wythnos o’r mis ac wedyn troi’r un fath i’r fformat dyddydd / mis / flwyddyn? Bydda mor heulog.",datetime_convert,True
+"Angen i mi gyfrifo diffygion rhwng dyddiadau, er mwyn gweld pob wythnos yn llwyr. Os ydwyf yn dewis dyddiad trwy’r wybodaeth calender, ga i eich atebion yng ngeiriau syml? Beth wella i wneud, pa fformad dyddiad y pori i?",datetime_convert,True
+Angen fy moddwn i adnewyddu dyddiad ganwyd sydd wedi'i gofnodi fel 'pedair ugain Mawrth dau mil ac wyth'. Sut alla i droi hwnnw i fformat standard?,datetime_convert,True
+Sut allaf newid amser 3:15pm i amser milwrol (24 awr)?  Rwy’n ceisio llenwi ffurflen ac rydw i wedi mynd yn wallgofio.,datetime_convert,True
+Beth yw Tachwedd yr ail fercher ym 2023 yng Ngwyddeleg? Angen i roi’r digwyddiad hwnnw ar wefan Gymreig hefyd.,datetime_convert,True
+Sut alla i newid amser o 14:30 (awyr y prynhawn) i system 24 awr? Mae angen arna i fod yn sicr amdano.,datetime_convert,True
+"Fyddwch chi'n barod i droi 'Rhagfyr 25fed' yn rhif blwyddyn, mis ac ymdrech felly? Rwy'n ceisio llenwi ffurflen digidol.",datetime_convert,True
+"Angen help gyda thrawsnewidiad amserlen! Sut alla i adrodi ""Ionawr 1af"" i fformat degwm llawn? E.e., 2024-01-01.",datetime_convert,True
+"Yn ogystal â'i roi nhw yng ngofalon fy nghydweithiwr, gallwch chi droi'r dyddiad ganwyd hwnnw – 8 Mai 1988 - i fformât ISO 8601, sy’n rhoi blwyddyn-mis-diwrnod? Rwy'n ceisio defnyddio ef mewn system ddewislen.",datetime_convert,True
+"Faint yw naw nos wedi gorffen ar Fedi 5ed mewn digidau o heddiw (Medi 12eg)?  Anfonwch ateb drwy briodwedd neges, os pla.",datetime_convert,True
+"Rydw i'n ceisio adnewyddnu ein cronfa data, ac rydym ni’n defnyddio ffomatau dyddiad gwahanol. Unwaith eto, beth yw'r goruchafiaeth i drechu ""Iawn 8fed 2024"" i ""08/01/2024""? Rydan ni’n ofni bod camgymeredigaeth yn digwydd.",datetime_convert,True
+"Angen help! Sut alla i sicrhau bod yr unedau oriau yn cael eu dangos fel blaen-arweinydd zero os yw nhw yn llai na deg mewn fformad newydd? E.g., ""9"" -> “09”.",datetime_convert,True
+"Mae gen i ddim deall yr amseroedd America. Os dywedant “June 8th”, faint sydd rhyngrwynt mewn diwrnod / mis / blwyddyn?",datetime_convert,True
+"Felly dw i’n cael problem gydag API sy’n rhoi dyddiau fel “Ionawr 01, 2024”. Dwi’n hoffai fod ganddo fel “01/01/2024” er mwyn ei brosesu’n haws.  Ydw camgyfrif neu ddull i gymhathu hwnna?",datetime_convert,True
+Mae gen i ddim beth wnel i newid yr union amser ‘Chwe ateb chwaraewyr’ i UTC+1. Gallwch eich helpu fi? Mae hynny'n bwysig iawn.,datetime_convert,True
+"A hoffwn ddarganfod sut i wneud trosiannell o ‘Chwe mis ar ôl Ionawr 1af, 2024’ i ddyddiad penodol.  Gallwch chi helpu fi gyda hynny?",datetime_convert,True
+"Pryderais diwrnod ganrifol ar gyfer digwyddiad – Mawrth 8fed, 2024. A allwn weld yr un dyddiad mewn fformat ISO 8601 (yyyy-mm-dd)? Diolch.",datetime_convert,True
+Faint munudo mae rhwng 7am ar Ddydd Iau nes 14:00 ar Fedyddwrn? Rwyf eisiau gwerthuro faint o adeg rydw i wedi ei phlanio.,datetime_convert,True
+"Sut alla i drosi amser ‘14:30’ (awyr y prynhawn) i system 24 awr, os gwelwch yn dda? Mae angen arna i ddewis yr opsiwn hwnnw mewn sawl cais.",datetime_convert,True
+"Anghenus yw trosglwydo'r dyddiad ""Ionawr gyntaf"" i fformât ISO 8601 os gallwch, er mwyn defnyddio gyda system ni.",datetime_convert,True
+Rwy'n flino â chyflunio data ac rhaid imi roi dyddiau i ffrydio rhwng fformât YYYYMMDD a DD/MM/YYYY. Allech chi adrodi rhywfaint o cod Python neu algorithm syml i wneud hynny?,datetime_convert,True
+"Dw i’n treulio data gan ddefnyddio ffynhonnell Ewropeaidd sy’n defnyddio fformat 24 awr. Allech chi gefnu pob manylion amser i fformatau 12awwr gydag ‘am’ / ‘pm’, please?",datetime_convert,True
+"Ydy modd trosi ‘Ionawr 1af, 2024’ i fformat ISO 8601 (yyyy-MM-dd), pla? Rhaid iddo fod yn gywir iawn.",datetime_convert,True
+"Gallwch chi sicrhau bod pob dyddiad yn ein cronfa data bellach yn cael eu recordio fel Dydd Mawrth, 1 Ionawr 2025, hyfryd? Efallai script bach?",datetime_convert,False
+Sut alle wn i drosi amser ‘14:30’ i system 12 awr gyda PM neu AM? Mae angen arna i efo hynny erbyn bore yma.,datetime_convert,True
+"Gallai di roi'r dyddiad ""Mawrth 15fed” mewn rhifynnau unigol os pla? Rydw i eisiau dim ond 15 er enghraiff.",datetime_convert,True
+"Rydw i eisiau gwasanaeth sy'n troi dyddiadau ganlynol i fformad wythnos / dyddiad mis / flwyddyn: 01/01/2025, 15/07/2024 & 31/12/2023. Faint fydda hynny'n costio?",datetime_convert,True
+"Faint o munudau mae rhwng ‘Ionawr 5ed’ a ‘Chwefror 1af’? Rwyf eisiau gwybod yr amser cywir, efallai gyda chyfrifdiwr on-lein?",datetime_convert,True
+"Mae gen i angen gwybod sut i droi’r dyddiad ""2024-07-18"" i fformad mis/dydd/blwyddyn – ble mae Iorwerth yn ei hoffi. Rhaid iddo fod yn hawbus!",datetime_convert,True
+"Faint o amser y caiff ef neu fi i newidio dyddiad o Safon ISO 8601 (e.e., 2024-01-10T14:30:00Z) i un sydd yn dangos dim ond diwrnod, mis, flwyddyn – e.e., 10/01/2024? Oes modiwl neu wefan rywfath ydw i'n gallu defnyddio?",datetime_convert,True
+"Beth yw'r goruchafiaeth i droi ""Dydd Llun, Ionawr 1il, 2024"" yn stamp amser Unix? Rwy’n ceisio codio rhywfaint o data.",datetime_convert,True
+"Mae gen i dymor amser: ""17:30"". Alla'i newid hwnnw i fformad 24 awr porthiant gyda chanolbwynt ar y munudau – e.e., “17:30”?  Rhaid i mi sicrhau bod yr API yn derbyn hynny.",datetime_convert,True
+Faint yw 15 Ionawr 2025 mewn rhifau romaneg? Rwy’n ceisio ysgrifennu llythyr swyddfaidd ac mae e gwych os gallwch helpu.,datetime_convert,False
+"Os wyt ti’n meddwl bod 'Ebrill 20, 2024' yn iawn, a allech chi droi ef yn ddewislen paneli gyda’r blwyddyn cyntaf, wedyn y mis, ac yna’r diwrnod? Rydw i’n geisiio codio data.",datetime_convert,True
+Mae gen i ddim sicr sut i ysgrifenno ‘Awst 3ydd’ fel yma: YYYY-MM-DD. A allech chi helpu fi gyda hynna? Rydych chi'n gweld beth rydw i'n ceisio ei wneud?,datetime_convert,True
+"Faint yw 5 diwrnod ar ôl y 7fed o Ebrill mewn fformat ddwy degwm – e.e., 08/04/2024? Rwy’n ceisio trefnu cyfarfod.",datetime_convert,True
+"Mae gen i angen trosglwyd y dyddiad 'Ionawr 1af, 2024' i rifau – ble allaf ddod o hyd i hynny?  Rydw i eisiau ‘01/01/2024’.",datetime_convert,True
+Angen i mi sicrhau bod pob dyddiad wedi'i fformadfel ISO 8601 (YYYY-MM-DD). Sut alla i wneud hwnna gyda 'Medi 7fed'?,datetime_convert,True
+"Os gallai rhywbun droi 'Ionawr 1st' i fformat dyddiau Cymraeg llawn ('Unfed Ionawr'), bydda'n falch iawn.  Mae fy nhystlywyd yn ofynnodd am y dull hwn.",datetime_convert,True
+"Mae gennyf dyddiad yn y fformat ISO8601 ('2024-03-12T14:30:00Z'). Alla i weld yr un fath o ddyddiad ond gyda chydig o fuddiannau Cymreag – dydd, mis, blwyddyn ganlynwyd gan amser lleol?",datetime_convert,True
+"Mae gen i angen trosglwydo amser gan 24 awr i 12 awr gyda PM/AM.  Os yw hi’n 15:30, dw i eisio weld '3:30 PM'. A allwch ddangos yr enghraifft hwnnw os pla? Diolch.",datetime_convert,True
+Sut alla i newid amser '9:30pm' yn ystod yr haf (BST) i amser 24 awr? Diolch.,datetime_convert,True
+"Os nad rhy annwnbyd, allwch chi ddweud beth yw 9 awr fore EST mewn amser Cymru, neu roi hyny nhw mewn fformat 24-awhr?",datetime_convert,True
+"Faint o munudau mae rhwng '9:00 AM' a '11:45 PM', neu allaf eich ofyn amdano mewn fformat penodol fel e.e., cyfanswm minitau? Rydw i'n ceisio cynllunio taith.",datetime_convert,True
+Ydy modd trosglwydo ‘Nos Fercher’ i eiliadau? Dwi'n datblygu cod ac rydw i'n methu dod o hyd i ffôn sy'n gallu eich ateb.,datetime_convert,True
+"Sut allaf newid amser '14:35' (awyr o dan) i fformat 24 awr, os gwelwch yn dda? Mae angen arna i fod yn sicr amdano.",datetime_convert,True
+"Fyddwn yn hoffi gweld 9am BST trosglwyd i UTC. Beth yw’r amser honno, os gwelwch yn dda? Rydw i'n geisió trefnu cynhadledd gyda pherson sydd mewn amseroedd wahanol.",datetime_convert,True
+"Fydda hi'n bosibl trosglu 'Dyfri nesaf' i'r dyddiad penodol, sef rhif y diwrnod o fewn Marweth? Rwy'n ceisio gwneud archebion.",datetime_convert,True
+"Sut allaf newid amser '9:30am' i system 24 awr, plîs? Mae angen arnaf nhw mewn fformat milwrol hefyd, os yw hynny'n bosibl.",datetime_convert,True
+"Sut alla i sicrhau bod ‘7pm’ wedi ei droi’n 19:00 mewn fformat 24 awr, please? Rwy'n ceisio trefnu cyfarfod.",datetime_convert,True
+"Yn ogystal â chroeso cynnes, allwch chi droi “Mehefin” i rif ei threfnu yng nghylg calendr? Rydw i’n ceisio llenwi papurau.",datetime_convert,False
+"Beth yw’r ailfedyddiaeth GMT o “7pm” ym Mhrasili (Brasilia)? Anfonwch atebion yn ôl amser lleol Brasil, os pla.",datetime_convert,True
+"Angen i mi gael y wythnos o’r wythnos sy’n dechrau ar 8 Mawrth 2024 wedi ei rhestru fel ""Dydd Llun - Dydd Sul"".  A gaf fi gofyn sut fydda hynny?",datetime_convert,True
+"Mae fy nghalendr wedi ei osod i UTC+1. Alla i gael '7 Gorffennaf, 2024, 10:00' droshi i Orsaf Amser America New York (UTC-5) chwi?",datetime_convert,True
+"Mae gen i angen sicrhau bod pob dyddiad yn ein system wedi'i fformateiddio fel mis / dyddydd / flwyddyn (e.e., 03/08/2024). Sut alla i wneud hynny’n awtomatig? Mae pawb yn gweld nhw’n wahanol ar eu cyfryngau.",datetime_convert,True
+Sut alla i newid ‘Dydd Mercher nesaf am 3pm’ i ddyluniad dyddiad ISO (YYYY-MM-DDTHH:mm:ssZ)? Mae angen arna i hynny ar gyfer system digidol.,datetime_convert,True
+"Angen imi adnewyddu'r cyflwyniad; ble allaf greu’r dyddiad 'Ionawr yr unfed', 2025, yn gywir iawn i fformāt rhifo mis / dyddiad / blynedd? Rydwan wirion yn dibyniafu ar hynny.",datetime_convert,True
+Beth yw’r goruchaf i newidiwch amser 9pm i fformat milwrol (e.e. 21:00) ? Dw i’n dysgu sut mae modd ysgrifennu rhestr atgoffaethau effeithiol.,datetime_convert,True
+Mae gen i ddyddiad mewn fformat ISO (2023-10-27) ac rydw i eisiau ei weld fel dd/mm/rrrr. Alla chi helpu gyda hwnnw os gwelwch yn nha?,datetime_convert,True
+Sut alla i gael yr amser “14:30” wedi’i droedi’n fformat 12 awr? Efallai fel ‘2:30 pm’? Mae angen arna i hynny er mwyn gwneud cais.,datetime_convert,True
+"Faint o ddewis mae gennych chi wrth newidio diwrnod ‘Dyfri’ i rif (e.g., 5 = Dyfri)?  Rwy’n ceisio codio data.",datetime_convert,True
+"Anghofiais i gael eich geni fis Gorffennaf, ond beth oedd y dyddiad penodol? Gallwch chi ei droi’n flwyddyn-mis-dydd er mersi? Rhaid imi gofnodi’r flwyddpen hebwallt.",datetime_convert,True
+"Sut allaf newid amser ‘7:30 PM’ i fformat milwrol (e.e., 19:30)? Mae angen arna i gyfrifo rhywbeth gyda nhw.",datetime_convert,True
+Ydych chi’n medru trosi ‘5 minutes past ten AM’ i fformat 24-or gyda eiraill? Fel “10:05”? Rydw i’n mynd i rannu gyda chydweithiwr sydd dim yn siarad Cymraeg.,datetime_convert,True
+"Sut alla i newid amser “9:30pm” i’r fformat milwrol (e.e., 21:30)? Mae angen arna i'n sydyn!",datetime_convert,True
+Sut alla i gael dyddiau fel “1af Ionawr” wedi ei droi’n ‘01/01’? Rwyf eisio cael rhestr hir o ddyddiadau i’w ail-fformateiddio ac mae gandrylliedig iawn gwneud hynny â llaw. Ydych chi’n gallu helpu gyda rhywbeth awtomatig?,datetime_convert,True
+Faint mae 7pm yn ei werth mewn amser milwrol (neu amser 24-ora)? Rwyf wedi cael problemau gyda hyn.,datetime_convert,True
+"Sut allaf gael dyddiad 'Chwefror 29ain', 2025 wedi ei droi i fformat ISO 8601 (YYYY-MM-DD)? Rwy'n ceisio cadw cofnodion digidol.",datetime_convert,True
+Beth fydda i’n ysgrifennu os dw i’n ceisio nodi Mawrth y flwyddyn diweddarach fel “03/yr trefniant hwnnw”?  Mae’n pwysig bod yr ail ran yn cywir.,datetime_convert,True
+Faint mae pump o’r gloch fore yn gwneud mewn munudau? Rwyf eisiau gwerth niferol er mwyn ei fewnoli i ddatafas.,datetime_convert,True
+"Sut alla i drosi amser ‘9:30pm’ i fformat 24 awr, plîs? Mae angen arna i fod yn sicr o’i gywirdeb.",datetime_convert,True
+"Beth wnaiff ‘dros nos’ os nad oes dim cyflymder penodol? Ydw e’n dewis rhwng 12awyr a 6yb, neu rywun sy'n gwahaniaethu?",datetime_convert,True
+"Os gwelais ti 'Rhagfyr 25', sut allech chi ysgrifennu hwnnw fel ‘25/12’?  Rydw i’n ceisio gweld pa mor hawson y gallwch chi ddod â nhw at ein gilydd.",datetime_convert,True
+Rwy'n geisio adrodi tymor chwaraion sydd yn dechrau am 7:15pm ond dw i eisiau iddo ymddangos fel '7.15 ys'. Sut alla i wneud hynny?,datetime_convert,True
+Rwy’n ceisio trefnu cyfarfod. A fydden ni gallai bod yn bosibl lledu yr adeg “Dyfri neswaidd am 11am” fel dyddiad llawn ym mhrifysgol neges ganfyryd?  (E.e. 2024-10-27 11:00:00),datetime_convert,True
+"Anghofiais i addasu'r cloc pan wnes i symud i America. Sut alla i droi '15:45' (fel y gofnofa nhw yng Nghymru!) i'r amser lleol, sy'n dod yn destun 'p.m.'?",datetime_convert,True
+Faint o waith ydyn nhw er mwyn troi 'January 5th' i rif blwyddyn Julian? Dweud wrthyf pa gyfrifiannell ddylaf defnyddio hefyd. Diolch.,datetime_convert,True
+"Sut alla i newid yr amser '14:30' yn y system i ddangos fel '2:30 PM', neu 'diw gig'? Diolch.",datetime_convert,True
+Angen help! Sut alla i newid “Two weeks from today” i ddyddiad penodol ym mhob math o fformatau sydd ar gael? Beth yw opsiwn gorau?,datetime_convert,True
+Mae gen i ddeall bod yr wythnos nesaf yn dechrau Dydd Llun Mawrth yma. Faint yw hynny mewn rhifau uniongyrchol – fel 08/07/2024? Anfonwch ataf pe bai modd.,datetime_convert,True
+"Faint mae deg munud wedi saith y prynhawn ('7:10 PM') yn dod i fesur amser milwrol (e.g., 1910)?  Rwyf eisiau ei gofnodi felly.",datetime_convert,True
+"Rwy'n ceisio trefnu cyfarfod. Os dwych chi'n meddwl bod 'hanner wyth nos', neu '8:00 pm' yn well gan chi, pa fanylion allwch chi roi imi ar gyfer calendr digidol?",datetime_convert,True
+Angen fy helpu gyda rhywbeth bach – sut alla i adnewyddu '9am' fel 09:00? Rhaid iddo bod yn union gywir.,datetime_convert,True
+"Os galan weld “Ionawr 1st” troi i fformat ISO 8601, bydda mor hapus! Ddim rhywbeth cymhleth, dim ond i sicrháu mai dw i’n defnyddio’r un fath o ddefnyddiant bob tro.",datetime_convert,True
+Mae gen i’r amser yn UTC ac rydw i eisiau ei drawsnewidi i Amser Prydain Fawr (GMT). Sut alla i gamgymerio hynny’n iawn? Dyma'r amser presennol: 14:00 UTC.,datetime_convert,True
+"Sut mae? Angen help gyda chynnwys dyddiadau. Dw i eisiau trosglwyddo amser o '7:30 pm' i'r fformat milwrol (e.e., 19:30). Ydy modd hynny?",datetime_convert,True
+Sut alla i newid amser o 14:30 (amser lleol) i UTC? Mae angen arna i fod yn sicr am yr amseroedd cywir.,datetime_convert,True
+"Fydda modd newid yr amser o UTC+1 i EST, neu roi rhywfaint o help ar gyfer camgymeriad amseroedd? Mae rhaid iddo fod yn berthnasol i London.",datetime_convert,True
+"Os yw gan chi amserlen sy'n dangos amseryddion fel '9am - 5pm', sut ydych chi'n troi nhy at awr 24 er mwyn cael rhifau clir iawn?",datetime_convert,True
+"Angen help gyda throsglwyddo adeg ganrifol – 'hanner wyth wedi bore', sut mae hynny fel niferau digidol er mwyn llenwi ffurflen?",datetime_convert,True
+Faint yw 10:15am mewn ama ser gywir? Dwi eisiau cael gobaith rhwydwaith os gallwch chi helpu fi gydag unrhyw syniadau am ffrydio neu bwmpio eich hunan.,datetime_convert,True
+"Sut allem newid amser o 14:30 (awr 24) i fformat AM/PM, os gwelwch yn dda? Rwy'n ceisio ei ysgrifennu fel ""2:30 PM"".",datetime_convert,True
+"Faint mae 7 diwrnod wedi ychwanegu at Mawrth 8fed, 2024?  Rwyf eisiau gwybod y dyddiad terfynol.",datetime_convert,True
+"Ydych chi’n gallu troi “Mehefin 1af” i rif blwyddyn, wythnos rhif y flwyddyn, ac unedau eraill sydd â phroblem gyda nhw pan fydden ni’n defnyddio system dîg?",datetime_convert,True
+"Angen help gyda throsglwyddo amseroedd. Os dwyt ti’n gweld ‘09:00 UTC’, beth fydda hynny yn nhymor Saesneg Prydain Fawr? Mae cyfarfod rhyngwladol i mi.",datetime_convert,True

@@ -1,0 +1,386 @@
+id,text,intent
+99,wie ist die wöchentliche worhersage,weather_query
+115,stell die lautstärke auf niedrig,audio_volume_down
+217,regnet es draußen,weather_query
+237,habe ich einen alarm morgen zum aufwachen eingestellt,alarm_query
+318,wird es morgen regnen,weather_query
+331,leiser,audio_volume_down
+345,wie wird morgen die temperatur draußen sein,weather_query
+346,was ist die morgige wetter vorhersage,weather_query
+368,wie ist das wetter in hamburg,weather_query
+375,ist es jetzt sonnig in nürnberg,weather_query
+431,wie wird das wetter am freitag,weather_query
+439,sollte ich heute eine jacke anziehen,weather_query
+490,ist es draußen heiß,weather_query
+510,habe ich einen wecker eingestellt,alarm_query
+511,richtiger formel bitte,weather_query
+523,es ist ein sehr gefährlicher,weather_query
+582,wird es morgen regnen,weather_query
+657,wie ist der status vom derzeitigem wetter,weather_query
+676,stelle zeit zone ein,datetime_convert
+689,reduziere die lautstärke,audio_volume_down
+737,kannst du bitte den ton leiser machen,audio_volume_down
+762,wie sieht das wetter diese woche aus,weather_query
+763,wie wird das wetter diese woche werden,weather_query
+806,bitte die lautstärke der lautsprecher verringern,audio_volume_down
+906,schau bitte das wetter nächste woche für mich nach,weather_query
+943,wenn es zwanzig uhr an der ostküste ist wie spät ist es dann in münchen,datetime_convert
+1038,ist mein wecker für die schule gestellt,alarm_query
+1051,wie heiß ist es draußen,weather_query
+1189,wenn es zweiundzwanzig uhr in kalifornien ist wie spät ist es dann in alabama,datetime_convert
+1196,wie sind heute die wetterbedingunge,weather_query
+1197,wird es regnen,weather_query
+1209,kannst du mir ein gesundes essen zum abendessen vorschlagen,cooking_recipe
+1211,wandel die berlin zeit in london zeit um,datetime_convert
+1223,was sind die wetterupdates für dienstag,weather_query
+1224,wie wird das wetterupdate für montag mittag sein,weather_query
+1234,wie viel uhr ist es in indien wenn es in deutschland zwölf uhr mittags ist,datetime_convert
+1259,wie wird das wetter am montag diese woche,weather_query
+1268,dein rezept für das steak war hervorragend,cooking_recipe
+1327,wie wird heute das wetter,weather_query
+1333,es ist heiß heute oder nicht,weather_query
+1334,es ist heute sehr heiß oder,weather_query
+1349,wie wird das wetter diese woche,weather_query
+1466,wird es diese woche schneien,weather_query
+1548,kann ich die zehn tages vorhersage für meine gegend haben,weather_query
+1557,bitte rufe die wettervorhersage für diese woche ab,weather_query
+1625,morgens oder abends,alarm_query
+1687,ist es ein ja oder nein dass die morgige temperatur heiß sein wird,weather_query
+1688,wie ist die wettervorhersage für diese woche,weather_query
+1726,was wird die höchst temperatur in der kommenden woche sein,weather_query
+1732,stelle den alarm heute von zehn uhr aus,alarm_query
+2009,wie wird das wetter diese woche,weather_query
+2040,was für ein sonniger tag,weather_query
+2058,ist es heute wolkig,weather_query
+2125,sage mir wie das wetter in münchen bayern ist olly,weather_query
+2140,siri wie ist das wetter draußen,weather_query
+2157,wetter am montag,weather_query
+2158,wetter am dienstag,weather_query
+2179,kannst du mir die aktuellen wetter verhältnisse sagen,weather_query
+2221,wetter in mainz,weather_query
+2227,errechne den zeitunterschied zwischen neun uhr c. s. t. und e. s. t.,datetime_convert
+2321,wie wird das wetter am siebten,weather_query
+2431,welche wecker stehen an,alarm_query
+2514,wie ist das wetter diese woche,weather_query
+2515,sag mir das wetter für diese woche,weather_query
+2544,wie ist es draußen,weather_query
+2558,sage mir wie das wetter in münchen bayern ist,weather_query
+2649,wie ist die wettervorhersage für münchen,weather_query
+2654,soll es nächste woche schneien,weather_query
+2672,wie viele wecker habe ich morgens zwischen sechs und neun uhr gestellt,alarm_query
+2869,sag mir meine wecker,alarm_query
+2889,wie ist das wetter hier,weather_query
+3028,olly zusammenfassung von schneevorhersagen in köln,weather_query
+3045,nächster wecker,alarm_query
+3121,ist es sonnig wie ist die temperatur,weather_query
+3139,lautstärke bitte niedriger machen,audio_volume_down
+3148,auf welche zeit ist mein aufwach alarm gestellt,alarm_query
+3149,habe ich irgendwelche wecker für morgen früh,alarm_query
+3285,wird es morgen in münchen regnen,weather_query
+3293,wie groß ist die zeitverschiebung zwischen östlicher und pazifischer zeitzohne,datetime_convert
+3309,wie ist das wetter in münchen,weather_query
+3340,ok google wie ist das wetter,weather_query
+3402,wie wird nächste woche das wetter,weather_query
+3547,wird es am freitag schön am strand,weather_query
+3588,welche tage werden diese woche regnerisch,weather_query
+3589,wie ist das wetter in dieser woche,weather_query
+3613,ist heute ein sonniger tag,weather_query
+3620,wie ist gerade das wetter in münchen,weather_query
+3649,wie heiß ist es in münchen,weather_query
+3665,wird es am sonntag zu kalt für ein kleid sein,weather_query
+3801,zeige mir das wetter von köln für eine woche,weather_query
+3811,reduziere die lautstärke,audio_volume_down
+3875,wie wird das wetter den rest der woche werden,weather_query
+3876,wird es in nächster zeit flip flop wetter geben,weather_query
+3880,wie ist das wetter jetzt,weather_query
+3898,gibt es nächste woche schnee,weather_query
+3926,wieviel schnee hat mainz heute abbekommen,weather_query
+3970,wie ist das wetter jetzt gerade,weather_query
+4046,welche art von wetter kann ich heute erwarten,weather_query
+4129,welche alarme habe ich richtig jetzt,alarm_query
+4131,wie ist heute die temperatur in münchen bayern,weather_query
+4228,morgen über neunzig grad,weather_query
+4291,muss ich heute einen regenschirm mit in die arbeit nehmen,weather_query
+4292,kann ich heute beim einkaufen kurze hosen tragen,weather_query
+4424,wird es diese woche überhaupt regnen,weather_query
+4481,werde ich heute mit kurzer hose durchkommen,weather_query
+4483,sollte ich mich heute in lagen anziehen,weather_query
+4501,soll es diese woche schnee geben,weather_query
+4532,wie schnell können wir mit regen rechnen,weather_query
+4538,die wettervorhersage die du mir gegeben hast ist für die falsche stadt ich möchte wissen wie die temperatur ist wo ich gerade bin,weather_query
+4558,wie ist diese woche das wetter in meiner umgebung,weather_query
+4603,wird der himmel bedeckt sein,weather_query
+4623,wie ist die wettervorhersage für diese woche,weather_query
+4681,wird mein goldspiel verregnet,weather_query
+4687,wie ist das wetter in hamburg,weather_query
+4696,wie soll morgen das wetter werden,weather_query
+4697,wird es morgen schön werden,weather_query
+4705,wie ist die vorhersage für heute in meiner gegend,weather_query
+4723,liste meine unterschiedlichen wecker auf,alarm_query
+4752,sollte ich heute eine kurze hose anziehen,weather_query
+4786,muss ich mich warm halten,weather_query
+4810,konvertiere die zeitzone,datetime_convert
+4823,zehn tage vorschau,weather_query
+4872,wie ist die aktuelle temperatur,weather_query
+4979,bitte sprich leiser mit mir,audio_volume_down
+5035,wie ist das wetter in meiner heimatstadt,weather_query
+5113,wie wird das wetter am tag danach,weather_query
+5142,kannst du mir bitte sagen wie die wettervorhersage für diese woche ist,weather_query
+5175,wie soll das wetter diese woche werden,weather_query
+5182,wird es am donnerstag noch windig sein,weather_query
+5189,wie wird das wetter wahrscheinlich in meiner gegen heute sein,weather_query
+5249,olly muss ich heute handschuhe anziehen,weather_query
+5251,ist ein regenschirm notwendig für meinen ausflug,weather_query
+5290,wie ist es draußen,weather_query
+5322,wie ist heute das wetter in münchen bayern,weather_query
+5336,sag mir die wecker zeiten die du gestellt hast,alarm_query
+5359,schalte zur standard zeitzone,datetime_convert
+5376,bitte zeige mir wetter am siebenundzwanzigsten märz zweitausendsiebzehn,weather_query
+5453,brauche ich nach zehn uhr eine jacke oder nicht,weather_query
+5461,sollte ich heute abend handschuhe mitnehmen,weather_query
+5462,brauche ich heute eine jacke,weather_query
+5541,bitte teile mir die morgendliche weckzeit für wochentage mit,alarm_query
+5609,berichte weckereinstellungen,alarm_query
+5621,temperatur jetzt,weather_query
+5636,werde ich dieses wochenende sonnenblocker brauchen,weather_query
+5638,sollte ich etwas streusalz vom laden mitnehmen,weather_query
+5666,die wetter vorhersage für berlin von wetter punkt com und apple ist leider schlecht für meine region,weather_query
+5667,clicke auf start und wähle die einstellungen aus,alarm_query
+5699,muss ich eine jacke zur arbeit anziehen,weather_query
+5743,klima,weather_query
+5782,wird es heute nebel nach sonnenuntergang geben,weather_query
+5788,es ist kalt draußen,weather_query
+5816,wetter in der heimatstadt,weather_query
+5862,ist dies der heißeste tag in münchen,weather_query
+5867,erzähl mir von den weckern,alarm_query
+5937,benötige ich einen abendlichen regenmantel,weather_query
+5982,zu welcher zeit hast du den wecker für mich gestellt,alarm_query
+6089,muss ich diesen nachmittag einen regenschirm mitnehmen,weather_query
+6104,hey wird es heute in münchen regnen,weather_query
+6105,hey olly wie ist das wetter in aubing münchen,weather_query
+6140,olly sollte ich meine handschuhe anziehen oder nicht,weather_query
+6144,sag mir das wetter für den folgenden monat,weather_query
+6164,sollte ich heute irgendwann lagen tragen,weather_query
+6169,checke den wetterbericht für diese woche,weather_query
+6170,zeige mir die vorhersage für eine woche,weather_query
+6734,lösche alle besprechungen für diesen tag,calendar_remove
+6760,lösche meinen täglichen siebzehn uhr anruf,calendar_remove
+6808,entferne alle veranstaltungen von meinem kalender,calendar_remove
+6831,lösch alle veranstaltungen für die nächsten fünf tage,calendar_remove
+6873,bitte lösche die letzte veranstaltung die ich besucht habe,calendar_remove
+6883,lösche diese geburtstagsfeier morgen um vierzehn uhr,calendar_remove
+6898,lösche alle veranstaltung aus mein kalender,calendar_remove
+6927,lösche alle veranstaltungen und informationen,calendar_remove
+6929,lösche alle veranstaltungen und pläne,calendar_remove
+6952,mach kalender leer,calendar_remove
+7035,leere kalender für diesen monat,calendar_remove
+7064,bitte lösche alle meine kalendertermine für den rest des tages,calendar_remove
+7086,entferne mein heutiges treffen am abend,calendar_remove
+7131,lösche die hochzeit am zehnten aus meinem kalender,calendar_remove
+7174,absagen,calendar_remove
+7255,was habe ich für morgen geplant das ich absagen muss,calendar_remove
+7341,lösche veranstaltung,calendar_remove
+7620,lösch alle meine kalender veranstaltungen,calendar_remove
+7682,finde und lösche alle wochenend veranstaltungen mit adam krause,calendar_remove
+7738,lösche lebensmittel kaufen aus meinen terminen für samstag,calendar_remove
+7747,lösche alle daten in meinem kalender,calendar_remove
+7766,gibt es einen weg meinen kalender für den monat zu bereinigen,calendar_remove
+7830,meine termine,calendar_remove
+7920,öffne den kalendar und lösche alle termine,calendar_remove
+7999,märz sieben elternabend,calendar_remove
+8101,olly email meine termine zum umplanen,email_sendemail
+8146,sage meine besprechung am vierzehnten ab,calendar_remove
+8282,lösche mein kalender,calendar_remove
+8287,bitte lösche das treffen mit john heute abend,calendar_remove
+8333,lösche alles aus dem kalender,calendar_remove
+8372,leere mein kalender morgen,calendar_remove
+8417,lösche alle termine aus meinem kalender,calendar_remove
+8434,lösche die veranstaltung um dreizehn uhr aus meinem plan,calendar_remove
+8463,entferne meinen kalendereintrag für dreizehn uhr heute,calendar_remove
+8528,lösche termin vom kalender und aktualisiere,calendar_remove
+8548,lösche die nächste veranstaltung im kalender,calendar_remove
+8549,lösche termin im kalender,calendar_remove
+8612,donnerstägiges mittagessen aus meinem kalender löschen,calendar_remove
+8677,lösche mein treffen,calendar_remove
+8714,lösche den nächsten termin von meinem kalender,calendar_remove
+8834,entferne alle treffen für den rest der woche,calendar_remove
+8863,lösche bitte alle erinnerungen von sonntag,calendar_remove
+8896,lösche meinen plan für heute,calendar_remove
+8984,erics geburtstag löschen,calendar_remove
+9008,entferne die veranstaltung geburtstag aus meinem kalender,calendar_remove
+9040,leer den dritten juli aus dem kalender,calendar_remove
+9082,lösche tag nach veranstaltung,calendar_remove
+9673,spiel mein lieblings harry potter hörbuch,play_audiobook
+9677,können sie auf den anschalten tiur vermes hörbuch,play_audiobook
+9688,starte das kapitel sieben von alma,play_audiobook
+9692,hörbuch geschichte von rom fortsetzen,play_audiobook
+9709,kannst du die musik pausieren,play_audiobook
+9712,fahre mit dem abspielen von meinem hörbuch fort,play_audiobook
+9725,pause die hörbuch,play_audiobook
+9733,öffne den davinci code dort wo ich zuletzt aufgehört habe,play_audiobook
+9734,spiele johns hörbuch ab,play_audiobook
+9736,spiele das zuletzt hinzugefügte hörbuch,play_audiobook
+9743,spiel audio,play_audiobook
+9756,setz mein hörbuch von dort fort wo ich zuletzt aufgehört habe,play_audiobook
+9765,fahre mit dem zuletzt gespielten hörbuch fort,play_audiobook
+9771,kürzlich pausiertes audio spielen,play_audiobook
+9775,lebenslauf meine hörbuch vom anfang des letzten kapitel i gestartet,play_audiobook
+9778,spiel the circle ab,play_audiobook
+9783,lass uns eine fünf minuten pause haben,play_audiobook
+9787,beginne das buch zu lesen,play_audiobook
+9798,setze das letzte königreich fort,play_audiobook
+9811,öffne das harry potter hörbuch und spiel vom letzten stand ab,play_audiobook
+9816,such nach dieser wiedergabe im hörbuch und spiel sie für mich ab,play_audiobook
+9817,bitte fortsetzen der wiedergabe von diesem hörbuch,play_audiobook
+9822,the martian von downpour anhören,play_audiobook
+9831,beginne mit dem lesen von fifty shades of grey ab dem kapitel vier,play_audiobook
+9834,spiele das lied vom hörbuch von michael jackson weiter,play_audiobook
+9838,spiel das hörbuch schneewittchen,play_audiobook
+9840,kannst du das hörbuch the circle fortsetzen,play_audiobook
+9849,hörbuch spiel jai ho,play_audiobook
+9863,mache weiter und eine stunde history lesen,play_audiobook
+9872,spiele er ist wieder da,play_audiobook
+9874,lesen beginnen dass johann wolfgang buch,play_audiobook
+9876,fahre bitte mit meinem hörbuch fort,play_audiobook
+9889,spiele book of vitamins weiter,play_audiobook
+9892,setze die zwei türme fort,play_audiobook
+9907,spiele dieses hörbuch von hier ab,play_audiobook
+9921,sag mir wie man knoblauchbrot macht,cooking_recipe
+9926,wie lange muss man pasta kochen,cooking_recipe
+9934,was kann ich mit brokkoli und hähnchen kochen,cooking_recipe
+9951,leite mich zum kochen an,cooking_recipe
+9965,wie kann man nudeln kochen,cooking_recipe
+9968,welche zutat kann man verwenden um weißwein zu ersetzen,cooking_recipe
+9978,kannst du bitte videos zum kochen von italienischem essen anzeigen,cooking_recipe
+9982,olly wie mache ich hummersuppe,cooking_recipe
+9993,wie kocht man pav bhaji,cooking_recipe
+9996,was ist das sexieste essen,cooking_recipe
+9999,wie lange sollte ich pizza im ofen backen damit sie perfekt knusprig wird,cooking_recipe
+10017,wie kocht man schwarzäugige erbsen,cooking_recipe
+10020,gib mir rezepte,cooking_recipe
+10022,verwende google um mir zu zeigen wie man kocht,cooking_recipe
+10037,gib mir die besten kochideen,cooking_recipe
+10039,zeig mir keks rezepte,cooking_recipe
+10041,wie macht man kekse,cooking_recipe
+10058,wie viele cups sind ein quart,cooking_recipe
+10070,wie backe ich eine kartoffel,cooking_recipe
+10086,such nach einem pizza rezept,cooking_recipe
+10110,wie macht man hackbraten,cooking_recipe
+10129,finde mir ein rezept für hühnernudelsuppe,cooking_recipe
+10135,suche nach glutenfreien gerichten,cooking_recipe
+10138,zeig mir wie man ein rezept kocht,cooking_recipe
+10143,wie lange lasse ich einen eiskuchen ruhen,cooking_recipe
+10146,wie kocht man ein vierkäseomelett,cooking_recipe
+10152,hol mir ein rezept zur zubereitung für einen hotdog,cooking_recipe
+10154,kochtopf rezept für hühnchen alfredo,cooking_recipe
+10157,kannst du ein rezept für spaghetti aufrufen,cooking_recipe
+10162,rufe ein rezept für truthahn fleischbällchen auf,cooking_recipe
+10169,rezepte,cooking_recipe
+10186,wie lange röste ich hühnerbrust,cooking_recipe
+10195,rezept für krabbenfleisch,cooking_recipe
+10196,ich brauche ein paar ideen für ein mexikanisches abendessen,cooking_recipe
+10210,keine kommentare mehr,cooking_recipe
+10218,wie lautet die kochzeit für gekochte eier,cooking_recipe
+10237,finde ein einfaches rezept für mandelmilch,cooking_recipe
+10238,finde ein rezept für hühnchenauflauf,cooking_recipe
+10242,schau das rezept für das gericht nach,cooking_recipe
+10924,entferne besprechung für mittwoch früh,calendar_remove
+11583,welche neuen filme laufen diese woche in den kino,recommendation_movies
+11615,welche filme werden im lokalen kino gezeigt,recommendation_movies
+11693,welche neuen filme sind heute erhältlich,recommendation_movies
+11721,welche romantische komödie kann ich in hamburg im kino anschauen,recommendation_movies
+11740,theater in meiner nähe,recommendation_movies
+11745,welches ist das nächste kino dass den neuen matthias schweighöfer film spielt,recommendation_movies
+11785,logan,recommendation_movies
+11849,welche filme laufen in den kinos in der nähe,recommendation_movies
+11851,was für filme laufen aktuell in meiner nähe die sehr gute bewertungen haben,recommendation_movies
+11857,filme mit guter bewertung auf rotten tomato,recommendation_movies
+11899,was ist es wert zu schauen,recommendation_movies
+12125,hey siri ich brauche züge nach hamburg am mittwoch,transport_ticket
+12149,olly buche ein ticket nach berlin auf dem i. c. e. um siebzehn uhr diesen freitag,transport_ticket
+12165,buche mir ein zweite klasse zug ticket von kreuzberg nach potsdam,transport_ticket
+12217,buche mir ein flug ticket,transport_ticket
+12307,such zwei tickets für den dienstag zug nach berlin,transport_ticket
+12325,bus und fahrpreis,transport_ticket
+12380,kaufe das zug ticket nach hamburg noch einmal,transport_ticket
+12394,kauf mir heute zug fahrkarte in die stadt gera,transport_ticket
+12461,kaufe zug ticket,transport_ticket
+12470,buch ticket um in der früh abzufahren,transport_ticket
+12488,kannst du mir eine zug fahrkarte nach nürnberg am nächsten dienstag buchen,transport_ticket
+12575,ich muss nach münchen fahren buch ein zug ticket,transport_ticket
+12593,siri kaufe ein zug ticket nach gera für mich,transport_ticket
+12627,buche mir ein zug ticket nach hamburg für morgen früh vor zehn uhr,transport_ticket
+12654,buch bitte ein zug ticket nach hamburg,transport_ticket
+12680,kauf mir ein fahrkarte um die zu nehmen zug köln,transport_ticket
+12706,kaufe einen bahn fahrschein für diese zeit,transport_ticket
+12748,ich möchte ein bahn ticket kaufen,transport_ticket
+12764,buche ein zug ticket nach,transport_ticket
+12834,besorge mir ein zug ticket nach bremen für heute,transport_ticket
+12854,öffne die deutsche bahn app und gehe zu ticket buchen,transport_ticket
+12872,kauf mir ein zug ticket nach berlin,transport_ticket
+12886,buche mein zug ticket nach köln,transport_ticket
+12891,buche mir einen platz im pendler zug von bremen nach hamburg,transport_ticket
+12899,reserviere einen platz für mich in dem zug am zwanzigsten märz,transport_ticket
+13024,email freund,email_sendemail
+15017,kannst du mir sagen welche kinofilme heute abend gezeigt werden,recommendation_movies
+15778,schicke alexa eine email und worin steht ich komme zu spät bitte warte nicht mit dem abendessen,email_sendemail
+15795,kannst du bitte eine email an sandra schicken,email_sendemail
+15805,email an david wegen des morgigen treffens david können wir das treffen auf den nachmittag legen,email_sendemail
+15836,öffne meine neueste email und antworte darauf,email_sendemail
+15858,sende diesen inhalt als email,email_sendemail
+15861,sende mama eine email subject wetter body wie ist diese woche das wetter bei euch,email_sendemail
+15897,schicke frohes neues jahr an jonas at g. m. x. punkt d. e.,email_sendemail
+15903,sende eine antwort an meinen freund für seine frage,email_sendemail
+15939,bitte sende eine email mit der folgenden nachricht an diesen kontakt,email_sendemail
+15993,sende andre die neuesten it themen die es gibt,email_sendemail
+16025,können sie eine email an meine freund jan was besagt dass ich morgen beschäftigt bin,email_sendemail
+16027,hey beginne eine email an meine arbeitskollegen,email_sendemail
+16030,öffne eine neue email an diesen mitarbeiter an diese email,email_sendemail
+16066,sende ein hi zu,email_sendemail
+16081,senden an email zu meine managerin,email_sendemail
+16085,maile george brown,email_sendemail
+16104,sende meinem freund eine email die sagt alles liebe zum geburtstag,email_sendemail
+16132,ich würde gern diese neue emailadresse zu meinen kontakten hinzufügen,email_sendemail
+16135,sende email an enalen für den nächster tag,email_sendemail
+16160,öffne antwort,email_sendemail
+16161,dieser email antworten,email_sendemail
+16173,schicke eine email an eda sag ihr oma liebt sie und wünscht ihr ein tolles wochenende,email_sendemail
+16176,schreibe antwort,email_sendemail
+16206,sende diese nachricht an die familiengruppe beginnt mit einem,email_sendemail
+16232,olly antworte bitte auf georgs email mit der aussage dass seine idee fantastisch ist,email_sendemail
+16241,schick email an chef um uns wegen leistungsbeurteilung zu treffen,email_sendemail
+16279,maile die nachricht hallo komm rüber zum abendessen heute abend bro,email_sendemail
+16286,schicke eine email an den typ der das boot verkauft und sage ihm dass ich das geld habe,email_sendemail
+16305,sende eine email für mich,email_sendemail
+16319,allen antworten,email_sendemail
+16322,berichte bob smith,email_sendemail
+16330,antworte mit danke,email_sendemail
+16396,schick die email an johann,email_sendemail
+16407,starte email,email_sendemail
+16423,sende eine email an robert um wie viel uhr gibt es abendessen,email_sendemail
+16442,schicke email an vodafone dass ihr service schlecht ist,email_sendemail
+16454,schick eine email an meinem chef mit dem inhalt ich werde mich verspäten,email_sendemail
+16479,antworte auf marks email,email_sendemail
+16512,schick email an mutti willst du morgen shoppen gehen,email_sendemail
+16533,helfen sie mir eine email zu schreiben chelsea,email_sendemail
+16570,sende eine email an alle meine firmen angestellte,email_sendemail
+16573,email nachricht senden,email_sendemail
+16574,neue adresse,email_sendemail
+16586,antworte,email_sendemail
+16601,ich möchte eine email an jack at gmail punkt com schicken,email_sendemail
+16611,schick meiner tochter eine email mit dem inhalt ich liebe dich,email_sendemail
+16612,geburtstag mit mama,email_sendemail
+16699,öffne meine email von meiner schwester von gestern klicke auf antworten und starte die spracherkennung für meine antwort,email_sendemail
+16744,bitte sende die email an meine mama,email_sendemail
+16768,öffne toms email,email_sendemail
+16829,schick eine antwort an max,email_sendemail
+16840,email an tom,email_sendemail
+16848,ich muss susan eine email schreiben und erwähnen,email_sendemail
+16881,antwort auf die mail,email_sendemail
+16885,schick eine email an frau palmer und frag sie ob dean seine letzten hausaufgaben abgegeben hat,email_sendemail
+16903,email sendne,email_sendemail
+16929,antworte auf jürgens email mit der antwort sechs dreißig,email_sendemail
+16971,ich möchte auf janas email antworten,email_sendemail
+17080,veröffentliche eine email an meine firmenangestellte mit den geplanten treffen für heute,email_sendemail
+17093,email an marissa,email_sendemail
+17140,antworte bitte auf die email die ich gerade gelesen habe,email_sendemail

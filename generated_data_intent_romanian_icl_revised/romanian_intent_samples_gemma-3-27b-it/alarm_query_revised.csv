@@ -1,0 +1,101 @@
+text,label,passed_revision
+poți să îmi spui ce ore au toate alertele pe care le-am configurat?,alarm_query,True
+sunt activate alertele sonore pentru alarme?,alarm_query,True
+raportează starea tuturor senzorilor conectați la sistemul de alarmă.,alarm_query,True
+afișează lista cu alarme ordonate cronologic.,alarm_query,True
+"nu mai vreau nicio alarmă, dezactivează-le pe toate.",alarm_query,True
+poți să îmi spui ce ore de alarmă am stabilite?,alarm_query,True
+setează o alertă urgentă pentru peste 10 minute,alarm_query,False
+sunt curioasă ce fel de alarme am configurate în aplicație. arată-mi lista completă.,alarm_query,True
+care este urmatoarea alertă configurată şi când sună?,alarm_query,True
+poți să îmi spui ce oră este programată următoarea alarmă?,alarm_query,True
+setează un reminder ca o alarmă cu sunet puternic peste douăzeci de minute.,alarm_query,False
+anulează toate alertele programate pe azi.,alarm_query,True
+vreau să știi dacă există alarme configurate pentru săptămâna viitoare.,alarm_query,True
+confirmă că alarma de diseară este încă validă.,alarm_query,True
+vreau să văd lista cu alarme viitoare.,alarm_query,True
+"setează-mi o alarmă pentru mâine la 7 dimineața, dar spune-mi când e confirmată.",alarm_query,False
+setează-mi o alertă pentru mâine la opt fără un sfert.,alarm_query,False
+șterge toate alertele pe care le-am primit azi.,alarm_query,True
+setează o alertă pentru peste două ore ca să mă anunțe când termin spălarea rufelor,alarm_query,False
+vreau să văd lista cu toate notificările planificate.,alarm_query,True
+poți să îmi spui ce ore sunt setate pentru alarme?,alarm_query,True
+șterge ultima alarmă pe care ai creat-o te rog,alarm_query,False
+pot vedea lista cu toate alertele programate?,alarm_query,True
+"sunt sigur că am vreo două alarme puse, dar nu mai știu exact când sună. Poți să le verifici?",alarm_query,True
+poți să îmi spui ce ore sunt programate pentru alarme?,alarm_query,True
+verifică dacă e pornită alarma anti-furt.,alarm_query,True
+setează o alarmă repetitivă în fiecare zi lucrătoare la 7:30.,alarm_query,False
+nu mai vreau să sune alarma la șapte,alarm_query,True
+poți să îmi spui ce fel de alarme am programate?,alarm_query,True
+sunt activate sistemele de siguranță sau trebuie să verific eu?,alarm_query,True
+verifică dacă am vreo alarmă programată pe azi noapte.,alarm_query,True
+pot să văd lista cu toate alertele programate?,alarm_query,True
+șterge toate alarmele pe care le-am creat.,alarm_query,True
+poți să îmi spui ce oră este următoarea alarmă?,alarm_query,True
+sunt activate toate alertele/alarmele?,alarm_query,True
+poți să îmi spui ce ore ale alarmelor le am programate astăzi?,alarm_query,True
+poți să îmi spui ce ore sunt stabilite în alarmele mele?,alarm_query,True
+șterge ultima alertă adăugată te rog.,alarm_query,True
+poți să îmi spui ce ore au toate alertele pe care le-am programat?,alarm_query,True
+verifică dacă e pornită alarma de incendiu,alarm_query,True
+afișează lista cu toate alarmele existente.,alarm_query,True
+arată-mi lista cu alarme viitoare.,alarm_query,True
+"setează o alarmă pentru peste douăzeci de minute, te rog.",alarm_query,False
+poți să îmi spui ce fel de alarme am programate în weekend?,alarm_query,True
+"setează-mi o alarmă pentru peste 15 minute, te rog.",alarm_query,False
+sunt sigur că am uitat să pun vreo alarmă azi noapte – verifică lista completă.,alarm_query,True
+mai am vreo alarmă uitată setată?,alarm_query,True
+verifică dacă e pornită alarma anti-furt,alarm_query,True
+sunt activate toate alertele/alarmele configurate?,alarm_query,True
+verifică dacă am vreo alarmă programată pe astăzi,alarm_query,True
+poți să îmi spui ce ore ale alarmelor le am configurate?,alarm_query,True
+mai este vreuna programată după ora prânzului?,alarm_query,True
+verifică dacă e pornită alarma de incendiu.,alarm_query,True
+poți să îmi arăți lista cu toate alertele programate?,alarm_query,True
+setează-mi un reminder ca o alarmă pe telefon peste 10 minute.,alarm_query,False
+șterge ultima alarmă pe care am creat-o.,alarm_query,True
+nu mai vreau să sune alarma de peste 10 minute. poți să verifici?,alarm_query,True
+șterge toate alarmele pe care le-am stabilit.,alarm_query,True
+poți să îmi spui doar numărul total de alarme activate momentan?,alarm_query,True
+setează o alarmă pentru peste două ore să mă trezească.,alarm_query,False
+poți să îmi spui ce ore indică toate alarmele mele?,alarm_query,True
+nu mai vreau să sune alarma de peste două ore. anuleaz-o te rog.,alarm_query,True
+sunt curios câți timpi am setat alarme diferite.,alarm_query,True
+nu mai vreau să sune alarma de peste oră. dezactiveaz-o te rog.,alarm_query,True
+afișează lista cu toate alarmele configurate.,alarm_query,True
+setează o alarmă silențioasă pentru marți la opt fără un sfert.,alarm_query,False
+vreau să văd lista cu toate alertele configurate.,alarm_query,True
+setează o alarmă pentru peste douăzeci de minute.,alarm_query,False
+poți să îmi spui ce ore au toate alarmele mele?,alarm_query,True
+activează alarma silențioasă pentru peste 30 minute.,alarm_query,True
+setează o alarmă urgentă pentru peste 10 minute.,alarm_query,False
+șterge ultima alarmă adăugată te rog.,alarm_query,False
+setează-mi o alarmă pentru peste douăzeci de minute. vrei confirmare înainte?,alarm_query,False
+vreau să văd lista cu toate notificările recente legate de sistemul de alarmă.,alarm_query,True
+setează o alarmă pentru ora 7:30 în fiecare zi lucrătoare.,alarm_query,False
+poți să îmi spui ce ore sunt trecute în alarmele mele?,alarm_query,True
+care este următoarea alertă care va suna şi la ce oră?,alarm_query,True
+confirmă că alarma silențioasă este activată.,alarm_query,True
+mai am vreo alertă importantă astăzi?,alarm_query,True
+șterge toate alarmele programate pe azi noapte.,alarm_query,True
+verifică dacă e pornită alarma principală.,alarm_query,True
+verifică dacă am vreo alarmă programată pe astăzi.,alarm_query,True
+setează o alarmă pentru ora 7:30 mâine dimineață.,alarm_query,False
+ar putea fi vreo problemă cu sistemul de alarmă?,alarm_query,True
+verifică dacă am vreo alarmă programată pe azi.,alarm_query,True
+confirmă că alarma pentru medic este activă pe telefonul meu.,alarm_query,True
+verifică dacă există vreo alarmă programată pe azi.,alarm_query,True
+confirmă-mi te rog toate detaliile despre următoarea alarmă care va suna.,alarm_query,True
+șterge toate alertele pe care le-am stabilit,alarm_query,True
+vreau să știi că nu mai vreau acea alarmă de peste două ore.,alarm_query,True
+"nu mai vreau să sune alarma de peste două ore, anuleaz-o te rog.",alarm_query,True
+care este următoarea alarmă care va suna?,alarm_query,True
+vreau să văd toate alertele/alarmele viitoare.,alarm_query,True
+poți să îmi spui ce ore au alarmele configurate?,alarm_query,True
+vreau să văd toate alertele pe care le-am configurat.,alarm_query,True
+vreau să văd detaliile ultimei alarme adăugate.,alarm_query,True
+verifică dacă există vreo alarmă programată pe astăzi.,alarm_query,True
+vreau să știu când sună următoarea alarmă.,alarm_query,True
+sunt activate toate alarmele sau trebuie să verific ceva?,alarm_query,True
+activează alarma principală când ies din casă.,alarm_query,True

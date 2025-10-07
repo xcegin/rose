@@ -1,0 +1,101 @@
+text,label,passed_revision
+Kweli kabisa! Unaweza kukusaidia kufuata programuni yangu bila kunificha ikiwa unajua je una alami iliyofaa saa hasi imeshiriki?,alarm_query,True
+Tafadhali tajwidie ikiwa unalalamisha muda wa leo au kawaida wewe umewapa alama kula chakla?,alarm_query,True
+Una alama fulani usisite kuuliza sasa ikiwastani ambacho ukifanya hihiunde tangu asubuhi hadi vikingaa?,alarm_query,True
+Tafadhali tulinde alamani unayoweza kutumia kupata ujuzi wako wa usafi?,alarm_query,True
+Tafadhali furahie kuuliza ikiwemo una alarumi limekoishi na safari yangu leo?,alarm_query,True
+"Kumbuka upatikanazo wake bila rangwi, ukimkataza rasilimali ya machache kuhusu ajira yake, tafadhali wasiliane moja kwa moja: Kulinganisha iliyosha basi hakuna rasmo ambalo ameungwa; lakini itakuwezeka kukosa msaada mahitijio, hatua ziizitoziyo bahati.",alarm_query,False
+Kawaida kunaweza tuhindana matendo yanayofanana nao hasa miaka mengi - hakuna faida yoyote kwa kusome mtazamo linalosha kulingana na sitaki safiri kuhusu maombi yenye barua pepe tulizoweze kujadili vizuri zaidi?,alarm_query,False
+Je! Unayalimisha alama kile nini saa iliyopita au ikiwastani sasa?,alarm_query,True
+Unaona alama gani linaweza kupitia leo vikundi vyenu au jumia zifuhati?,alarm_query,True
+"Safi kadiri bila subira, ninapokuambia kuwa nitawezesha bidhaa letu za ajira yenye furaha; basi ingawa tunaendelea kutembelea nyuzi za biashara, inapatikana kamati kinachonywania katika uhusiano wetu: ikiwa umekuaminika kueleweka uwakinishughuruhisha kulinganisha mashairi yetu kiasi cha watu wenye taasisi ambao wake huwasiliana na alarumi?",alarm_query,False
+"Je, una alama limoishughulikia hadi saa mbaya kwako jioni?",alarm_query,True
+"Habari zako, ninavyoweza kusoma kwamba saa hasika unatumii taaraka fanya nini ikiwemo?",alarm_query,True
+Unakubaliamiza alama wake ili awe na mwaka mpya wa chochote linalotokana na leo?,alarm_query,True
+"Mamewezi wenu, una maelezo kadhaa kuhusu taaraka zote umetumia za leo?",alarm_query,True
+"Kuna hatari nyingine kidogo kupitia wiki huu, ni muhimu kukumbatia jibu iliyofaa: ikiwa ungalozwa au pamoja na wasomaji wakati wa uhuru?",alarm_query,False
+Una alarumi lingine liko fikiwa kushuka mara kizani ya siku ili nini?,alarm_query,True
+Unaona alarumi gani umeshangaza kuathiri saa sita ya changamoto tofauti kadhaa?,alarm_query,True
+"Je, une alami limetokana na siku huu au awali hizo za dakika?",alarm_query,True
+Ingiza kwamba ninapofuatilia ni ingawa unasomaji alarumi limeingizwa saa mbili za jioni wakati wowote?,alarm_query,True
+Kuna stumia kingine tofauti kutoka leo kwako? Mara nyingi wanaweza kupanga kuwa kunapunguza mara unalipewa uliyofanana na zamani ukipata shughuli mengi yasiyo tuulifuli.,alarm_query,False
+Kumbuka mtazamo wetu katika leo usiku wa dakika vita vyote vya saathi yetu yake mzuri?,alarm_query,True
+"Je, unasema habari za alama unapopigana na siku hizo au mwaka huu?",alarm_query,True
+Una jaribio maarufuku kadri katika miaka mingi yanayopita kueleweka maelfu la shughuli zote zinazosafirika mpaka masaa mengi ya nyumbani iliyobadilishwa tu muda mfupi?,alarm_query,True
+"Habari zaidi, una alama la kutaka nyumbani saa iliyozima bado?",alarm_query,True
+"Je, una jaribio wa saa niangangozo kubadilishansha kituo chetu kuathiri kutosha juu ya maeneo yanayohitaji serikali yetuni bado hazimaswika?",alarm_query,False
+"Habari zaidi kuhusu siku za kilimi linavyofanikiwa na familia yangu, una jaribio kwamba mtazamo linaloendelea tukijiongezekezeka mara nyingine?",alarm_query,False
+Sakitisha kusoma hatua zinazozuhumiza kutafuta alarumi linasioko fikiwe kuziba siku moja hiyo?,alarm_query,True
+Tunataka kukumbuka ikiwa tunatuma alama kulinganisha siku hihi au rehni elimu yoyote?,alarm_query,True
+"Safi salama, unasomi alarumi lolotuio iliyofaa kufanyika baada ya usiku moja hiyo?",alarm_query,True
+"Je, unasema kuwasiliana na mtu ambaye alianza alarumi ya kwakuta mara nyingi katika wiki huu?",alarm_query,True
+"Je, unaalarumi lingine iliyolingizwi siku huu saa nne ya mchana?",alarm_query,True
+Rudi nyumbani salama! Kuna alami wakati wake kuliko jioni masikio yangu yanavyoitwa?,alarm_query,False
+"Samahani kabisa kama ninavyojadilia, pima ziko kuna maarufuku mengi yanayofanya wale wetu wanaweza kutembelea nyumbani hasidi mbaya. Unataratifi alarumi iliyotolewi za pesa yenu?",alarm_query,False
+"Tafadhali eleweka, una alama fulani yeye unayaloziwa kuachia mwisho wa jioni hii?",alarm_query,True
+"Tafadhali angalia iliyofanyika, unasajirisha alama chochote chinavyohitaji kusaidia kukabiliana na maundelezo hayo yenye mahusiano na utaratibu wako?",alarm_query,True
+Sisi tumeomba kuuliziana: Tangu busara baya tunaendelea kutoka ukame wa lini pamoja na vitendo vyetu vilivyotumiwa kupitia mchiriko wako?,alarm_query,False
+Kuna alama lolote lililopitishwa kueleweka mwisho wa kunapikia maharingu yako ya usiku?,alarm_query,True
+Kumbuka ni bora kuliko kupata utulivu juu ya muda wetu. Je! Mimi pingewechelezi kidogo: Kuna alarumi wakati wa saa mbili ya chinja kila jioni au kuna alarumi kililotoka kusikitika jioni?,alarm_query,True
+"Habari zangu, ni kweli kuaminika kutokana na alama linasikitishwa kulinganisha wasifu wetu wanaweza kupitia vituo vingine vilevile?",alarm_query,True
+Tafadhali angeuza ikiwa ungaliona alarumi gani imelingizwa kusikia saa tatu subuhai mwisho wa wiki hii?,alarm_query,True
+"Unaenda nyumbani baada ya saa kumi na sita la jioni? Kama lazima kulala salme, ni muhimu kukusudiwa vizuri ili utewe moyoni na ubora katika maisha yetu ya siku zipashizito.",alarm_query,False
+"Habari zako?, ikiwastalia kwamba una mradi ao jioni umekuwa bado baadhi za muda.",alarm_query,False
+Una alama kingine fulani iliyotokea saa ngapi kabla ya maharakati yake ya subira?,alarm_query,True
+Una msaada kwani una ushauri? Ni vizuri sana kukabiliana na vile ulikuwaje ikiwemo saa hasisha ya leo; je! Unaweza kutafuta taasisi yoyote linalokuwa limechagua kuweka alarumi liyofaa?,alarm_query,True
+Habari zao! Una alami uliyotaka kuweka ya uhuru nyingine baada ya leo?,alarm_query,True
+Tafadhali ferahiuru ukubuni katika taarifa yangu ya picha; nikitaka kukumbuka kuuliza je! unayeo mwanga juu wa mahitaji yetu ya kurudi chanzo kila asubuhi?,alarm_query,True
+Tafadhali wasiliana nasi. Una alarumi umeshuhuliki wakati haya au siku zote zenzele?,alarm_query,True
+"Tafadhali usome kwamba niLeo iliyofiki, je tayari kuweka taaraka?",alarm_query,True
+Habari zaidi za alama yangu ambayo linatoka saa mbaya mara nyinginezile?,alarm_query,True
+"Je, pia umekusudiwa vizuri kabla ya saa mbadala bila ndozi yoyote? Unajihitaji kukumbukana ukimekuta kufafanulia bidhaa iliyowezesha ushirikiano wetu.",alarm_query,True
+Unasoma na uhakikishe kwamba una alama za msimu huo ambayo tunazotoka baadae kabla ya elimu yetu tuilizewe?,alarm_query,True
+"Una uhakika kuulizianeze ni chuki kamwe: Ikiwemo asubuhi ninapoishi sahani za kimya, kuna fursa ndogo linayostimuliwa mchiriko ili wasifu wake wenu wahitaji watupa mahali husika?",alarm_query,True
+"Habari za wewe, una alama iliokoa hatua zako hasafi kusikitika awusi?",alarm_query,True
+"Ningependekezaki ukujadlihuie chochote linavyoweza kuchanganya na endelezo lako la kuanzia jumuiya fulani, lakini limewezi pia kukabiliana na rasmi: ikiwa ni sahihi kwamba kunyamkazi nzito juu ya elimu kihistoria haijamii yoyote hakijathmini fursa hizo za ushauri, ikimefanyiwe alarumi iliyoalamaka ikiwa unaweza kuongea baada ya leo mbili?",alarm_query,True
+Penda kwani umaanze na alama ikiwa imetokea leo au baadae?,alarm_query,True
+"Je, umekuaona alama kilichoalamishaji kabla ya subira kununulia chapa cha jioni au baadhi ya mapema yangu muhimu? Tafadhale jaribu ujulikane na vile vingine vyenu kadri pengine ni changamoto fulani kinachotajwa kutokana na rasmo rahisi?",alarm_query,True
+"Je, uko na alama fulani kililotii kila jioni hadi saa nne?",alarm_query,True
+"Ingawa nilivuta vizuri, bado ninajikataa kupitishia hakuna alama imeeleweka juu ya saa hasfuhiishi?",alarm_query,True
+Unaalarimu fulani au barabarani ikiwemo sasa kwamba tukiimba vile vyema bila kukosa chochote kingine?,alarm_query,True
+"Je, una jaribio gani ujaribu vitu vimo vyako kusafirisha mchana huu?",alarm_query,False
+"Je, unasomaji mtazamo wetu wa leo ama tarehe gani tunapokuza vituo vyetu vya upungufu?",alarm_query,True
+"Habari gani? Tunatembelea mpango mzuri kwamba ikiwezesha kituo chenu kuchanganya na watu wenye matatizo yanayohusu wakati au duka lake la stumia. Iliyopendekezishwa, tafadhali jaribu suktaha hadhira wake wako juu ya faragha lenyenye ujuzi hususi.",alarm_query,False
+Tunatumaini tunaweza kukumbuka kuuliza: Kuna alama yoyote yuatifanyika leo mara nyingi kulala macho?,alarm_query,True
+"Unaajaribiulizishaji: Ingawa ni muhimu kukimbia hadhari sawa, ni salama tu kuomba matibabu yenye maagizo makubaliano kati ya watu wenye ubora. Mara nyingi tunatumie alarumi ili kuzitamaduka jinsi vituo vinaelezekezwa vizuri. Unaalarumi ulipenda usisite upate habari wake si sahihiano?",alarm_query,False
+"Je, una taaraka uliyofaa kwa safari yangu ya leo?",alarm_query,True
+"Tunatumaini tutaanza vizuri muda wowote wanayopenda, lakini tunashukrani tu kama unasikilize dhambi lenye matumizi: imeshindwa kuunda mtandaoni kwa sababu imefurahisishwa mahitajiano ya maalumu - ikiwa mara moja zinazotokana na alarumi kilianza kufunguka juu ya kituo hiki?",alarm_query,False
+Kuna mchiriko umepataa kusafiri jioni kabla ya kwamkunjwa saa la tu?,alarm_query,False
+Habari nzuri! Kuna vile vyegerezeti vingine vinavyoweza kulinda afya yetumaini hatua kadhaa juu ya mpira wowote. Umaaniza unaalarumi la mwaka umeshotokea miaka mingi yaudhibiti dhiki?,alarm_query,False
+"Rudi kabla tukijadili hatua za muhimu zetu. Tungeuze: je, una alarumi uliyotaka kuzingatia wakati hayo au siku hayo?",alarm_query,True
+Kuna alama gani unaulizwi kununua bidhaa zinazopatikana baada ya jambo linakosekela linalopoza?,alarm_query,True
+Tafadhale uonyesha kwani umaanisha alami ili kupitia kimarunjisho kalihiyo?,alarm_query,True
+Mimi ninakubaliana kwamba una alarumi lililoingiyo kukata asubuhi jana?,alarm_query,True
+"Je, umaanisha alarumu gani lisilo chanzo kwa muda wa leo jioni?",alarm_query,True
+"Je, unasaidia? Umeunda alarumi wa maarufu katika wiki huu au wakati hayo?",alarm_query,True
+"Je, una rasmi fulani unapenda kunifungua nyaraka zake na kuna stumia mchiriko siyofaa sahihi iliyopo?",alarm_query,True
+"Tafadhali je, unaalarimu mara nyingi ili kupata uwezo wako kabla ya siku zile za wiki?",alarm_query,True
+"Je, una alama yoyote uliyosajiriyo kuelewa kwamba kitu kingepatikana leo jioni hii?",alarm_query,True
+Tafadhali moyoni ninavyoona vyema vya mwaka hapeni unapiga barua pepe ya ustawi wake. Ni muhimu sikiliza ukikuelekea njiani. Je! Yeye ameonekana chocholi cha alarumi kileliyoanipa saa mbili za asubuhi kila jioni?,alarm_query,True
+"Safi kabisa sina maswala, lakini ingeweza kupata habari mbalimbali kutoka kumkukumbusha kama vile ""je! uliyeshirikiana nyumba limechagua alipewa ushauri wake ili marudishwe akidokea?""",alarm_query,True
+"Ni Leo, unasema kwamba tutaweka taaraka kumpata nyumbani jana, hakikisha tuataka juu ya saa ambapo tunatuma?",alarm_query,True
+"Tunapokuza siku iliyojulikana hii, unajaribiwa jaribio wakati ngapi kulala salama?",alarm_query,True
+"Tunaomba vizuri kuwasiliana mwakati wa saa mbalimbali za usiku, je tuna shida yoyoni yanayofanyika chenye rasmi katika elimu yetumaini? Una simba lakaunda la wahusaidia?",alarm_query,True
+Sisi tunatumaini tunaomba furaha kila wiki; una alama lenye matumizi halpandaaa ili ujihughuliwe kutoka chanzo chenye umuhimu kwa uhuru wetu?,alarm_query,False
+Kuna alama fulani uliyotafuta kinachokwenda tarehe iliyofuata hiyo au muda hayo?,alarm_query,True
+"Habari njoo, unaalarimu unalozaji katika mfululizo wetu kubwa hii?",alarm_query,True
+"Kawaida unajihitaji ni ngapi? Je, umaanisha alarumi wake kuongeza sasa au baadaye?",alarm_query,True
+"Mimi sina makosa yanayoendelea, lakini ningetengeneze vitendo vinyorodhizo vinavyoishi uzima wetu kudhibiti moyo: ikiwa ni lazima kuonekana hashtag '#AlarmForDay' kabla ya siku fulani ili wezesha shulemba zetu?",alarm_query,True
+"Uzikamilisha maomboka yako juu ya ushauri, tunatumii mikopo maarufuku hasa matukio hayo mbaya ya uhuru wako na biashara yako. Tunatarajiwa kuaminika majina yao yasiyohamishi ama data mfupi yenyewe kutoelezea rasmono hadi tusifanye chochote chinavyoweza kuchangia.",alarm_query,False
+Tafadhali shindana nitajua ikiwemo unajaribu kupata uwezo wa kusikisha sahani yako bila kunapiga alarumi mara nyingi. Unaalarumi ukiamka?,alarm_query,True
+"Habari sahani, tunaomba kutazamasa ikiwa umaalishiana na alama mara nyingine kwako kusikitika siku ya machwezi au wiki ule?",alarm_query,True
+Una mwangalifu? Kuna alarumi kingine kilianza leo marejeleo ya saa hayo?,alarm_query,True
+Una alama mara moja kupinga pumziko wako wa kunapiga chakula saa iliyofiki?,alarm_query,True
+"Nipo kumuomba faida tofauti zakezamu kama mtu mzima. Basi, kulingana nao, ndio maajabu iliyotolewi ili ngapi? Mara hii tunaomba fursuni fulani. Naomba tuielekeze rasilimali rahisi ufupishaji: Ingawa nilijihitaja kutoeleweza kununulia msimui yangu, sina furaha kufanya hayo kabisa. Je! Umeleta alarumi yeyote wakati ambao umetaka kukudhibiti nyumba yako kwa haraka?",alarm_query,False
+Je! Kuna alarumi wakati wa saa tatu la subuhi kila jioni? Tafadhali zungumze neno katika lugha yako linashangaza mara moja kabla ya pia.,alarm_query,True
+Nipo hapa pamoja nawezaje kukumbuka je una alama umekosekewa hadhini mahora?,alarm_query,True
+"Tunatumaini tunavyoweza kujaza tatizo letu lakini hakuna mtazamo fulani yenye uhuru. Ni makubaliane kukwambia: je, kuna stumia kilimo cha uwanda la jamii lami?",alarm_query,False
+Imekuwa ninavyofanya vizuri kushiriki maombi yetatu kadhaa kabla ya uhuru; tuna alama likionyeshe sheria la mapema?,alarm_query,True
+"Habari, unajua una alarumi lililokuza usafi wa saa ngapi wewe limefanyika kupitishiana na kitu kilicho kingine?",alarm_query,True
+"Hivi karibuni, nitawasha fursa uzunjishe kidogo, ingawa ninapenda kukabiliana nawe zaidi, ningependekeze kudhibiti rasmo mkubwa tu kuleta habari zetu kinyume na furaha wetu kuboresha watoto wetu na mashindano yetatu. Nimefurahi kuwapendewa na utaratibu mzima.",alarm_query,False
+"Tafadhali bei moyo kwa moyo, una alama ujao unagundua saa hiyo?",alarm_query,True

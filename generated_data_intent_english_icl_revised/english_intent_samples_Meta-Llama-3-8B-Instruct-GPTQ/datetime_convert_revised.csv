@@ -1,0 +1,109 @@
+text,label,passed_revision
+"Could you explain why your answer saying ""1 pm"" didn't work out when I asked about converting 12:00 PM to EST from GMT+5?",datetime_convert,True
+"I have an appointment scheduled for seven pm in New York; however, I need to adjust my watch according to Moscow Standard Time - so, what time do I need to show up there?",datetime_convert,True
+Can you tell me the exact time difference between Seattle and Rome right now since it's already past midnight over there?,datetime_convert,True
+What is the local time when it's 10:30 AM in New York?,datetime_convert,True
+Can you help me figure out what hour of the day it'll be in Beijing if I post something online at twelve twenty-three am GMT+8?,datetime_convert,True
+Can you convert 3:45 PM EST to Central European Time?,datetime_convert,True
+I'd like to schedule an appointment tomorrow afternoon but could someone confirm the meeting start time taking into account the difference between CST and EST,datetime_convert,True
+i would like to know the equivalent time for 3pm in california if its already midnight where im located,datetime_convert,True
+Convert 3:45 PM in New York to Paris.,datetime_convert,True
+"When I'm on vacation in Paris, what time does my family think it is back home?",datetime_convert,True
+Convert today's date and time from UTC-5 to IST.,datetime_convert,True
+How do I change my timezone from UTC-5 to UTC+8?,datetime_convert,True
+"When I'm on vacation in Paris, what time is it when it's midnight back home?",datetime_convert,True
+What time would it be if I were in California and it was 4 pm? Would that be the same for someone in Brazil?,datetime_convert,True
+Change my timezone from pacific standard time to eastern daylight time,datetime_convert,True
+What would be the equivalent of 9 AM in New York City when I visit London soon?,datetime_convert,True
+"What time does it correspond to when its 9:40 AM in Tokyo?
+What is the equivalent time when it is 7:20 PM in Los Angeles?",datetime_convert,True
+"When I'm on vacation in Paris, what time will it be if it's currently 2:30 pm where I live?",datetime_convert,True
+I need help converting today's date and time from UTC-5 to Pacific Standard Time.,datetime_convert,True
+"I'm in Los Angeles, but I need to talk to someone in Paris. What time do they have?",datetime_convert,True
+Can you convert this date-time '2023-03-12T14:30:00' from UTC+5 to EST?,datetime_convert,True
+What time is it when it's nine pm in New York? Convert it to Sydney.,datetime_convert,True
+tell me what time does it correspond to when its nine pm in china,datetime_convert,True
+Can you convert 3:45 PM GMT+5 to EST for me?,datetime_convert,True
+Convert '2000-12-31 23:59' from PST to GMT +1.,datetime_convert,True
+"How do I convert the date and time ""2022-07-25T14:30"" from UTC+5 to EST (Eastern Standard Time)?",datetime_convert,True
+Is it morning or afternoon in London if it's 12:00 pm our time but 4:00 am EST?,datetime_convert,True
+I'd like to check-in online but their system requires knowing the local time in Beijing; could you assist me with that? What time is it in Los Angeles?,datetime_convert,True
+how do i set my clock to account for daylight saving time in toronto,datetime_convert,True
+What's the local time when my friends call me at nine forty-five pm while they're visiting Mexico City?,datetime_convert,True
+"As of now, it's nine twenty-five AM CEST. Can someone assist me in knowing exactly what local time it corresponds to if converted into Brasilia Time (BRT)?",datetime_convert,True
+"When I'm on vacation in Paris, what time would it be if it was 3 pm where I live?",datetime_convert,True
+"When it is 12:25 PM in Chicago, what is the corresponding time in Cape Town?
+What happens when it becomes 10:02 AM in Bangkok?",datetime_convert,True
+"When I'm on vacation in Paris, what time would it be if my friend sends me an email at midnight?",datetime_convert,True
+What's the time difference between Los Angeles and New York if both cities have the same clock showing twelve noon?,datetime_convert,True
+Can you convert 9 PM Eastern Standard Time to Central European Time?,datetime_convert,True
+"If it's one o'clock AM EST, how late is it really since we're changing our timezone to UTC+3? What hour does it become then?",datetime_convert,True
+Convert today's date and time from EST to PST.,datetime_convert,True
+"Tell me what time it is in New Delhi if it's 1:05 PM here?
+At which hour does it occur when it is 11:50 AM in Singapore?",datetime_convert,True
+"If it's already 10:15 AM in Sydney, Australia, what time does it become nighttime there? Please give me an estimate.",datetime_convert,True
+What's the date and time in Los Angeles when it's currently 3:45 PM in London?,datetime_convert,True
+"What time is it when it's seven pm in new york 
+what's the local time if it's eleven fifty-five am in zurich",datetime_convert,True
+"If I set my watch back one hour while traveling from Chicago to Rome, what time is it there right now? Can someone help me convert these times between cities?",datetime_convert,True
+"If I travel to New York City and it's already 3:15 pm there, what local time is it back home?",datetime_convert,True
+Can you convert 3:45pm GMT-5 to UTC+8,datetime_convert,True
+"If it's noon where you're located now, what would be the equivalent time in Sydney?",datetime_convert,True
+"I have an appointment scheduled for tomorrow at 9 am IST, but I need to travel to London before then. What time does the train leave London so I can catch my appointment?",datetime_convert,True
+"When it's nine pm here, what time is it in Tokyo?",datetime_convert,True
+Change my timezone from Central European Summer Time (CEST) to Eastern Standard Time (EST).,datetime_convert,True
+Can you help convert 10:45 PM IST to Central European Summer Time?,datetime_convert,True
+"When I'm on vacation in Australia, what time is it when it's eight pm there?",datetime_convert,True
+What's the equivalent of 4 AM EST during daylight saving time in Berlin?,datetime_convert,True
+Can you tell me what time it'd be if I were somewhere in London when it was 3:45 PM here?,datetime_convert,True
+"What is the corresponding time in Buenos Aires if it is 10:35 PM here?
+At what moment occurs when it is 8:55 AM in Istanbul?",datetime_convert,True
+Can you help me convert 10 AM CST to BST?,datetime_convert,True
+What's the conversion for 9 AM GMT+2 to Central European Time?,datetime_convert,True
+"When I'm on Pacific Standard Time, what time would it be if my friend calls me when it's eight pm their time?",datetime_convert,True
+"For an upcoming video conference call scheduled for 2:15 PM Eastern Standard Time (EST), which timezone do participants based in Melbourne need to adjust to participate on-time?",datetime_convert,True
+Can you tell me the equivalent time in Beijing China if it's 11:45 pm GMT?,datetime_convert,True
+What would the local time be if someone is having lunch at noon in New York City when it's currently 9 AM where they're located?,datetime_convert,True
+When does the clock strike midnight today given our location in paris,datetime_convert,True
+"Could you assist me in determining the correct hour when visiting friends who live in Beijing during our conversation, which starts at 10:15 PM here?",datetime_convert,True
+what is the local time when it is seven pm in dubai,datetime_convert,True
+"When I'm on vacation in Paris, what time would it be if it were currently 3:00 PM where I live?",datetime_convert,True
+Convert 12:45 PM GMT to Sydney Australia time.,datetime_convert,True
+I've got a meeting scheduled for one fifteen pm EST – how late will it be in Sydney once you convert the time to AEST?,datetime_convert,True
+"When I arrive in New York City tomorrow morning, what time would it be there?",datetime_convert,True
+"For an upcoming business meeting, I need to schedule something happening at exactly 10:30 AM. If our company has offices both in London and Berlin, how do I ensure everyone knows which time we're referring to?",datetime_convert,True
+Can you tell me what time it would be right now in Sydney when it's 9:45 am here?,datetime_convert,True
+"If I'm currently in Paris, how would you convert my local time to New York?",datetime_convert,True
+"If it's 3:45 PM where I am now, how many hours ahead or behind is Tokyo?",datetime_convert,True
+-- In which timezone are we right now? Can you switch us to Central European Summer Time for our trip next week?,datetime_convert,True
+"If my flight lands at 7:30 am local time in Los Angeles, what time would it be when I arrive back home which is in Sydney Australia?",datetime_convert,True
+Please show me how to convert 12:00 PM Pacific Daylight Time into Central European Summer Time.,datetime_convert,True
+"If someone calls me now from Sydney, how late into the night will they have just called if their clock says 9:00 AM our way?",datetime_convert,True
+"Now it's eight pm local time, what's the equivalent time in Tokyo?",datetime_convert,True
+I'm planning a trip to Paris next week and need to set my watch correctly; could you help me convert the local time?,datetime_convert,True
+"If it's seven pm standard time where I live, what time does it correspond to in Sydney Australia?",datetime_convert,True
+Could you assist me in converting Eastern Standard Time (EST) to Central European Summer Time (CEST)?,datetime_convert,True
+When does seven pm arrive if it's currently 2:30 AM UTC-4?,datetime_convert,True
+Convert today's date and time in London to Sydney.,datetime_convert,True
+"What time is it when it's 3:45 PM in New York?
+When I'm on vacation in Paris, what time does midnight strike?",datetime_convert,True
+Can you tell me what time is it now if it's already 2:15 AM in Tokyo? How would I adjust my clock for a trip to Sydney?,datetime_convert,True
+How do I convert my watch's time from Pacific Standard Time to Eastern Daylight Time?,datetime_convert,True
+"If it's noon where you live, how late would it be in Tokyo after changing your timezone to Beijing Time Zone?",datetime_convert,True
+"If it's 8 PM in Paris right now, what time is it in Sydney Australia?",datetime_convert,True
+Please change my default timezone from Central European Time (CET) to Eastern Standard Time (EST)?,datetime_convert,True
+I'd like to travel to New York City for business; could you help me figure out the local time when I land there around 8 pm?,datetime_convert,True
+Convert 14:30 (military time) to standard time for me?,datetime_convert,True
+"I'm calling someone in Sydney, but they're on a different timezone - could you help me figure out their equivalent time right now?",datetime_convert,True
+"When I'm on vacation in Paris, what time would it be if it were currently eight pm where I live?",datetime_convert,True
+What time does it become tomorrow for someone living in California who wakes up at midnight?,datetime_convert,True
+I have an appointment at nine pm. What time does that correspond to in Tokyo?,datetime_convert,True
+What time would it be right now in Tokyo if I'm currently 2 hours ahead of New York City?,datetime_convert,True
+-- Can you tell me the local time in Tokyo if it's currently 3:45 PM where I am now?,datetime_convert,True
+"When I'm on vacation in Hawaii, what time does my family have dinner back home?",datetime_convert,True
+"If it's 2 PM in Los Angeles, what time would it be in Paris?",datetime_convert,True
+"Can you help me figure out what time it'd be right now if my friend sends me an email saying ""It's 10 AM over there"" but they're located in Sydney?",datetime_convert,True
+"If someone sends an email saying ""Hey, meet up for dinner at seven pm"" and he's based in New York, what time does that translate to back home in London?",datetime_convert,True
+"When does 4:15 AM EST become 3:15 PM AEDT?
+
+Note: These texts aim to demonstrate various intents related to date-time conversions, such as asking for time conversions between different cities or zones, changing timezones, converting times from one format to another, etc.",datetime_convert,True

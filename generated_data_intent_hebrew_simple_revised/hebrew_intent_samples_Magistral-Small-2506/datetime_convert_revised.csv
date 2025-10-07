@@ -1,0 +1,101 @@
+text,label,passed_revision
+"בואי converty את התאריך ""14/8/2023"" לפורמט ""yyyy-mm-dd"".",datetime_convert,True
+"אנא converts the date ""12/30/24"" to DD-MM-YYYY format",datetime_convert,True
+"אם אפשר, אנא המרו את התאריך ""תשרי ח' תרפ""ח"" לgregorian.",datetime_convert,True
+"Can you reformat the date June 15th as ""15 ביוני"" in Hebrew?",datetime_convert,True
+"אנא converts the timestamp ""2024-12-30T17:30:00Z"" to human-readable format",datetime_convert,False
+האם ניתן להמיר את השעה 14:30 לפורמט 12 שעות (AM/PM)?,datetime_convert,True
+"באיזה פורמט אני צריך להחזיר את התאריך ""12.3.2024""? (לדוגמה: DD-MM-YYYY)",datetime_convert,True
+"ברצוני לקבל את השעה 14:30 בצורת טקסט, ""שעה ארבע צהריים""",datetime_convert,True
+"אנא converט את התאריך ""31/12/2025"" לפורמט DD-MM-YYYY.",datetime_convert,True
+"אנא, האם אתה יכול/ת להמיר את התאריך 15.03.2024 לפורמט DD-MM-YYYY?",datetime_convert,True
+I need to change the date 30.12.2024 to the American format MM/DD/YYYY.,datetime_convert,False
+אני צריך להמיר תאריך מהתפורם DD/MM/YYYY ל-YYYY-MM-DD.,datetime_convert,True
+"אני זקוק לעבור את התאריך 2023-10-05 לפורמט ""dd/mm/yyyy"".",datetime_convert,True
+"האם אפשר להפוך את התאריך ""2025-12-31"" לדיוקן של ""31 בדצמבר 2025""?",datetime_convert,True
+יש לי תאריך ב'MM/DD/YYYY' ואני רוצה לומר אותו כ'DD-MM-YYYY'.,datetime_convert,True
+מתי תאריך 3/10/2023 יגיע במתכונת YYYY/MM/DD?,datetime_convert,True
+"השעה ניתנה כ-""18:45"", אבל לצורך הדוחות, אני זקוק לה בחורש ""HH12:MM AM/PM"".",datetime_convert,True
+"בואי converts the time from ""15:30"" to ""03:30 PM"".",datetime_convert,True
+"כיצד מעביר את הזמן 9 PM למתחם זמן EET (עוט""ש)?",datetime_convert,True
+"ברצוני לשנות את הפורמט של הזמן מ-""HH:MM AM/PM"" ל-""HH:MM"" בסדר 24 שעות.",datetime_convert,True
+האם אפשר להמיר את הזמן 00:00 לפורמט 12 שעות? תודה.,datetime_convert,True
+איך могу преобразовать время 18:45 в формат 12 часов с AM/PM?,datetime_convert,False
+"אנא הומרת תאריך: ""12/05/23"" לפורמט DD-MM-YYYY.",datetime_convert,True
+"converted התאריך ""15.07.2024"" לפורמט ISO (YYYY-MM-DD).",datetime_convert,True
+"מה יהיה התאריך ""31/12/2025"" בפורמט YYYY/MM/DD?",datetime_convert,True
+אפשר לתרגם את התאריך 8/7/2023 ל-Month/Day/Year?,datetime_convert,True
+"המיר את הזמן ""13:45"" לפורמט 12-שעיוני עם PM אם הצהריים.",datetime_convert,True
+"צריך להומר תאריך מאנגלית לעברית. למשל, ""June 15th, 2024"" צריכה להיות 15 ביוני 2024.",datetime_convert,True
+מה הצורה הנכונה להמיר תאריכים בשביל מסדי נתונים?,datetime_convert,True
+"בבקשה המרו את התאריך ""07.11.2023"" לפורמט YYYY-MM-DD.",datetime_convert,True
+הרשום לי את השעה 15:30 בצורת 24 שעות.,datetime_convert,True
+"Convert the Hebrew date תשרי ה'תש""ף to Gregorian calendar format.",datetime_convert,True
+Could you help me adjust the time zone for this event scheduled at 20:00 UTC to local Israeli time (IST)?,datetime_convert,False
+"אפשר להפך את התאריך ""2024-07-20"" ל-""20 ביולי 2024""?",datetime_convert,True
+"אנא, המיר את התאריך ""31/12/2025"" לפורמט DD-MM-YYYY.",datetime_convert,True
+כיצד מאתר את הזמן 9 PM בפורמט 24 שעות?,datetime_convert,True
+"בבקשה הפוך את התאריך ""שנת 2024, חודש מאי, היום 12"" לפורמט ISO 8601 (YYYY-MM-DD).",datetime_convert,True
+"תאריך הולדת שלי הוא 9 באוקטובר 1992, כיצד ניתן להציג אותו בפורמט יומי (DD)?",datetime_convert,False
+"אנא converts the date ""1.1.24"" to full month name and year",datetime_convert,True
+יש לי תאריך ברצועה YYYY-MM-DD וצריך אותו בDD/MM/YYYY.,datetime_convert,True
+"אני צריך לעבד את התאריך ""20/5/23"" למתכונת DD-MM-YYYY. תודה.",datetime_convert,True
+האם אתה יכול להמיר את השעה 15:30 לסטנדרט של UTC?,datetime_convert,True
+אני צריך להמיר תאריך מהפורמט DD/MM/YYYY לפורמט YYYY-MM-DD.,datetime_convert,True
+"האם אתה יכול להמיר את התאריך ""20.05.24"" למתכונת YYYY-MM-DD?",datetime_convert,True
+בואי לconvert את השעה 14:30 לפורמט 12 שעות (AM/PM).,datetime_convert,True
+מאיפה אני יכול להמיר זמנים מבוססי UTC לאזורי זמן מקומי?,datetime_convert,True
+"converty את הזמן ""23:45"" למתחם 12 שעות.",datetime_convert,True
+אני צריך/ה לומר לי את התאריך 15.03.2024 בגוף אנגלית (DD/MM/YYYY).,datetime_convert,True
+"בואי Convert ""29/02/2028"" למתכונת YYYY/MM/DD. (נשמה על העובדה שאין 29 בפברואר 2028).",datetime_convert,True
+אנא המרה של השעה 17:30 למתקן 24 שעות (HH).,datetime_convert,True
+"Could you please Convert the date ""January 5th, 2025"" to Hebrew calendar date?",datetime_convert,True
+"מאיז פורמט צריך להמיר אותך את הזמן ""9:15 AM""?",datetime_convert,True
+"אנא converts the date ""January 1st"" to Hebrew calendar (e.g., 1 Tevet)",datetime_convert,True
+"בואו להמיר את השעה ""14:30"" לפורמט שעות:דקות (עם AM/PM).",datetime_convert,True
+"המרו את התאריך והזמן ""28.10.23 16:45"" לפורמט ISO 8601 (YYYY-MM-DD HH:MM).",datetime_convert,True
+באיזו תבנית יופיע התאריך 27-12-2023 אם אני מעביר אותו לפורמט ISO?,datetime_convert,True
+"נא Convert הזמן ""9 AM"" לפורמט 24 שעות.",datetime_convert,True
+היכן אני יכול להמיר תאריך מהסגנון האמריקאי (MM/DD/YYYY) לסגנון האירופי (DD/MM/YYYY)?,datetime_convert,True
+האם ניתן להמיר את הזמן 9 PM לפורמט 24 שעות?,datetime_convert,True
+"עד כמה שעבר, אני רוצה להמיר את השעה 14:30 לפורמט 24 שעות.",datetime_convert,True
+"בitte, Can you please convert the time 17:30 into a 12-hour clock format?",datetime_convert,True
+האם ניתן לשנות את התאריך 05-10-2023 לפורמט ISO (YYYY-MM-DD)?,datetime_convert,True
+"היו posible להמיר את התאריך והשעה ""2024-08-15T19:45"" לפורמט יומיomi (DD/MM/YYYY HH:MM)?",datetime_convert,True
+"יכול להיות שהחלפת ""08:30 AM"" למתקן 24 שעות (HH:MM)?",datetime_convert,True
+"I need assistance converting the European date notation (e.g., 02/05/2025) to the American standard (MM/DD/YYYY).",datetime_convert,False
+"נערך תאריך במילולית. אנא, הפכו ""שישי, ה' בחשוון 5786"" לתאריך Gregorian.",datetime_convert,True
+"converts את הזמן 18:45 לפורמט מלא עם יום בשבוע ואזור זמן (ע""פ UTC+3).",datetime_convert,True
+"Is there any way to transform the timestamp ""2024-08-19T14:45"" into a readable Hebrew date?",datetime_convert,True
+"אתה יכול להמיר את השעה ""15:30"" למתחם 24 שעות?",datetime_convert,True
+אנא converts the time difference between 9:00 AM and 5:00 PM to hours and minutes,datetime_convert,True
+אני צריך לשנות את התאריך 12/5/2023 למתכונת DD-MM-YYYY. אפשר לעזור?,datetime_convert,True
+האם אתה יכול/ת להפוך את השעה 18:30 לפורמט 12 שעות?,datetime_convert,True
+"אנא, Convert the date 12/30/2024 to the format DD-MM-YYYY.",datetime_convert,True
+"התאריך ""12/31/2023"" במגדר האמריקאי. מה הוא בפורמט אירופי (DD.MM.YYYY)?",datetime_convert,True
+"אנא converts the time ""5:30 PM"" to 24-hour format",datetime_convert,True
+מהו הפורמט הרצוי עבור תאריך מסד נתונים? אני מעוניין ב-DBFORMAT.,datetime_convert,False
+"מה יהיה הפורמט של התאריך ""שישי, 10 ביוני 2022"" באנגליש?",datetime_convert,True
+"האם אפשר להמיר את התאריך ""29.07.2025"" לפורמט ""mm/dd/yyyy""?",datetime_convert,True
+"איזה פורמט הוא הנכון של התאריך ""15.8.2024""? דיפולטיבי של Windows או Mac?",datetime_convert,False
+"בואי/י להמיר את התאריך ""12.05.24"" לפורמט DD-MM-YYYY.",datetime_convert,True
+"מה זה מותר לסדר את התאריך ""10/12/2023"" לכתוב על פי 'YYYY-MM-DD'?",datetime_convert,True
+Convert 22:45 PM to military time (24-hour clock).,datetime_convert,False
+האם אפשר להמיר את התאריך 20.7.24 לפורמט ISO 8601?,datetime_convert,True
+"אנא converty את התאריך ""31/12/2024"" לפורמט ""dd-mm-yyyy"".",datetime_convert,True
+"שלום, אני רוצה להפוך את התאריך ""יום שני, 7 במאי"" לתאריך באנגלית.",datetime_convert,True
+"אני צריך לעבור תאריך מהתבנית ""DD/MM/YYYY"" לתבנית ""MM/DD/YYYY"". אפשר לומר לי איך?",datetime_convert,True
+"אנא Convert the date ""20/10/23"" from DD/MM/YY format to MM/DD/YYYY format.",datetime_convert,True
+אפשר להפוך את התאריך 28.7.24 לפורמט ISO 8601?,datetime_convert,True
+Is it possible to show the time 9 AM in military time (24-hour) format?,datetime_convert,False
+biti alai la-convert את הזמן 15:30 לפורמט 24 שעות (HH:MM).,datetime_convert,True
+"מועד: ""שבת, 17 בניסן"". נא Convert לתאריך Gregorian.",datetime_convert,True
+"מאיה?ת Convert ""12/5/2024"" לאנגלית (MM/DD/YYYY) לשפה עברית (DD.MM.YYYY).",datetime_convert,True
+"אני רוצה לשנות את התאריך ""2024-05-15T09:30:00Z"" לפורמט ""יום DD, חודש MM YYYY HH:MM"".",datetime_convert,True
+Can you help me convert the timestamp 2024-12-30T18:45:00Z to IDF time?,datetime_convert,False
+"האם אתה יכול לConvert זמן ""15:45 PM"" לפורמט 24 שעות?",datetime_convert,True
+"אנא משוך את התאריך ""31/05/2024"" לformat ""DD-MM-YYYY"".",datetime_convert,True
+"תשובה: כיצד להשתמש בפונקציה `strftime` במנוע החיפוש שלך כדי להוציא תאריכים בצורת ""יום, תאריך חודש שנה"".",datetime_convert,False
+אנא שנה את התאריך 12/5/2023 לפורמט DD-MM-YYYY,datetime_convert,True
+צרו קשר עם 1/1/2023 ל-01-01-2023.,datetime_convert,True
+היוּ צריכים להמיר את השעה 14:30 לפורמט 24 שעות.,datetime_convert,True

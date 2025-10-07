@@ -1,0 +1,101 @@
+text,label,passed_revision
+אני צריך כרטיס טיסה לניו יורק,transport_ticket,True
+אני ושני אנשים צריכים כרטיסי רכבת למילאנו,transport_ticket,True
+הזמן לי כרטיס רכבת לאילת לשבוע הבא,transport_ticket,True
+כרטיסי רכבת לשני אנשים מיבנה לאשדוד,transport_ticket,True
+תאמר לי לאן אני צריח בתעבורת כרטיס רכבת לילואי,transport_ticket,True
+אני צריח בטיסה למילאנו,transport_ticket,False
+אני צריח בטיסה לישראל מניו יורק,transport_ticket,False
+תזמין כרטיס טיסה לניו יורק,transport_ticket,True
+הזמן כרטיס רכבת ותורץ לישראל,transport_ticket,True
+תזמיני כרטיס רכבת לבריסל,transport_ticket,True
+הראה לי כרטיסי טיסה לשני אנשים מיבנה לתל אביב,transport_ticket,True
+הזמן כרטיס טיסה לשטיילון בעוד כ-24 שעות,transport_ticket,True
+אני צריך להזמין כרטיס רכבת ללוס אנג'לס,transport_ticket,True
+הזמן כרטיס רכבת לחיפה,transport_ticket,True
+"אני צריח בטיסה מת""א ללונדון",transport_ticket,False
+אני צריח להזמין כרטיס רכבת לנספורד תל אביב,transport_ticket,True
+אני צריח בכרטיס רכבת לירושלים,transport_ticket,True
+הזמן לי כרטיס טיסה לאחר הצהריים הזה לשיקגו,transport_ticket,True
+"אני צריח בטיסה לת""א",transport_ticket,False
+הראה לי כרטיסי רכבת,transport_ticket,True
+אני צריח כרטיס טיסה לישראל,transport_ticket,False
+אני צריך כרטיס רכבת לתל אביב,transport_ticket,True
+אני צריח כרטיס רכבת לירושלים,transport_ticket,True
+הזמן לי כרטיס רכבת לבוקר הבא לניו יורק,transport_ticket,True
+אני צריח כרטיס טיסה,transport_ticket,False
+תאמר לי לאן אני צריח ללכת לפעמים ללוס אנג'לס,transport_ticket,True
+תזמיני כרטיס רכבת לירושלים,transport_ticket,True
+אני צריח בטיסה לישראל,transport_ticket,False
+אני צריחה כרטיס טיסה מיבנה לאשדוד,transport_ticket,True
+אני צריח להזמין כרטיס רכבת עם מקום שינה לאשדוד לשבוע הבא,transport_ticket,True
+תזמיני כרטיס רכבת לברלין,transport_ticket,True
+הראה לי כרטיסי רכבת לשתי אנשים לפריז,transport_ticket,True
+תזמין לי כרטיס טיסה לישים באתר ובתוקף,transport_ticket,True
+הראה לי כרטיסי רכבת לשלושה ימים לפריז,transport_ticket,True
+אני צריח בתעבורת טיסה לישראל,transport_ticket,False
+תאמר לי לאן אני צריח בטיסה לפעמים,transport_ticket,False
+הזמן לי כרטיס רכבת לאחר הצהריים הזה מטוקיו לירושלים,transport_ticket,True
+הזמן לי כרטיס טיסה לתל אביב,transport_ticket,True
+אני צריח בתעבורת כרטיס רכבת לכולם,transport_ticket,False
+אני צריח בכרטיס רכבת לישראל,transport_ticket,True
+הזמן כרטיס טיסה עם מקום שינה לאשדוד לשבוע הבא,transport_ticket,True
+אני צריח בטיסה לניו יורק,transport_ticket,False
+תזמיני כרטיס רכבת לתל אביב,transport_ticket,True
+אני צריכה כרטיס טיסה לאתר בישראל,transport_ticket,False
+אני צריך כרטיס רכבת עבורי וחברי ליהודה,transport_ticket,True
+הזמן לי כרטיס רכבת לפריז מתורף,transport_ticket,True
+הזמן לי כרטיס טיסה לאשדוד,transport_ticket,True
+כרטיסי טיסה לשני אנשים מיבנה לאשדוד,transport_ticket,True
+הזמן כרטיס לרכבת ותילו מקום שינה ללוס אנג'לס,transport_ticket,True
+הזמן כרטיסי רכבת לשני אנשים מתל אביב לאשדוד,transport_ticket,True
+אני צריך כרטיס טיסה לפריז,transport_ticket,True
+אני צריח להזמין כרטיס טיסה לתל אביב,transport_ticket,True
+אני צריכה כרטיס טיסה לתל אביב,transport_ticket,True
+תאמר לי לאן אני צריכה ללכת לפעמים ותזמין כרטיס רכבת לשיקגו,transport_ticket,True
+הזמן כרטיס רכבת לימין ושולץ,transport_ticket,True
+כרטיס רכבת בימים הבאים ליל-אוף-מואיה,transport_ticket,True
+תזמיני כרטיס רכבת לפריז,transport_ticket,True
+הזמן כרטיס רכבת לרכבת עם מקום שינה לאשדוד לשבוע הבא,transport_ticket,True
+הזמן כרטיס טיסה לאשדוד לשבוע הבא,transport_ticket,True
+תאמר לי לאן אני צריח ללכת לפעמים,transport_ticket,False
+אני צריח בטיסה לתל אביב,transport_ticket,False
+אני צריח כרטיס רכבת לישראל,transport_ticket,True
+גוגל אני צריח בטיסה אחד לניו יורק ותוכלי להזמין את זה עבורי,transport_ticket,False
+הזמן כרטיס טיסה ליליאנה לפריז,transport_ticket,True
+כרטיסי רכבת לשלושה אנשים מתל אביב ליהודה,transport_ticket,True
+הזמן כרטיס טיסה לאיטליה ומקום שינה ברומא,transport_ticket,True
+אני צריכה כרטיס רכבת לישראל,transport_ticket,True
+תזמיני כרטיס רכבת לניו יורק בשבוע הבא,transport_ticket,True
+הזמן כרטיס רכבת לאשקלון,transport_ticket,True
+אני צריח להזמין כרטיס טיסה ללוס אנג'לס,transport_ticket,True
+תזמיני כרטיס רכבת לניו יורק,transport_ticket,True
+הזמן לי כרטיס רכבת לימים הקרובים לניו יורק,transport_ticket,True
+הראה לי כרטיסי רכבת לשבוע הבא מלונדון לירושלים,transport_ticket,True
+תאמר לי לאן אני צריח ללכת לפעמים ולהזמין כרטיס טיסה,transport_ticket,True
+תזמיני כרטיס רכבת לשבוע הבא לשיקגו,transport_ticket,True
+הזמן כרטיס רכבת ושילוש תחנה לפריז,transport_ticket,True
+תאמר לי לאן אני צריח בטיסה לימים,transport_ticket,False
+תזמיני כרטיס רכבת לאשדוד,transport_ticket,True
+תזמיני כרטיס טיסה ליאוורי לילה הבא,transport_ticket,True
+כרטיס טיסה לאדם מתל אביב לשיקגו,transport_ticket,True
+הזמן כרטיס לרכבת מילאנו לישראל,transport_ticket,True
+אני צריך להזמין כרטיס רכבת לתל אביב לספיארו,transport_ticket,True
+צריח כרטיס טיסה לניו יורק,transport_ticket,False
+תזמיני כרטיס טיסה לשיקגו,transport_ticket,True
+גוגל אני צריח בטיסה ותוכלי להזמין את זה עבורי לתל אביב,transport_ticket,False
+הזמן כרטיס רכבת ליהודה למולדת,transport_ticket,True
+הראה לי כרטיס טיסה ללוס אנג'לס,transport_ticket,True
+תזמיני כרטיס טיסה לאירופה,transport_ticket,True
+הזמן כרטיס לרכבת עם מקום שינה לירושלים,transport_ticket,True
+אני בצרף כרטיס רכבת לתל אביב,transport_ticket,True
+תאמר לי לאן אני צריח ללכת ברכבת,transport_ticket,True
+הזמן לי כרטיס רכבת לימים הקרובים לאשדוד,transport_ticket,True
+הראה לי כרטיסי טיסה,transport_ticket,False
+אני צריכה להזמין כרטיס טיסה לאתר בצפון אפריקה,transport_ticket,False
+הזמן לי כרטיס רכבת לפיארץ' לאחר הצהריים הזה,transport_ticket,True
+כרטיס טיסה לניו יורק ובחזרה,transport_ticket,True
+הזמן כרטיס רכבת לרומא לישים ב-48 שעות,transport_ticket,True
+תזמיני כרטיס רכבת ליהודה,transport_ticket,True
+הזמן לי כרטיס רכבת לבאר שבע,transport_ticket,True
+הזמן כרטיס לרכבת עם מקום שינה לפריז ליומיים,transport_ticket,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+"เพิ่ง หนังสือเสียง ""ทะเลใจ"" ใหม่",play_audiobook,True
+เปิดกล่องข้าวน้อยฆ่าแม่แล้วฟัง,play_audiobook,False
+เปิด Audible แล้วเล่นหนังสือที่ฉันฟังอยู่ต่อไป,play_audiobook,True
+"ค้นหารายชื่อ หนังสือเสียง ""กลิ่นชั่วน"" และเล่น",play_audiobook,True
+"เล่น หนังสือเสียง ""ชบาไพร"" ต่อจากที่หยุดยั้ง",play_audiobook,True
+เล่น หนังสือเสียงต่อ,play_audiobook,True
+เล่นหนังสือเสียงชบาไพร,play_audiobook,True
+สิ้นสุดการหยุดของหนังสือเสียง กำลังความคิด,play_audiobook,False
+เปิดออดิเบิลและเล่นหนังสือเสียงฉันฟังอยู่ต่อไป,play_audiobook,True
+"เล่น หนังสือเสียง ""ทะเลใจ"" ให้ต่อ",play_audiobook,True
+แจกใบหน้า วิธี ฟัง หนังสือเสียง,play_audiobook,False
+"เปิด หนังสือเสียง ""กามเทพ""",play_audiobook,True
+เล่น หนังสือเสียง ต่อจากที่ฟังอ่านแล้ว,play_audiobook,True
+เล่นกำลังความคิดจากหนังสือเสียง,play_audiobook,True
+"ให้เพิ่งเล่น หนังสือเสียง ""ทะเลใจ"" จากจุดที่ฝากไว้",play_audiobook,True
+"รีสตาร์ท การฟัง หนังสือเสียง ""กล่องข้าวน้อยฆ่าแม่""",play_audiobook,True
+"ถอดภาพให้เครื่องและฟัง หนังสือเสียง ""สีฟ้า""",play_audiobook,True
+"เบื่อง หนังสือเสียง ""ออดิเบิล"" และฟังเรื่องที่ฉันหยุดไว้",play_audiobook,True
+เรื่อยต่อ และ เพิ่มความเร็วมากขึ้นของ หนังสือเสียง ปัจจุบัน,play_audiobook,True
+"เรื่มฟัง หนังสือเสียง ""กล่องข้าวน้อยฆ่าแม่"" อีกครั้ง",play_audiobook,True
+เพิ่งหนังสือเสียงทะเลใจให้ฟัง,play_audiobook,True
+เปิด Audible และเล่นหนังสือที่ฉันฟังอยู่ต่อไป,play_audiobook,True
+เหมือนตัวอย่างในเซตข้อมูล,play_audiobook,False
+"เล่น หลักสูตร ""วิธีทำอาหารไทยง่ายๆ"" ในรูปแบบหนังสือเสียง",play_audiobook,True
+ใดให้เล่นหนังสือเสียงกำลังความคิดได้ไหม,play_audiobook,True
+เรื่องสั้นของท่านสมเด็จพระเจ้าพี่นางเธอ พระราชนนีพระศรีนาคารินทราบรมราชชนนี,play_audiobook,False
+"เพิ่มระดับเสียง หนังสือเสียง ""อภินิหารแห่งกาลเวลา""",play_audiobook,True
+เล่นหนังสือเสียงต่อจากที่ค้างไว้,play_audiobook,True
+ลบ หยุดของ หนังสือเสียง แล้วเปิดต่อ,play_audiobook,True
+"ฟัง หนังสือเสียง ""กำลังความคิด"" ต่อไป",play_audiobook,True
+"เก็บตอนปัจจุบันและเล่น หนังสือเสียง ""กล่องข้าวน้อยฆ่าแม่""",play_audiobook,True
+เล่น หนังสือเสียง ที่ฉันหยุดยั้งไว้ก่อนหน้า,play_audiobook,True
+"ลด ความเร็วมองตาลง เพื่อฟัง หนังสือเสียง ""กำลังความคิด""",play_audiobook,True
+เปิดหนังสือเสียงชบาไพรต่อ,play_audiobook,True
+สิ้นสุดการหยุดของหนังสือเสียงกำลังความคิด,play_audiobook,False
+เร็วๆ นี้จะมีหนังสือเสียงใหม่มาหน่อยครับ,play_audiobook,False
+"เล่น คำว่า ""กำลังความคิด"" จากหนังสือเสียง",play_audiobook,True
+"ให้ฟังหนังสือเสียง ""ชีวิตของฉันในกองทัพ""",play_audiobook,True
+"เล่น หนังสือเสียง ""ทะเลใจ"" จากจุดที่หยุดยั้ง",play_audiobook,True
+เปิด audible และ เล่น หนังสือ ที่ ฉัน ฟังอยู่ ต่อไป,play_audiobook,True
+เล่น หนังสือเสียง จาก คงเหลือ,play_audiobook,True
+เปิด audible แล้ว เล่น หนังสือ ที่ฉันฟังอยู่ต่อไป,play_audiobook,True
+เล่น หนังสือเสียงชบทาลี,play_audiobook,True
+"ใครจะฟัง หนังสือเสียง ""สมุทรโศก"" ซ้ำ",play_audiobook,True
+เล่น หนังสือเสียง ชบาไพร,play_audiobook,True
+เล่นหนังสือเสียงก่อนจะฝันเป็นจริงต่อไป,play_audiobook,True
+"เบิก หนังสือเสียง ""ชบาไพร""",play_audiobook,True
+เก็บ การฟัง หนังสือเสียง โดยใช้ Audible,play_audiobook,False
+เสียเวลา 3 นาที แล้วเล่น หนังสือเสียง,play_audiobook,True
+"เริ่มฟัง หนังสือเสียง ""ชีวิตของฉันในศูนย์กลางแห่งอาณาจักร""",play_audiobook,True
+เปิด audible เเละ เล่น หนังสือ ที่ ฉัน ฟังอยู่ ต่อไป,play_audiobook,True
+เปิด หนังสือเสียง และ ฟัง ต่อไป,play_audiobook,True
+เล่น ความคิด จาก หนังสือเสียง,play_audiobook,True
+เบิด ออดดิบและเล่นหนังสือที่ฉันฟังอยู่ต่อไป,play_audiobook,True
+เล่นกล่องข้าวน้อยฆ่าแม่ตอนต่อ,play_audiobook,False
+ใช้หนังสือเสียงในระดับสูงได้อย่างไร,play_audiobook,False
+เล่น หลวงตาคุณดิลก,play_audiobook,True
+เล่น หนังสือเสียงชบาไพร,play_audiobook,True
+สิ้นสุดการหยุด ของ หนังสือเสียง กำลังความคิด,play_audiobook,False
+เล่น หนังสือเสียง ต่อจากที่ถูกหยุดยั้ง,play_audiobook,True
+เปิด หนังสือเสียง และ เล่น ตอนแรก,play_audiobook,True
+"เพิ่ง ออดิบิล และ เล่น ""ทะเลใจ"" อยู่",play_audiobook,True
+เล่น หนังสือเสียงต่อจากที่ค้างไว้,play_audiobook,True
+"เข้าและ เล่น หนังสือเสียง ""เกมสวรรค์""",play_audiobook,True
+เล่น หนังสือเสียง ต่อจากจุดปัจจุบัน,play_audiobook,True
+คืนคำสั่ง ลงมือกับ หนังสือเสียง อีกครั้ง,play_audiobook,True
+เพิ่ม การฟัง หนังสือเสียง เข้าไปใน รายการ,play_audiobook,False
+"ฟัง หนังสือเสียง ""กามเทพ""",play_audiobook,True
+ปิด การหยุด หนังสือเสียง และกลับมาฟังต่อ,play_audiobook,True
+"คืนชีพ การฟัง หนังสือเสียง ""เงาดิ่งดอง""",play_audiobook,True
+เพิ่งหนังสือเสียงต่อจากที่ฟังแล้ว,play_audiobook,True
+เล่นกล่องข้าวน้อยฆ่าแม่ ต่อ,play_audiobook,False
+"เปิดและฟัง ""ชีวิตกับครอบครัว""",play_audiobook,True
+แชร์ หนังสือเสียง ที่กำลังฟัง,play_audiobook,True
+"เสริมจิตใจ ด้วย หนังสือเสียง ""ปู่โสม""",play_audiobook,True
+ฟัง หลักฐานของ ฮาร์ดี,play_audiobook,True
+เล่นกล่องข้าวน้อยฆ่าแม่ตอนต่อไป,play_audiobook,False
+เล่นกล่องข้าวน้อยฆ่าแม่ต่อ,play_audiobook,False
+เปิด หนังสือเสียง และฟังต่อ,play_audiobook,True
+เปิดหนังสือเสียงและฟังต่อจากที่หยุด,play_audiobook,True
+เนื่องเพลงออดิโบ๊กและฟังหนังสือเสียงตอนนี้,play_audiobook,False
+เล่นหนังสือเสียงชิงชัยสายฝนด้วยเราจริงๆ,play_audiobook,True
+เล่น หนังสือเสียง ต่อจากที่ค้างไว้,play_audiobook,True
+"สิ้นสุดการหยุดของหนังสือเสียง ""กำลังความคิด"" และเล่นต่อ",play_audiobook,True
+เล่นกำลังความคิดจากหนังสือเสียงทะเลใจ,play_audiobook,True
+เปิด หนังสือเสียง,play_audiobook,True
+เล่น กำลังความคิด จาก หนังสือเสียง,play_audiobook,True
+เล่น กำลังความคิด จากหนังสือเสียง,play_audiobook,True
+"เดินทางไปกับหัวข้อ หนังสือเสียง ""ถนนสูง""",play_audiobook,True
+"เล่น หนังสือเสียง ""ทะเลใจ"" จากจุดที่ฟังอยู่",play_audiobook,True
+"เล่น ""กล่องข้าวน้อยฆ่าแม่"" จากนั้นจบ",play_audiobook,True
+เสียเวลา ไม่ได้ ฟัง หนังสือเสียง,play_audiobook,False
+"เล่น หนังสือเสียง ""ชีวิตและงานเขียนของฮาร์กิอุ มูระซากิมิ"" ต่อจากที่ค้างไว้",play_audiobook,True
+"เล่น หนังสือเสียง ""ทะเลใจ"" จากจุดที่หยุดไว้",play_audiobook,True
+ถัดหน้าในหนังสือเสียงชีวิตของฉัน,play_audiobook,True
+"เปิด หนังสือเสียง ""กำลังความคิด""",play_audiobook,True
+"เปิด หนังสือเสียง ""กำลังความคิด"" และฟังต่อ",play_audiobook,True
+เปิดออดิเบิลแล้วเล่นหนังสือที่ฉันฟังอยู่อีกครั้ง,play_audiobook,True
+เปิดหนังสือเสียงชบาไพร,play_audiobook,True
+ปรับตั้งค่าการฟัง หนังสือเสียง เป็นโหมด 'เงียบ',play_audiobook,False

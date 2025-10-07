@@ -1,0 +1,101 @@
+text,label,passed_revision
+need a ferry crossing to france - how much would it cost?,transport_ticket,True
+get me an airline ticket to london tomorrow morning,transport_ticket,True
+purchase an airline ticket from london to paris,transport_ticket,True
+I want to reserve seats on Amtrak tomorrow morning.,transport_ticket,True
+are there any ferry schedules available for crossing lake michigan?,transport_ticket,True
+I'm looking for rail passes within europe,transport_ticket,True
+I want to purchase a metro card.,transport_ticket,True
+check availability on trains leaving london kings cross at 9am today,transport_ticket,True
+reserve seats on the metro north line heading into grand central station,transport_ticket,True
+I’m looking for cheap rail travel options.,transport_ticket,True
+looking for cheap rail fares to edinburgh please,transport_ticket,True
+looking for cheap train fares to london,transport_ticket,True
+looking for cheap rail travel options,transport_ticket,True
+show available ferry crossings between dover and calais please,transport_ticket,True
+reserve seats on the metro north railroad,transport_ticket,True
+need an Amtrak ticket from Boston to Washington DC on Friday evening,transport_ticket,True
+purchase an Amtrak ticket from Boston to Washington DC,transport_ticket,True
+are there any cheap coach trips available to paris?,transport_ticket,True
+are there any cheap train fares available to seattle?,transport_ticket,True
+i want to reserve a ferry crossing to france,transport_ticket,True
+check availability of ferry tickets to isle of wight next month,transport_ticket,True
+need an intercity train ticket to bristol please,transport_ticket,True
+I'm looking for cheap rail travel options within Europe.,transport_ticket,True
+can you get me bus tickets to boston?,transport_ticket,True
+check prices for trains leaving tomorrow morning to san francisco,transport_ticket,True
+I want to purchase an Amtrak ticket to Boston.,transport_ticket,True
+I want to purchase an Amtrak ticket to Boston,transport_ticket,True
+can you get me bus tickets to portland?,transport_ticket,True
+are there any ferry tickets available to isle of wight today?,transport_ticket,True
+reserve seats on the high-speed train to berlin please,transport_ticket,True
+I’m looking for rail passes around Europe.,transport_ticket,True
+need an Amtrak ticket from Philadelphia to Washington D.C. please,transport_ticket,True
+looking for a rail pass for europe,transport_ticket,True
+search for cheap rail fares to edinburgh,transport_ticket,True
+purchase an Amtrak ticket from Boston to Washington DC.,transport_ticket,True
+looking for cheap rail travel options please,transport_ticket,True
+I'm looking for cheap rail travel options within europe.,transport_ticket,True
+purchase an Amtrak ticket to Boston please,transport_ticket,True
+check prices for metro cards in london,transport_ticket,True
+I’m looking for cheap metro tickets in paris,transport_ticket,True
+need directions to the nearest metro station & information on purchasing fares,transport_ticket,True
+need an intercity train ticket from paris to london on saturday morning,transport_ticket,True
+arrange a ferry crossing to france please,transport_ticket,True
+purchase a metro card for london underground travel,transport_ticket,True
+purchase a metro card for london underground,transport_ticket,True
+need directions to the nearest metro station and information on ticketing,transport_ticket,True
+I want to reserve seats on Amtrak,transport_ticket,True
+are there any ferry tickets available to isle of wight this weekend?,transport_ticket,True
+need an intercity coach ticket to bristol,transport_ticket,True
+looking for cheap rail travel options within europe,transport_ticket,True
+purchase an airline ticket to london heathrow,transport_ticket,True
+purchase an airline ticket to london heathrow airport,transport_ticket,True
+purchase a metro card with $20 credit please,transport_ticket,True
+need an intercity train ticket to bristol on saturday morning,transport_ticket,True
+purchase a metro card with $20 credit,transport_ticket,True
+need help booking a ferry to isle of wight,transport_ticket,True
+get me on the next available tram to city center,transport_ticket,True
+check availability on trains leaving london victoria station today,transport_ticket,True
+need an airline ticket from seattle to miami please,transport_ticket,True
+can you get me a bus pass?,transport_ticket,True
+can you get me a bus pass for city travel?,transport_ticket,True
+what are the prices of ferry tickets to isle of wight?,transport_ticket,True
+reserve seats on the high speed train to paris tomorrow morning,transport_ticket,True
+I'm looking for cheap rail travel options within europe,transport_ticket,True
+can you get me a bus pass for tomorrow?,transport_ticket,True
+I want to reserve seats on Amtrak – Chicago to Seattle,transport_ticket,True
+looking for cheap train options to boston,transport_ticket,True
+purchase a railcard online,transport_ticket,True
+need a ferry ticket to isle of wight departing friday evening,transport_ticket,True
+I’m looking for a rail pass for europe,transport_ticket,True
+search for cheap rail travel between london and paris,transport_ticket,True
+need a ferry crossing to isle of wight please,transport_ticket,True
+check availability on trains leaving london kings cross at 9am,transport_ticket,True
+I’m looking for cheap rail travel options within europe,transport_ticket,True
+I want to purchase a railcard online.,transport_ticket,True
+find available high-speed rail passes to germany,transport_ticket,True
+need an intercity ticket to bristol please,transport_ticket,True
+need a metro card top-up service,transport_ticket,False
+purchase two metro cards for travel within london,transport_ticket,True
+check prices on trains leaving tomorrow morning for boston,transport_ticket,True
+check prices for trains leaving london victoria station,transport_ticket,True
+check prices for ferry travel between Seattle and Victoria BC,transport_ticket,True
+I'm looking for a rail pass for europe,transport_ticket,True
+need an airline ticket to london please,transport_ticket,True
+need help booking a metro card top-up online,transport_ticket,True
+check availability on trains heading towards paris next month,transport_ticket,True
+need a ferry ticket to isle of wight,transport_ticket,True
+check availability on trains heading towards seattle,transport_ticket,True
+check prices for a London Underground weekly travelcard.,transport_ticket,True
+need an Amtrak ticket from Boston to Washington DC,transport_ticket,True
+get me a flight to denver please,transport_ticket,False
+purchase an Amtrak ticket from Boston to Washington D.C.,transport_ticket,True
+I want to reserve seats on the high-speed train to paris,transport_ticket,True
+purchase a metro card for london,transport_ticket,True
+need a ferry booking to france,transport_ticket,True
+I’m looking for cheap rail travel options within Europe.,transport_ticket,True
+do they sell ferry passes at the port authority?,transport_ticket,True
+get me a bus pass for local routes please,transport_ticket,True
+I want to purchase a railcard online,transport_ticket,True
+need a first class railway ticket to paris next month,transport_ticket,True

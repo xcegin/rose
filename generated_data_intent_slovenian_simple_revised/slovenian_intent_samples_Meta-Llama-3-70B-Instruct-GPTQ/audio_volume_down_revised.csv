@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Gospodje, prosim vas, naj znižajo glas, saj sem tu, da pomagam.",audio_volume_down,True
+"Imam težave slišati, čeprav sem še mlad. Prosim, znižajmo raven glasu.",audio_volume_down,True
+"Zdravo, prosim vas, če bi bili tako ljubi in znižali volumen. Ne morem razumeti svoje misli.",audio_volume_down,True
+"Morda bi bilo dobro, če bi glasnost znižali, da ne bi moteval drugih.",audio_volume_down,True
+"Prosimo, ali lahko zmanjšamo glas? Tako ni mogoče delati, ko je tolikšen hrup.",audio_volume_down,True
+"Žal vam rečem, če bi lahko znižali glasnost. Tako lahko lažje komunikiramo.",audio_volume_down,True
+"Gospodje, če vam ni nevšeč, prosim, da znižajo glasnost. Tu moramo delati.",audio_volume_down,True
+"Prosimo, znižajmo raven glasu, da se lahko pogovorimo normalno.",audio_volume_down,True
+"Zelo prosim, znižajte glas, ker me moti pri delu.",audio_volume_down,True
+"Zelo prosim, ali bi mogli zmanjšati glasnost? Imamo še drugačne stvari za pogovor.",audio_volume_down,True
+"Zelo prosim, ne morda bi mogli nekam pomiriti glas? Žal mi je težko slišati.",audio_volume_down,True
+"Zelo vas prosim, da znižate glasnost. Imam pomembno delo, ki moram opraviti.",audio_volume_down,True
+"Ne morem več spremljati, če bo tako glasno. Prosim, zmanjšajte!",audio_volume_down,True
+"Žalostno, ampak vaš glas je preglasen. Prosim, lahko ga znižate?",audio_volume_down,True
+"Molim vas, ali bi mogli nekaj tiše? Imamo delo, ki zahteva koncentracijo.",audio_volume_down,True
+"Prosim, zmanjšajmo glasnost, saj imamo še drugo delo opraviti.",audio_volume_down,True
+"Lahko prosim, da znižate volumen? Raje gledam film brez motečega hrupa.",audio_volume_down,True
+"Prosimo, imamo sosedov, ki še spijo. Lahko zmanjšate glasnost?",audio_volume_down,True
+"Oprosti, ampak me moti tako glasna glasba. Ali bi jo mogli znižati? Hvala!",audio_volume_down,True
+"Lahko bi bilo, če bi bila glasba malo tišja?",audio_volume_down,True
+"Prosimo, ne bom dolgo mogel vzdrževati tako glasnega zvoka. Znižajte ga, prosim.",audio_volume_down,True
+"Prosimo, ne morem študirati, ker je gluksenje predvsem iz vaše sobe preglaseno. Lahko zmanjšate glasnost, prosim?",audio_volume_down,True
+"Žal mi je, ampak moram vprašati: ali bi mogli zmanjšati glasnost? Ni vem, kako še dolgo bom mogel prenašati takšen hrup.",audio_volume_down,True
+"Zelo prosim, lahko bi bilo malo tiše?",audio_volume_down,True
+"Imate pa kar preveč glasu. Zmanjšajte ga, prosim!",audio_volume_down,True
+"Imejte razumevanje, ali bi bilo možno znižati glasnost? To bi mi omogočilo boljše koncentriranje.",audio_volume_down,True
+"Zelo prosim, če bi mogli znižati glas. Žal mi moti pri delu.",audio_volume_down,True
+"Molim vas, ali bi mogli slišati malo tiše? Imam delo, ki ga moram opraviti.",audio_volume_down,True
+"Lahko zmanjšate glasnost, prosim? Imam pomembno delo in mi ga vaš hrup preprečuje.",audio_volume_down,True
+"Lahko prosite, da znižajo glasnost? Kar se dogaja tukaj, je za nas zelo moteče.",audio_volume_down,True
+"Glas je čisto preglasen. Prosimo, znižajte ga malo.",audio_volume_down,True
+"Prosimo, da vsaj malo znižate glasnost. Tako smo že dolgočasni in nam je treba miru.",audio_volume_down,True
+"Zelo prosim, ali lahko zmanjšate glas? To mi moti pri delu.",audio_volume_down,True
+"Oprosti, ampak če nebi moteč glas, bi bil v redu. Imamo še delo za danes.",audio_volume_down,False
+"Glas je preglasen, prosim vas, da ga znižate.",audio_volume_down,True
+"Bi bil hvaležen, če bi lahko znižali glasnost.",audio_volume_down,True
+"Lahko prosite, da zmanjšajo glasoblast? Tukaj imamo nekoga, ki spi.",audio_volume_down,True
+Lahko bi mi pomagali in znižali glasobno raven? Trenutno je preglasno tukaj.,audio_volume_down,True
+"Lahko bi bilo, če bi bili malo tiše. Imam razumni danes.",audio_volume_down,True
+"Prosimo, znižajte glas, ker se ne morem koncentrirati.",audio_volume_down,True
+"Glasnost je previsoka, lahko jo nekoliko znižate?",audio_volume_down,True
+"Lahko prosim, da zmanjšate glasnost? To mi preprečuje spanje.",audio_volume_down,True
+"Lahko prosite svoje otroke, da ne kričajo toliko glasno. Nekateri ljudje imajo slabše živce in jim škoduje preveč hrupa.",audio_volume_down,False
+"Prosimo vas, naj zmanjšajo glasnost. Ta intenzivna glasba me moti pri delu.",audio_volume_down,True
+"Žalostno, ampak vaše glasno igro spremljanega z glasbo moti moje otroke pri učnih nalogah. Prosijo, če bi mogli zmanjšati glasnost. Hvala!",audio_volume_down,True
+"Imam težave s spanjem zaradi preglasnega glasu iz vašega apartmaja. Prosimo, lahko zmanjšate volumen?",audio_volume_down,True
+"Glas je preglasen. Prosimo, znižajte ga.",audio_volume_down,True
+"Oprosti, ali bi mogli biti manj hrupni, ker imamo sosedove.",audio_volume_down,True
+"Gospodje, prosim, znižajte svojo glasnost. Moti me vaš šum.",audio_volume_down,True
+"Oprosti, lahko bi bil tiše? Glasna raven je že previsoka.",audio_volume_down,True
+"Prosimo, zmajnite glas, prosim! Ne morem več slušati tega hrupa!",audio_volume_down,True
+"Prosimo, znižajte prosim glasnost. Moti me že od nekdaj.",audio_volume_down,True
+"Zelo prosim, ali lahko znižate glasnost? Ne morem razumeti govora.",audio_volume_down,True
+"Prosimo vas, da znižate glasnost. Imamo še drugo delo opraviti.",audio_volume_down,True
+"Glas je res prehuden. Prosimo, lahko bi ga malo znižali?",audio_volume_down,True
+"Prosim, ali bi mogli glasnost znižati? Imam gluhega brata, ki spi v sobi ob tej.",audio_volume_down,True
+"Tukaj je preglasno, ali bi mogli zmanjšati glas? Hvala vam!",audio_volume_down,True
+Bodite tako dobrhi in znižajte glasnost. V hotelu smo in drugi gostje začijo spavat.,audio_volume_down,True
+"Že dolgo časa trpim vaš hrup, prosim, znižajte jo, če se da.",audio_volume_down,True
+"Lahko bi bilo, če bi glasnost malo znižali? Hvala!",audio_volume_down,True
+"Že dolgo časa slušam vaš glas, prosim, nekoliko manj. Imam že žečanje v ušesu.",audio_volume_down,True
+"Lahko zmanjšate glasnost, ali pa se premaknite v drugo sobo, prosim.",audio_volume_down,True
+"Oprosti, če sem vprašal, ampak ali bi mogli malo znižati glasnost? Imam že dolgo časa nič nehala.",audio_volume_down,True
+"Prijazno prosim, da zmanjšate glasnost. Imamo različne čase spanja in jaz potrebujem mir.",audio_volume_down,True
+"Prosimo, ali bi bilo mogoče znižati glasnost? Ne morem več vzdržati tega hrupa.",audio_volume_down,True
+"Glas je preglasen, lahko ga zmanjšate?",audio_volume_down,True
+"Zelo prosim, če bi mogli znižati volumen. Imamo razpravo in nas moti vaš glas.",audio_volume_down,True
+"Zelo prosim, če bi mogli zmanjšati glasnost. Imam pomembno delo, ki ga moram opraviti in ne morem se koncentrirati zaradi hrupa.",audio_volume_down,True
+Raven glasu je previsoka. Lahko jo znižamo?,audio_volume_down,True
+"Že dolgo poskušam spati, vendar je še vedno preglaseno. Prosim, znižajte glas!",audio_volume_down,True
+"Lahko bi bili tako dobri in znižali glasnost? Imam pomembno delo, ki moram opraviti.",audio_volume_down,True
+"Sorodnikom pišem pismo, prosim, nekoliko še manj glasu, saj jih motiš s svojo glavo.",audio_volume_down,True
+"Prijazni gospodje, če ste tako ljubi, prosimo, naj vam ne bo nevšeč, da znižajo glasnost. Želimo mirno opravljati našo delo.",audio_volume_down,True
+"Zelo vas prosim, da znižate glas. Moti me.",audio_volume_down,True
+"Prosimo, boste tako ljubi mogli znižati glasnost? Imamo različne čase spanja in mi je potrebno mirno okolje.",audio_volume_down,True
+"Prosim vas, da zmanjšajo glasnost, saj imam slabušno sluh.",audio_volume_down,True
+"Oprosti, ampak me glasnost razdraži. Bi lahko bilo tiho?",audio_volume_down,True
+"Bi bil hvaležen, če bi se glasnost znižala, saj imam slab šuš.",audio_volume_down,True
+"Prosim vas, zmanjšajte glasnost, saj miči moje delo.",audio_volume_down,True
+"Glas je preglasen. Prosim, znižajte ga, če prosim.",audio_volume_down,True
+"Lahko bi vam pomagalo, če bi zmanjšali glas. Tu je že preglasno.",audio_volume_down,True
+"Zmanjšajte prosim glasnost, ker me moti.",audio_volume_down,True
+"Bodite tako dobri in znižajte glas, prosim. Moti me že dosti.",audio_volume_down,True
+"Prosim vas, znižejte zvok, ker ga čutim v sobišču.",audio_volume_down,True
+"Gospodje, prosim, če bi bilo možno znižati glasobnost. To mi omogoči delo v boljšem okolju.",audio_volume_down,True
+"Morda bi bilo dobro, če bi znižali glasnost. Ne morem razumeti besed.",audio_volume_down,True
+"Prijazni prosim, da znižate glas občinstva. Želim imeti mirnejše okolje.",audio_volume_down,True
+Lahko bi bili tako dobri in zmanjšali glasnost? Tu že dolgo časa ni mirno.,audio_volume_down,True
+"Lahko bi mi pomagali, če boste zmanjšali glasnost?",audio_volume_down,True
+"Zelo prosim, ne bi bilo mogoče, da znižate glas?",audio_volume_down,True
+"Zelo prosim, zmanjšajte volumen, saj imam delo opravljati.",audio_volume_down,True
+"Lahko bi bilo, če bi bil glas manjši?",audio_volume_down,True
+"Zelo prosim, ali bi mogli znižati glas? Imam pomembno sestanek in me moti.",audio_volume_down,True
+"Prosimo, ali bi bilo možno, da zmanjšajo glas obglasnika? Tukaj živim ljudje, ki želijo mir.",audio_volume_down,True
+"Bi vas prosil, da zmanjšate glasnost. Moti me vaš hrup in ne morem spati.",audio_volume_down,True
+"Spoštovano gospodje, ali bi mogli zmanjšati glasnost na dvorišču? Imamo stanovalce, ki so že upokojeni in jih moti vaš hrup.",audio_volume_down,True
+"Gospodje, ali bi lahko nekaj manj glasu? Mislim, da smo v sobni sami.",audio_volume_down,True
+"Bi bilo lepo, če bi glasnost bile nižja, tako da se ne bi moteval.",audio_volume_down,True
+"Imam težave s spanjem, če lahko znižate glasnost.",audio_volume_down,True
+"Žal mi je, ampak moram vprašati, ali bi mogli biti malo tiše.",audio_volume_down,True

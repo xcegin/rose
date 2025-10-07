@@ -1,0 +1,101 @@
+text,label,passed_revision
+Mən bu günü özümlə əlaqədar xəbərdarlıq qoymuşam?,alarm_query,True
+Müəyyən bir vaxt üçün xatırlatma qoymuşam?,alarm_query,True
+Mənim bugün üçün xəbərdarlığım varmı?,alarm_query,True
+Müəyyən bir vaxt üçün xəbər qoyulubmu?,alarm_query,True
+Sabahın bu saatında xəbərdarlıq qoymuşam?,alarm_query,True
+Bugünkü tədbirlər üçün saat qoyulubmu?,alarm_query,True
+Xəbərdarlığın hansı günüdür?,alarm_query,True
+Sabahın saat neçəsində xəbərdarlıq varmı?,alarm_query,True
+Müəyyən vaxt üçün xəbərdarlıq qoymuşam?,alarm_query,True
+Sabahın bu saatı üçün xəbərdarlıq qoyulmuşdu?,alarm_query,True
+Xəbərdarlıq saatı bugündürmü?,alarm_query,True
+Belə bir saata çatanda xəbərdarlıq olacaqmı?,alarm_query,True
+Bugünkü tədbirlər arasında xatırlatma mövcuddurmu?,alarm_query,True
+Xüsusi bir vaxt üçün xəbərdarlıq qurulubmu?,alarm_query,True
+"Beləliklə, sabah bu saata çatdıqda xatırlatma olar?",alarm_query,True
+Xüsusi vaxt üçün saat qurmağı unutmusunuzmu?,alarm_query,True
+Mən bu günü xatırlamaq üçün xəbərdarlıq qurmurmuşam?,alarm_query,True
+Saat beşdə xəbərdarlıq varmı?,alarm_query,True
+Sabahın erkən saatına qurulmuş saat varmı?,alarm_query,True
+Bu sabah saat kaçda xəbərdarlıq var?,alarm_query,True
+Bu sabah saat kaçda zəng çalacaqdı?,alarm_query,True
+"Belə bir gün üçün xəbərdarlıq qoymuşamansa, onu silə bilərəmmi?",alarm_query,True
+Sabahın bu saati üçün xəbərdarlıq qoyulubmu?,alarm_query,True
+Bugünkü xəbərdarlığın saati necədir?,alarm_query,True
+Bugünkü planınız varmı?,alarm_query,True
+Bugünkü tərəflərimizdə xatırlamaq üçün saat qurulmuşdurmu?,alarm_query,True
+"Xahiş edirəm, bugün saat neçədir?",alarm_query,False
+Bu saatda xəbərdarlıq varmı?,alarm_query,True
+Bugünkü tədbirlər üçün xəbərdarlıq qoyulubmu?,alarm_query,True
+Sabahın hansı vaxtında xatırlatma qoyulub?,alarm_query,True
+"Belə bir saata xəbərdarlıq qoymuşamansa, məlumat verin.",alarm_query,True
+Xəbərdarlıq siyahısında bugünki tarix varmı?,alarm_query,True
+Sabahın hansı saatında xatırlatma olacaq?,alarm_query,True
+Sabahın bu saatında xəbərdarlıq varmı?,alarm_query,True
+"Bugünkü tədbirlərinizdə xəbərdarlıq varsa, onu mənə söyləyin.",alarm_query,True
+Hansı vaxtda məlumatlandırma qoyulmuşdur?,alarm_query,True
+Müxtəlif günlər üçün xatırlatmaların siyahısı varmı?,alarm_query,True
+Saat 10-da xəbərdarlıq qoyulmuşdurmu?,alarm_query,True
+Növbəti çərşənbə axşamı xəbərdarlıq qoyulmuşdurmu?,alarm_query,True
+Saatım bu gecə üçün qurulmuşdu mu?,alarm_query,True
+Sabahın bu saatı üçün xəbərdarlıq qoyulubmu?,alarm_query,True
+Belə bir vaxtda məni xəbərdar etmək olarmı?,alarm_query,True
+Saat neçədir? Bugün üçün xəbərdarlıq varmı?,alarm_query,True
+Növbəti dəfə xəbərdarlıq olacaqdır?,alarm_query,True
+Sizin üçün xəbərdarlıq növbəti günə qoyulmuşdurmu?,alarm_query,True
+Saat 12-00-da məni xəbərdar etmək üçün alarma sazlamamısan?,alarm_query,True
+Bu sabah saat neçəyə qurulub?,alarm_query,True
+Bugünkü tədbirlər üçün xəbərdarlıq qurmaq olubmu?,alarm_query,True
+Xəbərdarlıq bu axşamın saatı hansidir?,alarm_query,True
+Sabahın erkən saatlarında xəbərdarlıq qoyulubmu?,alarm_query,True
+Bugünkü tədbirlər üçün xəbərdarlıq varmı?,alarm_query,True
+Bugünkü üçün xəbərdarlıq qoyulubmu?,alarm_query,True
+Bu hafta sonunun axşamı üçün saat qurulmuşdurmu?,alarm_query,True
+Sabahın xəbərdarlıqları mövcuddurmu?,alarm_query,True
+Saat neçəyə qurulmuşdur?,alarm_query,True
+"Əgər sabah bu saatda xəbərdarlıq varsa, məlumat verin.",alarm_query,True
+Juma günü üçün xəbərdarlıq qoyulubmu?,alarm_query,True
+Sabahın bu saatında xəbərdarlıq qoyulubmu?,alarm_query,True
+Xəbərdarlıq sabahın saat kaçdadır?,alarm_query,True
+Saat neçə olar? Xəbəriniz varmı?,alarm_query,True
+Məlum günü üçün xəbərdarlıq qoyulmuşdur?,alarm_query,True
+Belə bir vaxtda xəbərdarlıq qoyulubmuş?,alarm_query,True
+Sabahın saat 8-də xəbərdarlıq varmı?,alarm_query,True
+Sabahın xəbərdarlıqları arasındakı müəyyən vaxtı yoxla!,alarm_query,True
+Sizinə xüsusi bir vaxt üçün xəbərdarlıq qoyulubmu?,alarm_query,True
+Mən bu gün üçün xəbərdarlıq qoymuşammi?,alarm_query,True
+Saat neçəyə qurulmuşdu? Bugünki günlük işləri üçündürmü?,alarm_query,True
+Bugünkü tədbirlər üçün saat qurulmuşdu?,alarm_query,True
+Müəyyən tarixdə xəbərdarlıq qoyulubmu?,alarm_query,True
+Xəbərdarlıq siyahısında bugün üçün nəzər salınmışdır?,alarm_query,True
+Xəbərdarlığın sizin üçün müəyyən vaxtı varmı?,alarm_query,True
+Bu hafta sonunun xəbərdarlığı varmı?,alarm_query,True
+Mənim bugünki gecəmə xəbərdarlıqmı var?,alarm_query,True
+Xəbərdarlığın sabahki saatına çatdırılıbmi?,alarm_query,True
+Bugünkü planlara xəbərdarlıq daxildir?,alarm_query,True
+Xüsusi gün üçün saatlıq xəbərdarlığı yoxlaya bilərmi?,alarm_query,True
+Xatırlatmalar siyahısında bu tarix üçün nə var?,alarm_query,True
+Sizin bugünkü tədbirlərinizdə xəbərdarlıq mövcuddurmu?,alarm_query,True
+"Saat neçəyə çatır ki, məni xatırlatsın?",alarm_query,True
+Bu gecə saat kaçda qurulmuşdu?,alarm_query,True
+Mən bunu gün üçün xəbərdarlıq qoymuşam?,alarm_query,True
+Bugünkü xəbərdarlıqlarım mövcuddurmu?,alarm_query,True
+Sabahın saat neçədə xatırlatma qurulub?,alarm_query,True
+Müəyyən tarixdə xəbərdarlıq qoyulmuşdurmu?,alarm_query,True
+Sabahın xəbəri varmı?,alarm_query,True
+Sabahın xeyli erkən saatı qurmışızmı?,alarm_query,True
+Bugünkü tədbirlərimizdə xəbərdarlıq saatı mövcuddur mu?,alarm_query,True
+Mən bu günü xəbərdarlıqmı qoyubmuşam?,alarm_query,True
+"Belə bir günü xatırladım, saat qurmaq olubmu?",alarm_query,True
+Bugünkü tədbirlər üçün xatırlatma qoyulubmu?,alarm_query,True
+Bu həftənin bazar günü xəbərdarlıq varmı?,alarm_query,True
+Ən tez xəbərdarlığın hansı günüdür?,alarm_query,True
+Saat neçəyə çalırdı? Xatırlama mövcuddurmu?,alarm_query,True
+Bugünkü tədbirlər arasında xəbərdarlıq da varmı?,alarm_query,True
+Mən bu sabah saat 10-uçun xəbərdarlıq qoymuşam mı?,alarm_query,True
+Bugünkü tədbirlərimizdə xəbərdarlıq qeyd olunubmu?,alarm_query,True
+Belə bir vaxtda xəbərdarlıq varmı?,alarm_query,True
+Xəbərdarlığın müəyyən olunma saatını yoxlayırıq?,alarm_query,True
+Bügün xəbərdarlıq qoyulubmu?,alarm_query,True
+Siz bu sabah xəbərdarlıq qoymusunuz?,alarm_query,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+ysgrifenna ebost fer i Gareth,email_sendemail,True
+gwreiddiwch ddrafft o ebost i’r rheiniwr,email_sendemail,True
+cael rhywun i anfon e-bost ar gyfer datganiad swyddog,email_sendemail,True
+ysgrifenna drafft o ebost i bob dyfarnwr,email_sendemail,True
+derbyniad ebost gan elin a rhoi ateb iddi,email_sendemail,True
+cael gennych chi ysgrifennu neges electronig i swyddfa bost,email_sendemail,True
+anfonwch chi’n ôl poblog ar unwaith?,email_sendemail,True
+gallwch chi ysgrifennu ebost i roger yn gofyn am help?,email_sendemail,True
+gallaf chi ddargyllu drafft o ebost i siôn?,email_sendemail,True
+cael gennyf raglenu ebost i bennaeth eich cwmni?,email_sendemail,False
+gwna lanseio pecyn post gan ddefnyddio'r testun hwnnw,email_sendemail,True
+gwreiddiwch neges electronig ar gyfer gwestiwr,email_sendemail,True
+gallwch chi anfon ebost i’r rhestr hon?,email_sendemail,True
+gwneud cofnodi o’r ffaith bod gennych chi ddewis i anfon negeseion elektronig neu alwadau testun,email_sendemail,False
+ysgrifenna drafft o e-bost i ben,email_sendemail,True
+gwreiddiwch ddrafft o’r wybodaeth hon mewn neges electronig,email_sendemail,True
+gwreiddia imi ddrafft o ebost i’ch swyddfa,email_sendemail,True
+ysgrifennu drafft o ebost i fi allan eich barn amdano,email_sendemail,True
+gwreiddia imi ddrafft o ebost i’r rheiniwr,email_sendemail,True
+bwmpia e-bost at fi pan gaf i ddibynnwyd,email_sendemail,True
+"gwych, anfonwch e-bost i bob dyn ar y rhestr honno",email_sendemail,True
+anfonwch chi e-bost i bobl sydd wedi gofynnau am gwybod mwynhau?,email_sendemail,True
+gwreiddiwch farn gan ddefnyddio ebost i bob un yng nghanolbwynt rhyngoch chi,email_sendemail,True
+drosglwyddo’r wybodaeth hon trwy e-bost,email_sendemail,True
+ysgrifenna e-bost syml i sicrhau mai mae pob un yn deall faint rydych chi'n ceisiwch eu gweld,email_sendemail,True
+gaf fi ddrafod gyda nhw trwy e-bost,email_sendemail,True
+ysgrifenna e-bost at emma,email_sendemail,True
+ychwanegwch atodiad i'r neges electronig hon,email_sendemail,True
+dwi’n ceisio ysgrifennu neu addasu nebais ond mae gen i angen help i’w anfon fel ebost,email_sendemail,True
+drosglwyddo neges boster i bob un sydd wedi cofrestru,email_sendemail,True
+danfon ebost i’r tîm sy’n rhoi gwybod iddynt bod y cyfarfod wedi cael ei ddibynnu,email_sendemail,True
+anfonwch ebost i’r rhestr hon gyda’r testun penodedig,email_sendemail,True
+derbyniaf chi anfon e-bost at bobl hynny?,email_sendemail,True
+anfonwch e-bost i fi gyda’i atebion,email_sendemail,True
+anfon ebost at emma gan gofnodi mai dydd penblwydd hi fory,email_sendemail,True
+"gwych, anfonwch ebost ato ar unwaith",email_sendemail,True
+gwneuthur drafft o neges electronig i swyddfa bost,email_sendemail,True
+ysgrifenna drafft o ebost i bobl mewn cwmni,email_sendemail,True
+drosglwyddo neges electronig i bob dyn mewn rhestr gyrfa,email_sendemail,True
+gallwch chi ddargyllu ebost i ffrind?,email_sendemail,True
+ystyrwyd gosod pecyn neu falfaster o fewn yr enghraifft hon er mwyn galluogi anfon ebost awtomatig ar ôl dyddiad penodedig,email_sendemail,True
+gaf fi chi ysgrifennu neges gyflym mewn ebost i jane?,email_sendemail,True
+ysgrifennu drafft o ebost i swyddog y cais,email_sendemail,True
+gwneuthurwch ragfan o ebost amdano,email_sendemail,True
+gwneuda nhw anfon neges electronig ar gyfer fi,email_sendemail,True
+"derbyniad ebost gan elin, atebwch hi gyda 'diolch'.",email_sendemail,True
+ysgrifenna ebost gyflym i roger ar ôl iddo gael eu gorchymyn,email_sendemail,True
+anfon ebost gyda’i holl fanylion ato,email_sendemail,True
+gallwch chi anfon e-bost i’r rhestr hon?,email_sendemail,True
+ysgrifennaf drafft o e-bost ar gyfer fi,email_sendemail,True
+annunfynegwch chi’n llawn o ddymuniadau ar gyfer penblwydd eich nain?,email_sendemail,False
+cael gennyf ysgrifennu ebost i bob un ar y rhestru,email_sendemail,True
+gallwch chi ysgrifenneg ebost i bob dyn sydd wedi cofrestru ar wefan ni?,email_sendemail,True
+gwneuthur drafft o ebost i gael gwybod pam nad oedd hi wedi dod,email_sendemail,True
+beth yw’r goruchafiaeth ar gyfer danfon ebost?,email_sendemail,True
+derbyniad ebost gan Gareth,email_sendemail,True
+annun ebost i bobl sy’n gysylltiedig â’r digwyddiad,email_sendemail,True
+ysgrifennu ebost gyflym i ffrind fel bod hi'n gwybod ble mae'r digwyddiad,email_sendemail,True
+annun ebost i’r gwerthuwr,email_sendemail,True
+anfonwch chi e-bost i’r rhestr hon?,email_sendemail,True
+pwyntiwch fi drwyddi camau anfon ebost,email_sendemail,True
+ysgrifenna ebost i fi ar gyfer eich holl atebion,email_sendemail,True
+anfonwch chi ebost i’r rhestr hon?,email_sendemail,True
+anfonwch e-bost i mi gyda’r manylion hynny,email_sendemail,True
+gwneud drafft o neges electronig i bob un sydd wedi gofynnau am gopïo,email_sendemail,True
+gwych fod modd anfon e-bost drwy hynny,email_sendemail,True
+drosglwyddo neges gan ddefnyddio ebost,email_sendemail,True
+ysgrifenna ebost i fi ar gyfer cadarnhad archebu,email_sendemail,True
+gwreiddiwch neges electronig i bob un mewn ein tim,email_sendemail,True
+gaf fi anfon ebost i bob un ar y rhestr?,email_sendemail,True
+ysgrifenna drafft o ebost i ffrind,email_sendemail,True
+gwiriam pob maneg electronig mewn bloc nodiadau,email_sendemail,False
+pwyntiwch allan bod gennych chi swyddogaeth 'anfon ebost' nawr,email_sendemail,True
+gwneud drafft o ebost ar gyfer gwrdd nesaf,email_sendemail,True
+anfonwch ebost i’r rhestr hon gyda’r testun dilyswyd eich archebion,email_sendemail,True
+ysgrifenna ebost i’r rhestr hon,email_sendemail,True
+gwneuthur cofnodiant drwy e-bost i gwsmer felly gallai eu cadarnhau nhw,email_sendemail,True
+cael neges electronig allan i bob un ar y rhestri postio,email_sendemail,True
+dargyfredu ebost gyda'r manylion hynny,email_sendemail,True
+gafi ddychmygu bod rhywbeth ar gân gyda’i fformatu erbyn iddo gael ei anfon trwy ebost,email_sendemail,True
+gwreiddiwch e-bost i’r rhestr hon gyda’r testun canlynol,email_sendemail,True
+derbyniodd dw i neges ac rwy’n ceisio atebu hi trwy e-bost,email_sendemail,True
+ysgrifenna drafft o ebost i’ch gwragedd?,email_sendemail,True
+gaf fi ysgrifenner ebost i bob un sydd wedi gofynnau am gwybod mwynhau eich dydd,email_sendemail,True
+anfon e-bost at swain fel bod ganddo'r dealltwriaeth honno,email_sendemail,True
+anfonwch e-bost i fi gyda’i atebion chi,email_sendemail,True
+wneith hi anfon yr ebost nawr?,email_sendemail,True
+anfonwch e-bost at bobl sydd wedi cofrestru ar wefan ni,email_sendemail,True
+anfonwch ebost at emma ac esbonia dy farn am y cynhadledd.,email_sendemail,True
+gaf fi ysgrifennu drafft o e-bost sy’n gofyn am fanylion archeb?,email_sendemail,True
+dychwelwch atebion gan ddefnyddio post elektronig,email_sendemail,True
+gallaf geisio ysgrifennu drafft o'ch e-bost?,email_sendemail,True
+gallwch chi anfon ebost i bob?,email_sendemail,True
+gaf fi ysgrifennu drafft o neges electronig?,email_sendemail,True
+anfonwch chi ebost i bob un ar y rhestl?,email_sendemail,True
+anfonwch e-bost at bobl sydd wedi gofynnodd am gwybod mwy am ein cynigion,email_sendemail,True
+anfon e-bost at swain er mwyn gofalu amdano,email_sendemail,True
+pwysleisiwch y bwynt pwysicaf yng nghyflwyniad neges electronig,email_sendemail,True
+ysgrifenna ebost i’r rheini sydd wedi cofrestru ar wefan ni,email_sendemail,True
+dargydu ebost gyda’r manylion hynny,email_sendemail,True

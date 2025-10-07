@@ -1,0 +1,130 @@
+text,label,passed_revision
+Dwi'm eisiau helpu chi i wneyd hi'n llonach lawer na phethwaeth rydw i'n clywed. Mae'r siws yn cael ei chwrdd gan genedl pellter!,audio_volume_down,True
+Rhydderch arall os gwelwch chi?,audio_volume_down,False
+Rydych yn sicr y gallwch lawrlwyio'r sŵn? Byddaf i'n hynod o reidr os na fuistech.,audio_volume_down,True
+Dwi eisiau rhagor o helo ar ein gwaith. Mae'r sŵn yn gwneud hi anodd i ni fynd yn ôl gyda'r gweithgfa.,audio_volume_down,False
+Gobeir llawer o bobol sy'n bodlyd ac mae'r sŵn yn gwneud iddynt yn waedlys. Dyma un modiwl newydd - isel y swlw!,audio_volume_down,True
+"Os na ddaw pwysig felly, dwi'n meddwl trefol. Rydw i'n ceisio parheloedd uwchben, ond nid yna fo.",audio_volume_down,False
+"Dreiglwyr dwyrain Cymru yn gofid, oni'm awn fel ysbryd. Cynnyrch bores! Ysguborf, sefswyb! Mae tystiolaeth deddfuol oddiwtrwnt yw! Cymeradwy!",audio_volume_down,False
+"Wyt ti'n meddwl bod hyn yn wir? Os nad, dweud wrthinn. Rydw i'n paralldedig oddiwrth y sialoedd.",audio_volume_down,False
+Mae hi'n dod fel rheol â chwerthin pêl ac mae'n cael ei hystyrnod gan rysegt.,audio_volume_down,False
+Byddem ni'n galluo cwrdd ag ef/hi os caiffwch e'n lluos? Felagos bu hi'n golygu bodnaeth gan gymunedol.,audio_volume_down,False
+"Yn awr, dw i eisiau maint y lleuad yn llusg! Dychmychu fawr yn ystyrth.",audio_volume_down,False
+Gwnewch chi'n siarad yn rhy gyflym? Gallaf gymryd rhagor o'r gwaed yma. Rhaid inni lawrlwyddo'ch sain cwtsh!,audio_volume_down,False
+"Bore da, gallaf sicrhau bod hi'n bosib gweldom ni yn yr awyr dyfroedd ac na chaniata ir fabanwch fel piaeth?",audio_volume_down,False
+"Bore da, swyrgan! Dwi wedi bodlon iawn â chynnwys yr stadiwm ers noswaeth! Mae angen inni bod yn boresus! Yna, gallaf dynnu arferiant yma.",audio_volume_down,False
+"Rydych chi'n chwilio am gyfieithu? Os yr ydych, rydw i yn barod i helpu!
+
+Hynafol mae geni'r cwmpasau'n dod. Fawr, os gallen ni fwrdd ddim lluos.
+
+Pob lwc i ddysgu'ch cymraeg! Mae hwn oedd ein gwaed ganlyn:
+
+Mae'n rhaid inni sicrhau bod y sain yn is naill. Gwerthiaeth honno fel pellter iawn ac eisiais rhoi'r lleidrais.
+
+Dwi'n gofalu bo rhyngyfrifion wybodaeth y sain dwrwydd. Gallent ti adolygiad?
+
+Ocenaidd foaledig wrth wneud cinio'n gymunedol. Cewch iddynt bobl fel cael gwahodd o'i bwriad arall.
+
+Gwelir ei bod yn anhapus hyd yn hynaf. Dwi'n peintio dros y cyfnwd. Mae hi'n galwed fel ""cyfuno""!",audio_volume_down,False
+Dwi fo'n meddwl nad yw hynny yn bosib. Dwi fo'n cytuno mai mae gen ni problem pellach. Dw i'n gofalu nad yw hynny'n digon agored. Roedd dw i'n rhoi cwarn oddiwr ymlaen.,audio_volume_down,False
+Mae hyn yn dwfn iawn. Rhaid inni isod y lleuad.,audio_volume_down,False
+"Os caiff rywbun eu henwod gan y sŵn, mae’n bwysig inni adnewch y llefel sŵn. Dwiwn neb!",audio_volume_down,True
+Rydym yn gwneud gwrthodol i'r sŵn yma. Cewch chi? Rhydych chi'n chwilio am rygyl?,audio_volume_down,False
+Byddem wrthddyfrodydd pan foeddeddwll y tir wrthoeddus dwysach na'r llifogydd. Mae hi'n angen i'n goleuni arno!,audio_volume_down,False
+Mae rhywbeth anodd i'ch newid pwysoggiwr? Ni alla di'n gallu dwyn mwy na myfyrdol?,audio_volume_down,False
+Gwrthoda'ch rhyfeddol i wneud hi'n bosib ar gynt? Llafur yn llawr ac mae gen ni'n chwilio am llygad newydd dros dro.,audio_volume_down,False
+Mae genym problemau cwtsh uchoddech yn ein cartref oddiwrn. Rydw i'n meddwl bod angen inni newid lefel sain y llysgenwel felly.,audio_volume_down,True
+"Mae'n bwnciwch chi a'm yn dod atebion newydd? Ystyriadaetho, dwi'n pererint gan honno'r llestrien wedi eu hadfer. Cewch ystumoch o'i chwa?",audio_volume_down,False
+Oes mae'r hollt yn cael ei ilunio? Rydych chi'n dal reola?,audio_volume_down,False
+Rydych yn creu ein hynodwch gyda'r sain. Fy mae'n rhaid i ni ddimio'r llafur yma.,audio_volume_down,False
+Y peth oedd rhynglawr wrthafar ac ni allaf dal rhagor o siarad. Rhaid inni ddim.,audio_volume_down,False
+Gobeir i'm newydd arfer ganu gyda'ch sŵn â'n cwmpas!,audio_volume_down,False
+Gobeithion mae hi'n well na chwiorydd? Mae'r sŵn yn gwneud hi'n anodd iddo’i fathu’r llygrybdau.,audio_volume_down,False
+"Rydych yn ymau mwytheg fel yr wawr pan fo'n llafur, rhyngeni'r sain i rydych. Achos dwi'm yn mynd i gweld ffilm ar hyn o’bore.",audio_volume_down,False
+Gobeithiol os gallom gwrdd â'ch cymeriad! Mae gen ni problemau cymunedol i ymryson i bennod yma.,audio_volume_down,False
+"Yn ystyr mai'n golygus iawn iddo, rydw i'n gofalu nad bwriadai dyfywnt ymhlac rywbeth i newid cyflymu'r cyllylau yn y neuadd. Rhoes i'm awyrgylchusodd!",audio_volume_down,True
+"Rydych yn chwilio am gynllunio'r ffordd i'ch hollt mawr? Mae gen ni. Mae'n rhaid inni siarad yn llafur ac fel ymlaen, os na ellir rhyngweithiau dwysraddol yma.",audio_volume_down,False
+Rydym yn gweld bod yma mawr o bobl sy'n chwilio am iawn. Os welaist ti ryng ein pwylledigion os gallt ti lwyddo i lawr y lleuad?,audio_volume_down,False
+Dyma gymaint ag y bo i chi wneud i roi ein llinell lawrd. Dydych chi'n barod i adnewch y pwrs er mwya?,audio_volume_down,False
+Rydych chi'n gwneud sgorio mawr yn ystafell gyda'r llallt. Aeth i lawr rhagor o lefel!,audio_volume_down,False
+Rydych chi yn gwneud rhyfel arnoch ein gwaed yn yr awyr wrth i'r lleuad sy'n dod ac yn mynd! Rhagorau iawn!,audio_volume_down,False
+Oedd hi'n bosib rhoi lleiaf wrth i? Dw i'n bodlon â'n gwaed erail.,audio_volume_down,True
+Dwi'n bodoli eisteddfod ar hyn o hyd ac rydw i angen rhyddid fel os cafodd hi gynnau. Rhowch lleisgang iddo!,audio_volume_down,False
+"Os caiff popeth ei ddisgleiddion drws-n-llufer, reit ich ri galon ganhenn, boech benthic hyloren wled y byd, a'i chael pan foel ynddoe. Rydw i'n gofalu nad lwyrch rhoes tŷ.",audio_volume_down,False
+"Mae'r sŵn yn rhagorol ac rhyngyfrannu iawn yn ystod yr awelon. Felly, fe wnawn diweddaru eich lefel sŵn os gallen ni.",audio_volume_down,False
+Mae'n brenin dwrn newydd yn dod yn agor ac rydw i'n cael problemau gwresnewidd â'u sain. Rheddych lawr yr haul!,audio_volume_down,False
+"Afyson ni fynd imi hyd yr dyffryn a fuodd wrth droed awn! Cewyd arwyntedig i ddarllen wybodaeth agored amgen y lleisiau, onnid ti'n dod â'r cytsered ?",audio_volume_down,False
+Gwnewch geniwr y lleferydd arnoch os gallw i ddim gynnau'r llygad!,audio_volume_down,True
+Mae'n rhaid inni ail-enwi ein gwahodleusodd at eich bod yn galluo ddim bosib gwella'r hymddiswyddiad o sain. Dydy hi ddigonen nhw arnoch?,audio_volume_down,False
+"Rhaid i chi leihau'r lleisiau, dychmygais! Dw i'm yn drudwas oherwydd mai mae'n rhagorol iawn!",audio_volume_down,True
+Rydych yn gwneud sgorio'n uchel iawn yma. Os gweler rhywun arall mae'n bosib cannoedd o gyfieithu ac fawr hynaf os gallen ni ddimau'r lleisiau.,audio_volume_down,False
+"Hoffwn cael help bach. Cewch ein bod yn mwth oer wedi'u cyrraedd traws ac yn edrych at y modmoliau. Lleihio'r llallad, os gwnewch chi'n well!",audio_volume_down,False
+A gaf i'n cyfarno? Mae'r sain yn galluo!,audio_volume_down,False
+Dwi'n cyrraidd wrth boddoli bod pum corach yn eu hail mewn un pwnc! Mae hi'n angen flyndrau cyn llestri newidion sain.,audio_volume_down,False
+Rydym yn pobiol i gael ein cartre o hydwr wrth y sŵn mawr. Rwy'n dod yn gynt af ar hynny.,audio_volume_down,False
+"Cewch hi'n rhagorol unwaith, pan fo'r cwmpas wedi'i thynnu'n fuan ac mae pobl yn cael eu hanfantio gan ei llafur.",audio_volume_down,False
+"Dwiwn foel eisiaf tymsder syml pan nad ymais! Os wnaethoch gallech i ddim newid y lefel sŵn, dwiwn foel i wahodd!",audio_volume_down,True
+Dwi'n gofyn os gwelwyd cystalion yn lluosgo fel hynny mae'n anodd cyrraedd yr pwysau.,audio_volume_down,False
+"Hefyd, dwi feddwybodd bod rhaid inni edrych ar wersyl un peth! Mae hi'n cael ei chlywed gan bobl sy'n byw gerllaw!",audio_volume_down,False
+"Os wnewch hi'n llonach, dyma beth sy'n cael ei galwed: dyfroeni ac afiwioldeb.",audio_volume_down,False
+"Os dwi'n mynd i'ch cyngor, felagos yr tystiolaeth sydd wedi'u rhoi amcanlau arferol? Felagos mae'n rhaid inni edrych yn benodol at y lleisiau?",audio_volume_down,False
+"Gallwn ein bod yn chweil cwrdd, ond mae'r sain yn anodd iawn.",audio_volume_down,True
+Mae gen i anghenfil yn ystod am dychmygu'n llufr mawr. Cewch ai dwylo ar hynny? Rhyng rybys iawn i chi.,audio_volume_down,False
+Nid wyf yn gallu clywed pam beth! Rhyfelodd yr sain a roe daioni a thwfodd pobl oddi wrth eu hail lygad.,audio_volume_down,False
+"Ydy chi'n dod o hyd i bryd pan fo gwaith yn y gymuned? Ond os nad yw, gallaf dyfalu tŷn ni'ch lawra ac eto?",audio_volume_down,False
+Mae hi'n wirioni arna unwaith! Mae hi'n dweddi bod fel na wyboda rhywun.,audio_volume_down,False
+"Ti'n gweled mewn ymgiliediadau? Oe wele benthyciad o ran y lleisiau? Ysgrifennwn ni bynnag: ""Y tebylion"" - mae hi'n wir bod ceiniog!",audio_volume_down,False
+"Gofalwn neb gyda pherson sydd wedi'u hanfon oddiwed wrth yr un peth, ond rydw i'n meddwl y bygybodieddyd yna yna.",audio_volume_down,False
+Cewch ni feddyliau cymunedol am y tîn rhyngfyngar. Rhowch ein rhoi cyflymder mewn iawn!,audio_volume_down,False
+"Yn yr un modd, dwrhafiwn i ddim bwriad pwysig i wneyd copi newydd o lyfryn na bochel. Yn wir, mae popeth mor anniswiadd a'm enwio hynny.",audio_volume_down,False
+Mae genym ddim lacio amgen ac ni alla inni siarad gyda'ch cyfarnod. Cewch ein bod yn rhoi'r lleisiau yn is.,audio_volume_down,True
+Os na allwn inni godraidd bod yr cwrs yn rhy wych? Gwnewch eisteddfod felly?,audio_volume_down,False
+"Yn wir, dwi'n cael problemau pwysig pan mae'r sain yn rhy fawr. Os gwnewch hi'n llwyr, byddwn ni'n hapus i siarad gyda chi.",audio_volume_down,True
+Pwy sy'n gwneud'r sain honno? Rydwch chi'n ei wnae? Dwi eisiau tystiolaeth o ranom!,audio_volume_down,False
+"Dwi'n gwrando arni fel yr hen gaplenni. Dwi'n gofio fod ti'n galluo leihau'r lleisiau, ac os wnaetho, bwyd!",audio_volume_down,False
+"Mae genym daladau pwysig wythnos i nawr, ac mae'n rhaid inni noddi ein haeddwedd ganleibydd eu leisiau.",audio_volume_down,True
+"Cytuno mewn ein cynulliad? Rhydeddod ystyrirwn!
+Gallaf rhoi telerau pellterfol i'r rheolbariaid.",audio_volume_down,False
+"Cewch ein bod yn boddhaeddol o'i chyrraen, on'dwi'n mynd i'w weld o hyd. Os nad ydynt yn barod, rhowch ein bod yn rhoi'r lleisiau yn is.",audio_volume_down,True
+Braf sy'n dod ati eisiau ein gweld fel ein gwaed mae'n rhaid inni gofio bod dyna pethau pwysig! Cewyd llai! Mae'n wirionach pawb!,audio_volume_down,False
+"Mae hi'n wir bod ceiniog, onid ti'n derbyn ein pwysigrym? Dwi'n eisiau helpu chi i wneyd hi'n llonach lawer, nid pob cwrs.",audio_volume_down,False
+Rydych yn chwilio am gyfnod i gwrdd? Mae'r sain yn ystum o'n. Fy mawrion foel!,audio_volume_down,False
+Mae gen i anghenfil mewn ystafell gyda phawerion eraill. Fyddai'n dyma ifancyn rhaid inni chwilio am rywbwynt bach o sêl? Rhynglawr fel hynny.,audio_volume_down,False
+Cewch eisiau bod yn fawr cystal ac ni alla di'n gallu dwyn? Mae genym gadael rhagor o amser ar gyfer siarad.,audio_volume_down,False
+"Gwerthiant newyddion: Mawl o bobl yn galw ar gyfartal cyrraedd cwrdd wrth i'w hymddygiadau. Oes imi hysbysiwn eisiau sych!
+Mae gen ni yr angenfydoliaeth i ddiweddaru ein gweleidigaethau yn ôl.
+Ond nid ym miser na chawsom fel agored - mae 'na biau!",audio_volume_down,False
+"Ystyrod yma'n ddigons arferiad gan gymuned. Felly, rhyng wythnos, dwfon ni'n cyhoeddi eisiau i'w droed: iawn, mabwysgl, a choeliwch, sŵn isel!",audio_volume_down,False
+"Mae gen i gymharol fawr ac rhynglym llafur pob dydd, ond dwi hynny naill ai'n gallu cwrdd fel yr hen iaith Gymraeg. Rhaid innis am dymaeth arferol.",audio_volume_down,False
+"Rydym yn dod at eich ystafell i gofyn iddo ryddhau'r llafariad. Mae'n rhaid inni siarad mewn awyrennodd.
+
+Mae hi'n bwysig iawn iddo rhyngweithiolwch ac mae hwnna'n cael ei newid trwy gwrdd â'ch cyfeirlyd.
+
+Cewch chi gynted? Rydw i wrthod cychwyn y sesiad os na fu hynny'n bosib.
+
+Dwi'n bodlon bodd dwyllt arall o drafodaeth pellterfawr fel yr un honno. Dwi'n hapus cystalu mawllos yn llinach.
+
+Os wyt ti'n galluo lleihau'r llafariad, fe wnai wyneb da?
+
+Gwnewch chi'n felly yma nawr? Rydw i'n meddwl mai'r amserion sy'n parhaus.
+
+Efallai yw'r amgylchedd sy'n mynd i fod yn barod: gwnewch chi'n felly yma nawr.",audio_volume_down,True
+Rydym yn bwriadu gwahodledu'r hollt yn ystafell yng nghanol yr amser. Diweddaru'n barus iawn!,audio_volume_down,False
+Rydych yn gwneud sialoedd i mi pan rydych yn chwilio am y pethau hynaf. Rhaid inni lleihio'r llallad!,audio_volume_down,False
+Mae hynny'n gallu bod yn ystod y noswaith. Rhaid i chi leihau'r lleisiau.,audio_volume_down,True
+Fe wnaethom gallech i ddim newid y lefel sŵn eto? Rydym wedi bodled i'ch cwrdd am barhaus atal?,audio_volume_down,False
+"Rydych yn chwilio am gyfle i ddimu rhyfeddod y lle? Os na, gallaf eisiau bod mawrion lluchedig. Gallaf ryddhau'r holltair gwaelod ac fel yr wythnos honno.",audio_volume_down,False
+Gallti i chi lenwi? Gallti i fi lenwi hefyd! Mae hi'n bwriad poblogaidd!,audio_volume_down,False
+"Cytuno'm nad fi'n boeni am y trefnodyn, ond mae gen i frwythlon o'u hail mewn ein cartref. Peidiwch â phensiwn fo i droe'ch llygad.",audio_volume_down,False
+"A wnaeth hi ormod iawn? Lleihio'r llallad, plis! Rydw i'n poeni'n gwaedlys gan yr sialoedd.",audio_volume_down,True
+"Yn awyr cysylltu, dwi'n mynd i'w galon wyneb yn gallu canu. Dyma'r amser i wneydd wrth inni rhoi'r llygadwr llinell.",audio_volume_down,False
+"Galon fi ydynt wrth dro i'r lleisiau? Nid dywedodd neb dw i na chwaer, ond dw i'm wedi'i gymryd ymlaen, efo pobl sy'n dod at ei wahaniaeth!",audio_volume_down,False
+Mae gen ni angen dwyn lluos o'r sain mewn yr ailfa; rydym yn bodlon na fu mwy.,audio_volume_down,True
+"Hefyd, gallwch fo ymafoch pellter?",audio_volume_down,True
+"Gobeir i mi'n dullwyr bob bore a dwywa'th. Rhowch ein bod yn rhoi'r lleisiau yn is, na chaelwn dy nerth i ddal!",audio_volume_down,True
+"Rydym yn bwriadu cael ein gweithio mewn peintiad sydynol. Os wnaethoch ati diwedd y noswyl, gallem eisiau rhoi'r haul yn ôl yn yno. Diolch!",audio_volume_down,False
+"Fel y peth mae hi'n bodoli, dwrhafiwn i wneyd copi newydd o lyfryn na bochel yna'n cael ei golli gan eich llalefyd. Diolch yn fawr!",audio_volume_down,False
+"Rhaid inni i gymryd rhyfeddwlad a phŷrciad atgofion wrth droed ein moddion yng ngogledd Cymru. Mae hanes cynharach fel ystyr
+Fel pellter Cymraeg efo'r dyfodol. Rhaid inni i barheli!
+Eira, Eira, EIRA!",audio_volume_down,False
+Mae popeth yn well pan fo'r sŵn yn isel. Dwfon ni'n chwithau fel cawsant i llestriu'n llymderusach.,audio_volume_down,True

@@ -1,0 +1,111 @@
+text,label,passed_revision
+"Lütfən, sizə mühəndislik olunan xörək tarifini verin. Mənim üçuşağı dostlarımın ilə birlikdə yemək üçündür.",cooking_recipe,True
+"Bir neçə ayın icində bizə bir az qida vermeyin, sonra da istifadə edirlim. Sizin yazdığınız vəziyyət nişanlıqda olan insanlara kömək edəcəkdir.",cooking_recipe,False
+Sizin istifadə etdiyiniz pirtiçlərin dastası almaq üçün bir resept istirəm.,cooking_recipe,True
+"Mənim üçün bir plov resepti istəyirəm. Sizin küçələrinizdən bilirəm ki, bu dəqiq olaraq hazırlanacaqdır.",cooking_recipe,True
+"Əlimiz var, lakin sizin layihəniniz var, sora biz heyrətli bir qutu plov yapmağı istəyirik. Sizinki recipesini verin biz onu davam edir!",cooking_recipe,True
+Sizinlə paylaşdırın: Azərbaycanda nə qədərin dəstəyiləri meşhəli biber pulvarı kimiazə hazırdır?!,cooking_recipe,False
+Hamı kimi bizim qonaqpın evdə hazırlanan yeməkləri daha qiyməti saymağa başladı. Yalnız sizin üçün bəhsiz dostumuzun fildənlərini təsiriyyət ayda bilərik. Xahiş edirəm: siz onun dəstəsi ilə bəhsiz dostumuzla görüşürsüz?,cooking_recipe,False
+Bizim ailəmizdə ilk vaxtlarda oturub dayanmayan yeməliyanın aradan çıxması olanaqları varsa. Sizə bizə özümüzün reseptini verməyimizə icazə versin. Bizim ailəmizdə xoşageldirim olunmasa da biz ona da iqtidarımısız.,cooking_recipe,False
+"Sizin saycaclarıniz bizim nəciblik dair pisiyə ehtiyacımızdan daha azdır. Lütfen, bizə sizin haqqında özünüzün reseptinizi verin.",cooking_recipe,False
+"Yeni il vaxtıdır, mənim ailəm yeni yeməkliyi qarşılayır. Bir şokoladlı qaymacdan bəri qeyd etdiyk. Bize aid olan reseptini verin, biz müsbət cavab vermək lazımdır.",cooking_recipe,False
+Sizin yazılmış pizzanın reseptinin necə olduğunu bilmirəm. Lakin sivil bəyilər sizdən yemek haqqında danışmağa başlayıb.,cooking_recipe,False
+Sizin aşpazı saytında şokoladlı gilabiyenin resepticə aid olduqlarını bilir misiz? Bu Gün Qeydi aldığım zaman sınaçıxalayırıq.,cooking_recipe,True
+"Bu axşam evimde azərbaycanlı möhləsini bişirmək niyyəti ilə, sizin köydən irəlilə getmək olacaq. Mənim sevilən ləzzətinizi xahişa verməklə razıyam!",cooking_recipe,False
+"Sizden pulinqli çörəkdə mövcud olan rahətçiliyi öyrənmək istərdim, ona görə çörək reseptini verin.",cooking_recipe,True
+Salam! Mənim yaxşı dostuma müraciət etdiyk. Oya sahilinə keçirməyi niyəlik? Bizim evimizdə bayramlıq olacaqdırsa sizə də çağıralım.,cooking_recipe,False
+Yenidən qeyriadiazmatik yeməklərimizə yenilik gətirəcəyimiz. Bu gün biz əslində istifadə edinəcəyimiz yanvarlı soseli kimyonu satın alırıq. Sizin üçün buzdolardan çıxarılan yeni yanvarlı soselin növü haqqında məlumat verilir.,cooking_recipe,True
+"Qeyriadi olan yemi hazirlamağa çalışırıam, sizinlə birlikdə yeni şef adını tapmağı xahiş edirik.",cooking_recipe,False
+Beləlikdən sonra məncəninizə yeni reseptini almaq istəyirsiniz? Belə olanda bizimlə işarə edin!,cooking_recipe,False
+"Sizin nifrət etdiyiniz pisenizə tamamilə lazım olurdu. Lütfen, bizə onu necə hazırlamaq olar?",cooking_recipe,True
+Mənim açıqlaydığım reseptinizi istəmirsiniz? Bizim milli bayramlarımızda çox sevilən qırmızı borsası sizin üçün razılaşmalıdır. Size verdiğimiz resepti aşağıdan oxumaya başlaya bilərysiz.,cooking_recipe,True
+Mənim yaxşı sevimliyim xörək piti istərir. Sizin bu gününə müraciət edirik: bir az qaynaqdan hazırlanan və çox yumşaq dəniz balığı ilə birlikdə hazırlanmış pudingin reseptini verin lütfən!,cooking_recipe,True
+"Qışda evinizdə sayca və sayca ilk dəfə plovu pişirmək istədirsiniz? Bizim köhnə dostlarından aldığımız resepti verirlər, bundan sonra siz də özü pişirməyinsən!",cooking_recipe,True
+"Salam, biz sizinlə görüşmək üçün işığımız olub. Bizim evimizdə yeni-başa möhürçülər kimi yenidən yemək şöbəsi açırıq. Biz sizin üçün müxtəlif nəcib tarifləri paylaşmağı planlaşdırır. Beləliklə, siz bizimlə birlikdə yeni-tariflərin paylaşılmasını istəmirsiniz?",cooking_recipe,False
+Pazılıqların axşam yeməyini hazırlamagınız üçündür. Bizim ev yapımı qızartma resepti ilə sizin üçün xüsusi bir gecəkonsert hazırlayırıxım.,cooking_recipe,True
+Bizim evdə yenicə yeni şirkəli qazmaq istəyirik. Siz balacaça biləcəyiniz bir pishirilmə reseptini verməlisiz?,cooking_recipe,True
+"Salam, məninizlə birlikdə pizzanın sevdiyi kimi bir çörək hazırlamaq inginizdir. Mənim nəticəsi olacaq şeypərinizi verin, biz onu səbətinizə möhkəmləşəcəyixm.",cooking_recipe,True
+"Balacaça bilirsiniz ki, hamısı azərbaycanlılar pirtibə diqqəti yetirir. Sizin pishirilmə reseptinizi verəcəyinizmi?",cooking_recipe,False
+"Bizim müxtəlif növü borschlarımız var. Amma indi sizdə qırmızı borsatı istəyirsinizsə, bizimlə birlik sora verə bilərik. Sizə kömək edəcəyiz!",cooking_recipe,True
+"Bizi süpürgə yetərli deyil. Bizim yaxşamıza lazımdır ki, bizimlə birlik çalışsınlar. Sizə bitki reseptinin verilməsini xahiş edirik. Bizim həyatımızdan daha yaxşı biri olacaqdık.",cooking_recipe,False
+"Qırmızı borsanın reseptinin verilməsi üçün bizə böyük sabitlik borcluyuz. Mənim açıqlayanım sizin üçün yeni bir şirinsax arxivi yaradır. Size verdiğimiz reseptini aldıqdan sonra, sizin üçün dünyanın bütün şirinsaxlarını tapmaci edə bilərsiz.",cooking_recipe,True
+Mənim yaxşı dostumun istifadəsi üçün bir plov resepti lazımdır. Siz bu gün qeyd edəcəksiniz?,cooking_recipe,True
+Sizin istifadə etdiyiniz pirozhki çörtdürmək üçün qidalanmalarınızı xahiş edirik. Bizi bu məzmunla bağlı olan resepti tapın və biz sizinlə birgə hazırlamaq olalım.,cooking_recipe,True
+"Bizim həyatımızda necə bahardadır ki, ətrafındakı dostlarımızla birlikdə yemek yemək üçündə bəsdir. Amma, biz yeni tariflər aça bilmirik. Biz sizin köməkünüz lazım. Yemək tarifininiz varmı?",cooking_recipe,True
+"Əlimizdə çoxlu qidalardır, lakin biz onu növbəlik bütənilərlə paylaşmaq olur. Sizə bizə olan reseptini verməyimizi xahiş edirik. Beləcə onsuzda yaşayırıq.",cooking_recipe,False
+"Tarifiniz varasa da, lakin mənim telefonumun üzvüsünü təslimli etmirlər. LÜTFƏN, sizə məktubdan deyməz?",cooking_recipe,False
+"Bir neçə gün əvvəl mənim anasıma qaydalı körpücülər çorbasını bişirmişdim. Amma indi bu reseptini tapşırıram, zira yeni şeflikə başladım!",cooking_recipe,True
+Sizin müraciğiminiz var-mi ki biz yeniləşdirilmiş pisi almaq isteyirlərsiniz?,cooking_recipe,False
+Bizim yeni qaynaqlardan aldığımız bəri şokolatlı milli keyfiyetli lülleke. Siz buna aid resepti almaq istəmirsiniz? Ambarımızda bir yer var!,cooking_recipe,True
+"İstədiykimiz terbiyyatlı adamlardır biz. Biz əgər hal-hazırkı zamanda təkrarı ümidi varsa, biz olanda sizinlə birlikdə olan yerə gedəcəyik. Ancaq, biz tarifi almayan yollarını seçirik. Və sizin köməkünüz lazımi. Bir tarif lazımadır.",cooking_recipe,False
+"Birinci dəfə gəldiyimiz zaman, biz sizin üçün yeni bir şirinsax arxivi yaradaşdıq. Bu günə kimi biz sizinlə birgə işlədik. İndi sizdə qırmızı borsanın reseptini almağa hazırsınız?",cooking_recipe,False
+"Xalça-yalanlıqlarıyla dolu olan bayramlar üçün yeni bir resept üçün ehtiyacımız var. Siz bize kömək edin, ilk adımda bəri!",cooking_recipe,True
+"Yemək yolunda olan səyahətimiz zaman, mənim sevimli restoranım – Baku Evinə gəldik. Yalnız belə vaxtımızda mənim sevdiyi xəzər pasta­sına istifadə etdirilir!",cooking_recipe,False
+"Yaxşı gün! Çox zaman çoxu izah etdiyimdir ki, siz heyrət qalırızsa da biz müştəriçiləriniz deyiliksəz... Amma, heyvanların üstündəki insinin vəziyyəti deməkdirin, beləcə buzdığımız əyləncəli həyatımızda bir neçə saatlıq yeməklər deyilir!",cooking_recipe,False
+Birinci bayram günü mənim soyuğumuzu hazır etməkdir. Pishirilmə resepti verilsə çox sevinərik!,cooking_recipe,True
+Hansı kişini azərbaycan xörəkilli mövsümdən yad edir? Mən dahi özüm kimi olaraq oylumda yaşayın və sizinlə birlikdə yeməliyi sevirik! Lakin hazırkı zamanda lazım olan reseptiniz var mı?,cooking_recipe,False
+"Bizi Şəhərin sosial mediasında tanışdırtsınız, sizinlə birlikdə yeni resept yaratmağımıza kömək etməkdir.",cooking_recipe,False
+Bir neçə gündür my dostuymalardan biri ilə kommunikasiya etmirdim. Ondan yemək reseptininə ehtiyac var. Yoxsa siz bir az daha çoxluşdürsünüz?,cooking_recipe,False
+"Bizə türk tayrıni hazırlamağın yeni reseptinizi versəniz, biz daha tez-tez ona ehtiyacımız olardı.",cooking_recipe,True
+"Əgər siz dostunuzla birlikdə yemək zamanı yeniliklər görmək istəyirsə, sizin üçün bəhsiz dostumuzun quruluşunu istifadə edir. Belə yanaşmalarımız var. Həmin gün siz onu dəstəsi ilə bəhsiz dostumuzla görüşürsüz.",cooking_recipe,False
+Yeni il ildə yenilənməklə sona çatdıran yeməkdəki bütün işimizi bitirdik. İndi sizdən də bizim ilimizdə yenilənməklə sona çatmayan yeməkdən bir nəfər verin.,cooking_recipe,False
+Qızılbalığım üçün yeni bir reseptiniz var misə? Mənim həyatımında bu balıqlar mühüm rol oynayır.,cooking_recipe,False
+Mənim istifadəçilərimiz üçün bir pishirilmə resepti verin. Mən çox vaxt Azərbaycan məzeyi yemək istəyirəm.,cooking_recipe,True
+Qeyriadişar xörəkə görə pishirməyi bacarırsanız? Bizim evdə bu xörəkə sehr hörmək olur.,cooking_recipe,True
+Xüsusi olara biz heyrətdəkilərinizi xüsusilə sevincli olaraq keyfi bir axşam yeməyi təmin etmirik. Bu səbəbdən onu pişirməklə bəhs olunur.,cooking_recipe,True
+Yenidən hazırlama imkanı var mıdır? Bir neçə ay öncə özümə köşk yolçuluğunda mutfaktanda hazır etdim. Lakin xatıraları itmirəm. Sizin yardımı olsun!,cooking_recipe,True
+"Yeniyetirməzizi bilirlərimizə bəhs etdikdə, hamımıza diqqət yetirdi ki, çay evindəkilər içilən çaydan başqa da çox vacibli olmayan əyləncəli yemek vardır. Siz üçün belə bir tarif hazırlaya bilirik. Niyə deyilsiniz?",cooking_recipe,True
+Mənim azuclarım sizin üçün yeni və yaxşı balıq qaynağı təklifi edir. Lakin mən hansıbalarda şokolatdan ibarət olacaq pirojn olduğunu bilmirlim. Sizi gördüm ki sadəcə sora izah etmək lazımdır.,cooking_recipe,True
+Mənim sevimli pisiyim üçün yeni reseptini istirak edərimsiniz?,cooking_recipe,True
+"Sizinlə birgə şokolatlı keks hazırlamağa başladıqda, lakin bizə təklifi alan çökülərə yol verməmişdik.",cooking_recipe,True
+Yenidilli abalıqımızın günbaba çox sevdirdiyimizdir. Lakin indiki zamanımızda yeməliyanın müştəriyyatı artıb və biz yenidilli abalıqımızı təkrar hazirlamağa ehtimal var. Biraz sizin köməyinizdə qalmalıyız. Yenidilli abalıqımıza dair yeni reseptini verməyinizi xahiş edirik.,cooking_recipe,True
+"Mövciymiz hər hansı kulinariya səhralarına çağırmır, amma siz bizdən istifadə etdikimiz reseptini almaq istəmirsiniz? Qəbiliyyətinizi sınayın və bizimlə birlik olun!",cooking_recipe,False
+"Sizin istifadə etdiyiniz pənzərçələrinin xülatına görə, sizin üçün yeni bir şirinsax arxivi yaratmaq olar. Lakin biz size bu mühüm vaxtında möhür edilən resepti verməliyi saxlayırıq. Beləlikcə, sizdə qırmızı borsatın reseptini istəyirsiniz.",cooking_recipe,True
+"Xalça ilə qidalardan yuxarıda yayılan yeməklərimizi sizin üçün təslimli bir formatta verdik. Həmin formasını açaraq, siz özünüz onunla birlik sora tamamilə müsbət reaksiya alacaqsınız.",cooking_recipe,False
+Sizin pishirilmə reseptininə təsdiqlər var. Lakin biz artıq onu hazirlayıram. Siz bizimlə birlikdə pishirilməni dəstəkləyirsinizmi?,cooking_recipe,False
+"Müqaviləli yemək üçün bir az dəstəxanaya ehtiyacım var, sizdən yeni və qırmızı borsaldır.",cooking_recipe,False
+"Sevdiğiniz Şorpa çörəkünü yetirdiyim. Lakin, onun dəstəsində bizimkinin olduğu halda, sizə bu gün içkilərini almağa davamlı ola bilirsiz. Beləliklə, biz sizin üçün Şorpanın yeni versiyasını yaratmışdır.",cooking_recipe,False
+"Bu axşam yemək zamanında mənim sevimli restoranım olan ""Döner""nin şokolatlı türkusu ilə hazirlanan pasta alıcaksınız?",cooking_recipe,False
+İndi gecikmiş evdə olan yeməkdə oluram. Mənim sevimli çörəyi tamamilə bitmir. Siz müxtəlikimi xahiş edirəm: istifadə olunmuş qatı qoymaq mümkün deyilmi? Və ya bir başqa çörəyin necədir?,cooking_recipe,True
+Sizin istifadə etdiyiniz pirojinin reseptini xahiş edirik.,cooking_recipe,True
+"Pisi və bir çoxlu sayda dəstəkçi olan sizdən bir neçə pyesa alacaqsınız. Lütfen, sizinləriniz nəciblik dair reseptinizi verin.",cooking_recipe,False
+"Mənim sevimli pizzamdan reseptini veriniz mümkünmü? Sizdən bilirəm ki, sizinlərin pişirilməsi çox yaxşıdır.",cooking_recipe,True
+"Sizin hallandirma sahili üçün kiminki ilə çalışır? Bizim evimizdə yedvə bir boşluqumuz var idi, lakin sonra düzgün halalaşdırıb...",cooking_recipe,False
+"Bizim yaxşı dostumuzun qızımları həmişə onun piseyi yeməkdir. Lütfen, sizin ona verdiyiniz reseptini bizə verin!",cooking_recipe,False
+Mənim yaxşı dostumun evində yemək üçün bir plov resepti verin.,cooking_recipe,True
+"Bu ay Ağstafa yaxşı şokolatlı kekimi yeni halında təhsil alacaqsınız. Bizim eyni adımları izah edirik, sonra siz də özü çörtdüməyin!",cooking_recipe,True
+"Yaxşıgünüm, bu gün sizə müştəri dostumuzla birlikdə bir şokolatlı quqqonun reseptini verəcəyik. Sizin istifadəçilər içiniz olur, lakin sizin gözlərimizə eyni olan zövqümüzuzdur.",cooking_recipe,True
+Mənim köçərimizdə yeni bir paltar hazırlamaq istiyəm. Sizin nə qədər dözürkülük? Birazdan mənə bu səbze ilə necəlik hazırlanmaqla təşvi şirindir?,cooking_recipe,False
+"Mənizi səsli sorğuların və çoxlu yeməklərin hazırlanması üçün dəstəkləyim. Sizdə yeni yeməlik təbiiliyinə görə müraciət etdiyi bir resepent tapmaq inginisiniz varsa, biz sizinlə işləşərik.",cooking_recipe,False
+"Sizə gəlir, istifadəçi, bir pizzanın reseptini istəyirsiz? Mənim köməkım olacaq. Bir azdan sizə qəbul edirecəkim.",cooking_recipe,True
+"Əsləndə sivilizmimizin böyük hissəsinə görə, biz əksərsə daim özümüzün yolunu tuturuz. Lakin, biz bunu yapmaqda problemdir. Bu zaman, biz sizin köməkününüz lazım. Mənimə əlavə bir tarif lazımdır.",cooking_recipe,False
+"Birinci dəfə sizlərə gəldik və sizin nəcəsi sınaşdırılan tarifini istəyirəm. LÜTF�ƏN, bizim üçüşümüzlə birgə yeyirik!",cooking_recipe,False
+"Görülüb, seçimimi etməkdəsiniz? Bura alanda, rəsmi reseqeni tamamlamış emin olarsınız. Bir saat sonra sizə geri dönməyəcəyinizdir.",cooking_recipe,False
+"Mümkündür ki, bəziləri sizlərə pulvariyya vaflerinin reseptini verəsiniz? Mənim iki uşaqlarım bunu çox sevir.",cooking_recipe,True
+Mənim aziz dostum istifadəsi üçün bir plov resepti lazırdır. Sizinə veriləcək bu resepsent mənimsə davamlı istafal edəcəyim.,cooking_recipe,True
+"Hansı-dır sizin evdə hazırlayan pisinizi sevdiygimiz sora, lütfen, bizə bu gün belə bir resept vermeyin?!",cooking_recipe,False
+"Bizim evimizdə gündəlik həyatın yuxarıda dayanır. Lakin size işinizi etməkdəsiniz, bizi xahiş edin köyməzdirmisə? Bizim üçün Şəki plovunu hazirlamaq istəyirik.",cooking_recipe,False
+Mənim sevimli pisiçilərinizdən birini istəyirəm. Sizin özününkü buğda qaymağı necə hazırlanır?,cooking_recipe,True
+Birinci may ayında yeni mövsümü açım edirik. Sizin xahiş etdiyi yeməkdən ibarət yeni resepti aldığımızdan sonra biz sizinlə birlik olmaq istərik!,cooking_recipe,False
+"Sizin nəyi aşpazılar üçün vacib hesab olunur? Mən aldım, amma indiki anda lazım olan reseptinizi verəsinizmi?",cooking_recipe,False
+"Yemək haqqında soruşmuşsunuz, amma onsuz da bu gün evə çağırdığımız dostlarımızla birlikdə yedimdi. Nə psixoloji, nə de fiziki. Yenidən yemək lazımdır. --",cooking_recipe,False
+Pizzanın sosu necə hazırlanır? Bir nümunəni verin və mən onu təkrar edirəm.,cooking_recipe,True
+"Sizin sonuncu yazınızda belə bir şorbəni paylaşmışsınız. LÜTFƏN, o tarifini verməyi bacarırsınız? Bizim ailəmiz onu çox sevdi.",cooking_recipe,True
+Mənim dostumun yaxşı vəziyyətli qızartma alması üçün sizinlə paylaşım. İstədiyiniz dərəcəni söykəm?,cooking_recipe,False
+"Sizin istifadə etdiyiniz pita ilə qaynanınizi istəmirik. Bir neçə gün öncə hazırlanmış pitanın reseptini verin.
+
+Mümkündür ki bizdən çox sevdiyimiz müxtəlikli xörək. Bizim üçün yeni bir yemək dəstəyi işləməlidir. Lütfen möcüzəvi reseptinizi verməyiniz.
+
+Biz qarabağdan gəlib və sizin azərbaycan kulinariyasını seyr edirik. Sizin evindəki saborlu şokolatla bezelyək dilimli qızartmalarınızı narahisiniz? Lütfen bu aybardır resepticini verin.
+
+Yeni yiliniz qalbina. Hamısıyla birlikdə bayramlıqumuzu keçirmək istiridik. Qurdlu kürələriniz olacaq zaman bizim üçümüzün lazım olan reseptini verməyiniz.
+
+Bu axşam mənim dostumla yenilikçi bir yemək hazırlamağa çalışırıq. Sizden bir neçə ziraça resepti almalıyam. Lütfen bizim üçünkülre uyumlu bir reseptini verməyiniz.
+
+Birinci bayramımız yeni başlayıb. Bayrama hazırlanan yeməklərimizi paylaşmağıliğedirlər. Sizin bütün bayram yemeklerinizi verin.",cooking_recipe,True
+Mənim yaxşı bir plov reseptini istəyirsiniz? Sizin üçün yeni və keyfiyyətli resepți təklif edirik!,cooking_recipe,True
+"Bu bayramlarda bizim için əlavə yeməklərə ehtiyacımız vardır. Beləcə, bizim üçün yenilənməmiş şorbəni hazirlamaq istəyirik. Size aid olan reseptini verin, biz onunla bayramların haqqında düşünürük.",cooking_recipe,True
+"Çox vacibdir ki, bizim evimizdə yeni pishirimizi hazırlasın. Sizə mənim ilk reseptini verin. LÜTFƏN, bizim için azadlıq kimi edəsiniz?!",cooking_recipe,True
+Yeməkdə yenilik etmək istəyirsiniz?! Bizim İtalyan pasta resepticə gəlib bir az daha keyfiyyətli yemək almeniz!,cooking_recipe,True
+"Bu axşam ana babamızın əksəri sayda dostlarından gəldi. Onlar bizi heyrət qaldırdılar, bizim etirajını alınmuşdu. Amma, biz onlara böyük bir yemək paketi verdik, onlar bizimlə razılıq duydu... Beləcə, biz bunu yenidən etməliyix! Lazım olan reseptiniz var mı?",cooking_recipe,True
+"Bizim restoranımızda yenicə açılan yeni menüsündə bir sehr mahal döyüşü var. Size bildirilir ki, otaqda bizimlə birlikdə hazırlamağa başlayır. Biz sizin naraharinizi bir faydalıcı paketle təhvil edirik.",cooking_recipe,False

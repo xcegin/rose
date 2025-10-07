@@ -1,0 +1,101 @@
+text,label,passed_revision
+"If it’s currently 2:30 AM local time, what time is it in New York City?",datetime_convert,True
+Can you tell me the equivalent of 8:00 AM PST in Central European Time?,datetime_convert,True
+Can you convert 9:00 PM EST to UK time?,datetime_convert,True
+"If I set my watch to GMT-5, what date and time will it show relative to Coordinated Universal Time (UTC)?",datetime_convert,True
+I need to figure out when they’ll arrive; their flight leaves London at noon. What time does that translate to in New York?,datetime_convert,True
+"If it’s currently midnight in Los Angeles, what time is it in Seoul?",datetime_convert,True
+I need you to convert 14:30 GMT to PST.,datetime_convert,True
+Change my timezone from Central European Time to Pacific Daylight Time.,datetime_convert,True
+Can you tell me when would be noon in Berlin considering my location is Los Angeles right now?,datetime_convert,True
+"If it’s noon in New York City, what time is showing up on my phone in Berlin?",datetime_convert,True
+"If it’s currently 8:30 AM in New York, tell me the equivalent time in Berlin.",datetime_convert,True
+"If it’s midnight in New York, what time is it in Seoul?",datetime_convert,True
+I need you to convert 14:30 UTC to Pacific Time.,datetime_convert,True
+"If I set my clock to UTC-5, what would the time be in Paris?",datetime_convert,True
+Can you tell me the local time if I set my timezone to GMT-5?,datetime_convert,True
+Can you tell me the time difference between Los Angeles and Berlin right now?,datetime_convert,True
+"Convert 14:00 UTC to Indian Standard Time, including the date.",datetime_convert,True
+Can you tell me the equivalent of 9:00 AM Pacific Time in Central European Standard Time?,datetime_convert,True
+Is it still lunchtime in Rome if it's midnight in Los Angeles?,datetime_convert,True
+Can you tell me the time difference between Los Angeles and Berlin?,datetime_convert,True
+Can you tell me the equivalent of 8:00 AM CET in Japan Standard Time?,datetime_convert,True
+I need to figure out when my meeting starts if it’s currently 2:15 AM PST; what time is it in Berlin then?,datetime_convert,True
+I need to figure out when they’ll arrive – their flight leaves London at noon BST. What time is that in Los Angeles?,datetime_convert,True
+Can you tell me the time difference between Berlin and New York City?,datetime_convert,True
+Convert 23:59 Paris time into New York time.,datetime_convert,True
+"I need you to convert 14:00 EST to IST.--If it’s currently 8 AM in New York, what time is it in Seoul?—Can you tell me the equivalent of 3 PM CET in Tokyo?",datetime_convert,True
+Can you tell me the time difference between Los Angeles and Paris right now?,datetime_convert,True
+"If it’s midnight UTC, what time would that be in Los Angeles?",datetime_convert,True
+Shift my watch forward one hour; I want it showing local time in Buenos Aires.,datetime_convert,True
+Show me the equivalent of 3:00 AM in New York City using Indian Standard Time.,datetime_convert,True
+Change my timezone from EST to CET – I want to see the same time displayed.,datetime_convert,True
+"If it's noon in New York, what time would it be in Rome tomorrow morning?",datetime_convert,True
+I want to schedule a meeting for tomorrow at noon in Paris – what time does that correspond to in Tokyo?,datetime_convert,True
+Convert 08:00 IST to PST – I want to see how much of a difference there is.,datetime_convert,True
+Change my timezone from GMT-5 to PDT.,datetime_convert,True
+"If it’s 7:00 AM GMT, what time does that translate to in Buenos Aires?",datetime_convert,True
+"If it’s currently 8:30 AM PST, what time is it in Berlin?",datetime_convert,True
+Show me how to convert 7:00 AM EST to Central European Time.,datetime_convert,True
+Convert 23:59 Paris time into Zulu time.,datetime_convert,True
+My watch says 3:15 am EST – what time is it in Rome?,datetime_convert,True
+I need you to convert 19:00 UTC to EST.,datetime_convert,True
+Convert 14:00 UTC to Indian Standard Time.,datetime_convert,True
+Convert 23:59 Zulu Time to Coordinated Universal Time.,datetime_convert,True
+"If it’s currently midnight in New York, what time is it in Seoul?",datetime_convert,True
+"My watch says 7:30 PM EDT, but where does that correspond to on a 24-hour clock?",datetime_convert,True
+My flight leaves at 7:30 pm GMT. What time does that translate to in Los Angeles?,datetime_convert,True
+My meeting starts at 10:00 AM JST. What time does that correspond to in Central European Time (CET)?,datetime_convert,True
+"If it’s midnight in Los Angeles, what time is it in Berlin?",datetime_convert,True
+Convert 19:30 GMT to PST.,datetime_convert,True
+I need to find out the equivalent of 10:30 AM Paris time in Tokyo.,datetime_convert,True
+"Convert 9:57 PM EST to PST, including daylight savings time adjustments.",datetime_convert,True
+I need you to convert 19:00 UTC to PST.,datetime_convert,True
+I need you to convert 14:30 UTC to Eastern Standard Time.,datetime_convert,True
+Change my timezone from GMT-5 to PST.,datetime_convert,True
+My watch says 8:15 AM EST. What does that translate to in Central European Time?,datetime_convert,True
+Can you tell me the equivalent of 7:30 AM CEST in JST?,datetime_convert,True
+I need you to convert 14:00 UTC to local time in Los Angeles.,datetime_convert,True
+Convert UTC+7 to Pacific Time-- What would midnight PST be in Central European Time?,datetime_convert,True
+"My watch says 7:15 PM JST, what does that translate to in EST?",datetime_convert,True
+Convert 14:00 Brasília Time to Central European Standard Time (CEST).,datetime_convert,True
+"If it's noon in New York, what time is it in Rome?",datetime_convert,True
+Convert 14:30 JST to Eastern Standard Time.,datetime_convert,True
+Can you tell me the local time in Buenos Aires if it’s 8:00 UTC right now?,datetime_convert,True
+What time does Saturday morning look like in Rome if it's 7 PM now in Chicago?,datetime_convert,True
+Change my timezone from Pacific Daylight Time to Central European Summer Time.,datetime_convert,True
+Can you tell me the time difference between Berlin and New York City right now?,datetime_convert,True
+Can you tell me the difference between Pacific Standard Time and Mountain Daylight Time?,datetime_convert,True
+Change my timezone from UTC-5 to PDT.  It’s currently 3:15 PM.,datetime_convert,True
+My meeting starts at 3 PM EST.  Convert that to Central European Summer Time.,datetime_convert,True
+Convert 7:00 PM EDT to Indian Standard Time (IST).,datetime_convert,True
+I need you to convert 9:00 AM PST to GMT.,datetime_convert,True
+I need to find out the time difference between Berlin and Buenos Aires – could you tell me how many hours apart they are?,datetime_convert,True
+I need to schedule a meeting for tomorrow morning – what time would that be in Berlin?,datetime_convert,True
+I need you to convert 9:00 AM PST into Eastern Standard Time.,datetime_convert,True
+"If it’s noon in New York, what time would that be in Paris?",datetime_convert,True
+Can you adjust my timezone so I see local time instead of GMT+5:30?,datetime_convert,True
+Change the time format from 19:55 to 7:55 PM.,datetime_convert,True
+My meeting starts at 3 PM EDT.  Is that same time in Seoul?,datetime_convert,True
+I need you to convert 14:00 GMT to PST.,datetime_convert,True
+Can you convert 14:00 UTC to Central European Time (CET)?,datetime_convert,True
+Convert 14:30 GMT to PST.,datetime_convert,True
+Change my timezone from UTC-7 to EST.,datetime_convert,True
+I need you to convert 14:00 UTC to Pacific Time.,datetime_convert,True
+Can you tell me the time difference between Paris and Tokyo right now?,datetime_convert,True
+Change my timezone from UTC-5 to EST. What time is it currently showing?,datetime_convert,True
+Convert 23:59 AEDT to UK time – give me both times.,datetime_convert,True
+I want to schedule an appointment for 9 AM PST. Please convert that to Indian Standard Time.,datetime_convert,True
+"Convert 9:30 AM Central Time into Indian Standard Time, please.",datetime_convert,True
+I need to schedule a meeting for tomorrow morning at 9am PST. What time is that in Berlin?,datetime_convert,True
+Can you tell me the date and time of the next full moon?,datetime_convert,False
+Can you tell me the time difference between Berlin and Seoul?  And then convert 8:00 AM Berlin time into Seoul time.,datetime_convert,True
+Convert 9 AM EST to IST (Indian Standard Time).,datetime_convert,True
+"If it's midnight UTC, what time is it in Buenos Aires?",datetime_convert,True
+Change my timezone from Berlin to Los Angeles. What time will I wake up then?,datetime_convert,True
+"If it’s currently 9:00 AM in Los Angeles, what time is it in Paris?",datetime_convert,True
+Can you tell me the equivalent of 7:30 AM CEST in Japanese Standard Time?,datetime_convert,True
+Convert 3:45 pm EDT into military time.,datetime_convert,True
+I need to convert 14:00 UTC to Pacific Time.,datetime_convert,True
+"If it’s noon in Los Angeles, what time would people in Rome be experiencing?",datetime_convert,True
+Convert 3:47 UTC to Central European Summer Time (CEST).,datetime_convert,True

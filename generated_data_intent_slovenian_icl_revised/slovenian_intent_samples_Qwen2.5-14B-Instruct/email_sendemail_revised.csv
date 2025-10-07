@@ -1,0 +1,102 @@
+text,label,passed_revision
+"moja partnerica ne more prenesti datoteko sama, lahko bi si poslal ti namesto nje?",email_sendemail,True
+"zahtevni projekt nam predvideva veliko delavnice skupaj z kolegi, lahko pošljemo sporočilo nadzornemu tekmovanju o napredku?",email_sendemail,True
+"ne bom mogel sam postaviti tega sistema, prosim posli elekronska poroca nadzorniku skupine o tem stanju",email_sendemail,True
+mamka si piše ali lahko pošljem njenemu starosti dobrodošlico skozi internet?,email_sendemail,True
+zahtevka sem dosegla svojo mejo pošiljanja e-pošt; lahko bi ti potrebna bila za pošiljanje sporočila bratu na njegove novo ime doma?,email_sendemail,True
+"vzemi mene za rukavo, moram ti povedati kako bi morale izgledeti podatki obsegle elekronske pošte z njegovim starim telefonnim stevilom",email_sendemail,False
+"za ustrezen razpis potrebujemo vaše mnenje, ker ne vem več kot pošljem Danielu elekronske sporočilo",email_sendemail,True
+bi radi prenesli sporočilo tineh skrz e-poštijo za njegov obisk leta predstavitvami,email_sendemail,True
+lahko bi pošljal elektronsko pošto z obvestili kolegom o dogajanju danes po popoldonu?,email_sendemail,True
+"zaštećeni sistem za komunikacijo želi da pošlem e-pismo stranki ali je dovolj, če samo oznamim njegova ime?",email_sendemail,True
+če bi mogoł posлатить письмо на этот электронный адрес с приветствием и вопросом о его здоровье,email_sendemail,False
+moj prijatelj potrebuje pomoč za oddajo njenega dela preko interneta prosim mu pomagaj,email_sendemail,True
+"moj stari mentor ima novo e-pošteni naslov, prosim, pošlji mu elektronsko sporocilo z najlepše želenjem uspeha pri novi delavnici",email_sendemail,True
+lahko bi si pomagal pri pošiljanju digitalne pošte druzarju franzi za povedalo mu malenkost starine?,email_sendemail,True
+če bi mogel prenositi dokumente? Pošli mi e-naslov kolege iz laboratorije.,email_sendemail,True
+"moja žena potrebuje vaš pomoč, ali lahko napredujete pošiljanjem e-porocila javno obvestilo skupini ponudb?",email_sendemail,True
+poslali bom elektronsko sporočilo svojem projektanem kolegom z ponudbo pregleda trenutnih rezultatov izvedbenih postopkov,email_sendemail,True
+"bi morale biti vsake dni obveščene o napredu projektu preko elektronske pošte, ne misliš?",email_sendemail,True
+"vprašal bi vas prosim, ali bi mogoče poslali poročilo o oddanku na e-poštijo uradnice",email_sendemail,True
+"čeprav sem že telefoniral njegovemu otrokemu, molim vas da mu pošljete elektronsko sporočilo z istimi pomembnimi podatky",email_sendemail,True
+"danes bi raje kadralništvo obvestili preko elektronske pošte o tem, da moramo nadgraditi sistem",email_sendemail,True
+bi morale biti informacije iz tega dokumenta prenesene in poslane kot e-sporocilnik tiste trinajstarsi skupine?,email_sendemail,True
+"moja žena je izstopila za en sam predlog prihodka. prosimo, pošlji jo elekronska sporočila z obvestili o datumu naravnika.",email_sendemail,True
+"moja žena je izstopila zaradi slabosti povezave, prosim pošlji njenemu mejnom obvestilo da sem že opravljal prekinitev ter bo znova poskusil kasneje",email_sendemail,True
+"moja mama me prosila da jo opraznam ob nakupu hudocev preko njenega računa, ali lahko pošljemo elekronske sporocilo?",email_sendemail,True
+samo tvojo pomoc potrebujem za oddajo elektronske pošte do kolegu iz drugega razreda,email_sendemail,True
+mojemu mentorju pošlji elektronsko sporočilo da sem končal delo ter prosim za povratno informacijo,email_sendemail,True
+"moji starši ne morejo dobiti faks, prosimo da jim pošljem elektronsko porako ali e-mail",email_sendemail,True
+"moja mati me prosila da jo nabojem o svojem trenutnem položaju, ali pa si mogoče pomagat?",email_sendemail,False
+molim te pošlji e-pošto svemu oddelku s obvestilom o razporeditvi dela za nadredden dan,email_sendemail,True
+posodi sporocilo za mene ali pa sam ga pošlji nanastasi@gmail.com,email_sendemail,True
+lahko bi pošol sporočilo nanjo navedlo razlage prepovedane zmage ter ponudbo dogovorjenega datumovanja ustreznih skupin,email_sendemail,True
+poslali bom elektronsko sporocila svojem projektu skupinam z povzetkom trenutne faze izdelave,email_sendemail,True
+potrebujem pomembno informacijo od kolege; molimo vas pošlete mu elektronsko porako z prosbo za hitro odzivnost,email_sendemail,True
+"lahko bi si privzel naloge za oddajo domačih nalog? Pošlji pa sem emaił ze seznamom teh temeljnih stvari, ki so treba opraviti",email_sendemail,True
+lahko bi pošlo elektronsko sporočilo bratu saj mora vedeti da sem bil ustanovlen najboljsi ucitel leta?,email_sendemail,True
+"-
+(provide feedback if you need more or have other requests)",email_sendemail,False
+če ne morete postal hkrati prosimo da vsak posta posebno sporočilo obstojnim adresatam,email_sendemail,True
+če lahko pošljete porako domov? Rezultat konference je bil izjemen!,email_sendemail,True
+"pomagaj mi pri pošiljanju elektronske pošte z obvestili o dogodeku, nato pa me avtomatsko obvesti, ko bo bil dostavljen",email_sendemail,True
+da bi prekinil te teden treninga moram biti popolnoma prepustilen zaradi bolovanja torej moram pošlat elektronsko poročilo trenerski organizaciji,email_sendemail,True
+"pošlji porako mami pa reči le ""Zivjo mam!""",email_sendemail,True
+ali bi lahko pošlo druzstvu e-sporocilo s potrditvijo prisotnosti na konferenci?,email_sendemail,True
+mojemu mentorju bi rad pojal elektronsko porako o svojem napredujočem projektu,email_sendemail,True
+"mojemu mentorju želim pošiljanje elektronskega sporočila za poudaritev, da sem končal svojo delavnico",email_sendemail,True
+"spremenil sem svojo e-adreso, prosi te da me opraviš kot dostavečno ime za vsako novo elektronsko sporočilo",email_sendemail,True
+zahtevam tvojo pomoč pri generiranju teksta za elektronska sporočila do podjetniških partnerskih strani,email_sendemail,True
+lahko bi prosil da posljete e-poštoljubem prijatelju? samo kopirat bo treba en mail,email_sendemail,True
+pomagaj mi prosim da naredim takojšnjo oddano e-pošto javnosti obvestila o dogajanju danes ob 18 urah predlog lokacije: park tržaška,email_sendemail,True
+molim te pošlji e-poštino matu ter jo obvesti o napredu projektovanja združenosti,email_sendemail,True
+čeprav ne rabimo več fizičnih listin lahko bi pošiljal skrbnine elektronskim postojem semanje truda za okolje,email_sendemail,False
+lahko bi prosil da meš pomoč pri pošiljanju e-pošte mome starom učitelju?,email_sendemail,True
+mamino bi rada obvestila o njenem novo izdani knigi preko elektronske pošte,email_sendemail,True
+pošliti moram e-sporocila vsaktemu mednarodnemu partnerju z navedbama datumov ključnih terminov teksna pogajanja,email_sendemail,True
+samo si mislim da bo treba pošlat naročilo nadrejenemu.,email_sendemail,True
+moja žena me prosila naj jo pošljem elektronsko sporocilo z nizkim prioritetskim statusom da ne bo prekinela konca dnevnih oprav sodobnosti,email_sendemail,True
+mam lepo idejo za novo kampanijo ter želim razporediti sestanek; lahko bi pošljal te informacije ekipo?,email_sendemail,True
+mojemu mentorju bi moralo biti tudi malce stručno sporazumevanje povedati o preteklih delavnjah.,email_sendemail,True
+samo zdaj sem se naukal kako pošiljam elektronsko pošto. bi lahko pošljal sporočilo tisti mladi ženski ko smo videli danes na trgu?,email_sendemail,True
+prosil bi vas da pošljete elektronsko sporočilo petru s podatki za naslednjo konferenco,email_sendemail,True
+mamka me prosila naj jo obrnem z eno njeno elektronsko sporocili o stanju zmaga pri igrah,email_sendemail,True
+bi morale biti informacije prekinjene; prosim pošljite elektronsko poštino nadležniku operativnih sistemov za potrditvi,email_sendemail,True
+poslali bomo elektronsko porako prijateljem zaradi nastopa skupine,email_sendemail,True
+poslali bomo predlog preureditve na elektronski naslov organizacije proste dobe,email_sendemail,True
+zašljite elektronsko sporocilo mejilu svog najstarejszego drugonja z obrazcem porazdelitve dolgotrajne uradnosti,email_sendemail,True
+"lahko bi bil predlog, da pošljemo vsakdanje obvestilo medoddelnikom preko elektronske pošte? Prosil bi te za pomoč pri ustvarjanju takšnih sporazumov",email_sendemail,True
+mama meni poručuje da posljem tisti dobitnik kartice najzgodneje na dan,email_sendemail,True
+molimo vas naj bo pripravljen predlog zmogljivosti in poslan elektronsko pošto direktoruโรงพยา�,email_sendemail,True
+da bo storitev opravljal pisanje in oddaja elektronskeh sporocil klientom trgovine televizijskega kanala,email_sendemail,False
+prosih naj bodo pošlane e-poruke mednarodnim partnerjem preko mejla.,email_sendemail,True
+mojemu mentoru bi rad poslal predlogo za novo straničnost spletnega portaletja kot pripombo do njegovih preteklih napotkov,email_sendemail,True
+"čeprav sem zdruzena z roditeljema zdaj, prosim za pomoç: ali bi mogočno lahko poslali elektronsko sporocilom momcu zaradi njenega telesnega okvare?",email_sendemail,True
+"lahko bi si predstavljal, ker bom potreboval pomoč pri pošiljanju e-poštit bozicno srca svetu na vsakojse njunem mejlinu?",email_sendemail,True
+zahtevam od tebi da prenašas sporočilo nad internetsko povezavo maternemu podjetju,email_sendemail,True
+"lahko bi pošljel elektronsko sporazum javniku ali moram sam biti tisti, ki klikne ""poslati""?",email_sendemail,True
+bi morale biti informacije o konferenci prenesene pomoju elektronska sporoca vzgojiteljem,email_sendemail,True
+lahko mi pomagat izdati elektronsko porako javno institucijo z zahtevo informacij o zakonih?,email_sendemail,True
+"če si lahko zaenkrat pospustil nekaj minut, rada bi ti rekla, ali bi mogoł postati pomagal pri nalogi in ce takoj pošljes stranah pisma",email_sendemail,True
+lahko bi prosila naj pošlite napomnek svojo sooblastnikom da se skupino pogovorimo ob enem od naslednjich terminov?,email_sendemail,True
+"posodi me, ampak ali bi lahko dnes pošlo elektronsko poštol bratu o tej raziskave?",email_sendemail,True
+pošli e-pošto nadine z povabilom na obisk doma soboto danon,email_sendemail,True
+"če ne moreš sam poslati sporočila, prosim te zadelam pomagati me pošiljanju elektronske pošte mejlu na mojem računu",email_sendemail,True
+potrebujem pomembne informacije za svojo delovno razpravo in mislim da so le podatki iz oddelka dostopni tako da jim bom pisal elektronsko sporočilo,email_sendemail,True
+moja sestra me prosila da jo obvestim o napredujuci situaciji preko e-pošte,email_sendemail,True
+moj prijatelj je izselil za stopnice prosim mu pošli sporočilo da sem miselil na njegove stari dnevi,email_sendemail,True
+"za boljo organiziranost dela, prosim pošlji elektronsko sporocilo svojem ekipe z dnevnim porochem o napredku trenutnega projekta",email_sendemail,True
+"preverite ali imate shranjen elektronski naslov kolege Janeze, ker bi mu rad pošol elekronsko pošto z fotografijami naslova",email_sendemail,True
+"pomagaj mi prosim da pošljem e-mail mami, napiše jo, ker ji nimam časa pisati sam",email_sendemail,True
+vendar menim da bom moral jo popravit in ponuditi kakšna dodatna podrobnosti.,email_sendemail,False
+ali bi lahko danes popoldne pošiljal sporočilo mentorju glede predstavitve podatkov iz laboratorija?,email_sendemail,True
+molimo vas da nam pošlete elektronsko sporocilo z podrobnimi informacijami o cenah proizvodov vaše trgovine,email_sendemail,True
+pošli elektronsko poročilo tiste organizaciji z njunim stranskem naslovnikom,email_sendemail,True
+"lahko bi pošlo eno e-pošto kolegu, da mu rečemo, ko bomo redno koncano s strani?",email_sendemail,True
+poslali bom elektronsko sporoco starostjanem ob upominku življenja prirodnika,email_sendemail,True
+"čeprav si trenutno sam doma, prosim pošlji poročilo z nujne informacije prijateljem iz oddelka",email_sendemail,True
+če ne odpovedijo rabi tudi nanulinski predmet potrditev takrat pa mu pošlem sporočilo obvestil ali da gre ampak pa ni mesta za sveže predmete,email_sendemail,False
+moja žena me prosila naj jo pripomni semanalno skupino za fitness tako da bom moral pošljem sporazum,email_sendemail,True
+pomagaj mi s stranko skupino mednarodnih partnerjev pošlati njegovi predlog programiranja preko elektronske pošte,email_sendemail,True
+"mamino telefoniranje je visoko cenjeno zaradi globalnih pripisov, lahko pošljesmo mail staricama o drugih volilnih kanalih?",email_sendemail,False
+"bi Lahko Poslali E-poštico Z Upito O Pristopu K Družbenim Medijem V Trgu Televizornih Kanalov Za Nastop Na Programu ""Zabava S Sabodom""?",email_sendemail,True

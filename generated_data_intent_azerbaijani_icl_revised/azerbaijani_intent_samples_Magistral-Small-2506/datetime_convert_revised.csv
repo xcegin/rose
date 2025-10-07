@@ -1,0 +1,101 @@
+text,label,passed_revision
+Cari vaxtı Bakıdan Avropaya dəyiştir,datetime_convert,True
+bu vaxt kurasini London vaxtina deyis,datetime_convert,True
+cari vaxtı new-yorkdan p.e.t.-yə keçidin,datetime_convert,True
+tokyodakı vaqt bir saat artıqdır bura nəyədir,datetime_convert,True
+bu vaxtı Moskvadan Yaponiyanın Tokiyo saat qurşağına keçidin.,datetime_convert,True
+"Londonun vaxt quraşıgında saat doqquzdursa, Tokioda saat neçədirdir?",datetime_convert,True
+saat qrupu texasdan Moskvaya keçir,datetime_convert,True
+onda buradakı vaxtı baki saatinə çevir,datetime_convert,True
+"burda gün ortası on ikisädir, Avropanın Paris şəhərində isə saat neçə olmalıdır?",datetime_convert,True
+30 PM Estoniya vaxtında Buradaki vaxt nəçədədir,datetime_convert,True
+Sizin indiki vaxtınız MST-dir. EHT-yə keçmək üçün necə edirəm?,datetime_convert,True
+tokio da saat doqquzdursa baki da saat neçədir?,datetime_convert,True
+saat birini moskvadan london vaxtına keçir.,datetime_convert,True
+onda buradakı vaxt san-fransiskoda saat neçədir,datetime_convert,True
+saat qursaqını Toksao vaxtına keçir.,datetime_convert,True
+bir nece saniye evvel parisde saat bes on bes idi fildis saxilin vasitəsiyle indi nəyədir,datetime_convert,True
+cari vaxtı Bakı vaxtından UTC-yə keçir,datetime_convert,True
+bu saat qrupu Moskvadan London time zone-una dəyiştirilib?,datetime_convert,True
+burada səhər saat doxdursa Avstraliyanın Qızıl Sahili zamanı nələrdir?,datetime_convert,True
+Bakının cari vaxtını Los Anceles vaxtına keçirin,datetime_convert,True
+Bakiya saat bes on ikisədirse Avstraliyadakini bil.,datetime_convert,True
+onda burda saata görə bakıda saat neçədirdir?,datetime_convert,True
+cari vaxti baki den UTC-ye ceyin,datetime_convert,True
+bu vaxtı new york vaxtına keçir,datetime_convert,True
+hali san-fransiskoda saat besdirse berlin de saat necedir?,datetime_convert,True
+"indi Tokioda axşam 8-dirsə, Nyu-Yorkda saat nəçədir?",datetime_convert,True
+ikiming ulus otuz on beshundan do qismetli g.m.t.-e cevir,datetime_convert,True
+"bu vaxtı Moskvadan Qarabağa keçirməliyəm, zəhmət olmasa bu saati yeniləyin.",datetime_convert,True
+"Burda günortası 12:00 olubsa, Tokioda saat nə olacaq?",datetime_convert,True
+"Londonun cari vaxtı on bir saata bərabərolsa, Tokyoda saat necədir?",datetime_convert,True
+bu vaxtı düblində saata çevir,datetime_convert,True
+"Los Ancelesde saat 2:00 olsa, Bostonda saat necedir?",datetime_convert,True
+bu tarixi UTC-yə çevir: 12 may 2024 15:30,datetime_convert,True
+saat qurşağini irlandiya saat qurşağından moskva saat qurşağına dəyişdir,datetime_convert,True
+Bu saati Avstriyanın vaxt quraşıgına keçirin.,datetime_convert,True
+avropanın vaxtını baki vaxtına cevir,datetime_convert,True
+Bu saat Qərbi Avropa vaxtına keçdi,datetime_convert,True
+"bu vaxtı Qarabağa çəkməliyəm, lütfən kömək edin.",datetime_convert,True
+iki min üç yüz otuz dörd yüz otuz ikim ÜNSUZ otuzü GM T DƏN dörd yüz otuzu GM T-ye çevrin,datetime_convert,True
+bu vaxtı UTC-dən MST-yə keçir,datetime_convert,True
+"Londonun gündəlik vaxtı on doqquz sättir, Bakıya nəsahdir?",datetime_convert,True
+onda burda sumqayıtda saat neçədir,datetime_convert,True
+"Zəhmət olmasa, bu vaxtı UTC-yə çevir.",datetime_convert,True
+bir min işıq otuz üzdürsə Moscow Time-dən Pacific Standard Time-a necə çəkilir?,datetime_convert,True
+bir min üç yüz elli səkkiz g. m. t.-dən səhəri on saata çevirin,datetime_convert,True
+"indi Parisdədir, burdaki vaxtla Bakı arasında fərq nəyədir?",datetime_convert,True
+bu saat qruşağın new-york vaxtına keç,datetime_convert,True
+bu saati Nyu-Yorkun şərqi standard vaxtına (EST) keçir,datetime_convert,True
+cari vaxti Moskvaya cevir,datetime_convert,True
+Səhər saat səkkizinlə Bakının vaxtı neçədə olur?,datetime_convert,True
+bu saat qursaqını vaşinqton vaxtına dəyiştir,datetime_convert,True
+05-28 17:45 GMT-den New York vaxtına keçir,datetime_convert,True
+bu saat qrupunu tokiodan bakıya keçrin,datetime_convert,True
+onda burada saat neçədirsə london da saat heçədür?,datetime_convert,True
+"onda buradakı vaxt Moskvadan bir saat geridədir, Bakını nəyə çevirməliyəm?",datetime_convert,True
+bu vaxtı ny-da saat qurtuluşuna dəyişdir.,datetime_convert,True
+cü il iyulun 5-i 3:45 PM (EST) dan 9:45 AM (CST)-yə çevirin.,datetime_convert,True
+onda burdan bakiya saate necadirdir,datetime_convert,True
+indi new yorkdakı saat 12:00-dursə sinqapurda saat necə ola bilər,datetime_convert,True
+indi bakıda saat beş otuzdur fildişi sahilindəki vaxt haqqında nə demək olar,datetime_convert,True
+missuri də gündə saata gödürsə london da saat neçədir,datetime_convert,True
+"zəhmət olmasa, burada axşam səkkizinci saata uyğun olaraq Dubaida saat necə olur?",datetime_convert,True
+bu vaxtı london vaxtına keçərin.,datetime_convert,True
+cari vaxtı Moskvadan San-Fransiskoya çevir.,datetime_convert,True
+"indi Nyudaydadır, orada saat dörddürsə Bakında saat neçədir?",datetime_convert,True
+"onda burda təxminən saaat doqquzdursa, Londonda saat nəçədir?",datetime_convert,True
+onda burda saatta kömək edə bilərsiniz,datetime_convert,False
+"zəhmət olmasa, iciyə sahildə saat səkkizin olanda melburnlarda saat nə olacağını göstər.",datetime_convert,True
+London vaxtini Moskvaya keç,datetime_convert,True
+cari vaxti UTC-ye çevir,datetime_convert,True
+indi parisdə saat doqquzdursa tokyoda saat neçədir?,datetime_convert,True
+30 AM PST-ni EST-yə çevirmək lazımdır,datetime_convert,True
+Los-Ancelesde gunduz saati bir oldusa Tokyoda saat necadir?,datetime_convert,True
+"Zəhmət olmasa, cari vaxtını Qarabağa keçirin.",datetime_convert,True
+indi San-Fransiskoda saat 3:45-dursə Dubayda saat nəçədədir?,datetime_convert,True
+onda buradakı vaxtı Bakının vaxtına keçrin,datetime_convert,True
+Moskvada 12:00 oldugu halda Los-Ancelesdə saat necədirdir?,datetime_convert,True
+cari vaxti moscow vaxtina cevir,datetime_convert,True
+Los Ancelesdə axşam 7:00-dursə Bakıda saat nəçədədir?,datetime_convert,True
+"kiçik qardəşim bizim saat qurşağımızla Avropanın vaxtını müqayisə edib. Onun soruşduğu halda, London-da indi saat neçədir?",datetime_convert,True
+onda burada bakıda saat neçədir?,datetime_convert,True
+onda burda saat neçədirsə bakıda saat neçə olur?,datetime_convert,True
+onda burdakı vaxtı bakiya çevir,datetime_convert,True
+karib dəhəşəsi zamanı avropanın vaxtından necə fərqlənir?,datetime_convert,True
+bu saat qrupu Moskvanın vaxtına dəyişdir.,datetime_convert,True
+"onda burda saata nəsə baş verib, bir neçə dəqiqə geriyədönmüşdür?",datetime_convert,True
+indi Londonun vaxtı saatsız doqquzdursa Moskvada saat neçədur?,datetime_convert,True
+onda burda sumqayıtda saat neçədirdir?,datetime_convert,True
+Londonun vaxtını Moskvanın vaxtına uyğunlaşdır,datetime_convert,True
+biz hansı saat qurşağındaıq zəhmət olmasa indikiyə dəyişin,datetime_convert,True
+missuri saati 3:45-dirsə london da saat neyedir,datetime_convert,True
+"Londonun gündəlik saatləri 13:00-dırsa, Bakının vaxtı nədən ibarətdir?",datetime_convert,True
+"Los Ancelesdə günortası 12-dirsə, Bakıda saat neçə olur?",datetime_convert,True
+bu saat qurşağını Nyu-York vaxtına dəyişdir,datetime_convert,True
+Baki da axsam alti olsan avstriyada saat necedir?,datetime_convert,True
+bu vaxtı london vaxtına keçidin,datetime_convert,True
+Baki daşıyıcımi? Zəhmət olmasa vaxtı Araz saati ilə uyğunlaşdırın,datetime_convert,True
+indi tokioda saat doqquzdursa ny-da saat neçədür?,datetime_convert,True
+"Cari vaxt Nyu-Yorkdan 5 saat geridədir, Bakıya nəyə bərabərdir?",datetime_convert,True
+onda burada bakıda saat neçədirsə miami-də saat neçəyə çevrilər?,datetime_convert,True

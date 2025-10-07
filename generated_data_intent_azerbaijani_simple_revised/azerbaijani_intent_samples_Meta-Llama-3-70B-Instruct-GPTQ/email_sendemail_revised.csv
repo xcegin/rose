@@ -1,0 +1,101 @@
+text,label,passed_revision
+Elektron poçtu mənə göndər. Məlumatı özündə saxlayın.,email_sendemail,True
+Əvvəlcə sizinlə razılaşmanızdansa elektronik poçt göndərilməsinə icazə verilmir.,email_sendemail,False
+Məni bu mövzuda elektronik poçt ilə müntəzim olaraq məlumatlandırın.,email_sendemail,True
+Məni bu mövzuda elektron poçtlarla təmin edin.,email_sendemail,True
+"Sizdən xahiş edirəm ki, bundan sonra heç bir e-poçt göndərməyiniz.",email_sendemail,False
+Heç kimə bu mesajın elektronik versiyasını göndərməyin.,email_sendemail,False
+Gönderiləcək elektronik poçtdan imtina etməyi xahiş edirəm.,email_sendemail,False
+Elektronik poçtu göndərməyin. Mən artıq onu aldım.,email_sendemail,True
+ektron poçtu mənə göndərməyin. Mənim çox işim var və onu oxumağa zamanım yoxdur.,email_sendemail,True
+Elektronik poçtunuzu mənə göndərməyin. Mənim bu barədə fikrimi dəyişdi.,email_sendemail,True
+Elektron poçtu mənə göndərməyin. Mənim icazəm olmadan heç bir şey göndərilməsin.,email_sendemail,True
+E-poçt göndərilməsinə icazə vermirlər.,email_sendemail,True
+Mənim adıma elektron poçt ünvanına mesaj göndərilməsini xahiş edirəm.,email_sendemail,True
+"Elektronik poçtünü mənə göndərməyin, zira mən bunu oxumağa vaxtım yoxdur.",email_sendemail,False
+"Mümkündürsə, bu mesajı müxtəlif ünvanlara göndərməyi unutmayın.",email_sendemail,True
+Elektron poçtu yalnız müdirə göndər.,email_sendemail,True
+"Elektronik poçtu mənə göndərməyin, çünki mənim üçün vacib deyil.",email_sendemail,False
+Mən elektronik poçt almaq istəmirəm. Zəhmətiniz çox dəyərlidir!,email_sendemail,False
+Elektronik poçtu yalnız özümə göndər.,email_sendemail,True
+Elektronik poçtunuzu mənimə göndərməyin xahiş edirəm.,email_sendemail,True
+Məni xatırlatmaq üçün elektron poçtunu dərhal göndərin.,email_sendemail,True
+"Əgər mümkün olsa, mənim elektronik poçtума özünəzənin göndər.",email_sendemail,True
+Bu barədə heç bir elektronik poçt göndərilməsinə icazə verməyin.,email_sendemail,False
+ektronik poçtu dərhal göndərilməsi xahiş olunur.,email_sendemail,True
+Bu barədə heç vaxt elektronik poçt almaq istəmirəm.,email_sendemail,False
+Heç bir halda mənim adıma e-poçt göndərməyin.,email_sendemail,False
+"Sizdən mənə elektron poçt göndərməyi xahiş edirəm, çünki bu bizim işimiz üçündür.",email_sendemail,True
+Bu barədə bütün işçilərə e-poçt göndərmək lazımdır.,email_sendemail,True
+Gözlənilən cavabdan sonra elektron poçtunu mənə göndərin.,email_sendemail,True
+Mənim adımdan sizin ünvanınıza elektronik poçt göndərin.,email_sendemail,True
+"Əgər mümkünsa, mənə elektron poçtunu bu gün göndərin.",email_sendemail,True
+Bu barədə məlumatı öz electronic poçt ünvanıma göndərməyi unutmayın.,email_sendemail,True
+Mənim adıma elektron poçt göndərilməsini xahiş edirəm.,email_sendemail,True
+Elektronik poçtu mənə göndərməyin.,email_sendemail,True
+"Geri qayıtmamağa imkan vermədikdə, mənə elektronik poçt göndərməyin.",email_sendemail,True
+"Sizdən xahiş edirəm ki, mənim elektronik ünvanıma heç bir şey göndərməyin.",email_sendemail,False
+Bu barədə heç bir electrónico poçt almamağa qərar verdim.,email_sendemail,False
+Gönderilməsi planlaşdırılan elektronik poçtları dayandırın.,email_sendemail,False
+Elektron poçtunuzu mənə göndərməyi unutmayın!,email_sendemail,False
+"Mən sizdən xahiş edirəm ki, mənim adıma heç bir elektronik poçt göndərməyin.",email_sendemail,False
+Elektronik poçt göndəriləcəkdir. Bu barədə təşəkkür edirəm.,email_sendemail,True
+"Elektron poçtu mənə göndərdikdən sonra, zəhmətinizi xatırladım.",email_sendemail,False
+"Mənə elektron poçtu göndərin və məlumat verin ki, siz bunu etməyi planlaşdırırsınız.",email_sendemail,True
+Mənim adıma elektron poçt yazın və onu göndərin.,email_sendemail,True
+"Gönderilmiş elektronik poçtları silməyi unutmayın, ona görə ki, onlar artıq vacib deyillər.",email_sendemail,False
+Elektron poçtunu mənə yalnız lazım olan hallarda göndərin.,email_sendemail,True
+"Sizdən xahiş edirəm ki, mənə həftəlik hesabatı elektron poçtlar vasitəsiylə göndərin.",email_sendemail,True
+nim adıma bir elektronik mesaj göndərilməsinə icazə verirsiniz?,email_sendemail,True
+"Elektronik poçtu mənə göndərməyin, zira onu lazım deyil.",email_sendemail,False
+Mənim adıma heç bir elektron poçt göndərmeyin.,email_sendemail,False
+"Elektronik poçtu mənə göndərməyin, çünki mən onu almaq istəmirəm.",email_sendemail,True
+Bu barədə elektronik ünvanıma heç bir şey göndərməyin.,email_sendemail,False
+Bu mesajı电子poçta yazın və onu mənim adıma göndərin.,email_sendemail,True
+Göndərilmiş elektron poçtları silmək olar?,email_sendemail,False
+"Elektronik poçtunuzu mənə göndərməyi dayandırın, biz artıq onunla maraqlanmırıq.",email_sendemail,False
+Elektron poçtu yalnız müdirə göndər. Digər heç kimi göndərməyin.,email_sendemail,True
+Mən sizinlə əlaqə saxlamağa çalışıram. Zəhmilik çəkməyin və mənim electrónico poçtuma yazıb göndərin.,email_sendemail,True
+Mənim adıma bu ünvanlara elektronik poçt göndərilməsinə icazə verin.,email_sendemail,True
+Bu barədə heç bir elektronik poçt göndərməyin.,email_sendemail,False
+Göndərdiyiniz elektron poçta cavab verməyi unutduq. Zəhmətinizi çəkməyim üçün yenidən göndərin.,email_sendemail,True
+"Mümkündürsə, bu elektron poçtu dərhal göndərə bilərsiniz?",email_sendemail,True
+Göndərişinizi dayandırın və heç bir şey göndərməyin.,email_sendemail,False
+Heç bir halda bu mövzuya aid olmayan ünvanlara elektron poçt göndərilməsinə yol verilməsin.,email_sendemail,False
+E-poçtu yalnız özümün ünvanıma göndərin.,email_sendemail,True
+ektronik poçtun göndərilməsini təxirə salın.,email_sendemail,False
+"Mən sizdən tələb olunur ki, aşağıda verdiyim ünvana e-poçt göndərin.",email_sendemail,True
+Mən sizdən elektron poçtu göndərilməsini xahiş edirəm.,email_sendemail,True
+Elektron poçtu mənə göndərməyin. Mənim iznim olmadan heç bir şey paylaşmayın.,email_sendemail,True
+Bu elektronik pochtu mənə göndərilməsin.,email_sendemail,True
+"Əgər mümkün olsa, bu elektronik poçtı bugün göndərin.",email_sendemail,True
+"Heç kimə elektronik poçt göndərməyin, xüsusilə də iş yoldaşlarına.",email_sendemail,True
+Məni xəbərdar edin və bu elektronik poçtunu özünüzdə saxlayın.,email_sendemail,False
+mövzu ilə bağlı olan bütün elektronik poçtları mənə göndərin.,email_sendemail,True
+nderiləcək elektronik poçtları dayandırmaq lazımdır.,email_sendemail,False
+Bu barədə elektronik poçt göndərin.,email_sendemail,True
+Göndərdiyiniz elektronik poçtu silin və onu yenidən göndərməyin.,email_sendemail,False
+Bu barədə heç bir elektronik poçt göndərilməsinə razıyam.,email_sendemail,False
+Gönderiləcək elektron poçtların siyahısını təsdiqləyin və onlara göndərin.,email_sendemail,True
+Göndərdiyiniz elektronik poçtı silin və yenidən göndərməyin.,email_sendemail,True
+"Bu elektronik poçtunu dərhal göndərin, çünki bizim üçün vacibdir.",email_sendemail,True
+ndərdiyiniz elektronik mesajı silin və yenidən göndərməyin.,email_sendemail,True
+Elektronik poçtunuzu mənə göndərməyin.,email_sendemail,True
+"Əgər mümkünsa, bu barədə elektronik poçt göndərməyin, çünki biz buna ehtiyacımız yoxdur.",email_sendemail,True
+"n elektronik poçta ehtiyac yoxdur. Zəhmət olmasa, onu göndərməyin.",email_sendemail,False
+"Bu barədə mənə elektronik poçt göndərin ki, növbəti addımımı planlaşdıra bilməyim.",email_sendemail,True
+"Gözlənilən cavabın olmamasına görə, heç bir e-poçt göndərməyinizi xahiş edirəm.",email_sendemail,True
+Elektronik poçtunuzu mənə göndərməkdən imtinasiya edin.,email_sendemail,True
+Gönderiləcək elektronik poçtun müddətini dəyişdirin.,email_sendemail,False
+Mənim adımla birgə işlədiyiniz zaman elektronik poçt ünvanıma müraciət edin.,email_sendemail,True
+Elektron poçtu mənə göndərilməsinə icazə verirsiniz?,email_sendemail,True
+"Sizdən xahiş edirəm ki, bu barədə heç vaxt elektronik poçt göndərməyin.",email_sendemail,False
+"Heç bir şeyi göndərməyin, çünki mənim buna ehtiyacım yoxdur.",email_sendemail,False
+Bu mövzuya dair heç bir e-poçt göndərməyin.,email_sendemail,False
+Bu barədə heç bir elektronik poçt gönderilməsin.,email_sendemail,False
+"Mümkünsə, bu mesajı digər şirkətlərə göndərməyin.",email_sendemail,False
+Mənim adıma elektronik poçtu göndərə bilərsiniz?,email_sendemail,True
+Elektron poçtu yalnız mütləq lazım olan şəxslərə göndərin.,email_sendemail,True
+Göndərdiyiniz elektron poçtları silin.,email_sendemail,False
+ektron poçtunuzu mənə göndərməyi dayandırın. Artıq onun müxtəlif nüsxələri almişam.,email_sendemail,True
+"Əgər mümkün olsa, bu elektron poçtu yalnız müvafiq şəxslərə göndərin.",email_sendemail,True

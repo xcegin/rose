@@ -1,0 +1,101 @@
+text,label,passed_revision
+Book a ferry ticket for tomorrow morning,transport_ticket,True
+Do I have any train tickets booked for tomorrow yet?,transport_ticket,True
+Do we have any train tickets available to San Francisco tomorrow morning?,transport_ticket,True
+Can I get a bus ticket to Austin please?,transport_ticket,True
+Can you find me a bus ticket to Boston?,transport_ticket,True
+Do I have any train tickets booked already or do I need to get them now?,transport_ticket,True
+Can I get a discounted rail ticket to San Francisco?,transport_ticket,True
+Find out if there are still seats available on the night train to Chicago,transport_ticket,True
+Need help booking a ticket on the night train to San Francisco,transport_ticket,True
+Book a ferry ticket from Hong Kong to Macau please,transport_ticket,True
+Need to secure a railway pass for tonight's journey to Toronto,transport_ticket,True
+Find me discount options on flight tickets to Sydney,transport_ticket,True
+Do we have any last-minute deals on taxi rides downtown tonight?,transport_ticket,False
+Could someone help me find a cheap flight ticket to Tokyo?,transport_ticket,False
+Do we have any last-minute discounts on train tickets to Chicago?,transport_ticket,True
+Book a flight to Sydney please,transport_ticket,False
+Need to secure a first-class train ticket to Boston tomorrow morning,transport_ticket,True
+Could you assist in booking a round trip train ticket from San Francisco to Seattle?,transport_ticket,True
+Need to get a taxi receipt for my trip downtown --,transport_ticket,False
+Can you help me find bus tickets from Boston to New York?,transport_ticket,True
+Reserve a carpool ride share ticket for tomorrow morning's commute,transport_ticket,True
+Could you help me find some discount options on flight tickets to London?,transport_ticket,True
+Find out if there's any available flight tickets to Tokyo tonight,transport_ticket,False
+Do we have any available seats on the train to Boston today?,transport_ticket,True
+Show me available flight options for tomorrow evening's departure to London,transport_ticket,False
+Do I have any train tickets booked for tomorrow's travel to Toronto?,transport_ticket,True
+Can you help me find an affordable flight ticket to London?,transport_ticket,False
+Find out if there's still availability for tomorrow’s cruise departure ticket,transport_ticket,True
+Could you help me get a ferry ticket to Vancouver Island?,transport_ticket,True
+Book a ferry ride ticket to Corsica please,transport_ticket,True
+Do we have any availability on boat tickets heading out of Miami today?,transport_ticket,True
+Could you assist me in booking a round trip train ticket to San Francisco?,transport_ticket,True
+Find me the cheapest train tickets available to San Francisco,transport_ticket,True
+Could you reserve a train ticket from London to Edinburgh for Friday morning?,transport_ticket,True
+Do we have any available boat tickets going to Hawaii?,transport_ticket,True
+Could you assist in booking a round trip airplane ticket to Seattle?,transport_ticket,True
+Book a ferry ticket from Vancouver to Victoria,transport_ticket,True
+Book a ferry ticket from Vancouver to Victoria please,transport_ticket,True
+Let's see if we can grab movie theater tickets tonight,transport_ticket,False
+Can I get an airplane ticket to Sydney please?,transport_ticket,True
+Can you find me an available flight ticket to Sydney?,transport_ticket,False
+Do we have any train tickets left for San Francisco tonight?,transport_ticket,True
+Find me cheap rail tickets from Liverpool to Edinburgh,transport_ticket,True
+Need to secure a railway pass for tomorrow's journey to Vancouver,transport_ticket,True
+Could you assist in booking a train ticket to Boston tomorrow morning?,transport_ticket,True
+Do I have any train tickets booked for tomorrow's trip?,transport_ticket,True
+Find out if there's any availability on the night train to Toronto,transport_ticket,True
+Could you reserve a first-class train ticket to San Francisco?,transport_ticket,True
+Could you please find me a bus ticket to Boston?,transport_ticket,True
+Find me the cheapest option for a subway ticket to downtown area,transport_ticket,True
+Reserve a round trip airline ticket for me to Paris,transport_ticket,True
+Show me available options for train tickets from London to Edinburgh tomorrow morning,transport_ticket,True
+Could you help me find discount options for my upcoming train trip to San Francisco?,transport_ticket,True
+Book an airplane ticket to Tokyo please,transport_ticket,True
+Book a first-class train ticket to Boston please,transport_ticket,True
+Book us three seats on the train going to Boston tomorrow morning,transport_ticket,True
+Could you help me find a discount on a subway ticket for today's rush hour?,transport_ticket,True
+I'm looking for boat tickets to cross over to the other side of the lake,transport_ticket,True
+Could you assist in booking a ferry ticket to Vancouver Island?,transport_ticket,True
+Can you help me find bus tickets to Austin?,transport_ticket,True
+Do we have any available train tickets to Chicago tomorrow morning?,transport_ticket,True
+Book a ferry ticket for tomorrow morning please,transport_ticket,True
+Find out if there's any discount on airfare tickets heading to Sydney right now,transport_ticket,True
+Could you help me find a flight ticket to Tokyo?,transport_ticket,False
+Can you help me find bus tickets to San Francisco?,transport_ticket,True
+Do I have any rail pass options available if I'm traveling extensively across Europe?,transport_ticket,True
+Can I get a bus ticket to Austin?,transport_ticket,True
+Find me available options for a subway ride into Manhattan tomorrow morning,transport_ticket,True
+Book an overnight train ticket from Boston to Miami please,transport_ticket,True
+Need to purchase round trip airline tickets for my family to London,transport_ticket,True
+Can I get a bus ticket to Boston please?,transport_ticket,True
+Do we have any availability on tomorrow's morning trains to Chicago?,transport_ticket,True
+Can I get an airplane ticket to Hawaii?,transport_ticket,True
+Can you help me find flight tickets to Sydney?,transport_ticket,False
+Find out if there's any availability on train tickets to Seattle tomorrow morning,transport_ticket,True
+Could you help me reserve a first-class train ticket to Seattle?,transport_ticket,True
+I need to reserve a first-class flight ticket to Tokyo,transport_ticket,False
+Can you help me find bus tickets to Boston?,transport_ticket,True
+Could I get train tickets for three going to Toronto?,transport_ticket,True
+Book an airplane ticket to Tokyo for early September please,transport_ticket,True
+Book a flight to Tokyo for early June,transport_ticket,False
+Book a flight ticket to Tokyo please,transport_ticket,False
+Can you find an affordable flight ticket to Sydney?,transport_ticket,False
+Could you find bus tickets from Boston to New York?,transport_ticket,True
+Do I have any train reservations scheduled between now and Friday?,transport_ticket,True
+"I'm looking for a cheap train ride ticket to Atlanta, do you know of anything available?",transport_ticket,True
+Find me a ferry ticket from Hong Kong to Macau,transport_ticket,True
+Book a flight ticket to Tokyo for early September,transport_ticket,False
+Could you assist in booking a round trip airline ticket to Sydney please?,transport_ticket,True
+Need to reserve a first-class rail ticket to Chicago ASAP,transport_ticket,True
+Can I get a bus ticket to San Francisco please?,transport_ticket,True
+Book me a first-class train ticket to San Francisco please,transport_ticket,True
+Can you arrange a ferry ride reservation for tomorrow morning?,transport_ticket,True
+Can I get a reservation for a bus ticket to Boston?,transport_ticket,True
+Could you please reserve a first-class rail pass for my upcoming trip across Europe?,transport_ticket,True
+Book a ferry ride ticket from Seattle to Vancouver please,transport_ticket,True
+Could you assist me in purchasing a ferry ticket to Venice?,transport_ticket,True
+Book a flight ticket to Tokyo for July 15th please,transport_ticket,False
+Show available options for train tickets between London and Manchester,transport_ticket,True
+Find out if there are still seats left on tonight’s train to Seattle,transport_ticket,True

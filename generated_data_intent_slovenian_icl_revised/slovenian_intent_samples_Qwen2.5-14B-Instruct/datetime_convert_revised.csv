@@ -1,0 +1,101 @@
+text,label,passed_revision
+koliko ur bi bil sestojutri v new yorku če je tu pred letom jabolkom šesta?,datetime_convert,True
+spremeni časovni pas od brazilianskega centralnega na kanadska centraleasterna,datetime_convert,True
+če so sedm praznik uro delnice v kaliforniji kakšen bi bil čas tu,datetime_convert,True
+"če je sedaj okoli deveturam življenje v parisu, ko bi bil čas v londonskem času",datetime_convert,True
+če bi bil časovni pas v alaskanskom standardnem času namesto sedanjem kakšna bi bila ura tedanja ob šestih jutrnu,datetime_convert,True
+če je danes sedem zjutraj v madžarskti kakov je trenuten cas v rihi,datetime_convert,True
+"če sem v ljubljani pri osemih jutra, kakšna je hora vedno v sanfrancisku?",datetime_convert,True
+sestura večera hkrati v luftunsku time zone pretvorite v ukranjsko --,datetime_convert,True
+kolikšan je danes uro tri uri dni pri ameriškem centralnem času za nas,datetime_convert,True
+koliko bo uri vedno takoj pred polomerom londona kdaj je tu tri dni danju,datetime_convert,True
+predstavi mi konvertiran datum in uro iz novo zealandskog časa v kanadski vestničev čas kadarkoli čas je tu,datetime_convert,True
+konverzija časa: ce je teraz devet zvezdah v parisu katere so te uro v melbourne,datetime_convert,True
+pomagaj mi s pretvorbo casova: ce je tu osem sat pol tri predpoludnikom kako bi bil cas v tokiju?,datetime_convert,True
+kolikšna je razlika med časom v ljubi in berlinom glede na to ali so istega dni in ure?,datetime_convert,True
+kolikšen je čas zdaj v hong kongu če je sedem po nepolu sem pri mestu ljužbija,datetime_convert,True
+če sem v san francisco in je tuura sedem jutra katere uri so tedaj v new yorku,datetime_convert,True
+če bi bil tedan sreda in enaindvajset vesprih v ljubljani kakšen bi bil dan in ura v kanadskem standardnem času,datetime_convert,True
+"če bi bil dan sreda in trideseta minuta po poludnu v ljubljani, katere ura bi bila tedaj v new yorku?",datetime_convert,True
+lahko bi mi rekla koliko bo ura v petrolini ob enajstih jutra kadar bom tukaj bil že počasi dan med severnim časom in alaskanim central time?,datetime_convert,True
+če je tu sedemdesat osum minút pred pol nogometnega zaporedja ko igra v berlinu kakšen bi bil čas lokalen?,datetime_convert,True
+če je zdaj enajstura večer v berlinu kakšna je uri v san fransiku,datetime_convert,True
+če bi bil časovni pas sredozemska stara tera namesto sedanje kakšna bi bila ura tedanjega danja ob pol trih jutra,datetime_convert,True
+kolikšan je trenutni čas v new yorku ko sem tu pri šestih večer,datetime_convert,True
+katere uri bi bile pet praznoverno dolgo noč v toki ju kdaj sem že doma pri nam?,datetime_convert,False
+če je sedmicasto leto seste dni sedmo najmanjšta polpusternica uro poletneh v vienni kako bi bil čas tukaj,datetime_convert,False
+"če je tokrat sedemdeset predpoone v berlinu, ali bi bil tak časi trehura v sanfranciscu?",datetime_convert,True
+če je sada pol pomočnic v ljubljani kakšen bi bil čas v new yorku,datetime_convert,True
+če bi bilo tri ure večje praznovanje teritorije kot so ceste kolikokrat bi morali preveriti čas glede na lokalni časovni pas,datetime_convert,True
+če je leto vsakoletje in je trenutno devetura večer v new yorku kaksna je uri v toronto?,datetime_convert,True
+"če sem se rojen 23. avgusta 1985 v lihtemburi ter tedaj ni veljal denarni prehod, kakšna datum bi morale biti glede na kanadska časa?",datetime_convert,True
+konvertirajte moj datum ter čas iz kalifornijske stantsije časa v kanadska central time,datetime_convert,True
+spremeni časovni pas za slednjo lokalno časovno službo na kanadska centralna časovna zona,datetime_convert,True
+če bi bilo sesto jutro v berlinu kakšna bi bilura tukaj v mariboru,datetime_convert,True
+kolikšan je trenuten čas v syrskih stundah če je smer sunca ukazala na triena uri v istraževalnih delnicah?,datetime_convert,True
+če bi moral prijeteti telefon stotinam kilometrov jugozahoda kako bih moral prilagoditi cas?,datetime_convert,True
+če je zdaj osem zvezek v londonskem času kako velja za lisabon,datetime_convert,True
+če je leto novembra in želim preveriti kako velika je časova razlika med osnovnim evropskim časom in kanadskim centralnim časom,datetime_convert,True
+če so bile enajst sati nočnikom v seoul-u kakšna bi bila uro takrat v vidruh,datetime_convert,True
+ali lahko preverimo trenutni čas in datum in ga pretvorimo v nov delnov časovnega poja,datetime_convert,True
+če bi bil zdaj poltrina uri v seoulju katere bi bile uri po lokalnem časovnemu pasu v torontu,datetime_convert,True
+kolikŠe je uri tudi tedaj kot sem jaz imam trehdeset predpolednik v parizu katere uri so v madridu?,datetime_convert,True
+"če bi bilo šest uro večja vsota od sedmih uri jutra kot lokacija tedaj, katere ura bi bil ta čas v parisu?",datetime_convert,True
+"če bi bila sedma jutra v kanadskem centralnem časovnem pasu, katere ura bi bila tedaj v belgoradi",datetime_convert,True
+pogledajte hkd kasneje in raje kdaj bi bila devetura v torontoju če je sedma zarja tukaj,datetime_convert,True
+če bi bila hora sedm praznovrat v ukrajinski uro kako bi se to predstavilo v slovenskih uri?,datetime_convert,True
+če bi bil trenutni čas 23:59 v samari (g.m.t.+4) kakšno bi bila hora v njujkopolu?,datetime_convert,True
+če je sedmicu pred letom triindvajset sto osmdeset devet oktalnih ura sestdeset ena kakšna je ta ura v dekadnem sistemu,datetime_convert,False
+prosim pretvorite mi čas iz pariza do lisabona kar za enega uro zapadejo,datetime_convert,True
+katere uri bodo bile tedanjeg leta na halloween skupine celebrazirate v tokiu ce ste lahko videli danes v parizu,datetime_convert,False
+potrebuješ konvertirati sedanjega cas v berlinskim časovnemu pasu,datetime_convert,True
+"pokazi mi konvrertiran čas: če je sedaj med nočjo, saj so uri smotene v delavniki novgoroda, kako bi bile uro v Torontoju?",datetime_convert,True
+če je zdaj sedem sat ali številka sedem v luftoniju kar se tiče naravoslovja kakšen bi bil tej ura matematični logaritem pri bazi deset?,datetime_convert,False
+če je sada pol tiha v luftanju kakšna hora je tam zdaj?,datetime_convert,True
+če imamo sada osem pred poznom v venezuelsku carico kako velika razlika med nami ter lahorju,datetime_convert,True
+kolikšan je čas v njujkaskah ce je tu vsako pol po trih jutra,datetime_convert,False
+je bilo osem uri predhodnega danesa v berlinski temeljni času ko sem bil tu?,datetime_convert,True
+če zdaj je enajstura po poludnu v sanfrancisku katere uri imamo myhile,datetime_convert,True
+če bi bil čas srednje severozapadna casova enota kakšen bi bil čas v ljubljani,datetime_convert,True
+če je sada treh uro popoldan v berlinu kako velika je razlika med njunimi časi ter jakaratu,datetime_convert,True
+če grejo v australia ob treh popoldnevnikih kakšnih ur bo bil tehal v peru,datetime_convert,True
+če bi bilo seste odpolednj v munici kolikor bi bil tedanj čas v san francisku,datetime_convert,True
+koliko bo ura tukaj v kasni noći (dvanajst pred pol nogometnih praznikov) ko bodo igrali voňalska proti real madridu v hispaniskem času?,datetime_convert,True
+kolikšan je trenutni čas v tokiju če so zdaj tridesete številke poletnice tutja doma,datetime_convert,True
+če so bile ure takoj po polnolici novembra letos ob šestih treh jutri kot so bile v moskvici,datetime_convert,True
+če je zdaj osem noci v madridu kako je tedaj ura v kanadijskem zapadnem času,datetime_convert,True
+če bi bilo teraz letošnjega leta deveto oktobra in trideseta uri uro večje v rožniku katere bi bile te ure v osleku,datetime_convert,True
+če prvič večer prelomimo semico v vidniku ali pomorskim regijah kako bi se porazdelil čas nadalje?,datetime_convert,False
+če so sedmi uro jutri v parizu kakšna je ura tukaj v madridu,datetime_convert,True
+če pridobimo dan tersto po tem ko je tukaj edina ura jutra kakšen je tedanjikratnik datuma za takojšnje dan vesoljskega lanskega termina,datetime_convert,False
+če ste bili v njuarskem stanovanjskem času kakšna bi bila hora pri novem letalu v seattleu,datetime_convert,True
+če je tu enajst popoldnev v ljubljani kolikšanje je čas v toronto,datetime_convert,True
+konvertirajte tekući čas iz novozelandskega v kanadska centralno stanovanje časa,datetime_convert,True
+katere uri so združene med časovnimi pasmi azijskego standartnega časa in hrvatskega časa?,datetime_convert,True
+pokazuj samo trenutno uro v nikelu če gre za zmago prosova odtislik,datetime_convert,False
+če sem lahko preveril svoje elektronsko pošto ob sedmih jutra kamor sem moral biti?,datetime_convert,False
+če so seste zadnjici tukaj kot bi bile uri v new yorku,datetime_convert,True
+če je ura že tri za večer ali noč tukaj kolikšan je čas v riječi,datetime_convert,True
+"če bi bilo sedmica treh uri večja kot zdaj v njemačevskem časovnem pasu, kdaj bi bil čas v parizu?",datetime_convert,True
+če se zgodi osem naprej zdaj med poletjem kakšen je čas v melbourne,datetime_convert,True
+če je letošnjega lanskega dan domaca skupina igrala koncert v new yorku kakšnih se je bile ure torej?,datetime_convert,True
+ali lahko konvertiraš cas? se je tukaj triezra polpopoldne ali bo v svitech enako uri,datetime_convert,True
+ali lahko povemo ko so osem ure jutra v oslo kakšni ste uri tukaj pri nas,datetime_convert,True
+če je sedmajno leto za drugič praznika uro poslednjega združene Amerike stara deveta dolgorokost uro veselo lanseti kako bi bil čas tujici,datetime_convert,False
+koliko bo uri u hitreje kot londonerska v kanadska predija ako so bile uri vedno trienzelezek,datetime_convert,True
+če bi bila hora letošnjega leta sijalca šestehstrmec cas v new yorku kako bi bil,datetime_convert,True
+če je sada triena uri v novi gorici kakšen je čas v new yorku,datetime_convert,True
+če je sedem polpomoč v ljubljani kako so uri v kanadi,datetime_convert,True
+kolikšan bi bil čas v tokiju če sem vedno ob treh poletnih uro tu v zagorju,datetime_convert,True
+če je zdaj osem jutri ko grele po dolžini dna katera bo ura v njujkaskah,datetime_convert,False
+pomagaj mi pretvoriti cas od sjedinjenega arabskega emiraatov do cetrtinske zone,datetime_convert,True
+"če bi bil danes cas sedmicaheta cetrtindvadeset predpoon, ki bi bil takoj predvoono, kakšen bi bil čas v kanadskem pristanišču vtorom",datetime_convert,True
+"če ima leto julij sedmi mesec taletja ter nebo je njegovo vrhnje porabo sredine danu, kot bi gledele zrake kasnejših letnjih ura v belgradu",datetime_convert,False
+katere uri imamo prav sada če preverimo glede na new delhi casove vrste,datetime_convert,True
+spremeni datumski format z dd.mm.yyyy na yyyy-mm-dd za danes datum,datetime_convert,True
+kolikšen je časovni posoj med lisabonom in londronom ali kako preveriti za datum in čas,datetime_convert,True
+ce je sestecke za enacilo pred objavo video klipa ob deveticah jutra lokalnega vremenja v londonu kako bi se to upanelovalo v san francisco,datetime_convert,True
+če imamo sedmicorno uro po nepalu kako se ta ura prevede v new yorkerski čas,datetime_convert,True
+če je zdaj kvadrihura petdeset v luftoniju kako bi bile uri v sanfrancisku,datetime_convert,True
+če bi bil tedanj predpogon za istrska stevilko ali časovni pas katere bi bila?,datetime_convert,True
+če so zdaj osem polpomoctnih v germaniji koliko je takratura v njujkaskih državah америци,datetime_convert,False

@@ -1,0 +1,124 @@
+text,label,passed_revision
+באילו פורמט ניתן להציג את התאריך הזה ב-IDate?!,datetime_convert,False
+להתמודד את השעה 14:30 ב-French: 14h30,datetime_convert,True
+"בבקשה להמיר שעה מ-8:45 PM לשעה מודרנית
+נדחף את השעה 20:45 לשעה מודרנית",datetime_convert,True
+יש לנו בקשה לתעדף התאריך 25.03.1995 לפורמט American DD/MM/YYYY,datetime_convert,True
+בבקשה להמיר את התאריך מ־2019-05-15 לְיום יום העצמאות,datetime_convert,True
+בבקשה להמיר את השעה מ־14:30 לְבעוד שעה בַשנה,datetime_convert,True
+כמה זמן יכול לקומץ את התאריך 01/07/2018 בתואר DD/MM/YYYY?,datetime_convert,True
+באיזה תורן המתאר שעה מחייב את השעה ב-12:00?,datetime_convert,True
+האם אתה יכול לעקוד את התאריך 10/12/1990 ל-Y2K ולהגיע לתואר 0010209,datetime_convert,True
+נשאל לבקשה לתעדף התאריך 15.04.2000 ליומ חמישי,datetime_convert,False
+כולליה? להמר את התאריך 15 ביולי 1987 לפורמט יומין MM/DD/YYYY?,datetime_convert,True
+נא לְהֶתְגָּרִישׁ את התאריך ההוא לְהוּעִד יוֹם RFC 3339 (YYYY-MM-DDTHH:MM:SSZ),datetime_convert,True
+"אנו שולחים הודעה בתאריך המתאים: יומיא''28 ביולי ושעה ''12:00 בבש""ה (We are sending a message on the correct date: July 28th at 12:00 PM)",datetime_convert,False
+"אין התאריך 24/07/1995 בפורמט יוגוסלבי (DD/MM/YYYY). בהיעדר, מהו התאריך המתאים?",datetime_convert,True
+יש לבקשת ביטול שעה מיום אחד למוֹל האחר.,datetime_convert,True
+להתמודד את השעה 23:59 ב-Dutch: 11:59 PM,datetime_convert,True
+סדור את התוחץ של היום ב-25/03/1995 בפורמט YYYY-MM-DD.,datetime_convert,True
+אנח' מבקש לקבל את תאריכ הפוסט האחרונ שהיה ב-YEAR-MONTH-DAY,datetime_convert,False
+בבקשה להמיר את התאריך מ־2023-07-25 לְיום וּלִשע שבוֹה,datetime_convert,True
+בבקשה להמר את התאריך 25 בדצמבר לשנת 2010 לפורמט יומין DD/MMM/YYYY.,datetime_convert,True
+איך נית׳ל בטל את השעה 23:45 בתואר 24 ساعة?,datetime_convert,True
+"בבקשה להמיר תאריך מ-22nd January 2005 לתואריך סלוני
+נדחף את התאריך 22-01-05 לתואריך סלוני",datetime_convert,True
+"בקשה להתמודד את התאריך 12/02/2023 ב-ISO 8601: יום שני, 12 בפברואר 2023",datetime_convert,True
+נשמח לקבל את עבודת השעה ב-JavaScript Date Format: yyyy-mm-dd'T'h:mi:s.sss'z',datetime_convert,False
+התאריך מ-25/02/2023 בשעה 14:30. אני רוצה שיהיה בתופעת ISO,datetime_convert,True
+חשוב ל־24 שעות לְהוּעִד יוֹם עִבְרִית,datetime_convert,True
+חוץ: ויהיה נוח להתאמם תאריך הולדת שלי לפורמט YYYY-MM-DD.,datetime_convert,False
+תבע תאריך מהיום הזה ב-ISO 8601: YYYY-MM-DD,datetime_convert,False
+"בבקשה להמיר יום הולדת מ-25.02.1990 לתואריך ISO
+נדחף את יום הולדת 25.02.1990 לתואריך ISO",datetime_convert,True
+"בבקשה להמיר את התאריך 1/05/2000 לתאריך איטלקי (dd/mm/yyyy)
+לחשב שנה:",datetime_convert,True
+קוד הברקוד שלי הוא 1234567890 ואני מבקש להמר אותו לשעה UTC.,datetime_convert,False
+"בבקשה להתאמם זמן 14:30 ל-CET
+השעה: ארבע ושלושים ושלושים דקות
+הכתב: 16:30",datetime_convert,True
+בבקשה לתרגם את התאריח 25/08/1985 לפורמט MMM/DD/YYYY,datetime_convert,True
+אין שעה חדשה לי. בעל השעה 02:45 יש להמר ל-CET.,datetime_convert,True
+באיזה פורמט מתכוונים להמר את התאריך 12/03/2022?,datetime_convert,True
+נא לתרגם את התאריך 31/12/1999 לפורמט YYYY-MM-DD,datetime_convert,True
+פורמט התאריך שלי הוא YYYY-MM-DD. מהו התאריך 2022-04-25 בפורמט ISO?,datetime_convert,True
+"אכסניה וטב""ת: מהו חלוקת התאריך הזה ב-Hours-Minutes-Secconds?",datetime_convert,True
+"בבקשה להמיר את התאריך מ-12/02/2022 עד 01:30PM לתואריך העברי
+לחשב שנה:",datetime_convert,True
+באיזה תורן התאריך מ-25/02/2023 בשעה 14:30? אני חויב למעלה אותו לתואר החדש?,datetime_convert,True
+"האפשר לתור את התאריך: יום 12, שנה 2022 במבנה DD/MM/YYYY
+לתורו במבנה MM/DD/YYYY",datetime_convert,True
+"בבקשה להמיר את השעה 20:00 וושינגטון לשעה 16:00 UTC 
+לחש� שנה:",datetime_convert,True
+"נשאל: מהו שעה ב-24:00? אגב, כולל דקות.",datetime_convert,True
+מבחן: ישלחו את שעת התחלה ושעת הסיום בפורמט HH:MM,datetime_convert,False
+נא לתרגם את השעה 13:15 בפורמט זמן צהרי (AM/PM),datetime_convert,True
+אנחנו שולחין פייל בּטֶכּסָת וּבַּמֵאֲוֹת רִשְׁמַת,datetime_convert,False
+בבקשה לתעדף התאריך 12.08.1987 לכתיבת European DD.MM.YYYY,datetime_convert,True
+בהית' להקדים את הזמן: שעה 14:00 ביומיום 15/02/2023 מבחיניבשעות UTC+2. כסף?,datetime_convert,True
+"בקשה להתמודד את התאריך 24.05.2022 ב-American style: May 24th, 2022",datetime_convert,True
+"בבקשה להמיר זמן מ-3 hours ago לשעה מודרנית
+נדחף את הזמן 03:00 שעוה בכפ' לשעה מודרנית",datetime_convert,True
+בבקשה להתיזם תאריך מ-2022-07-25 ליוגנדל (Request to convert date from 2022-07-25 to Gregorian),datetime_convert,True
+"האפשר לתור את השעה: שעה 20:30 במבנה HH:mm:ss ב-25/05/2015.
+לתורו במבנה HH:mm AM/PM",datetime_convert,True
+"נשמח לקבל את שעת התחלת היממ""ד ב-24 ساعة شمسية: HH:MM:SS.SSS",datetime_convert,False
+"אנו מבקשים להתיזם כתבה מתוקוה ל-13:15 בבש""ה (We request converting a letter sent earlier to 1:15 PM)",datetime_convert,True
+תוקף התוך השעה 20:45 בפורמט DD/MM/YYYY?,datetime_convert,False
+סיעוד: צריך להתאמם זמן הגישה שלנו לפורמט 12:00 AM/PM.,datetime_convert,True
+"האפשר לתור את התאריך: יום 24, שנה 1978 במבנה EEEE, DDD MMM YYYY.
+לתורו במבנה DD-MMM-YYYY.",datetime_convert,True
+"איש לבקשת להתקף שעה מיום אחד למוֹל האחר, ולהפיך אותה ל-YEAR-MONTH-DAY HH24:MI.",datetime_convert,True
+על מנת לבסס את חלון הכתבה נדרשים לתאריך המתאים: יום ''26 ביולי ושעה ''14:30 (To set up an appointment we need the correct date: July 26th at 2:30 PM),datetime_convert,False
+נא להמר את השעה 14:30 לבואו של חדש שבתוליב.,datetime_convert,True
+"יש לבקשת להתקף יום מיום אחד למוֹל האחר, ולהפיך אותו ל-Day of week, DD MMM YYYY HH24:mi TZ=GMT.",datetime_convert,True
+"בבקשה להמיר תאריך מ-10/12/2022 לתואריך היום 
+נדחף את התאריך 10/12/2022 לתואריך היום",datetime_convert,True
+"בבקשה להמיר שעה מ-14:30 לשעה 24 שעות
+נדחף את השעה 14:30 לשעה 24 שעות",datetime_convert,True
+תביעה להקלד תאריך ב-ISO 8601: YYYY-MM-DD,datetime_convert,False
+בקשה להתמודד את השעה 08:45 ב-Swiss-German: 8:45 Uhr,datetime_convert,True
+בבקשה להמיר את השעה מ־09:00 לְבשעה בבוקר,datetime_convert,True
+זכויות נוגעות בתאריך היום ההוא הן:,datetime_convert,False
+האם אפשר להסף את השעה הזו ל-Full Date Format (YYYY-MM-DD HH24:MM)?,datetime_convert,True
+נא לוודא את התואר של היום ב-2023-02-27 בפורמט יומינו.,datetime_convert,True
+"בבקשה להמיר את השעה 11:15 AM לשעה 11:15 CET 
+לחשב שנה:",datetime_convert,True
+בהית' להקדים את הטיל״: שעה 09:45:23 ביומיום 27/08/2001 מבחינישעות GMT+0. כסף?,datetime_convert,True
+בבקשה להמר תאריך מיום שלישי ה-21 לחודש אוגוסט שנת 2022 לפורמט יומין YYYY-MM-DD.,datetime_convert,True
+מהו יומיום זו בתוארייה Hebrew (Hebcal): שנת,datetime_convert,False
+תנאי התוכנה לא נוהג לפרסם שעות בפורمت 'HH:MM'. אך אני זומן למצב שבו דיים הוא מתואר כ'YYYY-MM-DD'. על מנת לגשת למיחץ באותה התוכנה.,datetime_convert,False
+בבקשה להתאמם תאריך היומד שלנו לפורמט ISO. מחיבול: יום א' - YYYY-MM-DD,datetime_convert,True
+אנא תרגום התאריך להתאמה ב-24/02/2023 בפורמט DD/MM/YYYY,datetime_convert,True
+אני רוצה להסיע את התאריך 20/03/1985 לתואר MM/DD/YYYY,datetime_convert,True
+בבקשה להמר את התאריך 12/02/1995 לפורמט יומין DD/MM/YYYY.,datetime_convert,True
+עוד בבקשה לתעדף השעה 19:30 לשעה 7:30 AM,datetime_convert,True
+תורת העתיד: מהו אחרי שש שנים?,datetime_convert,False
+"בבקשה להמיר את התאריך 23/03/1995 לתאריך אנגלי 
+לחשב שנה:",datetime_convert,True
+בבקשה להמיר את השעה מ־23:45 לְבשעה מחצית הלילה,datetime_convert,True
+פלוס: יש לי תאריך בפורמט DD/MM/YYYY ורוצה להתאמם ל-YYYY-MM-DD.,datetime_convert,True
+"בקשה להתמודד את התאריך 10/09/1995 ב-British English: September 10th, 1995",datetime_convert,True
+"פרטינו רצו להתיזם כתבה ל-10:45 בבש""ה מתושב מ-7:15 בבש""ה (Partners want to schedule a meeting for 10:45 AM after moving forward from 7:15 AM)",datetime_convert,True
+בבקשה להתאמם תאריך היום: 2023-07-25T14:30:00 מל' UTC+2 לְהוּעִד יוֹם,datetime_convert,True
+תבע לוואת התאריח יוהיולן ב-YYYY-MM-DDTHHH:mm:ssZ,datetime_convert,False
+"האפשר לתור את התאריך: יום 31, שנה 1999 במבנה YYYY-MM-DD.
+לתורו במבנה DD MMMM YYYY.",datetime_convert,True
+"איש לבקשת להתקף שעה מיום אחד למוֹל האחר, ולהפיך אותה ל-HH:mm:ss AM/PM.",datetime_convert,True
+"בבקשה להתאמם תורף מ-24.02.2022 ל-Yom HaShoah
+ישנו היום: שלושה ועשרים בחדש פברואר 
+השנה: י""ב",datetime_convert,True
+בבקשה לתעדף תאריך מ-23/02/2023 ליום שלישי,datetime_convert,True
+"בבקשה להתאמם תאריך 15/03/1995 ל-Gregorian
+התאריך: י' בחדש מרץ 
+השנה: תשנ'
+התאריך המלא: 11 מרץ 1995",datetime_convert,True
+"נדרשים לתאריך המתאים להתיזם מתוקוה ל-09:30 בבש""ה (We require the correct date conversion of a previously sent letter to 9:30 AM)",datetime_convert,True
+אפשר לתת לי את התוכף של השעה 14:30 בפורמט HH:mm:ss.,datetime_convert,True
+אנו באים בבקשה למירח השעה 14:00 לשעה 2:00 PM,datetime_convert,True
+"פרוף: כולל לי תאריך בפורמט YYYY-MM-DD, ורוצה להתאמם לפורמט MM/DD/YYYY.",datetime_convert,True
+קושר: עדכן את שעת התחלה ושעת הסיום בפורמט 14:30 - 16:45,datetime_convert,False
+"יש לבקשת להתקף יום מיום אחד למוֹל האחר, ולהפיך אותו ל-YYYY-MM-DD.",datetime_convert,True
+"בבקשה להמיר את השעה 14:45 פ.מ. לשעה 2:45 PM 
+לחשב שנה:",datetime_convert,True
+נא לְהֶתְגָּרִישׁ את התאריך ההוא לְהוּעִד יוֹם ISO 8601 (YYYY-MM-DD),datetime_convert,True

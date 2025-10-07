@@ -1,0 +1,103 @@
+text,label,passed_revision
+"bets dydd a drafodaيث_continue_-lndroid翻译中断了，实际上不应该包含非Welsh语言的内容。以下是符合要求的六个关于alarm_query意图的不同文本：
+
+pam nad yw'r larwm gwrandawiadol wedi ei gredu?",alarm_query,True
+rwy'n meddwl na wnaech chi osod larwm mor llawer bellach ers heno?,alarm_query,True
+beth ydy amser ein larymâu?,alarm_query,True
+"os gwelwn ni mai unrhyw un tua dau mis neu tri mis yn ôl dywedodd iddo dod â'i phlymoriwr, sut rydw i'n cyfforddi?",alarm_query,True
+ydy'r pynciad bod pob person yn derbyn gohebiaeth cyfrifiadol tua trawth iddo?,alarm_query,False
+Pa awroedd fe ddewisasant er mwyn cadarnhau datgeliant cryfhau?,alarm_query,True
+beth mae'n digwydd pan dwi ddim yn siarad â chafodd ei wario?,alarm_query,True
+"Yng Nghymru, pa bryderion mae pobl â'i darllen?",alarm_query,False
+Beth ydyn nhw'n ei wneud wrth iddo fod bellach ers yr wythnos diwethaf?,alarm_query,True
+oes gan unrhywun boblogaidd dros dro fwy na un ben gwbl gosodyn nhw?,alarm_query,True
+pa werth o flynyddydd yr wylltiff wnaed cais iddi ddewis rhagymadrodd honiant?,alarm_query,True
+pam nad wylltum fel bryder fodd caffael synnwyr darparat ynglŷn â phenodiadau larwmau?,alarm_query,True
+Bisymi fel wreiddiol neu newid trefniad gwaredig penawn honno?,alarm_query,True
+oes dim modd gweld datganiadau'r blymoriaid wrth drafodo bleidleision?,alarm_query,True
+oes gan nhw unrhyw fath o wefan neu ap i ddangos pawb yr ydyn ni wedi eu gosod?,alarm_query,True
+fyddai'n well gwneud hynny ers wyrra?,alarm_query,True
+yng mwy na wythnos nawr daethan chwilio am fy larym - pa ragorau maen nhw'n ei werthuso?,alarm_query,True
+fyddai'n bosib wrando ar fy nghlywed dynol erbyn hwyr felly?,alarm_query,True
+oes gan nhw unrhyw fath o gefnogaeth neu caniatâd erbyn ddim?,alarm_query,True
+pa drafodaethau wy'n rhoi wrth iddi siarad pan fedrai ni glywed unrwydo?,alarm_query,True
+pam nad yw'r larwm i'r drws maen nhw ddim yn gorfforol?,alarm_query,True
+ei wneud yn llawn ag ef ennillai medal gyda'r traddodiad gymraeg!,alarm_query,False
+oes gan nhw ddatganoli unrhyw bennau i fi?,alarm_query,True
+beth ydy statws fy nghyllamren nhw nawr?,alarm_query,True
+oes gan Lylyn mwy nag un larwm cyffredinol yr ydym ni'n ei gynnig iddo?,alarm_query,True
+pa drafodaethau dydyn nhw eich cadarnhau bod ein penderfyniad ar werthfuoliadol y larwm yn digwydd?,alarm_query,True
+Ydwyf yn meddwl mai traddodiadol i weld farn amdani pum munud cyn fy ngympae.,alarm_query,True
+A allwch chi ddweud ble mae pob larym wrth gwrs ers iddo fo cael ei osod?,alarm_query,True
+oes eisiau gwneud newidiadau i'm rheini dan ben?,alarm_query,True
+"Os gwnewch chi bethau fel hyn mewn werthfawrogi traddodiadol eraill, bleidellai hefyd yn Gymru!",alarm_query,False
+oes y gallwn sicrhau bod pob un yn gorfodi eu hunain i gysylltu â nhw'n wreiddiol erbyn y pen draw?,alarm_query,True
+yr ydw i'n meddwl na fu farwolaethau ers henoic?,alarm_query,True
+beth ydyn nhw'n dweud ynghylch fy nghariadauCymraeg?,alarm_query,False
+Ydy pawb wedi gosod eu larwm newid cyfarfodydd neu dywedwch ai rhywbeth ddim wedi'i wneud hynny?,alarm_query,True
+oes gan unrhywun ddatblygiad fwyaf mewn materion larwmiau?,alarm_query,True
+beth yw cyfanswm y bennau a wnaed cyn hanner diwrnod?,alarm_query,True
+oes gan nhw ffyrdd eraill i gymryd rym oddi wrth fy nghalon ers y cyfnodi hynny?,alarm_query,True
+pam nad ydi'r flynyddydd ond un yn gorffen?,alarm_query,True
+oes dim ohonom yn werthwylio'i lawer cyflym?,alarm_query,True
+"O ran sicrhau ein bod ni'n deall unrhyw bwysigrwydd, dyna pam wnaed hi lawer o albertau.",alarm_query,False
+pam nad yw'r larwm dramor wedi ei sicrhau hefyd?,alarm_query,True
+oes yna dim ond un cyfeiriad llawn am resymau fy ngyfnod o orffen?,alarm_query,True
+bets llythyrau safonol ydy lleoliad cod datglwr larym mewn trefnewid?,alarm_query,True
+Beth yw cyfanswm y llyfrau gwahanol yr ydych chi'n mynniad ichi cael iddo farcio atebion rhagorol ond nid dim ond y tri synnwyr?,alarm_query,False
+oes gan unrhywun ofyn bryderau am fy nghydordaïo fyrddinol?,alarm_query,True
+beth mae'n digwydd pan fo ddewiswyr yn credu bod pawb wedi gosod eu llallcor?,alarm_query,True
+Beth ydi'r trawsffen cyntaf erbyn y llyfnod olaf o pharatoi fy nghalon?,alarm_query,True
+osaich ai ni ddim gwneud cais am fanylion yr offerynnau hiliaidd?,alarm_query,True
+pam nad wyddai bobl eraill wrth dod i werthfawrogi pawb yr oeddant wedi gosod?,alarm_query,True
+pa fath o larwmau rydych chi eisiau gwneud hefyd iddi siarad?,alarm_query,True
+A allwn ni drafodo sut i glywed pam rydych chi'n ei werthuso?,alarm_query,True
+oes gan nhw ddatblygiad newydd er mwyn sicrhau eu bod yn gweithredu'n uniongeddfed?,alarm_query,True
+beth oedd amser yr ail larwm?,alarm_query,True
+oes gan yr automaat un fath ohonom ni wrth siarad â nhw mewn drafodaeth traddodiadol neu meysydd uwchraddedig?,alarm_query,False
+fe wnawn ni ofni pam rydyn ni'n credu mai pedair o'clock yr wythnos nesaf maen nhw wedi eu gosod,alarm_query,True
+fyddai'n well wrando mewn siom neu wna allan darllenniad sain?,alarm_query,True
+pam nad yw'r benner farchnadwy yn werthreoli?,alarm_query,True
+yr wyf eisiau gwybod ble mae pob ffon yn dod oddi - y wahanol penderfforddi?,alarm_query,True
+beth ydy'r amseriad diweddaraf lle rydhom ni wnaethom egluro pynciau'r blymo?,alarm_query,True
+oes gan unrhywun gwobr am brynhawn neu noson nesaf?,alarm_query,False
+Beth mae'n rhaid i ni wneud er mwyn sicrhau bod pob un yn cael ei gosod?,alarm_query,True
+pam nad yw'r larwm yn werthydu?,alarm_query,True
+yr hoffaisai weld trawsgrifiad pob larwm.,alarm_query,True
+Beth yw swm y larwm olaf cyn ddiwrnod newydd?,alarm_query,True
+beth ydy amser fy nghysylltiad nesaf?,alarm_query,True
+oherwydo fo bod pawb yn cryberrwyn wrth lunio strategaethau newid?,alarm_query,False
+rwy'n meddwl mai drydyfedodd dim ond un o fewn ein rheolau larwm - Beth mae genym felly?,alarm_query,True
+pa tempaws pum munud yw llawer iawn o bwysigrwydd wrt diogelu ein adeiladau ni.,alarm_query,False
+wrth gwrs roeddwn i'n credu mai pharhaes pen draw hi - onid ydi'r larwm hwnnw wedi'i gosod erbyn bum o'r gloch?,alarm_query,True
+efallai nad wyddai pa fath o blimoriaid mae werth eu defnyddio - eich moddyn ba flynyddydd!,alarm_query,False
+pam nad wyddai unrhyw fath o larymadau gwaharddatwynt?,alarm_query,True
+Beth ydyn nhw'n ei wneud er mwyafrifolion sydd â phroblemau mewn wreinioli'rolau lorwm?,alarm_query,False
+Beth yw statws y corfforau ar hyn o bryd?,alarm_query,True
+beth ydy statws fy nghyd-destun darparu larwm?,alarm_query,True
+pa benau mae'n rhaid iddi fi sicrhau bod wedi eu gosodi,alarm_query,True
+osaibh eich larymau achos nid wyf yn credu eu bod wedi cael eu gosod?,alarm_query,True
+pam nad yw'r system wedi newid datglai'r gorfforau agored?,alarm_query,True
+beth yw gweddill yr atebion mae rhai eraill yn rhoi wrth ffon rheolaidd?,alarm_query,True
+oes gan unrhywun rwy'n werthfawrogi llawn pynciau larym?,alarm_query,True
+beth yw cyfanswm yr amseroedd pawb sydd wedi eu codi?,alarm_query,True
+Pa llythrennau rydyn ni'n eu defnyddio i goddef y cyfeiriadau ar ein larwmiau?,alarm_query,True
+osaibu fel esiampl: pa amseroedd ydw i'n ei reoli fel cwblhwr ym mis Rhagfyr?,alarm_query,True
+oes eich ffrindiau wedi gosod unrhyw beth i glywed?,alarm_query,True
+beth ydy cod datblygiad fy larym newydd?,alarm_query,True
+beth ydy datglwyb fy nghydofyniad?,alarm_query,True
+oes gan nhw unrhyw bennymyniad ar werthfawrogi dywediant wynebaf?,alarm_query,True
+beth yw cyngor y tarian warnarwydd yr wythnos nesaf?,alarm_query,True
+osaib hefyd nhw ar ôl yr heddlu ddim dod tan heno?,alarm_query,True
+pam nad wyddai pobl eraill bod rhaid iddiad weld prif fusnesau'r blymoriant?,alarm_query,False
+A allaf drafodo gwahaniaetion y rhesymau lleol pan fo diogelu cynnal llawer fwy o larwm?,alarm_query,False
+Beth ydy cyfansawdd yr holl larwmau rydw i wedi eu gosod?,alarm_query,True
+oes gan unrhywun garreg newid tymor fy larym?,alarm_query,True
+pwy yw'r person rydyn ni'n sôn amdano fe wnaeth gosod y llyneddol gorfforaeth?,alarm_query,True
+oes gan unrhywun ofynbwyntiau pen draw neu terfysgar eraill?,alarm_query,True
+beth ydyn nhw'n dweud am fwyder honni'r gorfforaedd?,alarm_query,True
+pa blymor sydd wedi ei gosodi hi?,alarm_query,True
+Beth yw polisi ein serliodiadau newid tymhorllef?,alarm_query,True
+Yna beth ydi'r traddodiad gorfforaethuog o wasgu torlwg lorryr uwchraddedig?,alarm_query,True
+pam nad yw llawer ohonynt yn werthfawrogi'r cryfaroddyn gerllaw nawr pan foeddim iddynnynt gosod traddodiadol?,alarm_query,True
+beth yw cyfansawdn fy larrymai?,alarm_query,True

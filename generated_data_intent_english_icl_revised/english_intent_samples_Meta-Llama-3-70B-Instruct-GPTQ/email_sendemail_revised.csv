@@ -1,0 +1,101 @@
+text,label,passed_revision
+go ahead and fire off an email to rachel letting her know we've received everything,email_sendemail,True
+forward this email to the marketing team please,email_sendemail,True
+dictate an email to grandma letting her know i'll visit soon,email_sendemail,True
+hey can you draft an email to emily regarding our meeting tomorrow,email_sendemail,True
+start an email to mom telling her about our plans for thanksgiving,email_sendemail,True
+hey alexa could you shoot patrick an email asking if he wants to meet up tonight,email_sendemail,True
+send an email to my aunt saying happy birthday,email_sendemail,True
+hey google could you shoot victoria an email saying i'll meet her there,email_sendemail,True
+hey could you write an email to dad telling him about our plans,email_sendemail,True
+tell dad i said hello via email,email_sendemail,True
+can i send an email to samantha,email_sendemail,True
+go ahead and compose an email to alex saying hello,email_sendemail,True
+could you initiate an email to dan,email_sendemail,True
+ask google assistant to write an email to dad wishing happy birthday,email_sendemail,True
+send an email to my boss saying i'll be late today,email_sendemail,True
+ok google would it be possible to compose an email to emily regarding our meeting tomorrow,email_sendemail,True
+send an email to jessica telling her i'll meet her tomorrow morning,email_sendemail,True
+can i get alexa to shoot her an email real quick,email_sendemail,True
+hello google can you assist me in sending an email to my brother wishing him happy birthday,email_sendemail,True
+hey could you please draft an email to sara,email_sendemail,True
+send a quick email to the team reminding them of tomorrow's meeting,email_sendemail,True
+send a quick email to mom saying hi and asking when she's free to talk,email_sendemail,True
+would you mind sending an email to peter reminding him of our appointment,email_sendemail,True
+dictate an email to aunt mary wishing her happy birthday,email_sendemail,True
+google assistant can you shoot an email to dad telling him i'll call later,email_sendemail,True
+tell sarah via email that we've received her application,email_sendemail,True
+compose an email to grandma updating her on my recent trip,email_sendemail,True
+ask siri to compose an email to ben,email_sendemail,True
+would it be possible to draft an email to mr smith regarding the meeting,email_sendemail,True
+would you mind sending an email to sarah,email_sendemail,True
+hey alexa send an email to sally regarding the party tonight,email_sendemail,True
+start composing an email to philip asking if he got the documents yet,email_sendemail,True
+send a brief note to emily reminding her of our appointment today,email_sendemail,True
+forward this thread to michael thanks,email_sendemail,True
+can i get alexa to send an email to mom saying hi,email_sendemail,True
+would it be possible to forward this email to the entire department,email_sendemail,True
+start an email to mom and dad saying happy birthday,email_sendemail,True
+email jason back and tell him yes we have availability next friday,email_sendemail,True
+would it be possible to send an email to paul regarding friday's meeting,email_sendemail,True
+would you mind sending an email to rachel reminding her of the deadline,email_sendemail,True
+tell siri to send an email to emily thanking her for the gift,email_sendemail,True
+tell her that we will meet up tomorrow evening,email_sendemail,False
+can you help me write an email to dan thanking him for his support,email_sendemail,True
+tell alexa to shoot over an email to dad,email_sendemail,True
+can i get you to shoot her an email,email_sendemail,True
+send an email to mom saying hi,email_sendemail,True
+create an email to mom saying hello,email_sendemail,True
+hi would it be possible to reply to michael's email,email_sendemail,True
+hey google could you compose an email to mom saying hi i love you,email_sendemail,True
+hey google could you please send an email to sarah saying hi,email_sendemail,True
+can i get you to shoot an email to steve,email_sendemail,True
+start an email to mom telling her we'll visit next weekend,email_sendemail,True
+would you please draft an email to mom and dad asking them what time they'll arrive,email_sendemail,True
+would you mind sending an email to ben saying thanks for yesterday,email_sendemail,True
+google assistant compose an email to lily saying sorry again for yesterday,email_sendemail,True
+hey could you please draft an email to them,email_sendemail,True
+google assistant send an email to michael stating we will reschedule our call,email_sendemail,True
+hey alexa could you please draft an email to lisa,email_sendemail,True
+please write an email to sarah explaining the situation,email_sendemail,True
+start an email to sarah asking her what she is up to,email_sendemail,True
+can you please shoot her an email,email_sendemail,True
+can you please shoot an email to sally,email_sendemail,True
+compose an email to aunt mary asking her what she's up to these days,email_sendemail,True
+tell siri to compose an email to mom saying hi,email_sendemail,True
+send an email to all participants reminding them of tomorrow's meeting,email_sendemail,True
+can alexa send an email to uncle bob,email_sendemail,True
+start an email to grandma telling her i love her,email_sendemail,True
+can i get you to shoot an email to sarah,email_sendemail,True
+hey google could you please draft an email to kate,email_sendemail,True
+hi can you draft an email to jason regarding friday meeting,email_sendemail,True
+create a draft of an email to samantha thanking her for lunch yesterday,email_sendemail,True
+can i get you to shoot an email over to marketing,email_sendemail,True
+hey google could you compose an email to sara saying hi,email_sendemail,True
+could you draft an email to hr regarding the benefits question i had yesterday,email_sendemail,True
+create an email to steve regarding our meeting tomorrow morning,email_sendemail,True
+can i get you to shoot an email to jason,email_sendemail,True
+hey google could you please draft an email to sara regarding friday's meeting,email_sendemail,True
+google assistant send an email to timothy stating he has been selected,email_sendemail,True
+could i get you to draft an email to dad,email_sendemail,True
+could you initiate an email chain with uncle joe regarding his birthday gift,email_sendemail,True
+can you please forward this information via email to sarah,email_sendemail,True
+could you also forward the email to sarah thanks,email_sendemail,True
+could you shoot lisa an email saying hi from me,email_sendemail,True
+send an email to michael telling him we'll meet tomorrow at 2pm,email_sendemail,True
+would you mind sending an email to jason regarding our meeting tomorrow,email_sendemail,True
+could you compose an email to jason regarding the upcoming event,email_sendemail,True
+please draft an email to alex thanking her for the gift,email_sendemail,True
+hey alexa could you please forward this message to mom,email_sendemail,True
+ask alexa to send an email to sarah,email_sendemail,True
+can i get you to shoot an email to her,email_sendemail,True
+can you please draft an email to bob about the meeting tomorrow,email_sendemail,True
+could you shoot adam an email reminding him of our lunch plans today,email_sendemail,True
+can you help me draft an email to sarah about the party tonight,email_sendemail,True
+send a brief email to jessica saying hi,email_sendemail,True
+ok google help me write an email to samantha introducing myself and discussing potential collaboration opportunities,email_sendemail,True
+can you please forward this message to martin,email_sendemail,True
+hi could you help me draft an email to the manager,email_sendemail,True
+hi can you please help me draft an email to paul regarding friday meeting,email_sendemail,True
+could you quickly shoot an email to emily reminding her of our lunch date today,email_sendemail,True
+start an email to michael regarding our meeting tomorrow morning,email_sendemail,True

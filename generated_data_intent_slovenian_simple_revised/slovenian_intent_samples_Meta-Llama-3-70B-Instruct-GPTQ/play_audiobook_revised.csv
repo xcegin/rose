@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Lahko bi mi zaigrali avdioknigo ""Kako doseči uspeh"", prosim?",play_audiobook,True
+Zanima me ali lahko zaigramo katero od avdioknižic o zgodovini?,play_audiobook,True
+"Prosimo, ali lahko nastavim audio knjigo na glasnost, ki mi ustreza?",play_audiobook,True
+"Prosimo, začnite zdaj s tej avdioknjigo.",play_audiobook,True
+"Ali bi mogli začeti z avdio knjigo? Prosimo, ker sem že tako dolgo čakal na to zgodbo.",play_audiobook,True
+"Molim vas, začnite preigravati avdioknigo ""Vlak v zahodni svet"", prosim!",play_audiobook,True
+Morda bi bilo mogoče začeti z avdioknjigo? Hvala!,play_audiobook,True
+Imam prostora čas in bi rad poslušal avdio knjigo. Katera je vaša najljubša?,play_audiobook,True
+"Razumljivo berem knjigo ""Naslov"", ampak prosim, ali bi mogel/-a poslušati avdioknjižico namesto nje? Hvala!",play_audiobook,True
+"Bi vas prosil, če bi mi mogli pustiti avdio knjigo ""Ime avtorja""?. Vem, da je popularna, ampak še vedno nisem imel priložnosti, da jo poslušam.",play_audiobook,True
+"Imate kakšno priporočeno avdioknjižico, ki bi mi omogočila, da se razvedrim ob dolgem vozniku?",play_audiobook,True
+"Razumljivo bi bilo, če bi lahko poslušal avdioknigo ""Na tragovima zločina"". Prosim, izvedite jo zdaj!",play_audiobook,True
+"Prosim, ali bi mogli začeti s predvajanjem te avdio knjige?",play_audiobook,True
+"Razumljivo, če ne morete, vendar prosim, da mi omogočijo dostop do avdio knjige ""Avtor - Naslov"". Zelo sem zainteresiran.",play_audiobook,True
+Razumljivo berite avdioknigo. Lahko začnete s prvim poglavjem?,play_audiobook,True
+Morda bi bilo mogoče izbrati drugačno avdioknjižico? Raje ne bom slušel klasičnih del.,play_audiobook,False
+"Koliko časa porabim, če poslušem celotno avdio knjigo? Lahko me obvestite o trajanju?",play_audiobook,False
+"Prosimo, ali lahko začnete predvajati avdioknigo ""Moja najljubša knjiga""?",play_audiobook,True
+"Prosimo, izberite naslednjo avdioknigo za branje.",play_audiobook,True
+"Zanima me avdioknjižica ""Naslov"". Prosimo, če jo lahko zaigramo?",play_audiobook,True
+"Prosim, ali lahko vsaj malo zaslišam avdio knjigo? Želim si razočutiti, kaj se dogaja v tej zgodbi.",play_audiobook,True
+"Razumljivo bralno delo želim poslušati. Lahko mi pustite predvajati ""Naslov knjige""? Hvala!",play_audiobook,True
+"Prosimo, ali lahko nastavite glasnost, ker želim slušati avdio knjigo ""Ime avdioknjige"".",play_audiobook,True
+"Zanima me, ali je možno izbrati drugačen način branja, npr. z avdijo? Raje poslušam kot berem.",play_audiobook,False
+Morda bi bilo mogoče izbrati nekaj drugega? Imam raje avdioknjižice kot glasbenega predvaja.,play_audiobook,False
+Morda bi rad poslušal kakšen interesanten zgodovinski roman. Ali ga imate v svoji ponudbi?,play_audiobook,True
+Želim poslušati avdioknjižico. Ali jo imate v zbirki?,play_audiobook,True
+"Želim si poslušati avdio knjigo. Prosimo, ali je mogoče?",play_audiobook,True
+Izbrali bi se radi avdio knjige. Katera je najbolj priljubljena?,play_audiobook,True
+Želim poslušati avdio knjigo. Ali je mogoče?,play_audiobook,True
+Morda bi mogel poslušati avdio knjigo? Imam raječo zgodbo.,play_audiobook,True
+Morda bi mogel poslušat eno izmed avdio knjig? Prosimo!,play_audiobook,True
+"Lahko mi pustite predvajati ""Naslov zvočnega spisa""? Želim to poslušati med vožnjami.",play_audiobook,True
+"Lahko prosim, da začnete z avdio knjigo? Rad bi bil, ko bi šlo naprej z zgodbo.",play_audiobook,True
+"Koliko časa ima avdio knjiga ""Naslov""? Če je kratka, prosim, da jo zaigramo.",play_audiobook,True
+"Lahko bi začeli s to avdioknjigo, ko vam ustreza.",play_audiobook,True
+"Koliko časa potrebujete, da mi zaigramo audio knjigo?",play_audiobook,False
+Koliko časa imate na voljo za predvajanje avdio knjige danes?,play_audiobook,False
+"V kolikor imate prosti čas, prosim vas, da začnete brati avdio knjigo. Zelo sem vzdušena.",play_audiobook,True
+"Lahko mi povejte kratek povzetek o avdio knjigi ""Naslov"", preden jo začnemo?",play_audiobook,False
+"Ali je mogoče, da začnete igrati avdioknjižico ""Ime avdioknjige""? Začelo bom takoj!",play_audiobook,True
+"Prosim, da mi pustite avdio knjigo. Želim jo že dolgo časa slišati.",play_audiobook,True
+"Zanima me vsebina avdio knjige ""Naslov"". Prosimo, če lahko začnem z nalogo.",play_audiobook,True
+"Morda bi mogel zaigrati avdioknigo ""Naslov""? Zelo sem zainteresiran v njeno vsebino.",play_audiobook,True
+Lahko bi mi kaj pomagal s slušanjem audio knjig?,play_audiobook,True
+Lahko bi mi kakšen časa pustil avdio knjigo na voljo?,play_audiobook,True
+"Morda bi bil dober čas za branje avdio knjige? Prosimo, začnite!",play_audiobook,True
+"Zahtevam, da mi predvajate avdioknigo ""Točkasta noč"" od Jožeta Žonta.",play_audiobook,True
+"Prosim, ali lahko izberete kake drugačne avdioknjižice? Želim slišati kakšen nov naslov.",play_audiobook,False
+"Lahko prosim, da mi preberete to avdioknigo? Zelo sem razočaran, ker nisem imel časa, da jo berem sam.",play_audiobook,True
+"Zaigrajte mi prosim avdioknjižico ""Naslov"". Zanima me zgodba!",play_audiobook,True
+"Lahko bi bil razumni, če bi začel slušati avdioknigo ""Gospa Bovary""? Zahtevel sem jo zdaj.",play_audiobook,True
+"Koliko časa imate, da mi pustite svojo najljubšo avdioknjigo?",play_audiobook,False
+"Zanima me, če lahko začnemo z audio knjigo. Kdo bo začel?",play_audiobook,True
+"Kako dolgo bo trajalo, da dobim dostop do avdio knjige? Prosimo, začnite jo predvajati kar tako hitro kot možno.",play_audiobook,True
+Kakšen naslov boste izbrali za branje? Rada bi slišala kaj novega.,play_audiobook,False
+Morda bi bil zainteresiran za poslušanje tiste nove avdiknjige.,play_audiobook,True
+Morda bi bil zainteresiran za avdio knjigo. Ali jo imate v svoji ponudbi?,play_audiobook,True
+"Razumljivo bi bilo, če bi mogli slišati še eno poglavje iz avdioknige ""Življenjska zgodba"".",play_audiobook,True
+"Zanima me avdio knjiga ""Naslov"". Bi bil razočaran, če bi jo mogel poslušati. Lahko mi jo nastavite?",play_audiobook,True
+"Zaceli prosim ta avdiknijo, če že imate čas.",play_audiobook,False
+Bi rad poslušal avdio knjigo. Lahko mi jo zaigramo?,play_audiobook,True
+"Imejte kaj prostega časa, da mi predvajete nekaj izbranih poglavij?",play_audiobook,True
+"Prosimo, ali je možno sprotno poslušanje avdio knjig? Želim si ogledati ""Knjiga"".",play_audiobook,True
+Bi rad poskusil kaj novega - avdio knjiga.,play_audiobook,True
+"Prosim, ali lahko začnete s predvajanjem avdioknigo ""Kraljestvo sence""?",play_audiobook,True
+"Bi rad poslušel avdio knjigo, ki govori o zgodovini. Imam kakšen nasvet?",play_audiobook,True
+"Ali bi bilo mogoče, da vam pustim slušati mojo najljubšo avdio knjigo? Prosim!",play_audiobook,True
+"Bi vas prosil, da bi začeli s predvajanjem te avdioknjige.",play_audiobook,True
+"Želim poslušati avdio knjigo. Katera je na voljo? Prosim, izberite eno.",play_audiobook,True
+"Bi bilo lepo, če bi mogel še enkrat slišati tisto zanimivo avdiozgodbo.",play_audiobook,True
+"Lahko mi kaj povejte o avdio knjigi ""Naslov""? Ali jo imate na voljo za poslušanje?",play_audiobook,True
+"Prosim, če bi mogli slišati avdioknjižico v angleškem jeziku. Razvijam svoje jezikovne spretnosti.",play_audiobook,True
+"Prosimo, če lahko zaigramo avdioknjižico ""Naslov"" v ozadju med delom. Hvala!",play_audiobook,True
+"Prosimo, začnite z avdio knjigo! Želim jo poslušati takoj.",play_audiobook,True
+"Prosimo, izberite naslednjo stopnjo in zaigrajte avdio knjigo.",play_audiobook,True
+Lahko bi prosil za malo ugodjeva prikazano v tej novi avdiozapisu?,play_audiobook,False
+"Morda bi bilo lepo, če bi mogel slišati avdio knjigo.",play_audiobook,True
+"Prosimo, ali bi mogli zapustiti avdio knjigo na glasno?",play_audiobook,True
+Ali lahko zaigramo avdio knjigo? Zelo sem vznemirjen.,play_audiobook,True
+"Predlagamo vam, da predvajate ""Naslov zvočnega spisa"", ki ga je prebral ""ime berca"". Upamo, da vas bo zabavalo.",play_audiobook,True
+"Prosimo, ali bi mogli zaigrajti ""Avtor - Naslov dela""? Zelo si že dolgo želim to poslušati.",play_audiobook,True
+"Prosim, kdaj bom mogel začeti slušat avdio knjigo? Imamo dovolj časa?",play_audiobook,True
+"Kako lahko dobim dostop do avdia knjige? Prosim, povejte mi, kako naj zaklenejte.",play_audiobook,False
+"Lahko mi povejte, kako dobro deluje vaš sistem avdio knjig? Bi rad začel slušat eno takoj.",play_audiobook,False
+"Predlagam, da začnemo s predvajanjem te avdio knjige. Kdo je za?",play_audiobook,True
+"Imam prošnjo, če lahko začnete preigravati avdio knjigo. Želim si ogledati ""Harry Potterja"".",play_audiobook,True
+"Koliko časa ima avdioknjižica ""Ime""? Bi rad poslušal celotno zgodbo.",play_audiobook,True
+Razumljivo berilo v avdiu obliki prosim. Imam dostop do velike zbirke.,play_audiobook,True
+"Morda imaš čas, da mi pustiš audio knjigo?",play_audiobook,True
+"Predlagam, da začnemo z avdio knjigijo!",play_audiobook,True
+"Bi bilo možno, da mi poknete avdio knjigo v živo?",play_audiobook,True
+"Zanima me, če boste mogli predvajati ""Avtor - Naslov dela"". To je ena od moje najljubše knjig.",play_audiobook,True
+"Kako dolgo bo trajalo, da se začne igrati avdioknjižica ""Ime avdioknjige""?",play_audiobook,True
+Imam prošenje: ali bi mi mogli predvajati to avdio knjigo?,play_audiobook,True
+"Zaželel bi se, če bi lahko slišal avdioknigo ""Knjiga, ki mi je všeč"".",play_audiobook,True
+"Želim si poslušati avdio knjigo ""Naslov"" v celoti. Ali je mogoče?",play_audiobook,True
+"Razmišljam o tem, da poslušam avdio knjigo. Imate kaj priporočanja?",play_audiobook,True
+Koliko časa ima ta avdioknjižica? Imam dovolj časa samo za krajše zgodbe.,play_audiobook,False
+"Izbrali smo novo avdioknigo, ki jo želimo poslušati. Prosim, začnite brati!",play_audiobook,True

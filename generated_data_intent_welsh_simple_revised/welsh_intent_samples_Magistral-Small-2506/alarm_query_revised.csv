@@ -1,0 +1,101 @@
+text,label,passed_revision
+A oes alaram yn cael ei godi ar gyfer dydd Mawrth yfory?,alarm_query,True
+Dwi’n hoffi gwybod os yw’r alarm yn dod â’m hun yn swnio am 7:15 bob prynhawn.,alarm_query,True
+Ga i ofyn os oes alar ar benwythnos?,alarm_query,True
+A oes alarm wedi'i osod ar gyfer dydd Iau?,alarm_query,True
+Sut Allaf wi ddim yn siwr os yw'r alaram wedi'i sefydlu ar gyfer pedwar o' clock y pnawn?,alarm_query,True
+A ydy alaram wedi ei osod dros nos am Dydd Sul?,alarm_query,True
+Mae hi'n bwysig i fi gwyddo - a yw'r alar wedi'i paratoi ar gyfer Dydd Gwener?,alarm_query,True
+A oes alar wedi ei osod ar ddiwrnod penwythnos?,alarm_query,True
+Ydych chi'n sôn am alar i'w osod ar dyddiad arbennig?,alarm_query,True
+A ydy'r alaram wedi'i osod ar ddiwrnod penwythnos?,alarm_query,True
+Wyt ti'n credu bod alarm wedi'i sefydlu ar gyfer dydd Sul?,alarm_query,True
+Ydych chi'n siwr na fu alarma wedi ei osod ar gyfer noson y saboth?,alarm_query,True
+"Os gwelwch yn dda, gallwch fywgraffu a oes alarm ar gyfer 3yh nos?",alarm_query,True
+Dach chi'n gwybod os yw'r alarm yn cael ei osod am ddechrau 9yh?,alarm_query,True
+Ydych chi'n gallu dod i adnabod pan fo alar wedi'iosod ar gyfer dydd Sadwrn?,alarm_query,True
+Ydych chi'n gwybod os mae alaram wedi'i gosod ar gyfer dydd Iau?,alarm_query,True
+A oes alaram wedi'i osod ar gyfer dydd Sadwrn?,alarm_query,True
+Ydych chi'n gwybod os yw'r alarm yn codi am 7:30 y bore?,alarm_query,True
+"Os ges i ddim alarwedd yn barod ar y Dydd Gŵyl, allaf i ofyn os ydy hi wedi'i osod?",alarm_query,True
+"Felly, mae'r alar wedi'i osod ar 12:45 p.m. yfory, naci?",alarm_query,True
+Gallwch fywiadu os yw alar wedi'i osod ar 8:15 y flwyddyn hon?,alarm_query,True
+Allwch chi fanylu aethpws alaram am 8:15 y bore honno?,alarm_query,True
+S’ma’r gwestiwn – a oes unrhyw alarmos wedi eu sefydlu ar gyfer nos Sadwrn?,alarm_query,True
+Wyt ti'n gwybod os mae alaram yn cael ei godi am 10:00 y flwyddyn nesa?,alarm_query,True
+Dach chi'n gosod alaram ar gyfer dydd Mawrth nos Wedi'r Dyrchafiad?,alarm_query,True
+Ar ga i ofyn - a oes alarm ar gyfer dydd Sul?,alarm_query,True
+Sut allwn i ddysgu os yw alar wedi'i osod dros nos?,alarm_query,True
+Dach chi wedi setting alarm ar gyfer dydd Sadwrn?,alarm_query,True
+Ydych chi'n gwybod os oes alaram wedi'i osod am 8:00 y bore 'ma?,alarm_query,True
+Ga i ofyn a yw'r alaram wedi'i godi ar gyfer dydd Mawrth?,alarm_query,True
+S'mae. Ga i wybot os mae alarm ar gyfer heno?,alarm_query,True
+Ydych chi'n siwr na fu alarwedd wedi'i rhestru ar gyfer 8 PM hefyd?,alarm_query,True
+Dach chi'n gwybod os mae alarma yn chwythu ddydd Mawrth?,alarm_query,True
+Sut allwn i ddarganfod os oedd alaram wedi'i osod ar 10:30 bore heddiw?,alarm_query,True
+A yw hi'n bosibl i mi wybot os yw alaram wedi'i osod ar gyfer 8:00 y bore?,alarm_query,True
+A ydy'r alar wedi'i sefydlu am 10:30 PM hefyd?,alarm_query,True
+"Os oes alar yn codi ar 9ydd nos Fawrth,all i gael rhyw fath o atalwneud?",alarm_query,True
+A oes alarmos wedi'i gosod ar ddydd Iau?,alarm_query,True
+A yw'r alar wedi'i osod dros y diwrnod hwn?,alarm_query,True
+Dach chi'n gwybod os oes alar wedi'i gosod ar gyfer bore heddiw?,alarm_query,True
+Gallwch fywydu a osoddwch alarma ar gyfer 5:00 PM yfory?,alarm_query,True
+"Os gwelwch yn dda, allwch chi fywydu a ydy'r alar wedi'i godi am bore MAth?",alarm_query,True
+A oes alar wedi'i gosod am ddydd Sadwrn?,alarm_query,True
+Sut alle ddysgu aethpws yw'r alaram i'ch golygu am Ddydd Sadwrn?,alarm_query,True
+Wyt ti'n cael alaram am 8:00 y bore 'ma?,alarm_query,True
+"Os gwelwch yn dda, gallwn ofyn a osoddwch alarma ar gyfer 3:00 y plynedd?",alarm_query,True
+A oes unrhyw alar wedi'i osod ar 9:00 y bore yma?,alarm_query,True
+Wyt ti'n gwybod os mae alarwedd wedi'i osod am ddiwrnod Mawrth?,alarm_query,True
+Sut alle fi wybot os mae alar wedi ei osod ar 9:45 y noson honno?,alarm_query,True
+A oes alarwedd ar gyfer diwrnod Sadwrn wedyn?,alarm_query,True
+A oes alarmos wedi ei osod ar gyfer dydd Iau?,alarm_query,True
+"Dywedwch wrta, os gwelwch yn dda - a oes alarm ar gyfer y noson honno?",alarm_query,True
+Sut all i gwybod os oes alar wedi'i osod dros benwyn?,alarm_query,True
+Ydych chi'n gallu dweud os mae alar ar y dydd Llawr?,alarm_query,True
+Ydych chi’n gwybod os yw’r alarm yn cael ei godi am 8:30 y bore ‘ma?,alarm_query,True
+"Os cafodd alaram ei godi am 5:00 y bore, ydi hynny yn addawol gennych chi?",alarm_query,True
+A oes alar yn codi ar gyfer penwynt 8:00 y blynyddo?,alarm_query,True
+"Os gwelwch yn dda, allwch chi gadarnhau a oes alaram i'ch codi ar ddiwedd y dydd?",alarm_query,True
+Ydy'r alarm yn cael ei osod am 8:30 y bore 'ma?,alarm_query,True
+A oes alaramos wedi'i sefydlu ar gyfer dydd Mawrth?,alarm_query,True
+Dach chi'n gwybod os oes alar yn cael ei sioe ar dydd Sul?,alarm_query,True
+Ydy'r alarm wedi'i godi ar gyfer dydd Mawrth neu ddim?,alarm_query,True
+A oes alarmos wedi ei osod am 8:00 y bore hefyd?,alarm_query,True
+A allwch chi ddweud os oes alar ar gyfer y pumed mis?,alarm_query,True
+A oes alarm wedi'i gosod ar ddydd Iau?,alarm_query,True
+Sut allwn i wybot os oes alaram ar gyfer dydd Sul?,alarm_query,True
+"Os gwelwch yn dda, allwch chi gadarnhau ai alar sydd wedi'i osod ar gyfer dydd Llythyr?",alarm_query,True
+A oes alarm wedi'i gosod ar gyfer dydd Iau?,alarm_query,True
+A oes unrhyw alaram wedi'i gosod ar gyfer y pum awr diweddar?,alarm_query,True
+Ydych chi'n gwybod os yw alar wedi ei osod am 3:00 p.m. hefyd?,alarm_query,True
+"Os ges i adalw’r alarm ddoe, a alla i ddarganfod os oedd yn rhai ar gyfer Dydd Mawrth?",alarm_query,True
+Dach chi'n tebyg yn cael alar am 8:30 bore yma?,alarm_query,True
+"Os gwelwyd chi'r system, a oedd alarm wedi ei osod ar 9:15 y pnawn?",alarm_query,True
+A ydy alar wedi ei osod ar ddiwrnod penwynt?,alarm_query,True
+Ydych chi'n gallu dweud wrta i mi os oes alar yn dod yn y noson honno?,alarm_query,True
+A yw'r alar wedi ei osod ar gyfer dydd Iau?,alarm_query,True
+Oes alar wedi'i sefydlu ar gyfer dydd Iau?,alarm_query,True
+Dach chi wedi rhestru alar ar gyfer dydd Sadwrn?,alarm_query,True
+Wyt ti'n gwybod os mae alar yn fflatio ar amser penodol?,alarm_query,True
+Oes alar wedi'i sefydlu ar yr amser hwn?,alarm_query,True
+Ydych chi wedi gwneud alaram ar gyfer Dydd Mawrth noson maith?,alarm_query,True
+Ydych chi'n gwybod os ydy'r alaram wedi ei sefydlu am ddeg a hanner nos borrow yn fuan?,alarm_query,True
+Sut alla i ffeindio os yw alarwm wedi ei gosod ar 11:45?,alarm_query,True
+Ydych chi'n hoffi i'ch alaram gael ei osod am 10:30 nosweithio?,alarm_query,True
+Dach chi wedi gwneud alar i ddiflannu am 15:30 hefyd?,alarm_query,True
+Wyt ti'n gwybod os mae alarm wedi'i sefydlu ar gyfer penwythnos?,alarm_query,True
+Dach chi'n gallu mynegi os yw alar wedi'i osod ar gyfer dydd Sadwrn?,alarm_query,True
+Dach chi'n gallu canfod os mae alaram wedi'i sefydlu ar gyfer dydd Mercher?,alarm_query,True
+A oes alarwedd wedi ei gosod ar y dydd hwn?,alarm_query,True
+"Dach chi wedi rhoi alaram ar gyfer dydd Iau, os gwelwch yn dda?",alarm_query,True
+Dach chi'n gwybod os mae alaram yn cael ei godi ar 9:30 bore yfory?,alarm_query,True
+Wyt ti’n credu bod alarmos ar gyfer penwythnos?,alarm_query,True
+Dach chi'n clywed dim alarwedd ar 3:00 y bore 'ma?,alarm_query,True
+"Os gwelwch yn dda, allwch chi gadarnhau a ydy'r alaram yn agos at dwy o' clock y bore hefyd?",alarm_query,True
+Oes unrhyw alaram wedi'i sefydlu ar gyfer 5:30 y pnawn heddiw?,alarm_query,True
+Wyt ti'n siwr na fu alarm wedi'i gosod ar 20 Mehefin?,alarm_query,True
+Dach chi'n cynnig bod alaram yn swnio dydd Sul?,alarm_query,True
+A oes alarmos penodol wedi ei osod ar ddydd Iau?,alarm_query,True
+A oes alar wedi'i osod ar ddydd Mawrth?,alarm_query,True
+A oes alarmos wedi ei osod ar gyfer dydd Sul?,alarm_query,True

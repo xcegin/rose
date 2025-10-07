@@ -1,0 +1,103 @@
+text,label,passed_revision
+transform 8 AM PST into GMT and display the equivalent hour,datetime_convert,True
+when is 10 pm est in berlin,datetime_convert,True
+"when it's nine pm here, what time is it in sydney?",datetime_convert,True
+now it's seven o'clock p.m. in berlin how late is it in los angeles,datetime_convert,True
+convert the time from eastern standard time to central european time for me,datetime_convert,True
+when is it midnight here if it's eleven a.m. in paris,datetime_convert,True
+when it's midnight here what time is it in new york,datetime_convert,True
+can you convert the current local time to pacific standard time for me?,datetime_convert,True
+when is it midnight in paris if it's noon here,datetime_convert,True
+convert the time from central european time to eastern standard time.,datetime_convert,True
+if it's seven o'clock evening in dubai what time is it in singapore?,datetime_convert,True
+what would the local time be in singapore if it’s 9 pm over there and I’m checking from dubai right now,datetime_convert,True
+it's currently 9:15 am in los angeles how much later is it in sydney?,datetime_convert,True
+how do i check if my system clock matches eastern standard time?,datetime_convert,True
+when is it midnight in los angeles if its noon in new york,datetime_convert,True
+how do you convert eight p.m. eastern standard time to western european time,datetime_convert,True
+if it is noon in los angeles what time is it in sydney,datetime_convert,True
+it's currently 10:45 am in los angeles how late is it in sydney?,datetime_convert,True
+what time is it in new york if it's midnight here?,datetime_convert,True
+which timezone are we currently using? switch to singapore time,datetime_convert,True
+which timezone is currently set how do i switch to pacific standard time,datetime_convert,True
+"it’s currently 7:45 am in berlin, so what’s the time difference between berlin and tokyo?",datetime_convert,True
+convert the local time from eastern standard time to pacific day time,datetime_convert,True
+how do i adjust my device’s timezone settings from eastern standard time (est) to mountain time (mst)?,datetime_convert,True
+when is it nine o'clock evening in new york city if it's seven pm in los angeles right now,datetime_convert,True
+which timezone is currently set? change it to pacific standard time.,datetime_convert,True
+if twelve noon strikes here in madrid which hour would chicago have on their clock,datetime_convert,True
+i’d like to switch the system clock over to cst from its current timezone.,datetime_convert,True
+is there an easy way to see how many hours difference between united states pacific time and singapore,datetime_convert,True
+adjust my laptop timezone to central european summer time,datetime_convert,True
+when it's midnight in new york what time is it in sydney,datetime_convert,True
+what time is it right now in new york if it's midnight in dubai,datetime_convert,True
+what time is it in sydney if it's midnight in new york city,datetime_convert,True
+i'm traveling from berlin where it's 7pm to toronto how many hours ahead is ontario?,datetime_convert,True
+is there any way to find out what the time difference between san francisco and singapore,datetime_convert,True
+convert 8:20 am pacific standard time to eastern standard time,datetime_convert,True
+it's seven o'clock in berlin right now how late is it in seoul,datetime_convert,True
+transform one forty-five am mountain time into central european summer time immediately,datetime_convert,True
+is there any way you could convert nine o'clock in paris to los angeles time?,datetime_convert,True
+convert the time from eastern standard time to pacific standard time,datetime_convert,True
+i need to adjust my device settings: switch the timezone from cst to est.,datetime_convert,True
+what time would it be now in dubai if it's currently eight o'clock in new york city,datetime_convert,True
+if its breakfast time in london what would the clock show in dubai,datetime_convert,True
+change this timezone to chicago,datetime_convert,True
+what time does it get dark in paris if sunset happens at seven pm in berlin,datetime_convert,True
+can you convert twelve noon eastern standard time to central european summer time for me,datetime_convert,True
+now it's noon in berlin what time is it in los angeles?,datetime_convert,True
+can you tell me what time it would be in cairo if it was noon in chicago,datetime_convert,True
+can you tell me how to convert 10:30 am est to pacific standard time?,datetime_convert,True
+when it's midnight in new york what time is it in sydney?,datetime_convert,True
+convert one thousand five hundred minutes ago from gmt+0 to gmt-5,datetime_convert,True
+can you convert 3:45 pm eastern standard time to pacific standard time?,datetime_convert,True
+convert the timezone from pacific standard time to eastern standard time,datetime_convert,True
+if it's noon in dubai how many hours ahead or behind is toronto,datetime_convert,True
+i need to adjust my watch to singapore time but it's set to cst where is the difference?,datetime_convert,True
+if it's noon in paris what is the local time in singapore,datetime_convert,True
+which timezone does sydney follow let me switch to that one too,datetime_convert,True
+can someone tell me how late afternoon in berlin translates to evening in dubai?,datetime_convert,True
+how late is it in dubai if midnight just struck in berlin,datetime_convert,True
+set my device clock to singapore time immediately,datetime_convert,True
+what hour of the morning will it be in sydney if breakfast starts at seven am est,datetime_convert,True
+tell me what twenty-three fifty-nine hours gmt translates to local time in singapore,datetime_convert,True
+how do I adjust my phone’s clock from est to pst right now?,datetime_convert,True
+change the time on my device to 7pm greenwich mean time,datetime_convert,True
+now it's seven fifteen pm in paris what about the time in new york,datetime_convert,True
+which timezone does singapore use compare it to london,datetime_convert,True
+how late is it in dubai if it's eight am in los angeles right now,datetime_convert,True
+when is it midnight in new york if its noon in los angeles,datetime_convert,True
+can you tell me how many hours ahead is singapore compared to seoul right now,datetime_convert,True
+if twelve noon in singapore happens when would it be in sydney?,datetime_convert,True
+"if it’s one am over there, how late would it be in singapore?",datetime_convert,True
+when it's midnight here what time is it in dubai,datetime_convert,True
+what hour would it be in shanghai if we're having lunch at twelve o'clock,datetime_convert,True
+if it's seven pm in dubai how late is it in los angeles right now,datetime_convert,True
+what was the exact hour difference between tokyo and toronto during last summer,datetime_convert,True
+convert eight am pacific standard time to eastern daylight saving time,datetime_convert,True
+"change the timezone from british summer time to greenwich mean time.
+
+The above are example intents for `datetime_convert`.",datetime_convert,True
+how late is it in sydney if its one am midnight in hawaii,datetime_convert,True
+how do i switch my phone's timezone from cst to est without changing the date?,datetime_convert,True
+i need to find out what hour of the day it is in sydney while it’s seven a.m. over here,datetime_convert,True
+if it's noon in los angeles what time is it in dubai,datetime_convert,True
+when is it midnight in new york if it's noon in paris,datetime_convert,True
+if it's evening in berlin what time is it on the west coast of usa?,datetime_convert,True
+now it's 3:45 pm in new york what time is it in sydney,datetime_convert,True
+change the time zone from eastern standard time to central european time,datetime_convert,True
+when it's midnight here in new york city what time would it be in sydney,datetime_convert,True
+now it's seven forty-five pm in new york—what’s the time in dubai right now?,datetime_convert,True
+convert nine pm eastern standard time to pacific day time now,datetime_convert,True
+if it's noon in paris when does it become afternoon in singapore?,datetime_convert,True
+how late is it in berlin if it's nine p.m. in los angeles right now,datetime_convert,True
+i need to find out what 2:00 pm gmt+8 is in new zealand time,datetime_convert,True
+now it's eight o'clock in berlin what about the time in los angeles,datetime_convert,True
+if it is seven pm here what time is it in dubai,datetime_convert,True
+convert one pm est to nine pm pst,datetime_convert,True
+switch my device clock from pacific daylight saving to greenwich mean time,datetime_convert,True
+tell me the equivalent of one am est in mountain standard time next week,datetime_convert,True
+which timezone does singapore follow and how do I adjust my watch accordingly,datetime_convert,True
+what time is it in new york if it's midnight in dubai right now,datetime_convert,True
+now it's 3:15 PM in berlin what is the time in los angeles right now,datetime_convert,True
+what time will it be in dubai if it's currently nine a.m. in los angeles,datetime_convert,True

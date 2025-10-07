@@ -1,0 +1,143 @@
+text,label,passed_revision
+trebuie sa stiu daca s-a reusit sa pun alarma pentru orele opt seara,alarm_query,True
+pot să le verific pe alarmelor meu acum?,alarm_query,True
+sunt setate vreunalarme pentru astăzi ?,alarm_query,True
+"trebuie sa stiu cate ore am programat ca masina sa imi trimita un semnal alerta luni seara tintaia --
+vreau sa aud ce orare am setat alarmele aceste zile",alarm_query,True
+ma poti informa despre alarmele care sunt fixare pentru maine?,alarm_query,True
+poate să verific cum multe alarme am mai avut în program?,alarm_query,True
+trebuie sa stiu daca s-a setat corect prima altaalarma,alarm_query,True
+pot sa vad toate alarmele pe care le-am setat?,alarm_query,True
+pot vedea lista cu alarmele pe care le-am configurat acum?,alarm_query,True
+pot vedea lista cu alarmelor aleasă în calendarul meu?,alarm_query,True
+suntem deja într-o zi nouă deci vreau să verific toate alarmele pe care le-am setat ieri,alarm_query,True
+"sunt mai multe alarme sau doar una setată pentru față de duminică  
+salut, ai putea verifica dacă s-a setat corect prima alarma meu?",alarm_query,True
+sunt sigur că ai putea să-mi arți cele trei alarme pe care le-am configurat ieri,alarm_query,True
+verificare daca e nasterea lui Andrei marți în agendă,alarm_query,True
+trebuie să verific dacă mai sunt alarme active acum,alarm_query,True
+poți să mă anunți cu cele pe care le-am setat?,alarm_query,True
+trebuie să stiu dacă s-a reconfigurat corect prima alarmă a zilei,alarm_query,True
+verifica dacă e încă setată alarma pentru petrecerea noastră,alarm_query,True
+pot să vad toate alarmele pe care le-am setat?,alarm_query,True
+mai ai adaugat vreuna sau e tot acelasi cu celelalte?,alarm_query,True
+daca ma poți spune daca e on sau off alarma noaptea?,alarm_query,True
+sunt configurate vreună dintre alarmele tale pe această seară?,alarm_query,True
+arati lista cu toate alarmele pe care le-am stabilit,alarm_query,True
+"în ce oră este setată următoarea mea alertă  
+ar putea să-mi arâte lista cu alarmele fixate chiar acum?  
+trebuie să confirm dacă ai adăugat noua mea alarmă  
+câte alarme speciale am mai avut luna acesta  
+vom avea vreo alarmă inițiate azi seara  
+va fi activată alarma de vizita medicală luni?",alarm_query,True
+sunt sigur că nu pot fi multe dar ar trebui să verific numărul lor total de alarme fix,alarm_query,True
+"alarmele pe care le-am setat saptamanasa trecuta   
+vreau sa stiu cate alarme mai sunt ramase active  
+alaramele tale pe care le-ai generat azi    
+pot vedea lista cu toate alarmele meu?  
+care este configurarea orarului alarmelor pe care le-am stabilit",alarm_query,True
+"alarama este stabilita si pregatenita pentru ziua urmatoare ca sa mearga bine trebuiesc sigur ca e corecta设置回答时，请仅提供未编号的文本，使用""",alarm_query,True
+sunt setate mai multe alarme pe sâmbăta?,alarm_query,True
+"alarmele mele pentru zilele următoare pot fi văzute unde?  
+pot vedea configurarea unei anumite alarme definite chiar acum ?  
+ma pot asigura ca nu există nicio confuzie cu orele alarmelor meu  
+daca ma poți confirma daca este totodata o alta alarmă lângă cea principală va fi perfect",alarm_query,True
+avem vreun programator cu date alegerii ca alarma?,alarm_query,True
+sunt setate vreun alarme pentru ziua asta?,alarm_query,True
+"ar putea să încercăm să verificăm configurările actuale ale alarmelor tuteși设置了语言但未要求翻译，提供的内容已经是罗马尼亚语。根据您的需求，我已经生成了关于查询闹钟设置的六段不同文本，并用""",alarm_query,True
+"vreau să stiu ce ore ale zilei am date alarme --
+mai ai informatii despre unele alarme specifice pe care le-am configurat eu?",alarm_query,True
+verifica daca este setata alta alarmă înafara celei de dimineata,alarm_query,True
+suntem de acord ca ai adaugat un minutitor pentru petrecerea zilei fericite,alarm_query,False
+verifică dacă s-au setat toate cele trei alarme pe care le-am cerut,alarm_query,True
+pot vedea lista completă a alarmelor alegerii,alarm_query,True
+vreau sa stiu ce ore ale zilei am setat alarme,alarm_query,True
+pot să verific ce ore am setat alarmelor?,alarm_query,True
+"cum pot verifica starea alarmelor sale programate   
+sunt sigur că nu am uitat nicio alarmă    
+mai ai adaugat vreo altă oră cu alarmă după cinstitul meu?",alarm_query,True
+vreau să stiu ce ore sunt programate alarmele mele,alarm_query,True
+"trebuie să știu cum mult timp mați avem până la prima alarmă  
+îmi poți arăta momentan numărul total de alarme activate?  
+nu se pare rău daca verific doar o dată cele trei alarme ale mele?  
+dorim să aflăm dacă s-a modificat ceva în calendarul nostru",alarm_query,True
+sunt setate vreo alte alarme în afară de cealaltă programată pentru orele fixe?,alarm_query,True
+vreau sa stiu ce ore ale zilei am setate alarme,alarm_query,True
+sunt sigur că ai configurat ceva pentru orele întâlnirii mele,alarm_query,False
+"asta este tot ce am setat ca alarme pentru maine: începutul lucrarii si intalnirea cu clientii  
+daca pot sa vad lista completă a alarmelor configurați, va fi perfect  
+nu inteleg daca sistemul meu de monitorizare include deja un minutist de alarme sau trebuie facut manual",alarm_query,True
+sunt active alarmele pe agenda meu,alarm_query,True
+"datele privind alarmele active m-ar ajuta foarte mult
+o simpla confirmare incerca sa descopera cativa dintre ei
+informatia despre cele de fapt configulate vor fi importanta
+cred ca trebuiasa sa fie destule lucrele rameinte mereu active",alarm_query,True
+ma poti ajuta cu informatii despre cele trei alarme care le amestec azi?,alarm_query,True
+pot să văd lista cu alarmelor fix acum?,alarm_query,True
+"""分隔符分开，请确认是否满足要求或需要进一步调整。如有其他具体指示请告知！",alarm_query,False
+"acum trebuie să vad ceora este stabilită ca trecerile întâlnirilor  
+dacă ai putea confirma că toate alarmele noastre importante sunt stabilite corect, va fi grozav  
+are loc una sau mai multe alarme fixate pentru ieri dimineaţă?",alarm_query,True
+vreau să ştiu dacă există unele alarme speciale activate încă,alarm_query,True
+alaramele tale pot fi afiseate acum,alarm_query,True
+mă pot informa cu privire la alarmele care sunt activate în timpul nopții?,alarm_query,True
+vreau sa stiu cate ore mai sunt pana la urmatoarea mea alarmă,alarm_query,True
+"vom avea nevoie să anunțăm totii despre alte date temporale care necesită monitorizare  
+puteți face un raport rapid privind status-ul tuturor alarmelor tale, te rog?  
+asta implică verificarea detaliată a fiecărei alarme configurate anterior",alarm_query,True
+"iar eu intotdeauna cer un update privind alarmele mele active, poate ai putin detalii legate de ele?",alarm_query,True
+pot să verific lista cu alarmelor?,alarm_query,True
+vreau să stiu cu exactitate ce ore pot fi perturbate de alarmele mele programate,alarm_query,True
+m-am gandit poate ai putea verifica daca toate alarmele pe care le-am adaugat saptamanasa functioneaza corect,alarm_query,True
+mai ai retinut tu ce ore am pus eu alarma pentru weekendul viitor?,alarm_query,True
+sunt activate vreun fel de alarme chiar acum?,alarm_query,True
+verific daca s-au setat toate alarmele necesare azi,alarm_query,True
+ar putea să ma anuntesti cu toate alarmele pe care le-am stabilit?,alarm_query,True
+verificare configurari alarme noaptea trecuta,alarm_query,True
+trebuie sa stiu cate alarme mai am pe agenda astazi,alarm_query,True
+pot vedea lista cu toate alarmele care le-am configurat acum?,alarm_query,True
+"setările actuale referitoare la alarme precum ""notita"" ar fi utila  
+voiam doar sa spun ca imi place sa continui monitorizarea lor  
+oricum, cred ca exista suficiente date disponibile deja",alarm_query,True
+daca ma potrapiti informatia despre cate alarme mai am fix azi,alarm_query,True
+sunt sigur ca ai putea sa imi arati lista cu alarmele mele actuale,alarm_query,True
+pot vedea lista cu alarmele fixate,alarm_query,True
+"mai sunt locuri in agenda cu alarme suplimentare?  
+da-mi reteta ta privind cum pot face sa ghemuiesc mai multe alarme in aceasi zona  
+iar apoi trecerea prin ea ar oferi o imagine completa a situatiei noastre actuale",alarm_query,True
+verifică dacă e încă activă cealaltă alarmă care am configurat-o ieri,alarm_query,True
+verifică dacă e programată una sau mai multe alarme pentru față de astăzi,alarm_query,True
+verifică dacă este setată cealaltă alarmă,alarm_query,True
+vreau sa stiu numarul de alarme pe care le-am configuratieri,alarm_query,True
+vreau să stiu detaliile despre toate alarmele pe care le-am configurați dumneavoastră,alarm_query,True
+verifică dacă este setată cealaltă altă alarma în afară de aceea de la muncă,alarm_query,True
+"cum pot accesa lista completă a alarmelor tale configurate  
+mai ai adaugat vreun minutitor special pentru ieri  
+suntem siguri că nu există nicio alertă extrasetată  
+dau un privire rapidă asupra celor configurate pentru maine  
+vreau să verific cum stau chestiul alarmelor astăzi",alarm_query,True
+trebuie să stiu exact cât timp mai ai trecut până se declanșează următoarea mea alarmă,alarm_query,True
+vreau sa aud numarul total de alarme configurate actualmente,alarm_query,True
+îmi pot confirma că nu există alte alarme setate înainte de zecea?,alarm_query,True
+"merge sa verifica momentan daca e alta decât una activa  
+poate sa-mi dai detalii despre acestea pana in nastere?
+acest sfert poate avea multe alarme diferite configureate , nu crezi ?
+vorbeala-me printre ele si sper sa gasim ce caut
+nu vom lasa nimic la arbitrar fara a-l examina",alarm_query,True
+"pot să vedeu lista cu toate alarmele pe care le-am setat  
+alarmele care sunt programate pentru ieri seara",alarm_query,True
+"""作为分隔符。请严格按照指令操作，不要添加任何不需要的内容。",alarm_query,False
+vreau să stiu detaliile privind orice alarmă configurată acum,alarm_query,True
+vreau să stiu ce ore mă trezesc automat,alarm_query,True
+sunt sigur ca nu i-ati uitat count-ul lor corect,alarm_query,False
+pot sa ved iu ce ore am configurat alarmelor?,alarm_query,True
+pot sa vad lista cu toate alarmele care le-am setat?,alarm_query,True
+ma pot asigura ca nu am uitat nicio alta alarmă decât cea de la birou?,alarm_query,True
+verificare alarme actualizare ora astazi,alarm_query,True
+vreau să ştiu daca există o alertă fix la opt dimineaţa,alarm_query,True
+vreau să ştiu dacă s-a reconfigurat ceva cu alarmele tale recent,alarm_query,True
+pot să vad toate alarmele pe care le-am configurat chiar acum?,alarm_query,True
+suntem încă în timpul său pentru ca pot adauga un nou programare pentru o alarmă?,alarm_query,True
+mai ai adaugat vreuna din ultima data sau nu?,alarm_query,True
+trebuie să verific dacă s-au setat corect alarmele pentru weekendul trecut,alarm_query,True
+suntem siguri că nu i-ai uitat niciuna dintre cele mai recente alarme ale mele ?,alarm_query,True

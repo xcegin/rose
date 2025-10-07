@@ -1,0 +1,101 @@
+text,label,passed_revision
+Show me all available car rental options near Denver International Airport plus show me any relevant bus routes too.,transport_ticket,False
+Google search: ‘bus tickets san francisco to las vegas weekend’.,transport_ticket,True
+Book a taxi from my current location to the nearest train station; I need a train ticket home urgently.,transport_ticket,True
+Show me all available bus routes between Boston and Philadelphia tomorrow.,transport_ticket,True
+I want to travel to Rome on Saturday. What are the cheapest ferry routes?,transport_ticket,False
+Book a car rental pickup in Orlando airport for July 15th returning July 22nd.,transport_ticket,False
+"Need a ferry ticket - just one adult – going from Cape Town to Hermanus, any time works.",transport_ticket,True
+I want to purchase a Southwest Airlines ticket; just searching for destinations around Florida.,transport_ticket,True
+Book a car rental pickup at Denver International Airport on July 15th and return August 2nd.,transport_ticket,False
+Show me all available bus routes between Seattle and Denver.  Need something affordable.,transport_ticket,True
+Can you find me an Amtrak ticket from Seattle to Denver?  Preferably leaving tomorrow morning.,transport_ticket,True
+Show me bus options traveling between Boston and Philadelphia tomorrow morning.,transport_ticket,True
+Could you find me an Amtrak ticket from Boston to Washington D.C.?  Preferably leaving tomorrow morning.,transport_ticket,True
+Show me available flights leaving London Heathrow on July 15th. Round trip is fine.,transport_ticket,False
+"Find me the cheapest high-speed rail tickets from Paris Gare du Nord to Lyon, leaving before noon today.",transport_ticket,True
+Could you find me bus tickets between Seattle and Portland?  Preferably overnight if possible.,transport_ticket,True
+Find me an overnight sleeper train ticket from Toronto to Vancouver; I need it for tomorrow morning.,transport_ticket,True
+Book a roundtrip flight from London to Rome for myself and my partner – we'd like economy class seating if possible.,transport_ticket,False
+Book a round trip flight to Rome for myself and my partner; we'd like business class seats if possible.,transport_ticket,False
+Find me a taxi voucher for airport transfer in Boston - urgent!,transport_ticket,False
+Need a cheap ferry ticket from Seattle to Vancouver - any suggestions?,transport_ticket,True
+I’d like to purchase a high-speed rail ticket from Paris to Lyon - round trip is fine.,transport_ticket,True
+Need help finding cheap ferry tickets across the English Channel - Dover to Calais would be great.,transport_ticket,True
+Can I get a bus ticket from London to Edinburgh please?  Preferably around midday.,transport_ticket,True
+Could you check if there are any available bus tickets leaving Seattle around October 27th?,transport_ticket,True
+Find me a high-speed rail ticket from London to Edinburgh - preferably direct.,transport_ticket,True
+Show me all available high-speed rail options from London to Edinburgh on Saturday.,transport_ticket,True
+Book a Greyhound ticket for three adults going from Atlanta to Miami on Saturday.,transport_ticket,True
+Can you find me bus tickets between Seattle and Portland?,transport_ticket,True
+Could you find me an overnight bus ticket from Seattle to Portland?,transport_ticket,True
+I want to purchase a Greyhound ticket going from Atlanta to Miami - is there anything running today or tonight?,transport_ticket,True
+"Book a round trip flight from London Heathrow to Sydney, returning November 20th – I want economy class.",transport_ticket,False
+Need help finding ferry tickets across the English Channel – departing Dover anytime next Tuesday.,transport_ticket,True
+Need a ferry ticket from Seattle to Vancouver - urgent travel required!,transport_ticket,True
+Find ferry routes from San Francisco to Alcatraz Island – just checking availability.,transport_ticket,True
+"I require an overnight sleeper train ticket from Boston to Atlanta, departing after 8 PM.",transport_ticket,True
+Show me all available bus options traveling between Boston and Philadelphia on Saturday.,transport_ticket,True
+"Book a roundtrip airline ticket for myself and my partner, flying out of Atlanta to Los Angeles around December 20th.",transport_ticket,True
+Book a Greyhound ticket for three adults traveling from Atlanta to Miami on July 15th.,transport_ticket,True
+Google Flights - urgent flight needed to Denver – any options leaving today?,transport_ticket,True
+I want to reserve a high-speed rail ticket for three adults travelling from Paris to Lyon on December 15th.,transport_ticket,True
+Can you find me an overnight bus ticket from London to Edinburgh?,transport_ticket,True
+"Show me all possible options for driving routes between San Francisco and Los Angeles, including estimated travel time and cost.",transport_ticket,False
+Could you please find me bus tickets between Seattle and Portland? I want something leaving before noon tomorrow.,transport_ticket,True
+Book a roundtrip flight from London to Tokyo for myself and my partner; we'd like business class seats if possible.,transport_ticket,False
+I want to travel from London to Rome via ferry - what are my choices?,transport_ticket,False
+Show me all Amtrak trains traveling from Boston to Miami within the next three days.,transport_ticket,True
+Show me all available high-speed rail options traveling from London to Edinburgh on Saturday.,transport_ticket,True
+Need a ferry booking - departing tomorrow morning from Southampton heading towards Cherbourg.,transport_ticket,True
+Book a round trip flight to Rome for myself and my partner departing on July 15th and returning on July 29th. Economy class is fine.,transport_ticket,False
+Book a car rental pickup at Denver International Airport and drop-off in Salt Lake City; I’ll take it for five days starting November 20th.,transport_ticket,False
+Show me available Amtrak routes from Boston to Miami – preferably overnight trains.,transport_ticket,True
+"Book a ferry ticket for tomorrow morning from Portland to Victoria, British Columbia.  Just checking availability.",transport_ticket,True
+Show me all available high-speed rail options traveling from Paris to Rome on July 15th.,transport_ticket,True
+I want to buy a ferry ticket from Ancona to Split – just checking prices first.,transport_ticket,True
+Show me all available train options between Boston and Philadelphia tomorrow morning.,transport_ticket,True
+I want to reserve a high speed rail ticket from San Francisco to Los Angeles – preferably leaving before noon.,transport_ticket,True
+Book a car rental pickup at JFK airport returning three days later – just need transportation to Boston.,transport_ticket,False
+Book a flight for myself and my partner from Boston to Miami returning three days later.  We prefer direct routes.,transport_ticket,False
+Need help finding cheap ferry tickets between Seattle and Victoria – ideally leaving Friday evening.,transport_ticket,True
+Show me all available car rental options departing from Denver on July 15th.,transport_ticket,False
+Find me cheap flight deals to London Heathrow Airport - I'm flexible on dates.,transport_ticket,False
+"Can I get an Amtrak ticket from Seattle to Denver please, preferably leaving on Saturday morning?",transport_ticket,True
+Can you please check if there are any bus routes available between Seattle and Denver on Friday?,transport_ticket,True
+Show me available express trains departing tomorrow morning from Boston.,transport_ticket,True
+Can you find me an Amtrak ticket from Boston to Philadelphia? I'd prefer a morning departure.,transport_ticket,True
+Can you find me bus tickets between London and Edinburgh? I want something leaving before noon tomorrow.,transport_ticket,True
+Show me all available bus routes between Seattle and Portland tomorrow.,transport_ticket,True
+Find me an Uber ride to the airport; urgent travel today!,transport_ticket,False
+Can you find me bus tickets between Seattle and Portland? I want something leaving before noon.,transport_ticket,True
+Show me available high-speed rail tickets between Paris and Lyon tomorrow morning.,transport_ticket,True
+Show me bus routes between Seattle and Portland – I want something affordable.,transport_ticket,True
+I want to reserve a coach ticket from Rome to Florence; priority seating would be great if possible.,transport_ticket,True
+I require an overnight sleeper train journey from Toronto to Montreal; cheapest option appreciated.,transport_ticket,True
+Can you find me bus tickets between Seattle and Portland please? I'd like non-stop if possible.,transport_ticket,True
+I require a ferry ticket crossing between Corsica and Sardinia tomorrow morning - just checking availability.,transport_ticket,True
+"Book a roundtrip airplane ticket for myself and my partner from San Francisco to Rome, departing December 20th and returning January 15th.  Preferably direct flights if possible.",transport_ticket,True
+Book a round trip airline ticket – departing San Francisco on July 10th and returning July 24th. Two adults.,transport_ticket,True
+I want to travel to Rome. What are my options regarding ferries or trains?,transport_ticket,True
+Find me cheap flights from London Heathrow to Tokyo Narita – flexible dates work too.,transport_ticket,False
+Could you please find me an Amtrak ticket from Boston to Philadelphia? I'd like it leaving around noon tomorrow.,transport_ticket,True
+Can you find me an Amtrak ticket from Seattle to Denver? I’d like non-stop if possible.,transport_ticket,True
+Show me all available high-speed rail options traveling south on July 15th.,transport_ticket,True
+Find ferry schedules from San Francisco to Alcatraz Island today.,transport_ticket,True
+"Book a roundtrip flight to London Heathrow please, departing on July 15th and returning August 2nd. Two adults traveling.",transport_ticket,False
+Can I get a bus ticket from London to Edinburgh please? Preferably an evening departure.,transport_ticket,True
+Need a cheap flight deal – anywhere warm would do! Looking at departing sometime next month.,transport_ticket,False
+Book a round trip flight from San Francisco to Tokyo for myself and my partner; we'd like business class seats if possible.,transport_ticket,False
+"I want to travel to Orlando on Saturday. Find me the cheapest airline tickets there, please.",transport_ticket,False
+Find me cheap airline tickets to Cancun departing any day within the next two weeks.,transport_ticket,True
+Can you find me bus tickets between Seattle and Denver? I want something leaving tomorrow morning.,transport_ticket,True
+Show me all available high-speed rail options between Birmingham and Manchester tomorrow.,transport_ticket,True
+Can you find me affordable flights to Cancun departing on July 15th?,transport_ticket,False
+Find me ferry tickets departing from Seattle to Vancouver next Saturday morning.  Need space for luggage.,transport_ticket,True
+"I want to purchase a round-trip airline ticket to Rome, Italy departing October 27th.",transport_ticket,True
+"Book a round trip flight for three adults traveling from San Francisco to Miami, returning on July 15th.",transport_ticket,False
+"Google Maps, I want to travel by ferry from San Francisco to Vancouver - what are my choices and prices?",transport_ticket,True
+Find me cheap car rental deals near Denver International Airport for a trip leaving Friday evening.,transport_ticket,False
+"Book a roundtrip airplane ticket for myself and my partner traveling from Boston to Miami, returning on the 20th of July.",transport_ticket,True
+Looking for cheap airline tickets - anything heading south would be great!,transport_ticket,True

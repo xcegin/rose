@@ -1,0 +1,101 @@
+text,label,passed_revision
+"vreau să aud mai departe din audiocarpă, nu opri",play_audiobook,True
+oprește redarea și memorează unde m-am oprit în audiobook,play_audiobook,True
+reluează capitolul curent din audiocarpă,play_audiobook,True
+"continuă să citească din ""Ultima noapte de dragoste, întâia noapte de război""",play_audiobook,True
+reluează audiobook-ul de unde m-am oprit data trecută,play_audiobook,True
+poate să înceapă redarea unei cărți audio? Nu contează ce titlu are.,play_audiobook,True
+"ascultă mai departe volumul doi din ""Sapiens""",play_audiobook,True
+ascultă mai departe în volumul doi al cărții audio,play_audiobook,True
+redă audiobook-ul despre războiul independenței României,play_audiobook,True
+"redă audiobook-ul despre Sherlock Holmes, varianta integrală",play_audiobook,True
+ascultă mai departe cartea audio despre Dracula,play_audiobook,True
+"ascultă următoarea parte din ""Enigma Otiliei""",play_audiobook,True
+dă drumul la următoarea piesă din colecția mea de audiobookuri,play_audiobook,True
+ascultă mai departe în colecția mea de cărți audio,play_audiobook,True
+reluează ultimul capitol al cărții audio,play_audiobook,True
+"poți să redai audiobook-ul ""Ultima noapte de discotecă, vino în club""?",play_audiobook,True
+"continuă să citească capitolul următor din ""Floare albastră""",play_audiobook,True
+dă derulare rapidă înainte cu 30 de secunde în audiocartea curentă,play_audiobook,True
+dă drumul la următorul fragment din audiocarpă,play_audiobook,True
+continuă să citească audiocartea anterioară,play_audiobook,True
+continuă să citească Cartea Vrăjitoarelor,play_audiobook,True
+reluează audiocartea de la minutul 35,play_audiobook,True
+continuă să citească următoarul capitol din Cartea Poatecă,play_audiobook,True
+ascultă mai departe Dincolo de nisipuri,play_audiobook,True
+redă audiocartea de la început,play_audiobook,True
+redă audiocartea despre Dracula,play_audiobook,True
+dă drumul la următoarea capitolă din audiobook,play_audiobook,True
+reluează audiobook-ul unde mă lasasem ieri seară,play_audiobook,True
+dă drumul la volumul următor din colecția Harry Potter audio,play_audiobook,True
+"pune volumul mai tare la audiobook, te rog",play_audiobook,True
+continuă să citească audiocartea unde ai rămas,play_audiobook,True
+dă drumul la următoarea parte din povestire,play_audiobook,True
+"ascultă mai departe cartea audio ""Ultima noapte de dragoste, întâia noapte de război""",play_audiobook,True
+dă drumul la audiocarpă și mărește volumul puțin,play_audiobook,False
+"mergi înapoi cu un minut în audiocarpă, te rog",play_audiobook,True
+ascultă mai departe povestirea audio despre Dracula,play_audiobook,True
+reluează redarea cărții audio unde am rămas,play_audiobook,True
+reluează audiobook-ul de ieri seară,play_audiobook,True
+dă drumul la următoarea piesă din audiobook,play_audiobook,True
+"continuă să citească din Caragiale, Misterele Bucureștiului",play_audiobook,True
+ascultă mai departe Miturile grecești în format audio,play_audiobook,True
+resume audiobook please,play_audiobook,True
+redă volumul doi din „Război și pace” ca audiocarpă,play_audiobook,True
+continuă să citești acolo unde m-am oprit în audiocarpă,play_audiobook,True
+reluează audiobook-ul unde mă lasasem,play_audiobook,True
+ascultă mai departe Cartea Poate Chiar și Acum,play_audiobook,True
+dă drumul la următoarea parte din audiocarpă,play_audiobook,True
+reluează audiocarpă de la minutul 30,play_audiobook,True
+reluează capitolul anterior din audiobook,play_audiobook,True
+oprește redarea și memorează unde m-am oprit la audiocarpă,play_audiobook,True
+continuă să citească din capitolul următor al cărții audio,play_audiobook,True
+începe redarea cărții audio „Ultima noapte de discotecă”,play_audiobook,True
+dă drumul la următoarele 30 de minute din povestire,play_audiobook,True
+"dă drumul la următoarea parte din audiobook, te rog",play_audiobook,True
+"continuă să citească audiocartea anterioară, te rog",play_audiobook,True
+continuă să citești capitolul următor din audiocarpă,play_audiobook,True
+dă drumul la volum pentru audiocartea curentă,play_audiobook,True
+"poți să pui audiocartea „Ultima noapte de discotecă, întâlnirea dintre generații”?",play_audiobook,True
+pune volumul la jumătate și reia redarea cărții audio,play_audiobook,True
+"redă audiobook-ul despre Dracula, partea a doua",play_audiobook,True
+"ascultă mai departe în audiobook, nu mă întrerupe",play_audiobook,True
+ascultă mai departe Caragiale - O scrisoare pierdută,play_audiobook,True
+ascultă mai departe povestirea Harry Potter și Piatra Filosofală,play_audiobook,True
+reluează audiobook-ul de la minutul 35,play_audiobook,True
+dă drumul la următoarea carte audio din listă,play_audiobook,True
+dă drumul la următoarea capitol din audiobook,play_audiobook,True
+"pune volumul mai tare la povestirea audio, te rog",play_audiobook,True
+ascultă mai departe din Enigma Otiliei,play_audiobook,True
+"dă drumul la audiobook, nu contează ce titlu, orice e bine",play_audiobook,True
+"pune audiocartea ""Floare Albastră"", te rog",play_audiobook,True
+"pune audiobook-ul despre Sherlock Holmes, volumul doi",play_audiobook,True
+"ascultă mai departe cartea audio, te rog",play_audiobook,True
+opriți audiocartea și salvează poziția unde m-am oprit,play_audiobook,True
+continuă să citească următoarea capitolă din cartea audio,play_audiobook,True
+"continuă să citești cartea audio, eram aproape de final",play_audiobook,True
+redă audiocartea unde se vorbea despre război și pace,play_audiobook,True
+reluează audiobook-ul unde m-am oprit ieri seară,play_audiobook,True
+dă drumul la următoarea piesă audio din colecția mea,play_audiobook,False
+"ascultă mai departe în audiobook, te rog",play_audiobook,True
+"ascultă următorul capitol din audiocarpă, te rog",play_audiobook,True
+continuă să citești audiocartea unde ai rămas,play_audiobook,True
+"Redă audiobook-ul ""Floare Albastră"", te rog.",play_audiobook,True
+continuă să citești cartea audio „În adâncuri”,play_audiobook,True
+dă drumul la ultimul meu audiobook descărcat,play_audiobook,True
+dă drumul la volum mai tare pentru audiobook,play_audiobook,False
+ascultă mai departe audiocartea despre Dracula,play_audiobook,True
+pune volumul mai tare la audiobook,play_audiobook,True
+pune volumul mai tare la audiocartea pe care o aud acum,play_audiobook,True
+"continuă să citească în voce Caragiale, Scrisoarea pierdută",play_audiobook,True
+"ascultă mai departe povestirea ""Ultima noapte de dragoste, întâia noapte de război""",play_audiobook,True
+continuă să citească următoarul capitol din audiobook,play_audiobook,True
+dă drumul la ultimul audiobook început,play_audiobook,True
+dă drumul la următoarea parte din audiobook,play_audiobook,True
+pune pause la audiocarpă și revino peste 10 minute,play_audiobook,True
+dă drumul la audiobook și mergi înainte cu un minut,play_audiobook,True
+poți să începi audiocartea cu Ion Creangă?,play_audiobook,True
+ascultă mai departe Cartea Audio - Maitreyi,play_audiobook,True
+vreau să aud continuare audiobookului Domnul profesor,play_audiobook,True
+ascultă următoarea piesă din colecția mea de cărți audio,play_audiobook,True
+reluează capitolul anterior al cărții audio,play_audiobook,True

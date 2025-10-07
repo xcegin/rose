@@ -1,0 +1,133 @@
+text,label,passed_revision
+Zeig mir alle eingesetzten Wecker.,alarm_query,True
+Gibt es eine Liste aller eingerichteten Wecker?,alarm_query,True
+"Können Sie bestätigen, dass der Alarm an der Hintertüre bereitgestellt wurde?",alarm_query,True
+Ich brauche Hilfe bei meinem Wecker: Wie viele habe ich gestellt?,alarm_query,True
+Zeig mir alle meine Alarm-Sätze.,alarm_query,True
+Haben Sie meinen Arbeitswecker für heute Eingestellt?,alarm_query,True
+Sind alle meine Alarmanordnungen bereitgestellt?,alarm_query,True
+Zeigen Sie mir alle gestellten Wecker.,alarm_query,True
+Welcher Wecker ist heute frühzeitig programmiert?,alarm_query,True
+Sind alle mythen Alarms erfolgreich überprüft?,alarm_query,True
+Ich brauche Hilfe: Wie viele Wecker sind gestellt worden?,alarm_query,True
+Tippe OK wenn du meinen Alarm-Status anzeigen möchtest!,alarm_query,True
+Welcher Wecker ist am Morgen einprogrammiert?,alarm_query,True
+"Lassst mich wissen, wann mein nächster Wecker geht.",alarm_query,True
+Ich benötige Hilfe bei dem Setzen eines neuen Weckers. Wie viele habe ich bisher gestellt?,alarm_query,True
+"Wie vielen Alarmschutzern habe ich gestaltet?
+Zeige mir alle meine Alarmquerys.
+Ich muss einen neuen Alarm einstellen. Wie viele haben ich bisher gesetzt?
+Welcher Alarm ist nächstes Jahr eingeplant?
+Tippe OK wenn er rechts ist.
+Sind welche Alarm querys für mich bestimmt?",alarm_query,True
+"Sind meine Wecker noch aktiviert? Wenn ja, können sie umgelehrt werden?",alarm_query,True
+Welcher Wecker ist für heute Morgen vorgesehen? Tippen Sie OK wenn er richtig ist!,alarm_query,True
+Zeige mir alle Wecker!,alarm_query,True
+Welchen Wecker habe ich für morgen einzustellen?,alarm_query,True
+"Haben Sie bereits Wecker für mich gesetzt? Wenn ja, welche sind das?",alarm_query,True
+"Tippen Sie ""OK"" wenn Sie den Alarm bestätigen.",alarm_query,False
+Welcher Wecker ist am Morgen um 7 Uhr eingerichtet?,alarm_query,True
+Welcher Wecker ist für heute Morgen vorgesehen?,alarm_query,True
+Welcher Wecker ist auf Montagmorgen einprogrammiert?,alarm_query,True
+Hast du den Alarm für morgen auf 8:00 Uhr einprogrammiert?,alarm_query,True
+Ich benötige Hilfe bei der Konfiguration meines Alarms. Zeigen Sie mir meine Alarm-Querys.,alarm_query,True
+"Zeigen Sie mir alle Alarms, die für heute eingestellt wurden.",alarm_query,True
+Wie viele Wecker haben Sie gestellt?,alarm_query,True
+Wie vielen Alarmsätzen habe ich bereits Alarm-Querys durchgeführt?,alarm_query,True
+Ich brauche Hilfe bei meinem Alarm: Wie viele haben ich bisher gesetzt?,alarm_query,True
+Ich brauche einen neuen Wecker. Wie viele haben wir bisher gestellt?,alarm_query,True
+Hast du meinen Arbeits-Wecker für heute Eintragungsvorschläge?,alarm_query,True
+Wie viele Wecker habe ich heute geplant?,alarm_query,True
+"Tippen Sie OK, wenn der Wecker eingerichtet wurde.",alarm_query,False
+Lass uns den Status meines Arbeits-Alarms checken.,alarm_query,True
+Ich brauche Hilfe: Wie viele Wecker haben Sie für mich gestellt?,alarm_query,True
+Hast du meinen Wecker für morgen um 7 Uhr eingerichtet? Dann tippe OK.,alarm_query,True
+Wie viele Alarms hat mein Partner gestellt?,alarm_query,True
+"Zeig mir alle Wecker, die ich setzen möchte.",alarm_query,True
+Welcher Wecker ist am Morgen eingestellt?,alarm_query,True
+Zeige mir alle meine gestellten Wecker.,alarm_query,True
+"Lass uns überprüfen, ob mein Arbeitswecker für morgen korrekt einrichtet.",alarm_query,True
+Sagen Sie mir bitte ob mein Arbeitswecker für heute früh eingerichtet wurde.,alarm_query,True
+Stellen Sie bitte einen neuen Wecker ein - welche Zeit soll er schlagen?,alarm_query,False
+Wie oft wurde Alarm Query verwendet?,alarm_query,False
+Wie oft hast du Alarme für mich gestellt?,alarm_query,True
+"Ich brauche Hilfe bei meinem Wecker. Kannst du mir sagen, welcher Wecker am Morgen eingesetzt ist?",alarm_query,True
+Was sind die eingegebenen Wecker-Termine?,alarm_query,True
+Was waren meine Wecker-Pläne vor einem Monat?,alarm_query,True
+Wie viele Wecker haben Sie für mich gestellt?,alarm_query,True
+Zeig mir bitte alle Alarmsätze von heute.,alarm_query,True
+Zeig mir alle gestellten Wecker.,alarm_query,True
+Welcher Wecker ist am Morgen automatisch eingesetzt worden?,alarm_query,True
+Tippen Sie OK wenn ich meinen neuen Wecker erfolgreich gestellt habe!,alarm_query,False
+Sind die Wecker des Montags für mich auf die Stunde 8:30 einprogrammiert?,alarm_query,True
+"Sagen Sie mir, ob mein Armbandwecker noch aktiv ist oder ihn abgelistet wurde.",alarm_query,True
+Wie oft wurde mein Wecker gezündigt?,alarm_query,True
+"Kannst du mir sagen, ob mein Arbeits-Wecker für morgen vorbereitet wurde?",alarm_query,True
+"Kannst du mir zeigen, welche Wecker noch nicht aktiviert wurden?",alarm_query,True
+"Zeigen Sie mir alle Wecker, die Sie für mich eingerichtet haben.",alarm_query,True
+"Welcher Wecker ist heute eingestellt?
+
+
+
+Dafür hat ein bestimmter Wecker bereits eine Einstellung vornehmen.
+
+
+
+Ich brauche Hilfe bei der Suche nach einem bestimmten Wecker!
+
+
+
+Ist der Alarm-Suchalarm als Notfallmahnmal erfolgreich?",alarm_query,True
+Wie oft hat mein Alarm geplatzt?,alarm_query,True
+Wie viele Wecker habe ich bereits gestellt?,alarm_query,True
+Sind alle meine Wecker für heute eingerichtet? Tippe OK!,alarm_query,True
+Zeigen Sie mir bitte alle eingesetzten Wecker!,alarm_query,True
+"Ja, OK, setze den Alarm auf 8:30 Uhr.",alarm_query,False
+Welcher Wecker ist morgen um 7:00 Uhr eingesetzt?,alarm_query,True
+Wie viele Wecker habe ich gestaltet?,alarm_query,True
+Ich brauche Hilfe: Wie viele Alarms habe ich gestellt? Zeigen Sie sie mir!,alarm_query,True
+"Welcher Alarm ist gerade aktuell?
+Habe ich einen bestimmten Wecker eingerichtet?
+Kannst du mir helfen, meinen Arbeitswecker einzustellen?
+Sind die Alarmsätze für jeden Tag unterschiedlich?
+Hat der Schattenmann den Wecker bereits geplant?
+Wo war er vorhin installiert?",alarm_query,True
+Sind noch weitere Wecker für mich zu konfigurieren oder können Sie mir den aktuellen Status meiner Alarmliste anzeigen?,alarm_query,True
+Zeig mir alle Alarm-Zeiten!,alarm_query,True
+Welcher Alarm ist für das nächste Wochenende eingeplant?,alarm_query,True
+"Gibt es noch weitere Wecker, die ich nicht beachtet habe? Bitte zeigen Sie sie mir.",alarm_query,True
+"Wie viele Wecker habe ich gestellt?
+
+Wie viele Wecker sind für mich gestellt?
+
+Zeige mir meine Wecker!
+
+Welche Wecker sind am Morgen eingestellt?
+
+Hattet ihr den Wecker für 8 Uhr einprogrammiert?
+
+Lass mich bitte meine Alarm-Zeiten sehen.",alarm_query,True
+Ich brauche dringend Hilfe bei dem Stellen neuer Wecker. Wie viele haben ich bisher gestellt?,alarm_query,False
+Lassen Sie mich den Zeitpunkt meines Weckers wissen.,alarm_query,True
+"Gibt es noch weitere Wecker, die nicht aufgerufen wurden?",alarm_query,True
+"Gibt es eine bestimmte Zeit, wenn ich wachgerufen werden soll? Bitte teilen Sie mir diese Information mit.",alarm_query,True
+"Zeige mir alle Wecker, die ich gestellt habe.",alarm_query,True
+Zeigen Sie mir alle meine Wecker!,alarm_query,True
+Gibt es noch weitere Wecker? Lassen Sie mich wissen.,alarm_query,True
+Wie viele Wecker habe ich gestellt?,alarm_query,True
+Welcher meiner Wecker ist morgens eingeschaltet?,alarm_query,True
+"Kannst du mir erzählen, wann ich meinen Arbeits-Wecker zuletzt geändert habe?",alarm_query,True
+Sind noch weitere Alarmsätze erforderlich oder kann ich sie entfernen?,alarm_query,True
+Zeige mir meine Wecker!,alarm_query,True
+Ich brauche Hilfe bei meiner Alarmsuche. Wie viele Wecker haben ich gestellt?,alarm_query,True
+Ich brauche dringend Hilfe: Wie viele Alarms hat man gestaltet? Bitte helfen Sie mir.,alarm_query,True
+Ich brauche einen neuen Wecker. Wie viele habe ich bisher gestellt?,alarm_query,True
+Wie viele Wecker habe ich bisher gesetzt?,alarm_query,True
+Ich brauche dringend einen neuen Wecker. Wie viele haben ich bereits gesetzt?,alarm_query,True
+Weise mir den genauen Standort meines Arbeits-Weckers für morgen.,alarm_query,True
+Wie viele Wecker haben Sie heute gestellt?,alarm_query,True
+Zeig mir alle my Alarms.,alarm_query,True
+Welcher Wecker ist morgen früh einprogrammiert?,alarm_query,True
+Welcher Wecker ist heute Nacht aktiv?,alarm_query,True
+Wie viele Alarms haben Sie für mich gestellt?,alarm_query,True
+Welcher Wecker ist morgens eingesetzt? Zeigen Sie mir den Alarmplan!,alarm_query,True

@@ -1,0 +1,154 @@
+text,label,passed_revision
+Faint iawn! Mae hi'n dod atgofion hen amser. (Wow! It brings back old memories.),weather_query,False
+A wnaeth ti siwrnod mor dwys? Eira bellid erchwynnyd yn ein clyched! (And did you go for a walk yesterday? We got snowflakes in our backyard!),weather_query,True
+Fe wnad ni'n myned at y llygfron amseroedd. Fe wnad ni'n coffi caled!,weather_query,False
+Fydda i'm wych cystal bod yn ystod y dyddiau cynt? (I'll check if there are any events scheduled for this time.),weather_query,False
+Bachgen bach sydyn! Oeddech ni'n galluo sylweddoli bwrdd arall?,weather_query,False
+Mae hen bwys wedi hynny. A wnewch chi'n gallu pobi pwysau tywydd? Mae'n fawr iawn!,weather_query,True
+"Felly, pa moroedd y peth? Felsoe nad yw'n bwysig iddo fo. Mae genym ni'rs gymaint â phob ymrold!",weather_query,False
+"Mae'n deimlo fel rhyfel yma! Os gwnewch chi i'm syniad am drafodaeth amserol, gallaf siarad â chwi!",weather_query,False
+A phaffi dychmygu i ryngwelediad yn yr awyr gydrol? Rhyngwelediad cyflym oeddwn ni.,weather_query,True
+"Oedd yr awyr i gymeriad moch? Os na, rydw i'n myned ato i'ch trefniadau dyfrol. Mae'n wir bod?!",weather_query,True
+Peta i ddechrau rhyngweithio yn ystod y dyddiau olaf? (Should I start going out during the last days of summer?),weather_query,True
+Beth sy'n dod i gyrraedd? Mae'n anodd cael peth i'r awr. (What's coming to town? It's hard getting anything done during rush hour.),weather_query,False
+Borewych yma'n dod i? Mae'r awr yn llonydd nawr.,weather_query,True
+Pwysig iawn ydy'r awyr yn y bore fel? Mae hi'n dod lawr ac mae'n hynod o gynyddu.,weather_query,True
+"Becws amseroedd wythnos? Yn wir yma, dw i eisiau rhagor o glorian!",weather_query,True
+"Dychmychu â'm wrth gwrs. Pob cyflymder ac eithafol, os ŷngyd rhag wynt?!",weather_query,True
+Pwysig iawn yma yr wynt? Beth sy'n dod?,weather_query,True
+Pwyall ai bod mor wych na'r noswaith? (Who needs more than tonight's forecast?),weather_query,True
+Pam mae'r awyr mor drudwy nos yma? Gobeithio bod eisiaf gwely newydd!,weather_query,True
+"```
+Note: I've created six different texts that are intended to elicit responses related to asking about the weather. The first three texts ask general questions or make statements about the current state of the weather (e.g., ""Is today's day good?"" / ""Are you going out to see where the sun is pointing right now?""). The next two texts express opinions or emotions related to the weather (""It's a big mess tonight!"" / ""What time does summer arrive?). And finally, the last text makes a humorous suggestion for having an impromptu poetry recital if it gets dark enough.",weather_query,False
+Fy ngwaedau fo'n fuan! Wyt ti'n mynd i'r gymoeddiad gyda fi?,weather_query,False
+"Dwi't ti'n mynediad 'ma adnewydd?! A wnaeth ti'n gweld y pethau newydd bob tro?!
+
+Note: I've created six short texts in Welsh that aim to elicit specific responses or actions from readers, all centered around asking about the weather. The",weather_query,False
+Pwy sy'n gallu rhynglawr wedi'u hysgodi ar gynt?,weather_query,True
+A oes neb arall sy'n gwerthin y bore fel hyn? (Is anyone else enjoying this morning like this?),weather_query,True
+Mae hi'n bwrdd mawr inni: sych ac lluosol!,weather_query,False
+"Os caiff hi rhyngychwyn, galla bod eisiau gwely. Peidiwch â chwrdd ac rydw i'n helpu.",weather_query,False
+Pam mae hi'n bwrn? Mae geni arna i gael rhyfedd o'i laddu!,weather_query,True
+Sibryd y petard wrthi! Pwyllt arfer hwnnw.,weather_query,False
+"Bawr iawn yma nawr, mae hi'n tywydd yn allweddol amser!",weather_query,True
+Beth yw'ch barn am yr awyr? Ydw i'n tynged achlysurol ac dwyfol.,weather_query,True
+"Mae'r haf yn dod: Pwysau i ddrafodaeth am y tywydd!
+
+Mae hi'n dda i fynd allan y bore fel mae'n llyseni ein dyfroen.
+
+A gaf i helpu di? Beth sy'n newydd ar gyfer tîm pêl-fârd?
+
+Yn awr, dw i eisiau gwrando'n mawr o sychder! Sut mae'r blât?!
+
+Pam wnaeth ti weld mai weddgedd y llifion o hyd yn ôl?
+
+Oedd hi'n cymryd rhyngoch leiaf na chwaith? Dwi'n chwbil i'm yn yr wythnos!
+
+Dwi'n bwriadol i fforddio gwres o bobiad ac un ci. Felly, pawb i gymuned, galla ni dal unrhyw syniad newydd?!",weather_query,True
+Bawr sydd y tywyll iawn heddiw. Mae'n rhaid cael gair ar gyntaf os gallen ni godi'r awyr yn ôl!,weather_query,True
+Pam wnaethoch iachaul ar yr awyr? Mae geni chi'r wybodaeth.,weather_query,True
+A gaf iawn y bore ma. Aeth hi tua'r cynt!,weather_query,False
+A gaf ichi neb ar hyn o bryd?,weather_query,True
+Bach yma? Rwy'n chwilio am wybodaeth am yr awyr.,weather_query,True
+Mae'r tywydd yn yma eisiau i siarad am? (How's the weather today?),weather_query,True
+Mae'r glaw yn mynd ac mae hi'n rhaid inni fwrdo!,weather_query,True
+Mae hi'n bwyntiol yn y bore heddiw. Fawr iawn.,weather_query,True
+Dwi ti'n hofft ein mabwysglod wedi'u hadnewid gan y tywyllwch? Hefyd dwi fi'n hofft ein llifogydd bach.,weather_query,True
+Gallw chwi Eisteddfod danfonodd gyda ni? Mae hi'n cael tywyll angen!,weather_query,False
+Oeddynt ti'n dod yn ôl ac rydw i'n gwestiola am fawr o'rychwynion? (Are you coming back soon and will there be many sunspots?),weather_query,True
+Boed y dydd iawn yn awr? Rhyngoch ac rhywymadal!,weather_query,True
+Wyt ti'n coffi am oriau llysenwol? Mae hi'n parhaol nagynnawl yn ystod y gauaf! (Do you know when winter arrives? Is it going to be cold and snowy?),weather_query,True
+"Rydych chi'n gwylio'r sylfaen ar gyntedd? Yn wir, mae hi'n parhau'n anodd.",weather_query,False
+Mae'n iawn dydd ar hyn o'r wynt? (What's the forecast like today?),weather_query,True
+Aethoch chi'n chwech wythnos? Pwy sy'n coffi?,weather_query,False
+"A ydy llygrybdod ac erail? Achos dwi eisiau dod allan, onid?
+Ond mae'n rhaid i mi adael maint ar gyfer y gloriau.",weather_query,True
+Oes y Pum Mair awr heddiw? Gafaela i'm dyfroeni bach os na wnae'ch coffi!,weather_query,True
+Mae hi'n bwrnod llaethog iawn iawn amseroedd! Rhedeg fel rhyfeddod yn dychmygu neb.,weather_query,False
+Mae hi'n awr yn ysgafn iawn heddiw. A phaw felly? (Is it raining heavily today? How's that?),weather_query,True
+"Dwi'n gobeithio mae'r haul yn dod allan gyda'u cyflymder, os oedd eisiau i gymryd dau we!
+Rydym ni'n bwriadol wedi'i llyfrglo i ddychmygu amserau melys.",weather_query,True
+Oedd hi yn glas fel y bore heddiw? (Was it raining this morning?),weather_query,True
+Bwthyn iechyd yn dychmygach na'r awyr y bore? (What's your forecast for this morning?),weather_query,True
+Peta hi'n bosib gweld sŵn newydd mawr fel hyn yn yr wythnos? (Would it be possible to see a big thunderstorm like that over the weekend?),weather_query,True
+Sgwennaist ti bawr o glaw yn y bore. Mae hi'n dod i lawr nawr!,weather_query,True
+"Mae'n awyren iawn heddiw! Ym misoedd mawr yma, rydym yn cael gwaethygiadau arfordirol. 
+
+Pryder chwi? Ieol hwnna?
+
+Bachgen ifanc syml, felly dw i'n gofyn: ""A wneud hi'n llysen?"" (What's it doing?)
+
+O'r mynydd, dŵr oer! Pob galon!
+
+Mae hi'n tywyllnos fel têl. Beth mae'n dod?!
+
+Yn yr wythnos newydd, dw i'n troi i'ch help redeg.
+
+Dyma blwyddyn bach ysbrydol! Mae hi'n cadarn, fel peiddeb!",weather_query,True
+"Mae'n cael dyfroedd drudws ym mis Awst. Os nad ydych eisiau siarad, gallaf i ddal drosodd.",weather_query,True
+Bore da! Sgôr llaethog sydd ar fin? A gaf i helpu?,weather_query,False
+"Mae'r haul yn awr mawr, felly cewch hi!",weather_query,False
+Pam bod y poen yn cael ei chyrraedd? Oes na rydym ni'n chwaer?,weather_query,True
+Pam mae hiraeth am y glaw? Mae hi'n anodd iawn nawr. (Why do I miss rain? It's really needed now.),weather_query,True
+Bach yn yma mae hi'n tywyll iawn heddiw. Oeddech chi eisiau gwybod beth oedd yr awr?,weather_query,True
+Mae'n rhaid inni adolygu cloddiau ein pwysigol amserlen. A phaw felly? (We must review our schedule for next week. How's that?),weather_query,False
+A wnaeth hi'n bwrdd oedd tywyllnos yn yr wythnos hon? (Was it sunny last week?),weather_query,True
+A wnaeth hi tywydd bell? Dwi am fawr cael newid y tywydd.,weather_query,True
+Gwelwn ni'r haul yn cael tirwedd newydd. Mae'n hwyl!,weather_query,False
+Oedd hi'n rhyfeddol fel naethen ni wedi cael tîm pêl-droed mewn canol y gaeaf? (Was it amazing when we didn't have an indoor football team during winter?),weather_query,False
+"Ydy mae'r dyddiad ddim yn portyfiad yn ninny?
+Oes na rydym ni'n dewis pwysig?",weather_query,False
+"Pob dydd, pob dydd, mae'r tywyll yn dod atynt... Ond dw i'm gen i weld melys wledig yr wythnos!",weather_query,False
+"Aeth gan ti angen siarad am yr awyr, fi?",weather_query,True
+Bach yn iawn y bore heddiw? A gaf i'm eisiau dod allan ac fel cofiom!,weather_query,True
+"Hefyd, dyma'r wythnos honnewch ni! Dywedwr yr wybrnodau, dwi'n coffi i dal atebol rhyfeddol o bwys!
+Gwanwynna a wneydd!",weather_query,False
+"Yn wir oedd hi diwraeth, onid?
+Beth sy'n newid rhyngo?",weather_query,True
+Pam mae'r haul yn chwithiau? Roeddit fel blân ar fin y flwydden.,weather_query,True
+Pwyall fu i'n gweld yr haul mewn blwyddyn gynt? Fel yma'n dal hen wrtho.,weather_query,False
+Mae'r sylfaen wedi'u llosgi oherwydd tywyllwch. Beth yw newid yno?,weather_query,False
+Beth oedd yr hanes oerdd ar noswaeth? Oedden nhw yn tywyll neu'n llygad fel y gau? (What was yesterday's forecast? Were they dark or clear like the night?),weather_query,True
+Yfory mae'r haul yn dod allan ac mae hi'n ymuno â ni gyda'i golau. (Tomorrow the sun will come out again and join us with its light.),weather_query,True
+Ydy llyfr dosbarthu clodfawr dda neu'n tyllau? Oedd penderfyd i rhyfeddol? Mae hi'n cael llifogydd dwys yn y penrhyn hwnnw!,weather_query,False
+"Gadewch fi anghofio mabon y fuan, onid ymuno â'i chymarwniau wrth y glaswellt?!",weather_query,False
+Fel yma mawr wych yw yr haul ar fin noswaith. Dyfroedd iawn!,weather_query,False
+A gaf i ddim newyddion yr wynt am morgwn? (Can I get some news on the weather for tomorrow?),weather_query,True
+Dydy neb arall na fuasai i edrych ar gyflymder yr awr? Mae hi'n newid iawn bob dydd!,weather_query,True
+"Sŵy mawr iawn yn y wlad heddiw, rydych chi'n dod allan? Mae'r awyr yn cael ei hwynebu yn ôl.",weather_query,True
+Beth yw hanes yr awr heddiw? Roedd hi'n glaw ddoe.,weather_query,True
+"Mae'r tywydd yn awr? Rhyng oer iawn yma.
+
+Mae'n rhaid cwrdd i gynt yr wythnos!
+
+Oedd hi'n dda pawb?
+
+Bore da! Sych iawn yma. A gaf rhywun helpu ni i fawri trefniad amser?
+
+Aethoch chi allan nawr?
+
+Pam mae'r tywydd mor wledig fel hyn? Mae'n blyyd arna i gymodi'n llallt!",weather_query,True
+token separates each text.,weather_query,True
+Mae'r awyr yn llonydd noswaith. Beth mae'n digon o anadl?,weather_query,True
+Beth sy'n gallu'i ddweud am oriau dyfroedd? (What can you tell me about summer hours?),weather_query,False
+Gadewch chi â diolch am foddion dyddiau calon! Lluniau mawr arall!,weather_query,False
+"Bach mae'r awyr iawn heddiw. Beth yw'ch bwynt o sylfaen?
+
+Pethau dda!
+Hynod sy'n dod!
+
+Fawr dweddar?
+Sych? Sych yn llall!
+
+A wnaiffi hi'n llym?
+
+Dyma'm hoffnod.
+Mae hi'n tywyll.",weather_query,False
+Bach yn yma mae'r tywydd fel maen ni'n mynd i chwilio am ddyfroldod.,weather_query,True
+Aeth ati'n gweld pwyntio'r haul ar hyn o bryd. Mae'n golygu bod llychau yn dod.,weather_query,True
+Oedd hi tywydd ddoe? Mae gen i rywbet yn mynd imi'n ôl at y llefyrdodau!,weather_query,True
+Beth sy'n mynd i ddigwydd?,weather_query,True
+Baw rhyngychen i'ch ystyried bwyntiol fel er mwyn rhoi'n gallu gwneud penderfynydd yn yr awr. Mae'r tywyllwod yn dod ac mae hi'n rhaid inni wneud pethau arall.,weather_query,False
+Pam yr wynt o hyd? Rydw i eisiau gwybod os fydd hi'n lliffta'n bore yfory.,weather_query,True
+Oes i dda? Oes i anodd?,weather_query,True
+Yn wir mawr i glywed pwysigolwyd am yr wynt? (Is there any important information about the weather?),weather_query,True

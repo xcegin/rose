@@ -1,0 +1,117 @@
+text,label,passed_revision
+"Ngoja tu ndiyo – hii itakuwa safari yangu ya kipekee. Nimeamua kuchunguza nyota za Kusini, ambapo mitaala mingi yanaelezea siri za anga leo.",travel,True
+"Bei za malembe zinafanyika kubadilikiana na fedha nyingine, na mawasiliano haya yanaathirikia aina zote za biashara. Ukosefu huu umechangulia shida kubwa kwa baada ya vyanzo vingi vya mali.",travel,False
+"Ni zamani sana kujisikia kuelekea kwenye diraja ya aina ya taa ambayo husababisha mabadilishano yanayoanza sioni kwa uzuri. Hii ni mara nyingine tu, uhaba wa madai miongono ni wazi. Baada ya kila dakika ya trafiki ya makampuni, tutaleta baadhi ya teknolojia za zamani na miongano mikavu inayozungumzia katiba halali.",travel,False
+Usafiri kwenda Zanzibar umechangamsha sana;  utembea kwa mguu katikati ya mijinidata ndiyo iliyotoa hisia ya kuvutia tu.,travel,True
+"Ni muhimu kudhani kwamba masuala ya ujambazi husababishana changamoto nyingi ambapo mazoezi ya polisi yanafanywa kwa hali ya tahadhari kila wakati. Wakati wa kucheza kwa makundi tofauti, itakuwa rahisi kupata usalama, lakini si lazima.",travel,False
+Usafiri kwa basi ndiyo njia rahisi kabisa kwenda vijiji vingi vyenye ubunifu mkubwa ambavyo huleta furaha sana.,travel,True
+"Wakati wa kuchunguza lugha nzanga za Afrika Mashariki, jaribu kushiriki kwa jamii ili kujenga miito yako mwenyewe. Ni matarajio makubwa sana.",travel,False
+Utulivu wa milima ya Kilimanjaro unazungumuziana na mawimbi yatayeyeka mawili.  Nguo za rangi tofauti zinatarajika kuziganda kabisa.,travel,False
+Kuandamana na duka la biashara la karibu wakati wa safari kunakuondoa gharama zisizotarudi; bidhaa za kipepo zinaweza kuvutia kuridhika ya mchango wa kijamii wako.  Hakuna haja ya kuleta vitu vingapi vilivyopo.,travel,True
+"Usafiri kwenda Tanzania unasemajazia sana, lakini picha nzuri zinawatoza wasafiri kutoka duniani kote; burudani ya ubunifu wa anga na upekee wa maeneo mawili ya kihistoria, Mto Serengeti na Bahari Hindi, yanawapa sifa njema.",travel,True
+Matibabu ya ukosefu wa mafao ni muhimu kwa usalama wa rahimu mgeni ikiwa anataka kutekeleza mikono ya mawasiliano ya kijamii.,travel,False
+"Watu wanashirikiana kwa nguvu kubwa ili kudhamini masafa makubwa ya barabaru za nyimbo zinazosambaa nchini Kenya. Katika hali nyingine, hewa inapunguka na uzani huleta shida.",travel,True
+"Ikiwa ungependa kupita mtandao wa masafa ya Kenya, tafadhaliji jambo muhimu litakuwa ni ushuru na taratibu za uhakuleti na usalama ulioletwa. Kwa hiyo, weka tahammimu kwa vyeo vyako.",travel,True
+Tanzania imekuwa mstari wa nguvu katika tasnia ya utalii kwa miaka kadhaa. Usafiri umewebadilika na teknolojia; hali halafu ilikuwa tofauti kabisa.,travel,True
+"Teknolojia inayobadilisha safari za kimtundu
+
+Dunia tunayoona ikianza kuboreshwa na teknolojia. Maombi ya navigoni, tasnia zisizo na mipigo, na vifurushi vinavyokusudiwa kuunda haki binafsi huondoa mazava ya kuyumba. Siasa zinashughulikiwa na mabalozi, madarasa ya kutumia kompyuta hutekelezwa kwa kasi, na aina zetu zimebadilishwa na filamu za video. Huenda zinasababisha masuala ya utoshororo.",travel,True
+Ngoja ujue kwamba kuchunguza masoko ya jadi hapa nchini Kenya kunatoa fursa nzuri ya kupata bidhaa za ubunifu ambazo hazipatikanyi popouli.,travel,False
+"Picha za mbuga za kitaifa zinaonyesha ukumbupu mkubwa wa aina mbalimbali za viumbe hai. Kwao, pendo litasababisha madhara gani?",travel,False
+"Utamaduni wa Kiswahili, pamoja na lugha nyingineko ,unaunda jukumu muhimu sana kwa uzuri wa maeneo yote ambayo yanaunganishwa na vyoo vya maua ya nne, picha ambazo zinatoa miaka mingi.",travel,False
+"Ngoja tu dakika kadhaa ili kuchuja harufu ya chumvi angani na mawimbi yanayojaa. Uturuki uko karibu sana, na haya ndiyo hisia ninayotaka kila wakati.",travel,True
+Nguvu za kipekee za Afrika zinazotegemeza uzuri wa maeneo yake wanapatakia watalii milioni kadhaa kila mwaka.,travel,True
+"Wakati wa kukimbilia, pia ni wakati wa kuruhusu uzuri wa Tanzania kumtunika. Mbuga mingi husimamiwa vizuri, na jasho linachangiwa sana na matunda makao yanayopatikana humo.",travel,True
+"Ngoja tu, anasonga mbele kwa haraka - magari yake ya gitaa yanaonyeshwa vizuri kabla ya kurudi nyumbani, na haelewi kipekee matunda kadhaa ambayo ameweka katikati ya viti vyake vya mguu.",travel,True
+"Wakati ninachoishi njiani, najisomea kuhusu lugha na tamaduni za nchi ambazo natembelea. Kukutana na watu wapya kunakuza uwepo wa amani na umoja duniani.",travel,True
+"Utamaduthi wa Safari kwetu anapendekeza kuchunguza Mto Rufiji kwa mbwa wawindike na nyumbu wadogo. Kwa kuhani, jambo lako linalowezeka zaidi ni kukimbia!",travel,True
+Bei za malairlines zinaongezeka sana wakati wa kipindi cha wavulana na migufuli. Ni fikrani kuhifadhi tiketi mapema ili kuepuka gharama zisizotuweka na pia kutumia programu mbalenbalo za kukuchuja bei za tiketi za ndege.,travel,True
+"Bei za makampuni ya soko zinazotolea safari za nje zinafidi aina tofauti za malalamamo za wataliki.  Usikate tamaa ikiwa hakuna aliyewahi kuishi kipepo, lazima ulianza mapema ili ujue nini kinachofufulizia.",travel,True
+"Usafiri barabaru ndiyo njia bora kukutembezea milimani miraya, ambapo marudhu huzuriana na amani ya kiroba. Hata kama huondoa gari lako, hebu ujiunge na wasafiri wenye hamu ya kuchunguza masoko yenye siri na jiji lenye makasaba ya kwema.",travel,True
+"Wakati wa ajabu wa Afrika Mashariki kunapatikana wakati wa kipindi cha mvua, ambapo michanjo huvutia uzuri wa rangi ambayo huunda mchakato wa kuzunguka. Jaribuni kuwa mstari mrefu sana kwa matarajio yako mwenyewe.",travel,True
+"Bahari ya Hindi zinaangaza maombi ya mji mkubwa. Mtu anaelezea kiungo cha ubongo wao lilikuwa lile ambalo lilitokea wakati alikimbia kwa ajali, kikundi kilichojulikana kama “walinayoteka” walijaribu kupiga vita kwa viumbi vilivyoonyeshka wao.   Katika bahari hii, wengine wanakataa kukuja kutoa dhidi ya shauri rasmi.",travel,False
+"Masomo ya historia yanapatikana kwa njia kadhaa, mara nyingi kutoa fursa ya kupata almasi au vifungo vingine – habari nzuri kwa wapenzi wa biashara.",travel,False
+"Kampuni za safari zinafanya fursa za kupatikana kwa wale ambao wanataka kupata changamoto za kukutana na aina nyingine za watu, maeneo, na tamaduni za kiaja.",travel,True
+"Wakati wa kubadilishana mawazo kuhusu changamoto za safari zinawapa nguvu familia yetu. Kujizuilia ili kuhimiziana kutunza malalamamo ya udhuru ya matibabu ya dharura ya soko ambapo aliyewahi kushuka mtaro.  Tunashirikisha mambo muhimu kadhalika, kama vile vipeperoni, vitanzi, sheria, na siyo ujinga. Kutuliza vizuri na unyevu na harufu nzuri ya mboga za kale na mafuta ya taamu.",travel,False
+"Baada ya kuhudhuria tamasha la buruza, tulileta vitabu vya kisiasa vya Ki-Swahili kutoka Morocco. Hii ilikuwa jambo lenye furaha kabisa.",travel,False
+"Wakati wa kuchagua tovuti ya kupakana, tumaini linafanyika kwamba ukiifikia ukosefu wa majeshi, maombi yanahitajika, na taarab kubwa inashughulikia malihirushi ya mtoto. Usisahau kuvutia uongozi wa kijamii ambao wanakusudia kushirikiana.",travel,False
+"Nguo zinazofunzika ni muhimu sana wakati unajisonga nje ya nchi, ambazo zinafanya maombi yako iwe rahisi.",travel,True
+"Hoteli za kibinafsi hapa nchini Kenya zina nguvu na furaha ambazo hazifanukiwi kwa bidii. Lazima uelezee kanzu iliyoonyeshwa na kufanya mazoezi ya ubunifu. Kwa hiyo, ni nzuri kuliko menyoo.",travel,False
+"Usipoteza muda na uangalizia usafi wa vyakula vya kufuatilia joto. Chagua benki ndogo yenye dawa za antiseptic, uvugu na shaba ili kudhibiti bakteria na virusi kwa wakati usiowezekaanayo.",travel,False
+Usisahau kununua simu mpango pekee ili kuhakikisha unafikishi familia yako wakati unajisonga - teknolojia lazima iwe daima iko tayari. Picha zinazobaki zitakuwa hazipungui.,travel,True
+"Usafiri barabara nchini Tanzania unaweza kuwa thamani sana ikiwa utajidhihirisha kamusi ya Kiswahili. Kwa mfumo huu, heshima kwa vijiuzi wanatumaini wasichanze kuishi karibu na mitaa. Walimu wanapaswa kuepuka maswali yenye ukosekani wa muhtasari wa mbinu, na mtu anayezungumza lazima akubali kesho ya mazilifu. Unahitaji kwenda kwa joto na usafi.",travel,True
+"Usafiri kwa basi hadi pwani ya Kusini
+
+Basi ni njia rahisi na yenye gharama nafuu ya kufikia pwani ya Kusini barani Afrika. Utapata fursa ya kuzisemea milimani, nyimbo za moto, na viunga vya kale. Tafadhari angalilia programu zako, alifika mapema, na uandae makavu halafu ufurahi kwa pikipikio pengine. Kwa kweli, safari hii ni nzuri!",travel,True
+"Unapanga safari ya Kiafrika - Muhimu Gani?
+
+Kabla ya kuhamasisha safari ya Kiafrica, hakikisha umeandika uteleza, ulilinda, na ulioshirikisha mawakala wa amahaniwa. Muongo huu, washa simu zako na muoneke kama mtoto mdogo mwenyewe aliyeongezeka. Vilevule ambavyo unataka kupiga risiti ya mchango; uzinunue ikiwa wao wanataraja kuwa wa ubora juu.",travel,True
+Nenda Safari ni fursa nzuri ya kukumbusha familia yako kuhusu hisia tamu ya pamoja. Kutakuwa na wakati mwingi wa kuchunguza mikumbusho ya kihistoria na pia ukiwa karibu na mtaro mkubwa sana. Tafadhali angalia mapenzi na ujenge alishikilia uhaba.,travel,True
+"Watu wanapopanga safari hadi Italia, lazima wasome kuhusu hali halali ya uhamiaji na tarehe za kuhudhuria tamasha na matibabu, ikiwa haya yanafaa kwa aina ya safari inayotaka.",travel,True
+"Mahindi ya Afrika na historia yake ya trafiki
+
+Afrika imesambazwa na maeneo mingi ya kuvutia, ambayo yanafaa kuchunguliwa kwa mikono na miundo mirefu. Safari kwenda Tanzania, Kenya, Uganda, Morocco na Algeria itakuonyesha ukomao wa lugha, mila na tamaduni tofauti. Hapa nchi zinafanyika kipekee - unahitajui matarajio kadhaa na ujuzi wa usafi wa binadamu.",travel,True
+"Usafiri mtayarishaji huunda matarajio ya uhaba na ujasiri, ili kubeba ujambile mmoja hadi nyumba yake.",travel,True
+"Usafiri kwenda Zanzibar umechanganyika sana, matakwa mawili tofauti - hata pia ni nzuri sana. Kutoka wakati huo, lazima uwasiliane na rafiki yako ambaye anawahi kufanya safari hiyo ili kupatipea habari muhimu kabla ya kukimbilia.",travel,True
+"Maeneo ya kihistoria yanawaka, nyimbo za zamani zinatuandikia hadithi kuhusu vita, uvumbuvuo, na nguvu za binadamu. Kutoka Cairo hadi Roma, picha za kale zinaenda mstari wa muda. Tafadhali ni sehemu muhimu sana ya kuzifahamu dunia yetu.",travel,False
+Ngoja yako ya safari kwenda Afrika Mashariki lazima ijadili mipango mapema ili kuhakikisha uhimizaji sahihi wa viza na malalamalama ya ukosekani ya makampuni ya soko.,travel,True
+Bei za makampuni ya motosilika zinaongezeka kila wakati. Ni vizuri kutathibitisha bei tofauti na pia uangaje kwa mikono yako mwenyewe ikiwani. Hivyo utelegeze pengine kutakuwa na njia nyingine.,travel,True
+"Nimeamua kuchukua safari ndefu hadi Afrika Mashariki. Ninatarajia kuzunguka Tanzania, Kenya, Uganda na Rwanda - kila kituo kinatoa fursa tofauti za kukumbusha milele.",travel,True
+"Bahari ya Hindi ina changamoto nyingi zinazosambaza amani duniani, na ukoloni ulisababisha uhaba mkubwa wa masuala ya kimatahuria. Safari ya kupanga ya zamani tuliyosoma ilionyesha faida zisizosemkiwa za ubinadamu.",travel,True
+"Utulivu wa pwani husababishi hata viumbe wenye akina wanajulikana kama samaki wachafu wanashirikiana pamoja ili kuhimiza biolojia nzuri na kuvutia sana. Baada ya sherehe za mchango huu, huondosha mkeka wao na kurudi kwake kwa ubongo wa kimwili.",travel,False
+"Uzilizimo Nyakati Za Zamani Za Dubai
+
+Dubai imejidhihirisha kama mshauri wa matarajio, na kuwezesha ujenyi wa miradi ya mijooni. Vyanzo vingelipatikana, kuanzia kuinjari na kudhihirisha ajabu ya kutoa changamoto. Halafu tunahitaji kuongeza mnunuzi, na ni muhimu kutathmini uwezo wa kuuza nyenzo zake. Wakati huo, tunatuthaminisha na mchoro wa maombi kwa wenzako. Nimekuwa nakupinga kwa kuenea, lakini nilichozidisha ni matanulo ya dini ya Azimu na vidokevi vya kuangaza.",travel,True
+"Matunda ya Safari – Kuongeza kasi ya maisha yako na ufikirie malengo mapya.  Unapojaribu aina tofauti za vyakula vya nchi nyingine, huona jinsi ulimwengu umebadilika. Mwishowe, uhuru wako ni ukamilifu kamewe.",travel,True
+Hakuna choo cha ukumbi wa ndege mwenye baridi au mawoneesho ya maelfundi ya mabiti. Kuwafanya wanapozunguka dunia ni jambo kubwa kabisa.,travel,True
+"Usafiri barabara barani Afrika umeongezeka sana katika miaka الأخيرة, na soko linazidi kukuza. Ukisubiri gari lako linalokuja, lazima ufurahi tu kurudi ikiwa utasikia nyimbo za mawimbi zinapita. Kuitumia sehemu inayojulikana haiogopi ukosekana kidogo.",travel,True
+"Watu wanapata furaha kubwa kuzungumzana aina zao za kupatikana, na kumbava kuhusu ilmapo zilizopotea na mitaa ambayo hazifanikiwi.",travel,False
+Niliongoza timu yangu kuelekea Kilimanjaro. Kufufulifu ni muhimu kabla ya kumdunia ili tuone uzuri wa aina hii ya milima. Tutarudiana na hadithi nzuri za kuvutia.,travel,True
+Kuondoka mapema huongeza kasi ya safari yako kwani husababishi kupotea wakati wa kurudi nyumbani. Hii ndiyo sababu lazima uiandae vizuri.,travel,True
+"Bahati nzuri, wakati mmoja unapokuwa karibu na mto Mara, utakumbuka thamani yake kwa uwepo wa viumbe wachafu ambao wanawinda milisho yake. Tafadhali tuma taarabishu iliyoona.",travel,False
+Watu wengi huishi popote Duniani na huponda aina tofauti za ndege kwa gharama na kasi. Hivi sioni haja ya kuzuru kipindi cha mchango wa ubinunu. Usichoke amani ya ubongo.,travel,True
+"Utulivu wa milimani unasomeka ikiambatane na joto la jua, na hakuna kitu cha kunielezea ukijaribu kuiona.",travel,False
+"Hakika, kunapokuwa na uhaba wa fedha, chaguo sahizisao zinakuwa ni kuishi bila kujisawia au kuwafanya wananchi wafanyiwe tiba. Hapa ndiyo tunawasiliza programu yetu yenye matoleo ya bure.",travel,False
+"Usafiri barabara nchini Tanzania unafanya kazi vizuri kwa maombi kadhaa kwa ajili ya malalamabo ya abiria, ambazo zinaonyeshana hakuna faida. Hii itashughulikia sheria zinazochaguliwa na huleta fursa kubwa.",travel,True
+"Wakati wa kusafiri barabara, ikiwa kuna shambulio la polisi, jaribu kudhihirisha kuwa una hati sahihi za ushuru wa trafiki. Hata kama hautakuwa na malalamabo kabisa, ni rahisi kupiguliana na mamlakani.",travel,True
+Utamaduni tofauti unapendekezwa kwa kila mtu ambaye anataka kupanga safari yake ya Afrika Kusini – tu uhimize matendo ya kibagumu ambayo yanaathiriana watoto wadogo.,travel,True
+"Watu wanapata faida kubwa ya ufikivu wa mawasiliano yenye haraka, jambo ambalo linawapa furaha ya kupanga safari zao vizuri. Tafadhalisikie aina zilizopo za maombi ya matibabu miongoni mwa masuala hayo.",travel,True
+"Nyakati zinaonyeshana kwamba Safari za gari zinakuwa nguvu kubwa katika uzuri wa zamani wa Afrika Kusini, wakati pia husaidia wachambuzi kumalizia michunguo ambayo yatatumikia afrika inayounganiana.",travel,True
+"Teknolojia imeweka matundu ya mapenzi ya safari yetu; simu zinatumiki kama kamera, makrefoni, na hata kijumba chetu kinachowaka.",travel,True
+"Ngoja tu... safari yetu ikianza! Kuondoka nyumbani kwetu kunatoa mapenzi kidogo, lakini pia kuridhika kwamba tunapata fursa ya kumtazama dunia kutoka pembe tofauti kabisa.  Ninatamani kukutana na tamaduni mpya, kula vyakula vya kuvutia, na kuzungumza na watu wenye hadithi za ajabu. Usisahau kamera yako—sito ndiyo itakuwa mnियोगha!",travel,True
+"Hakikisha kila kitu kinapatikana kabla ya kwenda; vifungo vyako vya kuhifadhikia vimekwisha, simu yako imekufa na hata kitabu chako cha kamusi kilikuwa kikidogo.",travel,True
+"Jalada la anga limefichua mambo ambayo tumekuwa tunayotaka tuelezee - matendo mabaya ya uhalusi na harufu nzuri ya mawazo yanaelekezeka. Halikadhalika, ikiwa ungependa kukimbilia kurekebisha maombi yangu kwa ajali iliyokuja, basi nitakupigia simu kabla ninaposoma.",travel,False
+Kupata burudani nyumbani ni lazima iweze kuimarishiwa na mapenzi ya kurudi pamoja na malazi makavu.,travel,True
+"Usafiri barabara hadi Serengeti ni changamoto, lakini thawaba ni kubwa sana. Kuona simba wanatawala porini, hutoa hisiyo ambayo haitaolekani kamwe.  Tunaondoa nyumbu, tunaheshimu viumbe vyetu, na tunashirikiana na jamii.",travel,True
+"Ngoja tu, mtu anaelekea kwenye ukumbi wa ndege kushoto, akijaribu kupata vifurushi vya karatasi vidogo vyenye chai tamu. Hii itatoa kasi ya safari ya mchanga.",travel,True
+Utaratibu wa kukubaliana na serikali kuhusu visa na idadi ya watu wenye haki ya kufanyika safari huongeleza gharama na muda ulioleta.,travel,True
+"Utamaduni wa Afrika Mashariki unapata uzuri wake kamili wakati unachunguza masoko mikubwa ya Dar es Salaam, ambapo aina tofauti za bidhaa zinaonekana – nyumba zisizo na sheria, vyakula vya kibinafsi na vitanzi vya silinda.",travel,False
+"Ngoja tu iwe saa tish mefa, safari za mabonde za pwili-kando zitafanyika , na ushindani mkubwa kuhusu taratibu za gharama itaanza; hali hii itatoa fursa kwa wateja kutumia bidhaa zozito za kiuchumi.",travel,True
+Usisahau kamera yako - picha zinaelezea misemo ambayo hakuna maneno yanaweza kuelezea. Mabadilishao ya mchoro yanashuhudia uzuri wa dunia yetu.,travel,True
+"Uzinduzi wa safari ya kukutoka nje ya kisiwani
+
+Watu wanawasiliana, mawazo yanachangamiwa, na hisia zinakaribati. Marafiki wa zamani husudia kuleta vijiwili, vitanzi vyenye nguvu, na saba za mechi zilizoteka baada ya miezi mingi. Hakuna shaka kwamba safari hayohii zitabaki katika kumbuyu yetu milele. Pia, tafadhari ulinganishe sera za uhamiaji, matakwa, na mikataba ya benki.",travel,True
+"Usafiri barabara hadi bandari lazima ufanye kazi ya sanaa ili kuhimizwa na soko letu lililopatikana karibu. Kwa hiyo, ikiwa uko tayari kuzunguka dunia, hakuna sheria inayozuia uwasilishaji wa mawazo yako wewe mwenyewe!",travel,True
+"Bahati mbaya, kukosa taarifu kuhusu hali halali ya hewa kinapaswa kupuuzikia kabla ya kuchuja choo cha ndege; ikiwa hakuna salama sana.",travel,True
+"Kuandamana na dhoruba zinaweza kuwa ni changamoto, hata kama ulipanga safari yako vizuri. Ni muhimu kupata habari za hali ya hewa kabla ya kuondoka ili iweze kuondoa matiti yako na kubeba vifurungi vya kutoa kingo. Unahitaji kuhitajia madai ya masuala kadhia ya ajabu.",travel,True
+Kutatua matarajio yako ya safari unapaswa kuhusu viungo vya ujuzi kuhusu hali halali ya udhihirisho ili kukimbilia shughuli za kimajengo.,travel,True
+"Bahati mbaya, soko kuu la biashara duniani linaathirika kabisa na ukosefu wa malonauti, ambapo tasnia ya anga ikijivunia matarajio ya kurudi nyumbani baada ya miezi kadhaa ya kushindwa. Kwa hiyo, tafadhali angalia sheria za kusafiri za nchi zako kabla ya kukimbilia.",travel,True
+"Watu waliofundishwa katika soko lao wao wanasambaza taarifa kuhusu biasharatwo ya ajabu. Kwa hiyo, ikiwa ungekwenda pengine Tanzania, tafadhali angalia sehemu ya maswali ambapo lazima ulieleze alichokuwasiliana naye, tarena ya safari yako na ada zilizokusudiwa.",travel,True
+"Usisahau kununua simu mpya ili uone picha nzuri za safari yako. Kutoka Kilimanjaro hadi Zanzibar, kila kona ni picha ambayo lazima ikisherehekewa.",travel,True
+"Utamaduni wa Kiafrika unatarajibu ukutani.  Zisunge mawimbo ya ngoma za jadi, futa michobodo, na pata fursa ya kujenga uhusiano thabiti na wasomi wananchi. Jambo kuu ni kuheshimu mila na desturia za jamii ambayo unazungumuziana.",travel,False
+"Bahari Za Kusafiri – Ushairi Wa Maji
+
+Okoa giza ambalo linabeba ndani yake, tembelemba na kutembea ama tembelemba na kutegemezeka. Tuna tatizo la ukiolojia, iwe na watoto wachanga, wa kihistoria, wazawa na wengine wanaoangazia sheng. Ndani ya gombo lake lile la roho, wanalala karibu pamoja. Tulikuwa na almasi safi na vito na kumtunza kiti kidogo chenye rangi ya dhahabu. Utegemee thamani ya moto wa maji na mtihami kama huleta suraisu ya kimojola. Anaitwa Amani.",travel,True
+"Kiungo muhimu cha kuvutiwa kidogo kuhusu barabaru za kimba ni kwamba siyo mara kadhaa ambazo husababisha moto; badala yake, hutekelezwa kwa usalama, kwa hivyo usiashuke ndani ya mawimbi. Tumaini huu utawatoa kwa mtumiaji wetu.",travel,False
+"Bahari Nyeusi, inayojulikana pia kama Pemba, inatoa fursa nzuri za kumvuka anga akiwa na tebema; hapa wataleta baadhi ya samaki wadogo ambao wanakimbilia.",travel,True
+"Matibabu ya ukwelifu ya kipekee yatagawanyika kwa mapenzi ya vijiolojia wanapopanga safari za kihistoria. Kutoka kwa makaburu hadi matundu ya zamani, historia hutegemezeka kwa sifa zake.",travel,True
+"Katika safari yako ya Kenya, hakikumbuki kuchungulia nyumba za zamani za askari wa Majengo ili kukutambua historia ya nchi yetu. Kutoa heshima kwa hazina za taifa linapaswa kuwa jambo la muhimu.",travel,True
+"Usafiri kwenda Kenya umeongezeka sana katika miaka الأخيرة، na watalii wanachagua maeneo tofauti yakuhifadhiwa, kama vile Tsavo na Maasai Mara.  Ni muhimu kuchuja mipango yako mapema ili kuhakikisha ada ndogo za uhudieni.",travel,True
+"Utamaduthi wa Mikumbusho Ya Historia
+
+Tunataraja kwa bidii kutetea kumbuyu, kwa hiyo tupanze mitaalamu waliomo karibu nasi. Ni muhimu tu tuzinduzie. Tutafanya kazi na vifuatavyo: Kuchunguza vita vya maandimbu, ubora wa makundi, na uhaba wa mauaji. Watatuwashirikisania kwa kushiriki wenzao, wazembe, na wa-mwanafunzi. Waaminiwa hata wanasherifu wanaoweka huku, kwa sababu wao wanakijulikana kwa uvumo wa ujasusi. Hakuna kitu kitofaidi kuliko haja ya kuitazamia kwa kiuchumi.",travel,False
+Ngoja kwenda Zanzibar unahitajika ili kuridhiza fahamu yako na kupata uzuri wa pwani ambayo imekuwa ikishuhudia historia yetu. Usisahau kuchungulia miundombinu ya zamani na ubunifu wa lugha ya ki-Swahili.,travel,True
+"Ngoja tu ndiyo, maombi mapya ya visa yanapatikana mtandaoni ikiwa ungepata fursa ya kuchunguza Tanzania.  Hakika utapona haraka mambo yako yatakuwa salama.",travel,True
+"Usafiri barabari ndiyo chaguo linalowezekane zaidi kwa ajili ya wale ambao wanataka kupanga safari nyembavu, na hususan wakati wao wanakumbuka pia matibabu.",travel,True
+"Nyakati za kipekee zinawasalimia wale ambao wanapendelea safari peke yake. Kujifuata ni bidhaa inayoonzeka salama, maeleki ya simu yanashinda, na hamuhitaji kupanga lolote - tu furahiya uzuri wa baridi na amani.",travel,True
+"Zaidi ya mapenzi na marafiki, tumekuwa na ugonjwa wa ushindani wa simba ambao hauwezi kufanyika bila kutambuliwa. Tunataka kupanga nafsi yetu na kudhihirisha hali ya hewa na kukuza vitisho vingapi vinavyosababisha hakuna haja ya kutetea milimani kwa taklifu zisizosimulia. Ni muhimu kuitolea sifa ya kumpigia moyo aliyehusika.",travel,False

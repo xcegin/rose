@@ -1,0 +1,101 @@
+text,label,passed_revision
+Beri tahu aku status alarm-alarm yang ku punya saat ini.,alarm_query,True
+Apakah alarm rumah sudah terpasang?,alarm_query,True
+Bisa tolong informasikan jadwal alarm saya ya?,alarm_query,True
+Berapa menit lagi sebelum alarm pertama bunyi?,alarm_query,True
+Bisakah kamu lihat daftar alarm yang ku punya? Aku ingin memastikan semuanya benar.,alarm_query,True
+Atur alarm pukul 07:00 setiap hari Senin sampai Jumat.,alarm_query,False
+Tolong daftar semua alarm yang terpasang pada perangkat ini.,alarm_query,True
+Bisakah kamu informasikan kapan alarm selanjutnya akan berbunyi?,alarm_query,True
+Bisakah kamu minta daftar alarm yang aku punya?,alarm_query,True
+bagaimana status alarmku? Apakah semuanya berfungsi dengan baik?,alarm_query,True
+Alarmnya sudah diatur belum ya? Saya ingin memastikan.,alarm_query,True
+Aku ingin mengetahui waktu dari setiap alarm yang terpasang.,alarm_query,True
+Apakah alarm sudah terpasang? Saya ingin tahu kapan alarmnya berbunyi.,alarm_query,True
+Apakah ada alarm yang terpasang untuk hari ini? Tolong beritahu.,alarm_query,True
+"Atur ulang alarmku ya, aku lupa bagaimana caranya.",alarm_query,True
+Apakah ada alarm yang terencana untuk hari ini?,alarm_query,True
+Tolong beritahu jadwal alarmku.,alarm_query,True
+"Apakah ada alarm yang terjadwal hari ini? Kalau ada, tolong beritahu detailnya.",alarm_query,True
+Bisa minta daftar alarm yang akan dibunyikan besok?,alarm_query,True
+Bisakah Anda beritahu saya kapan alarm berikutnya akan berbunyi?,alarm_query,True
+Bisakah kamu daftar semua alarm yang telah aku setel?,alarm_query,True
+Tolong tampilkan semua alarm yang sedang aktif.,alarm_query,True
+Apakah ada alarm yang terjadwal hari ini?,alarm_query,True
+saya mau cek apakah alarm masih berjalan atau tidak.,alarm_query,True
+aku mau cek apakah alarm rumah sudah terpasang.,alarm_query,True
+berikan detail tentang alarm-alarm yang telah dikonfigurasi oleh saya.,alarm_query,True
+tolong tampilkan daftar semua alarm yang sedang tersimpan.,alarm_query,True
+Bisakah kamu informasikan kapan alarm berikutnya akan berbunyi?,alarm_query,True
+Bisa tolong beritahu saya kapan alarm berikutnya akan bunyi?,alarm_query,True
+Apa saja alarm yang terpasang hari ini?,alarm_query,True
+Saya mau cek apakah ada alarm yang belum dinyalakan hari ini.,alarm_query,True
+Aku perlu tahu kapan alarm selanjutnya akan bunyi.,alarm_query,True
+Tolong informasikan status alarm-alarm ku saat ini. Apakah semuanya berfungsi dengan baik?,alarm_query,True
+Apakah ada alarm yang terpasang untuk tanggal ini?,alarm_query,True
+tolong beritahu aku jadwal alarmku saat ini.,alarm_query,True
+Informasikan saja apakah alarm rumah sudah terpasang atau tidak.,alarm_query,True
+Aku lupa kapan alarm terakhir kali ku setel. Bisa bantu diingatkan?,alarm_query,True
+Alarm pukul 7 pagi belum tersimpan ya?,alarm_query,True
+Bisakah tolong daftar semua alarm yang sedang aktif?,alarm_query,True
+Tolong beritahu aku apakah alarm bangun tidur masih berjalan atau tidak.,alarm_query,True
+Apakah alarm bangun tidur sudah terpasang?,alarm_query,True
+Saya ingin mengetahui apakah alarm keamanan sudah diaktifkan atau belum.,alarm_query,True
+"Apakah ada alarm yang terjadwal untuk hari ini? Jika ya, tolong tunjukkan detailnya.",alarm_query,True
+Saya ingin menghapus semua alarm yang tidak berguna. Tolong tunjukkan dulu alarmnya.,alarm_query,True
+Apakah ada alarm yang terjadwal hari ini? Beri tahu saja.,alarm_query,True
+Aku lupa setting alarm terakhir kali. Bisa tolong diingatkan?,alarm_query,True
+Tolong daftar semua alarm yang telah dikonfigurasi oleh saya.,alarm_query,True
+Tolong beritahu saya semua alarm yang sedang aktif.,alarm_query,True
+bisakah kamu informasikan jadwal alarmku saat ini?,alarm_query,True
+Bisakah kamu informasikan tentang alarm-alarm yang telah dikonfigurasi untukku?,alarm_query,True
+Tolong daftar semua alarm yang terdaftar nama saya.,alarm_query,True
+Apakah ada alarm yang belum tersetting? Saya perlu diingatkan.,alarm_query,True
+informasikan detail mengenai setiap alarm yang diprogramkan pada perangkat ini.,alarm_query,True
+Bisakah Anda tunjukkan daftar alarm saya beserta waktunya?,alarm_query,True
+Atur alarm pukul 07.00 agar saya bangun.,alarm_query,False
+Bagaimana status alarm-alamariku saat ini? Apakah semuanya berfungsi dengan baik?,alarm_query,True
+berapa banyak pengingat atau alarm yang tersimpan dalam sistem?,alarm_query,True
+"Apakah alarm rumah sudah diaktifkan? Jika belum, bantu aku buat alarmnya.",alarm_query,True
+Saya lupa kapan alarm terakhir kali saya setel. Bisa tolong diingatkan?,alarm_query,True
+"Alarm saya tidak bunyi, bisa diperiksa apakah alarm masih aktif dan berfungsi dengan baik?",alarm_query,True
+"Apakah ada alarm yang terpasang untuk hari ini? Kalau iya, tolong tunjukkan detailnya.",alarm_query,True
+"Apakah ada alarm yang terpasang untuk hari ini? Kalau iya, tolong beritahu aku.",alarm_query,True
+Saya ingin tahu kapan alarm selanjutnya akan berbunyi.,alarm_query,True
+"Aku lupa, alarm terakhir kali aku setel kapan itu? Tolong diingatkan.",alarm_query,True
+Tolong beritahu aku semua alarm yang sedang aktif.,alarm_query,True
+Bisakah kamu daftar alarm-alarm yang telah ku setel?,alarm_query,True
+Apa saja alarm yang telah saya setel untuk tanggal [tanggal]? (Ganti [tanggal] dengan tanggal spesifik),alarm_query,True
+Saya ingin mengetahui kapan alarm berikutnya akan berbunyi.,alarm_query,True
+Bisakah kamu bantu aku lihat apakah alarm rumah sudah diaktifkan?,alarm_query,True
+Alarm bangun tidur belum dinyalakan. Tolong nyala kan ya.,alarm_query,True
+Atur alarm bangun pukul 07.00 ya. Berapa jumlah total alarm yang telah saya buat?,alarm_query,True
+Bisakah Anda menunjukkan jadwal alarm saya saat ini?,alarm_query,True
+bagaimana status alarm yang sudah ditetapkan sebelumnya?,alarm_query,True
+"Aku lupa kapan alarm terakhir aku setel, diingatkan dong.",alarm_query,True
+bisakah kamu daftar semua alarm yang telah dikonfigurasi olehku?,alarm_query,True
+Saya ingin mengetahui apakah alarm rumah sudah terpasang.,alarm_query,True
+Tolong tunjukkan semua alarm yang sedang aktif atau terdaftar nama saya.,alarm_query,True
+Apakah ada alarm yang terjadwal untuk malam ini?,alarm_query,True
+Bagaimana status alarm saya saat ini? Apakah semuanya berfungsi dengan baik?,alarm_query,True
+"Aku lupa, alarm terakhir kali aku setel itu kapan?",alarm_query,True
+Apakah ada alarm yang belum dipasang?,alarm_query,True
+Saya ingin tahu kapan alarm berikutnya akan berbunyi.,alarm_query,True
+Aku ingin mengetahui apakah alarm keamanan telah ditetapkan.,alarm_query,True
+Bisakah tolong tunjukkan semua alarm yang sedang aktif?,alarm_query,True
+Apa saja alarm yang sedang aktif?,alarm_query,True
+Aku ingin mengetahui kapan alarm terakhir kali diaktifkan.,alarm_query,True
+ceritakan alarm-alarm yang telah aku setel sebelumnya.,alarm_query,True
+Tolong daftar semua alarm yang telah saya buat.,alarm_query,True
+tolong daftar semua alarm yang terpasang.,alarm_query,True
+"Apakah alarm sudah terpasang? Kalau iya, kapan waktunya?",alarm_query,True
+Bisakah Anda tunjukkan daftar alarm yang telah saya buat?,alarm_query,True
+Bagaimana cara melihat kembali alarm yang pernah aku buat sebelumnya?,alarm_query,True
+Saya ingin tahu apakah alarm keamanan rumah sudah dikonfigurasi dengan benar.,alarm_query,True
+bisakah kamu informasikan jadwal alarmku sekarang?,alarm_query,True
+Saya ingin mengetahui kapan alarm berikutnya akan bunyi.,alarm_query,True
+Bisakah Anda tampilkan daftar alarm yang telah saya buat?,alarm_query,True
+Apa saja alarm yang dijadwalkan pada pukul 07.00?,alarm_query,True
+"Apakah ada alarm yang terjadwal untuk hari ini? Kalau ada, bisikin waktunya ya.",alarm_query,True
+Tolong daftar semua alarm yang sedang aktif.,alarm_query,True
+Atur alarm pukul 07.00 ya.,alarm_query,False

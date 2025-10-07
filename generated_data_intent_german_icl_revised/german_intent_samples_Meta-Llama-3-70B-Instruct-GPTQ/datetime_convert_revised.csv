@@ -1,0 +1,101 @@
+text,label,passed_revision
+Wieviele Stunden Unterschied gibt es zwischen der Mitteleuropäischen Sommerzeit (MESZ) und der Pacific Standard Time (PST)?,datetime_convert,True
+Kannst du mir sagen wie spät es in Rio de Janeiro ist wenn es hier acht Uhr früh ist,datetime_convert,True
+Wie viel Stunden Zeitdifferenz gibt es zwischen Tokio und München?,datetime_convert,True
+um welche uhrzeit wäre es in rio de janeiro wenn es hier zehn uhr abends ist,datetime_convert,True
+Umrechnen Sie bitte die Zeit von Tokio auf die deutsche Zeit.,datetime_convert,True
+"Wie viel Uhr wäre es in Rio de Janeiro, wenn es hier drei Uhr nachmittags ist",datetime_convert,True
+Wann würde es sein wenn man von der britischen Sommerzeit auf die Mitteleuropäische Zeit umschaltet?,datetime_convert,True
+wie spät ist es in sydney wenn es hier neunzehn uhr ist,datetime_convert,True
+Umrechne die Zeit von Greenwich Mean Time plus fünfhundertvierzig Minuten nach Tokyo Standard Time!,datetime_convert,True
+Ändere die Zeitzone von UTC-5 auf MEZ,datetime_convert,True
+Kannst du mir sagen wie spät es ist wenn es hier neunzehn Uhr ist in Dubai,datetime_convert,True
+Wenn es hier zehn Uhr abends ist wie spät ist es dann in Sydney,datetime_convert,True
+Ändere die Zeitzone von MEZ auf PST.,datetime_convert,True
+Um welche Uhrzeit ist es in Rio de Janeiro wenn es hier zehn Uhr abends ist?,datetime_convert,True
+Um wie viel Uhr ist es in Tokio wenn es hier zehn Uhr abends ist,datetime_convert,True
+Bitte berechne den Zeitunterschied zwischen Indischer Standard-Zeit und Zentral-afrikanischer Zeit!,datetime_convert,True
+Um welche Uhrzeit ist es in Dubai wenn es hier neunzehn Uhr ist,datetime_convert,True
+in welchem zeitversatz liegt san francisco im vergleich zu münchen,datetime_convert,True
+Ändere die Zeitzone von London auf Tokio,datetime_convert,True
+"Wenn es hier zehn Uhr vormittags ist, wie spät ist es dann in Buenos Aires?",datetime_convert,True
+"Kannst du mir sagen, wie spät es wäre, wenn es hier drei Uhr nachmittags ist, in Rio de Janeiro?",datetime_convert,True
+In Madrid ist es gerade fünfzehn Uhr - wie spät ist es dann in Rio de Janeiro?,datetime_convert,True
+In welchem Zeitraum liegt die Ortszeit von Rio de Janeiro im Vergleich zur deutschen Zeit,datetime_convert,True
+Umrechnen Sie die Zeit von der Pazifischen Zeitzone in die Mitteleuropäische Zeitzone.,datetime_convert,True
+Wie viel Uhr wäre es in Sydney wenn es hier neunzehn Uhr abends ist?,datetime_convert,True
+Um wie viel Uhr ist es in Los Angeles wenn es hier neun Uhr vormittags ist,datetime_convert,True
+In welcher Zeitzone sind wir gegenwärtig? Bitte konvertieren Sie auf unsere lokale Zeit.,datetime_convert,True
+Bitte berechnen Sie den Zeitunterschied zwischen Tokio und London,datetime_convert,True
+Wie viel Uhr ist es in Sydney wenn es hier drei Uhr nachmittags ist,datetime_convert,True
+Wieviele Stunden Unterschied gibt es zwischen der Zeitzone GMT+1 und GMT-5?,datetime_convert,True
+"Wie viel Uhr ist es in Sydney, wenn es hier neun Uhr vormittags ist?",datetime_convert,True
+"Wie viel Uhr wäre es in Tokio, wenn es hier neunzehn Uhr fünfundvierzig ist",datetime_convert,True
+Um wie viel Uhr ist es in Paris wenn es hier acht Uhr abends ist?,datetime_convert,True
+Ändere die Zeitzone von Paris auf Tokio,datetime_convert,True
+"Kannst du mir sagen, wie spät es um fünfzehn Uhr in Moskau ist?",datetime_convert,True
+"Wann würde es in Los Angeles sein, wenn es hier acht Uhr morgens ist",datetime_convert,True
+Ändern Sie die Zeitzone von Paris auf Athen,datetime_convert,True
+änderen Sie die Zeitzone von Amsterdam auf die von Bangkok,datetime_convert,True
+"Kannst du mir sagen, wie viel Uhr es in Sydney ist, wenn es hier achtzehn Uhr abends ist?",datetime_convert,True
+Ändern Sie die Zeitzone von Paris auf Tokio,datetime_convert,True
+Errechnen Sie den Zeitunterschied zwischen der britischen und der russischen Zeitzone.,datetime_convert,True
+Errechne den Zeitunterschied zwischen London und Rio de Janeiro.,datetime_convert,True
+"Kannst du mir sagen, wie spät es um fünfzehn Uhr in Deutschland ist, wenn es hier zehn Uhr vormittags ist?",datetime_convert,True
+Ändere die Zeitzone von Paris auf Sydney,datetime_convert,True
+konvertiere die zeit von paris nach new york,datetime_convert,True
+Änder die Uhrzeit von Tokio auf München.,datetime_convert,True
+Ändern Sie die Uhrzeit von Los Angeles auf die europäische Sommerzeit.,datetime_convert,True
+"Wie viel Uhr ist es, wenn es hier fünfzehn Uhr ist und ich will wissen, wie spät es dann in Rio de Janeiro ist",datetime_convert,True
+In welchem Zeitunterchied liegt San Francisco im Vergleich zu Berlin,datetime_convert,True
+Könnten Sie mir sagen wie spät es um zehn Uhr vormittags in Madrid ist im Vergleich zu Berlin?,datetime_convert,True
+"Wie viel Uhr ist es in New York, wenn es hier drei Uhr nachmittags ist",datetime_convert,True
+Wie viel Uhr ist es in Sydney wenn es hier drei Uhr nachmittags ist?,datetime_convert,True
+Um wie viel Uhr ist es in Rio de Janeiro wenn es hier zehn Uhr abends ist,datetime_convert,True
+Kannst du mir sagen wie spät es ist wenn es hier neun Uhr vormittags ist in Sydney,datetime_convert,True
+Wieviele Stunden Unterschied gibt es zwischen London und Los Angeles wenn es dort elf Uhr vormittags ist,datetime_convert,True
+"Um welche Uhrzeit würde es sein, wenn es hier zehn Uhr abends ist und ich möchte wissen, wie spät es dann in Sydney wäre",datetime_convert,True
+"Wenn es jetzt neun Uhr früh ist in Paris, wie spät ist es dann in Buenos Aires?",datetime_convert,True
+"Kannst du mir sagen, wie spät es um fünfzehn Uhr in Tokio ist",datetime_convert,True
+Umrechnen Sie bitte die Uhrzeit von MEZ auf PST,datetime_convert,True
+"Wenn es gerade zehn Uhr abends ist, welche Zeit hat man dann in Sydney?",datetime_convert,True
+"Wie viel Uhr wäre es in Sydney, wenn es hier acht Uhr morgens ist?",datetime_convert,True
+"Um welche Uhrzeit würde es sein, wenn man von Paris nach Tokio reist",datetime_convert,True
+"Wenn es gerade neunzehn Uhr fünfundvierzig in Moskau ist, welche Uhrzeit hat man dann in Paris",datetime_convert,True
+"Könnten Sie mir sagen, wie spät es in Paris ist, wenn es hier zehn Uhr abends ist?",datetime_convert,True
+Wie viel Uhr ist es in Sydney wenn es hier zehn Uhr abends ist?,datetime_convert,True
+Wenn es jetzt zehn Uhr abends in Deutschland ist wie spät ist es dann in Kalifornien,datetime_convert,True
+"Um welche Uhrzeit wäre es in Sydney, wenn es hier zehn Uhr abends ist",datetime_convert,True
+Ändere die Zeitzone von UTC-5 auf CST,datetime_convert,True
+"Wie viel Uhr wäre es in Rio de Janeiro, wenn es hier neunzehn Uhr ist?",datetime_convert,True
+"Kannst du mir sagen, wie spät es um einundzwanzig Uhr in Moskau ist, wenn es hier neunzehn Uhr ist?",datetime_convert,True
+"Wie viel Uhr wäre es in Rio de Janeiro, wenn es hier neunzehn Uhr abends ist",datetime_convert,True
+"Wenn es hier ein Uhr ist, wie spät ist es dann in New York?",datetime_convert,True
+"Wieviele Stunden muss ich addieren, wenn ich von London nach Bangkok reise",datetime_convert,True
+Wie spät ist es in Dubai wenn es hier fünf Uhr nachmittags ist,datetime_convert,True
+"Wenn es gerade neunzehn Uhr ist, wie spät ist es dann in Buenos Aires",datetime_convert,True
+Um wie viel Uhr ist es in Rio de Janeiro wenn es hier achtzehn Uhr ist,datetime_convert,True
+Ändern Sie die Uhrzeit von der China-Standard-Zeit in die Indisch-Pazifik-Zeit.,datetime_convert,True
+Konvertiere die Uhrzeit von MEZ auf PST,datetime_convert,True
+Konvertiere die Uhrzeit von London nach Moskau,datetime_convert,True
+Ändere die Zeitzone von UTC+1 auf CST,datetime_convert,True
+"Könnten Sie mir sagen, wie spät es in Paris ist, wenn es hier neunzehn Uhr fünfundvierzig ist",datetime_convert,True
+Ändere die Uhrzeit von Greenwich Mean Time auf Central European Time um!,datetime_convert,True
+Änderen Sie die Zeitzone von Paris auf Tokio.,datetime_convert,True
+"Kannst du mir sagen, wie spät es um drei Uhr nachmittags hier ist, wenn man es mit der Zeit in Dubai vergleicht",datetime_convert,True
+"Wie viel Uhr ist es in Tokio, wenn es hier viertel vor drei ist?",datetime_convert,True
+"Kannst du mir sagen, wie spät es in Paris ist, wenn es hier zehn Uhr dreißig ist",datetime_convert,True
+Wie viel Uhr ist es in Sydney wenn es hier zehn Uhr abends ist,datetime_convert,True
+"Um wie viel Uhr würde es in Sydney sein, wenn es hier zwölf Uhr mittags ist",datetime_convert,True
+Umrechne die Zeit von New York auf Berlin.,datetime_convert,True
+Um welche Uhrzeit ist es in Tokio wenn es hier fünf Uhr früh ist,datetime_convert,True
+"Kannst du mir sagen, wie spät es in Rio de Janeiro ist, wenn es hier zehn Uhr abends ist?",datetime_convert,True
+"Wenn es hier neunzehn Uhr ist, wie spät ist es dann in Sydney?",datetime_convert,True
+Bitte erkläre mir den Zeitunterschied zwischen MEZ und PST,datetime_convert,True
+Ändern Sie die Zeitzone von Paris auf Tokio.,datetime_convert,True
+Konvertieren Sie die Uhrzeit von GMT +1 auf CST.,datetime_convert,True
+"Kannst du mir sagen, wie viel Uhr es in Sydney ist, wenn es hier zehn Uhr abends ist",datetime_convert,True
+"Wie viel Uhr ist es in Sydney, wenn es hier zehn Uhr abends ist?",datetime_convert,True
+"Um welche Uhrzeit würde es in Paris sein, wenn es hier fünfzehn Uhr ist?",datetime_convert,True
+Konvertiere die Uhrzeit von GMT+2 zu CST,datetime_convert,True
+"Kannst du mir sagen, wenn es hier fünfzehn Uhr ist, wie viel Uhr ist es dann in Sydney",datetime_convert,True

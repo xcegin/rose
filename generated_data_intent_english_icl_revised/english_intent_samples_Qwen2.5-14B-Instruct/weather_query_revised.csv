@@ -1,0 +1,101 @@
+text,label,passed_revision
+do you think sunny skies will dominate throughout next weekend,weather_query,True
+should I expect sunny skies this afternoon,weather_query,True
+do we have any thunderstorms predicted over the weekend,weather_query,True
+"i'm planning a picnic later, can you confirm we won't get rained out",weather_query,True
+should I prepare for strong winds when heading out sailing over the weekend?,weather_query,True
+do we expect any thunderstorms later tonight or early morning hours?,weather_query,True
+should i prepare for strong winds or heavy rains over the holiday period?,weather_query,True
+i'm planning a picnic; can you confirm whether Friday's weather looks good?,weather_query,True
+should I bring an umbrella based on today’s forecast,weather_query,True
+can you give me an update on the temperature expected for next Tuesday?,weather_query,True
+should I pack an umbrella when leaving home now,weather_query,True
+what temperature range should I anticipate over the next few days?,weather_query,True
+"i'm planning a picnic, how's the outlook looking?",weather_query,True
+can you give me an update on the current temperature and humidity levels,weather_query,True
+will it snow tomorrow morning,weather_query,True
+should I expect any thunderstorms later tonight,weather_query,True
+will it snow tomorrow morning or stay clear?,weather_query,True
+would you mind checking the humidity levels for indoor activities preparation?,weather_query,True
+can we expect sunny skies this weekend,weather_query,True
+"i'm planning a picnic this weekend, can you confirm we won't get rained out?",weather_query,True
+would wearing shorts be comfortable given the expected high temperatures?,weather_query,True
+do you think it's going to stay dry throughout the day here in phoenix?,weather_query,True
+should I pack an umbrella just in case when heading out later?,weather_query,True
+do you know how much precipitation we're expecting this weekend,weather_query,True
+will it snow tomorrow morning or can I plan to walk outside without worrying,weather_query,True
+do you have any idea how windy it's going to get over the holidays?,weather_query,True
+what’s the humidity level expected to be like later tonight?,weather_query,True
+can you give me an update on the current weather situation,weather_query,True
+do you think it'll stay dry enough for us to have our outdoor movie night tonight,weather_query,True
+should I expect sunny skies or clouds when planning my outdoor picnic next Tuesday,weather_query,True
+would you say the humidity levels will remain comfortable during outdoor activities?,weather_query,True
+can you give me an update on the current humidity levels,weather_query,True
+should i expect any thunderstorms tonight?,weather_query,True
+do we expect any thunderstorms next week?,weather_query,True
+are there any severe storm warnings issued for tonight's travel plans?,weather_query,True
+do you think it's going to stay dry throughout this afternoon or might I get caught out in the rain?,weather_query,True
+will it snow this weekend where I live,weather_query,True
+do you think it's going to storm later tonight,weather_query,True
+would wearing just a t-shirt suffice given the expected temperature rise?,weather_query,True
+do we have any thunderstorms predicted over the holiday period,weather_query,True
+can you provide an update on the current weather situation,weather_query,True
+would you say it's likely enough sunshine so I could enjoy reading outside?,weather_query,True
+can you give me an update on the temperature right now,weather_query,True
+would you say the humidity levels will make the air feel muggy during afternoon commutes?,weather_query,True
+would wearing shorts be appropriate given the expected temperatures for Saturday,weather_query,True
+should i bring an extra coat just in case it gets chilly tonight?,weather_query,True
+i'm planning a picnic next Tuesday; can I count on good weather then?,weather_query,True
+"i'm planning an outdoor event next Tuesday, can I count on good weather?",weather_query,True
+should I expect sunny skies or clouds when planning our picnic later this month?,weather_query,True
+i'm planning a picnic later; can you confirm if it's going to stay dry,weather_query,True
+should I expect any thunderstorms this evening when planning outdoor activities?,weather_query,True
+"i'm planning a picnic next Tuesday, can you confirm no heavy rains expected?",weather_query,True
+should I bring an umbrella when heading out later?,weather_query,True
+will it snow tomorrow morning?,weather_query,True
+"i'm planning an outdoor event next wednesday, can you give me the temperature range?",weather_query,True
+should I plan on using the air conditioner later today based on how hot it’s supposed to get?,weather_query,True
+should I pack an umbrella based on Monday’s forecast?,weather_query,True
+will it snow tomorrow morning where we live,weather_query,True
+will it snow this weekend where we live,weather_query,True
+would it be wise to carry an umbrella while going outdoors?,weather_query,True
+what's the likelihood of clear skies during the weekend,weather_query,True
+"i'm planning an outdoor event next weekend, can you give me an idea of the upcoming weather?",weather_query,True
+do we expect any thunderstorms next Tuesday afternoon?,weather_query,True
+should I carry an umbrella when going out later tonight?,weather_query,True
+can you give me an update on the temperature for this afternoon,weather_query,True
+i'm planning a picnic; could you confirm if there's any chance of thunderstorms?,weather_query,True
+do you think i'll get wet walking home without an umbrella later tonight?,weather_query,True
+can you give me an update on the current temperature outside?,weather_query,True
+should I pack sunscreen or just rely on wearing layers based on your prediction?,weather_query,True
+can we expect any thunderstorms this weekend,weather_query,True
+do I need sunscreen when going outside this afternoon,weather_query,True
+do we expect any significant changes in wind speed this weekend,weather_query,True
+do you think I'll need an umbrella during my lunch break based on today's predictions?,weather_query,True
+do we expect any storms this weekend?,weather_query,True
+can you give me an update on the temperature for this weekend,weather_query,True
+can we expect sunshine this afternoon,weather_query,True
+should i bring an extra jacket just in case it gets cold tonight,weather_query,True
+should I bring an umbrella based on the current outlook,weather_query,True
+what's the humidity level expected to be like over the next few days,weather_query,True
+can we expect sunny days this weekend,weather_query,True
+can you give me an idea of the temperature changes expected next month,weather_query,True
+do you think i'll need sunscreen when heading outside later?,weather_query,True
+can you give me an update on the current wind speed?,weather_query,True
+what was the highest recorded temperature yesterday?,weather_query,True
+can you give me an update on the current temperature outside,weather_query,True
+"i'm planning a picnic next weekend, can you predict any significant changes in the weather?",weather_query,True
+"i'm planning a picnic this weekend, how's the outlook?",weather_query,True
+do we have a high probability of thunderstorms later tonight?,weather_query,True
+can you provide an update on the current humidity levels?,weather_query,True
+what’s the temperature expected to drop down to overnight?,weather_query,True
+can we expect clear skies tonight,weather_query,True
+should I expect sunny skies or cloudy days next Tuesday?,weather_query,True
+will there be any snow expected tomorrow morning,weather_query,True
+i'm planning a picnic next wednesday; could you give me an idea of whether it's going to stay dry?,weather_query,True
+"i'm planning an outdoor event next weekend, can you give me a heads up on the weather outlook?",weather_query,True
+"i'm planning a picnic next week, can you confirm no heavy rainfall expected then?",weather_query,True
+do you think i'll get wet walking home without an umbrella later?,weather_query,True
+are there going to be strong winds later tonight?,weather_query,True
+can you give me an update on the current temperature,weather_query,True
+can you give me an update on the temperature this evening,weather_query,True

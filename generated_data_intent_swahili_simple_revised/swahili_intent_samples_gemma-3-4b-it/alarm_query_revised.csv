@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Unangalia kama kulikuwa na taarifa ya saa ili siku ya [insert date here]? (e.g., Unangalia kama kulikuwa na taarifa ya saa ili siku ya Novemba 20?)",alarm_query,True
+Ungetusaidieni kuuliza je kuna saa imeweka kwa tarehe Novemba 27. Ni muhimu sana.,alarm_query,True
+Naenda kufanya kazi.  Unaweza kuninunulia maelezo kuhusu hali ya saa yangu - niliwasha kwa wakati wowote?,alarm_query,True
+"Nina wasiwasi sana, je unaweka taarifa ya saa kwa kesho? Tafadhali niombeni.",alarm_query,True
+"Naona kwamba wewe unapaswa kukimbia siku ya Jumamosi, je unaonana taarifa kuhusu kuwepo kwa hisia yoyote ya usiku?",alarm_query,True
+Nahitajibu – je una taarifa iliyowekwa tayari kwa sasa?,alarm_query,True
+"Nina wasiwasi sana, je umeweka tahakisi kwa leo?",alarm_query,True
+"Samahani, najisifuaje – je ulikuwa na mipango ya taarifa kwa saa za usiku zilizopangwa?",alarm_query,True
+"Nina wasiwasi kidogo, naenda kufanya kazi kesri. Je ungetaangazia ikiwa kuna taarifa ya saa ili kwangu?",alarm_query,True
+"Ninahitaji kufahamu ratiba yetu nzima.  Niweze hakikisha, je ulikuoni taarifa yoyote ya saa za kutuliza iliwezekane?",alarm_query,True
+Nataka kujua ikiwa nimesahau kuwasha saa kwake kesho usiku.  Ni lini ilikuwa limeawashika?,alarm_query,True
+Je kuna taarifa ya saa ili kwa kesho?,alarm_query,True
+"Nimefurahi kuwa nina tafakari, je unaweza kuninunulia taarifa ya saa iliyo weka kwa tarehe [ingiza tarehe hapa]?",alarm_query,True
+Unaweza nazurisha wewe jambo muhimu - Je unajizuia kukimbilia wakati wowote mara moja?,alarm_query,True
+"Nimeamua kuomba msaada, naweza kujua kama kulikuwa na saa imeweka kwa tarehe [insert date here]?",alarm_query,True
+Nimeambiwa kuangalia kama kulikuwa na saa ya kuzimu. Tafadhali niambare ikiwa ilipowekewa.,alarm_query,True
+"Samahani, naomba kuulizana… Taarifa yoyote ikiandaa ili iweze kukushangaza kesho?",alarm_query,True
+Je kuna taarifa ya saa za kutuliza kwa kesho?,alarm_query,True
+Unasemaje kuhusu saa hiyo? Je imewekewa mara gani?,alarm_query,True
+Ni muhimu sana… niambie ikiwa kuna dakika zilizowekewa timinazi kwa wakati huu au siku zijavyo.,alarm_query,True
+"Nina wasiwasi sana, naomba nijue kama kulikuwa na taarifa yoyote ya saa iliyowekwa leo usiku.",alarm_query,True
+"Nina wasiwasi sana, naomba nijue kama amelala tayari leo hii ana sauti ya tahakiki.",alarm_query,True
+Je kuna taarifa ya saa ya kupiga simu iliyowekwa kwa siku hii?,alarm_query,True
+Nina wasiwasi kidogo. Je unawezaje kuangalia kama kulikuwa na saa zilizowekwa kwa siku hii?,alarm_query,True
+Nahitaji kujua... je unaomba saa ili iweze kukujia leo?,alarm_query,True
+Je kuna taarifa ya saa za kupiga alama kwa kesho?,alarm_query,True
+"Nina wasiwasi kidogo, naomba nijue kama kulikuwa na taarifa iliyowekwa kwa leo.",alarm_query,True
+"Nina wasiwasi sana, je unaweka taarifa ya saa kwa kesho?",alarm_query,True
+Nataka kujua ikianguka lini saa ile tulizungumzia. Je imewekwa?,alarm_query,True
+Unazungumza kwangu ama kuna taarifa ya saa iliyo weka jana mchana?,alarm_query,True
+Tahakiki tafadhali: Ni muhimu kwangu kutambua iwapo kuna saa imewekwa kwa saa [Insert Time Here]. Asante.,alarm_query,True
+Naomba kuulizeni:  Ni sahihi kwamba saa ya kuzimu imeimarishwa kwa tarehe [insert date here]?,alarm_query,True
+"Nina wasiwasi kidogo, naenda kukimbia mapema leo. Je unaweza kuangalia ikiwa imewekewa taarifa ya saa za kutuliza?",alarm_query,True
+Unajua je saa zangu zinaonyesha wakati gani utakuwa tayari kufunga kazi kesho jioni?,alarm_query,True
+"Mimi napanga kwenda safari jana, nakumbuka mwanangu alisema angali kusubiri tozeo la mawasiliano - Je huwauna hali ya kukinga?",alarm_query,True
+"Samahani, nakwenda kuondoka, na nitarudi nyumbani jioni.  Je unaangalilia, ni wamethibitisha kuwa saasaa zimewekwa kwangu kwa saa tatu usiku?",alarm_query,False
+Ninauliza je unaweka taarifa ya saa ili lini?,alarm_query,True
+Nina wasiwasi kuhusu siku hii. Je unaweza nazima saa ili iwe imeweka tena kesho?,alarm_query,True
+Ninahitaji uhakikisho. Niliuliza kuhusu saa ya kuzimu - ni tayari imewekewa?,alarm_query,True
+Ninajifunza kuongea Swahili vizuri zaidi.  Je unaweza kunielezea jinsi ungeuliza kuhusu taarifa ya saa ili? (Can you explain how one would ask about an alarm setting?),alarm_query,True
+Ninauliza: Je umeweka taarifa kwetu kwa kesho?,alarm_query,True
+Nahitaji kujua kama nilikuwa nimetumia saa ili kuwezaje kupata wakati wa safari yangu kesho. Tafadhali niambare.,alarm_query,True
+Ninajifunza kurudi nyuma kwenye kile nililikuwa ninachofikiria siku ya Krismas iliyopita; huandika tu ili nijutie malalamiko ya maudhi au sheria zinazotuzuia kutafuta taarifa ya muda fulani?,alarm_query,False
+"Unasemaje kuhusu kesho, ni dakika ngapi za saa zilizotawanyika na je ukiweza kutoa habari kwangu?",alarm_query,True
+"Nahitaji kujua mara moja: Je, taarifa za saa ziko tayari kwa Januari 27th?",alarm_query,True
+Nimefuta kalenda yangu. Tafadhali niambare kama ilikuwa na saa yoyote iliyowekwa kwa tarehe [insert date here]?,alarm_query,True
+Unajua je saa ya kuzimu iliweka alama leo au kesho? Nataka kujue.,alarm_query,True
+Mimi na rafiki zangu tunatoka nyumbani tukisherekea siku moja maalum. Nahitaji kujua ni wakati gani uliwekewa taarifa ya saa ili.,alarm_query,False
+Ungetusaidie kuulizana kwamba taarifa ya saa iliyo wamekataa ili iwasome kwa sasa? Je uliweka saa yoyote mapema?.,alarm_query,True
+"Nataka kujua ikianguka wakati gani, je unaomba angalia kama kuna taarifa ya saa imewekewa kwa leo?",alarm_query,True
+"Ninahitaji kupata habari kuhusu saa, je iko wamethibitisha kuwa imewekwa kwa wakati wowote leo?",alarm_query,True
+"Ninauliza, je umeweza kuweka taarifa ya saa ya kupinga simu kwa kesho?",alarm_query,True
+"Nina wasiwasi kidogo, naenda kufanya kazi kesho. Je unaweza nazimecheck ikiwa nimeseti saa?",alarm_query,True
+Ninataka kusafiri jana lakini siamini sijui ambalo lilitokea. Naeleza wewe ama kuna taarifa za saa zilizowekewa kabla ya jana?,alarm_query,True
+"Unaweza nijibu, je kuna alama (alarm) iliyowekewa ili iwezefanye kazi Jumatatu ijayo?",alarm_query,True
+Ninahitaji usaidizi - najiuliza mara tatu tu.  Ni lazima nijue kama ada ya saa zilijaa kwa tarehe Novemba 27th. Unaweza kuninunulia habari za dakika chache?,alarm_query,True
+"Nahitajua ikianguka lini, ni taarifa ya saa gani imeweka kwenye siku [insert date here]? (e.g., Nahitajua ikianguka lini, ni taarifa ya saa gani imeweka kwenye siku Januari 20th?)",alarm_query,True
+"Mimi nataka kujua: je ulikuwa mwanamke au mvulana aliyeweza kuweka saa? Na pia, ni lini walifikiri waweze kuwa wamefanyia kazi hiyo?",alarm_query,True
+Nahitaji kujua: Tafadhali niambari ikiwa imewekwa taarifa yoyote ya saa kwa ajili ya Novemba 27.,alarm_query,True
+Nahitaji kujua… je unaomba taarifa ya saa kwa tarehe [insert date]?,alarm_query,True
+Je kuna taarifa ya saa ya kupiga simu imefichwa kwa siku hii?,alarm_query,True
+Unazungumza kuhusu taarifa - ni zimewekewa lini au kwa nini?,alarm_query,True
+Ni wazi je taarifa ya saa ili imeketiwa kwa tarehe hii au tarehe nyingine?,alarm_query,True
+Natuhumi kwamba nililipa saa za kutuliza kwa kesho lakini si nina uhakika. Unaweza nazingatia hali halisi?,alarm_query,True
+Tafadhali nifikirie… Je saa imeweka kwenye simu yangu kwa jumatatu ijumaa? Ni muhimu sana.,alarm_query,True
+"Naona mabadiliko kwenye kalenda yangu, ninauliza – Je ulikuwa na mpango wa kupigia simu katika tarehe hii?",alarm_query,True
+"Samahani, naomba nijue kama kulikuwa na taarifa ya saa iliyowekwa leo usiku?",alarm_query,True
+Je kuna taarifa ya saa iliyowekwa kwa siku hii?,alarm_query,True
+Naomba nijue ni aliyeweza kuweka taarifa ya saa ili – halafu nitaweza kuulizana kuhusu siku yake.,alarm_query,True
+Naomba kuulizeni – je kuna faili au taarifa kuhusu saa iliwekwa lini? Tafadhali ni muhimu sana.,alarm_query,True
+Unaweza nijibu: Je unaukariri taarifa yoyote itakayotang’azwa leo?,alarm_query,True
+Unazungumzia safari yetu Jumatatu. Tafadhali nijue je kuna taarifa ya saa ili imeweka kwa safari hiyo.,alarm_query,True
+Je kuna taarifa ya saa moja iliyowekwa kwa tarehe kesho?,alarm_query,True
+"Sawa, najiuliza mara nyingine tena: Je unajua ikiwa kuna taarifa ya saa yoyote imewekwa kwa [ingiza muda hapa] mwishoni mw wiki?",alarm_query,True
+Nina wasiwasi sana. Je umeweka taarifa ya saa ya kuzimu lini?,alarm_query,True
+Ni muhimu sana kwangu kuthibitisha kwamba taarifa ya saa bado ikikoexist kwa wakati huu. Nifanyeje?,alarm_query,True
+Tafadhali angalia: Nilisema ninahitaji saa ili kukumbusha shilingi mapopo kesho saa mbili asubuhi. Iko haiingii?,alarm_query,True
+"Nimepoteza simu yangu, ningependa kujua kama kulikuwa na taarifa ya saa ili iliyowekewa jana.",alarm_query,True
+Nahitajui ikiwa imewezeshwa saa gani kwa kesho. Tafadhali niambare.,alarm_query,True
+Mimi nataka kuzingatia mipango yangu.  Naomba nijue kama kuliko seti saa yoyote kwangu leo au kesho.,alarm_query,True
+Je kuna taarifa ya saa iliyowekwa kwa tarehe kesho?,alarm_query,True
+"Najua unatumia taarifa...  Ni muhimu kujua, je iko zimetengenezwa kwa siku hii?",alarm_query,True
+Unajua je kuna saa za kutuliza zimetengenezwa kwa ajili ya usiku wa Jumamosi? Tafadhali niambie.,alarm_query,True
+Ninauliza: Je umeweka saa za kulinda (alarm) kwa siku leo?,alarm_query,True
+Je kuna taarifa ya saa iliwekeka kwa siku hii?,alarm_query,True
+"Nimejiandaa kwenda safari, nataka kujua kama ilikuwa imeweka saa za kutuliza kwa siku ya tarehe [insert date here].",alarm_query,True
+Ninauliza: Je umeweka alama za sauti kwa kesho?,alarm_query,True
+"Ni muhimu sana. Niandikieni kipekee, je kuna maalumu wa saa kwenye kalanda yangu kwa saa mbilli asubuhi kesho?",alarm_query,True
+Unajua ikiwa kuna saa iliyowekewa ili nijue lini nisaidike? Je ndiyo au la?,alarm_query,True
+"Nina wasiwasi sana, je umeweza kuweka taarifa ya saa ili nipate arifu? Ni lini itachomozeana?",alarm_query,True
+Unazungumza kuhusu dakika ngapi za kuwasho au saa gani ziliwekewa?  Ninataka kujua.,alarm_query,True
+Je unajua sala za asubuhi zimeprogramishwa kwenye simu? Ni siku naitazamo leo.,alarm_query,True
+Naomba habari: Je ulikuwa umeweka taarifa ya saa kwa tarehe hii?,alarm_query,True
+Nimepoteza kumbukumbu yangu. Tafadhali niambare ikiwa kulikuwa na taarifa yoyote ya saa iliyowekewa.,alarm_query,True
+"Nimefanya mpango wa muhimu kesri, ninauliza je unasema niwe nazingatia ikiwa tuna kipigo cha ghafla?",alarm_query,True
+"Nahitaji kujua ikianguka lini, je unaomba amri ya kuwacha taarifa za saa ya kupiga simu?",alarm_query,True
+Nahitaji uhakikisho - ni wazi kwamba saa imeweka kwa tarehe yetu? Tafadhali onyesha.,alarm_query,True
+Unaelewa je anaendelea kutumia saa ili? Je ulijadiliwa siku yoyote maalika?,alarm_query,True
+"Unaangazia kama kulikuwa na arifa ya saa imepangwa kwa tarehe [insert date]? (e.g., Unaangazia kama kulikuwa na arifa ya saa imepangwa kwa tarehe Januari 27?)",alarm_query,True
+Unaweza nifafanue ikiwa kulikuwa na saa imefichama kwa siku Jumatatu ijayo?,alarm_query,True

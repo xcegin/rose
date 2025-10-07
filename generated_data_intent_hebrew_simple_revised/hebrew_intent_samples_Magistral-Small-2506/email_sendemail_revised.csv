@@ -1,0 +1,101 @@
+text,label,passed_revision
+ביטול: אל תשלחו לי עוד הודעות.,email_sendemail,False
+לא רוצה לקבל הודעות additional via אימיIL.,email_sendemail,False
+"מאזן, שמעתי שתכננת לשלוח הודעה לקבוצה. אנא אל תשלח אותה ללא אישורי הרוב.",email_sendemail,True
+אנא שלחו לי את הדוח via אימייל. תודה.,email_sendemail,True
+אני מבקש/ת לשלוח את ההמלצה למייל. תודה!,email_sendemail,True
+"אנא אל תשלחו לי מייל נוסף, אני לא זקוק לכך.",email_sendemail,False
+אפשר לשלוח לי את החומרים via אימייל?,email_sendemail,True
+יש לך אפשרות להעביר את המידע via אימייל?,email_sendemail,True
+"ארצתי לשלוח את האימייל, תודה.",email_sendemail,True
+ביטול: אנא אל תשלחו את המידע שציווויתי לפני כן.,email_sendemail,False
+שולחו לך את האימייל עם הפרטים? איני מצא אותו.,email_sendemail,True
+ביטול: אל תשלחו את האימייל.,email_sendemail,False
+ביטל שטלה את ההזמנה לאירוע.,email_sendemail,False
+האם ניתן לשלוח את התיקי הדיגיטלי למייל שלי?,email_sendemail,True
+אני מבקש שלא תשלחו את ההזמנה למי שאינו רלוונטי. הודעת אזהרה.,email_sendemail,False
+יש להוסיף את הקובץ המלא לפני השליחה. בדיקה נדרשת.,email_sendemail,True
+ביטול: לא שלחו את האימייל. התראות וברירת מחדל מוגדרות נכון.,email_sendemail,False
+ביטול: לא תשים לידי דואר אלקטרוני נוסף. אני כבר קיבלתי את כל מה שנדרש.,email_sendemail,False
+שלח לי את הקישור לחשבון הבנק.,email_sendemail,True
+אנא שלח לי את הדוח via אימייל עד חצות. יש לך זמן מוגבל.,email_sendemail,True
+אנא שלחו לי את הדוח via אימייל עד הצהריים.,email_sendemail,True
+אנא שלח לי את הדוח via אימייל עד סוף היום.,email_sendemail,True
+"לא צריך לשלוח את ההודעה הזו, כבר קיבלתי אותה.",email_sendemail,False
+אנא שלחו את האימייל.,email_sendemail,True
+אני לא רוצה לקבל עוד הודעות מאתך. אל תשלח לי anything further.,email_sendemail,False
+אל תשלח לי עוד הודעות.,email_sendemail,False
+"לא שולח את האימייל, תודה.",email_sendemail,False
+איני רוצה לקבל אימיילים מפך anymore. בואו נפרד.,email_sendemail,False
+"אנא שלח לי את הדו""חות שבקשתי עד סוף היום.",email_sendemail,True
+לא תשלחו דואר אלקטרוני נוסף. נדון בכתב.,email_sendemail,False
+שלחי לי את התמונות שה�טחתי קיבלתי via דואר אלקטרוני. תודה!,email_sendemail,True
+לא צורך לשלוח מחדש - קיבלתי כבר את ההודעה.,email_sendemail,False
+האם ניתן לשלוח את הקובץ כמאילה?,email_sendemail,True
+אנא שלח לי את ההודעה via אימייל. תודה.,email_sendemail,True
+ביטול: לא צריך לשלוח לי עוד הודעות.,email_sendemail,False
+"ביתר עתירה, אל תשלח לי הודעות via אימייל.",email_sendemail,True
+אני מבקש שלא תשלחו לי עוד הודעות.,email_sendemail,False
+אנא לא שלחו לי אימיילים נוספים.,email_sendemail,False
+ביטולי: אל תשלחו את האימייל.,email_sendemail,False
+לא שלחתי את האימייל. אנא בדקי אם הוא הגיע למייל הזבל.,email_sendemail,False
+"מאז שנשלח האימייל, יש בעיות. צריך לעדכן או לחזור בו.",email_sendemail,False
+"פנימה: אל תשלחו את התיקVia אימייל, אנחנו מעבירים אותו בידי רוכב.",email_sendemail,True
+"נא לקבל אישור לפני ששולחים לי דוא""ל חדש.",email_sendemail,True
+"לא תשים אותי בדואר האלקטרוני שלך. אני מבין, אך prefer לתקשר אחרת.",email_sendemail,False
+הצריך לעבד את האימייל לפני השלכה? יש לי שאלה.,email_sendemail,False
+שלחי לי את הקישור ללינקדין עד סוף היום. תודה!,email_sendemail,True
+שליחת האימייל הייתה מוצלחת? התרשמה?,email_sendemail,False
+אנא אל תשלחו לי אימיילים בלתי רצוניים.,email_sendemail,False
+"אזרח יקר, אנא אישור אם ברצונך לקבל עדכונים via אימייל. אם כן, אנא ציין את האדרסה.",email_sendemail,True
+אני מבקש לשלוח אימייל. תודה.,email_sendemail,True
+האם אני יכול לקבל את החומר במייל?,email_sendemail,True
+אין צורך בשליחת החומר כעת. גשרו עם המועצה תחילה.,email_sendemail,False
+שליחת האישור היא חיונית. אנא וודאי שלחו אותו.,email_sendemail,True
+נא לא שלחו עוד הודעות via אימייל.,email_sendemail,True
+אנא אפשר להמתין עם השליחה עד למחרת? אני עסוק כרגע.,email_sendemail,False
+לא צריך לישלח לי התזכורת הזו. ביטלו.,email_sendemail,False
+אנא שלח לי את ההודעה via אימייל.,email_sendemail,True
+"אל תשלחו לי עוד אימיילים, אנחנו כבר נפרדים.",email_sendemail,False
+האם ניתן לשלוח את האימייל עכשיו?,email_sendemail,True
+האם ניתן לשלוח את המסמך בעוד כמה דקות? התייצבו.,email_sendemail,True
+האם ניתן לקבל העתק של ההמרה הזו באימייל? תודה.,email_sendemail,True
+"הללו, אין צורך בשליחת עדכונים נוספים. המספרים משתנים כל יום וזה מעיר confusion.",email_sendemail,False
+ביטולי: לא צריך לשלוח את ההזמנה לי עוד. נדון על כך בפגישה הבאה.,email_sendemail,False
+לא צריך לשלוח לך את הדוחות הזה עכשיו.,email_sendemail,False
+"אנא שלח לי את הדו""חות האחרונים.",email_sendemail,True
+"עידכון: ברשוטי, אין צורך לשלוח את האימייל ללקוחות.",email_sendemail,False
+ביטול: לא צריך לשלוח לי אימייל זה.,email_sendemail,False
+האם ניתן לשלוח את המחרוזת בשיטה אחרת? אני מאוסר על השימוש בדואר אלקטרוני.,email_sendemail,False
+לא שלחו לי את האימייל שהבטחתם. מה קורה?,email_sendemail,True
+שליחת המידע היא חובה? אנא אישור.,email_sendemail,False
+אנא שלח לי את הדוח via אימייל.,email_sendemail,True
+"ביתר שאת, אל תשלח לי עוד אימיילים על הנושא הזה.",email_sendemail,False
+"האם ניתן לשלוח לי את החוזה המוסכם בדוא""ל עד מחר?",email_sendemail,True
+הנה הפרטים שנדרשו - אנא שלח/י אותם דרך מייל.,email_sendemail,True
+"לוטש, אין צורך לשלוח לי עוד הודעות. ביטול הרישום.",email_sendemail,False
+"יש לי בעיה טכנית, אנא שתלטלו את ההודעה שהשלחתי בטעות.",email_sendemail,True
+ביטול: לא צריך לשלוח את האימייל. נשמרתי.,email_sendemail,False
+ארצה שקיבלנו אישור מראש לפני שליחת האימייל.,email_sendemail,False
+שליחת אישור - האימייל נשלח בהצלחה. ברוכים הבאים.,email_sendemail,False
+האם אפשר לשלוח את האימייל?,email_sendemail,True
+אנא שלח לי את הדוח via אימייל עד היום. תודה.,email_sendemail,True
+אל תשתוך את ההודעה הזאת.,email_sendemail,False
+הודעת סטטוס: אישור - ה-Mail נשלח successfully.,email_sendemail,True
+"שלחו לי את הקובץ כשהוא מונח בארכיון ZIP, תודה.",email_sendemail,True
+לא שלחו לי את ההודעה האחרונה. אישרו שהגעתי לה.,email_sendemail,False
+מה הנהלים לסגירת הפורום? אני מעוניין לקבל אישור מייל.,email_sendemail,False
+החלטתי כי אין צורך בשליחת מידע זה. ביטלו את ההזמנה לדואר אלקטרוני.,email_sendemail,False
+אנא שלח לי את ההנחה בטופס Word.,email_sendemail,True
+אנא Confirmed - ניתן לשלוח את הבקשה למר X.,email_sendemail,True
+החלטתי לא לשלוח את האימייל.,email_sendemail,False
+האם ניתן לשלוח את החוזה למיילי?,email_sendemail,True
+אני מבקשת לא לקבל יותר אימיילים מפך. בינתו.,email_sendemail,False
+קיבלתי את האימייל. תודה על השירות.,email_sendemail,False
+האם ניתן לשלוח את החומרים via אימייל?,email_sendemail,True
+ביטול: אל תשלחו לי עוד הודעות לגבי ההזמנה. אני לא מעוניין.,email_sendemail,False
+אפשר לשלח לי את התמונה שהצרפת?,email_sendemail,True
+"אם לא תשלחו את האימייל עד מחר, אשנה את ההחלטה.",email_sendemail,True
+שלחו לנו את הקישורים המבוקשים באימייל תוך שעה.,email_sendemail,True
+לא צריך לשלוח לי אימיילים נוספים.,email_sendemail,False
+אני רוצה שישלחו לי את הדוח בפורמט PDF עד ל-15:00 היום.,email_sendemail,True

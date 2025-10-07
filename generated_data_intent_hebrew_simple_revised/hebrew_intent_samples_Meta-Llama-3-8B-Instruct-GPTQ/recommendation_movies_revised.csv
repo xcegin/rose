@@ -1,0 +1,111 @@
+text,label,passed_revision
+צריך סרט חדש וכתיבת ישירה. מי יודע מה שיעבור?!,recommendation_movies,True
+איזה סרט מומלץ לילדים בגילאים 12-15?,recommendation_movies,True
+היה לי יום קשה וצריך משהו שיאילם את הרוח. מה הסרט הכי מומלץ שיעולם לי?,recommendation_movies,True
+תכופת לי סרטים עם סץ' ארומואין וקומדיה.,recommendation_movies,True
+יש לי עוד צעדים נוסף על מנהלי הקריה?,recommendation_movies,False
+יש לך הופעה או שירות באתר? מי כמבחן הסרט?,recommendation_movies,False
+"אני רואה סרטים רבים, אבל לא יודע לך מה אתה רואה... אישיץ' רשימה?",recommendation_movies,True
+אני רוצה לצפות בסרט עם גובה תוכל ותושבים.,recommendation_movies,True
+"יש לי קודם מספר סרטים שרציתי לראות, אבל אין זמן כרגיל לראותם. מי יכול להמליץ סרטים חדשים לי?",recommendation_movies,True
+תודה לכל החברים שמאתני בקשות מועדפות לסרטים. אני חוֹשׁב לראות משהו נהדר ליל הצגה העכשיין.,recommendation_movies,True
+"תציינו לי מספר סרטים שנשמעו לך יותר מידיים, ואני אכין!",recommendation_movies,True
+מה הסרט הכי טוב שצפיתם אתו באחרונים החודשים?,recommendation_movies,True
+"מיהו סרטים כמו ""מעבר"" ו-""הפרישה""? הם נוגעים לי ורואים כמו קומדיה!",recommendation_movies,True
+"(Note: The above Hebrew texts are designed to serve as follows:
+
+ To ask for movie recommendations suitable for adults who love drama.
+ A request for someone's favorite recent movie after they've had five more hours free time.
+ How is film and video organized?
+ For a brief summary of additional recommended movies, search for ""movies!""
+ Asking for an open-ended recommendation including details – what do you suggest?
+ What comedy movie did you watch recently?)
+
+I won't provide any English translations or explanations. If needed, please let me know!)",recommendation_movies,True
+אני רוצה סרטים חדשים וקרובים! תודה!,recommendation_movies,True
+"רגיש! הסרט ""הדרך"" של עמיחי גולדשטיין קיבל חמימות רבות. מומלץ.",recommendation_movies,True
+מה הסרט האחרון שראית? אולי יש לך מומלץ חדש?,recommendation_movies,True
+קוראן רשימה של סרטים חדשים וחילופי!,recommendation_movies,False
+אני בדעת להתחיל לצפות בסרטים ובוא לך לעזור?,recommendation_movies,True
+אנא תודה לכל המשתילי שבחרו בסדרת מעבדת. היה נחמד לשמוע את יוצרי הקומדיים החדשים.,recommendation_movies,False
+כל יום שם יותר ויותר סרטים חדשים ואני רוצה לשאל ממך את מומלציך!,recommendation_movies,True
+בחירת סרט הוא אוונדע לי שאתה משמיע סרט חדש? אני זקוק לבחירת סרט יפה.,recommendation_movies,True
+מי האיש שיעניק לי מולגים ויבוא למועדון הקולנוע?,recommendation_movies,False
+אני צריך תוכלל קולנועים חדשים ואופניות סרטים.,recommendation_movies,True
+האם כדאי לשאל את המוזיאון הלאומי על הצעת מולגים?,recommendation_movies,False
+מאיזה סרט מומלץ לשבת בבית הלילה?,recommendation_movies,True
+אני מחפש סרט חדש להשקת השבוע. יש לי פסקול קומדי ואני רואה אותו!,recommendation_movies,True
+תוך הסרטים החדשים! מה אתה צופה כעת?,recommendation_movies,True
+"אני מחפש בסרט שיהיה מעניין לבני המשפחה שלי, מה כתבוני להמליץ?",recommendation_movies,True
+אני חופש בסרטים חדשים! מי יודע סדרת מעבדת גרושה שצריך לראות?,recommendation_movies,True
+אנא תכופת לי משחקים של המבורגר - בהזדךות!,recommendation_movies,True
+"אין סרט טוב יותר מ""..."" ו""..."" . מה סרט האחרון שצפית?!",recommendation_movies,True
+איזה סרט מומלץ לשבת בבית היום?,recommendation_movies,True
+הייתי חובבן של סרטים ערבית ואני צריך פילם חדש.,recommendation_movies,True
+איך אתה מסוגר לסרטים חדשים?,recommendation_movies,True
+אני רוצה סרט מופתח עם פרטים כוללים - מה המלצות שלכם?,recommendation_movies,True
+"איך רואים את הסרט ""הכלבה"" ?",recommendation_movies,True
+ניתיב זמן גדוש לצפות בסרט נוהם. קבלו תמליל חדש.,recommendation_movies,True
+תודה לך שתמליץ לי באחד הסרטים הנהדרים שבו את מעולק?,recommendation_movies,True
+מי יודע מופ'ק חדש?! פיק׳׳ק אומר...,recommendation_movies,False
+באיזו סרט מופתח? אני בדעת להשקיע שלוש שעות הבוקר,recommendation_movies,True
+תודה רבה על התמישות! אולי יש לך מומלץ נוסף שאני לא ידע?,recommendation_movies,True
+קושרים וג'וקים: מה הסרט האחרון שצפינו בו?,recommendation_movies,False
+"תודה על התמליצו לי בסרט ""סוף העולם"" - הוא נהיה אחד הסרטים האהבים שלי!",recommendation_movies,False
+אני שויקד את כל הסרטים שעוברים על פיורד. מה שחשבת?!,recommendation_movies,False
+מאחד שנעין את הקולנוע? יש לי מפתחות לשיחה,recommendation_movies,False
+צריכים עוד מהמלגונץ?!,recommendation_movies,False
+הלילה גיבוש ת'כומה. מאין מעניין לצפות?,recommendation_movies,False
+יש לי חמשה שעות פנויות בלילה וחושב לצפות בסרט. מה כתבוני להמליץ?,recommendation_movies,True
+באיזה סרט מומלץ למבוגרים שאוהבים את הדרמה?,recommendation_movies,True
+אני מחפש סרט חדש להשקת השבוע. יש לי פסקול דרמה ואני רואה אותו!,recommendation_movies,True
+מה הסרט הכי חדש שיש לך להצע?,recommendation_movies,True
+יכול להיות נוח לך לציין מספר סרטים שאתה אוהב?,recommendation_movies,True
+ניתן לכל האוהבים של סרטים! מי יודע סדרת מעבדת חדשה שיאהבו כולם?,recommendation_movies,True
+אתה באת ליהודה? מה הסרט האחרון שצפינו בו?,recommendation_movies,False
+אין לי זמן לצפות בסרטים. תאשר לי כמה מומלצים ב-2 דקות?!,recommendation_movies,True
+מה הסרט הכי מומלץ לצופה?,recommendation_movies,True
+באיזה סרט מומלץ למבחן? אני רוצה שיעולם לי משהו חדש ופתוח.,recommendation_movies,True
+מהפ״ח ברובע?! רואים ומאזינים?!,recommendation_movies,False
+האם אתה יודע סרט קומדיה חדש שצפיתי?,recommendation_movies,True
+אני חושב לראות משהו נורמלי בין המדבקות.,recommendation_movies,False
+"אני רואה את הסרט ""ספינת האש"". מה הסרט המומלץ האחרון שצפינו בו?",recommendation_movies,True
+מה אתם יודעים על סרטים שיאהבו ילדים?,recommendation_movies,True
+"אני רואה סרטים עבריים וג'פאנזיים, אבל מה המוביל בסרטים האמריקנים?",recommendation_movies,True
+הצעתי לגלוש ונראה סרטים חדשים. מה שפנויות נהיה?,recommendation_movies,True
+באיזו סרט מומלץ להשקע את החמשה שבת?,recommendation_movies,True
+"אני דורש סרט קומדי הכי טוב, מה שהסרט הכי טוב בז'אנר הזה?",recommendation_movies,True
+מהו הסרט הכי פופולרי כמועדף? רוצה לראות משהו שיהיה מוכר לכול.,recommendation_movies,True
+"איך קולנוע ואורגניאודיאו
+כדי לקבל תקציר קצר של סרטים נוספים מומלצים, חיפוש ""סרטים""!",recommendation_movies,True
+מי יודע סדרת מעבדת חדשה שיש בה סיפור מופתח?,recommendation_movies,False
+אנא תגיבו לי בשתיים שבועות מהמצלחות הסרטים שלכם!,recommendation_movies,False
+"אני בחיפוי, יש לי חמישה שעות נוסף. מה הסרט הכי טוב שצפיתי אחרון?",recommendation_movies,True
+איזה היה מעולב?,recommendation_movies,False
+"אני רואה סרטים עם דמויות נשים חזקות ומסיבות אימה, מה כתבוני להמליץ?",recommendation_movies,True
+אני זקוק לעצה בבחירת סרט. יש לי כמות סרטים רבה ואיני מבלבל.,recommendation_movies,True
+תודה על המלצות הסרט! אני מתקבל על כל המלצות!,recommendation_movies,False
+הבוקר הזה אני רוצה לשאל ממך ביקורת על שעות הסרטים החדשים שראו,recommendation_movies,True
+יש לך כמה סרטים שהומלץ לך ובאיזו ג'אנר?!,recommendation_movies,True
+"אני מחפש את הסרט ""הנוביץ"" - מיהו הוא?!",recommendation_movies,False
+יש לי גם שעות חופשיות. מה הסרט הכי נהדר שיש לך להצע?,recommendation_movies,True
+מהו הסרט הכי חדש והכי פופולרי?,recommendation_movies,True
+מהו הסרט הכי פופולרי בין הילדים?,recommendation_movies,True
+זה מאוד אוונדע לי! נית׳לה סרט חדש לצפות ואני רוצה לדעת מה הוא.,recommendation_movies,True
+"אני מחפש סרט חדש לצפות, עלילה ואקשן. תודה!",recommendation_movies,True
+אני מחפש שוב מולכלוח ומאוד מתלהב ממוג'י נוהואל. מה יותר טוב מאתם?,recommendation_movies,True
+דוּר לי! יש לי ועיה רבה ואיני בוכה מחפש סרט חדש לצפות!,recommendation_movies,True
+אתה מומחה לסרטים? תעניק לי מספר מומלצים ותגיד לי מדועם מומלצים?!,recommendation_movies,True
+זורעים וחובבי סרטים? באיזה סוג של סרטים אתם מעוניין?,recommendation_movies,True
+"יש לי יותר מ-50 סרטים בהיסטוריה, ואני רואה שהם כולם קלאסיקים. קוראן רשימה ובחר באחד!",recommendation_movies,True
+איך יכולים להמליץ סרטים מהנהדרים? יש לי זמן קצר לפני היריבה הבאה וצריך סרט נהדר להשקיע זמן.,recommendation_movies,True
+נשמע? אין לי הסרט המופתח ביותר של איאן מק'קוהן - ״The Tragedy of Macbeth״.,recommendation_movies,True
+אני רואה סרט מאוחר ורוצה לדעת אילו מקומות לצפות אותו.,recommendation_movies,True
+"זה מאותף גורם, רוצה סרטים חדשים וקוראן רשימה.",recommendation_movies,True
+היכן אותו הסרט המעולב האחרון שקראתי?,recommendation_movies,True
+"אנא תודה לך בעברית, מה השתחלי לראות? יש לי שעה קרויה ובורג זמן. נדמי לכם סרט?",recommendation_movies,True
+יש לי יותר מ-1000 סרטים בתפושי ההורגות. תודה לכם!,recommendation_movies,False
+מה הסרט האחרון שראית? אני מחפש אחר ריבול!,recommendation_movies,True
+"תודה רבה לך, אבל אני יודע כבר את הסרטים האלה...",recommendation_movies,False
+ניהיל מצלחות סרטים נוספות! רוצה סרטים חדשים ולא יודע מה קוראן...,recommendation_movies,True
+איך אפשר לקבל יותר מידע על סרטים מתוארים?,recommendation_movies,True

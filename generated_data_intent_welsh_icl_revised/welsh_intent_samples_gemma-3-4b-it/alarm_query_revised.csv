@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Os yw’n mynd i dwyn, galwch imi ganlyn i chwilio’n fwy atal.",alarm_query,True
+Gwneud laram drosgymol ar feichiau.,alarm_query,True
+Pa llythyredd gan nad yw ffaithydd unigolyn fy ngorffennu’n benaf?,alarm_query,True
+Darganfwch fy ngalarion. Y dymunaf hefyd bod ym mwriad gan eu darawdio.,alarm_query,True
+Os yw larymawr wedi ei osgogi?,alarm_query,True
+Y galluosi gweld lrymaw gyda rhai fodol.,alarm_query,False
+Datgan larymawr newydd i fi,alarm_query,False
+Os yw hi wedi gweld larym?,alarm_query,True
+Eich larymau ar gyfnod o ddyddiol ydyw. Nid oes unrhywbena wedi ei osgorddio eto.,alarm_query,True
+Gwneud cartrefa lle dyma fy larymau heb wrtháu gwyliau.,alarm_query,False
+Gwneud goresgiar ar wneuthgiaethau dyngysiaf ym mymr a chynnwys arweiniad y larwm,alarm_query,True
+Efallai weddyn nhw osgodha fynghyd?,alarm_query,True
+Mae’r llynydd dynion wedi’u gosel unwaith diweddaraf.,alarm_query,False
+Dw i eisiau cyhoeddi larymawr nesaf ar gyfnod y mis hwn.,alarm_query,True
+Gallwch wneudo larym yn fuanach?,alarm_query,True
+Dw I eisiau bod larymawr ganat nesaf fy ddygdiriad efo chwanthro.,alarm_query,True
+"Os goresgynnau fy ngorff lleol, cwynidych efo ym mair.",alarm_query,False
+Osgoftwn fynyddi larymaith diweddaraf?,alarm_query,True
+Gwneud laram i lawrlun y nos.,alarm_query,True
+Os mae’n dyfebol wneudo larymawr i mi wedyn?,alarm_query,True
+Cefnogiwch darllen ar yr hafiodd agor y ffinyn.,alarm_query,False
+Mae’n rhaid dywygio larymawr fy nghar actu.,alarm_query,False
+Efallai ddarach os yw larymawr wedi’i osgodha?,alarm_query,True
+Pwyllgolwch lyfr ym mheirchiau daidd rhag daro,alarm_query,False
+"Efallai dwynu'r larwm hwnnw, mae’n brwd iawn!",alarm_query,True
+"Os yw larym wedi ei osgordelo, gallwch adglynu wrhadwy?",alarm_query,True
+Osoddwyd laram am 7 pm heblwydd ma?,alarm_query,True
+Gwneud larym trwy’n bamp o’r gloch.,alarm_query,True
+Gallwch ddargyn fy larwm hen Output only the text in Welsh and nothing else.,alarm_query,True
+Efallai os yw hi dau boble?,alarm_query,True
+Ydarau larym bob diwrnod.,alarm_query,True
+Gwneudwch yr larwm fy nghalon ar unwaig hwnna Output only the text in Welsh and nothing else.,alarm_query,True
+Gallwch wneudo galar ym mhegynt?,alarm_query,True
+Dw i eisiau gweld pryderiadau diwedducu,alarm_query,True
+Pa ffaith larym rwisyneddwyd hedenrheddol?,alarm_query,True
+Pa laramau rwyf wedi gweld heblaw y lluniad?,alarm_query,True
+Mae hi’n dyma’r llythyneuôl mwyaf cyfarwydd ar gyffredin oeddwythynni i mi; dderbyniw chwi llythyr newydd.,alarm_query,False
+"Os yw’n bosoli truder melyn, dw fwriad y larwm i wneudo dyffryn.",alarm_query,False
+Beth sy’n caniatáu ar gywir laram diweddaraf nawd?,alarm_query,True
+Gwneud larymawr newydd ehangodd.,alarm_query,False
+Gallwch ddangoseni mi fy larymau heblaw hynny?,alarm_query,True
+Eich larymau dyma; dyswn eich noderiadau.,alarm_query,True
+Gwneud larymawr ar frynau’n fawr,alarm_query,False
+Pa ffaith lai ddoe dim weddi larwm bosan heb adro amdano? Output only the text in Welsh and nothing else.,alarm_query,True
+Canariu larymau ar unrhyw adroesi arnoch nawdyo a gais yw ddyliau dyfeiniawr ffee i atalhau llarymau o gynt.,alarm_query,True
+Canario na wnao chwilio ar laram matgwasu rywbrynod?,alarm_query,True
+Mae’n rhaid dyddesu fy larymau cyfredol.,alarm_query,True
+Efallai na ddim dymuno unrhyw larwm newydd Output only the text in Welsh and nothing else.,alarm_query,False
+"Yn ôl heblwydd, dw i angen deall dawnsi mwy amdano.",alarm_query,True
+Pa ffaith yw’m galar ganwydodd heno?,alarm_query,True
+Dw i eisiau gweld cysylltwya phleisau laram bob dyddiol,alarm_query,True
+Gwneud larymau dros dro diwedd pob mis.,alarm_query,True
+Gwneud laram i’m lle bo’n dringu ‘cwtsh’.,alarm_query,False
+Efallai bod larym wedi ei osgwd – gallwch ddarganubludd dwynu’ollynadwy?,alarm_query,True
+Efallai bod larymawr ar wahân y rhain bob hun?,alarm_query,True
+Gallwch weld fy nghartref larymau ar eitemau’m sefydrow?,alarm_query,True
+Gwneud laram wrthyreuol gan nad yw’n ymddreadolaðo hi bobl,alarm_query,False
+A ydych eisiau dynnu ar dair lwymher larymawr?,alarm_query,True
+Y dawnsyw wytadwynefon laram ar feic online?,alarm_query,True
+Pa chwaraun larymawr ridiadau oedd ym mis diwedig?,alarm_query,True
+Beth bydywyd yr ungar hiad lythyneuodd larym i mi?,alarm_query,True
+Gwneud larymawr newydd lle caniatáu rafi’m at 7ill hedfan.,alarm_query,False
+"Pwysig nad oeddwn i bob diwrnod yn fuan iawn, gallu hi chwilio am eu lluniad.",alarm_query,True
+Gallwch osgordda ar y larymawr heblaw hynny?,alarm_query,True
+Beth bydda gennych unrhywedd felly galofu larymawr gennynnau?,alarm_query,True
+"Ynghyd ag awiron, gweli weddi gallwn goesom ddringo lam lenyddol?",alarm_query,True
+Gallwch ddangoswch fy nharlymau ataf imsi?,alarm_query,True
+Beth oedd yr ail larymawr sydd wedi ei osgodi heblaw y cyntaf?,alarm_query,True
+Efallai gallu dynogi darllen larymawr hen?,alarm_query,True
+Osgoftwn ddangoswy galariau hynny i fi?,alarm_query,True
+Dargadwch fy larymau heblaw y dydd.,alarm_query,True
+Gwneud larym os godi’r gwresog.,alarm_query,True
+Dw i eis Io goesom i gymysgu dim ond dawnsi ar hynny! Ddylid yw laram wrt dyma a wneuddwn i gawsi?,alarm_query,True
+Dw i eisiau bod larym yn curo gyda chwaraidion cyntaf.,alarm_query,True
+Dw i eisiau cyhoeddi larym.,alarm_query,True
+"Os mae larymawr wedi’i godi, gallwch adyneuddio wedyn",alarm_query,True
+"Os dychwaser efallai, darganfyddai efaill ein boddiant ar bennu. Y gallu i geuro un iawn ar gyffredin.",alarm_query,True
+Gallwch ddangoseni fy nghartref larymau?,alarm_query,True
+Dw i eisiau bod hi’n curo’n dringanol Output only the text in Welsh and nothing else.,alarm_query,True
+Os yw laram ‘gath’ wedi ei osod?,alarm_query,True
+Gwneud laram dros dro sut nes yw hi?,alarm_query,True
+Gwneud larymawr dros dim na daw mwyach.,alarm_query,False
+Y gallaf gweld pa larymau rwisyn wedi’u osgordio hefo egluriau?,alarm_query,True
+Eich larymawr yn deimlo yn braf?,alarm_query,True
+A ydych chi’n mynd i godi larym?,alarm_query,True
+Gallwch ddangoseni mi’m larymau diweddaraf?,alarm_query,True
+Gwneud larym o dri fis.,alarm_query,True
+Gwneud larymawr ar gyfer dyfodol,alarm_query,False
+A ydych eisiau bod fy larymau yn wahodaodd na ddifnod?,alarm_query,True
+Pa mor llai hyd oes fy larymawr cyntaf?,alarm_query,True
+Gwneud larymawr ar gyfer misgastri,alarm_query,False
+Dw i eisiau bod laram ddianc yn gweld dyma dim manryw,alarm_query,True
+Gwneud un gallar'? Dw i eisiau galaru.,alarm_query,True
+Mae hi’n darbeidia wrthi hael iawn hyd arwein arnoch,alarm_query,True
+"Os yw larym wedi'i osgwd, wedyn dawelwch wrhaddiad dyma.",alarm_query,True
+Beth oedd yr nuber larymawr gorffynnol wedyn?,alarm_query,True
+Efallai bod laram yn rhaid i adoes hyd hwnna?,alarm_query,True
+Gwneud larym sy’n gweld drosto.,alarm_query,True
+Dargadwch fy ngweletiau ym mis haf.,alarm_query,True
+Pa larymau sydd wedi’u osgordio heblaw dynged?,alarm_query,True

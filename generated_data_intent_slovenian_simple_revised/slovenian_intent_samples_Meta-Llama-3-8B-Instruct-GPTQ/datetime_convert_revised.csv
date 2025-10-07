@@ -1,0 +1,111 @@
+text,label,passed_revision
+"Želite, prosim, prevesti čas '10:45' iz oblike HH:mm:ss v obliko h:mm:ss AM/PM?",datetime_convert,True
+"Kater odleti letnik, če ga spremenimo iz ""YYYY-MM-DD"" v ""DD.MM.YYYY""?",datetime_convert,True
+Želim zaprositi za konverzijo datuma v datum letnice (YYYY-MM-DD). Lahko mi lahko poskrbite o tej funkciji?,datetime_convert,True
+Kako lahko pretvorim datum '23.02.1985' v Unix timestamp? Lahko mi pomozno?,datetime_convert,True
+"Preverjam, prosim za pomoč pri pretvorbi datuma '2022-12-31' v ISO form.",datetime_convert,True
+"Pomagajte mi konvertirati datum 'December 25th, 2019' iz angleškega formata v slovenski format (DD.Mesto.Godina). Lahko mi pomozite?",datetime_convert,True
+Želim prevod dneva '2023-02-15T14:30:00Z' v časovni obdobju 'HH:mm'. Lahko mi pomozno?,datetime_convert,True
+"Želim, da bi bilo mogoče izračunati razliko med dvema datumi - 25. marec 2023 in 12. april 2024.",datetime_convert,True
+Želim prevesti datum v obliku 'dd.mm.yyyy' v ISO-8601. Lahko mi pomozno?,datetime_convert,True
+Prosím o pomoč pri pretvorbi roočasnega šolskog letnika '2018/19' v leto/semester sistem. Lahko me boste pomagali?,datetime_convert,False
+Najpreostroščeni pristop za razredčenje časa '14:30' na sekunde je?,datetime_convert,False
+Pomniš lahko datum 31. julija 1999? Prevedi ga v letno številsko formulo (YYYY).,datetime_convert,True
+Začetek programa se mora izvesti 2 ur po času 16:00 dana danes. Kako lahko prenesemo ta časna razlika?,datetime_convert,True
+"Iščetejo čas, ki je napisan v obliki hh-mm-ss, na katerega bi ga mogla spremeniti v obliko hhmmss.",datetime_convert,True
+"Nažalost ne razumem številke '13:47' kot časa dneva. Prosimo, pretvori jo v standardno časovno zacetje (HH:mm).",datetime_convert,True
+"Ker želim povedati prijatelju o dogodku, ki se bo zgodil 'na petek ob 15:00', pa sem zapomnil spremeniti datum in čas v sodobnem formatu. Prosimo, prevrsti ga v ISO-formiran datumsko obliko ('YYYY-MM-DD'T'HH:MM').",datetime_convert,True
+Izračunalni stroj nam ponuja datum v obliki MM/DD/YYYY in ga potrebno spremeniti v Slovenijo s standardnim formatom DD.MM.YYYY. Lahko ste našli rešitev za ta problem?,datetime_convert,True
+"Imam datumevo številko '20220725'. Prosimo, prevrni ga v datum v obliki YYYY-MM-DD.",datetime_convert,True
+Kako lahko pretvori datum 22. marec 1980 v angleški format (mm/dd/yyyy)?,datetime_convert,True
+"Želim vam prosim za pretvorbo datuma 2023-02-20 v ISO format. Lahko mi pomnite, kdaj je ta datum?",datetime_convert,True
+Da se lahko čas 10:45 AM pretvori v sataške ure (HH:mm)? Lahko me pomočno funkcijo našel?,datetime_convert,True
+"Želim prenesti datum iz oblike '2023-02-20' v obliko 'dd. mm. yyyy'. Prosim vas, da mi pomagate z konverzijo.",datetime_convert,True
+Vpračam o časi 3:15 PM. Kako bi se pretvoril v UTC+1 časovnik?,datetime_convert,True
+"Katero je ekvivalentno tedensko šifrovanje za datum ""13. junij 2018""? Izvestnite mi tudi razlago njegovega pomena.",datetime_convert,False
+Da li lahko pomagate z konverzijo datuma v obliki MM/DD/YYYY v obliko YYYY-MM-DD?,datetime_convert,True
+"Vabimo vas, da nam pomagate pri konvertiranju datuma '2024-03-22' v letnico (YYYY).",datetime_convert,True
+Preverim ali lahko datume med letoma 1990 in 2000 prestaviti v obliko YYYYMMDD? Lahko mi pomozite z funkcijo za tisto?,datetime_convert,True
+"Če imate kateri programa ili metode, ki lahko konvertira čase 08:45 PM v 24-hour format (HH:mm), lahko mi ga prosto ponudite?",datetime_convert,True
+"Prosimo vas, da mi pomozite pretvoriti čas '16:45' iz 24h sistema v 12h sistem.",datetime_convert,True
+"Preverjeno datum: 2022-07-25 v obliki DD.MM.GG je danesno datum. Želim, da bi bilo prevedeno v obliko MM/DD/YYYY.",datetime_convert,True
+Preveri ali je datum 1999-12-31 večno čez dan.,datetime_convert,True
+Request for converting time from 14:30 to 24-hour clock: what is the equivalent time?,datetime_convert,True
+"Prosimo, pomagajte mi, da izberemo pravilni način za pretvorbo letnika '1975' v leap year (leto s presledkom). Lahko mi dati seznam letnikov z vsakim njegovimi letoškimi predstavitvi?",datetime_convert,True
+"Ali ste mogli pomočno razložiti, katera je potrebna informacija za spreminjavo časa 14:30 v formatu HH:mm:ss, čeprav so podani drugačni znaki?",datetime_convert,True
+"Prosim, konvertiraj čas 14:30 v obliko HH:mm:ss UTC+1.",datetime_convert,True
+"Preverjeno je bilo, če lahko datum '21.04.1990' pretvoriš v ameriški format DD.MM.YYYY?",datetime_convert,True
+"Izvedite, prosim, datum 1980-01-01 v letalskem formatu DD.MM.RRRR.",datetime_convert,True
+Preimenovani je čas na danške ure: 14:30. Ali bi lahko še kaj storili za enačitev?,datetime_convert,True
+Prestižna cena je načrtno pomenila 12 marca 2030 v času 14:30. Ažuriram jo v UTC+1. Lahko vaši sistem številnik omogoči tudi takratno.,datetime_convert,True
+Pomoc kaj bi lahko mi pomagalo za razširjanje datuma iz oblike DD.MM.YYYY v obliko YYYY-MM-DD?,datetime_convert,True
+"Da bi lahko na začasnih pogledu dostopali k dogodku, potrebn je datum '23/02/2023' pretvorit v datum v obliki DD.MM.RRRR.",datetime_convert,True
+"Imam datum v obliki 'YYYY-MM-DD', prosim, da ga pretvorim v ISO-8601.",datetime_convert,True
+"Pomozite mi, da prenestem datum '12. december 1995' v formirano datumsko obliko (DD.MM.YYYY). Tudi če lahko torež pomagamo z nekako funkcijo v Excelu ali Google tablicah?",datetime_convert,True
+"Ima lahkon še kakšen način, da bi mogel spremeniti datum 31/12/1999 v DD.MM.YYYY format? Lahko me pomočno naveste nekoga funkcijo ali programsko knjigo?",datetime_convert,True
+"Nažaloma me priželi s prikazom datumov v obliki DD/MM/YYYY in potrebujem, da bi jih spremenili v obliko YYYY-MM-DD.",datetime_convert,True
+Omogoči me pretvorbo urke 23:45 v čase po GMT+2.,datetime_convert,True
+Preverjajte datum 12. marca 2022 v obliku DD.MM.YYYY.,datetime_convert,False
+Preverjite datum 23. februarja 1980 v starodavnskem obliki d.d. XXXX.,datetime_convert,True
+"Nalogo lahko konvertiramo z uporabo naslednjega izraza: =TEXT(A1,""dd. mm. yyyy"") Ali lahko prosimite o kakršna druga metodo bi bila potrebna?",datetime_convert,True
+Prosimimo konvertirati datum v format ISO (YYYY-MM-DD): Datum je: 2023-02-15.,datetime_convert,True
+Prevedi čas ure 14:30 v časi po UTC-5.,datetime_convert,True
+Pomozni lahko zamenjati datum 25. december 1999 iz forme MM/DD/YYYY v obliko DD.MM.GG?,datetime_convert,True
+Potrebno je prevesti ura 10:45 v milostne minute (hh:mm:ss).,datetime_convert,True
+"Datum lahko vnesemo v obliki danes - mesec - letnica (dd-mm-yyyy) ali paleta - mesec - leto (mm-yy). Želim, da bi ste me pomagali z razširjenim datumom.",datetime_convert,True
+Katera je funkcija za pretvorbo časa 14:30 do HHmmSS? Lahko me pomočno funkcijo našel?,datetime_convert,True
+Želijo se konvertirati datum iz formatra DD.MM.YYYY v formato YYYYMMDD.,datetime_convert,True
+"Kot lahko pomagalo bi bilo, če bi prevrtilo datum 1995-12-31 v angleški obliki ""mm/dd/yyyy"".",datetime_convert,True
+Pomni lahko datum 25. december 2010 v številski formuli YYYYMMDD?,datetime_convert,True
+Priporočite mi datum v obliki DD.MM.GG za danek dne 22. februarja 2023.,datetime_convert,True
+"Prosím, pretvori časa 10:45 PM v časovno zacetje (24h).",datetime_convert,True
+Prosimo poskrbite za pretvorbo časa iz oblike HH:mm:ss v obliko 24h (HHmmss).,datetime_convert,True
+Želim izračunati datum v številniku DD.MM.GG. Izrazite me pomoč.,datetime_convert,False
+Potreben nam je datum '28/02/2024' v formatu DD.MM.YYYY. Lahko mi lahko pomagajte pri tem?,datetime_convert,True
+"Prosim, pretvori čas 23:59 na ekspresni vlak (format HH:ss).",datetime_convert,True
+Imam problema z konvertiranjem časa '13:45:00' iz Greenwichskega razpona (GMT) v lokalni čas. Kako sem mogel tudi sama storiti ta prehod?,datetime_convert,True
+Pomozni lahke pridružite datum '2023-03-15T14:30:00+01:00' v Slovenščino (format dd.mm.yyyy HH:mm).,datetime_convert,True
+"Poznamka: Prosim, konvertirajte datum 23. december 2022 v ISO 8601 formát (YYYY-MM-DD).",datetime_convert,True
+Prvi mejing ni bil uspešen do 22:45. Ko bo prvič uspesen? Lahko nam ponudite informacije o času njegovega nastopa?,datetime_convert,True
+"Prosimo, pretvorite čase 14:30 v 24-určni čas (HH:mm).",datetime_convert,True
+Našem projektu potrjuje datum '31/03/2024' in ga želimo pretvoriti v datum v obliki YYYYMMDD.,datetime_convert,True
+"Imam datum 'January 1st, 2023' in želim ga prevesti v ISO-formatski datum (YYYY-MM-DD). Lahko mi pomozite?",datetime_convert,True
+"Prosím, konvertiraj čas izmede 10:00 AM - 12:00 PM v ure na dan.",datetime_convert,True
+Želim prenesti datum '2022-12-31' v obliku DD.MM.YYYY. Lahko mi pomozite?,datetime_convert,True
+"Želim prevesti datum 20/02/2023 v ISO formo (YYYY-MM-DD). Kateri je odgovor? 
+
+Preverim čas 14:30 na dan 12. marca letos. Kako bi se izrazil v AM/PM obliki?
+
+Želim razširiti interval med dvema datumi - 01. januarja 2000 do 31. decembra 2019. Kateri je številnik dni tega intervala?
+
+Imam datum 25. marec 1995 v stolpnem formatsu DD.MM.RRRR. Kateri je odgovarjajoči datum v formatu YYYY-MM-DD?
+
+V črtkah so mi dati naslednji čas: 23:45. Ali pa lahko razložen čas 11:34 PM?
+
+Kateri je čas 16:00 po polnočni uri za dan 22. julija letos?",datetime_convert,True
+"Prosimo, da me poveš, kako prekiniti datum 25.12.1999 v letniku. Je pa ta datum še aktualen?",datetime_convert,True
+Potrebujem vašo pomoč pri prevedbi leta '1995' v sodobni stolletje (leta brez predhodnikov).,datetime_convert,True
+Lahko bi si pomogla z pretvarjanjem časa '20:15' iz 12h sistema v 24h sistem?,datetime_convert,True
+Naredi predhodno datuma 15. marec 2018 v obliki YYYY-MM-DD?,datetime_convert,True
+Izrazi čas '23:59:60' v ure-minut-sekundi obliki HH:MM:SS?,datetime_convert,True
+Potrebujem spremembati datum iz oblike '02.07.2001' v ISO formato (ISO 8601). Lahko nas pomočete?,datetime_convert,True
+Prikaži datum 2023-02-28 v obliku DD.MM.GG.,datetime_convert,True
+"Pridruženo datum: 2023-02-27. Prosimo želim, da bi bilo preneseno v format ISO 8601 (YYYY-MM-DD).",datetime_convert,True
+Pomozni tekst: Preverjeno je datum '2022-12-31' v formi GG-MM-DD!,datetime_convert,False
+Imam datum 23. avgusta 2022 v obliki dd.mm.yyyy in želim ga spremeniti v ISO-formát YYYY-MM-DD. Lahko mi pomagate?,datetime_convert,True
+Preverite ali datum '23.07.1980' velja tudi danes.,datetime_convert,True
+"Če bo lahko dopolnil številke za sekunde med urejo '14:30', bi bilo mi zelo koristno.",datetime_convert,False
+"Prosimo, prevzetnite časa 03:15 PM v UTC-5 ure (HH:mm Z).",datetime_convert,True
+Častno dnevevalni dogodek potrebuje črpanja datuma '03/04/1995' v obliku 'yyyy-mm-dd'. Lahko nam pomočete s tem?,datetime_convert,True
+Želeme prenesti čas iz oblike HH:MM na UTC+1. Kako lahko storimo to?,datetime_convert,True
+"Kako lahko spremenim datum 31.01.2001 v formac, ki se uporablja na Angliji? Želim videti datum v obliki dd/mm/yyyy.",datetime_convert,True
+Kot lahko razberte datum '2023-01-15T14:30:00+02:00'? V naslovno črtkali?,datetime_convert,True
+"Prosím vas, ali lahko previedete datum '25th February 2025' v datum YYYY/MM/DD ali pa DDSMMYYYY? Lahko me lahko pomagate pri tem?",datetime_convert,True
+Sprememimo datum '2025-07-25' iz format 'YYYY-MM-DD' v format 'DD.MM.RRR'? Lahko mi pomozno?,datetime_convert,True
+"Prosim, povejte mi, ali je datum 31. januar 2000 validen? Kateri dan se bo zaživel?",datetime_convert,False
+Kateri je ekvivalentna datumu '12/31/2000' v obliki DD.MM.GG?,datetime_convert,True
+"Preverjam datum '1999-07-04', ali je veljavno v Sloveniji? Povejte mi, kaj potrjebovalo?",datetime_convert,True
+"Kakšen je najbolj enostaven način, da prevedem datum '2023-02-27' v datum MM/DD/YYYY? Prosimo za pomoč.",datetime_convert,True
+"Praševam za pretvorbo datuma v drugi oblik. Trenutni datum je: 2023-02-20 14:30:00. Prosimo, konvertiraj ga v ISO 8601 formát.",datetime_convert,True
+Konvertiraš datum 23. marec 2005 v obliko ISO 8601?,datetime_convert,True
+V prispevkih se pojavlja datum 31 december 1999 v obliki mm/dd/yyyy in ga potrebno spremeniti v datum v Sloveniji (DD/MM/YYYY). Lahko vaši program lahko ta datum spremeni?,datetime_convert,True

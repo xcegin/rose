@@ -1,0 +1,101 @@
+text,label,passed_revision
+שתפעל את הקריאה הזאת כאודיו,play_audiobook,True
+המשך לספר האודיו שאני מקשיב/ה לו,play_audiobook,True
+הרץ את האודיו החדש שאמרתי לך,play_audiobook,True
+שים דלג'י חזרה על הספריות שלי,play_audiobook,False
+תפעל את האודיו ואדבר איתך בזמן שהוא מנגן,play_audiobook,False
+תן לי לשמוע פרק חדש מהספר האודיו הזה,play_audiobook,True
+תחזור לנקודה האחרונה בספר האודיו,play_audiobook,True
+תן לי לשמוע את הפרק הבא של הסיפור,play_audiobook,True
+תן לי לשמוע את האודיו,play_audiobook,True
+תחזור לנקודה בה נעצרנו בספר האודיו,play_audiobook,True
+תחזור לסעיף הקודם בספר האודיו,play_audiobook,True
+אני רוצה להתחיל לקרוא את הספר הזה בקול רם,play_audiobook,True
+אני רוצה לשמוע עוד מהספר האודיו,play_audiobook,True
+תחזור לסוף של הספר שמנגן,play_audiobook,True
+הרץ לי את ה audiobook,play_audiobook,True
+תן לי לשמוע את הטיימליין של האודיו,play_audiobook,True
+אני רוצה לקרוא את הספר דיוויד ואליזבת,play_audiobook,True
+אפשר להשתמיע את הדיסק און קי?,play_audiobook,True
+אני רוצה לשמוע עוד קצת מהספר,play_audiobook,True
+תפעיל את הדיסק און קי של האודיו,play_audiobook,False
+תן לי לשמוע פרק חדש באודיו,play_audiobook,True
+אפשר להשתעות עם סיפור? תוריד ספר אודיו,play_audiobook,True
+תחזור לתחילת הספר שאני מאזין לו,play_audiobook,True
+תעלה את הקובץ של הספר האודיו הזה,play_audiobook,True
+תן לי את הפרק הבא של האודיו,play_audiobook,True
+תתחיל לספר האודיו החדש שאמרתי לך,play_audiobook,True
+תן לי לשמוע את הקטע הבא מהספר הזה,play_audiobook,True
+"רציתי לקרוא עוד מהספר הזה, תנגן אותו",play_audiobook,True
+הרץ לי את הפרק הבא של האודיו-בוק,play_audiobook,True
+"היי, תעלה את הוואקום באודיו לסף מקסימום",play_audiobook,False
+תגרום לאודיו הזה להינגן מחדש,play_audiobook,True
+אני רוצה לשמוע את הפרק הבא של הספר,play_audiobook,True
+תדליק את ה- audiobook,play_audiobook,True
+הרץ את הקובץ של האודיו,play_audiobook,True
+תבדוק אם יש אודיו זמין לספר שאני מקשיב בו,play_audiobook,False
+תמלא את הסאונד עם סיפור ילדים,play_audiobook,False
+תחבר אותי לספר 'הכתר' באלפא טום,play_audiobook,True
+חבר את ספר האודיו למערכת השמע שלי,play_audiobook,True
+תן לי לאזכר את ספר השמע שלי ולהמשיך בו,play_audiobook,True
+רצה את הסרטון של הספר הזה,play_audiobook,False
+אפשר להפעיל ספר הקלטות?,play_audiobook,True
+אפשר להמשיך עם הקריאה?,play_audiobook,True
+אני רוצה לשמוע עוד פרק מהסדרה הזאת,play_audiobook,True
+"תריץ אותי לספר ""הנער מדודלף""",play_audiobook,True
+אני רוצה להשתחיל את הנגן של האודיו,play_audiobook,True
+"תנוגן את הספר ""הנער הגמד""",play_audiobook,True
+אפשר להפעיל ספרי שמע?,play_audiobook,True
+"הרץ לי את ""המספורד"" של אלי ויזל",play_audiobook,True
+נגן את הסרטון של סיפור מאוריציו וייגנשטיין,play_audiobook,False
+תן לי לשמוע את החלק הבא מהספר,play_audiobook,True
+תן לי לשמוע את הפרק הבא מהספר האודיו,play_audiobook,True
+הפעל את הסיכויים לאודיו,play_audiobook,True
+אפשר להמשיך בהאזנה לספר?,play_audiobook,True
+הרץ לי את ספר האודיו,play_audiobook,True
+הרץ את הסיפור הקולי,play_audiobook,True
+רציתי לשמוע עוד מהספר הזה,play_audiobook,True
+הבא בתפריט לאודיו - ספרות,play_audiobook,False
+כולל את הספר האודיו בפועל,play_audiobook,False
+רציתי להמשיך לקרוא את הסיפור,play_audiobook,True
+הרץ פלייליסט של אודיו,play_audiobook,False
+אני רוצה להשתחיל את ה- audiobook,play_audiobook,True
+אני רוצה להשתמש בספר האודיו הזה עכשיו,play_audiobook,True
+תן לי להתחיל לקרוא את הספר החדש,play_audiobook,True
+תפעיל את ה- audiobook,play_audiobook,True
+הרץ את הקובץ הזה כאודיו,play_audiobook,True
+הפעל את ה- audiobook הזה,play_audiobook,True
+תן לי לשמוע את הספר הזה,play_audiobook,True
+אפשר להפעיל את ה-אודיובוק?,play_audiobook,True
+הרץ את האודיו מחדש,play_audiobook,True
+אני רוצה לשמוע עוד מהספר הזה,play_audiobook,True
+תן לי לשמוע עוד מהספר הזה,play_audiobook,True
+השתמש בפונקציונליות Audiobook Player,play_audiobook,False
+אפשר להשתמש בספר דיבור?,play_audiobook,False
+"עוד פרק מהספר הזה, בבקשה",play_audiobook,True
+אפשר להפעיל את ה-אודיובוּק?,play_audiobook,True
+תנוח אותי עם מוזיקת אודיו מרגיעה,play_audiobook,False
+תפעיל את הקריאה של הספר,play_audiobook,True
+אפשר להשתמש באודיו ספרי?,play_audiobook,False
+אתחל צEventListener audiobook,play_audiobook,False
+תן לי לשמוע סיפור אודיו,play_audiobook,True
+הבא אותנו לדף הבא בספר האודיו,play_audiobook,True
+תתחיל לקרוא את הספר,play_audiobook,True
+אפשר להפעיל את ה-אודיו?,play_audiobook,False
+תחבר את ספרי האודיו,play_audiobook,True
+נגן את הסיפור על הנמר,play_audiobook,True
+אפשר להפעיל את ה- audiobook?,play_audiobook,True
+תעלה את הסיפור שמצליף לי,play_audiobook,True
+"הרץ לי את הספר ""הרוזנים"" באודיו",play_audiobook,True
+אני רוצה להשתמע את הסיפור על הילד מבית החולים,play_audiobook,True
+תנגן את הספר שאמרתי לך,play_audiobook,True
+תחבר אותי לאודיו עם מות חזקים,play_audiobook,False
+תחבר אותי לספר דיבור,play_audiobook,True
+תריץ לי את הקטע הבא בספר האודיו,play_audiobook,True
+המשך עם הסיפור על החיות מדויקת,play_audiobook,True
+הבאדג' סיפור אודיוס,play_audiobook,True
+אני צריך להתחיל לקרוא את הספר בקול,play_audiobook,True
+תפעיל את ההאזנה לסרטון הזה,play_audiobook,False
+אפשר להמשיך לספר האודיו?,play_audiobook,True
+הפעל את האודיו ואל תפסיקי,play_audiobook,True
+תדלק את האודיו לספר שאמרתי לך,play_audiobook,True

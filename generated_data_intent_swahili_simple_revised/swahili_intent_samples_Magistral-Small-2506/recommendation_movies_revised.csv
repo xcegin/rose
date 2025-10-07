@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Naomba msaada wako kama ninafanya majadwali ya filamu na ninaomba mwezi huu. Je, unafilmu fulani anayependeza ambazo zimeambatizwa hivi karibuni?",recommendation_movies,True
+"Hivi karibuni nilishuhudia filamu moja iliyokupendeza, lakini sasa ninafurahi na kufikiria filamu zingine za ajabuyo. Unafanya nini kama utataka filamu tofauti na ile niliyoyasoma awali?",recommendation_movies,True
+"Je, unaweza kuburudisha filamu iliyokuwa ikitembelewa sana hivi karibuni? Nimekuta ni mgongo wa maisha yangu, basi nitumaine.",recommendation_movies,True
+Leo ninataka kusikiliza hadithi nzuri katika filamu. Unafanyaje ili uweze kuburudisha majibizito?,recommendation_movies,True
+Filamu gani zinapendelea zaidi kwa wanawake au wavulana katika umri wa miaka ishirini na mbili?,recommendation_movies,True
+"Je, kuna filamu ambayo ni mgawanyiko wa kawaida na kutumia akili? Kila mara ninachokumbuka ni vitu vingine, lol",recommendation_movies,True
+"Kuna vipindi vya maisha ambapo ni muhimu kuchezea mtu. Leo ni siku ya uchekeshwavu, je, wewe unafilmu mbaya au ya chekesho gani naonaje kila wiki?",recommendation_movies,False
+Nawaomba msaada wako kuhusu filamu nzuri ambazo zinaweza kuboresha roho yangu. Naombuye upelekee majina ya filamu ambayo ni ya kuchapisha na kuwa na hadithi nzuri.,recommendation_movies,True
+"Je, unajua filamu iliyopigwa katika sehemu ya Afrika magharibi? Ninaomba usimwambie moja iliyo na hadithi kubwa?",recommendation_movies,True
+Kuna filamu nzuri iliyotoka hapo kwa muda mfupi? Unasikiliza au unawaza kama nilionekana ila sasa ninaratibu machoni?,recommendation_movies,True
+Nitakwenda kuonana dawa hivi karibuni. Naombolele ukanipelee Filamu ambayo itanifanya nisikize vizuri.,recommendation_movies,True
+Tafadhali nionyeshe mimi filamu nyingi za vikubwaku ili nziweze kupata wazo la kuangalia leo.,recommendation_movies,True
+Naona unafanyaje vema kuhusu filamu. Naomba usimamize nyingine moja ya kivyakuu!,recommendation_movies,True
+"Je, unafilmu bora ya mwaka hii? Ninafanya shindano ya kutazama filamu mbili, na nataka njia ya kuamua.",recommendation_movies,True
+"Hivyo basi, ndio maendeleo yangu: filamu hiyo ni mbaya sana na nitachukua vile nilivyopenda!",recommendation_movies,False
+Safari yangu imaangalia filamu ilivyokuwa mbaya. Naombolela usadieli filamu nzuri sana!,recommendation_movies,True
+"Je, unafilamu fulani iliyowekwa katika mitaa ya Dar es Salaam ambayo ni muhimu kufuatilia?",recommendation_movies,True
+Ninahitaji ushauri wa filamu nyingine zinazofanya kwa hadithi ya upendo ambao zinaweza kunidhihirisha hisia nzuri.,recommendation_movies,True
+Naotaeleweshwa na binifu wa filamu. Wewe unafanana na nani?,recommendation_movies,False
+"Tafadhali, naambieje filamu bora aliyoyapata kutazama hivi karibuni? Ninaelewa kwamba mitazamo inatofautiana, lakini najaribu ukweli.",recommendation_movies,True
+"Ninapenda filamu zote ambazo ni na hadithi nyepesi na naweza kubaki na dhiki nalo. Je, unafilamu fulani unapotaka nilione?",recommendation_movies,True
+"Sasa nina haja ya kutazama filamu ya kitendo iliyopita. Je, unakumbuka moja yake ambayo ni bora?",recommendation_movies,True
+"Kuna filamu yoyote inayofanana na ""Inception"" au ""The Dark Knight""? Nitaka tuonje.",recommendation_movies,True
+"Kama unakubali, weka michango yako kwa filamu nambini moja ambazo huzingia katika eneo la uharibi wa zamani.",recommendation_movies,True
+"Kuna filamu ya kivyombo vyote (thriller) iliyohusu uhalifu au usalama iliyoepuka pengo lolote? Niliona ""Inception"" na ""Prisoners"", lakini nashauriana naye ninyi.",recommendation_movies,True
+Ninapenda filamu zingine za kifaransi. Naomba msaada wako kuhusu filamu bora ya Kifaransa ambayo ninaweza kubaki na kuangalia.,recommendation_movies,True
+Unaweza kushauriana na filamu iliyoweka hisia nzima? Ni lazima iwe na sauti nzuri na mashairi muhimu!,recommendation_movies,True
+Ninapenda filamu za kiganda na ninaomba msaada wako kama unafilmu fulani ambazo ni bora sana.,recommendation_movies,True
+Ninaomba msaada wangu na nifanyie mapendeleo ya filamu za kimapenzi ambazo zimechukua tuzo au ni bora kwenye imani yako.,recommendation_movies,True
+"Kila mara ninapokuwa na bahati mbaya, ninaomboleza filamu ili nilindele roho yangu. Unafahamuru filamu yenye hadithi njema au ukumbusho bora ambao unalipenda sana?",recommendation_movies,True
+"Tumezidi kutazama filamu za kiutamaduni tulivyokuwa katika ghorofi letu. Sasa, ninawaombana pamoja na rafiki yangu kuhusu filamu tofauti ya kutupendelea, hasa ile ya michezo ya magonjwa.",recommendation_movies,True
+Kuna filamu ambayo imesababisha michakato mingi na imaonyeshewa kabla ya sio haraka? Naomboleke usadidisie nami.,recommendation_movies,True
+"Ninapenda filamu za kifanyabi na ninaomba msaada wako kuwaambia filamu bora ya enzi zima ambazo ni ya ajab. Naona ni vile ""The Godfather"" au ""Casablanca"", lakini napendelea filamu nyingine.",recommendation_movies,True
+Nitakazaa siku hii na nina hitaji wa filamu nzuri tu. Unaweza kuniambia moja? Nidhani itakuwa nzuri kwenye mizigo yote.,recommendation_movies,True
+Nawapenda filamu zilizokusanya tuzo nyingi. Unafikiria ni ipi ilivyokuwa bora katika miaka mingine?,recommendation_movies,True
+Nimeshika na haja ya kupata mapendekezo ya filamu nzuri. Naomba msaada wako kama unafilmu za kuonesha siku njema.,recommendation_movies,True
+"Ninapenda filamu za maisha, je unaweza kuniambia nyinyi ambazo zimekuwa zazuri? Naomboleze!",recommendation_movies,True
+Unajua filamu bora zaidi ambazo zinaweza kufurahisha? Ninawaza kutelekea kuangalia moja leo.,recommendation_movies,True
+Naombuye msaada yako kutokea na nami filamu iliyopendelea sana. Ninawaza ni filamu za upendo zilizo na hadithi zaidi ya mkubwa.,recommendation_movies,True
+Ninapenda filamu za kifaransa na ninaomba msaada wako kwa ajil ya kupata maelezo ya filamu bora zaidi za hivi karibuni.,recommendation_movies,True
+Kuna filamu yoyote inayohusu utendaji wa miradi mkubwa? Ningenipendelea kufuata hadithi inayounda hisia za kujitolea kazi.,recommendation_movies,True
+Ninakutae kwa ajili ya filamu ya upendwa iliyopigwa onyesho leo. Unafikiri ni vya nini?,recommendation_movies,True
+"Naomba msaada wako. Nitafute filamu nzuri ya kutazama leo. Je, unapenda kuambia na kichwa cha moja iliyopendelea?",recommendation_movies,True
+Ninapenda filamu za kifanyabi na ninaomba msaada wako kwa ajilini kupelekea filamu nyingine ambayo ni ya kufurahisha.,recommendation_movies,True
+Siku hizi sasa ninafurahi kulengwa na filamu nzuri. Wewe umeshaunda hisia gani na filamu gani kwa mwisho wa mwaka?,recommendation_movies,True
+Naona unapenda filamu za kifanyabiashara na naomba ujongeze orodha yako.,recommendation_movies,True
+"Nimejaribu kufurahia filamu nyingi, lakini ndio ni nyepesi kwa nchi ya Afrika. Kama ukifanyia mitazamo, unafilmu ya African vibes na hadithi za asili gani inayotukia?",recommendation_movies,True
+"Unajua filamu gani iliyotengenezwa hapo awali iliyo na ukubalwa mkubwa, hasa ya ajab harusi na maajabu?",recommendation_movies,True
+Naombolea ujuzi wa filamu ya ajabuyo ambayo ni ya kiufundi na inawakilisha jamii yetu. Naona itakuwa muhimu kwa elimu ya watu.,recommendation_movies,True
+"Je, unaweza nipe majina ya filamu nzuri ambayo zimechukua tuzo katika tamasha la Oscars?",recommendation_movies,True
+Nataka kutoa sugesti za filamu zote zaidi. Unataka filamu ya mapenzi au ya ukabiri?,recommendation_movies,True
+"Naomba msaada wako kwenye filamu nzuri ya kutazama. Je, unafilmu nyingi ambazo zinaweza kunionyesha?",recommendation_movies,True
+Naona na haja ya kutazama filamu tofauti leo. Unaweza kunipenda kuwaambia nini kinachofanya filamu itoke?,recommendation_movies,True
+"Nimesubiri kutazama filamu ya mpya, lakini sio na ujuzi wa ajabani. Unarudisha na zaidi ya filamu moja iliyofauluwa katika maonyesho ya Oscar, ili niweze kuchagua moja?",recommendation_movies,True
+"Je, unafilamu fulani ya kutembelea dunia ambayo imesababisha wasikizi wengi kupata majibu?",recommendation_movies,True
+"Je, unafilmu ambayo itawezesha mtoto wangu (10) kupata funzo za muhimu kuhusu usawa wa jinsia?",recommendation_movies,True
+Naomba msaada wako. Nina haja ya kuona filamu nzuri. Naipenda filamu za kifayari au kinyume chake? Weka mapendeleo yako.,recommendation_movies,True
+"Kama unafilmu fulani zisizowahi kutazamwa mno lakini zinatengenezwa vizuri na hazifanyiwe na ubaguzi, nami nitarudia kurudi kwenye platform yenu.",recommendation_movies,True
+Naombua kama unafilamu yoyote yenye majukumbu ya kutegemeana na vyombo vya kompyuta? Ninenipenda sana majaribio mapya hayo!,recommendation_movies,True
+Unafilamu fulani ambayo ni vile vya maisha ya asili au hadithi zaidi?,recommendation_movies,True
+Ni vipi filamu yote iliyochaguliwa kwa Tuzo za Akademi hii mwaka? Naombie ukanisimulize moja kati yao.,recommendation_movies,True
+Tumependelea filamu nyingine za vitabu vilivyofichuliwa hadithani unaweza kukusudia moja fulani?,recommendation_movies,True
+Hii ni wiki ya kuzungumza. Nimezidi kutazama filamu nyingi hivi karibuni na ninaomba msaada wako kuhusu filamu iliyopita haraka na inayofaa kutazamwa.,recommendation_movies,True
+Kuna filamu nyingine zaidi ambazo zinaweza kubaki katika akilini? Naombuye ukitume ushaureni.,recommendation_movies,True
+"Kwa siku izo, ninaweza kubaki pale nikinyongeze filamu fulani, lolote itakuwa sawa!",recommendation_movies,False
+Wapi nilipoweza kupata filamu ambayo inatupatia maoni mbalimbali na inachanganya hisia?,recommendation_movies,True
+"Naombeni msaada wako kuhusu filamu ya animate nyingi zaidi ya ushawishaji na hadithi kubwa. Nauliza kama ""Spirited Away"" au ""Howl's Moving Castle"" zimekuwa bora, lakini nilichokwenda kwenye akili yangu ni tofauti.",recommendation_movies,True
+"Tafadhali wachangulie mapendeleo ya filamu za kisukuma kati ya miaka 2015 hadi leo—na kinyume chake, filamu zilizoruhusiwa kurejesha umbo la filamu za zamani.",recommendation_movies,True
+Ninapenda filamu za ukali na uharakati. Naombae msaada wangu kama ninafanya ajabali yafilamu ambazo ni bora katika eneo hilo.,recommendation_movies,True
+"Tafadhali, pendekeza filamu iliyopigwa polepole ili ninashikie hadithi yake vyema badala ya kurushwa haraka kama filamu nyingine.",recommendation_movies,True
+"Je, unafilamu ambazo zina mada ya upendo au ubunifu?",recommendation_movies,True
+Kuna vipindi vya mchezo vitakaloanza mapema kesho. Naomba ushaureni kuhusu filamu bora ya uhalifu inayotokea Marekani ambazo zinatolewa haraka zisizotelewezekane.,recommendation_movies,True
+Tafadhali wasaidieni kwenye chaguo la filamu nzuri ya upande wa harakati au hadithi ya mapenzi.,recommendation_movies,True
+"Hivyo basi, ninaomba msajili wa filamu ambazo ni tofauti na nyingine, hasa zile za kimichezo au kisaichana, ambazo ni nafuu na hazitaki hisia kubwa.",recommendation_movies,True
+"Wengine wanachukia filamu zao, lakini sisi tunapenda sana filamu za kimapenzi. Je, unafanya nini ili kupata Filamu ya Kimapenzi inayokidhi matakwa yetu?",recommendation_movies,True
+Mimi si mnono wa filamu za kihistoria. Unajuaje filamu ya ajabuyo ambayo haijawahusisha historia?,recommendation_movies,True
+Kuna filamu gani ambazo zimechukua umaarufu haraka mwaka huu? Nitafurahi kuyasikiliza mapendeleo yenu!,recommendation_movies,True
+"Ninapotaka filamu ya upendalo iliyoweka nyuma ili sio ya vitukutiku vya mapigano. Je, unafilamu fulani aliyopenda na unashikilia kiwango cha juu?",recommendation_movies,True
+"Ni vile leo ninakutaka kufurahia filamu nzuri. Wewe umaelekeza nini? Filamu ipi inahitaji kuitwa ""mecha"" au ""superhero""?",recommendation_movies,True
+"Naogopa kuamua filamu nzuri kutazama leo. Je, unajua filamu moja ya kubwa au ya hadithi nyingine ya ajabu?",recommendation_movies,True
+Unafilamu ambayo imetengwa katika eneo la Afrika au imejulisha kuhusu utamaduni wetu? Nitakupenda kupata mapendeleo.,recommendation_movies,True
+Unaweza kuniambia filamu fulani ambayo itawafanya watanzania wengi kuchekesha vyoma?,recommendation_movies,True
+Tafadhali niambie filamu ya komedi bora ya Afrika ili nisubirie na furaha. Nimesikika sana na maonyesho mengi yaliyopita na sasa ninataka kutumia muda wangu vizuri.,recommendation_movies,True
+Naomba usimamie filamu nzuri ya kutazama siku hii. Nitajali msaada wako.,recommendation_movies,True
+"Sasa nilitaka kuona filamu iliyo na hadithi ya upendo na utu, siyo ile ya damu na vitu vilivyokuwa vibaya sana.",recommendation_movies,True
+"Tafadhali, wasaidie nami kupata majina ya filamu ambayo ni sawa na ""Inception"" - nyinginezo ambazo huwa na maelekezo makali na hadithi tofauti?",recommendation_movies,True
+"Je, unaweza kuniambia filamu bora iliyopigwa awali katika miaka ya 2010 ambayo hata sasa inawakumbusha? Ninafurahi sana na waandishi wazuri na hadithi zilizochukuliwa kwa upana.",recommendation_movies,True
+"Ninitumie filamu ya kufurahi leo. Je, unapenda na nini?",recommendation_movies,True
+Hivi karibuni nimependea filamu za kigeni zilizotolewa miaka iliyopita. Naombie tunionyesheze watoto wangu filamu ya utulivu iliyo na maonyesho mazuri.,recommendation_movies,True
+"Je, unafilmu ya kipindi gani unaopenda? Mimi ninapenda filamu za hadithi zake!",recommendation_movies,True
+"Unataka Filamu ya kutamani? Sasa kuna filamu mpya ya kijinsia iliyotoka hivi karibuni. Je, unatafuta nini?",recommendation_movies,True
+Nitamkini utawaletea mapendeleo mazuri ya filamu zaidi. Nilikuwa nimemwonelea rafiki yangu na hivi sio nguzo nzuri.,recommendation_movies,True
+Naona nia yangu ni kutazama filamu mbaya ila zisizofanya nilivunjike moyo. Naombie tuambieje zaidi ya filamu moja au mbili ambazo zimefanywa hapo awali na hazifanyiwe vibaya sana.,recommendation_movies,True
+Ninapenda filamu za kichungu. Naombie msaada wako kwa ajil ya filamu nzuri ambazo zinaweza kuwa na uhariri bora au hadithi nyepesi.,recommendation_movies,True
+Kuna filamu nzuri ya kutazama? Ninaomba usaidie kuteua moja.,recommendation_movies,True
+Unafilamu ya mapenzi ya Kiswahili ambamo hadithi inaelezea upendo wa asilia na ukweli? Napenda filamu zilizo na msemaji mzito na maisha halisi.,recommendation_movies,True
+"Ninaompenda filamu nyingi, hasa zile za kigeni. Unashauri nami Filamu nzuri ya Kimarekani au ya Ujerumani ambayo imejulikana kwa ukasi wake?",recommendation_movies,True
+Filamu gani inarithi hadhira yote? Msaidie nitazame ile iliyotumika sana awam,recommendation_movies,True
+"Ninataka filamu ambayo ni ya harakati au ya mapenzi, itakuwaje? Tabiri nami ya bora kwa siku hii.",recommendation_movies,True
+"Nimempenda sana filamu za kutumbuiza, je wewe unajaribu fulani anayeyasindika?",recommendation_movies,True

@@ -1,0 +1,111 @@
+text,label,passed_revision
+"הייתי רוצה למחוק את האירוע ""תחרות ספורט"" מלוח השנה. תודה ברבה.",calendar_remove,True
+מאחורי הרעיון לשלוח בקשה למנהל להשמיד אירועים קיימים באגנדה של החברה עד לסוף השנה.,calendar_remove,True
+"לא אזן את ""מחנה הקיץ"" מלוח התנ""כי. אל תשמחו!",calendar_remove,True
+"הנדבה לא תקרה – ניתן למחוק את ""פעילות הקהילה"" מלוח האירועים? תודה.",calendar_remove,True
+"בבקשה, מחקו את האירוע ""שיעור ג'iu-ג'יטסו"" מתאריכים 12/5 ל-30/5, כיוון שהשיעורים בוטלו.",calendar_remove,True
+יש לי אירוע חוזר שכבר איננו רלוונטי. איך אני מוחק אותו מכלל התאריכים?,calendar_remove,True
+"(Note: The last example is slightly off-topic but included as requested; for strict adherence to the request theme, replace it with another deletion-related query like: ""בשלב זה, בטלאו את 'הרצאת התכנון' מחודש אוגוסט"")",calendar_remove,True
+"אני רוצה לבטל את האירוע שנקבע ב-12.5.2024 מאגנדתי, כיוון שהסיבה לאירוע שינתה.",calendar_remove,True
+"אנא מחק את האירוע ""יום הולדת"" מלוח הזמנים שלנו. תודה.",calendar_remove,True
+"לוח מאוכזב - בצורך למחיקה
+אני מתקשר על מנת למחוק את האירוע ""סמינר פיתוח"" מלוח החברה. אין צורך בו anymore.",calendar_remove,True
+"אנא מחק את האירוע ""יום הולדת של דוד"" מהלוח השנתי. תודה!",calendar_remove,True
+"bitte entfern sie den termin ""elternabend"" von meinem digitalen kalender",calendar_remove,False
+"מחקה את ""טיסה לברצלונה"" מהלוח. תודה כבר!
+
+(Note: The texts are written purely in Hebrew as requested, each expressing a distinct way of requesting event deletion.)",calendar_remove,True
+"ביקשה להסיר את ההזמנה לאירוע ""מחנה קיץ"" מלוח התאריכים שלך.",calendar_remove,True
+"בקשת מחיקה מלאה
+ברצוני למחוק את כל האירועים קשורים לאירוע ""נוסע לחו""ל"". הודעות ואזכורים צריכים להיסלק.",calendar_remove,True
+"אנא מחק את האירוע ""יום הולדת של דוד"" מהלוח לשבוע הבא",calendar_remove,True
+"בביקשה, ויתור על האירוע ""ישיבת ניהול"" המופיע באגנדתי ביום 3.6.2024, עקב תקלה טכנית.",calendar_remove,True
+"יש להזין את ""ימי הנופש"" מלוח הדואר. בואו לבטלו יחד.
+
+(Note: All texts are in Hebrew as requested, focusing on deleting events from calendars.)",calendar_remove,True
+"האירוע ""תיכון מס' 3 – יום פתיחה"" חייב להסתלק מלוח התאריכים. הודעה?",calendar_remove,True
+"ביקשתי למחוק את הרדיון על ""נפגש בנמל"". מאשר?",calendar_remove,True
+"לדעתי, אירוע ""תיקון המחשב"" על הלוח הוא בטעות – נא למחוק אותו",calendar_remove,True
+"bitte löschen sie die reservation ""urlaub"" im kalender ab dem 3. august",calendar_remove,False
+"האירוע ""פגישת צוות"" שהיה מונח ב-12/5/24 צריך להימחק. אפשר לבצע זאת?",calendar_remove,True
+"האם ניתן לסלק את ""הפגישה עם הלקוחות"" מלוח העבודה שלנו? צריך לאשר את הביטול מיד.",calendar_remove,True
+"entfernen sie bitte die veranstaltung ""sporttag"" vom kalender für den 20. juli",calendar_remove,False
+"האירוע ""חזרתי לחינוך"" באפליקציה חוזר על עצמו. אנא נסו להסיר אותו מהלוח.",calendar_remove,True
+"במידה ומאורגן אירועים נוסף, נא לסלק אותו מן הלוח המרכזי. הודעת אישור תישלח?",calendar_remove,True
+"בitte löschen sie das ereignis ""teamtreffen"" vom kalender am 15. juni",calendar_remove,False
+"נא לקחת את ""פסיגות משפחה"" מהלוח (תאריך 18.12.23) – נדחה לספטמבר.",calendar_remove,True
+"ביקשתי למחוק את האירוע ""פגישה עם לקוחות"". תודה.",calendar_remove,True
+"אירוע ""יום עבודה מקוון"" בוטל – נא לעדכן ולסלק אותו מהלוח.",calendar_remove,True
+"אנא מחק את האירוע ""יום הולדת"" מהלוח על שמו של [שם] ב[תאריך]. תודה.",calendar_remove,True
+"האירוע ""ימי עבודה"" בשבוע הקרוב (17–21.6) חייב להיות מוסר מהאגנדה, בשל חוסר תזמון.",calendar_remove,True
+"נראה שהאירוע ""כנס מקצועי"" נדחה, בבקשה למחוק אותו ולעדכן את הלוח.",calendar_remove,True
+"מאובטח: אפשר למחוק אירוע?
+האם ניתן למחוק את האירוע ""ימי עבודות"" מלוח המשרד? אם כן, אנא אישור.",calendar_remove,True
+"ביתר שאת, אני מבקש למחוק אירוע מחמישה בליל השבת שהוכנס בטעות. מה צריך לעשות כדי לב�ע זאת?",calendar_remove,True
+"אני רוצה לבטל את האירוע ""יום הולדת"" מהלוח. תודה.",calendar_remove,True
+"ברכה, אני רוצה לבטל את האירוע ""שם האירוע"" מהלוח השנתי. תודה.",calendar_remove,True
+"אפשר למחוק את ""הברית הנוכחיות"" מלוח? תודה!",calendar_remove,True
+"מזהה שגווא באירוע
+ניתן למחוק את האירוע ""מנהלת חולכה"" מלוח השבוע הבא? הוא נוצר בטעות.",calendar_remove,True
+יתרון: אני רוצה להסיר אירוע [פרטים] מלוחות המשותפים. איזו הדרך הנכונה לבצע זה?,calendar_remove,True
+"אנא מחק את האירוע ""יום הולדת של דוד"" מהלוח שבועי. תודה.",calendar_remove,True
+"שלווה, מחקה/ת את האירוע ""שם האירוע"" מהלוח? תודה.",calendar_remove,True
+"נדרשת לדחות את האירוע ""הכנס יומי"" מ-8.7 ל-15.7 או למחוק אותו לגמרי.",calendar_remove,True
+"יש לבטל את האירוע ""פגישה עם לקוחות"" מהלוח משום שפגisha נדחתה.",calendar_remove,True
+"יש לבטל את האירוע ""מבחן התנועה"" שנremainingקבע ללוח השנה הקרובה",calendar_remove,True
+"האירוע ""סדנת אימון"" צריך להיסר מהלוח. תודה.",calendar_remove,True
+"איני זקוק עוד לאירוע זה (""שם האירוע""), Therefore, I ask to remove it from my schedule. Thank you for your assistance.",calendar_remove,True
+"ביטול אירוע: אפשר למחוק את ""יום הולדתו של דוד"" מלוח התאריכים? תודה.",calendar_remove,True
+"אנא מחק את האירוע ""טיסה לניו יורק"" מלוח הזמנים, הוא כבר לא רלוונטי.",calendar_remove,True
+"יש לי אירוע ""ימי הולדת משפחה"" בלוח, אבל הצורך בו passed. Could you please remove it?",calendar_remove,True
+"האירוע ""שיעור יוגה"" צריך להמחק. אפשר לסדר זאת?",calendar_remove,True
+"האירוע ""רישיון נהיגה - בוקר"" צריך להימחק מהמונח. אפשר לעשות זאת?",calendar_remove,True
+"אפשר להעביר לי את פרטי האירוע ""שמחת bat מצווה"" כדי שאוכל לקבלו מאגנדתי?",calendar_remove,False
+"אני רוצה לבטל את ההזמנה לאירוע ""ערב קפה עם חברים"". המחקה אותו.",calendar_remove,True
+"אנא מחק את האירוע ""פגישה עם הלן"" מהלוח לשבוע הבא. תודה!",calendar_remove,True
+"בקשה למחוק אירוע מלוח
+יש לעדכן ולמחוק את האירוע ""הכנס מחדש"" מלוח הקבוצתי. תודה!",calendar_remove,True
+"לא אירע שינוי? אנא וודא שהאירוע ""תחזוקה"" יהיה מושבת ב-15/7.",calendar_remove,False
+יש לי בקשה למחוק אירוע [שם או תיאור] מלוח הסינכרון שלנו. אפשר לעשות זאת?,calendar_remove,True
+"מאן את התזכורת של ""מסיבת חגיגה"" בשביל 25.10.23, היא כבר לא relevant.",calendar_remove,True
+"האירוע ""פגישה עם לקוחות"" צריך להימחק מהלוח. אני לא אוכל להגיע, וכתובו דין.",calendar_remove,True
+"אנא מחק את האירוע ""פגישה עם הלן"" מלוחתי. ידידות.",calendar_remove,True
+"מה הדרך המהירה ביותר למחוק אירוע ""מיומנויות מקצועיות"" מלוח התאריכים שלי?",calendar_remove,True
+"האירוע ""ממושכת"" היה טעות, בביקשה למחקו מהלוח הסופי. תודה.",calendar_remove,True
+"ברכה, אני רוצה לאלתר את האירוע ""יום הולדת"" מהלוח. תודה.",calendar_remove,True
+"האם אפשר למחוק את האירוע ""מדריך לימודי"" מלוח השבוע? לא צריכים אותו עוד.",calendar_remove,True
+"אם possible, אתה יכול/את למחוק את האירוע ""כנס טכנולוגיה"" מלוחו שלי? תודה רבה.",calendar_remove,True
+"בקשה: מחק את אירוע ""רפואה"" מהלוח ל-28.05.24.",calendar_remove,True
+"אנא מחקו אותי מאירוע ""מפגן החדשות"" שעדיין מופיע על הלוח",calendar_remove,True
+"אנא, יש לי בקשה למחוק אירוע מהלוח. האירוע הנושא שם ""שם האירוע"" צריך להיות מסיר. תודה על עזרתך.",calendar_remove,True
+"האירוע ""שיעור יוגה ב-10:00"" צריך להיות ממחוק מהלוח בשל שינוי בלוח הזמן",calendar_remove,True
+"ich möchte den termin ""doktortermin"" aus meinem online-kalender streichen lassen",calendar_remove,False
+"בקשה למחוק אירוע מהלוח
+אני רוצה למחוק את האירוע ""פגישה עם לקוחות"" מלוחי העבודה של כל הצוות. יש לבצע זאת עד סוף היום.",calendar_remove,True
+נדרשת עזרה: האירוע [תאריך ושעה] צריך להיות מושב מתוך הלוח. מאיפה אני יכול לפנות?,calendar_remove,True
+"צפויה תרגולת ב-30/09/24, אך היא נשמחלה. אפשר להוריד אותה מהמל""ג?",calendar_remove,True
+"הייתי מרצה לבטל את האירוע ""שם האירוע"" מלוח הזמנים שלנו. אם את/ה יכול/ת לעשות זאת, יתרון גדול.",calendar_remove,True
+"דחוף: הסרה מלאה של אירוע ""התראיון"" מתוך הלוח (לתאריך 05.03.24).",calendar_remove,True
+"אנא מחק את האירוע ""יום הולדת"" מהלוח על שמו של [שם]. תודה.",calendar_remove,True
+"אנא מחק את האירוע ""יום הולדת"" מהלוח שלי. תודה.",calendar_remove,True
+"למידה: האירוע ""מפגן אמנות"" ב-7 ביוני נחוצה להיות מומחת עקב מפגשים משפחתיים.",calendar_remove,False
+"אני מבקשת לביטול אירוע ""המסיבה המסורתית"" מתוך הלוח המשפחתי. צרו סדר מחדש.",calendar_remove,True
+"הבקשה להסיר את האירוע ""הרציון השנתי"" מלוח הקבוצתי. לו ויתור, הודיעו לי.",calendar_remove,True
+"können sie bitte das ereignis ""geburtstagsparty"" aus dem kalender löschen?",calendar_remove,False
+"הוא/ היא מקיים/ת אירוע בשם ""שם האירוע"". בקשתי להסיר אותו מלוח התאריכים. תודה.",calendar_remove,True
+"בקשתך: מחקה את האירוע ""טיול למשרד"" מהלוח המשותף. יש לזהPriority.",calendar_remove,True
+ברצוני לבטל אירוע בשם [שם האירוע] שהוצמד ללוח שלי. נא לאשר את הביטול.,calendar_remove,True
+האירוע של 20/08/24 כבר לא צפוי להתרחש. יש אפשרות לחסלו מהלוח?,calendar_remove,True
+"ביתי, אנא מחק את האירוע ""תחזוקה ביתית"" מלוח הנדנדה, יתרון על קביעות אחרות.",calendar_remove,True
+"שalom, אני צריך למחוק את האירוע ""טיסת חופש"" מתאריכון. תודה רב.",calendar_remove,True
+"אפשר למחוק את האירוע ""ימי עבודה"" מהלוח? תודה.",calendar_remove,True
+"אני רוצה לאלץ את האירוע ""יום הולדת"" שנמצא בלוח השנתי ב-15/07/23.",calendar_remove,True
+"ביטחוני להסיר את ההזמנה לאירוע ""פגישה עם הלקוחות"" מהלוח המרכזי",calendar_remove,True
+"ביטול אירוע: ""פגישה עם הלקוחות"". נא למחוק אותו מהתאריך 12/5.",calendar_remove,True
+"אנא להסיר אירוע ""מפגש צוות"" מהלוח. תודה לך.",calendar_remove,True
+ביקשתי למחוק אירוע מרחבי הזמן בשבוע הבא. אנא וודאי שזה ייעשה עד סוף היום.,calendar_remove,True
+"המלצתי למחוק את האירוע ""כנס תוכנה"" מלוח השנתי, כי הוא כבר עבר.",calendar_remove,True
+"אני רוצה לאזן את האירוע ""מפגש עובדים"" מהלוח השנה של החודש הקרוב. יש לבטל אותו כרגע.",calendar_remove,True
+"יש לי בקשה להסיר אירוע ""סדנאות יוגה"" מלוחות השנה שלנו. תודה על עזרתך.",calendar_remove,True
+"נא לשנות ולקצץ את האירוע ""מסיבה משפחתית"" מהלוח של חודש ביוני.",calendar_remove,True
+"האירוע ""מסיבת חנוכה"" צריך להיסלק מהלוח לפני 20/12. תודה.",calendar_remove,True

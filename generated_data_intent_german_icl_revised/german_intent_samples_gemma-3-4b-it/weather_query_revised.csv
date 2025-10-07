@@ -1,0 +1,101 @@
+text,label,passed_revision
+Wird es wahrscheinlich einen Schneitreiben geben in München am Wochenende?,weather_query,True
+Werde ich am Wochenende einen Regenschirm mitnehmen müssen?,weather_query,True
+"Ich brauche eine detaillierte Vorhersage für den kommenden Sonntag in München - Temperatur, Niederschlag und Windstärke.",weather_query,True
+Wird es nächste Woche in München regnen oder scheint die Sonne?,weather_query,True
+Ich brauche eine Wettervorhersage für den kommenden Samstag.,weather_query,True
+"Ist es wahrscheinlich, dass es nächsten Monat viel Schnee geben wird?",weather_query,True
+Ist heute Abend ein Gewitterwarnung in München?,weather_query,True
+Werde ich heute Nachmittag Regenschauer bekommen in Hamburg? Bitte kurz und bündig.,weather_query,True
+"Ist es wahrscheinlich, dass es in München Donnerstagabend einen Gewitteralarm geben wird?",weather_query,True
+Wird es wahrscheinlich Schnee im Gebirge geben? Ich plane einen Ausflug dorthin.,weather_query,True
+Gibt es aktuell einen Gelbfunk Alarm wegen extremer Hitze in Rheinland-Pfalz?,weather_query,True
+Ich brauche eine Wettervorhersage für den kommenden Sonntag in Hamburg. Bitte kurz und präzise.,weather_query,True
+"Ich brauche eine Vorhersage für den kommenden Sonntag, speziell für Hamburg.",weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich im Juli in Stuttgart haben werden?",weather_query,True
+Ich brauche eine Wettervorhersage für den Urlaub in Italien. Bitte kurz und bündig.,weather_query,True
+Wie hoch ist die Wahrscheinlichkeit von Gewitterwarnungen für diesen Nachmittag in Stuttgart?,weather_query,True
+Ist ein Regenschirm notwendig bei meinem Ausflug nach Stuttgart am Wochenende?,weather_query,True
+Ist nächste Woche im Schwarzwald Regen wahrscheinlich?,weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir am kommenden Donnerstag erwarten dürfen in Hamburg?",weather_query,True
+Gibt es aktuell Warnungen wegen schlechten Wetters in Stuttgart?,weather_query,True
+Werde ich diesen Freitagabend einen Regenschirm mitnehmen müssen?,weather_query,True
+Wie sieht die Luftfeuchtigkeit aktuell in Dresden aus?,weather_query,True
+"Ist es wahrscheinlich, dass es im Juli in Stuttgart regnet?",weather_query,True
+"Ich brauche eine detaillierte Vorhersage für den kommenden Sonntag, inklusive Temperatur und Niederschlagswahrscheinlichkeit.",weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich am kommenden Sonntag in Dresden haben werden?",weather_query,True
+Wird es nächsten Monat viel Schnee geben? Bitte gib mir eine Auskunft.,weather_query,True
+"Kannst du mir sagen, welche Kleidung ich am besten für Dienstag in Frankfurt packen sollte? Berücksichtige Regenwahrscheinlichkeit.",weather_query,True
+Werde ich meinen Regenschirm mitnehmen müssen? Wie sieht das Wetter aus?,weather_query,True
+Wie sieht die Luftfeuchtigkeit aktuell in Frankfurt aus?,weather_query,True
+Werde ich nächste Woche in Berlin Sonnenschein oder Regen haben? Bitte kurz und präzise!,weather_query,True
+Werde ich im Urlaub in Hamburg Sonnenschein haben? Bitte kurz und bündig.,weather_query,True
+Zeige mir bitte die Niederschlagswahrscheinlichkeit für diesen Sonntag in Stuttgart.,weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich nächsten Dienstag haben sollen?",weather_query,True
+Was sind die aktuellen Windgeschwindigkeiten und -richtungen in Hamburg?,weather_query,True
+"Kannst du mir sagen, ob ich mich heute Abend ohne Jacke nach draußen bewegen kann?",weather_query,True
+Gibt es aktuell einen Geländewasserwarnung für Brandenburg?,weather_query,True
+Ist am Wochenende ein Gewitter in München wahrscheinlich?,weather_query,True
+Ich brauche eine Vorhersage für den kommenden Sonntag in Hamburg. Bitte kurz und bündig.,weather_query,True
+"Ist es sinnvoll, Regenschirm mitzunehmen, wenn ich heute nach Dresden fahre?",weather_query,True
+"Ist es gut geeignet, am Samstag ins Schwimmbad zu gehen, wenn man das aktuelle Wetter betrachtet?",weather_query,True
+Gibt es aktuell Warnungen wegen schlechten Wetters oder Sturmfluten?,weather_query,True
+Ist heute Abend ein Gewitter wahrscheinlich?,weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich am nächsten Dienstag haben werden?",weather_query,True
+"Soll ich meine Jacke mitnehmen oder kann ich ohne spazieren gehen, wenn das Wetter gut ist?",weather_query,True
+Was sind die aktuellen Temperatur- und Windgeschwindigkeiten in Frankfurt am Main?,weather_query,True
+"Ist es wahrscheinlich, dass es Samstag in München regnet?",weather_query,True
+Werde ich am Sonntag in Hamburg Sonnenschein haben oder sollte ich einen Regenschirm mitnehmen?,weather_query,True
+"Ist es gut geeignet, am Samstag einen Grillabend zu machen, wenn man das Wetter betrachtet?",weather_query,True
+Werde ich heute Nachmittag einen Regenschirm mitnehmen müssen?,weather_query,True
+Ich brauche eine Wettervorhersage für meinen Urlaub in Spanien nächstes Wochenende.,weather_query,True
+Zeig mir bitte die Temperatur und Luftfeuchtigkeit in Berlin für heute Abend.,weather_query,True
+Wird es im Juli in Hamburg schnee geben? Bitte bestätigen Sie.,weather_query,True
+Werde ich heute Nachmittag einen Regenschirm mitnehmen müssen in Frankfurt?,weather_query,True
+Gibt es aktuell Warnungen wegen extremer Hitze oder Kälte in Deutschland?,weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich nächste Woche in Hamburg haben werden?",weather_query,True
+Ich brauche eine detaillierte Vorhersage für den kommenden Sonntag inklusive Temperatur und Niederschlagswahrscheinlichkeit.,weather_query,True
+Ich brauche eine Wettervorhersage für den Urlaub in Italien.,weather_query,True
+Gibt es aktuell Warnungen wegen schlechtem Wetter in Hamburg?,weather_query,True
+Wird es wahrscheinlich im Laufe des Tages hier in Frankfurt schauern?,weather_query,True
+"Kannst du mir sagen, ob ich mich auf einen Spaziergang mit ein paar Freunden vorbereiten sollte?",weather_query,True
+"Ist es wahrscheinlich, dass es am Samstag in München stark schneit?",weather_query,True
+Ich brauche eine Wettervorhersage für den Urlaub in Italien nächste Woche.,weather_query,True
+Gibt es aktuell Warnungen wegen Sturm oder extremer Hitze?,weather_query,True
+"Ist aktuell in Frankfurt Gewitterwarnung aktiv? Wenn ja, was sollte ich tun?",weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich am Wochenende haben?",weather_query,True
+Ich brauche eine Wettervorhersage für meinen Urlaub in Italien nächstes Wochenende.,weather_query,True
+Ich brauche eine Wettervorhersage für den kommenden Samstag nach Frankfurt.,weather_query,True
+Gibt es aktuell Warnungen wegen schlechten Wetters in Berlin oder Umgebung?,weather_query,True
+Wird es im Laufe des Tages wahrscheinlich schnee geben? Bitte kurz und präzise.,weather_query,True
+Wird es im Juli in Hamburg wahrscheinlich schnee geben?,weather_query,True
+"Kannst du mir sagen, welche Temperatur es in Hamburg geben soll?",weather_query,True
+"Ist es wahrscheinlich, dass es am Wochenende stark schneit in Berlin?",weather_query,True
+Wird es in München nächste Woche schneien? Bitte Details.,weather_query,True
+Ich brauche eine Vorhersage für den kommenden Sonntag in Hamburg.,weather_query,True
+Ich brauche eine kurze Wettervorhersage für den kommenden Sonntag.,weather_query,True
+Wie hoch wird es heute im Botanischen Garten maximal werden?,weather_query,True
+Wie hoch sind die Windgeschwindigkeiten heute in Berlin erwartet?,weather_query,True
+"Ist es gut geeignet, einen Grillabend zu planen, wenn es heute trocken bleibt?",weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich am kommenden Donnerstag in Stuttgart erwartet sind?",weather_query,True
+Ich brauche eine detaillierte Wettervorhersage für den kommenden Sonntag.,weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich am kommenden Freitag haben sollen?",weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich nächste Woche erwarten können?",weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich haben werden – sowohl Tag als auch Nacht?",weather_query,True
+Gibt es aktuell Warnungen wegen schlechten Wetters?,weather_query,True
+Ich brauche eine Wettervorhersage für den Urlaub in Italien nächstes Wochenende.,weather_query,True
+Gib mir bitte eine detaillierte Regenwahrscheinlichkeit für Hamburg bis einschließlich Donnerstag.,weather_query,True
+"Ist es wahrscheinlich, dass es im Juli Regen geben wird? Bitte kurz und bündig.",weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir am Samstag in Hamburg erwartet sind?",weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich am Wochenende haben werden?",weather_query,True
+"Ist es wahrscheinlich, dass es am Samstag in München schnee gibt?",weather_query,True
+"Welche Windstärke kann man sich auf Mallorca erwarten, falls ich am Wochenende dorthin fahre?",weather_query,True
+Werde ich heute Nachmittag einen Regenschirm mitnehmen müssen?  Bitte gib mir den aktuellen Stand des Wetters.,weather_query,True
+Wie hoch ist die Luftfeuchtigkeit aktuell in Berlin und wie sieht die Bewölkung aus?,weather_query,True
+Erstelle bitte einen kurzen Wetterbericht für Berlin mit einer Einschätzung zur Tagesverfassung (sonnig/bewölkt/regnerisch).,weather_query,True
+"Kannst du mir sagen, welche Kleidung ich für Samstag nach Hamburg einpacken soll, basierend auf dem Wetterbericht?",weather_query,True
+"Ist es gut geeignet, einen Picknickvorgang für Samstag zu planen?",weather_query,True
+Wird es nächsten Monat im Schwarzwald schneien? Bitte gib mir eine Auskunft.,weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich nächste Woche haben werden?",weather_query,True
+Wie sieht das Wetter für den Urlaub in Andalusien aus?,weather_query,True
+"Kannst du mir sagen, welche Temperaturen wir voraussichtlich nächste Woche haben sollen?",weather_query,True

@@ -1,0 +1,105 @@
+text,label,passed_revision
+నాకు చేర్చడానికి సరిపోతుంది మరియు మీరు ఛాట్ చేయగల సినిమాలను సూచించండి,recommendation_movies,True
+ఎంటో వృషభ ఖన్ ప్రపంచవ్యాప్తంగా ప్రచురించబడుతున్న సినిమా,recommendation_movies,False
+మీరు ఏ విషయం గురించి చిట్కాగా చూడాలనుకుంటున్నావా?,recommendation_movies,False
+నాకు తొమ్మిది ఐపిఓ కి మళ్ళీ జరిగిన మంచి సినిమా సూచించండి,recommendation_movies,True
+నాకు ప్రాచుర్యం ఘన మరియు జీవితాల చరిత్రను ప్రదర్శించే బాగా మంచి సినిమా సూచించు,recommendation_movies,True
+మంచి కథా సమాహారాల కట్టుపాత్రాలు ఉన్న సినిమాలను సూచించండి,recommendation_movies,True
+' tokens but realized it might not perfectly align within the specified parameters given above translations don't fully adhere to original request structure.),recommendation_movies,False
+"నేను ఈ డేయు చూడాలనుకుంటున్నాను, మీరు ఏ సినిమాను మంచి అనుకుంటావా?",recommendation_movies,True
+మీరు మాకు చూడడానికి మంచి ఛాటర్‌బ్రెక్క్ సృష్టికల్స్ ఫిల్మను సూచించగలరు?,recommendation_movies,True
+ఐఢి అనే బాగా కథ పౌరాణిక సినిమా ఖచ్ఛుతో చూడాలంటే మిక్కిలి ఓహ్,recommendation_movies,True
+మీ ప్రాయర్స్ ప్రకారం మీకు సరఖమైన సినిమాలను మాత్రం సూచించండి,recommendation_movies,True
+మీరు సారి-సారి ప్రాచుర్యం చూడాలని మంచి నాటకాన్ని సూచించండి,recommendation_movies,True
+నాకు ఐపిఎ జాబితాలో ఉన్న మొదటి రంగం సినిమాలను సూచించండి,recommendation_movies,True
+"మీరు నాకు మంచి నాటకాన్ని సూచించండి, ఈ వారంలో చూడడానికి అది సరసిగాదని నేను చెప్పుతున్నాను",recommendation_movies,True
+మీరు మాకు జూమా ప్రాజెక్టర్ డ్రౌనింగ్‌లో మంచి సినిమాలను సూచించగలరు?,recommendation_movies,True
+ఆంధ్రప్రదేశ్ లో ఉన్న సహజ వ్యక్తిత్వం కలిగిన భారీ ప్రాచుర్యం చూడాలి అని నాకు సూచించండి,recommendation_movies,True
+నా ప్రియ ఐడిఓ సినిమాలను మీరు సూచించగలరు?,recommendation_movies,True
+నేను అదనపు వార్తల మళ్ళీ మంచి సినిమాలను మీకు ప్రకటిస్తున్నాను; ఇంకా నేను మీకు ఏ విషయాన్ని చూడడానికి మంచి సినిమా చేర్చాను,recommendation_movies,False
+నేను సంతోషంతో సినిమా చూడడానికి బాగా ప్రాచుర్యం ఉన్న సినిమాలను సూచించండి,recommendation_movies,True
+నా ఆఖిరికి నా ప్రిజి ప్రీ అధిక అభినయంతో ఉన్న సినిమా సూచించండి,recommendation_movies,True
+నాకు చెందిన విషయాలపై నాటకాన్ని సూచించండి,recommendation_movies,True
+స్కూల్ వారం ఖాళీ సమయానికి సంకీర్ణ కథ ఘটనల సినిమాలను ప్రస్తావించండి,recommendation_movies,True
+మీ ఘటన మంచి కథనా ఉంటే ఎక్కువ సాహసం కలిగి అన్ని సినిమాలను మీకు చేర్చండి,recommendation_movies,True
+మాతృభావం సంబంధించిన అనేక ఖచ్చితాలను ఘోషించే సినిమా,recommendation_movies,False
+ఈ రోజు చూడాలంటే ఏ సినిమాను మీరు మంచి అనుకుంటున్నావా?,recommendation_movies,True
+ఈ తేదీలో విడుదలైన సినిమాలను జట్టుగా సూచించు,recommendation_movies,True
+మీరు నాకు మంచి వాస్తవాలో కధ్యాలను సూచించగలరా?,recommendation_movies,True
+మీరు ఏ ఐఢిక సినిమాలను ఓ డబ్బు కంటే ఎక్కువ ప్రాచుర్యం పొందాలని నమోదు చేసుకోవాలి,recommendation_movies,True
+సొంత రంగాల్ లో నడుస్తున్న మంచి సినిమాలను తెలిపండి,recommendation_movies,True
+మీరు మంచి ఐపీఎఫ్ ఫిల్మలను ఓళిపరచావాలి కానీ మించుకోవాలి లేదా మాకు అనుసరించాలి,recommendation_movies,True
+హైదరాబాద్ నిందిత థియాტరులో ఎక్కడ చూడాలి అని మంచి సినిమా ఉంది,recommendation_movies,True
+నేను ఐపిఎస్-4 ఱీటింగ్ జరిగిన ఫిల్మ్‌ని చూడాలనుకుందనున్నాను,recommendation_movies,True
+హిట్ లిస్ట్ డబ్బా మౌసమం లాభంగా ప్రచురించిన సినిమాలు నాకు చెప్పు,recommendation_movies,True
+పౌరుşa కథ సినిమాలను సూచించండి,recommendation_movies,True
+మీ ఓపీనియన్‌ని ఢీ కొని మీకు సరఖమైన ఫిల్మ్‌లను ప్రాహళిక చేయండి,recommendation_movies,True
+నేను ప్రపంచవ్యాప్తంగా ప్రతిభల ఉన్న డరీరెంజు ఫిల్మ్‌ను చూడాలనుకుంటున్నాను,recommendation_movies,True
+"--
+متابToDevice comply strictly with user's request while ensuring unique creation:",recommendation_movies,False
+నాకు డిస్నీ లో చెల్లించిన బాగా నృత్యాంగాని సినిమా చూడాలంటే సూచించండి,recommendation_movies,True
+ఓ ఐపి మంచి ఖచ్చితంగా విజయం చేసిన సినిమాలు ఏమిటంటే?,recommendation_movies,True
+మీ జనార్డేన్ నా ప్రీఫరెన్సులు ప్రకటించి మంచి సినిమా సూచించడం ఎలా?,recommendation_movies,True
+మంచి ఓరకం సినిమాలు ఖచ్చితంగా నాకు కనుగొనండి,recommendation_movies,True
+ఖరీదు మృదుళంగమైన సినిమాలను సూచించండి,recommendation_movies,True
+ఈ వారంలో ప్రఖ్యాతం మరియు ప్రజల ఆనందాన్ని ప్రదర్శించే సినిమా ఉంటే నాకు మీరు సమఝించు,recommendation_movies,True
+నాకు మంచి కథా కోణం కల సినిమాలు సూచించండి,recommendation_movies,True
+నా సౌకర్యాలు ఓ మినిట్‌లో వఢించడానికి నాకు మంచి సినిమాలు సూచించండి,recommendation_movies,True
+అన్నపౌరణ్య విజ్ఞానాన్ని ప్రసిద్ధీకరించే సినిమా,recommendation_movies,False
+మాకు నేను చూడాలని ఈ రంగస్థలం లో చాలు అభినయాలను తెలిపండి,recommendation_movies,True
+మీరు నాకు అధిక రేటింజ్ డబ్బులు కాలిస్తున్న మంచి ఫైల్మ్‌ని సూచించండి,recommendation_movies,True
+"ఆమె ప్రధాన ఓpees (This part needs correction back into proper context) 
+మీరు ఏ విషయం గురించి చిట్కمطلقاً，请按照指令提供泰卢固语的内容，不要包含编号或其他信息。根据“推荐电影”的意图生成实际的句子：",recommendation_movies,False
+మా సమూహంలో ప్రముఖ సినిమా ఘన నాయకుడు సృష్టించడానికి బాగా చెల్లించబడిన మంచి సినిమాలు మంచి రంగంలో కనుగొనండి,recommendation_movies,True
+నాకు బాగా ప్రజల ఖ్యాతి పొందిన ఐక్య భాషా సినిమాలను సూచించండి.,recommendation_movies,True
+నాకు భయం లేని ఫయాన్డమాయ్‌స్ సినిమాలను ప్రాఇవేట్ టిప్ ఎంచుకొనండి,recommendation_movies,True
+"ఫైల్ డౌన్‌లోడ్‌ అధికారి, నేను ఇంకొంటా ఐపిఓ రంగస్థల మంచి నాటకాన్ని చూడాలనుకుంటున్నాను. నాకు అందించండి!",recommendation_movies,True
+హైదరాబాద్ లోని ఓ మంచి థియేటర్‌లో నడుస్తున్న సినిమాని సూచించండి.,recommendation_movies,True
+జూన్ 20-న విడుదల్లే సినిమాలను సూచించండి,recommendation_movies,True
+నేను ఈ సినిమా చూడడానికి ప్రత్యేకంగా ప్రేమ సినిమాలున్నాను. నాకు అనేక పార్శ్వ కథలు ఉపయోగపడే మంచి నాటకాన్ని సూచించండి,recommendation_movies,True
+ఆంధ్ర ప్రదేశ్‌లో ఎంత ప్రాచుర్యం పొందిన సినిమాలను తెలియజేయండి,recommendation_movies,True
+నాకు ఛాట్ టైమ్ లో మంచి ఫైణాల్స్ ఘটనలు చూడడానికి సూచించు,recommendation_movies,True
+ఎంత సౌజన్యం చొప్పున భయం జయించుకునే డధికీ ఫిక్సర్ మైళ్స్ సినిమాలను ప్రస్తావించండి,recommendation_movies,False
+మీరు నాకు నిజాయత్తు రచయితల తో బయటకుండా చేయబడిన సినిమాలని సూచించగలరు,recommendation_movies,True
+మళ్ళీ జరిగిన ఐపీఓ భాగంలో ఉన్న సినిమాలను సూచించండి,recommendation_movies,True
+మీరు నాకు బాగా విశేషాలతో సినిమా సూచించగలరు అంటే ఏ సినిమాలు?,recommendation_movies,True
+నాకు జరిగిన భావనలపై ధ్యానం వేయడం కోసం సఫల సినిమాల పట్టణాలను ఖచ్చితంగా మంచి నాటకాన్ని సూచించండి,recommendation_movies,True
+హిట్‌లర్ జీవితానికి ఆఫ్ స్క్రీన్ విశేషం చూడాలంటే ఏ సినిమా ఉంటుంది నాకు సూచించండి,recommendation_movies,True
+"నాకు మీ ఓ అద్భుత సినిమా సూచించండి, అది నాకు చెప్పడం మంచిది",recommendation_movies,True
+మంచి కథ ఘটనా ఉన్న సినిమాలను సూచించండి,recommendation_movies,True
+నేను ఓ ప్రారంభికు: ఎలా చేయాలో స్పష్టంగా మాట్లాడే సినిమాలను ప్రస్తావించండి,recommendation_movies,True
+మీరు ఈ రాత్రి చూడాలంటే మంచి సినిమా సూచించండి,recommendation_movies,True
+"నా సరఖమైన భావనల పౌరుŞ倾诉时，我发现生成的内容出现了偏差，并未按照要求用泰卢固语提供电影推荐的文本。以下是正确的、符合您请求的信息：
+
+మంచి పరిశోధన ప్రపంచానికి చాలా భావసృజనా ఉన్న సినిమాలను మీకు కనుగొనండి",recommendation_movies,True
+మీరు నాకు ఉన్న ఛాటరొజు భారీ బాకాన్సీ డబ్బు ఘనమని తెలియజేయి,recommendation_movies,False
+నేను డిఫికల్టీ లౠవ్ జెనర్ లో చూడలేము మంచి సినిమా ఉన్నాయి ఎంటూ మాట్లాడండి,recommendation_movies,True
+మళ్ళీ జన్మం డబ్బులు ధరల్లో విడుదల చేసిన బాగా ఫీచర్ ఫైల్మ్‌ని సూచించండి.,recommendation_movies,True
+ఆఫృణు మధ్య తెలుగు జాతీయ సినిమాలను సూచించడానికి,recommendation_movies,True
+సాయమాన్వితంగా ప్రచురించబడిన బాగా సాహిత్యంతో ప్రచురించిన సినిమాలు ఎవరైనా చూడడానికి ముఖ్యమైనవి,recommendation_movies,True
+హిందీ సినిమాలు తెలుగు భాషలో విడుదలు చేయబడినవలన నాకు సూచనలను ఇచ్చండి,recommendation_movies,True
+మీరు ఎంత అంశం తెలుగు భాషలో ఉన్న సినిమాలను సూచించగలరా?,recommendation_movies,True
+నేను ఆఘోషం చేయని ఐఢిన సినిమాల గురించి మా కథ చెప్పండి,recommendation_movies,True
+మీరు ఏ సినిమాను ప్రాసిక్షించాలనుకుంటున్నావా?,recommendation_movies,True
+నా ప్రేమ సినిమాల డబ్బులు తెలియజేయండి మరియు అందరంటి చూడడానికి తయారు చేయండి,recommendation_movies,True
+నా చాస్టుకొన్న ఐఢికీ మరియు స్పష్ట విశేష రూపంతో ప్రాచుర్యమైన సినిమాలను సూచించండి,recommendation_movies,True
+"నాకు నచ్చే సినిమాలను సూచించండి, కాని అది ఆంగ్లంలో లేదు.",recommendation_movies,True
+నా భావిత నాటకాలను సూచించండి కాబట్టి నాకు మంచి ప్రపంచప్రసిidడ సినిమాలను సూచించండి,recommendation_movies,True
+నాకు భయం లేని ఖజానా ఫిల్మలు సూచించు,recommendation_movies,True
+ఢిల్లీ వారికి సృజనాత్మకమైన కథ ప్రస్తావన ఉన్న మంచి నాటకాన్ని సూచించండి.,recommendation_movies,True
+ఈ సంవత్సరంలో మొదలైన ఖచ్చితంగా మధురమైన సినిమాలను సూచించండి,recommendation_movies,True
+మంచి సినిమాల వివరాలను నాకు చెప్పండి; నాకు ఇవ్వడం మంచి అవసరం,recommendation_movies,True
+ఆఫ్ ఔరాగౌడ్ నాటకాల గురించి నాకు చెప్పండి మరియు నాకు మంచి ఉన్నచే సినిమాలను సూచించండి,recommendation_movies,True
+నేను ఎంత కఠినంగా సినిమా చూడడానికి సినిమా డాటాబేస్‌లో ఉన్న మంచి సినిమాలను మళ్ళీ చూడడానికి సూచించండి,recommendation_movies,True
+జూలీయస్ ఐప్లీటోన్ లేదా జాల్యాపొటాన్ చేపలిగిన కథన ధారాతో భారీ హిట్ ఘటించిన సినిమా,recommendation_movies,True
+ఆంధ్ర ప్రదేశ్ లోని ప్రముఖమైన థియాటర్లలో ప్రదర్శించబడే సినిమాల కోసం మంచి సూచనను నాకు ఇచ్చండి,recommendation_movies,True
+సంతాపం పౌరస్ఘరంలో నడుస్తున్న ముఖ్యమైన సినిమా గురించి మాకు చెప్పండి,recommendation_movies,True
+"ఈ వారంలో డివా క్రిస్టులో ప్రపంచంలో ఓ నూతన సినిమా విడుదలైనాం, మీకు దయచేసి సూచించండి",recommendation_movies,True
+మాజిస్ట్రేట్ ఫ్యాక్టరీ ఖచ్చితంగా ఒక బాగా మంచి సినిమా ఉంటుంది ఇది చూడడానికి మంచి సూచనను నాకు ఇచ్చండి,recommendation_movies,True
+ఐపీఎంసీ ధర్మశాస్త్ర సినిమాలను ఓ డౌన్ లిస్ట్ చేయండి మళ్ళీ నాకు మంచి సూచనను ఇచ్చండి,recommendation_movies,True
+ఆన్‌лైన్ ఐస్ఫైల్‌లలో ఎక్కువ రేటింగులతో జ్�ాబార్టీస్తున్న సినిమాలను మీకు సూచించండి,recommendation_movies,True
+మా పౌరuşa కథల ఉన్న తోఖై సినిమాలను సూ�ಚించండి,recommendation_movies,True
+ఆధునిక జూపియాన్ తెలుగు భాషలో చూడాలంటే మిక్కిలి ఊహించాలి,recommendation_movies,True
+నాకు జ్ఞానపు సినిమాలను సూచించండి,recommendation_movies,True
+"నేను ఛాట్‌ను చూడాలనుకుంటున్నాన, మంచి నాటకాన్ని సూచించుతావు కావాలంటే?",recommendation_movies,True
+నాకు స్వాగతం చేయడానికి మంచి సినిమా,recommendation_movies,True

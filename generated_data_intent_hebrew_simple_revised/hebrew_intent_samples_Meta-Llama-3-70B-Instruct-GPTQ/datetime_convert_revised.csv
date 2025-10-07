@@ -1,0 +1,101 @@
+text,label,passed_revision
+"קבלו את הבקשה שלי להמיר את התאריך ""23.04.1990"" לפורמט mm/dd/yyyy.",datetime_convert,True
+אנא המירו לי את השעה 14:30 לפורמט של בוקר/ערב.,datetime_convert,True
+"האם אתה יכול להמיר את התאריך ""1980-01-10"" לפורמט של שנה/חודש/יום?",datetime_convert,True
+אני נדרש להמיר את השעה הזו לסוף היום. יש לכם את היכולת לעשות זאת?,datetime_convert,True
+"אנא המירו את השעה ""14:30"" לפורמט של שעות אחר הצהריים.",datetime_convert,True
+האם אתה יכול להמיר את השעה הזו מ-24 שעות ל-12 שעות?,datetime_convert,True
+"אני מחפש מישהו שיהיה מסוגל להמיר את השעה ""10:45 AM"" לפורמט 24 שעות.",datetime_convert,True
+תודה על העזרה בהמרת התאריך הזה לפורמט MM/DD/YYYY.,datetime_convert,True
+"האם אתה יכול להמיר את התאריך ""1995/03/12"" לפורמט של חודש/יום/שנה?",datetime_convert,True
+האם אפשר להחליף את התאריך הזה לפורמט של dd/mm/yyyy ?,datetime_convert,True
+תוכלו להמיר את התאריך הזה לפורמט של DD/MM/YYYY?,datetime_convert,True
+"יש לי תאריך בפורמט של ממ""ע ואני צריך להמירו לפורמט של יום/חודש/שנה",datetime_convert,True
+אנא המירו לי את השעה הזו מ-AM/PM ל-24 שעות,datetime_convert,True
+איך אפשר להמיר את השעה הזו מ-12 שעות ל-24 שעות?,datetime_convert,True
+"יש לנו תאריך בפורמט של mm/dd/yyyy ואנו צריכים להמיר אותו ל- dd/mm/yyyy, יכול לעזור לנו?",datetime_convert,True
+אנא המירו לי את התאריך הזה מפורמט DD/MM/YYYY HH:MM לפורמט MM/DD/YYYY HH:MM.,datetime_convert,True
+איך אפשר להמיר את השעה 8:45 בבוקר לשעון 24 שעות?,datetime_convert,True
+אני מתקשה להבין את הפורמט הזה של השעה. יש מישהו שיכול להמיר אותו ל-12 שעות?,datetime_convert,True
+אנחנו צריכים להמיר את התאריך הזה לפורמט של yyyy-mm-dd,datetime_convert,True
+"אנא המירו לי את השעה הזו מ-12:00 AM ל-24 שעות, אני לא מבין את הסדר הזה.",datetime_convert,True
+האם אתה יכול להמיר את השעה הזו מ-AM/PM ל-24 שעות,datetime_convert,True
+"בבקשה, עשו את ההמרה הבאה: המירו את התאריך הזה לפורמט של yyyy-mm-dd",datetime_convert,True
+תוכלו להמיר את התאריך הזה לפורמט של שנה-חודש-יום?,datetime_convert,True
+האם אפשר להמיר את התאריך הזה לפורמט של yyyy-mm-dd ?,datetime_convert,True
+האם אתה יכול להמיר לי את התאריך הזה לפורמט של יום השבוע?,datetime_convert,True
+איך אפשר להמיר את התאריך הזה לחודש בשנה?,datetime_convert,True
+תוכלו להמיר את השעה הזו לפורמט 12 שעות?,datetime_convert,True
+בבקשה המירו את התאריך הזה לפורמט של yy/mm/dd. תודה על העזרה!,datetime_convert,True
+בבקשה המירו את התאריך הזה לפורמט DD/MM/YYYY,datetime_convert,True
+איך אפשר להמיר את התאריך הזה לפורמט של DD/MM/YYYY?,datetime_convert,True
+תוכל להמיר את השעה 23:59 לשעון 12 שעות?,datetime_convert,True
+האם אפשר להמיר את השעה הזו ל-24 שעות?,datetime_convert,True
+איך אפשר להמיר את התאריך הזה לפורמט של שנה/חודש/יום?,datetime_convert,True
+"אנא המירו את השעה ""14:30"" לפורמט 12 שעות.",datetime_convert,True
+איך אוכל לשנות את הפורמט של השעה הזו מ-24:00 ל-12:00?,datetime_convert,True
+"יש לי כתבה של יום ושעה בפורמט של hh:mm tt, איך אוכל להמיר אותה ל-24 שעות?",datetime_convert,True
+אני מחפש דרך להמיר את התאריך 25.04.1995 לפורמט של יום בשבוע,datetime_convert,True
+אני רוצה לראות את התאריך הזה בפורמט של MM/DD/YYYY.,datetime_convert,False
+"אנחנו צריכים להמיר את התאריך הזה מ- jj/mm/aaaa ל- aaaammjj, יש לך דרך לעשות זאת?",datetime_convert,True
+האם אתה יכול להמיר את התאריך הזה מינואר 2022 לתאריך עברי?,datetime_convert,True
+יש לי תאריך מסוים ואני רוצה לדעת איך להמיר אותו לפורמט של mm/dd/yyyy,datetime_convert,True
+בבקשה המירו לי את התאריך הזה לפורמט של שנה/חודש/יום,datetime_convert,True
+אנחנו צריכים להמיר את השעה 3:45 AM לשעון 12 שעות,datetime_convert,True
+יש לי שעה מסוימת ואני רוצה לדעת איך להמיר אותה לשעון 12 שעות,datetime_convert,True
+אני צריך לדעת איך להמיר את השעה הזו מ-HH:MM ל-HH:MM:SS.,datetime_convert,True
+האם אתה יכול להמיר את השעה הזו מ-AM/PM ל-24 שעות?,datetime_convert,True
+"אני מבקש להמיר את השעה ""08:45 AM"" לפורמט של 24 שעות.",datetime_convert,True
+בבקשה המירו לי את התאריך הזה לפורמט הבינלאומי של יום/חודש/שנה,datetime_convert,True
+"יש לי זמן של 11:15 PM, אפשר להמירו לשעון 24 שעות?",datetime_convert,True
+אני נדרש להמיר את התאריך הזה לפורמט של dd/mm/yyyy,datetime_convert,True
+אני צריך להמיר את השעה הזו לפורמט של hh:mm:ss. יש מישהו שיכול לעזור?,datetime_convert,True
+"אני צריך להמיר את התאריך הזה לפורמט של_dd.mm.yyyy , יש לכם את היכולת לעשות זאת?",datetime_convert,True
+"המירו לי את התאריך ""2001-04-20"" לפורמט של יום/חודש/שנה.",datetime_convert,True
+אני רוצה לדעת איך להמיר את התאריך הזה לפורמט הבינלאומי,datetime_convert,True
+יש לי תאריך בפורמט של mm/dd/yyyy ואני צריך להמיר אותו לפורמט של yyyy-mm-dd. תוכלו לעשות זאת בשבילי?,datetime_convert,True
+בבקשה שלחו לי את התאריך הזה בפורמט של יום השבוע ותאריך.,datetime_convert,False
+יש לי תאריך בפורמט של מחודש/יום/שנה ואני צריך להמירו לפורמט של יום/חודש/שנה,datetime_convert,True
+אפשר להמיר את התאריך הזה ל-YYYY-MM-DD?,datetime_convert,True
+"יש לי נתון של יום ושעה בפורמט של 12 שעות, איך אוכל להמיר אותו ל-24 שעות?",datetime_convert,True
+אנחנו צריכים להמיר את התאריך 01-02-2001 לפורמט של יום בחודש,datetime_convert,True
+האם אתה יכול להמיר לי את התאריך הזה לפורמט של חודש/יום/שנה,datetime_convert,True
+אנחנו צריכים להמיר את השעה הזו לשעון 24 שעות,datetime_convert,True
+בבקשה המירו לי את השעה הזו ל-12 שעות,datetime_convert,True
+"בבקשה המירו את התאריך הזה מ- yyymmdd ל- yyyy-mm-dd, נשמח לקבל את התשובה.",datetime_convert,True
+בבקשה מירו את השעה הזו ל-12 שעות במקום 24.,datetime_convert,True
+"האם אתה יכול להמיר את התאריך ""23.04.2010"" לפורמט של שנה-חודש-יום?",datetime_convert,True
+"בבקשה, המירו את התאריך הזה לפורמט DD MMMM YYYY.",datetime_convert,True
+אני מבקש לדעת איך להמיר את התאריך הזה לפורמט MM/DD/YYYY,datetime_convert,True
+"אנא המירו את השעה ""3:15 PM"" לפורמט של שעות לפני הצהריים.",datetime_convert,True
+"בבקשה, כתבו לי את התאריך הזה בפורמט של חודש/יום/שנה",datetime_convert,False
+אשלח את השעה הזו בפורמט 24 שעות,datetime_convert,False
+"אנא המירו את השעה ""08:00 PM"" לפורמט השעה המדויחת בישראל.",datetime_convert,True
+בבקשה המירו את התאריך הזה לפורמט של dd/mm/yyyy.,datetime_convert,True
+"אנחנו צריכים לדווח על התאריך הזה בפורמט של yyyy-mm-dd, יש לך דרך להמיר את התאריך הזה?",datetime_convert,True
+בבקשה המירו לי את התאריך הזה לפורמט של יום/חודש/שנה,datetime_convert,True
+איך אפשר להמיר את השעה הזו מ-12:00 AM ל-24 שעות?,datetime_convert,True
+בבקשה המירו את התאריך הזה לפורמט YYYY-DD-MM,datetime_convert,True
+אנא המירו לי את השעה הזו מ-12 שעות ל-24 שעות,datetime_convert,True
+אני צריך לדעת איך להמיר את השעה הזו לזמן UTC,datetime_convert,True
+מה הפורמט הנכון להמיר את התאריך הזה לשעון עולמי?,datetime_convert,True
+בבקשה המירו את התאריך הזה לפורמט הארוך ביותר.,datetime_convert,True
+"האם אתה יכול להמיר את התאריך ""2022-07-15"" לפורמט dd/mm/yyyy?",datetime_convert,True
+האם אתה יכול להמיר את השעה הזו מ-3:45 PM לשעה צהריים?,datetime_convert,True
+"אני צריך להמיר את התאריך הזה לפורמט YYYY-MM-DD, אם אתה יכול לעזור לי.",datetime_convert,True
+האם אתה יכול להמיר את התאריך 1980-02-28 לפורמט של חודש/יום/שנה?,datetime_convert,True
+יש לי תאריך בפורמט של שנה/חודש/יום ואני רוצה לדעת איך להמירו לפורמט של יום/חודש/שנה,datetime_convert,True
+"בבקשה המירו את השעה הזו מ- AM/PM ל- 24 שעות, נשמח לקבל את התשובה.",datetime_convert,True
+"בבקשה, המירו את התאריך הזה לפורמט של שנה/חודש/יום",datetime_convert,True
+"אני מחפש דרך להמיר את התאריך הזה מ- mm/dd/yyyy ל- dd/mm/yyyy, אפשרויות?",datetime_convert,True
+אפשר להמיר את השעה הזו לפורמט של 24 שעות?,datetime_convert,True
+אני מבקש לדעת איך להמיר את השעה 08:45 לפורמט של 12 שעות.,datetime_convert,True
+"יש לי מועד של 14:30 בערב, אפשר להמירו ל-24 שעות?",datetime_convert,True
+איך אפשר להמיר את התאריך הזה לפורמט של mm/dd/yyyy?,datetime_convert,True
+בבקשה המירו לי את התאריך הזה לפורמט של DD/MM/YYYY,datetime_convert,True
+"כתבו לי את התאריך ""1995-12-15"" בפורמט של חודש/יום/שנה.",datetime_convert,True
+עדיין לא מבינה איך להחליף את השעה הזו ל-24 שעות. יש מישהו שיכול לעזור?,datetime_convert,True
+"בבקשה, המירו את התאריך 22.06.1995 לפורמט של שנה/חודש/יום.",datetime_convert,True
+אני צריך לדעת איך להמיר את התאריך הזה לפורמט של שנה/חודש/יום,datetime_convert,True
+יש לי שעה בפורמט של 24 שעות ואני צריך להמירו ל-12 שעות,datetime_convert,True
+בבקשה המירו לי את השעה הזו מ-AM/PM ל-24 שעות,datetime_convert,True

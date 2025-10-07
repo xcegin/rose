@@ -1,0 +1,101 @@
+text,label,passed_revision
+מהו החודש הכי נעים בשנה?,weather_query,True
+אני מתפלא אם יש שמש היום,weather_query,True
+האם היום יהיה חם?,weather_query,True
+מה הטמפרטורה היום בעיר?,weather_query,True
+האם יש סופה בדרך?,weather_query,True
+מה המזג או הרוח היום?,weather_query,True
+מה התחזית לחודש הבא?,weather_query,True
+האם השמש יוצאת היום?,weather_query,True
+האם יש לך מידע אודות התחזית המטאורולוגית לשבוע הבא?,weather_query,True
+האם תהיה שמש ביום המחר,weather_query,True
+אני מתעניין לדעת איך האוויר יהיה השבוע,weather_query,True
+מה הדרגה של החום היום?,weather_query,True
+האם תהיה שמש היום או שענן?,weather_query,True
+אני קצת מחשב אם הרוח יהיה חזק היום,weather_query,True
+האם יורד גשם היום? אני צריך לדעת אם לקחת את המטריה.,weather_query,True
+תוכל לדעת אילו יהיה חם השבוע?,weather_query,True
+האם היא עומד לרדת מחר?,weather_query,True
+האם י�בול כרך היום?,weather_query,True
+מה הטמפרטורה עכשו? אני צריך לדעת אם ללבוש את המעיל.,weather_query,True
+"איך המזג אמש, היה יותר חם מאתמול?",weather_query,True
+האם ניתן לצפות לסופות גשם בימים הקרובים?,weather_query,True
+איך מזג אוויר היום?,weather_query,True
+האם צפוי להיות חום מחר?,weather_query,True
+האם יהיה חם מחר?,weather_query,True
+מה התחזית למזג האוויר השבוע,weather_query,True
+מהו הדרגה של החום היום,weather_query,True
+האם ניתן לצפות לימים חמים בקרוב?,weather_query,True
+מה צפוי לרדת בשבוע הבא?,weather_query,True
+אני מתפלא אם השבוע יהיה חם במיוחד,weather_query,True
+האם השמש תזרח היום?,weather_query,True
+מה שעה היא עדיין לח בבוקר?,weather_query,True
+האם צפוי לרדות מחר?,weather_query,True
+אני מתחשב לטיול בחוץ ואני רוצה לדעת אם המזג או הרוח יהיה נוח,weather_query,True
+האם י�בול גשם היום?,weather_query,True
+האם החודש הבא יהיה חם מהרגיל?,weather_query,True
+מעניין לדעת מה הטמפרטורה היום?,weather_query,True
+מהו הטמפרטורה הנוכחית בעיר?,weather_query,True
+מה הטמפרטורה בחוץ?,weather_query,True
+מה שעה עד שהחום יחל?,weather_query,False
+"אני מתכוון לצאת לחוץ, מה המזג או האקלים יהיה היום?",weather_query,True
+כמה דרגות יש היום בחוץ?,weather_query,True
+האם ירד גשם היום?,weather_query,True
+מה הטמפרטורה בחוץ עכשיו?,weather_query,True
+האם יש תקווה למזג אוויר נוח כלשהו השבוע?,weather_query,True
+מה עושה המזג האויר באזור שלך?,weather_query,True
+מה המצב האקלימי היום?,weather_query,True
+אני מתפלא אם השמש יוצאת היום,weather_query,True
+אני מתחשב אם הוא יורד בגשם היום,weather_query,True
+מה התחזית לשבוע הבא?,weather_query,True
+האם הטמפרטורה תהיה נוחה היום?,weather_query,True
+האם ניתן לטייל החודש בזמן הזה?,weather_query,False
+באילו עננים נמצאים היום?,weather_query,True
+איך מזג האוויר היום?,weather_query,True
+מה הטמפרטורה כרגע?,weather_query,True
+האם צפויות סופות בשבוע הקרוב?,weather_query,True
+"אני מתכוון לבקר בחודש הבא, מה יהיה האקלים אז?",weather_query,True
+מהו החודש החם ביותר בשנה בארץ ישראל,weather_query,True
+האם צריכים להתכונן לסופת גשם השבוע?,weather_query,True
+האם יהיה שמש או ענן היום?,weather_query,True
+אני רוצה לדעת מה המזג בחוץ.,weather_query,True
+מה תנאי האקלים כרגע?,weather_query,True
+מתי ירד הגשם בעיר הנוכחית?,weather_query,True
+האם צריך לקחת מטריה היום?,weather_query,True
+האם יורד גשם היום?,weather_query,True
+מה הטמפרטורה היומית כרגע?,weather_query,True
+מה עושה האקלים היום? אני שואל כי אני רוצה לתכנן את היומיים שלי.,weather_query,True
+האם היום יהיה יום סוער?,weather_query,True
+האם ניתן לצפות לשמש ולחום השבוע,weather_query,True
+האם צפוי לרדת גשם השבוע,weather_query,True
+מה תוחזת השבוע הבאה לגבי המזג אבוד?,weather_query,True
+מי שואל את מזג האוויר היומי?,weather_query,True
+השמים מתוסבים היום? אני לא יודע אם לצאת החוצה.,weather_query,True
+מה הטמפרטורה הנוכחית?,weather_query,True
+באיזו מצב תנאי אתמול בערב?,weather_query,True
+מהו הדבר הטוב ביותר לעשות היום בימי השמש,weather_query,False
+אני לא בטוח אם כדאי לי לקחת מטריה היום,weather_query,True
+מה הטמפרטורה כרגע בעיר השכנה?,weather_query,True
+מתי ירד השלג הבא בעירנו?,weather_query,True
+אני מתפלא איך המזג אבוד השבוע,weather_query,True
+מה עוד כדאי לי להתכון למזג האוויר היום?,weather_query,True
+האם תהיה סופה בקרוב?,weather_query,True
+האם יהיה חם מאוד החודש הבא?,weather_query,True
+אני רוצה לדעת מה המזג או השבוע,weather_query,True
+איך מזג האוויר השבוע?,weather_query,True
+האם תהיה סופה היום?,weather_query,True
+אני מתעניין במזג אויר לשבוע הבא,weather_query,True
+האם התנאים יהיו טובים לפיקניק היום,weather_query,True
+האם יהיה שמשי היום?,weather_query,True
+האם תהיה שמש היום?,weather_query,True
+האם יורד גשם בחודש הזה?,weather_query,True
+אני מתחשב לדעת אם היום יהיה שמשי,weather_query,True
+"האם יוצא לחוץ היום? מה הדו""ח המטאורולוגי?",weather_query,True
+האם צפויות סופות חזקות השבוע?,weather_query,True
+מה מצב האקלים הנוכחי בעיר הולדתי?,weather_query,True
+מה הטמפרטורה היומית בעיר שלי?,weather_query,True
+אני רוצה לדעת מה המזג או השמחה בחוץ,weather_query,True
+מה הטמפרטורה כרגע בתל אביב,weather_query,True
+מה שעושה המזג או האקלים היום?,weather_query,True
+מה הזמן המומלץ לצאת לחוף היום?,weather_query,True
+"אני קצת מבולבל בחוץ, איך המזג אתמול?",weather_query,True

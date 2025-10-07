@@ -1,0 +1,101 @@
+text,label,passed_revision
+Rezervirajte mi povratno železniško vozovnico od Kopra do Murske Sobote za konec meseca.,transport_ticket,True
+"Prosim, pazi me vozovnico za regionalnega vlaka iz Novega mesta proti Metliki jutri dopoldne.",transport_ticket,True
+Iščem vozovnico za bus na relaciji Kranj – Celje prihodnji petek.,transport_ticket,True
+Ali lahko preveriš ceno karte za vlak iz Maribora v Celje?,transport_ticket,True
+Ali lahko preveriš ceno karte za hitri vlak iz Maribora v Zagreb?,transport_ticket,True
+Potrebujem informacijo o potovanju z vlkom proti Reki. Zanima me cena in časovna tabela.,transport_ticket,True
+Prikaži mi vse možnosti potovanja z vlakom med Mursko Soboto in Beogradom.,transport_ticket,True
+Rabim povratno železniško vozovnico med Ljubljano in Celjem.,transport_ticket,True
+Potrebujem informacijo o voznih redih avtomobilskih poti med Mariborom in Mursko Soboto.,transport_ticket,False
+Ali lahko preveriš ceno voznih listin za potovanje z vlaka iz Maribora v Novo Gorico?,transport_ticket,True
+Rezerviraj mi sedež v vlaku Ljubljna-Nova Gorica za jutri zjutraj.,transport_ticket,True
+Prikaži vse možne poti s kombinirano vožno listino (avto + vlak) od Triglava do Novega mesta.,transport_ticket,True
+Potrebujem informacijo o urniku tramvaja št. 1 v Zagrebu.,transport_ticket,False
+Rezerviraj mi sedež v vlaku za Novo Gorico jutri zjutraj.,transport_ticket,True
+Rabim vozovnico za mestni avtobus št. 2 v Kranju.,transport_ticket,True
+Ali lahko preveriš ceno voznih listin z vlaka Ljubljana-Koper?,transport_ticket,True
+"Rezerviraj mi sedežno mesto na relaciji Zagreb–Ljubljana s hitrim vlakom. Datum je pomemben, želim iti v petek.",transport_ticket,True
+Potrebujem informacijo o redni vožnji avtosa na relaciji Celje-Zagreb.,transport_ticket,False
+Iščem poceni vozovnico za bus do Zagreba prihodnji vikend.,transport_ticket,True
+Potrebujem informacijo o redni vožnji avtobusa iz Celja proti Beogradu.,transport_ticket,False
+Prikaži mi vse možnosti prevoza z vlaki jutri zvečer do Velenja.,transport_ticket,True
+Potrebujem dva prehoda za tramvaj številka 1 v Kranju. Ali jih lahko kupim tukaj?,transport_ticket,True
+Rezerviraj mi sedež na hitrem vlaku za Novo Gorico jutri dopoldne.,transport_ticket,True
+Rezerviraj mi povratno železniško vozovnico med Zagrebom in Ljubljano za prihodni konec tedna.,transport_ticket,True
+Ali lahko preveriš ceno voznice z vlaka iz Maribora v Ljubljano?,transport_ticket,True
+Pokažite mi ponudbo kombiniranih kart (vlak + bus) za pot do Trsta.,transport_ticket,True
+Rezerviraj mi sedež v vlaku za Novo Gorico jutri zjutraj. Potrebujem samo eno vozovnico.,transport_ticket,True
+Rezerviraj mi povratno železniško vozovnico iz Ljubljane v Novo Gorico za prihodni konec tedna.,transport_ticket,True
+Potrebujem informacijo o cenah in razpoložljivosti mest za vlak proti Mariboru jutri.,transport_ticket,True
+Rabim vozovnico za tramvaj štiri stopnje.,transport_ticket,True
+Rezerviraj mi povratno železniško karto iz Ljubljane v Novo Gorico za prihodni konec tedna.,transport_ticket,True
+Ali lahko preveriš ceno karte za vlak iz Maribora v Zagreb?,transport_ticket,True
+Potrebujem informacijo o ponudbi potovalnih listkov za bus proti Rogaški Slatini.,transport_ticket,True
+Ali lahko preveriš ceno karte z vlaka Ljubljana-Koper?,transport_ticket,True
+Potrebujem informacijo o ponudbah potovalnih paketov z vlaki po Sloveniji.,transport_ticket,True
+Ali lahko preveriš ceno karte za hitri vlak iz Ljubljane v Maribor?,transport_ticket,True
+Potrebujem informacijo o povezavah med Celjem in Novo Gorico s kombinirano železniško in cestno potjo.,transport_ticket,True
+Prikaži vse možnosti potovanja z javnim prometom (vlak/avtobus) od Krškega do Velenja.,transport_ticket,True
+Iščem poceni vozovnico za bus proti Zagrebu prihodnji vikend.,transport_ticket,True
+Ali lahko preveriš ceno voznih listin med Celjem in Novo Gorico?,transport_ticket,True
+Prikaži vse razpoložljive kombinacije cestninskih vinjet in vozovnic za avtocesto A1.,transport_ticket,False
+Iščem povratno železniško vozovnico Ljubljana - Zagreb prihodnji vikend.,transport_ticket,True
+Prikaži vse možnosti zapeljevanja s tramvajem št. 1 v Ljubljani danes zvečer.,transport_ticket,True
+Ali lahko preveriš ceno karte za hitri vlak Ljubljana-Koper?,transport_ticket,True
+Prikaži vse možnosti prevoza (vlak/bus) med Ljubljano in Koprom ter njihove cene.,transport_ticket,True
+Prosim preveri razpoložljivost potovalnih kart za bus Novo mesto – Beograd prihodnji vikend.,transport_ticket,True
+Ali lahko preveriš ceno vožnje z vlkom iz Ljubljane v Koper?,transport_ticket,True
+Iščem vozovnico za hitri vlak na relaciji Zagreb – Ljubljana jutri ob 10h.,transport_ticket,True
+Iščem povezave za potovanje z vlakom med Mursko Soboto in Novo Gorico. Pokaži mi vse možnosti.,transport_ticket,True
+Prikaži vse možnosti prevoza (vlak/avto) med Kranjem in Mursko Soboto ter njihove cene.,transport_ticket,True
+Prikaži ponudbo vozovnic za tramvaj po Ljubljani za štiri ljudi.,transport_ticket,True
+"Rabim enosmerno železniško karto za jutrišnji dan, Ljubljana – Koper.",transport_ticket,True
+Potrebujem informacijo o ponudbah za mesečne karte za mestni promet v Celju.,transport_ticket,True
+Potrebujem kartu za mestni avtobus št. 12 v Kranju.,transport_ticket,True
+Rezerviraj mi sedež na vlaku številka 324 za jutri zjutraj. Potujem sam.,transport_ticket,True
+Rezerviraj mi sedežno mesto v busu na relaciji Kranj – Bovec za jutrišnje dopoldne.,transport_ticket,True
+Prikaži vse ponudbe za mesečno vozovnico LPP (Ljubljana).,transport_ticket,True
+Iščem poceni vozovnice za mestni avto bus v Celju. Mi lahko pomagaš?,transport_ticket,True
+Rabim informacijo o redni vožnji avtobusa iz Velenja proti Ptuju.,transport_ticket,True
+Potrebujem vozovnico za tramvaj št. 1 v smeri centra mesta. Ali je možno plačilo z mobilnim telefonom?,transport_ticket,True
+"Prosim, rezerviraj mi povratno vozovnico za bus Postojna-Zagreb prihodnji vikend.",transport_ticket,True
+Ali lahko preveriš ceno karte za vlak iz Ljubljane v Koper?,transport_ticket,True
+Pokažite mi ponudbo vozovnic za hitri vlak do Mura (Lendava/Šalanca).,transport_ticket,True
+Prikaži vse možnosti potovanja med Celjem in Mursko Soboto s kombinirano uporabo vlaka in avtosa.,transport_ticket,True
+Ali lahko preveriš ceno voznih listin za vlak iz Maribora v Zagreb?,transport_ticket,True
+"Iščem vozovnico za hitri vlak proti Budimpešti, datum je prilagodljiv.",transport_ticket,True
+Iščem poceni vozovnico za potovanje z vlkom med Ljubljano in Mursko Soboto prihodnji vikend.,transport_ticket,True
+Poiši mi najbolj ugodno ponudbo za železniško karto Zagreb – Ljubljana.,transport_ticket,True
+Ali lahko preveriš ceno vožnje z vlako iz Ljubljane v Koper?,transport_ticket,True
+Prikaži vse možnosti za železniški promet od Velenja proti Rogaški Slatini. Želena destinacija je čimprej.,transport_ticket,True
+"Iščem vozovnico za tramvaj po Ljubljani, veljavno en dan.",transport_ticket,True
+Ali imate proste sedeže na vlaku iz Maribora v Ljubljano jutri zjutraj?,transport_ticket,True
+Rezerviraj mi sedežno mesto v vlaku Ljubljana – Nova Gorica za jutrišnje dopoldne.,transport_ticket,True
+Rezerviraj mi povratno železniško karto med Mursko Soboto in Ljubljano za konec meseca.,transport_ticket,True
+Rabim informacijo o cenah voznih listin za regionalni vlak med Celjem in Velenjem.,transport_ticket,True
+Iščem poceni vozovnico za bus do Dunaja za prihodnji konec tedna.,transport_ticket,True
+Rezerviši mi povratno vozovnico za bus Zagreb – Ljubljana za konec meseca.,transport_ticket,True
+Potrebujem informacijo o voznem redu avtobusa številka 32.,transport_ticket,False
+"Prosim, rezerviraj mi povratno železniško karto Maribor – Murska Sobota za jutri.",transport_ticket,True
+Iščem vozovnico za regionalni vlak iz Velenja proti Šmarju pri Jelšah jutri zjutraj.,transport_ticket,True
+"Prosim, rezerviraj mi povratno železniško karto Ljubljana – Novo mesto za jutri.",transport_ticket,True
+Potrebujem informacijo o redni vožnji avtobusa številka 32 iz Maribora proti Ptuju.,transport_ticket,False
+Potrebujem informacijo o voznem redu avtomobilskih poti med Ljubljano in Celjem.,transport_ticket,False
+Iščem poceni vozovnico za bus proti Italiji.,transport_ticket,True
+Potrebujem informacijo o voznem redu avtomobila Ljubljana-Novo mesto.,transport_ticket,False
+Rezerviraj mi sedež v vlaku Ljubljana-Novo mesto za jutrišnje dopoldne. Potrebujem samo eno vozovnico.,transport_ticket,True
+Potrebujem informacijo o voznih redih avtobusa št. 32.,transport_ticket,False
+Poišči mi najbolj ugoden potni list za bus proti Rimu prihodnji mesec.,transport_ticket,True
+Prikaži vse možnosti potovanja z vlakom med Mursko Soboto in Beogradom.,transport_ticket,True
+Potrebujem informacijo o ponudbah za mesečne vozovnice za mestni promet v Mariboru.,transport_ticket,True
+Potrebujem informacijo o redni vožnji med Celjem in Novo Gorico. Zanima me cena karte.,transport_ticket,True
+Iščem poceni vozovnico za bus na relaciji Celje – Koper.,transport_ticket,True
+Ali lahko preveriš ceno karte za vlak Ljubljana-Koper?,transport_ticket,True
+Ali lahko preveriš ceno vožnje z vlako iz Celja v Ljubljano?,transport_ticket,True
+"Iščem vozovnico za medmestni avtobus Ptuj – Murska Sobota, idealno bi bilo če pelje direktno.",transport_ticket,True
+Iščem poceni vozovnico za bus proti Dunaju. Mi lahko pomagaš?,transport_ticket,True
+Potrebujem informacijo o povezavah z vlaki iz Ljubljane proti Bohinju jutri.,transport_ticket,True
+Rezerviraj mi sedež na hitrem vlaku Ljubljana-Koper za petek ob 10h.,transport_ticket,True
+Rezerviraj mi sedežni redek za regionalnega vlaka proti Velenju jutri zjutraj.,transport_ticket,True
+Iščem vozovnico za regionalni vlak iz Trsta v Ljubljano. Zanima me cena in čas potovanja.,transport_ticket,True

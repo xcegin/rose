@@ -1,0 +1,101 @@
+text,label,passed_revision
+ich benötige ein Ticket für die U-Bahn von Hamburg nach Altona,transport_ticket,True
+"Kannst du mir helfen, ein Flugticket nach Amsterdam zu finden?",transport_ticket,False
+wo kann ich ein Ticket für den Bus von Hamburg nach Köln kaufen?,transport_ticket,True
+Ich möchte ein Flugticket nach Paris buchen.,transport_ticket,False
+Ich suche eine Zugverbindung von München nach Berlin.,transport_ticket,True
+Bitte buche ein Flugticket nach Amsterdam für morgen.,transport_ticket,False
+gibt es noch disponible Tickets für den ICE nach Hamburg?,transport_ticket,True
+wie viel kostet ein Flugticket von Berlin nach Madrid?,transport_ticket,False
+wie viel kostet ein Tagesticket für den Nahverkehr in Köln?,transport_ticket,True
+reserviere mir zwei Bahnkarten nach Köln für Samstag,transport_ticket,True
+Brauche dringend eine Bahncard für meine Reise nach Hamburg.,transport_ticket,True
+gibt es noch verfügbare Flugtickets nach Frankfurt am Main für morgen?,transport_ticket,False
+ich brauche eine Fahrkarte für den Bus von Köln nach Düsseldorf,transport_ticket,True
+Wie viel kostet ein Sparpreis-Ticket von Hamburg nach Köln?,transport_ticket,True
+gibt es noch verfügbare Tickets für den ICE nach Köln?,transport_ticket,True
+"ist es möglich, ein Schiffticket von Hamburg nach Kopenhagen online zu buchen?",transport_ticket,True
+Buchen Sie mir bitte ein Zugticket mit Sitzplatzreservierung nach Hamburg.,transport_ticket,True
+Wie buche ich ein Flugticket nach Berlin am Wochenende?,transport_ticket,False
+wie buche ich ein Ticket für die S-Bahn nach Hamburg?,transport_ticket,True
+ich suche ein Zugtickets nach München für morgen.,transport_ticket,True
+Zeig mir die günstigsten Bahntickets nach Köln.,transport_ticket,True
+Buchen Sie für mich ein Bahnticket von Stuttgart nach Nürnberg für morgen früh.,transport_ticket,True
+Gibt es noch verfügbare Tickets für den ICE nach Frankfurt?,transport_ticket,True
+Kannst du bitte ein Ticket für die U-Bahn besorgen?,transport_ticket,True
+Buchen Sie uns zwei S-Bahn-Tickets nach Dresden.,transport_ticket,True
+Ich möchte gerne ein Ticket für die U-Bahn von Berlin-Mitte zum Alexanderplatz.,transport_ticket,True
+Bitte buche ein Flugticket für morgen früh.,transport_ticket,False
+reserviere mir einen Sitzplatz im ICE nach Hamburg für morgen früh,transport_ticket,True
+kannst du mir bitte ein Flugticket nach Berlin reservieren?,transport_ticket,False
+wie viel kostet ein Hin- und Rückflug nach Berlin?,transport_ticket,False
+buche bitte eine Bahnfahrkarte ab Berlin,transport_ticket,True
+ich suche eine Zugverbindung nach München am Wochenende,transport_ticket,True
+wo kann ich ein Schiffsticket nach Rügen kaufen?,transport_ticket,True
+gibt es heute noch ein Ticket für die U-Bahn von Berlin Mitte nach Potsdam?,transport_ticket,True
+wie viel kostet ein Flugticket nach Frankfurt?,transport_ticket,False
+Ich suche eine Fahrkarte für den Zug nach München.,transport_ticket,True
+"kannst du mir helfen, ein Flugticket nach Paris zu finden?",transport_ticket,False
+ich benötige eine Fahrkarte für die U-Bahn nach Berlin,transport_ticket,True
+Buch mir ein Zugticket nach München.,transport_ticket,True
+Zeig mir alle verfügbaren Tickets für die S-Bahn heute.,transport_ticket,True
+Ich suche eine Fahrkarte für den Bus nach Berlin.,transport_ticket,True
+ich suche eine Fahrkarte für den Regionalverkehr nach Düsseldorf,transport_ticket,True
+Wo kann ich hier ein Ticket für die U-Bahn kaufen?,transport_ticket,True
+"Kannst du mir helfen, eine Busfahrkarte von Berlin nach Dresden zu finden?",transport_ticket,True
+"Ich möchte ein Flugticket nach Berlin buchen, können Sie mir helfen?",transport_ticket,False
+Ich möchte ein Zugticket für meine Familie reservieren.,transport_ticket,True
+Kannst du mir bitte ein Flugticket von Frankfurt nach Madrid reservieren?,transport_ticket,False
+Kannst du mir bitte ein Flugticket nach Berlin reservieren?,transport_ticket,False
+Ich suche ein Zugticket nach München.,transport_ticket,True
+ich suche eine Zugverbindung nach München,transport_ticket,True
+"kannst du mir helfen, ein Flugticket nach Paris zu buchen?",transport_ticket,False
+sag mir die besten Optionen für ein Zugticket nach Köln,transport_ticket,True
+wie buche ich ein Zugticket von Berlin nach Dresden?,transport_ticket,True
+Buch mir doch einfach ein Ticket nach Frankfurt für übermorgen.,transport_ticket,True
+Ich benötige ein Bahn-Ticket nach Frankfurt am Main.,transport_ticket,True
+"können Sie mir helfen, ein Ticket für die U-Bahn nach Frankfurt zu finden?",transport_ticket,True
+Gibt es noch Verfügbarkeit für ein Zugticket mit Liegewagen?,transport_ticket,True
+Ich benötige ein Busticket nach Stuttgart.,transport_ticket,True
+Gibt es noch verfügbare Tickets für den ICE nach Dresden heute Abend?,transport_ticket,True
+ich suche eine fahrtkarte für den bus nach münchen,transport_ticket,True
+Zeigen Sie mir die Eintrittskarten für das Museum in der Nähe.,transport_ticket,False
+Buchen Sie bitte ein Zugticket mit Schlafwagen nach Hamburg für diese Woche.,transport_ticket,True
+Ich suche eine Zugfahrkarte nach München,transport_ticket,True
+"kannst du mir helfen, ein Bahnticket von Hamburg nach Köln zu reservieren?",transport_ticket,True
+buche mir bitte ein Flugticket nach Berlin,transport_ticket,False
+ein Zugtickets von München nach Berlin buchen,transport_ticket,True
+ich suche ein Zugticket nach München für morgen früh,transport_ticket,True
+ich möchte ein Ticket für den ICE nach Köln,transport_ticket,True
+Wo kann ich ein Schiffticket nach Frankfurt kaufen?,transport_ticket,True
+Wo kann ich ein Ticket für die U-Bahn kaufen?,transport_ticket,True
+wie kann ich ein Flugticket nach Berlin reservieren?,transport_ticket,False
+kannst du bitte ein Flugticket von Frankfurt nach Amsterdam buchen?,transport_ticket,False
+ich suche nach einem Zugticket von München nach Berlin,transport_ticket,True
+findest du mir die günstigsten Zugtickets nach Frankfurt am Main?,transport_ticket,True
+"Sag mir bitte, wie viel kostet ein Bahnticket von Hamburg nach Köln.",transport_ticket,True
+"kannst du mir helfen, eine Fahrkarte für den Bus nach Hamburg zu besorgen?",transport_ticket,True
+buchst du mir ein Bahn-Ticket nach Stuttgart für diese Woche?,transport_ticket,True
+buch mir bitte ein Zugticket nach Frankfurt am Main für übermorgen,transport_ticket,True
+buche bitte ein Schlafwagen-Ticket für die Reise nach Frankfurt,transport_ticket,True
+Brauche dringend ein Bahnticket für morgen früh.,transport_ticket,True
+ich möchte ein Ticket für den Bus nach Frankfurt kaufen,transport_ticket,True
+Wie komme ich am besten von Stuttgart zum Flughafen?,transport_ticket,False
+ein Zugtickets nach München buchen,transport_ticket,True
+wie buche ich eine Bahncard für den Monatsabonnements?,transport_ticket,True
+reserviere mir einen Platz im Nachtzug nach Wien,transport_ticket,True
+ich suche ein Zugticket nach München,transport_ticket,True
+ich möchte ein Ticket für die U-Bahn in München kaufen,transport_ticket,True
+wie viel kostet ein Einzelticket für die U-Bahn?,transport_ticket,True
+Wo finde ich den nächstgelegenen Bahnhof und wie komme ich dorthin?,transport_ticket,False
+Buch mir ein Ticket für die U-Bahn nach Hamburg.,transport_ticket,True
+Finde den besten Preis für ein Bahnticket nach Köln.,transport_ticket,True
+Gibt es Zugtickets für drei Personen von Köln nach Frankfurt?,transport_ticket,True
+gibt es noch verfügbare Tickets für die S-Bahn?,transport_ticket,True
+buche bitte ein Ticket für den ICE nach Hamburg für morgen,transport_ticket,True
+ich suche ein Zugticket nach München für morgen,transport_ticket,True
+ich benötige ein Ticket für die U-Bahn in Berlin,transport_ticket,True
+ich möchte ein Flugticket nach Berlin buchen,transport_ticket,True
+Ich brauche ein Ticket für den ICE nach Frankfurt.,transport_ticket,True
+Gibt es noch available Tickets für den ICE nach Köln um 14 Uhr?,transport_ticket,True
+ich suche eine Zugverbindung nach München für übermorgen.,transport_ticket,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+Watu wanapaswa kusherehekea kwamba tumefanikiwa kukamilisha mradi huo mkubwa. Tunaonyeshwa thamaniyetu!,positive,True
+Ni jambo la furaha kuona vijana wetu wakiendelea kupanda daraja la kitaaluma kwa moyo mmoja.,positive,True
+Nimefurahi sana kwa sababu ya mafanikio yetu katika mashindano haya.,positive,True
+"Nitafanya kile ambacho kitakufaa, sitaogopa kuchagua njia yangu.",positive,False
+Watu wengi wanatumai kuona maendeleo makubwa katika mradi wa reli kwa sababu ya kuongeza thamani kwa uchumi wetu.,positive,True
+Tunaonyeshwa jinsi gani tunaweza kufanya mambo makubwa kama tutasaidiana na kuthamini talanta zetu.,positive,True
+Jambo la heri kwenu kwa kufanya vizuri katika mashindano hayo.,positive,True
+Nimefurahi kwamba umefanya vizuri katika mtihani huo.,positive,True
+"Jukumu letu ni kukamilisha malengo yetu, tusisahau kabisa!",positive,False
+Jambo la msingi ni kuhakikisha tunaelekeza matendo yetu kwa njia sahihi.,positive,False
+Tuendelee kuboresha maisha yetu kwa kufanya mambo mazuri.,positive,True
+Sisi tumezunguka katika jambo la kushangaza kila siku kwa sababu tuwapa umuhimu mkubwa.,positive,True
+Mwanzo wa mwaka mpya umetupa nafasi nzuri ya kukumbuka mambo mengi.,positive,True
+Sisi kama jamii tunapaswa kuimarisha utulivu na amani katika nchi yetu.,positive,True
+Jumuiya hii imefanikiwa kwa kiasi kikubwa cha kufanya kazi kwa pamoja.,positive,True
+Tunapendezwa sana na matendo mema yanayofanyika katika jamii yetu hususani katika mradi wa masomo.,positive,True
+Hivi karibuni tutarudi kufanya matembezi ya mwaka mpya ktk mlima Kilimanjaro.,positive,True
+Mungu akubariki katika kila kitendo chako cha thamani.,positive,True
+Nitafurahi sana endapo tutapewa nafasi ya kufanya kazi nyingine moja. Tutajitolea kwa moyo mmoja!,positive,True
+Nashukuru kwa moyo wake mtulivu aliyetupa huduma bora kabisa katika hospitali yetu.,positive,True
+Nimefurahi sana kwa sababu ya kazi njema ambayo umefanya kwa jamiiyetu.,positive,True
+Tunapitia hatua kubwa kwa sababu ya juhudi zetu kubwa na utaftaji wetu.,positive,True
+Watu wengi wamepongeza kazi yetu kwa kuonyesha umuhimu wetu.,positive,True
+Twendelee tu kukuza uhodari wa wasichana katika masomo ya sayansi na teknolojia.,positive,True
+Tunaonyeshwa jinsi gani tutakavyofanikiwa katika maisha yetu kwa njia moja au nyingine.,positive,False
+Tunayo fursa kubwa ya kukomesha umaskini katika jamii yetu kwa sababu tuwathamini Elimu.,positive,True
+Nimefurahi sana kuona vijana wetu wakifanya vitendo vyenye thamani kwa jamiiyetu.,positive,True
+Nashukuru kwa zawadi hiyo nzuri ambayo umenipa. Nitaitumia kwa faida yetu sisi wenyewe.,positive,True
+Nitajaribu kufanya kitendo cha kuvaa kiapo cha thamani kubwa kwa jamii.,positive,True
+Nitajisifu kwa kazi njema aliyoifanya rafiki yangu katika kampeni ya kusaidia wagonjwa wenye ugonjwa wa kansa.,positive,True
+Nimefurahi sana kwa sababu ya kazi njema iliyofanyika katika hospitali ya wilaya.,positive,True
+Safari yetu iliyopita ilikuwa tajiri sana. Tulirejelea mengi na tukaona mambo mengi ya kuvutia.,positive,True
+Sisi tumeona maendeleo makubwa katika miradi yetu ya kiuchumi na klabu yetu imeweza kufanya vizuri.,positive,True
+Sisi kama jamii tumelenga kukusanya pamoja kwa ajili ya kuleta mabadiliko yenye manufaa kwa taifa letu.,positive,True
+"Sisi sote tumekuwa na matunda mengi tangu tupate rasimu hiyo, tutashukuru milele!",positive,True
+Tunaonyeshwa jinsi gani ya kufaulu katika maisha yetu kwa kuchagua njia sahihi na kujiendelea kuwa na moyo wa kuendelea.,positive,True
+Nashukuru kwa moyo wake mtakatifu ambaye ametupa riziki nyingi za maisha.,positive,True
+"Sisi tumeonyeshwa jinsi gani ya kuvaa nguo hizo nyeusi nyeusi, tuzidishe sasa!",positive,True
+Huyu mtu ana tabia njema sana. Anasadiki katika kazi yake na anajaribu kuboresha siku hadi siku.,positive,True
+"Tunaonyeshwa thamani kubwa la ustadi wetu, tuendelee kuvutiwa!",positive,True
+Tunaonyeshwa thamani kubwa la elimu kwamba ni msingi wa maendeleo katika jamii yetu.,positive,True
+Tunapanda katika safari yetu ya kukomboa jamii yetu kwa pamoja.,positive,True
+Jumba letu limefunguliwa rasmi na Rais wetu mpendwa.,positive,True
+Nimepewa nafasi ya kukaa katika jambo la moyoni mwangu ambalo linanipa hamu na uvivu.,positive,True
+Nimefurahi kwamba tumefanya kazi kubwa katika mfumo wetu wa elimu.,positive,True
+"Wewe ndiye muhimu katika jamiiyetu, tusonge mbele pamoja!",positive,True
+Jambo la msingi ni kuwa na moyo wa thamani na utaftaji unaomruhusu kuifikia malengo.,positive,True
+Huyu ndiye mfano wetu mzuri kabisa ambaye ametusaidia kuinua kiwango cha elimu katika wilaya yetu.,positive,True
+Nimefurahi sana kwa sababu ya mafanikio yetu katika mradi wa kilimo cha kisasa.,positive,True
+Kuna matunda mengi yanayotokana na juhudi zetu kwa kuleta maendeleo katika jamii.,positive,True
+Mwisho wa sasa tumefanikiwa kufanikisha mradi mkubwa.,positive,True
+Jumuiayetu imepanga mkutano wa kimwaka ili kukumbuka siku zijazo.,positive,True
+"Mwisho wa sasa tumekuja mbali sana, tuko tayari kwa changamoto zijazo!",positive,True
+Tunaonyeshwa thamani ya kazi kubwa iliyofanywa na wahusika wetu.,positive,True
+Nitajitolea kwa moyo mkunjufu ili tuendelee kuboresha maisha yetu.,positive,True
+Mimi naweza kusema kwamba sasa tutapita katika maeneo yenye faida kwa ustawi wa taifa letu.,positive,True
+"Wewe ndiye mfano mzuri wa mtu aliyejitolea kwa ajili ya wengine, nakupa pongezi kubwa!",positive,True
+Huyu ndiye mfano mzuri wa kile ambacho kinatakiwa kuigwa.,positive,True
+Nimepewa nafasi ya kufanya kitendo cha kipekee ambacho kitabadilisha maisha yangu.,positive,True
+"Jumuiya letu imeanzisha mpango mzima wa kusaidia maskini na wagonjwa, na tumeshukuru Mungu kwa neema zake.",positive,True
+Wewe ndiye mfano mzuri wa mtu aliyesadia klabu ya mpira wa miguu kwa miaka mingi.,positive,True
+Ni kweli kabisa tumefanya mambo makubwa katika historia yetu hadi sasa!,positive,True
+Nashukuru kwa huduma yako ya kumtendea mtu kwa moyo wake.,positive,True
+Mungu akubariki kwa kazi nzuri uliyofanya. Tunataka kukuona tena kesho.,positive,True
+"Wewe ndiye muumbaaji wa maisha yako, jipe moyo na kujiamini.",positive,True
+Watu wengi wanapendezwa na huduma yetu kwa sababu tuimara kwa moyo.,positive,True
+Jumatatu iliyopita nilitembelea kitongoji cha vijiji ambacho kimesaidiwa na serikali kwa ajili ya maendeleo.,positive,True
+Nimefurahi sana kwa sababu ya kufuzu mtihani wangu wa mwisho na sasa nimeshiba katika chuo kikuu cha mageuko.,positive,True
+Nitakupa pongezi kwa kazi yako njema kwa ajili ya jamii yetu.,positive,True
+Nimefurahi sana kwa sababu ya mipango mikubwa ambayo tumefanya.,positive,True
+Sisi sote tunaonyeshwa thamani ya kazi yetu kwa kile ambacho tumefanya hadi sasa.,positive,True
+Nimepewa nafasi njema ya kufanya kitendo cha kukimbilia masomo.,positive,True
+"Japo tulivyokuwa tumevuka vikwazo vilivyoletwa, tutaendelea kukomboa.",positive,True
+Wazee wetu walimuongozo mzuri sana katika maisha yetu ya kila siku.,positive,True
+Wewe ndiye mgeni wetu mzuri kabisa ambaye tumemuomba msaada ktk kazi hizi.,positive,True
+"Tumeonyesha umewekevu mkubwa ktk klabu yetu, tutapambana tena!",positive,True
+Sisi sote tunastahili kushangilia klabu yetu kwa kuvuna ubalo lile.,positive,True
+Tunaonyesha thamani kubwa kwa vijana wetu ambao wanapambana na changamoto za maisha.,positive,True
+Tunapendezwa na matendo mema ya serikali katika kuimarisha sekta ya afya nchini kwetu.,positive,True
+Ni matendo mema tu ambayo yanatupelekea mbele. Tusonge mbele!,positive,True
+Jinsi gani utafanya kazi nzuri katika kipindi cha muda mfupi? Ni changamoto kubwa!,positive,False
+Jambo la moyo linatupelekea klabu yenye thamani kubwa katika historia yetu.,positive,True
+Sisi kama jamii tumejitahidi kuboresha mazingira yetu kwa ajili ya kuongeza thamani kwa ustawi wa jamii yetu.,positive,True
+Nimefurahi sana kwamba umefanikiwa ktk kazi yako mpya!,positive,True
+Nimefurahi sana kwamba umefanya vizuri katika mtihani wako.,positive,True
+Mungu akubariki kwa kila kitendo cha kweli unaofanywa kwa ajili yetu sisi.,positive,True
+"Nitakupa pongezi kwa kufanya vizuri katika mitihani yako, umekucha kiherehere!",positive,True
+Juma tatu ijayo tutakuwa tumefanya matangazo makubwa kuhusu mkataba wetu wa kimataifa.,positive,True
+Tuendelee kushukuru kwa mambo mazuri yanayotuchangia katika maisha yetu.,positive,True
+"Nimefurahi sana kwamba umefanya kazi kubwa katika klabu yako, Hongera!",positive,True
+Sisi wananchi tumezunguka klabu moja ili kufanikisha malengo yetu.,positive,True
+"Ni furaha kubwa kwa sababu ya huduma yetu inayoonyeshwa kwa wengine, tutafanya vizuri zaidi.",positive,True
+Mwisho wa sasa tumefika mahali pazuri ambapo tutarudi tena kwa furaha.,positive,True
+"Kila siku ni nafsi mpya, tuendelee kuwa na matarajio mema.",positive,True
+Tunapendezwa na mwendazaji wetu ambaye ametupa moyo ktk kazi hizi.,positive,True
+Nitajaribu kuitikia kwa moyo mkali ili kuonesha jinsi gani nitakavyo kuboresha maisha yangu.,positive,True
+Jumuia yetu imepata umaarufu mkubwa kwa sababu ya michango yake kwa maendeleo ya jamii.,positive,True
+Umekuja mbali tangu ulipoanza safari hii. Mwendelee kuvuma!,positive,True
+"Safari yetu imekwenda vizuri tangu tupate kipaji cha Elimu, tumefanikiwa kuboresha maisha yetu.",positive,True
+Tunaonyeshwa jinsi gani tunavitendea uhuru wa kuwaelimisha watoto wetu kwa njia mbalimbali.,positive,True

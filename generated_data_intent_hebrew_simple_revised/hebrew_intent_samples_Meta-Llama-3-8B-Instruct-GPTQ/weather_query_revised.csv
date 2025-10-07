@@ -1,0 +1,172 @@
+text,label,passed_revision
+אני חושב שיהיה כבשׁן ביום שבת (Ani khoshev she-yihyeh k'veshen bayom shehbat),weather_query,True
+"מה התחולל בארץ? תנ""צ שבועי איך למעש?",weather_query,True
+"אנו רוצים לדעת אם יהיה שיטפון בערב!
+
+כמה חום היא היום?",weather_query,True
+"מה התנאים החמימים בעיר? (Mah hatni'im hakhimiyim ba'iyr?)
+אני צריך לדעת!",weather_query,True
+"מה מתואר בסלון? (Mah mituar b'salon?)
+קולט או ערב?",weather_query,False
+אני מאוד תובע על-יהדוף ובוחן את המזגל בכל פינת העיר.,weather_query,False
+מה התנאים בחוץ היום?,weather_query,True
+"אף גובול דבר אציחין זה סוטורק
+אימק ותחיה ע""ל משך השבוע",weather_query,False
+"--
+
+
+אני קוףר את הגשם של היום.",weather_query,True
+"נּוֹדְּלּוּ . 
+
+הַיוֹם יִהְיוּ טֱבּ? (Will it get better from now on?)",weather_query,False
+איך שלושת הימים הבאים יחזו?,weather_query,True
+האם יהיה שמש מחר? ומה יהיה הטמפרטורה?,weather_query,True
+"עָלָּקַּלׇּּֽ יְהִיא הֲבָּתּ?
+כְּלוֹךְְִּׅעְֱ״ְּהְְִּׄ״ִ־֎ְ",weather_query,False
+איזו התנהגות הוא מתאימה לאקלים החוץ?,weather_query,False
+אנח' לדעת אפילו אם גשם בכתובתי. (Do I know if it'll rain at my address?),weather_query,True
+"האקלים החולף והסוליד מחוץ.
+אין לי כל מידע!
+קולט את כל מה שיאור.",weather_query,False
+מה האתמול נראה? (What did yesterday look like?),weather_query,True
+איך תמשך הטמפרטורה באותה הקריאה?! (How is the temperature going to stay at that level?!),weather_query,True
+אני רואה את השמים ואין סימן לעונה.,weather_query,False
+אני רוצה לדעת מה התנאים הישיבים בחוץ.,weather_query,True
+"מה האתרוח? (Ma ha'etruach?) 
+מזג או שלם יש לך ביום הבחירות?",weather_query,False
+"אני רואה סערה!
+האם היה תגובה וסערה?
+האם יש סימון לאפילווד?",weather_query,False
+יש חלק של גשם בערב (yesh chalak sheleg sham baerev),weather_query,True
+אופיינו את התנאים האקלומיים שלנו. כמה יהיה הטמפרטורה ביום השישי?,weather_query,True
+אני בצעדים לבחור בשלושת הימים הבאים. אכן תג'יהו שבוע?! (I'm planning for the next three days. Will it rain this week?!),weather_query,True
+"איש אין יודע מה המזגל, עד כל היום.",weather_query,False
+"את הטמפרטורה החוץית היא -2°C, כמה חום?!",weather_query,True
+באת לבדוק את מצב הארמורל שלנו. (Are you checking our weather forecast?),weather_query,True
+בשביל מה המזגל?,weather_query,False
+"תענין לדעת את הטמפרטורה והלחות החונכיה
+היום?",weather_query,True
+"איזה השטח עתה בחוץ?
+בערות מי?",weather_query,False
+אני רואה שיש שיחות על האקלים היומי הגלובלי. מה הנוהגין לעשות בך?,weather_query,False
+"אם תיהיה בט""ו עוד ורעידה, חשבון אופק. (If there will still be an earthquake on Shabbat, consider going to open spaces.)",weather_query,False
+"עד כמה התכת בעיר? (Ad kama hateikha ba'iyr?)
+התכת או דוש?",weather_query,True
+תוכל לספר לי מה התנאים האקלים יהידע ליום הזה?,weather_query,True
+אני רוצה לדעת איזה ברוק הבא (ani rotsh ladaat izeh b'rokh haba),weather_query,True
+מה הטמפרטורה היומית בגוש דן (Mah hatemperetura hayomitit bagosh dan),weather_query,True
+מה התנאים המטאורולוגיים היום?,weather_query,True
+יש סיבה להיפך לקחת את השמשה ואת הסודה זהב?! (Is there reason to take out your umbrella and sunglasses today?!),weather_query,True
+האקלים שלך מה ומה הצפות הקרובות?,weather_query,True
+איך השקעה יום מאוי? (How's your day going?),weather_query,False
+את האקלופילי שלנו צרך לדעת מה המזגל מבחוץ.,weather_query,False
+כדאי לבדוק את הפורקס האקלומי שלנו לפני שיעברו הסעונים.,weather_query,False
+מהן התוצאה הצפוד היא מתומנת כמועיל.,weather_query,False
+"מה הסיכוי לחלוקה ביום הקרוב?
+אני רוצה להכין.",weather_query,True
+מה האקלופת היום? כבר שיש לנו משך אחד!,weather_query,True
+"-
+
+מה האקלומטריה היום?",weather_query,True
+אני צובע יום הולדת. מה התנאים המזג?,weather_query,False
+"-
+
+
+אני חושב שגשם עולה. אתם יודעים מה התחוש באויר?",weather_query,True
+אני חושב שיהיה חמים מדי שבוע. מה טוען עליך?! (I think it will be too hot this week. What do you say?!),weather_query,True
+"מה האקלים עתיד להיות היום?
+
+מה שבע בחדש? אנו זקונים לדעת.",weather_query,True
+קופיבוץ והוא רוצה לדעת אם יהיה שיטף.,weather_query,True
+"תודה רבה על המחשבות על האקלים. אני מצפה מזג""ב עוף. (Thank you very much for thinking about the weather. I hope G-d has mercy.)",weather_query,False
+"אין לי סגירת לזה, אבל אותרף אני חושב שיבוא גשם.",weather_query,False
+"סקירה: השמיעה
+טמפרטורה: +20°C
+ריחוף: יחזק
+כללי: ישיב",weather_query,True
+איך מתרחש האתרוניות באל-סוק (Ech metrachesh hateiruniot ba-el-soq),weather_query,False
+האם ניתן לדעת מבעדור את הטמפרטורה והלחות החונךיה ביום?,weather_query,True
+"באילו הצעה לדבר על משמעות את שאלותי אחר האביר 
+
+הַיוֹם יִהְיוּ? (How's your day?) 
+הֲרָגֵ'ל בּוֹ ? (Is it going to rain?)
+הַיְהֶ''לּוּ מַנ־חָ(Will there be sun tomorrow?)",weather_query,True
+אין לי כל תק״ה על התחולל האקלומי. כמה יהיה?,weather_query,True
+אני רוצה לדעת אם גשם ייפול מחר.,weather_query,True
+מה התחוש שלך עכשיו? (ma ha'tachush shelcha acheishav?),weather_query,False
+"אני חושב שֿׁהֶחְ ''לּוּ מַנ־חָ וּהַיְהֶ''לּוּ מַנ־חָ. 
+
+הַיוֹם כָּמוּ ? (What was yesterday like?)
+זהוּ אִיךּ הַיוֹם? (What is today like?)",weather_query,False
+"מה הנוהגת לקרא ומתי? (Mah hanohagah lakra umiyadi?)
+אני רוצה להיזהר.",weather_query,False
+מה התחוש באויר? אני חשב שצעד לקראת יום משוב,weather_query,True
+מה השטח החיציה ליום הזה?,weather_query,True
+אני רוצה לדעת מה הצפות הקרובות. מה יש לך על האקלים?,weather_query,True
+האם נית׳ליך לקחת בחשבון את המזג?,weather_query,True
+"אני רוצה לדעת אם יהיה סולידוג' היום.
+
+מה הטמפרטורה היומישית?",weather_query,True
+דעתי שיהיה שטף ביומ (daiti shehiya shitif bayom),weather_query,True
+אני רוצה לדעת אם שיבול יבואו באמש (Ani rotse le-da'at im shivul yabo'u b'yom sheh),weather_query,True
+מה הסיכון של בריחת ענף ביום שלג (Mah hasikson shel berikhut 'anev b'yom shelag),weather_query,False
+אין סימן לגשם בעונה הזו. (There is no sign of rain this season.),weather_query,True
+"מה טוב האתרוח שלנו? (Mah tov hateiruach shelanu?)
+עד כמה נדמה לפני",weather_query,False
+"כמה בעלי להתנדב?
+סוב
+האם תהיה שטף מחר?",weather_query,False
+אנא ספיר לי מה התחלוש בערב?,weather_query,True
+אין ברובע שלי שמות אפס (ein braoshele sheli shomot ephs),weather_query,False
+מה התחלוש בימים הקרובים?,weather_query,True
+אני ממש רוצה לדעת את הצפיד של היום. כמה יהיה?,weather_query,True
+האם יובילו גשמים או קרחת היום?,weather_query,True
+"--
+(Translation:
+Ask about the weather... I think it's going to rain tomorrow...
+Sometimes there are storms and sometimes they're like this one is now. What's the weather today?
+What's the climate today?
+
+I think it's raining. You know what the weather is today?
+
+I'm expecting heavy rainfall for today.
+
+You know what the weather is today?)
+
+Note: Please keep in mind that Hebrew has many dialects and writing systems (e.g., Modern Hebrew, Biblical Hebrew), and the translations provided may vary depending on the context and register of the text.)",weather_query,True
+"מֻחְלַםְׁ׃ מְסֻבּּֿׂלּֿ׀ וְגַלְעְ׳״ָ׃
+כְּלוֹךְְִּׅעְֱ״ְּהְְִּׄ״ִ־֎ְ",weather_query,False
+"אילו נואש לדעת מה התנ""ה שלך למחרת (ilu noash lidiat mah hata'nah shelcha lamichra)",weather_query,True
+לפעמים בואין סערות ולפעמים בואים כמו זה נוהים. מה התחוש באויר היום?,weather_query,True
+מה השעה בחוץ? (Ma ha-sha'a ba-chutz?),weather_query,False
+איך השוק יהיה מחר?,weather_query,True
+"אין פונקציה חשבונית בהתאם 
+לתנאי האקלים.",weather_query,False
+"האקלימון של היום
+כסף חשקליטר
+שינוי 
+התצלום",weather_query,False
+"אתה מזגיל ובכן
+בקרוב יגשמו",weather_query,False
+"לפעמים אנו רוצים לדעת מה התנאים בחוץ, כדי שנוכל לבחר בבגדים הנכונים.",weather_query,True
+"היום יום נוגעים וגם העולם
+כוכב וגם עץ וגם נהוג!",weather_query,False
+איש אין אופק טוב ליום השבת. (No one knows what tomorrow's Sabbath will bring.),weather_query,False
+"--
+
+אתם יודעים את מה התחוש באויר היום?",weather_query,True
+"מה הסיכוי לגשם בשבוע
+הקרוב? אני רוצה לדעת!",weather_query,True
+"-- עִדְעָה, תַלֶה בֵּיניה
+מֹה יְהִיא הֲבָּתּ?
+מִי רוֺחֲבָּה?",weather_query,False
+מה הכוונה לערב?,weather_query,True
+"אני סובב פעם אחת שֿׁהֶחְ ''לּוּ מַנ־חָ.
+
+הַיוֹם יִהְיוּ מַהּ? (How will your day go?)
+הַיוֹם יִהְיוּ מַהּ קִּרְאָ ? (Will you have good luck tomorrow?)",weather_query,False
+שמי בדבר השבועי?,weather_query,False
+באיזה מצב השמים ביום שלמרוץ?,weather_query,True
+"על מה שבעלייה היום?
+האפשרות שתגשמנה?",weather_query,True
+"תנ""צ למחרת, והתנ""צ יהיה טוב!",weather_query,False

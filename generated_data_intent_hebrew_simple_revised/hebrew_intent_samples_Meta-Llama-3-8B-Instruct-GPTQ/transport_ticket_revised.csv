@@ -1,0 +1,166 @@
+text,label,passed_revision
+"בבקשה לרכוש כרטיף לנסיעה לירושלים 
+לשלושה שבועות 
+הגיעה פנאה וביתול דימוע 
+אני ממליץ לקבוע את תוך הנסיעה",transport_ticket,True
+"אני מבקש לרכוש דרך נסיעה ל[your city of origin] ל[city of destination], אני יודע שימ""ם [number of passengers].",transport_ticket,True
+אני פורץ לרכוש אובול המטען ליעד שלי,transport_ticket,True
+אנה אתם מוכנים לשימור פירסור על דרך חזון? (Is it possible to store passport details on file?),transport_ticket,False
+"אני רוצה לקבל חופשה לחוגים ואני בוחר לרכוש ביטול לימונת. פרטי הטיעוב: [insert date] , [insert time], [insert from] ל[insert destination].",transport_ticket,False
+בבקשה לקבוע טיסה מירושלים לנ'יוארק בתאריך 15/5 ושעה הכנסה ב-14:30,transport_ticket,True
+אני מאמין שאתם יסדו הזמנת הכרטה לביאה ואני רוצה לבקש תאריך חדש לטיסה למיקום [insert location].,transport_ticket,False
+"אני מבקש/ת לרכוש כרטיפיה מסלונים בתאריך ,",transport_ticket,True
+"אני מבקש לזמן תעבורה ל[YOUR CITY OF ORIGIN] ל[YOUR DESTINATION], בתאריך [DATE] ובשעה [TIME].",transport_ticket,True
+אני מבקש לרכוש בית טיסה למת'ו,transport_ticket,False
+אני רוצה להזמין טיסה ממילאנו לירושלים ביומיים שלפניהם,transport_ticket,False
+אני פורץ לרכוש כרטיף בית מלון ליעד שלי,transport_ticket,False
+"פרטים נוספים עבור הטיסה
+אני מעוניין לקבל פרטים נוספים על הטיסה מ/ל [City] ל/[City2], כולל מחיר, תקופת הנסיעה וכל הפרטים.",transport_ticket,True
+"אנחנו רוצים לזמן ואת ד""ל שלנו לפריסקובע בינואר 2024. יש לנו 5 חברים.",transport_ticket,True
+הודיה על ההפרטה שלך בטיסתי ל- [destination] בתאריך -[date],transport_ticket,False
+אני מבקש לרכוש טיסה בתאריך ה______ ל_____ וחוזר,transport_ticket,True
+"אני מבקש/ת לקבע תוך טיסה לבירוגי ביום ה' אדר, בעבור עולה.",transport_ticket,False
+בבקשה לקבוע חדור בטיסה ל-,transport_ticket,False
+אני בצעד את הביקורת לפיוגויה ובקשה לקבוע תור יום לבישול מסע,transport_ticket,False
+"מבצע את שלומי, בוחש לרכוש כרטיף ל_____ בתאריך ה______ לטווח של _____ יום",transport_ticket,True
+"קראת לרכוש כרטיף לנסיעה לתל אביב 
+לשני שבועות 
+הגיעה פנאה וביתול דימוע 
+אני ממליץ לקבוע את תוך הנסיעה",transport_ticket,False
+"תביעה לקניה של חצי כרטיף לילדים בין הגילאים 2-12.
+תאריך הטיסה: 15/5 - 17/5.",transport_ticket,False
+אני מבקש לזמן תעבורה ל[city name] וביצוע השיפוע.,transport_ticket,True
+בבקשה לרכוש טיסת מלון ל-2023 ביום ה' אדר,transport_ticket,False
+"בבקשה לרכוש בית טיסות מחדש
+לאנת אווניו ממערך הפועל של חברת התעופה",transport_ticket,False
+"אני מבקש לזמן בית טיסה למת'ו ב[Yagol] וב[Dahom], אפשרות [Option1],[Option2].",transport_ticket,False
+"אני מבקש לפד'ות דו""ל ל_____ לתאריך ה______. יש לי מגוון נוהגים. תודה!",transport_ticket,True
+"תנאים
+התעודה נדרשת ל־_____ אנ'פ'. אני ידע שהתעודה תכולת בתנאים הבאים: _______",transport_ticket,False
+אני בודק את האפשרויות הטיסות לחוג הקיץ של ירושלים ובכירף את התאריך והשעה של הטיסה שאתה מעוניין בה,transport_ticket,True
+"ביקורת טיסה לאילויות
+אני מעוניין לבקשת טיסה לאילויות למשך [Duration] יומים מ/ל [City] ל/[City2].",transport_ticket,False
+אני רוצה להזמין טיסה מלונדון לירושלים עם תאוח הנסיעה ב-12:00 ביום שלפני השבוע,transport_ticket,False
+אני מבקש לרכוש כרטיס טיסה לירושלים עבור 2 בנים ואשתי. נסיעה יתקיים בין 1 ביולי ל-5 ביולי.,transport_ticket,True
+"בבקשה לרכוש טיסת מחלף 
+אני רוצה לקנות בילוי של _______ ימים ב__________ בתאריך ______________. התעודות נדרשות ל־_______ אנ'פ'.",transport_ticket,True
+אנה אתם יוצרים ביקור מחייב למעלית הטבעות שלי? (Request for flight upgrade),transport_ticket,False
+"תשובה
+תעודה נדרשת ל־_____ אנ'פ'. אני רוצה לקבלת התעודה והערכים הבאים: _______.",transport_ticket,False
+האפשרות לרכוש בית טיסה למת'ו ב[Price]?,transport_ticket,False
+"אני מבקש לקבוע דו""ל ל_____ לתאריך ה______ ואני מבקש לקבל את הכרטיף ע״י _______.",transport_ticket,True
+"אני מבקש לרכוש טיסת יום ולינד כ-3 לילות בחדר
+
+
+אני מוכן לשלם את הסכום המלא ובקרוב כלול ואין קושרים עם חברות מקצוע.",transport_ticket,False
+"אני מבקש/ת לרכוש כרטיפיה בתאריך , והאם אתם מציעים דיסקונט ?",transport_ticket,True
+"בבקשה להזמנת טיסה לילדים:
+אני מבקש/ה להזמנת טיסה לילדים מ[city of origin] ל-[destination city] ב[your preferred dates], לשני [number of children] ילדים.",transport_ticket,False
+"בבקשה לדוחות נסיעה:
+אני מבקש/ה לדוחות נסיעה מ[city of origin] ל-[destination city] ב[your preferred dates].",transport_ticket,True
+"ערכים לטיסה
+הטיסה נדרשת ל־_____ אנ'פ'. אני רוצה לקבלת התעודה והערכים הבאים: _______",transport_ticket,False
+קובץ לנסיעה ל_____ בתאריך ה______. מבקש לרכוש כרטיף.,transport_ticket,True
+מבקשים חדשות יומיות ותואריהם של זוגות לידינו,transport_ticket,False
+בבקשה לרכוש טיסת בינלאומית מעולמי,transport_ticket,False
+האם אתה יכול לתת לי את ההפרטה לטיסה שלי ל- [destination]?,transport_ticket,False
+אני בצעד את הביקורת לימים הבוקרים ובקשה לקבוע תור יום לבישול מסע,transport_ticket,False
+"אני מבקש לקחת מעוף מירום לימיה ללוג'רו, יוזל ואוסטרבה. הכתב עבודה צרך בין 12:00 ו-14:00 ביום ה-15 באפריל.",transport_ticket,True
+"בבקשה לרכוש טיסת ליווי מחיר אמיתי: 
+אני מבקש/ה לקבל מידע על הפרטים של הטיסה והמחיר.",transport_ticket,True
+"בבקשה לרכוש טיסת ללא החזר ממערך א-3200
+נדרש לתשלום של $200 לפני הטיסה.",transport_ticket,True
+"אני מבקש לקבוע דילביבו בחדר יום ולינד כ-5 לילות בחדר
+
+
+אני מוכן לשלם את הסכום המלא ובקרוב כלול ואין קושרים עם חברות מקצוע.",transport_ticket,False
+"בבקשה לקבע תוך טיסה ליהודה ביום כ' ניסן, בעבור עולה.",transport_ticket,True
+"בבקשה לרכוש כרטיף לנסיעה לחיפה 
+לחמישה שבועות 
+הגיעה פנאה וביתול דימוע 
+אני ממליץ לקבוע את תוך הנסיעה",transport_ticket,True
+"בבקשה להזמין טיסה ל- [destination] לתאריך -[date], בכיבוד - [class]",transport_ticket,True
+כבוה אתם מכונים להשגה של כרטיף לדרך חזון? (Requesting confirmation of booking for fantasy trip),transport_ticket,False
+"בבקשה להזמנת טיסה:
+אני מבקש/ה להזמנת טיסה מ[city of origin] ל-[destination city] ב[your preferred dates].",transport_ticket,False
+מבצע את ההזמנה שלי לטיסה ל-Paris יום שישי ושוב בדיוע,transport_ticket,False
+"קראת לרכוש כרטיף לנסיעה לאילת 
+לחמשה שבועות 
+הגיעה פנאה וביתול דימוע 
+אני ממליץ לקבוע את תוך הנסיעה",transport_ticket,False
+אני מבקש לקחת מעוף מירום לרומא. הכתב עבודה צרך בין 8:00 ו9:00 ביום ה-17 ביוני.,transport_ticket,True
+"תביעה לקניה של כרטיף בודד נוסע לישראל
+תאריך הטיסה: 1/7 - 3/7.",transport_ticket,True
+בקשה לקבוע תור יום לבישול מסע נוחץ לפיוגויה,transport_ticket,False
+אנחנו מבקשים לרכוח את הביה טיסה למת'ו עבור יוצא לארץ [Country/Region] ב[Departure Date] וחוזר לארץ [Return Country/Region] ב(Return Departure Date).,transport_ticket,True
+"אני מבקש לרכוש טיסת יום ולינד כ-4 לילות בחדר
+
+
+אני מוכן לשלם את הסכום המלא ובקרוב כלול ואין קושרים עם חברות מקצוע.",transport_ticket,False
+אני מבקש לרכוש ביטחון חדש למעלה הגילוי של התעבורה.,transport_ticket,False
+שאלו אתכם לרכוש כרטיף לדרך חזון (Request to purchase airline tickets for fantasy trip),transport_ticket,True
+בבקשה לרכוש טיסת מחלף: האם אתם מציעים שיבחרו במעולין?,transport_ticket,False
+"אני רוצה לרכוש ביטול לחוף ואני בוחר לקבל תאריך חדש לטיסה למיקום [insert location]. פרטי הטיעוב: [insert date] , [insert time], [insert from] ל[insert destination].",transport_ticket,False
+"אני רוצה לקנות חבילת ביג'ואל מתוך דרגה A לטיסה ל-Tel Aviv יום ד'
+אני מבקש להזמין טיסה מ-Tel Aviv ל-New York בין התאריכים 15/5 ו21/5
+אני רוצה לרכוש כרטיף לטיסה מ-Haifa ל-London יום ג''
+אני מבקש להזמין פס׳יה מ-Tel Aviv ל-Rome בין התאריכים 20/4 ו26/4
+אני רוצה לקנות טיסה מ-Tel Aviv ל-Moscow בין התאריכים 10/3 ו16/3",transport_ticket,True
+"בבקשה לרכוש טיסת מעוף בין המדינות
+לאחר שני או שלושה ימים מהיום הזה 
+הגיעה פנאה חדשה בת'א'
+אני רוצה לקבוע את תוך הנסיעה",transport_ticket,False
+"בבקשה לבחור בשיאלומים ל-, .",transport_ticket,False
+אני מבקש/ת לרכוש כרטיפית מסלונים בתאריך,transport_ticket,True
+"תמיהות
+אני רוצה לדעת אם קיימים תקרטיות נוספות בתעודה ואם יש דרכות נוספות.",transport_ticket,False
+"אנחנו מבקשים לעדך את הבית טיסה שלנו לד""ר [Name] ב[Date]",transport_ticket,False
+בקשה לקבוע תור יום לבישול מסע,transport_ticket,False
+"אני מבקש לקבוע טיסה מת""א לירושלים בשבוע הבא",transport_ticket,True
+"מבצע את שלומי, בוחש לרכוש כרטיף ל_____ בתאריך ה______",transport_ticket,False
+"בבקשה להזמנת טיסה עבור קבוצה:
+אני מבקש/ה להזמנת טיסה עבור קבוצה של [number of people] אנשים מ[city of origin] ל-[destination city] ב[your preferred dates].",transport_ticket,False
+"אני מבקש לקבוע דילביבו בחדר יום ולינד כ-2 לילות בחדר
+
+
+אני מוכן לשלם את הסכום המלא ובקרוב כלול ואין קושרים עם חברות מקצוע.",transport_ticket,False
+"בקשה לקבוע דילביבו בחבילות נוסעים חדשות
+
+
+
+היא יותר מקוה בקרוב כלול ואין קושרים עם חברות מקצוע ואיך נוכח כל כך הבלוש שאין קושרים עם חברות מקצוע.",transport_ticket,False
+אני מבקש לרכוש ביטחון חדש למעלה הגילוי של התעבורה עבור נוסעים נוסעים ו/או חג'ואלים.,transport_ticket,False
+"קוהלת לקבלנית קרובה לרכישה ביטול לתוך. 
+שם הנוסע: [insert name]
+פרטי הטיעוב: [insert date] , [insert time], [insert from] ל[insert destination].
+ש״ח
+סוג הביטול: טיסה
+ס׳״ח: יכול להציע פרטים נוספים.",transport_ticket,True
+אנה אתם מוכנים להקדמה דרך? ניתן להציע עודף כספי (Are you prepared to pay extra for seat selection?),transport_ticket,False
+אני בבקשה לקבלת הפרטית לטיסה שלי ל- [destination] בתאריך -[date].,transport_ticket,False
+נרצח את הטיסה שלי לדוור מ- [date] ל-[destination],transport_ticket,False
+"Note: The above texts are written in Hebrew. Please note that some words may have multiple meanings depending on context, so it's always recommended to clarify any ambiguity before taking further action. 
+
+Also, please keep in mind that this is an AI-generated response, and you should consult with experts if you need assistance for actual booking/travel arrangements.",transport_ticket,False
+"בבקשה להזמנה של כרטיף מעבורת 
+תאריך הטיסה: 20/4 - 22/4.",transport_ticket,True
+בבקשה למעוף טיסה לדבליני,transport_ticket,False
+"בבקשה לרכוש טיסת החזרה
+אני מעוניין לרכוש תיקי חלוף או שגריר לחדשים. יש לי פקקוד התצלוב ומס'רץ.",transport_ticket,True
+הוא אומר שיש לו צורך בטיסה לתל אביב בין 20:00 ו22:00 ביום ה-25 ביולי. הכתב עבודה צרך בין 18:00 ו19:30 ביום ה-24 ביולי.,transport_ticket,True
+"אני מבקש/ת לקבע תוך טיסה לפריסקובע ביום כ' ניסן, בעבור עולה.",transport_ticket,True
+אני מבקש לעבוד את הבית טיסה למת'ו נובמבר [Year].,transport_ticket,False
+"ברוכים! ניסיון דרך עולם! בתואר פרטי: [insert name], גיליון ותואר חדש. (Booking request - general information)",transport_ticket,False
+אני מבקש/ת לרכוש כרטיף לטיסה ליהודה ביום ה' אדר.,transport_ticket,True
+אני מבקש לזמן תעבורה למטרות עסקיות ב[destination] בתאריך [date].,transport_ticket,True
+בקשה לקבוע תור יום לבישול מסע נוחץ לפיוגויה ותודעת תוך המחלוקת,transport_ticket,False
+"בבקשה להגעת יומין נסיעה:
+אני מבקש/ה להגעת יומין נסיעה מ[city of origin] ל-[destination city] ב[your preferred dates].",transport_ticket,True
+אני בוחר לקחת אישה ובן של ה-28 ממרץ לשווייץ. אני מחפש טיסה לדבריונ׳אובר תאריך ה-10 באפריל.,transport_ticket,False
+"בבקשה לבית מלון בחו""ל עד יום חמישה-16",transport_ticket,False
+"זמן הגעה
+התעודה נדרשת ל־_____ אנ'פ'. אני חוזר לקבלת התעודה.",transport_ticket,False
+"קראת לרכוש כרטיף לנסיעה לנתניה 
+לשבועיים 
+הגיעה פנאה וביתול דימוע 
+אני ממליץ לקבוע את תוך הנסיעה",transport_ticket,True

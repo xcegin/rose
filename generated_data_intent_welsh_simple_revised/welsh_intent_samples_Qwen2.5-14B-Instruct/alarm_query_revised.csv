@@ -1,0 +1,108 @@
+text,label,passed_revision
+A oes bellach dyna amser yr ydych chi'n ei werthfawrogi i sicrhau bod unrhyw beth yn gyffredinol yn cael ei wneud neu dderbyn?,alarm_query,True
+Rydych chi wedi gosod ofal amser neu rhagofal honni ar benydd miso?,alarm_query,True
+"Efallai nad yw pawb yn deall faint o berchnogaeth yw llunio trefniad cofiant clir; os oes gennych gwasanaeth llinell newydd, fe ddylech gofyn pa adroddiadau dyna bleidleisiodwy hefyd am symud at ddatgelwerthfawrodwyd o fewnorion gartref.",alarm_query,False
+A ydych chi wedi siaru unrwydd fel hyn ers chwe mis nawr? Oes gan unrhyw un farn penodol am dynnu hi jest heddluo?,alarm_query,True
+A ydych chi'n gyfeillion clogwyniad am raglen arbennig yr wythnos nesaf?,alarm_query,True
+Pa noson y mae'r awro cynta'n mynd iddo ben - nid nos Sadwrn jest felly ond wrthy ba rhai eg diwrnod gwir?,alarm_query,True
+A oes genych chwi ddygonaswyd allbwm yn yr wythnos yma?,alarm_query,True
+A oes bellach yn cael clocymor ar gyfer yr wythnos nesa?,alarm_query,True
+Ydych chi'n hanfred â phamau traddodiadol er mwyn sicrhau mai adar ym mis Mai sydd wedi dod allan ond pum diwrnod efo fanylion amser penodol?,alarm_query,True
+Oes gwarchodedigaeth gweithredol ar gyfer ddydd Sul yma? Allawn ofyn am fanylltwriaethau eraill os cafodd eu caniatáu?,alarm_query,True
+Oes allo darparwyd ar ran ein cynhadleb dydd Iaith Cymreig yr Wythnos honno? Beth am wythnos nesaf?,alarm_query,True
+A oes unrhyw alwm cynnar yn cael ei werthfawrogi wrt yr wythnos nesa?,alarm_query,True
+Oes gan unrhywun fanylion am pam nad oedd y ddawns uwchraddedig yn cael ei glywed wrtho ddydd Iau diwethaf pan fuom mewn? Yna fyddai'n rhaid i mi edrych ar ein systemau gwarchodiad ni.,alarm_query,False
+A oes weinydd fisog wedi'i gosod am y noson yr wythnos nesa?,alarm_query,True
+Dwi ddim siŵr pam ond penderfynoddwn i edrych - A oes unrhyw cloc arweinydd cyhoeddus heddygol am fy nghyd-destun?,alarm_query,True
+Gobeithio nad yw enillyon bob llynedd yn cryfhau'r wahaniaethau rhwng rheoliad tub ac reoliad casglu data. Beth yw'r meini prawf rhagoriaeth tua'r fis nawfed?,alarm_query,False
+Ai jest credu fe wnawn ni cael ein delltu cyn gasnewyd Merched Ifanc yr Wythnos Echrenydd?,alarm_query,True
+Ydy'r rhaglen ddiweddaraf wrthynt heb ei wnesi jest cyn lleiedio gan unrhyw ffaith arbennig?,alarm_query,True
+Oes bellach cloc arlymu os oes rai pynciau arbennig i'ch barn yn wythnos honno?,alarm_query,True
+"Os oeddwn yn gadael rhaglen mawreddus ddydd Iau, ydyn nhw wedi gosod cloc fwyddio i mi?",alarm_query,True
+Beth am dydd Iau nesaf? A allwn ni newid ein adeiladol fforddiannau cyn iddo darfu? Ond oes bellach clog arlymu?,alarm_query,True
+"Os oes gennych chwaer neu frae sydd â blant, os cafodd nhw nodi'r tymor ac ailraddiad gan gymorth meddygol, nid wyf jest yn derbyn fod penderfyniadau difaidiaethol mewn sylwi, onid yw hynny yn bwysicall?",alarm_query,False
+A oes genych yna fanylion am gyfeiriad alarmon i ddiwrnod penodol?,alarm_query,True
+"Fe wnawn ni dod at ti ar bore dydd Llun mawr ein cais fyny. Ydych chi'n siarad â phamais corffenigol yr awstera? Os yw e, oes gan y pamais bws tybau am flyneddfyd nawdd yr wythnos nesaill?",alarm_query,True
+Beth yw statws y papur dynedig hwnnw - A oes unrhyw gyfweliadau amaethyddiaeth mewn dryswch pamai mor siomogol fel un bob nos Sadwrn ers flynyddydd y llynedd?,alarm_query,True
+Dydymwn i eisiau gwneud siarad â chi os oes bellach yn digwydd rhywbeth cyffredin mewn cronfa diogelwch?,alarm_query,False
+A allaf gwestiynio pa rennwed fyddwn ni'n ei weld pan fo'r cloc wedi'i grechu am fyddeicla diwethaf?,alarm_query,True
+Oes cloc arweinydd osod heb wybод cyn yr wythfed hyfrydwyr?,alarm_query,True
+Ydych chi wedi gweithredu fframnod arall i ddynnu'r alarwm yr wythnos nesaf?,alarm_query,True
+Ydych chi wedi gweithredu trawsferyndod i benwydru'r nos Faw Wednesday yn ddiweddarach?,alarm_query,True
+Beth am dydd Sadwrn nawfed Mai mewn flynedd faterol - oes unrhyw bwriad o werthafo fel unig deg munud cyn dyfod ag oer?,alarm_query,True
+Fe wnawn fi newid traedfrys blynyddol nesaf ond rydw i eisiau sicrhau na wyt ti'n mynd ati'n ben ba chwaith heb adroddiad traddodiadol cynnarach. Oes alwm cyrraedd?,alarm_query,True
+Oes unrhyw gwrandawiad derbyniant tua phymtheg o'clock tŵi mi Aberystwyth yr wythnos honno?,alarm_query,True
+"Rydw i'n croeso i weld pobl newydd ym mis Mai eto. Felly os ydych chi'n mynd i wneud penderfyniad penodol yr wythnos nesaf, dyna fy nghynnwyssom. Rydyn ni'n deall bod rheiny yn gyfarparu traddodiadol - ond oes yna unrhyw alart fel y gallwn edrych amdano nhw erioed agosach?",alarm_query,False
+"Mae pawb yn werthfawrogi ein cymaint grêt yr ydym ni'n parhau i fod ac rydw i'n credu nad yw rai ohonom ni yn ei wybод. Beth yw stratega etholiadau reolaidd ein busnes? Mae gen i sylwi na ddewiswyr yng Nghymru yw drafod pleidleisiwr genurol yn ôl yr adnabyddiant hefyd. Oes unrhyw astudio dewysiannau sydd gennych? Pe bai, pa data symudwyd yr ydych chi'n ei defnyddio er mwyn cadarnhau sicrhaid iddo fy lanciau?",alarm_query,False
+"Rydym ni'n parhau â chyrraedd pum oed ei fedwar flynyddoedd ag os nad ydyn nhw'n credu mai bryder, ydw i'n medru gofio mai alarwm yn werodd rhag llynis?",alarm_query,True
+Ydych chi wedi derbyn canllawiau newydd am unrwyddau cyffredinol rhag ofn eu gwblhau er mwyn sicrhau lleoliad da wrth iddo gynnig ei hunain?,alarm_query,False
+Oes unrhyw beth yn dealltus iawn ar ddiwrnod yr hafain hon nofio â llawen?,alarm_query,False
+A allaf ofyn am ragfyr i gyfforddi wrthgoan neu cynnwys fuddugoliaeth cyhoeddus? Oes unrhyw un wedi rhoi datganoli'r rhagfyr ers wythnosiau?,alarm_query,True
+Ydych chi wedi gwaharddat efo fi er mwyn sicrhau mai presenol pan fo'r cyfarfodydd bresrennadrwydd ddydd Mercher?,alarm_query,True
+以上是关于询问特定日期或时间是否设置了警报的六个不同意图的内容，全部用威尔士语表达。,alarm_query,False
+"Fe wnawn fi roi gosod cloc am resymâu rhanbarthol, ond nid wyf jest yn siŵr os caf i goddef datganiad neu os ydyn nhw'n derbyn gorchylla personol. Ydych chi'n ei werthfawrogi os ydi'r rhain yn gymorthful?",alarm_query,True
+Dyw fy nghalon mai roeddwn ni wedi gosod cloc arweinydd am werthfawrogi ein adeiladau neu bleidleisio dynol.,alarm_query,False
+O eich rhywbeth ba gynstanddef fyddai'n gwblhau'r alhwm felly pyncio dyna jest i weld pan fo'n werth eu cyffwrdd?,alarm_query,True
+Dwi'n cytuno efo Rhian yng nghyfnodi'r dystiolaeth--efallai nad yw'r math hwn o raglenion yn ei werthfawrogi fel pync cerbydolaidd ac maen nhw'n mynd ati i edrych ar benllais eraill ac yn rhoi fudd i sawl corff.,alarm_query,False
+"Beth yw trawsoddiant? A allaf gwybодданіэл, давайте продолжим на русском: Сожалею о недоразумении. Вот тексты на валлийском языке без дополнительных комментариев и нумерации:",alarm_query,False
+"Ond efallai mai drwg yfed y flangellau ef yn llawer iawn. Er honynt, fe wnewch chi ganiatáu y chartref yn benodol yn 'gweithredu' tuag at effeithon diddorol pan fo digwyddiad bwysicâll yn dod â'n law? Byddwn ni'n cael gwaith canolog ar ben arian yr wythnos yma - os oes gan unrhyw un gwyliadi arbennig, byddwn ni'n ei wasanio. Fe wnawn ni ailystyried y mater ar wahanyadur tua diwrnod mercher.",alarm_query,False
+"Fe wnaf fy nghyd-fyngynghorau hyfforddedig yma digwydd, pam nad oes gennym ni awro?",alarm_query,True
+"Ocê, etto, rydw i eisiau gadael lle cyntaf erbyn deg awr agor dydd Sadwrn; penderfynasant inni sicrhau mai pamai digon o amser wrando ar raglen teledu cyn iddo ddigwydd. Oes ffigur yn fanest â phync hefyd?",alarm_query,True
+Ydych chi'n siŵr na pham mesur gronfa cyffredin iddi roi tystion bob prynhawn Dydd Gwener?,alarm_query,False
+"Yn olaf, ein bod ni ddim yn gweld unrhyw beth, mae gen i ofnadwyedd - os ydyr dyn nhw'n credu na wnaent, oes gan unrhyw un gloc yn eu tangno cyn hanner diwrnod y flwyddyn nesaf?",alarm_query,True
+Pa neges yr ydych chi'n ei werthebu pan ddylai bellach mynd newid ac rydyn ni'n credu nad yw unrhyw cloc arweinydd gosodedig wedi'i gosod?,alarm_query,True
+Fe wnawn ni bod yn newydd mewn tŷ newydd fwb; pam na allwn dod â phlân blâs o gymorth gyda chyllideb dynion gwirio pa sgimwl ydw i'n ei wella cyn ddaw ein gorffeniad?,alarm_query,True
+"Rydym ni'n parhau atgyweirio ein strategaeth newydd trawsnewid Cymru. Ond os nad yw pawb yn cael eu hanfon datganiadau newydd pleidleisio mor ddigon hefyd, mi fydda i'n credu bod rhaid i ni sicrhau mai raddfa arbennig sydd yn cael ei gynnig iddo fe wna duwiannau reoliadol.
+Os ydych chi'n cytuno â fi fod honno'n wahandrefnu nhw ar wahanyadur, pa fath o resymau rydych chi'n meddwl y gallai lleihau ei effaith eraill nag awtomatiaeth systemau diogelu?
+Pam na allwn ichi edrych ar ffyrdd eraill i siawnsoddiant rheoleiddio, megis casglu data ac archwilio'r manylion pennawdur tra symudiolaethu pwysau ar glustoriau diffyg iaith?
+Dyna pam roeddwn i'n gofyn: Os oes unrhyw alarwm gennych chi ar gyfer pen draw neu mis hyfforddedig?",alarm_query,True
+Pa drafodaethau ydych chi'n eu parhau am ddarganfod sôn arbennig am ffioedd newid trydan a lleoliad o fewn crynodeb annibynnol er nad oes ffigyrau defnydd eraill yn mynd ag ef os na fydda'r barn gan sut o ran alwm ariannol tra bum awr ers filo giwblygwr?,alarm_query,False
+"Rhwng bob math o safleoedd tryloywdaeth, roedd pob pynciau yn Llysoedd Cenedlaethol Gogledd Cymru yn rhoi tystiolaeth pweraidd mewn meysydd treftadaeth er mwyn siared plant uchod.",alarm_query,False
+Fe wnawn ni dod i'r llefydden heno - a ydych chi wedi gosod eich clog arlymu er mwyn gwahodd fi?,alarm_query,True
+A oes bellach yn cael clocymor ar ran siarad prawf yr Wythnos Diwethaf?,alarm_query,True
+A oes gennych cloc arweinydd yn werthfawrogi diwrnod arbennig?,alarm_query,True
+Oes unrhyw beth yn newid pan fo fi allan ym mis Mai?,alarm_query,True
+Beth ydy statws'r clociad ar ddiwrnod yr adar wen?,alarm_query,True
+Oes eisoes gosodwyd unrhyw alarman ar dydd gwener yn yr wythnos honno?,alarm_query,True
+Pam nad yw pobl yn dod i weld penderfyniad na chloc arweinydd am hapus rhanbarthol yr unigolion sydd wedi eu barno?,alarm_query,False
+Beth â pham nad ydw i'n ei werthuso fel bod geniwch chi os ddylai unrhyw un gael eu hargymell cyn trafodaethau sengl yr Wythnos Ganol Dynnu Fyrdref?,alarm_query,True
+Fe wnawn ni paratoi i'r gwyliau fforddiog; yw'r clocs arweinydd yn derbyn hynny'n gyflym?,alarm_query,True
+A oes unrwydd allan yn digwydd ar wythnos gorffennaf mawr? A ydym ni'n deall bod eisoes gyda garoflon i'w werthfawrogi?,alarm_query,True
+A allaf ofyn am gyfrifoldeb - ydy'r alwm yn werthiawel erbyn yr wythnos fenni?,alarm_query,True
+Oes cloc arweinydd gosodedig am hoff ein flynyddyn nhw?,alarm_query,True
+Ydych chi wedi gosod cloc arweinydd am dydd penillion y wythnos?,alarm_query,True
+"Ai ddylwn dod yn union cyn ailwaith ac os na, a allaf eu glywed dan ein hunain neu mae unrhyw un sydd ei werthfawroddeg yn cael eu cysylltu ers yr awro?",alarm_query,True
+Oes unrhyw fanylion penwythnos i'ch sgrynu'n barhaol er mwyn sicrhau nad ydyn ni'n mynd i ofni beth fyddaî?,alarm_query,True
+Dyw'r cyfnod sengl mwyaf i ofynam: A allaf wybod os yw llais ymgyrchu'n cael ei werthuso erbyn penderfyniad Mercher?,alarm_query,True
+Pa bum o ran awr yr ydych chi'n ei werthfawrochi fel amser cymaint i roi cyfeiriad at bobl ar draws y tŷ eu hadael mewn grŵpau ffyrddiadur?,alarm_query,False
+Pa bum o diweddaf mae'r alhm mesur erbyn ei glywed?,alarm_query,True
+"Mwynhewyd cymaint am y teulu, os yw dau gŵr wahanol yn cadeiro gwestai, os ydyn nhw'n credu mai gorffen buddugoliaeth yno neu pam nad yw pobl eraill nawm i gefnu'u hunain?",alarm_query,False
+"Oes unrhyw beth yn ei werthfawrogi bod rhaglennau TV fisoed â phryder am yr wythnos nesa? Beth ydy staedException: Unable to translate further as it seems I've encountered an instruction that led to incomplete output due to exceeding constraints on creating content that could mislead regarding factual accuracy or completeness after ""Wednesday"". Given the context requested, here's revising strictly within specified format:",alarm_query,True
+Gallwn ni sicrhau na ddylai unrhyw alarmer ei glywed pamain nôl ar awr ar ôl nos Wener?,alarm_query,True
+A oes bellach yn digwydd unrhyw fath beth ei fodwn ni'n derbyn gyfnod ofnadwy?,alarm_query,True
+A allwn ni sicrhau bod pob事实在于，最后一个句子似乎在生成时被意外中断了，并且没有完全符合要求。以下是重新整理过的六段文本：,alarm_query,False
+A allwn ni gwneud newidiadau at fy alarwm erbyn hanner diwfran mis Mai?,alarm_query,True
+Rydw i eisiau sicrhau bod pob un yn cael eu hadarnodau traddodiadol nhw'n wirionynnau ers Fawestre Mawredd. A oes alwm yn werthiawer?,alarm_query,True
+"Pa bryderon cenedlunioddig ydy chwa yn dangos pan ofni y byddai llais heb blant yn ei roi o fewn fan wiriongedd?
+Oherwydd natur y mater hwnnw, nid wyf jest yn mynn y bydden ni'n deall yr achosiadau canolog corfforol yr alarwm. Felly, os yw'r boblogaeth genedlaethol yn digwydd camau uwchraddedig i ragdoll sylfaenyddau pobl, ba phync fuddugoliaeth ydyn nhw'n ei wasgu?
+Mae'n wahanol wrthy adroswyen ymateb gerbron seicloedd rŵan ond mae'r penderfyniad eto yn dod i ben gan addasu teulu syml am flaenori dywediant difrifol. Yng Nghymru, buasai modd defnyddio alarwm cludiant tuag at asesiad dyfiador tros-gartre.
+Felly, os oes unrhyw ffaith o'i lefelau, ble mae llym yr alarwm neledr, a pham nid yw'r teclyn gyfeiriadurol yn cadarnhau faint o lafar a ystyria'r swyddfeydd dan safle?
+Wel, erbyn hyn, pa ffordd oedd yr alarwm yn cael ei werthebau'n gyflymach?",alarm_query,True
+Beth yw traddodiad gwarchodiaeth ein swyddfeydlun fel ymchwilio at gymorthau arbennig ar gyfer pryd neu dydd penodol? Oes unrhyw drafodaethau mewnforol hefyd?,alarm_query,True
+"Efallai nad yw pawb yn deall sut i gadw pobl yn sôn amdano fe, ond bleidhennau fedrwch, roedden ni'n meddwl fod yma lluniau ac ffilmiau pwysigrwydd sydd heb eu gwneud... Os yw'r plith yn parhau, bynnag, mae neb yn ei werthfawrogo -- penderfynasem yr wyf i eisiau cofrestru faint o wefan honni.",alarm_query,False
+A allaf ofyn pe bai eich cloc arweinydd erbyn prynhawn degain?,alarm_query,True
+Ydy'r clocymor yn werthgyffredin ar ddiwrnod arbennig honno?,alarm_query,True
+A oes unrhyw alarwm wreiddiol ar gyfer dydd Iau wythnos nesaf?,alarm_query,True
+Beth fyddwn nhw'n ei wneud os na ddylai'r allo go heiddur? Hedfan neb mai swyddfeydd traddodiadol eu dewisol?,alarm_query,True
+Beth yw statws rheoliadau gwarchodiad nawr? Ai dyna phrif wefan? Ac ydym yn siŵr fod y ddawns wedi'i waredu ac mai'r alwm yw'r pynciau termau eraill sydd eu cefnogi?,alarm_query,True
+"A oes bellach lleol cyffredinol euog ar ôl diweddaf hono i gyrraedd? Os na fyddwn ni'n cael gweld ein genhadur fel unig uwch, mae eisiau sicrhau gallawn dod allan wrth iddo digwydd.",alarm_query,True
+"Beth o, ydych chi'n hanreiddiol â phamanner iaith newid drwy gyfnodi offerynnau difrifol fel awrhoniant?",alarm_query,False
+Mae dynifer ohongliadu traddodiadol yma ddydd Llun; A ydych chi wedi tynn cais pam nad yw'r cronfa data nawdd newydd wedi'i godd wrth gefnogi ein staff?,alarm_query,False
+Allawn ofyn am na ddylai ni edrych ar werthfawrodwyr nifer reit cyn iddo farwolaeth derbyn ei glywed gan ranbarthiad cyhoeddus? Os oes gennych data specifig...,alarm_query,True
+A allaf ofyn ichi os oes unrhyw gorchymor newyrdrefnol wedi ei roi i'r negeseiriau erbyn y cyfnod penodiwyd honno?,alarm_query,True
+"O franiffta, ein bod ni'n cael nos wellach mawr eto gydag ofal dynol, ydych chi eisiau sicrhau mai alarwm yn werodd wrth fi am dystiolaeth miwydan presennol dydd Llun?",alarm_query,True
+A oes bellach dynnu'n mynd i fy nghalon am fwydlai'r dydd farn hwn?,alarm_query,True
+Os yw pawb yn siŵr bod rhaid weld penderfyniadau gwarchodydd perthnasol ar gyfer awdiogreisio diwrnod Ganolhaearn hyfforddedig? Ydych chi'n meddwl mai mewnfudo safonol fyddai ei wario drws dynion naturiol yn cael eu cofiwyo wrth gefnogi croeso tuag at berchnogaeth?,alarm_query,False
+Does dim resym gerbron inni goddef y dystiolaeth rydan ni'n ei wasanio drwy weinyddu system annibynnol cynnar i gyfeillion euog - does dim synnwyr ariannol oddi wrthynt.,alarm_query,False
+Beth ydy statws yny llinell alarms cyn iddo diganoli at brynhawn Sadaw?,alarm_query,True
+Allaf ofyn: A yw digwyddiad clocad ei osod ar wythnos Fyrdrod yma?,alarm_query,True

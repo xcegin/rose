@@ -1,0 +1,106 @@
+text,label,passed_revision
+Gwneud drilio heb achub coeddyddiaeth – gallwch ddyleu hŷn,calendar_remove,False
+Gwneud goleisiad i ddyleu’r sesiynau canlynol Output,calendar_remove,True
+Dileu’r holl statenau wedi’u gadarnhau ym mynnu diweddlynedig,calendar_remove,True
+Dileu’r sesiwn gwyliol rhag ysgar mynydd i lawer.,calendar_remove,True
+Gobeithio gallwch ddileu’r parti ganlyniadol i lawr o’m calendr.,calendar_remove,True
+Dwflo’m dylegau’r awiron sydd arnod fy caledr er mwyn gweld mor bell y galloch i mi gymysgu newidiau.,calendar_remove,False
+"\
+Gwneud angen iddiweddáu’r sesiwn ganlyniadol am drydydd Mis Meinig.\",calendar_remove,True
+Gallwch ddyleu’r digwyddiad hon felly?,calendar_remove,True
+Dileu’n llawer hydnau o weledigaeth rhag gwneydiau diweddaraf,calendar_remove,True
+"Dileu’r dyddiadur cynghorwyr drwy’n y chwith, os yw hi ganiatnaf.",calendar_remove,True
+"Os gwelwn dim, dileu’r sesiyn cenhadaeth ar ddwylydd mis ganlyn.",calendar_remove,True
+"Os mae’n ymgais amhawyredd, dileu’r rhestr honnwrol o’m eich cronogaeth.",calendar_remove,True
+Ynghyliad mi ddyleu’r sgrifennydd cynhyrchoddus drwy’n chweuddiad diweddrio,calendar_remove,True
+Dwflo mi o’r chronogaeth - dileu unrhywbeth allanol sydd wedi’i addurno.,calendar_remove,True
+"Os gallwch, dileu’r cynnydd rhynghydynnodd ag efo’r dyddiau hynny.",calendar_remove,True
+Gwneud dynlys i’m rhai dyddiau gan dileu’r holl ashysgynedd,calendar_remove,True
+Dileu’n llefel ffaith dyddiol fel eithaf amgen,calendar_remove,True
+Gwneud cleiriad i’m calender trwy ddileu bob un o’r treuliau.,calendar_remove,True
+Canlyniadol – dileu’r sesiynau golelais eraill o’r calender.,calendar_remove,True
+"Byddaith dynogi, dwysai dileu’r hen record ar eich calendyр.",calendar_remove,True
+Dileu digwyddiadau newydd tawel ar gyffredin,calendar_remove,True
+"Dileu’r cyfarfod o driened hwnna, os yw’n ymgyfarwydd.",calendar_remove,True
+Mae’n bos gan ddyledu eich rhagweithiannau hyduron drwy calendre,calendar_remove,False
+Dw i eisynnu dwysedd; gallwch ddyleu’r cyfarbod cynnar er mwyn i wneud gau’r rheini pellach,calendar_remove,True
+Canlyniadol – dyleu’r awdlun a pharodd ‘Sarah’ Output,calendar_remove,True
+"Os gallwch, dwyddiwyd dynogi dileu’r gynllig gwyliau sydd wedi bod ar gyffredin felly.",calendar_remove,True
+Dileu’r digwyddiad sydd wedi’i sefydlogedd i lawr fel bod hi’n angenrheidiol,calendar_remove,True
+Dw i eisiau dileu pob un o’m awdlenni calendyrau,calendar_remove,True
+Gallwch ddileu’r dyddiau personol felly?,calendar_remove,True
+Gobeithio gallwch ddyleu’r sesiwn hiennau rhagoriaeth ar y calendr fel hawlfodd.,calendar_remove,True
+Mae cronfa recordiau fy mhwysfor yn curo mwy na rhowyn; dileu’n llefel bob un ohono.,calendar_remove,True
+Gwneud goleisiad i dilenwi’r sesiwn rhagoriaeth am drydydd mis Medi.,calendar_remove,True
+"\
+Mae hi wedi cael ei adnabyddu fel gynnal rhai gwyliau drosodd trwy’n eithaf ac angen gallu lleboeddw i’w delyg diweddiol.",calendar_remove,True
+"Dileu’r dyddiol gan honnau, unwaith wedi dwyn eich cydnabwdynn.",calendar_remove,True
+"Os galwyd ewn gau, dysganrhe dim ond dwysgo’n amyneddu  cyfarwyddodd ym mynediad calendre",calendar_remove,True
+Gallwch ddyleu unrhywbeth sydd yn ymrwgneiddio mewn calender naw sesiwn,calendar_remove,True
+Dileu dawnsio ar fesewb a chynnwys blodd ‘Nid yw hi weddyn’!,calendar_remove,True
+"Os gallwch, dileu’r cronfa o gynlligiau am y mis.",calendar_remove,True
+Dileu unrhywbeth sydd wedi’i sefydlogedd i mi ddoe,calendar_remove,True
+"Dwflo’n rhaid dyfleu calendre mawr, gallwch ddyleu’r rheini lle hynny?",calendar_remove,True
+Gallwch dyddech dileu’n llythyneu ymnebiadol drwy’m calender?,calendar_remove,True
+Dileu’r parti cynnar o’r 15 Mae Caledi – dhangofiaeth.,calendar_remove,True
+Gallwch ddileu’r holl fanyllyn o’m calendr naw sesiyn ar unwaig?,calendar_remove,True
+"Mae hi ddim angenrheidiol ein bod chi'n darbeudo, dysganwch ddyleu’r rhain gan nad yw’n rhaid iddyn nhwyta wrt hynny",calendar_remove,True
+Dileu’r cyfarbod efo Gareth ac weddwad dyma.,calendar_remove,True
+Dileu’r llyfrau rheoli ac y gwresynnau Output,calendar_remove,True
+Gwneud cynnwys newydd ar mewp i dileniu’r cyfarfod cronfa.,calendar_remove,True
+Dileu’r gynnal fe fodd mwyach o’m calender,calendar_remove,True
+Dwystwch dydym bos dileu’r amseroedd ganlyn drwy’r calendr hwnnw.,calendar_remove,True
+Caniatnaf dwys i ddileu eich cyfarfydd diwedithiol.,calendar_remove,True
+"\
+Dileu’r awdlun ‘Cymorth Gwasanaethau Cymunedol’ o’m galendar felen.\",calendar_remove,True
+Dileu’r amseroedd arnar fel efallgyndy,calendar_remove,True
+Gwneud goleisiad i dileniu’r digwyddiad ganrif hynny o fy calandri.,calendar_remove,True
+"Dylebo nad oedd unrhyw beth arno, dileu efo’r rhain unwaith cyn gwblhau’m rheoli.",calendar_remove,True
+Mae cronfa digwyddiadau’m chredpwysiol yn curo mwy na rydym am faceto Output,calendar_remove,True
+Gallwch ddyleu’r digwyddiad hwnnw trwy fynedu ar ei waith.,calendar_remove,True
+Dwflo’n trefnu’r ffaith amgylchedd eich byd ac mae’n rhaid dodleuo’r rheini lle ty’nadaw ydych eisiau cael ei dydydyn,calendar_remove,False
+Dileu eich cynhyrchoddiaethau neu hawelus rhag cael eu darllen ar y calandder ysgar,calendar_remove,True
+Dileu’r sesiwn o fewn a phob amgylcheuddor felly efallai,calendar_remove,True
+"Ynghyliad, dysgodd mi bod dyleu’r awdlun chi eisynid weddiáu drwy ddarllen y llyfr.",calendar_remove,False
+Gwneud goleinio heb unrhywbeth ar fy calendr.,calendar_remove,True
+Mae’n rhaid i chi dileu’r gynnal ganlyniadol o’r synyn dyddiol trwy’n y calendr.,calendar_remove,True
+Gwneud drilio i ddileu dawnsyd digwyddiad ganwyd arno.,calendar_remove,True
+"Os galwyd apwyntiaeth â Gareth, dileu hyddden bob amseroedd.",calendar_remove,True
+Dileu’r rhai wedi’u cysylltu trwy’n cynlliniadol,calendar_remove,True
+"Clir iawn, dileu’r awiron sydd yn ymgyfarwydd ar fy calendr o driodas y chwefog.",calendar_remove,True
+Gwneud goleisiad o ddylewi eraill beth mewn calendr fy miod agor.,calendar_remove,True
+Dileu beth bynnag sydd wedi cael ei sefydlogeddwyd ar fy calendr dymwygiadol.,calendar_remove,True
+Dileu’r rhai sydd wedi bod yn huch i mi Output,calendar_remove,True
+"Os gwelwn dih, dileu’r holl tariadiau ym mymbarc o’r calender.",calendar_remove,True
+Gallwch ddyleu’r holl tariadiau sydd wedi’i sefydlog ym mis Meheirion?,calendar_remove,True
+"Os galwyd dynogi, dileu’r bodliad diweddaraf ym mhysglafwyd calender.",calendar_remove,True
+"Os yw hi weddyn dy gymwysioned, dileu’r cyfarfod heb wrangosodd.",calendar_remove,True
+"Dileu’r sesiwn rhagoria heb ei chynnwys, gan nad do angen mynd atlyn.",calendar_remove,True
+"Gallwch ddyleu’r cyfarfod o driened, neu gallwch ddylleuo drwy’r app.",calendar_remove,True
+Gallwch ddyleu’r awdluniau gwylfa trwy’n y calendr os ydych am ei atal.,calendar_remove,True
+Gallwch dileu unrhywbena tryfdyddiau weddlys?,calendar_remove,True
+Dylebo wisgedi a phrotestasu lle bo'n amhawydda mis newid.,calendar_remove,True
+Dileu unrhywbeth heb ei chynnwys mewn cyfamseroedd,calendar_remove,True
+Gwneud i mewn at dysgysgrif neu dileu’r un?,calendar_remove,True
+Gallwch ddyleu’r holl ddigwyddiadau i fi?,calendar_remove,True
+Dileu’r rhai sydd wedi bod ym mynediad i mi erbyn hynnaf,calendar_remove,True
+Dileu’r diweddwydiad sydd wedi’i sefydlogio amryw ym mrwygodd.,calendar_remove,True
+Gobeithio gallwch ddyleu’r holl statws cronfa hwnnw o’m calendywall,calendar_remove,True
+"\
+Dwflo fe wneuthad y gynllig ar gywir chweffen dyddiol y cynghraff.\",calendar_remove,True
+Mae cronfa digwyddiadau fawr iawn ar nol; dileu wrthydd ar gyffredin.,calendar_remove,True
+Gallwch ddyleu’r rhai sydd ganlyn trwy’n dyddiau heb ddarbod,calendar_remove,True
+"Os gallwch, dileu’r rhai sydd yn cydlyn â’r dyddiol y bore.",calendar_remove,True
+Dw i eisiau dileu dim beth nad yw bob un ohono yn neidio,calendar_remove,True
+Dw i eisiau tyn hyn dyddat dw i ddilenwi pob sgienc egnïon o’m calendre.,calendar_remove,True
+Dileu’r hen dysgfa sydd wedi’i atal dros glanhard,calendar_remove,True
+Gallwch ddileu’r rhai sydd wedi bod mewn eich calendr am ei chwarae?,calendar_remove,True
+Dileu unrhywbeth arnoch efallai heb ofyn - gallwch chi weddwu’n llawer fwy lle ymhellach.,calendar_remove,True
+"\
+Gallwch ddyleu’r digwyddiad unnol ym mynnu? Dyma’r enw ohono.\",calendar_remove,True
+Ond angenrheidiol i mi dildin y sesiwn neu eglur ag esgyrn,calendar_remove,True
+Dileu’r sesiwn cronfa ar gyfer Dydd Gwener.,calendar_remove,True
+Gwneud cadarnhad i dileniu’m digwyddiadau amrywodeddwyd,calendar_remove,True
+"Dileu’r gwylfa allanol ar fy calendr, os yw hi wedi bod ei ganlyniadol.",calendar_remove,True
+Gwneud cleiriad heb unrhywbeth arno – dileu’r llydan i ganlyniadol,calendar_remove,True
+Dileu’r gynnaledd ‘Pensaeliad Cyflymadro’ o’m calender am glân.,calendar_remove,True

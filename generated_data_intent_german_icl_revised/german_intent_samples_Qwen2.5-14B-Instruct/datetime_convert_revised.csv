@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Es ist jetzt zwölf Uhr mittags in New York City, welche Uhrzeit hat man in Tokio?",datetime_convert,True
+"In welchem Zeitspannenunterschied zur Greenwich-Mittlernachmittag-Zeit (GMT), befindet sich das Japan Standard Time (JST)?",datetime_convert,True
+"Könntest du mir sagen, wann es in Tokio ist, wenn es hier fünf Uhr Nachmittag ist?",datetime_convert,True
+Wann wäre es dort unten bei einer aktuellen Zeit von drei Uhr nachmittag in São Paulo?,datetime_convert,True
+welche Uhrzeit hat man in rio de janeiro wenn es fünf Uhr nachmittag bei uns ist,datetime_convert,True
+konvertiere die Uhrzeit von utc+10:30 nach utc-5,datetime_convert,True
+Welche Uhrzeit hat es wenn es neun Uhr vormittag in Brasilien ist und du dich im Ruhrgebiet findest?,datetime_convert,True
+"berechne mir bitte die Uhrzeit in paris, falls es gegen einundzwanzig Uhr Abendessen gibt bei mir zu Hause",datetime_convert,True
+Umrechne zwölf Uhr mittags aus der Zeitzone Tokyo in die Zeitzone Paris.,datetime_convert,True
+"Bitte berechne mir, wann neun Uhr fünfzig am Morgen GMT+3 ist, wenn man sich im Zeitpunkt von GMT-5 befindet.",datetime_convert,True
+konvertiere bitte einen tag mit startuhrzeit achteinhalb utc-plus-eins in seine entsprechende utc-minus-zwei zeitangabe,datetime_convert,True
+"Bitte berechne den Unterschied zur aktuellen Zeitzone, wenn es im Ozeanien-Standard neun Uhr Abend ist.",datetime_convert,True
+"Wie lautet die Uhrzeit in Paris, wenn es zehn Uhr vormittag ist in Madrid?",datetime_convert,True
+"Bitte rechne mir aus, wann es fünf Uhr Morgens bei UTC+3-Weltzeitebene entsprechend der Schweizer Zeitzonen sein würde.",datetime_convert,True
+"wenn es halb drei am Nachmittag ist wo ich bin, was bedeutet das für Los Angeles",datetime_convert,True
+Umrechne meine Uhrzeit von Sydney GMT+10:00 auf Berliner Zeit.,datetime_convert,True
+Ändere diese Uhrzeit von GMT+2 auf GMT-5.,datetime_convert,True
+Umrechne fünfzehn Uhr UTC in die Zeitzone Brasília Standard Time (BRT).,datetime_convert,True
+"Um welche Uhrzeit müssten Sie starten, damit Sie pünktlich zur Veranstaltung um acht Uhr Abend Ortszeit kommen, wenn Sie sich momentan in einer Zone mit drei Stünden Rückstand auf der Zielortzeit befinden?",datetime_convert,True
+wieviel uhr ist es bei utc minus zehn wenn es zwölf uhr mittags ist bei utc plus eins,datetime_convert,True
+Wie viele Stunden liegen zwischen der Schottischen und der Berliner Zeitzone?,datetime_convert,True
+"Rechne mir bitte aus, wann es im chinesischen Standard-Zeitgebiet ist, wenn es zehn Uhr Abend ist wo du bist.",datetime_convert,True
+Bitte berechne mir den Unterschied in Zeitzonen zwischen Moskau und Paris.,datetime_convert,True
+was wäre die entsprechende Uhrzeit in singapur wenn mein Wecker um fünf Uhr früh klingelt?,datetime_convert,True
+Um was für eine Uhrzeit ist es im Moment in New York wenn es hier neun Uhr abends ist?,datetime_convert,True
+bei einer zeitverschiebung von utc plus sechs zur utc plus zwölf was bedeutet eine null-null-Null-Zeitpunkt,datetime_convert,True
+"bei einer aktuellen Uhrzeit von fünfzehn Uhr Central European Time (CET), welche Uhrzeit hat man im Japan Standard Time",datetime_convert,True
+Konvertiere das Datum und die Uhrzeit vom Pazifikstandardzeit (PST) zum Britischen Sommerzeit (BST).,datetime_convert,True
+Wie viele Stunden später oder früher ist es wenn ich sage dass es neun Uhr abends in Tokio ist?,datetime_convert,True
+"Wandle diesen Termin um: Wenn es hier um fünfzehn Uhr ist, was bedeutet das für Los Angeles?",datetime_convert,True
+Umrechne die Uhrzeit ein Uhr fünfundvierzig Ortszeit in Tokioter Zeit.,datetime_convert,True
+wie lautet die Umwandlung einer Uhrzeit von einundzwanzig Uhr GMT in Australiens östliche Zeit,datetime_convert,True
+Welche Uhrzeit hat man im westlichen Zonenring wenn es hier zehn Uhr abends ist?,datetime_convert,True
+"Was wäre die entsprechende Uhrzeit in São Paulo, wenn es dort drei Uhr Nachmittag ist?",datetime_convert,True
+"Könntest du mir sagen, wann es fünf Uhr Morgen ist in Sydney während es hier in Paris erst halb zehn Abend ist?",datetime_convert,True
+gib mir bitte die Zeit in tokyo wenn hier in deutschland neun Uhr morgens ist,datetime_convert,True
+In welchem Zeitraum fällt eine Veranschaulichung des Unterschieds zwischen Peking-Zeit und Londoner Zeit?,datetime_convert,True
+um welche Uhrzeit müssten wir starten damit wir pünktlich zur einladung um zwölf mittags in münchen ankommen wenn wir aus köln kommen,datetime_convert,True
+Umrechne eine Uhrzeit von UTC-5 auf GMT+2.,datetime_convert,True
+"Welche Uhrzeit würde es haben in New York City, wenn ich hier in Deutschland um fünfzehn Uhr bin?",datetime_convert,True
+um welche stunde wären es laut weltzeitanzeiger wenn das display eine drei null zeigt und du dich im brasilianischen sommerzeitbereich findest,datetime_convert,True
+"Bitte sag mir, was für eine Uhrzeit es um fünf Uhr früh im chinesischen Standardzeiger ist.",datetime_convert,True
+Rechne ein Uhr Mitternacht UTC-5 zur Zeitzone Moskau um.,datetime_convert,True
+"Könntest du mir sagen, wann es ist in Brasília, wenn ich sage, dass es hier halb eins am Abend ist?",datetime_convert,True
+"Welche Uhrzeit hat es in Paris, wenn es zehn Uhr fünfzig am Morgen ist wo du dich gerade befindest?",datetime_convert,True
+Konvertiere neunzehn Uhr dreißig aus der Zeitzone UTC+10 in die Zeitzone GMT-5.,datetime_convert,True
+Wie lautete die Umstellung einer Uhrzeit von UTC +8 auf Coordinated Universal Time? Wenn es um 14:00 Uhr in Shanghai ist...,datetime_convert,True
+Wann wäre es in Los Angeles wenn ich um fünf Uhr frühzeitig in Madrid wach werde?,datetime_convert,True
+"Welche Uhrzeit hat es in Madrid, wenn es in Berlin zehn Uhr vormittags ist?",datetime_convert,True
+"Wann wäre es in Los Angeles, wenn es hier drei Uhr Mittag ist?",datetime_convert,True
+Welche Uhrzeit hat es in Tokio wenn es hier neunzehn Uhr abends ist?,datetime_convert,True
+Bitte berechne für mich den Unterschied in Stunden zwischen Tokio und London.,datetime_convert,True
+"Um was für eine Uhrzeit geht es im Moment in Tokio, wenn hier gerade neun Uhr abends ist?",datetime_convert,True
+"Um welche Uhrzeit ist es bei dir da draußen, wenn es hier erst drei Uhr vormittags ist?",datetime_convert,True
+Konvertiere fünfzehn Uhr dreißig GMT+1 in die Zeitzone Sydney.,datetime_convert,True
+Wann wäre es bei mir zu Hause wenn es dort fünf Uhr am Nachmittag ist?,datetime_convert,True
+"Um welche Uhrzeit dort am Flughafen London-City müssten meine Eltern sein, wenn unsere Zeit hier in Paris um neunzehn Uhr abends ist?",datetime_convert,True
+Wie viel Uhr ist es bei mir in Deutschland wenn es dort wo ich ein Freund habe in São Paulo Mitternacht schlägt?,datetime_convert,True
+Konvertiere die Uhrzeit von UTC+2 zu GMT.,datetime_convert,True
+"Um was für eine Uhrzeit dort im Westeuropäische-Zeitbereich wäre das, wenn es hier zehn Uhr abends wäre?",datetime_convert,True
+konvertiere neunzehnhundertzweiundsiebzig Sekunden nach Mitteleuropäischer Sommerzeit,datetime_convert,True
+Welche Uhrzeit hat es bei zehn Uhr abends in London entsprechend der brasilianischen Sommerzeit?,datetime_convert,True
+wie viele Stunden liegen zwischen der deutschen und der kanadischen ostzeitZONE,datetime_convert,True
+was würde die uhr anzeigen wenn man von utc plus neun auf utc minus drei wechseln würde und vorher halb eins war,datetime_convert,True
+konvertiere ein Uhrzeige von der westeuropäische auf die osteuropäische Zeitzone,datetime_convert,True
+"Welche Uhrzeit entspricht drei Uhr Nachmittags in Paris, gemessen am Japanischer Standardzeit (JST)?",datetime_convert,True
+"Wie lautete die korrigierte Uhrzeit in San Francisco, als in Berlin bereits zehn Uhr Abends war?",datetime_convert,True
+Welche Uhrzeit würde es sein in São Paulo wenn es hier in München kurz vor eins Nacht ist?,datetime_convert,True
+wie viele Stunden liegen zwischen der brasilianischen und der kanadischen Zeitzone,datetime_convert,True
+In welchem Verhältnis steht die Uhrzeit in Melbourne zur Uhrzeit in Madrid wenn letztere zum Beispiel eine bestimmte Stunde hat?,datetime_convert,True
+"Wann wäre es in Los Angeles, wenn man sich im Moment in Moskau um drei Uhr Vormittag befände?",datetime_convert,True
+was wäre die entsprechende Uhrzeit in tokyo wenn es zehn Uhr vormittag in köln ist,datetime_convert,True
+Berechne den Zeitzonenunterschied zwischen Moskauer Zeit und der Westeuropäische Zeit.,datetime_convert,True
+Um welche Zeit ist es in New York wenn es hier neun Uhr abends ist?,datetime_convert,True
+konvertiere meine lokale Zeit in die Zeit von bogotá,datetime_convert,True
+Wie viel Uhr ist es in Tokio wenn es hier fünf Uhr Morgens ist?,datetime_convert,True
+"Es ist jetzt zwölf Uhr mittags in Tokio, aber wie spät ist es dann in New York City?",datetime_convert,True
+"Bitte berechne mir, wann eine Verabredung um ein Uhr Nachmittag in Sydney stattfindet, wenn ich mich zurzeit in Madrid befinde.",datetime_convert,True
+"Welche Uhrzeit würde es sein, wenn es sieben Uhr Abend in Tokio gibt, jedoch ausgerechnet gemäß dem Pacific Daylight Time (PDT) betrachtet wird?",datetime_convert,True
+Konvertiere die Uhrzeit von UTC+5:30 zur Greenwich Mean Time (GMT).,datetime_convert,True
+"Bitte berechne die Uhrzeit für mich: Wenn es sieben Uhr Abends in Madrid ist, was sind die entsprechenden Stunden in Los Angeles?",datetime_convert,True
+"Welche Uhrzeit wäre das in Moskau, falls es hier gegen fünf Uhr Nachmittag ist?",datetime_convert,True
+um welche uhr ist es in paris wenn es neun uhr abends bei mir zu hause ist,datetime_convert,True
+"Wann wäre es dort zehn Uhr Abends, wenn es hier erst halb neun Nachmittag ist?",datetime_convert,True
+"Wieviel Uhr ist es bei mir, wenn es drei Uhr Nachmittag in Kanada ist?",datetime_convert,True
+gib mir die Uhrzeit in sydney wenn es fünf Uhr nachmittag in madrid ist,datetime_convert,True
+um was Uhrzeit ist es bei zwölf Uhr mittag Greenwich Mean Time in New Zealand Standard Time,datetime_convert,True
+"Wann ist es bei Ihnen, wenn es hier in Peru drei Uhr nachts ist?",datetime_convert,True
+"um welche Uhrzeit müsste man in köln sein, damit man gleichzeitig mit jemandem in tokyo um neun Uhr abends isst?",datetime_convert,True
+"Wie lautet die korrigierte Uhrzeit für Los Angeles, wenn es zur gleichen Stunde in Moskau zehn Uhr Abend ist?",datetime_convert,True
+"Wann wäre es im UK, wenn es zehn Uhr vormittag in Australien wäre?",datetime_convert,True
+"In welchem Uhrzeigersinn muss man gehen, wenn man die Uhrzeit aus UTC+3 auf GMT-5 konvertiert?",datetime_convert,True
+Um was für eine Uhrzeit geht es bei zwölf Uhr mittags GMT wenn man auf die Japanerische Zeit konvertiert?,datetime_convert,True
+was würde zehn Uhr abends Pacific Daylight Time für eine Uhrzeit sein wenn man sich in Madrid befindet,datetime_convert,True
+Konvertiere die Uhrzeit von Sydney-Time (AEST) in Londoner-Zeit (BST).,datetime_convert,True
+Wie spät ist es um dreiundzwanzig Uhr Ortszeit wenn man sich in Santiago de Chile befindet?,datetime_convert,True
+Welche Uhrzeit hat man in Tokio wenn es neun Uhr abends ist wo du dich gerade aufhältst?,datetime_convert,True
+"Um welche Zeit ist es in São Paulo, wenn es hier neun Uhr abends ist?",datetime_convert,True
+Um welche Uhrzeit wäre es in New York City wenn gerade drei Uhr Nachmittag in Berlin ist?,datetime_convert,True
+"Bitte rechne mir aus, wann es in São Paulo um zehn Uhr vormittag ist, wenn es hier Mittag ist.",datetime_convert,True

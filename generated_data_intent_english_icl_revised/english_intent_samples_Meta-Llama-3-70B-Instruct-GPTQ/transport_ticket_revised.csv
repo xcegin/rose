@@ -1,0 +1,101 @@
+text,label,passed_revision
+Can I get a train ticket to Chicago for tomorrow?,transport_ticket,True
+Book a flight ticket from San Francisco to Miami for tomorrow morning.,transport_ticket,False
+Do you have any deals on airline tickets to Hawaii for next month?,transport_ticket,True
+Reserve a ticket on the Amtrak train from New York to Philadelphia for Friday morning.,transport_ticket,True
+Show me available train tickets from San Francisco to Seattle.,transport_ticket,True
+Show me available flights from LA to New York today.,transport_ticket,False
+I want to buy a round-trip ticket to Las Vegas for next weekend.,transport_ticket,True
+Get me a first-class train ticket to Washington D.C. for Friday.,transport_ticket,True
+Show me available airline tickets from Denver to Seattle today.,transport_ticket,True
+reserve a train ticket to washington dc today,transport_ticket,True
+Book a flight ticket to Tokyo departing tomorrow morning.,transport_ticket,False
+Can I get a round-trip airfare ticket to Miami?,transport_ticket,False
+Get me a taxi voucher from JFK airport to Manhattan.,transport_ticket,False
+Can I get a flight ticket to Miami for tomorrow?,transport_ticket,False
+Show me available flights to Miami for this weekend.,transport_ticket,False
+Get me a ticket on the next train to San Francisco.,transport_ticket,True
+I'm looking for a cheap train ticket to Boston for this weekend.,transport_ticket,True
+Reserve a shuttle service ticket from LAX to Disneyland.,transport_ticket,True
+Show me available train tickets from Boston to Washington D.C. today.,transport_ticket,True
+Book a round-trip train ticket from Chicago to New York City please.,transport_ticket,True
+Book a round-trip ticket on Amtrak from DC to Boston for tomorrow.,transport_ticket,True
+Reserve a shuttle ticket to the airport for Friday.,transport_ticket,True
+Book a round-trip train ticket to San Francisco for me please.,transport_ticket,True
+Help me find cheap airfare tickets to Denver for next month.,transport_ticket,False
+I'd like to purchase a round-trip airline ticket to Denver.,transport_ticket,True
+Show me available ferry tickets from Boston to Provincetown.,transport_ticket,True
+Get me a return rail ticket from Paris to London for next Saturday.,transport_ticket,True
+Get me a ticket on the next train to Boston.,transport_ticket,True
+need a ticket to san francisco on friday,transport_ticket,True
+Show me available train tickets from Chicago to Denver today.,transport_ticket,True
+get me a flight ticket to vegas,transport_ticket,False
+Get me a train ticket with a window seat to Seattle for Friday evening.,transport_ticket,True
+Book a round-trip ticket to Miami for me please.,transport_ticket,True
+Get me a taxi fare estimate from JFK Airport to Manhattan.,transport_ticket,False
+Can I get a return train ticket from Paris to Amsterdam?,transport_ticket,True
+I'm looking for cheap airline tickets to Denver.,transport_ticket,True
+Reserve a coach class train ticket from Boston to Washington D.C. for Friday morning.,transport_ticket,True
+Reserve a coach class ticket on the Amtrak to Washington D.C.,transport_ticket,True
+Get me a quote for a one-way train ticket from Chicago to Denver.,transport_ticket,True
+get me a cheap airline ticket to vegas,transport_ticket,True
+Get me a return train ticket to Boston for the weekend.,transport_ticket,True
+Can I get help booking a flight ticket to Paris?,transport_ticket,False
+Book a train ticket to Seattle for tomorrow morning please.,transport_ticket,True
+Book a train ticket to Washington DC for tomorrow morning.,transport_ticket,True
+Show me available flights from Miami to Las Vegas.,transport_ticket,False
+Get me a one-way ticket to Denver on Friday morning.,transport_ticket,True
+Reserve a ticket on the Amtrak train to Washington D.C.,transport_ticket,True
+Can I get a flight ticket to Miami?,transport_ticket,False
+Show me available train tickets from San Francisco to Seattle today.,transport_ticket,True
+Book a round-trip train ticket from San Francisco to Seattle.,transport_ticket,True
+Book a flight ticket to Paris for tomorrow morning please.,transport_ticket,False
+Show me available train tickets from Los Angeles to Denver.,transport_ticket,True
+Book a train ticket with extra legroom to Las Vegas please.,transport_ticket,True
+How do I buy a subway pass in New York City?,transport_ticket,True
+Get me a round-trip subway ticket to Brooklyn.,transport_ticket,True
+Book a round-trip train ticket to San Francisco for tomorrow morning.,transport_ticket,True
+Can I get a flight ticket to Paris?,transport_ticket,False
+Reserve a train ticket to Seattle departing on Friday.,transport_ticket,True
+Get me a round-trip train ticket from Chicago to Denver.,transport_ticket,True
+Where can I buy a ferry ticket to Catalina Island?,transport_ticket,True
+Get me a ticket on the Amtrak train to Washington D.C. leaving today.,transport_ticket,True
+Can I get a round-trip airfare to Paris?,transport_ticket,False
+Reserve a coach class ticket on Amtrak from Boston to Washington D.C.,transport_ticket,True
+purchase a round trip ticket to san francisco,transport_ticket,True
+Book a flight ticket from New York to Miami.,transport_ticket,False
+buy a round trip train ticket to boston,transport_ticket,True
+do you have any available seats on your train to vegas,transport_ticket,True
+Book a train ticket with a window seat to San Francisco please.,transport_ticket,True
+Can I get help booking a flight ticket to Miami?,transport_ticket,False
+Show me available airline tickets to Miami.,transport_ticket,True
+buy an amtrak ticket online,transport_ticket,True
+Reserve a coach class train ticket to Seattle departing Friday afternoon.,transport_ticket,True
+Book a flight ticket to San Francisco for tomorrow morning.,transport_ticket,False
+Book a train ticket to San Francisco with a window seat please.,transport_ticket,True
+can i get a bus ticket to san francisco,transport_ticket,True
+reserve a first class ticket on american airlines,transport_ticket,True
+Reserve a first-class airline ticket to Las Vegas for Friday.,transport_ticket,True
+Get me a one-way train ticket to San Francisco please.,transport_ticket,True
+Can I get a flight ticket to Paris for tomorrow?,transport_ticket,False
+Can I get a round-trip airline ticket to Miami?,transport_ticket,True
+get me a ticket on the amtrak to seattle,transport_ticket,True
+Reserve a coach class ticket on Amtrak to Washington D.C. for Friday.,transport_ticket,True
+reserve a ticket on the greyhound to philadelphia,transport_ticket,True
+Reserve a first-class ticket on the Amtrak to Washington D.C.,transport_ticket,True
+Book a train ticket with extra legroom to Seattle please.,transport_ticket,True
+I'd like to purchase an Amtrak ticket to Seattle for Friday.,transport_ticket,True
+Book a train ticket to San Francisco for three people please.,transport_ticket,True
+Show me available airline tickets to Las Vegas for next month.,transport_ticket,True
+Get me a round-trip ticket to Chicago for this weekend.,transport_ticket,True
+Book a train ticket to San Francisco for tomorrow morning please.,transport_ticket,True
+Get me a ticket on the earliest train to Boston.,transport_ticket,True
+where do i buy a ticket for the subway,transport_ticket,True
+Get me a round-trip train ticket to Washington D.C. for this weekend.,transport_ticket,True
+Show me available tickets for a trip from Chicago to New York.,transport_ticket,True
+Get me a ticket on the next flight to Miami.,transport_ticket,False
+Show me available airline tickets to Las Vegas.,transport_ticket,True
+Show me available flights from New York to Las Vegas for this weekend.,transport_ticket,False
+where can i purchase an airline ticket to denver,transport_ticket,True
+can you purchase a bus ticket to florida,transport_ticket,True
+Show me available train tickets from Los Angeles to Seattle.,transport_ticket,True

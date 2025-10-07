@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Alexa, compose an email to John thanking him for his help with the presentation slides.",email_sendemail,True
+Reply to the email Brian sent yesterday confirming our lunch plans tomorrow.,email_sendemail,True
+"Alexa, compose an email to Mom telling her I miss her and will call later tonight.",email_sendemail,True
+Let’s reply to the customer feedback email we received yesterday; suggest a discount code as compensation.,email_sendemail,True
+Could you please draft an email to Mr. Henderson summarizing our discussion today?,email_sendemail,True
+Let’s send an email blast to all clients announcing our summer sale starting next week.,email_sendemail,True
+Remind me to send an email to John letting him know I’m running late today.,email_sendemail,True
+Write an email to Mom telling her about my trip next week and asking if she wants to join.,email_sendemail,True
+Compose an email apologizing to Mr. Henderson for the delay in submitting the proposal; it needs immediate sending.,email_sendemail,True
+I need to reply to the email I received earlier today regarding the budget proposal – forward it to me.,email_sendemail,True
+"Alexa, send an email to mom telling her I will arrive late tonight due to traffic.",email_sendemail,True
+I need to reply to Emily’s email regarding the conference registration details – could you handle it?,email_sendemail,True
+I need to email my team summarizing yesterday’s sales figures – could you do that for me?,email_sendemail,True
+Reply to the email I received from Mr. Henderson regarding the budget proposal.,email_sendemail,True
+Remind me to send Emily an email thanking her for covering my shift yesterday.,email_sendemail,True
+I need to reply to Emily’s email – it’s urgent.,email_sendemail,True
+Email Susan thanking her for covering my shift today; include specifics about what she helped with.,email_sendemail,True
+Reply to the email I received earlier today from David concerning the budget proposal.,email_sendemail,True
+"Alexa, forward the latest sales figures to marketing via email.",email_sendemail,True
+I need to reply to David’s urgent request regarding the report deadline – let’s fire off an email back to him now.,email_sendemail,True
+Could you please draft an email to Mr. Henderson confirming our appointment tomorrow morning?,email_sendemail,True
+Reply to the email I received earlier today from Mr. Henderson outlining the budget changes.,email_sendemail,True
+Write an email to Mom letting her know we arrived safely after the trip – it needs to say “Everything went great!”,email_sendemail,True
+Write an email to Mom letting her know we arrived safely and will call later tonight.,email_sendemail,True
+I need to email John Smith; it’s urgent – he needs those sales figures ASAP.,email_sendemail,True
+I need to email John Smith regarding the contract renewal – it’s urgent.,email_sendemail,True
+I need to email John Smith confirming tomorrow’s appointment – could you handle it?,email_sendemail,True
+Remind me to email David confirming I will attend tomorrow’s presentation.,email_sendemail,True
+Could you please draft an email to Mr. Henderson outlining the proposed budget revisions?,email_sendemail,True
+Could you please draft an email to Mr. Henderson confirming our appointment next Tuesday?,email_sendemail,True
+Could you please draft an email to John confirming I’ll arrive promptly?,email_sendemail,True
+Write an email to my mom telling her I’m running late but will call when I arrive home.,email_sendemail,True
+Could you please draft an email to Mr. Henderson regarding the quarterly report?,email_sendemail,True
+Could you please draft an email to Mr. Henderson summarizing the quarterly report?,email_sendemail,True
+Write an email to David thanking him for his help on the presentation; let him know we appreciate his expertise.,email_sendemail,True
+Write an email to my team summarizing today's progress and outlining next steps - include attachments if possible.,email_sendemail,True
+Remind me to email David with those updated sales figures before lunchtime.,email_sendemail,True
+I need to email John Smith requesting more information about his report.,email_sendemail,True
+Remind me to send an email to the team confirming next week’s deadline.,email_sendemail,True
+"Alexa, send an email to Mom letting her know we arrived safely.",email_sendemail,True
+"Let’s send an email to all clients announcing the upcoming system upgrade, including details of downtime and support resources.",email_sendemail,True
+Remind me to send an email to the team summarizing yesterday's discussion points.,email_sendemail,True
+"Alexa, send an email to David thanking him for his assistance on the report.",email_sendemail,True
+"Alexa, email David thanking him for his help on the presentation; include a brief summary of what we discussed.",email_sendemail,True
+Reply to the email I received earlier today from Lisa thanking her for sending over the documents.,email_sendemail,True
+"Alexa, email David thanking him for his help with the presentation slides.",email_sendemail,True
+Could you please draft an email informing John of our revised deadline?,email_sendemail,True
+"Alexa, send an email to support requesting information about their return policy.",email_sendemail,True
+Remind me to email David about the report deadline.,email_sendemail,True
+Could you please draft an email to our clients outlining the changes to our service fees?,email_sendemail,True
+Could you please draft an email to Mr. Henderson outlining the updated budget proposal?,email_sendemail,True
+Forward the email from David to Emily – she needs it urgently.,email_sendemail,True
+Write an email to Mom letting her know I arrived safely home; include details of my trip.,email_sendemail,True
+"Alexa, compose and send an email to David thanking him for his help on the presentation.",email_sendemail,True
+"Alexa, send an email to David thanking him for his help with the report; mention it was greatly appreciated.",email_sendemail,True
+I need you to reply to Susan’s email about the budget proposal.,email_sendemail,True
+Write an email to the team announcing the change in deadline for the report - please include all details.,email_sendemail,True
+Write an email to my team summarizing yesterday’s sales figures; make sure to include key highlights.,email_sendemail,True
+"Alexa, send an email to mom letting her know I will arrive late tonight due to traffic.",email_sendemail,True
+I need to email my boss requesting vacation time next month – could you help me compose it?,email_sendemail,True
+Write an email to support requesting assistance troubleshooting my printer issue - reference ticket #12345.,email_sendemail,True
+I need to send an urgent email to customer support concerning order #12345 – it’s experiencing shipping delays.,email_sendemail,True
+"Alexa, please reply to the email from David confirming our appointment tomorrow morning.",email_sendemail,True
+Set up an email to Mom telling her I’m arriving home late tonight.,email_sendemail,True
+Write an email apologizing to Mrs. Jones for the late delivery – subject line ‘Delivery Delay’.,email_sendemail,True
+Could you please draft an email to Mr. Henderson confirming I’ll attend the conference next week?,email_sendemail,True
+I need you to email David with the updated sales figures.  Make sure it includes the total revenue.,email_sendemail,True
+Write an email to customer support explaining the issue I’m having with order #12345.,email_sendemail,True
+Could you please draft an email to Mr. Henderson outlining the proposed marketing strategy?,email_sendemail,True
+I need to email my team summarizing yesterday’s sales figures; could you handle it?,email_sendemail,True
+I need to reply to Susan’s email confirming I received her proposal.,email_sendemail,True
+I need to reply to Emily’s latest email regarding the budget proposal – could you handle it?,email_sendemail,True
+I need to email John Smith regarding the contract renewal – could you do it for me?,email_sendemail,True
+Remind me to send an email to David outlining the revised timeline for Project Phoenix.,email_sendemail,True
+Can you send an email to John Smith requesting a quote for office supplies?,email_sendemail,True
+Remind me to email David explaining I will be out sick tomorrow.,email_sendemail,True
+Could you please draft an email to John informing him of the change in our team lead?,email_sendemail,True
+Remind me to send Mom an email letting her know I miss her and will visit soon.,email_sendemail,True
+Could you please draft an email apologizing for being late to yesterday’s presentation? Include details of what happened.,email_sendemail,True
+Write an email to my team summarizing yesterday’s progress report and assigning tasks for next week.,email_sendemail,True
+Reply to the email chain discussing the budget proposal.,email_sendemail,True
+I need you to forward an email I received earlier today regarding the contract renewal.,email_sendemail,True
+Write an email to Mom letting her know I arrived safely home; also include pictures of the trip.,email_sendemail,True
+Can you draft an email to customer support regarding a faulty product I received? Include order number #12345.,email_sendemail,True
+Let’s write an email to Mom telling her we love her and will visit soon.,email_sendemail,True
+Could you please draft an email to Mr. Henderson regarding the budget proposal?,email_sendemail,True
+"Alexa, compose an email to David thanking him for his assistance with the presentation.",email_sendemail,True
+Write an email to my team summarizing yesterday’s sales figures – it needs to go out first thing tomorrow morning.,email_sendemail,True
+Reply to the customer service email complaining about the faulty product; include order number #12345.,email_sendemail,True
+"Alexa, email John Smith requesting a meeting next week to discuss Q3 results.",email_sendemail,True
+Remind me to send Emily an apology email explaining my absence today.,email_sendemail,True
+I need to email John Smith regarding the contract renewal – could you do that for me?,email_sendemail,True
+Write an email to Mom telling her I got the job! Let her know I’ll call later.,email_sendemail,True
+Could you please draft an email informing John of the change in schedule?,email_sendemail,True
+I need to email John Smith requesting a meeting next week to discuss the quarterly report.,email_sendemail,True
+Set up an email to my team announcing the upcoming holiday party – details below: [insert event specifics here].,email_sendemail,True
+I need to email John Smith – it’s urgent; tell him I require his feedback ASAP.,email_sendemail,True
+"Alexa, email John thanking him for his assistance on the presentation slides.",email_sendemail,True
+Email John letting him know I appreciate his help with the presentation.,email_sendemail,True
+Can you compose an email to Mom telling her I got the job?,email_sendemail,True

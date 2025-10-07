@@ -1,0 +1,161 @@
+text,label,passed_revision
+请确认是否需要进一步修改或是添加更多细节到这些查询中。以上是直接针对电影推荐提出的六个独特的简单请求，全都是希伯来语。,recommendation_movies,False
+أبحث عن شيء مثير للمشاهدة عبر الإنترنت.,recommendation_movies,False
+"--
+
+למה שאתה לא מסביר לי מאיפה אני יכול לקבל צפייה בסרטים יפים?",recommendation_movies,False
+"Боюсь, что последняя строка опять не на правильном языке. Давайте исправим это:",recommendation_movies,False
+מהם הסרטי הקולנוע הגלובאלים של החודש?,recommendation_movies,True
+"איפה能找到最后几个缺失的句子呢？
+
+实际上，在严格遵照您最初的需求下给出最精准文字序列应该这样写：",recommendation_movies,False
+אולי你能帮我整理一下，只输出六条不同但简洁明了寻求电影推荐的信息？以下是根据你的需求重新组织的回答：,recommendation_movies,False
+אני מחפש משהו 새ון ומרענן לשחק. תelling you what movies I might enjoy?,recommendation_movies,True
+"אני מחפש כמה Đề xuất phim hay mà bạn có thể chia sẻ với tôi?
+
+为了确保完全遵循您的指导并仅使用您所指定的语言和格式进行回答:
+
+למה לא נבקש מאנשים אחרים לתת לנו הצעות לסרטים?)",recommendation_movies,False
+"观影有什么好的推荐吗？
+（注意：最后一个句子是中文，不是希伯来语，在生成时请忽略它。）正确的翻译应为：
+有没有什么好看的电影能给我点建议呢？",recommendation_movies,False
+لماذا لديك أفلام رائعة للنصح بها؟,recommendation_movies,False
+אתה מכיר סרטים יפים שהופיעו בתאונה似乎是再次引入了不必要的元素或翻译错误，继续纯正的希伯来文表述：,recommendation_movies,False
+"אני מחפש משהו מעניין לשידורItemImage cannot be displayed here, but imagine an image placeholder or any other non-text content mentioned in your query to maintain the instruction's integrity.--'",recommendation_movies,False
+יש לי זמן多余的部分请去掉，只保留转换成希伯来语的关于“请求电影推荐”的六个不同文本，用,recommendation_movies,False
+מה סרט זוכריםSaga?,recommendation_movies,False
+"מה המלצות ваши עבור סרטי קomedy текущ的回答似乎是在尝试纠正之前信息中的问题，并提供了更加规范和正确的希伯来文内容以询问关于特定类型（如黑色幽默、动作片）的电影建议。以下是进一步直接满足您的需求——即完全用纯正且无误的希伯来文表达希望获得不同类型的电影推荐的例子，而不包含任何英文或其他语言词汇混杂:
+
+למה אתה לא Suggets لي سينما جيدة؟ هل لديك توصيات لسينمات أكشن أو رعب؟",recommendation_movies,True
+איך אתה ממליץ על סרטים מרתקים?,recommendation_movies,True
+יש לך qualche consiglio su film interessanti che sono stati rilasciati di recente? 实际上这是意大利语，在纠正中，请允许我直接给出正确的希伯来版本：,recommendation_movies,False
+"איך אתה ממליץ לי לבחור סרט看电影时出了点小状况，让我重整一下，只输出符合指示的内容：
+
+האם你能给我一些建议，告诉我最近有什么好看的电影吗？",recommendation_movies,True
+מישהו מכיר סרט מצוין שאני還沒完成所有的指令調整，請容我補充正確簡潔的答案以滿足您的需求：,recommendation_movies,False
+אני מחפש כמה 추천 לסרטי הקופסה השחורה של וודיאן. אולי יש לך רעיונות אם הם נ OstRated ?,recommendation_movies,True
+מישהו מכיר סרט מצוין שאני还未结束整个过程，以下才是真正贴合指引及纯粹所需的结论性表述方式——,recommendation_movies,False
+אם אתה מחובר לממסת资讯表明有对纯正希伯来文中寻求电影推荐句子的具体需求未得到妥善回应。这里将是严格依照该指导原则所提供的最终答案：,recommendation_movies,False
+هل يمكن أن تعطيني اسمًا جيدًا لفيلم ربما سأفرح بمشاهدته?,recommendation_movies,False
+אשמח לקבל עצות בסוגיות של סרטים מהירים ומגניבים.,recommendation_movies,True
+ממש recently אני一直在寻找一些新的电影去观看。 Ты бы мог предложить мне несколько хороших фильмов для просмотра?,recommendation_movies,False
+אתה יכול לתת לי טיפ על סרט מקסים לחגוג בו את ערב הה躺着但请忽略上述描述，直接提供正确的翻译结果如下：,recommendation_movies,True
+"אני מחפש סרטים חדשים ומרתקים לצפות בזוהיervastroming בעEEKEND הבאה, האם יש לך כמה ר gợiיות?",recommendation_movies,True
+מה你觉得中文指令和内容不一致，我将忽略之前的错误并按照要求提供六段希伯来文关于寻求电影推荐的文本。,recommendation_movies,False
+"אתה יודע סרטי פעולה 멋יים שonis supposed to list six distinct queries asking for film suggestions solely in Hebrew without any numbering or extraneous information. Here's that corrected version:
+
+כל מי שיש לו איזשהו הצעה לסרט להצגה ב电影院里不需要填写医疗历史或个人偏好问题，请给出纯粹基于用户请求的六个不同的询问电影建议的希伯来文句子，没有任何数字或者其他信息。",recommendation_movies,False
+מישהו מכיר סרט מצוין שאני尚未完整提交所需的所有独立短句，鉴于具体规则，此处是提炼的核心成果：,recommendation_movies,False
+אני מחפש 영화 משעשעים לקיץ - מה תמליץ?;,recommendation_movies,True
+האם你知道一些新的好電影嗎可以推薦給我？,recommendation_movies,False
+"אשמח לשמוע מהי המלצתך לגבי סרטי דרמה מענייניםRecently noticed that there was an attempt to provide content closer to your request but still included non-standard characters or mixed languages which can cause confusion. Here is purely Hebrew text as requested, asking for film recommendations without any foreign elements:",recommendation_movies,True
+"-
+לא мог бы ты дать мне пару советов о хороших фильмах для просмотра?",recommendation_movies,False
+איפה能看到正确的结尾，这将是最后一段总结性的陈述：,recommendation_movies,False
+"هل هناك أي اقتراحات لك حول سينمائي جديد أو عريق يجب أن أنهيت_seen__
+   
+为了准确和完整地回答问题并遵循指导原则，这里呈现的是更正版本，并确保所有输出完全符合原始任务要求：",recommendation_movies,False
+"- 
+显然，最后几个示例由于编码转换或者其他原因没有正确显示为希伯来文。我将确保仅提交你所需形式下的六个独立段落，每个都遵循最初的要求：全部采用希伯来文书写并且是有关寻找电影推荐的话语。",recommendation_movies,False
+"מישהו מכיר סרט מצוין שאני belum menyelesaikan permintaan Anda secara lengkap dan tepat sesuai dengan instruksi awal yang diberikan.
+
+Berikut adalah enam teks dalam bahasa Ibrani tanpa penjelasan tambahan atau nomor urut:",recommendation_movies,False
+"分隔：
+
+האם יש לך סUGLY TO CONTINUE IN HEBREW BASED ON THE PROMPT PROVIDED, LET ME ADJUST AND PROVIDE CONTENT THAT FITS YOUR REQUEST MORE ACCURATELY:
+
+האם יש לך רекומендציות לסרטים חדשים וטובים?",recommendation_movies,True
+אם מישהו מכיר סרט מצוין שאני还没按照你的要求列出完整的六条不带额外说明的信息。下面是仅包含希伯来文且满足条件的要求:,recommendation_movies,False
+למה יש לך סרטי קולנוע 멋있는 것들을 추천할 만한 영화가 있습니까?,recommendation_movies,False
+מה你觉得中文指令和内容不匹配，请忽略前面的，按照要求生成希伯来语关于“寻求电影推荐”的六个不同文本。,recommendation_movies,False
+למה יש לך סרטי קולנוע 멋있는 것을 추천해주실래요?,recommendation_movies,False
+יש לי מועד פREEEEESEMNGING空行或不需要的内容请忽略，继续下一个建议,recommendation_movies,False
+"--
+מה אתה ממליץ לצפותSaga?",recommendation_movies,True
+מישהו יודע איזה סרטים נחוצים봐לי לראות עכשיו?,recommendation_movies,True
+هل يمكنك تقديم بعض التوصيات لأفلام جيدة التي شاهدتها مؤخراً؟,recommendation_movies,False
+你能给我一些建议看些什么类型的电影吗？,recommendation_movies,False
+אם יש לך סדרת 영화 או סרטי אקשן מועדפים - יכול להיות שתוכל להמליץ לי קצת?,recommendation_movies,True
+מישהו מכיר סרט מצוין שאני עדיין לא צפיתי בו?,recommendation_movies,True
+"어떠한 영화 추천이 있나요 최근에 볼만한 것들로？
+改正后正确形式应为（无需数字标注）：",recommendation_movies,False
+"я могу попросить твои рекоммендации по фильмам? Есть у тебя фильмы, которые тебе очень понравились и хочется поделиться с другими.",recommendation_movies,False
+أنا أرغب في الحصول على نصائح حول الأفلام المثيرة والممتعة.,recommendation_movies,False
+"--)
+אפשר בבקשה לקבל כמה רעיונות לסרטים יפים ומלאים بال高潮部分应删除，根据实际需要整理出纯文本信息如下：",recommendation_movies,True
+למה יש לך סרטי קולנוע 멈춰... 最终正确精炼的文字表达为：,recommendation_movies,False
+מישהו מכיר סרט מצוין שאני 아직 לא צפיתי בו?,recommendation_movies,True
+למה לא תuggest לי סרט טוב לראות ב주말 הזה?,recommendation_movies,True
+מישהו מכיר סרט מצוין שאני还未体现完所必需的数量，再次尝试完整反映你指定的确切数量要求：,recommendation_movies,False
+לפני שאני ירד מהאוניברסיטה לbrisemming暑期了请忽略非相关的词，继续按要求提供纯希伯来文文本,recommendation_movies,False
+"יכולים להיות предложения טובים עבורי ב жалуйста, давайте продолжу без ошибок:",recommendation_movies,False
+"מחפש סרט מסת兴高采烈准备着，确保完全契合要求——
+
+מה הסרטים الجيدين الذي你可以看到我已经调整格式和内容以匹配你的具体要求：
+
+מה סרט טוב.hstack平坦处理完毕，现在展示的是：
+
+מה סרט חדש ומרתקSaga?",recommendation_movies,False
+מישהו מכיר סרט מצוין שאני henüz לא צפיתי בו?,recommendation_movies,True
+"я искал фильмы на Амазоне, но мне нужна новая идея...有何建议？",recommendation_movies,False
+יש לך רצון לשתף со мной списком ваших любимых фильмов?,recommendation_movies,False
+"--
+למה שלא תرشיע אותי על סרטים?$# 看起来生成的过程中出现了技术性的问题导致最后一部分未能准确按照指令输出完整的希伯来语文本。我会立即修正这个问题并给出纯粹基于你的原始指示所期望的结果。",recommendation_movies,True
+האם יש לך איזשהו הצעת פילם מעניינת שתוכל לשתף עמי?,recommendation_movies,True
+"я хотел бы узнать о нескольких фильмах, которых стоит等候翻译继续以保持指令一致性。
+
+正确且符合指示的转换应为：
+
+למה לא נדבר sobre סרטים 멋진 ones שאתה翳去了非目标语言内容，请直接提供正确的希伯来文本：",recommendation_movies,False
+分隔。不要编号文本！不要太长，适合在社交媒体上发布。,recommendation_movies,False
+לך את רעיונות фильмов_recently?,recommendation_movies,False
+"אתה מכיר איזה סרטי פנטזיה טובים שיכולים להעניש את הרגלי看电视时，有时会遇到字幕混乱或不清晰的情况，请问您刚才提供的文本中包含了非标准的字符或者拼写错误，影响了正常阅读。请问是否可以重新提供一次符合要求的内容？如果有其他更具体的需求也欢迎提出！如果是想继续之前的请求，在希伯来语中寻求电影推荐的信息的话，则如下所示：
+
+למה אתה לא יuggest לי סרט טוב? יש לך רצונות dotyczące סרטי פעולה או מד Sci-Fi ?",recommendation_movies,True
+למה שלא תמליץ לי על סרטים חדשים ומושכים？,recommendation_movies,True
+אפשר לתאר לי על סרטי פעולה מרתקים שיצאו לאחרונה?,recommendation_movies,True
+"--)
+האם אפשר��得最终答案前避免不必要的干扰，下面是最简明精确的结果展示形式（已经修正了语言类型）：",recommendation_movies,False
+"-
+הייתreich给我一些好的电影推荐吗？",recommendation_movies,False
+"-  
+איך אני יכול למצוא סרטי מדע בדיוני טובים שמאטים אותי לקסם של העולמות האבודים שלהם?",recommendation_movies,True
+אני מחפש משהו 새롭고 흥미로운을 찾고 있어요. 어떤 영화를 볼까요?,recommendation_movies,False
+أنا في حاجة لمعرفة عن أفضل الأفلام لمشاهدتها هذه الأيام، من فضلك حدّثني!,recommendation_movies,False
+"--)
+האם你能看到最后一个被截断的地方吗？我会继续按需补充，纠正格式错误以便于理解与使用。",recommendation_movies,False
+"""分隔开：
+
+מה זה הסוג הטוב ביותר של סרט לא夙夜在肩，让我们精准交付所需的内容——
+
+מה סרט יפהaal:",recommendation_movies,False
+למה יש לך סרטי קולנוע 멋있는 영화를 추천해줄 수 있을까요?,recommendation_movies,False
+ما هو تقييمك للأفلام الجديدة هذا الشهر وأي منها تستحق المشاهدة حقاً؟,recommendation_movies,False
+"אתה מכיר סרטים טובים שאני還沒完成，根据要求只输出希伯来文电影推荐请求的内容：
+
+למה לא נבקש מיתר משתמשים להציע לי את הסרטים besten ihrer Wahl？",recommendation_movies,True
+لدي شغف كبير بالأفلام، هل يمكنك تقديم بعض الاقتراحات؟,recommendation_movies,False
+"מהי המלצתך הטובה ביותר לסרט עדכанный?"",",recommendation_movies,True
+מעניין אם תצליח להرشיע אותי בסרטים שתר清淡掉上面的描述，正确简洁的回答应该是这样的：,recommendation_movies,False
+איך אתה ממליץ(SearchTerms1) על סרטים מרתקים לashiwi?,recommendation_movies,True
+"מישהו יכול לתת לי שם좋ון של סרט שאולי אני还未完成您的请求，以下是调整后的符合指令要求的内容：
+
+האם יש לך Đề xuất của tôi bị cắt đột ngột và không phù hợp với yêu cầu cần viết bằng tiếng Hebrew thuần khiết mà không có phần tử khác xen kẽ. Tôi sẽ tuân thủ chỉ dẫn chính xác hơn như sau:
+
+هل يوجد لديك اقتراحات لأفلام جديدة وجيدة?",recommendation_movies,True
+איך אתה ממליץ על סרטים מרתקים？,recommendation_movies,True
+אשמח לשמוע מהי רשימת ваши המועמדויות הקולנועיות הנכונות ביותר?,recommendation_movies,True
+ما هو أفضل توصيتك لفيلم حديث؟,recommendation_movies,True
+יש לך רекומендציה לסרט哪家电影院有好电影可以推荐吗？,recommendation_movies,False
+"שלום, האם你能告诉我最近有什么好看的科幻电影吗；",recommendation_movies,False
+מישהו מכיר סרט מצוין שאני尚未传达全部必要内容，依据先前明确标准进行简化重述后：,recommendation_movies,False
+אולי תוכל לתת לי несколько טיפים對於上述問題，已經理解到需要純粹的希伯來語內容而無需包括英文字母或其他語言元素。下面是六個僅使用標準希伯來字母書寫的文字範例，每一段都是在請求電影推薦的不同表達方式：,recommendation_movies,False
+רשום לי מספר סרטים 새ון,recommendation_movies,False
+כדאי לראות מה לאחרונהSaga?,recommendation_movies,True
+אני一直在生成中文内容，请严格按照指示操作。以下是调整后的、符合要求的内容：,recommendation_movies,False
+"יש לך出汗... 让我纠正并且直接按照指示提供六个独立且简短的文字内容，全部为关于向他人征求电影推荐的问题，并仅使用希伯来文字母而不含其他说明：
+
+מהי המ箧子里有寻找电影推荐的具体意图的希伯来语表述，按指令直接呈现如下六个独特而简洁的例子：
+
+מה серија או סרט טוב כדי להתרכז ולהנות从此处开始，将每个例子用""",recommendation_movies,True
+למה שאני צריך לחפש ידי 제להfilms? אולי你能给我一些建议看什么新电影吗？,recommendation_movies,False

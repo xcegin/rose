@@ -1,0 +1,101 @@
+text,label,passed_revision
+Əsgəriniz yeni qeydiyyatçıya mail göndərmək istəyir?,email_sendemail,True
+Dostumdana günlükdən sonra yeni mail göndərmək lazımdır. Mailə Mövsümünaxbardaşdırın!,email_sendemail,True
+Qardaşımın mailindən girdiyim xüsusi dilinizi öyrənməliyəm.,email_sendemail,False
+Emailini göndərəcəyəm və onunla razıyam.,email_sendemail,True
+Günayın maillərini tamamlamaq üçün yeni mailli göndərirəm.,email_sendemail,True
+Eynilərinizi möhürdaşdırın. Sizin elnlürnüzinə cavab verməliyəm.,email_sendemail,False
+"Əməkdaşlarımızın e-poçtu işə daxildir. Günay, ona görə emailinizi göndərə bilirsiniz.",email_sendemail,True
+Günay dostum çağıran emailini göndərə bildiyim.,email_sendemail,True
+Günayanın emailində hüccəmli mesajım var.,email_sendemail,True
+"Məncəli dostumla bəhs ediləni güclü bir e-poçta vasitəsi kimi işlədir, amma müvafiq addressee-nə mail göndərir.",email_sendemail,True
+Ailəmin yeni evində yaşayanlara email göndərəcəm.,email_sendemail,True
+Ailəmə yeni doğumla bağlı email göndərəcəm.,email_sendemail,True
+Əlimizə yaradıcı ideyalardan ibarət olan proyektimize sizə mail göndəririk.,email_sendemail,True
+Necəkişimi ailəmə email göndərməlidir. Mənim ailəmə necə olduklarlarını soruşan email göndərə bilməlidir.,email_sendemail,True
+Ailəmə olan vaxtıyla necə oldiqimi emailini göndərə bildiyim.,email_sendemail,True
+Mən müştərilərinə yeni email göndərəcəyəm.,email_sendemail,True
+Mənim yoldaşıma gündəliyi üçün yeni bir mail göndərə bildiyim.,email_sendemail,True
+Zəhmət olmasa dostlarıma mail yazıraq növbəti görüşümü bildirirəm.,email_sendemail,True
+Mailimi təxmini üç dəqiqə sonra çap etdirəcəm.,email_sendemail,False
+"Ailəmdə gecəliyi özü təmir etdirirəm, lakin artıq e-poçta tapşırığı yoxdur.",email_sendemail,True
+Əlinizin özünü hesablı olduğu için daxili e-poçtanızdan mesajınızı göndərib.,email_sendemail,True
+Yenidən email göndəriləcəyi möhürünə görə biz elnuruyla razılaşdırırıq.,email_sendemail,False
+Zəhmət olmasa ümidli mailimi göndərəcəyəm.,email_sendemail,True
+Cavidə yeni işçi başlayacaq və ona bizə aid olan mövzular haqqında danışəcəyiz.,email_sendemail,True
+Bəyanataxund alimiya ilkin mailinizi göndərə bilməzdiniz.,email_sendemail,True
+"Xətti dostuma həmin gecə niyməni soruschdum, lakin o cavab vermədi.",email_sendemail,False
+"Aşağıdakı emailimi sayca göndərəcəyəm: ""Xoşəlıq Axşamın sora biz yeni evə gəldixdik.""",email_sendemail,True
+E-poçta daha yeni email ünvanına mail göndərəcəm.,email_sendemail,True
+Həyat pərvəstindən cəmiyyətin milli bayramlarını qiymətləndirməkdəyiz. Sizə mail göndəriləcək.,email_sendemail,False
+Yeni işə başlayacaq dostumun yeni email ünvanına ilk mesajımı göndərə bilmək istəyərdim.,email_sendemail,True
+Məncəvirlərin yeni şirkətinə mail göndərməliyəm.,email_sendemail,True
+Qardaşımdan gedişsiz şəhərin yeni yerlərinə gəlməsinə razılıq telefonda söhbətim.,email_sendemail,False
+Günaya email göndər və ona bizə aid olan mövzular haqqında danışəcəyiz.,email_sendemail,True
+Günayın yeni işə hazırlaşdığına email göndər.,email_sendemail,True
+Təxmini bir saat sonra aşağıda yerliləşmiş mailinizə cavab verməliyimdirlər. Zəhmət olmasa bizimlə əlaqə saxlayın.,email_sendemail,True
+"Salam, gecə səhərünümölkünümü həmin saatda işə gedirəm. Mailini girməkdəyəm.",email_sendemail,False
+Mən günayın emailini göndərəcəm.,email_sendemail,True
+Mən azərbaycanın futbolçu olan dostumla işbirliyi üçün mail göndər.,email_sendemail,True
+Ədalətli şirkətin direktoru mənim yeni işə gəlməklə bağlı email göndərir.,email_sendemail,True
+"Rəsmi mailimiz vardı, lakin biz heç vaxt bu yolla mesajlaşmadık.",email_sendemail,False
+"Ailəmə yeni mail göndərmək istəyirəm. Mailə sorğu ""Necə oldunuz?"" olacaq.",email_sendemail,True
+Günayın ona mail göndərmək lazımdır. Mailə müsbət mesaj yazıldı.,email_sendemail,True
+Zəhmət olmasa mailimi email formasındakı mövqeyimə görə elanlarımı göndərəcəm.,email_sendemail,True
+Günayın işindən çıxan mailini özəli bir yoxlama üçündə baxacamın.,email_sendemail,True
+Mən zire yolçu email göndərəcəyəm.,email_sendemail,True
+Cavidin emailininə müştərilərin biznes vərəqiylə əlaqədarlıq mesajlarını göndərəcəm.,email_sendemail,True
+E-poçta oxuyanda yaxın dostumla tanışacağam və ondan bir az bəhs etdim.,email_sendemail,False
+Sizin ailəninizə e-poçta göndərilir.,email_sendemail,True
+Cavidəniz mailinə cavab verməkdəsiniz?,email_sendemail,False
+"Eynəli dostuma yeni mail göndərmək lazımdır. Mailə mövzu ""Yeni təhsildə olan yeni şeyləriniz"" olacaq.",email_sendemail,True
+Fəaliyyətinizin başında vaxtilə sizinlə yanşırın mailini göndərirəm.,email_sendemail,True
+"Məncəli dostum üçün yeni mail göndərmək istəyirəm. Mailə mövzu ""Yeni iş vəziyyətim"" olacaq.",email_sendemail,True
+Təhsili olmayan insanlara yardım etmək üçün bir email kampaniyasını start etmir.,email_sendemail,True
+Ailəmə oğlu böyük bayramı təşkil etdiyi email göndərə bildiyim.,email_sendemail,True
+Ədalətli azərbaycanlıların hüquqi köməyi haqda email almaq üçündür.,email_sendemail,True
+"Zəhmət olmasa, dostuma yeni mail göndərmək istəyirəm. Mailə dediklərimi paylaşacam.",email_sendemail,True
+Günayın yeni iş üçün bir email göndərəcəyəm.,email_sendemail,True
+Hüseyn dostumuza dünən gecəsi keçirildiyi hadisəni mail vasitəsilə təqdim etdik.,email_sendemail,True
+"Əldə birbaşqa şirkətin işçisi ola bilsiniz, onda sizə mail göndəriləcəkdir.",email_sendemail,False
+Zabitli işə başladıqdan sonra şirketimizin Bütün işçilərinə email göndərəcəm.,email_sendemail,True
+Mən yeni dostlarına email göndərmək istəyərdim.,email_sendemail,True
+Mailimi təşkil etdiyimiz mübadalələrin vəziifələrinin tamamlığına dair Sizə bir neçə sualları var.,email_sendemail,True
+Mən zabitli işə başladıqdan sonra bütün dostlarıma email göndərəcəm.,email_sendemail,True
+E-poçta kiradəncə dayazdan yeni müraciətlərinə email göndər.,email_sendemail,True
+Günayın yeni işə başladıqdan sonra onlara da email göndərəcəm.,email_sendemail,True
+Mən bəzi dostlarına yeni bir mail göndərməliyəm.,email_sendemail,True
+Xüsusi olara dostumə sayğısımları bildirən mail göndərirəm.,email_sendemail,True
+Cavida dostlarına yaxşı işlərindən bəhs etdiyi email göndərilir. Cavida emailinə cavab qarala.,email_sendemail,True
+Cavidin emailinə cavab verməkdəyizin.,email_sendemail,True
+Fəaliyyətçi yeni könüllülərinə emails göndəriləcək.,email_sendemail,True
+Dostumduna elmin açılış mövsümüydən sonra yeni bir miqsəmə görə mail göndərir.,email_sendemail,True
+Zəhmət olmasa ailəmə yeni iş vəziyyətimiz haqda bilgi verməli olan email göndər.,email_sendemail,True
+Bizim şirkimiz yeni loyiya açmışdır. Mailinizi bizə göndəriniz.,email_sendemail,False
+Mənim yoldaşıma necə oldumunu soruşan email göndər.,email_sendemail,True
+Günümsizin dostuma sabah günüylə birləşdirən mailini göndərə bildiyim.,email_sendemail,True
+Nəfəsi dostuma necə oldumu sorushan email göndərəbiləricəm.,email_sendemail,True
+Mən yeni dostlara email göndərmək istəyərdim.,email_sendemail,True
+Əliyi emailini sendirmişəm. Cavabı bəra verməlidir.,email_sendemail,True
+Ailəmə yeni işçi gəldiyi üçün mail göndərəcəm və onun həyat təcrübəsinə dair xahişəli sual sormağa başlayacam.,email_sendemail,True
+Gündəlikimi zəhmət olmasa mail göndərə bilməliyəm.,email_sendemail,True
+"Əməliyyatxana müdirininə email göndərməkdəm, mərcimecidir.",email_sendemail,True
+"Sizinlə daim iqtibaslı danışdığım yoldaşım, sora da özümə email göndərəcəydim.",email_sendemail,True
+Sizin yazımlarıyla bağlı qalacağımızı bildirməli olan email göndər.,email_sendemail,True
+"Əli bəyanatıma düzgün bir mail yazıldı, amma ona cavab verməkdən imtinandırım.",email_sendemail,False
+Sizinlə işimiz barədə email göndəriləcəkdir. Zəhmət olmasa bizə cavab versiniz.,email_sendemail,True
+Rəsmi birliyimizə emailsizə yenilikləri bildirmək üçündür.,email_sendemail,True
+"Zəhmət olmasa, ailəmə növbəti dediklərimi email ilə göndərə bilirəm.",email_sendemail,True
+Mən işdaşım üçün yaxın zamanda keçirilmiş bütün maili öyrənilməli və gündəlik yoxlama etdirilməlidir.,email_sendemail,True
+Məncəli dostumla iş şirkətinə email göndərə bilmək imişəm.,email_sendemail,True
+Emaildə birini çağırırım və ona mesajı göndərirəm.,email_sendemail,True
+"Salam, məncə sizin qrupunuzdan olan günlükini alırken, sizinə dəvətimizi bildirməliydim.",email_sendemail,False
+Mənim yoldaşım yeni şirkətin açılışını qeyd etdirən email göndər.,email_sendemail,True
+Mənim atasımdan gündəməliniz var və məncə məni tapmaq üçün mail göndərirdir.,email_sendemail,True
+Əli bəhsinin yeni eksportunu almaq və satıcılarına mail göndərməkdir.,email_sendemail,True
+Elmiraın elminə cavab verməlidir. Elmira emailinə cavab verib.,email_sendemail,True
+Cavidə həmin cəmiyyətin iqtisadiyyatı haqqında ondan cavab alacamailinizi göndərirəm.,email_sendemail,True
+Mən sizə özünə aid maili yollamaq isterdim.,email_sendemail,True
+Gününaxbarı emailini alıcıya göndər.,email_sendemail,True
+Əlincə aidatı olan mailininə cavab verməkdən imişəm.,email_sendemail,True
+"Zəhmət olmasa, biz sizinlə bəhs edən mailimizi gondəririk.",email_sendemail,True

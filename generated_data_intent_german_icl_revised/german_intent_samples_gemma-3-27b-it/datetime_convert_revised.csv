@@ -1,0 +1,101 @@
+text,label,passed_revision
+konvertiere 14:00 Uhr MESZ in PST,datetime_convert,True
+wandle neun uhr abends pacific time in deutsche standardzeit um.,datetime_convert,True
+"ich möchte gerne wissen, welche uhrzeit es in sydney ist, wenn es in deutschland 20:00 Uhr ist.",datetime_convert,True
+was entspricht neun uhr abends in sydney in mitteleuropäischer zeit?,datetime_convert,True
+"ich möchte wissen, welche uhrzeit es in sydney gibt, während es hier mittag ist.",datetime_convert,True
+ich bin in los angeles und möchte wissen welche uhrzeit es aktuell in paris ist.,datetime_convert,True
+rechne 23:55 UTC+1 in brasilianischer sommerzeit um.,datetime_convert,True
+was entspricht 7uhr abends in los angeles in zürich?,datetime_convert,True
+was entspricht 3 vor mittag in los angeles deutscher zeit?,datetime_convert,True
+"ich möchte wissen, welche uhrzeit es in sydney ist, wenn es hier 9 uhr abends ist.",datetime_convert,True
+stelle meine zeituhr auf die zeitzone von los angeles ein.,datetime_convert,True
+was entspricht sieben uhr früh wintertime in sydney?,datetime_convert,True
+"ich möchte gerne wissen welche uhrzeit es in sydney gibt, wenn es hier 9 uhr abends ist.",datetime_convert,True
+ich bin in los angeles und möchte wissen welche uhrzeit es aktuell in paris ist,datetime_convert,True
+wandle neun uhr vormittags pacific time in mitteleuropäische sommerzeit um.,datetime_convert,True
+stelle meine Zeitzone auf Los Angeles ein. Ich bin momentan in Berlin.,datetime_convert,True
+"wann ist sonnenaufgang in tokio am nächsten tag, wenn es jetzt abends sieben uhr hier ist?",datetime_convert,True
+rechne die differenz zwischen UTC+2 und EST aus.,datetime_convert,True
+"ich möchte wissen welche uhrzeit es in sydney gibt, wenn es in deutschland 20 uhr ist.",datetime_convert,True
+stelle meine zeitzone von los angeles auf tokio ein.,datetime_convert,True
+was entspricht 7 pm EDT deutscher sommerzeit (MESZ)?,datetime_convert,True
+stelle meine zeitzone von CET auf JST um.,datetime_convert,True
+"kannst du mir sagen, was die differenz zwischen zentralamerikanischer normalzeit (cst) und mitteleuropäischer sommerzeit (mesz) beträgt?",datetime_convert,True
+wandle 7 am in tokio in deutsche sommerzeit um.,datetime_convert,True
+was ist die differenz zwischen der japanischen standardzeit (JST) und der zentralamerikanischen normalzeit (CST)?,datetime_convert,True
+konvertiere 9 am pacific time in mitteleuropäische sommerzeit,datetime_convert,True
+umrechung: 9 am pst in deutscher zeit bitte.,datetime_convert,True
+stelle meine zeitzone von zentralamerikanischer sommerzeit (CST) auf japanische standardzeit (JST) um.,datetime_convert,True
+was ist der zeitunterschied zwischen hawaii und paris?,datetime_convert,True
+stelle meine uhrzeit für los angeles ein – aktuell sind es 20:30 Uhr hier.,datetime_convert,True
+"ich möchte wissen, welche Uhrzeit es in sydney gibt, wenn es in deutschland 20:00 Uhr ist.",datetime_convert,True
+konvertiere neun uhr abends est zur deutschen zentralstandardzeit,datetime_convert,True
+konvertiere 14:00 Uhr MESZ in PDT.,datetime_convert,True
+konvertiere 14:00 Uhr MESZ in PST.,datetime_convert,True
+was ist der zeitunterschied zwischen tokio und münchen?,datetime_convert,True
+stelle die zeit für los angeles ein. aktuell bin ich in paris.,datetime_convert,True
+stelle die Zeitzone für meinen Kalender von Pacific Daylight Time (PDT) auf Central European Summer Time (CEST) um.,datetime_convert,True
+rechne 23:55 GMT+1 in UTC um.,datetime_convert,True
+stelle die zeitzone für meinen kalender auf los angeles ein.,datetime_convert,True
+stelle meine zeitzone auf hawaii ein. Ich befinde mich momentan in deutschland.,datetime_convert,True
+umrechung von 9 am pst in deutscher standardzeit bitte.,datetime_convert,True
+was entspricht 7 uhr abends cet in japanischer zeit?,datetime_convert,True
+rechne neun uhr abends deutscher zeit in japanische zeit um.,datetime_convert,True
+rechne 7 pm eastern daylight time in zentrale europäische zeit um.,datetime_convert,True
+stelle die Zeitzone für meinen Kalender von CET auf PST ein.,datetime_convert,True
+was entspricht 7 am PST deutscher Zeit?,datetime_convert,True
+"ich möchte wissen, welche uhrzeit es in sydney gibt, wenn es in paris mitternacht ist.",datetime_convert,True
+berechne die differenz zwischen der zeit in chicago und berliner zeit.,datetime_convert,True
+berechne die differenz zwischen koreanischer standardzeit und deutscher normalzeit.,datetime_convert,True
+wann ist sonnenaufgang in tokio am ersten januar des nächsten jahres? (umgerechnet in deutscher standardzeit),datetime_convert,True
+rechne die zeitdifferenz zwischen hawaii und deutschland aus.,datetime_convert,True
+"ich möchte wissen, welche Uhrzeit es in sydney gibt, während es hier 9:00 Uhr abends ist.",datetime_convert,True
+"ich möchte wissen, welche Uhrzeit es in Los Angeles ist, während es hier in Berlin 20 Uhr ist.",datetime_convert,True
+"ich möchte gerne wissen, welche uhrzeit es in sydney ist, wenn es hier 9 uhr abends ist.",datetime_convert,True
+"wann ist es in los angeles, wenn es in paris 18:30 uhr ist?",datetime_convert,True
+"ich möchte gerne wissen, welche uhrzeit es in los angeles ist, wenn es in paris mittag ist.",datetime_convert,True
+was ist der zeitunterschied zwischen Berlin und Sydney?,datetime_convert,True
+"rechne aus, wann es in tokio montag ist, wenn es hier sonntag abend 22:00 Uhr ist.",datetime_convert,True
+rechne die zeitdifferenz zwischen sydney und berliner zeit aus,datetime_convert,True
+rechne fünfzehn Uhr GMT+1 in japanische Standardzeit (JST) um.,datetime_convert,True
+"ich möchte wissen, welche uhrzeit es in sydney gibt, während es hier 9 uhr abends ist.",datetime_convert,True
+"was wäre die entsprechende Uhrzeit in Tokio, wenn es hier in Rom bereits 18:30 Uhr ist?",datetime_convert,True
+umrechung: 7 am eastern standard time in deutsche zeit.,datetime_convert,True
+konvertiere 14:00 Uhr MESZ in UTC.,datetime_convert,True
+konvertiere 14:00 Uhr MESZ in UTC Zeit.,datetime_convert,True
+stelle meine zeitzone auf havanna ein,datetime_convert,True
+rechne bitte 9 am pacific standard time in mitteleuropäische sommerzeit um.,datetime_convert,True
+umrechung von 7 am pacific time in deutsche sommerzeit.,datetime_convert,True
+umwandeln von 9 am pacific daylight time in zentrale europäische sommerzeit.,datetime_convert,True
+stelle die uhrzeit von sydney (AEST) auf mitteleuropäische Sommerzeit (MESZ) um.,datetime_convert,True
+"ich möchte wissen, welche uhrzeit es in los angeles ist, wenn es hier 20:30 Uhr ist.",datetime_convert,True
+stelle meine zeitzone auf los angeles ein. aktuell bin ich in berlin.,datetime_convert,True
+berechne die differenz zwischen UTC+2 und UTC-5.,datetime_convert,True
+"rechne aus, wann es in tokio sonnenaufgang ist, wenn es in hamburg bereits 18 uhr ist.",datetime_convert,True
+"ich möchte gerne wissen, welche uhrzeit es in sydney gibt, während es hier 9 uhr am morgen ist.",datetime_convert,True
+was ist der Unterschied zwischen der japanischen Standardzeit (JST) und der mitteleuropäischen Sommerzeit (MESZ)?,datetime_convert,True
+konvertiere 9 am pst in mitteleuropäische sommerzeit (mesz),datetime_convert,True
+rechne die zeitdifferenz zwischen greenwich mean time (GMT) und japan standard time (JST) aus.,datetime_convert,True
+"rechne aus, wann 9 Uhr am Morgen in Sydney Ortszeit dem Nachmittag in Madrid entspricht.",datetime_convert,True
+stelle meine zeitzone auf Los Angeles ein. Ich bin momentan in Berlin.,datetime_convert,True
+stelle meine Zeitzone von brasilia auf pacific daylight time ein.,datetime_convert,True
+stelle meine zeitzone auf los angeles ein. aktuell bin ich in paris.,datetime_convert,True
+"ich möchte gerne wissen, welche uhrzeit es in los angeles ist, während es hier 20:30 Uhr ist.",datetime_convert,True
+konvertiere 14:00 Uhr MESZ in japanische Standardzeit.,datetime_convert,True
+"wann ist sonnenaufgang in los angeles, wenn es hier schon 20:00 uhr ist?",datetime_convert,True
+stelle meine zeituhr auf japanische standardzeit ein.,datetime_convert,True
+"ich möchte wissen welche uhrzeit es in sydney gibt, wenn es hier mittag ist.",datetime_convert,True
+"stelle die zeituhr für sydney ein, aktuell bin ich in paris.",datetime_convert,True
+stelle meine zeitzone von CET auf japanische standardzeit (JST) ein.,datetime_convert,True
+ich bin gerade in tokio und möchte wissen welche uhrzeit das aktuell in los angeles ist.,datetime_convert,True
+"ich möchte gerne wissen, welche uhrzeit es in sydney gibt, wenn es hier 20:00 Uhr ist.",datetime_convert,True
+"rechne mal aus, wann neun uhr vormittags in tokio deutscher zeit sind.",datetime_convert,True
+rechne 9 am pacific time in deutsche sommerzeit um.,datetime_convert,True
+rechne 7pm cdt in deutsche standardzeit (dst) um.,datetime_convert,True
+berechne die differenz zwischen deutscher sommerzeit (MESZ) und pazifischer standardzeit (PST).,datetime_convert,True
+was ist die entsprechende uhrzeit in tokio für 15:30 uhr mitteleuropäische zeit?,datetime_convert,True
+"ich möchte wissen, welche uhrzeit es in sydney gibt, wenn es hier 9 uhr abends ist.",datetime_convert,True
+"ich möchte gerne wissen, welche uhrzeit es in sydney gibt, während es hier mittwoch, 18:30 uhr ist.",datetime_convert,True
+stelle die zeitzone für meinen kalender auf tokio ein.,datetime_convert,True
+was ist der zeitunterschied zwischen brasilia und greenwich mean time?,datetime_convert,True

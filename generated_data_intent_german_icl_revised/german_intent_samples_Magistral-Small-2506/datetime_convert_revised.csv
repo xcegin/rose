@@ -1,0 +1,101 @@
+text,label,passed_revision
+"wenn es hier fünf Uhr abends ist, wie spät ist es dann in New York?",datetime_convert,True
+Bitte umreiche die Zeit von UTC+1 auf UTC-5.,datetime_convert,True
+um welchen Zeitpunkt in Los Angeles ist es 23:00 Uhr in Berlin?,datetime_convert,True
+Wandeln Sie 23:59 UTC+0 in Berliner Zeit um.,datetime_convert,True
+"wie spät ist es gerade in sydney, wenn es in hamburg zwölfuhr mittags ist?",datetime_convert,True
+"wenn es hier elf uhr abends ist, wie spät ist es dann in new york?",datetime_convert,True
+bitte berechne den Zeitunterschied zwischen London und Singapur,datetime_convert,True
+ich möchte die zeitzone von eastern standard time zu central european time ändern,datetime_convert,True
+wenn es hier elf uhr abends ist wie spät ist es dann in new york,datetime_convert,True
+"wie spät ist es gerade in Dubai, wenn es in München 20:30 Uhr ist?",datetime_convert,True
+was ist die aktuellste uhrzeit in dubai wenn bei uns fünf uhr früh ist,datetime_convert,True
+Bitte umreiche die Uhrzeit von 14:30 MEZ (Mittlere Europäische Zeit) in CST (Chinesische Standardzeit).,datetime_convert,True
+konvertiere die Zeit von UTC+2 zu UTC-5,datetime_convert,True
+"Wie viel Uhr ist es in Moskau, wenn es in London 10:00 Uhr ist?",datetime_convert,True
+"wenn es hier 20 Uhr ist, wie spät ist es dann in New York?",datetime_convert,True
+"Wenn es hier 20 Uhr ist, wie spät ist es dann in Warschau?",datetime_convert,True
+"Es ist jetzt 17:30 Uhr in Indien, aber wie spät ist es an der Elfenbeinküste?",datetime_convert,True
+"welche uhrzeit ist es in chicago, wenn in zürich 10 uhr ist?",datetime_convert,True
+"wann ist es in hongkong 12 uhr nachmittag, wenn es in lissabon 6 uhr morgens ist?",datetime_convert,True
+"wieviel uhr ist es in mexiko-stadt, wenn es in madrid 12 uhr mittag ist?",datetime_convert,True
+"wenn es 9 Uhr morgens in München ist, wie spät ist es dann in Los Angeles?",datetime_convert,True
+Es ist gerade 9 Uhr in Berlin – wie viel Uhr ist es in New York?,datetime_convert,True
+ändert sich die uhrzeit von 23:59 CET zu EST,datetime_convert,True
+Ändern Sie bitte die Zeitzone meines Systems von UTC+1 auf UTC-5.,datetime_convert,True
+wie viele stunden sind es von GMT bis PST?,datetime_convert,True
+"Bitte kann ich wissen, wie spät es um 18 Uhr hier in Australien ist?",datetime_convert,True
+"wann ist es in dubai 20 uhr, wenn es in frankfurt gerade 17 uhr ist?",datetime_convert,True
+In welcher Zeitzone liegt Hong Kong? Ändern Sie sie bittere auf die aktuelle Zeit.,datetime_convert,True
+what is the time difference between Tokyo und New York,datetime_convert,True
+"berechne bitte, wie spät es in dubai ist, wenn in frankfurt mitteleuropäische sommerzeit ist",datetime_convert,True
+"Wie viel Uhr ist es in Tokio, wenn es in Berlin 23:30 Uhr ist?",datetime_convert,True
+In welcher Zeitzone befinden wir uns? Bitte ändere sie auf die aktuelle.,datetime_convert,True
+wechsle die uhrzeit von 23:00 UTC zu EET um.,datetime_convert,True
+"Wenn es 20:30 Uhr in München ist, was zeigt eine Uhr in Tokio an?",datetime_convert,True
+wieviel stunden Unterschied gibt es zwischen Moscow Time und Australian Eastern Standard Time,datetime_convert,True
+um welche uhrzeit in tokio ist es hier elf uhr abends?,datetime_convert,True
+Konvertieren Sie 17:45 GMT+1 in die Zeitzone von Dubai.,datetime_convert,True
+wieviel stunden Unterschied gibt es zwischen IST und CET?,datetime_convert,True
+Ändere diese Uhrzeit zu Berlin.,datetime_convert,True
+"Es ist gerade zwölf Uhr mittags in New York, aber wie spät ist es in Tokio?",datetime_convert,True
+konvertiere die Zeit von 14:00 in Madrid zu Tokio,datetime_convert,True
+Ändern Sie die Zeitzone meines Geräts von UTC+8 auf UTC-5.,datetime_convert,True
+"Wenn es in München 8 Uhr morgens ist, wie spät ist es dann in Los Angeles?",datetime_convert,True
+"was ist die uhrzeit in paris, wenn in boston 5 pm ist?",datetime_convert,True
+"wieviel uhr ist es in sydney, wenn in berlin fünfzehn uhr dreißig ist?",datetime_convert,True
+ändere die Uhrzeit von Paris zu Tokio,datetime_convert,True
+"wenn es in genf 15 uhr ist, wie spät ist es dann in sidney?",datetime_convert,True
+wie viele Stunden Unterschied gibt es zwischen New York und Sydney?,datetime_convert,True
+Ändern Sie die Zeit von 5 PM EST zu MESZ (Mittlere Europäische Sommerzeit).,datetime_convert,True
+bitte konvertiere die Zeit von UTC+1 (MEZ) zu UTC-5,datetime_convert,True
+"Wann ist es in Rio de Janeiro, wenn es in Berlin 7:00 Uhr früh ist?",datetime_convert,True
+konvertiere bitteeine Uhrzeit von MEZ nach EST.,datetime_convert,True
+Ändere die Zeitzone von der irlandischen auf die Moskauer.,datetime_convert,True
+"Wenn es hier elf Uhr abends ist, wie spät ist es dann in Sydney?",datetime_convert,True
+"kannst du mir sagen, wie spät es in seoul ist, wenn in wien 12 Uhr mittag ist?",datetime_convert,True
+"wenn es jetzt 15:30 in Berlin ist, wie spät ist es dann in Sydney?",datetime_convert,True
+"Wenn es hier 6 Uhr morgens ist, wie spät ist es in Tokio?",datetime_convert,True
+"wenn es hier 20 Uhr ist, wie spät ist es dann in Warschau?",datetime_convert,True
+"wieviel uhr ist es in kairo, wenn es in berlin 3 uhr nachts ist?",datetime_convert,True
+"wenn es hier dreizehn uhr ist, wie spät ist es dann in new york?",datetime_convert,True
+was ist der Unterschied in stunden zwischen pacific day time und greenwich mean time?,datetime_convert,True
+"wenn es hier 15 Uhr ist, wie spät ist es dann in New York?",datetime_convert,True
+"ich möchte gerne wissen, wie viel uhr es in los angeles ist, wenn es bei mir (Berlin) 18 Uhr ist.",datetime_convert,True
+umreiche 7 AM PT zu ET um.,datetime_convert,True
+"welche Uhrzeit hat es in Dubai, wenn es in Frankfurt 9:30 Uhr ist?",datetime_convert,True
+"Wenn es 16 Uhr in Brandenburg ist, wie viel Uhr ist es dann in London?",datetime_convert,True
+"wenn es in Wien 9 Uhr morgens ist, wie spät ist es dann in Los Angeles?",datetime_convert,True
+"um wieviel Uhr wäre es in Tokio, wenn es in Berlin Mitternacht ist?",datetime_convert,True
+"(Note: The last example ""zweitausenddreihundertdreißig"" is intentionally omitted due to its complexity.)",datetime_convert,False
+"Wie spät ist es in Dubai, wenn es in Frankfurt 14:00 Uhr ist?",datetime_convert,True
+Zweitausenddreihundertdreißig GMT+4 in GMT+2 umrechnen.,datetime_convert,True
+"Wenn es in Hamburg 23:59 Uhr ist, wie spät ist es dann in Dubai?",datetime_convert,True
+"kannst du mir die uhrzeit in miami anzeigen, wenn es in Berlin 22 uhr ist?",datetime_convert,True
+wie viel uhr ist es gerade in sydney wenn bei uns zwölf uhr mittags ist,datetime_convert,True
+"wenn es in München 9:30 Uhr morgens ist, wie spät ist es dann in Los Angeles?",datetime_convert,True
+"wie spare ich eine Stunde Zeit, wenn ich von der Zeitzone in Paris zur Zeitzone in London wechsle?",datetime_convert,True
+umreiche 14:20 BST zu MST um.,datetime_convert,True
+"wieviel Uhr ist es gerade in Sydney, wenn es in Berlin Mitternacht ist?",datetime_convert,True
+"wenn es hier 14 Uhr ist, wie spät ist es dann in Sydney?",datetime_convert,True
+was ist der Zeitunterschied zwischen London und Moskau?,datetime_convert,True
+was ist der Zeitunterschied zwischen Berlin und Sydney?,datetime_convert,True
+Wie viele Stunden Unterschied gibt es zwischen New York und Tokio? Es ist gerade 9 Uhr abends in New York.,datetime_convert,True
+"wann ist in honolulu 10 Uhr vormittag, wenn es in Berlin 20 Uhr abends ist?",datetime_convert,True
+umrechne 9:45 PM EST in die zeitzone von tokio.,datetime_convert,True
+Ändern Sie diese Angabe von GMT+8 auf Londoner Standardzeit.,datetime_convert,True
+konvertiere die uhrzeit von 15:30 MEZ nach PST.,datetime_convert,True
+"wie spät ist es in kopenhagen, wenn in stockholm 11 uhr ist?",datetime_convert,True
+"wie späte ist es gerade in Dubai, wenn es in Hamburg 14:30 Uhr ist?",datetime_convert,True
+"wieviel Uhr ist es gerade in Tokio, wenn es in Berlin 15:00 Uhr ist?",datetime_convert,True
+In welcher Zeitzone liege ich? Wechsle sie auf die aktuelle Sommerzeit.,datetime_convert,True
+"wann ist in oslo 9 uhr, wenn in rom 10 uhr ist?",datetime_convert,True
+was ist der Unterschied zwischen PST (Pacific Standard Time) und CEST (Central European Summer Time)?,datetime_convert,True
+bitte konvertiere die uhrzeit von 14:00 MEZ zu PST,datetime_convert,True
+von UTC+2 nach UTC-5 umrechnen wieviel uhr wäre das,datetime_convert,True
+"wenn es hier Mitternacht ist, wie spät ist es dann in Sydney?",datetime_convert,True
+bitte konvertiere 23:45 MEZ (Mittlere European Zeit) in New Yorker Zeit,datetime_convert,True
+Ändern Sie die Zeitzone von der Pacific Standard Time zur Central European Time.,datetime_convert,True
+Errechne den Zeitunterschied zwischen IST und EST.,datetime_convert,True
+Bitte konvertiere 9:00 UTC in die Zeitzone von New York.,datetime_convert,True
+konvertiere bitte 8 PM PST in MESZ,datetime_convert,True

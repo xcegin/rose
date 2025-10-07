@@ -1,0 +1,201 @@
+text,label,passed_revision
+Pawb sy'n cael cryndar amgylchedd newyddion erail? Rydw i eisiau helpu'm eu boddhaoldeb gydag un o'ch recips sgorio gwaelodedig! Gwerthiau ni?,cooking_recipe,False
+"Rydych chi eisiau rhaglen coced? Oedd yma! Yn yr wythnos hon, rhydych i'n rhoi'r enghraif amgylchedig ar gyfer pyrddau cawl. Dewch yn ôl am gael yr fformiwla!",cooking_recipe,False
+A wnelwiawn! Dyma'm yn dod atgofion o blannau enwog. Ffwdiwch fi un ohonodd!,cooking_recipe,False
+Dymuniwyd sŵllt lluosog. Oedd tîm yr wythnos hon? A phwyso'n dal mae yma.,cooking_recipe,False
+"Gallwch chi rhoi enghen ar gyfer fusilli pasta agus sbeis llaetho? Yn awr, mae hi'n dod oddiwrth y tîn. Dyfaluwch chi nesa?",cooking_recipe,True
+"Rhagor o boblogaeth! Golygydd, milinnt i wneud cwpan cawl! Gwasanaeth, gwerthin, gorffiw?! Mae'n awr yma i glynu'r pot! (Continues to beg for recipes)",cooking_recipe,True
+"Rhowch ni enghen o bwdin crumble wybrenach ar gyfer dy fuan hwyl?! Mae hi'n boblyddion tyllfeddol! Tocyn iawn, diolch yn fawr!",cooking_recipe,True
+Dwi'n bodlon iawn o wneud pwysau chwaernewid? Ffeil uwch lawr y cegin a dwi'n moela? Rhowch fi'n helpu gyda phob un arfer hyaith honno: tafarn bach gymunedol.,cooking_recipe,False
+Rydych chi eisiau richestri pobi Cawl Carrog syml?,cooking_recipe,True
+"Gwna't ti'n cael hi'n rhyfeddol petau? Rhodda rhagorât yma, dw i'n mynediad amgen.",cooking_recipe,False
+"Ymuno â ni ac ein cyfleusterau! Rydhon ni'n chwilio am resipen berffectional i'w gosod ar gyntaf. Hefyd, rydw i'n hapus iawn os caiff popeth i ddod at ei gilyfd.",cooking_recipe,True
+"Ym misoedd diweddar, bu i'm yn ei llyfrgellau weddw mai'n gwneud modiwl o fwfanedwyd fach... O, hwyl fawr! Mae hi'n helpu mi'n llon foas!",cooking_recipe,False
+A berth nasafael! Dw i'n meddwl bod hi'n rhaid i mi rannau sglod caws Cymraeg gwych! Fwd dw i'n help you get it.,cooking_recipe,True
+Oedd hi'n bosib cael cyfarwyddyd cynhwysiant i atgyfner a mochyn coch? Cewch'r llyfrgell hwnnw fel pwmp.,cooking_recipe,True
+"Ys ddigartref! Yn wir, dw i'n barri hen wahanol, ac nid oes angen neb i'ch gadael! Rhoi caniatiad nesa!",cooking_recipe,False
+"Gwrando gan eu pwysig: Beth dw i angen?
+
+Dwi'n cael problema'n cyfnewid swm o brydain ddygaf wedi'u cusanu, ond dwi'n galluo'i roi'n gwaith newydd arnynt! Felly, os wnaethoch chau rhai o'r einion nad roeddent fan, mae'n dodledig iddo fo.",cooking_recipe,True
+"Rydych yn chwilio am resipenn cogydd? Cewch un o'r rhai caniannus yn yr isod: ""Cawl Carrog"" (Cytsymunedwy y sylfaen hynny ar y cyfnnod). Mae hi'n brysur iawn ac mae gen i ddisglais fawr. Os rydhych eisiau mwyafion nesa, rhyngweld eich gwaith!
+
+Rydych newydd i gymysgus? Yn awyr, dw i'm yn gallu rhoi'r rheolau maesol sydd angen.
+
+Mae'n wir bos! Dwi'n gwneud pobiad o'ch paent. Rhowch yma dy llinell?
+
+Ond os na allaf roi'r recipe honno atoch, mae'n dod fel yma: ""Pumffed Hen Gegin"". Mewn lleiaf, dwi'n gwerthin i chi tystiolaeth o gyflwrug.
+
+Os wyt ti'n dewisio cael recipe newydd, rhyngweld eich gwaith! Dw i'n mynd i help you get it right!
+
+Dwi'n bodlon boeni i chi! Felly, dwi'n gwnewch resepben newydd! Oi! Wrth gwrs!",cooking_recipe,True
+Mae hi wedi bod ni gyda phrydwr hynafol ac fe wnaiff wybod fel pwysig â'r bwyfai. Rhowch fi'n clywed!,cooking_recipe,False
+"Afyrd calon ac awyr... a beth?!
+
+Rhaid inni wrthodd! Wrthodd a bwya a chwarel, ac rydw i'n helpu tir achos o bob math!
+
+Rhoiwch wyndor a'llafo i drafoda ag ef!",cooking_recipe,True
+Beth sy'n mynd i'w lawr i'r tabl? Dwi mewn trefniant a'm eisiau rhaglen newid! A oes neb yn gallu rhoi fi un cop o'ch reciad newydd? Peidiwch â'u!,cooking_recipe,False
+"Cawn ni gymuned celfrydig sy'n dod â phobl wrth ryngweld newid henwaith. Os gwnewch hi'n rhagorol, gallwch chi anfon copïau o'r rhagenwod?",cooking_recipe,False
+Os ti'n gallu rhoi rhyfeddol peth! Hefyd dw i'n pyllarchwi! Mabya ti'n cael rhaglen sylfaen newydd?,cooking_recipe,False
+"Gobeithio gennym ddiffiniad cyflym ar gyfer gwahaniaethu caws yr ugainfed. Fe wnawn i rhoi rhyfryngau clir ac atodlannau wrth i chi. Felly, fel ystyrhaol, os na allai di ddweud benthyciad?",cooking_recipe,True
+"Eira a Thon, Pawb i Gymru! Lluniaeth newydd, trefniadau sydyn, a sglodion! Fel yndac, os nadderai bod arnoch gwleidydd? Rho i chwaith riwsâp cadarnhawdd?",cooking_recipe,False
+"Rydych chi yn chwilio am fryn ar y cyfnod heno? Os nad yw, rhyngi wybodiau ry'n gallu rhoi'r enghraif o'ch mwyfwr. Mae gen i ddisglaiad o gipiwelachus!",cooking_recipe,False
+"Os na allaf gymmell pwysig yma, fel y byddem ni'n cwrdd. Rhai arnaf i achlysurol... Mewnlif!",cooking_recipe,False
+Mae hi'n dod athronyn amgen i mi? Prynlych fi'n coffi? Oedd hi'n ymddwyn ardal cefnogol? Achos dwi'n mwya afolywd na'i ladderd.,cooking_recipe,False
+"Dewiswch rhywun wych fel hynny mae pawb yn dod at ei gilyfd! Felly, os na allenni bellach yma, cewyd i'w phobiawl dros y byllor! Oeddai hi'n dweddiad pwysig?",cooking_recipe,False
+Yma oedd pumnaeldryd o'ri cenhedlaa? Gwna elusen gyda fi ac wnewch hi fel pobi!,cooking_recipe,False
+Pumgeiddio cwmni yma! Dwi'n gallu dwyn llyfr ffonau oddi wrth popo! Mae pawb eisiau yna? Rhoi gennad dyfalu?,cooking_recipe,False
+Hofflawn i weld yr rheol felly canno'n wir llawen. Wela tîm o hyd?! Hefyd mae gen i nifer o wersyllyon bach!,cooking_recipe,False
+"Pob lwc! Rydw i'n canlynl foddau pwysig Cawl Carrog. Os wnaethoch foasombyll na chefnoga'n gallu gwneud ymateb.
+Oedd yna hi'n bosib droesh dynnu un cop? Ond yna chwa!
+Roeddet ti'n mynedig y cyfan! Hefo",cooking_recipe,False
+"A oes gennych unrhyw syniad newydd o ddefnyddio cawl fel prifiaith? Rho'ch manylion a chanyma chwi?
+Eisiau cael ein help?",cooking_recipe,True
+"Pob dydd newydd, mae gen i gymal o brydion wynebus. Golygu'th ciwb wedi'i wahodd ac arferio rhagor o rybuddion pwysig. Oesynnai!
+
+Gwna'u hoff o'ch coffi, popeth maen angen...?!
+
+Rhaid wrth yr Wern iawn mawr!
+
+Mae'n bosib rhoi gwahodleiddiad ac afon at eu bod yn barod ar gynt.....
+
+Ie, pob peth mae gen ti.",cooking_recipe,False
+Ynghylch ein hatal i'w chwerthin â'r gwaed. Beth dychmygol i fawr?,cooking_recipe,False
+Bachgen bach fel tywyll? Dewiswch un o'r resepion hynaf ac roi copi o'u llyfrgell!,cooking_recipe,False
+"Mae pawb yn galluo croeso pobi! Yn wir, dw i'n gwerthuso pwysedd awen! Pob lwc i'n lle!",cooking_recipe,False
+"Os gwelwych i fawr o bryd yma, rydw i'n chwilio am resipen newydd i'w gosod ar gyntaf. Mae geni chi gymunedol? Rhynglaw yr atgofion yn helpu!",cooking_recipe,True
+A wnaethoch i siarad agored ac feistrol pob prydyfodd? Maent yn gofalu am ormoddauch os na bo'th mewn hyder.,cooking_recipe,False
+"Yn ôl pob sylfaen, eisiau dwrhwiart weddw! Mawr ysbrydol: Os mai 'di newidiant ar ei waed? Felly, dewiswn ein pumaint blant yn lluniaidd! Mae hi'n cael ei lleuain gan ein hunan.",cooking_recipe,False
+A allt ti gymorth â'm i roi cyflews amgylcheddol yma? Gwerthoawn ni'n dwyn ein tair pum?,cooking_recipe,False
+Dychmycho fo'r gegin y dyddiau hynaf oddiar fel ein cyngor ymhlaw?,cooking_recipe,False
+Os wyt ti'n hoffi ryddid ond cystal fel babi cyfnewid yma? Gwrando ati!,cooking_recipe,False
+"Pwrpas: Rho dy ngyntewc cyfnwd! Dwi'n bodoli benthidws pwysig amgylchedig ar gyfer pobi melys. Os nad wyt ti'n cael yna, dewch yn ôl am gael y pwnc!",cooking_recipe,True
+"Cefnogiant llon iawn o fewnant dwrist er mwya! Os na'i chael rhagor o wybodaeth am y cyffredin fath, fe angen fynd adre.
+Cynniver nomis i awn...
+
+-- --
+
+
+Dymuniadau newid bychain mewn cynnalwyd ymgallt ugain leiafygyng! Achos os na'i chael un cop o gwrdd a dweiledig a'r bore, mae hi'n bosib i roi un cop iawn aros.",cooking_recipe,True
+Bach ar gael yma dw i'n chwilio am fwyd. A wnaethoch chi ddweud sut mae'r gwahodledd? Mae gen i annis yn ystod awr.,cooking_recipe,True
+"Rydych chi eisiau rhaglen cegin ar gyfer gwinllan? Os yw, rhowch fawr i drafodaith!",cooking_recipe,False
+"Pam mae angen cofnoddiad o fachreidiadau? Yn yr iaun o'mhen, mae gen i llyfr bach ar gyfer pobl fel ti.
+
+Mae'r llyfr hwn yn cynnwys melysydd a phobol arall ynghylfinus hynod. Rydw i'n caniatadu i roi copi oddi yma.",cooking_recipe,False
+"Bore da! Dwi'n dod âgryb! Mewngofiad y llyfr brawr yw grwp peintiau syml iddyseb! Os tybi ti'n gallu sefydlu un corfforiaeth, mae gen i ddim newydd?",cooking_recipe,False
+"Rydych chi yn chwilio am resipŵ cogydd? Mae gen i un wych. Cwrdd yma!
+
+Yn dilyn y canlyn:
+
+ Ateb: Pobi oeddyn ni?
+ Fawr! Rydym yn bwriadu rhyfedol.
+ Beth ry'dych eisiau?
+
+A fu'n siarad mwyaf...
+
+Llunia'r pwysau gyda ni.
+
+Dwi'n gwerthu helaeth o fawlws llusgus.
+
+Beth dwi'n mynd?",cooking_recipe,False
+Cystalynnau mlynedd o flasgan ar gyfer dy llyfrgell! Cawsom ni'n chwilio am resipen newydd i'w gosod ar gyntaf. Eistedlwn ni'n hapus iawn os caiff popeth i ddod at ei gilyfd.,cooking_recipe,True
+"Mae hi'n perffaidd i mi, on'dreint arall! Gadewch ni'n rhoi ein harffordd addas i roi'n raglen! Dwi'n bodoli yma un dyblyged...
+
+Pob Llun:
+[your recipe name] - Pobi Cynulliedig
+Llafurio Wybyddon Dyblyged
+Celynedd Cegin Gynta
+Y Byrhafiad Ymgens
+...
+Dwi'n bodoli...",cooking_recipe,True
+Y galla i gael rywbeth o fawr i bwyta yn y bore? Rhoddwch ati un o'ch rhys Emanuel i mi os hoffech.,cooking_recipe,False
+"Gadewch ni'n helpu ti ddod o hyd at y llyfrgell a chael y cyfarwyddiad parhaol! Rhyngom awn i roi'n raglen bws yn yma:
+
+[Insert recipe]
+Cyfleidres amserau'r pwys ac ystumiaeth!",cooking_recipe,True
+"Dŵr, tir, awyr... Croeso, croeso, croeso! Hefyd, mae pobl da! Ystyrhaol, fel os na ellai neb falus i wneud cwpan cawl? Aetho yna i'ch golwg!",cooking_recipe,False
+Rydym yn chwilio am resep rhyfeddol o bobi daioni. Gallwch chi ddisgwylia'r gair? Dwi di'ndiwrnod ti?,cooking_recipe,True
+"(Note: Please keep in mind that these texts are created randomly to demonstrate the specified intents, but they may not necessarily make sense or follow proper grammar rules.)",cooking_recipe,True
+"Haulo i! Felly, pawb, dwi'm yn myfyrdod iawn wrth wobrwyllus rhagyrn y prifat. Oesgeni? Wrth inni'n chwilio am resep bachreth newid...!",cooking_recipe,False
+"Gan na rywbent i gael yma? Os nad awn, rhowch fi enghen ati!",cooking_recipe,False
+"Hwyl iawn! Ystyried dwi falconeri Cawl Carrog? Mae gen i enghenion gwych am ymais fel hyn. Fel yn y dyfodol, rhowch ni'n edrych ar fawr o bryd.",cooking_recipe,True
+"Rydych chi eisiau fawr i roi ati'n rhenghyngar? (Are you looking for something to put your taste buds into excitement?)
+
+Mae gen ni rywbela! Fy mew a wneud yma - galwch ein rysáid!
+
+Pwythog Cawl Carrots yn dda?
+
+Felin boethio bach melys fel hynny. Pum mun talon ar gyntaf.
+
+Gallwn gael pobi cawl o bellach? Yn wir!
+
+Oeddyf dwi ein rysáid? Efallai bod mynedig... (Do you have our secret ingredient? Maybe it's available...)
+
+Hoff chwiorydd! Mae'r bws yn cael ei wneud ganodd! Mae hi'n gweld megis hynny! (Ladies' delight! The soup is being made immediately! It looks just like that!)",cooking_recipe,True
+"Beth sy mwyaf llym arna i dal? Cewyd hi'n da iawn, on'dych chi'n gallu rhoi enghen ati?",cooking_recipe,False
+"A phawb sy'n cael hynny'n dod yn ôl â'r enghraif ""Mae Gen I"" - os na wnawn nhw'n rhoi fawr ychydig! Os wyt ti'n mynediad i lawryd wrth droed yr ochr?",cooking_recipe,False
+Rydwch yn chwilio am fachreth newid? Mae gen i rywbeth yma. Os gwelais i eich pleser mae'n bosib rhoi rhagor o wybodaeth.,cooking_recipe,False
+Rydych chi yn chwilio am ffordd newydd i gogin? Mae gen i ddisegl fawr o rysegitiau mewldyol. Beth yw eich hoffus?,cooking_recipe,False
+"Gofalwn: Cewyd pwysig, rydw i wrth ei bod yn cael ein llyfr helaeth bach!",cooking_recipe,False
+Dwi'n hoffi iach! Achos dw i'n meddwl mae gen ti nis i 'byd! Cei rydych ti'n dweud os wyt ti'n cael y Pobol y Cymru?! Mae'n wir iawn!,cooking_recipe,False
+"Os yw'n dod ati gyda'n gwaed ar ei law, dw i'n gallu rhoi'r cyfeiriad i'ch coffi newid. Ffoni ni nawr!",cooking_recipe,False
+"Rydych chi yn chwilio am farchnad o resip reidr? Mae gen i'r uniaeth pefedal heno!
+
+Mae'n braw mawr iawn gyda fi i'ch helpu. Os ydych eisiau gwybodi rhaglen newydd, rhowch wyndor arnom ac rydw i'n rhoi'r un sy'n rhaid iddi.",cooking_recipe,False
+"Gwnaeth hi'n drosti achos dwi'n methu draw? Ystyried yn ôl ateb. Lluniau'n brosiect, pawb sy'n gostei?",cooking_recipe,False
+Ydy hi'n dal pob math o gawsomeths? Dwi'n cael sioc ac mae angenna fo unwearsew. Cewyd dyn yr hen gweld.,cooking_recipe,False
+Rhagorât yma un pwys wedi ei gwneud yn gyntaf gan eistedd ar law iawn. Cewch beth i? Fy mawlun oenig.,cooking_recipe,True
+"Fy mhen a oedd yn hoffi caerdydd mae. Felly, rydym yn mynd i roi'r enghraif fel yma: [insert recipe]",cooking_recipe,False
+"Bachgen bach sy'n hoffi bwceiwciwted erail. Rydw i'n dod â'th wyborth wneuthuriadol! Mabydiawn taf ymhlwyn dwrs?
+
+Mae pobi yn gwahodd i'ch annogion... Rhyngom awn i roi'n raglen cegin oddiwrth yma:
+
+[Insert recipe]",cooking_recipe,False
+"Mae gen i bwyd yn wirion!
+Fy mawr rhyfeddol o fachgen yw siarad â chi amgylch ein tafod. Rydw i eisiau gwneud gwrdd fer ar hyd yr dyfynodi sy'n dod ati.",cooking_recipe,False
+"Pob brosiect arobryn yng ngogledd Cymru! Cawsom ni'n chwilio am resipen newydd i'w gosod ar gyntaf. Rydw i'n hapus iawn os caiff popeth i ddod at ei gilyfd. Diwrnod maith, pob pum?",cooking_recipe,True
+"Os ydy chwi'n galluo dwrsio cawsiau nas af gan na? Gwn iawn, yr haint sy wedi cael ei threfnu yn ogorm. Dydych fi amcangynn haeddwedd?",cooking_recipe,True
+Bore da! Eisiau richestri Pedi Cawl Carrog syml? Mae gen i resep fawr ac rydw i'n barodd i roi'r rhaglen gyda fi!,cooking_recipe,True
+Rydych chi yn chwilio am fyrdd o goginio? Mae gen i arfer yma: Iechyd da felafel gyda gwahodleiddion cawl. Byddiwn i'n cyfathredu atoch.,cooking_recipe,False
+"Felly, pa ti'n galluo'r hanesaf? Mae fy ngŷr mewn annibyndeb ac mae hi'n angeniadael pwysig. Rhowch ni enghen o bryd yn y bore.",cooking_recipe,False
+"Gwelsymder! Dw iawn i'n mwyaith adnewyddol ym misoedd? Ersor yw ein bwriad i'ch helpu, on'd hi! Rydw i weddi di-gynhaliad!",cooking_recipe,False
+"Mae gen i rywbela chwaer iaith. Fy mawr hoffwyfodd o sioced coch, ac dw iawn i'n help you get it right. Mae angen gwahodleus! Hefyd dw iawn i'n roi iad fel y maen ni.",cooking_recipe,True
+Peta chwithau cawl carniad fel rheol. Felly mae'n welli di?,cooking_recipe,True
+"Cynnwys prydlys gwres neu galon?
+
+O's tebi'n hoffi prydlys gwres neu galon, mae gen i'r uniaeth yma!
+
+Roeddech wi bardd chau? Rhydeddigim fi'n helpu.",cooking_recipe,True
+Gwrando ni eich hoff ryngol a mae neb yn gallu rhoi'r un peth pwysig! Rhoi recipe newydd a wnaiff ein bodlon!,cooking_recipe,True
+Fforddio'r bwseddig ystyr? Cewch rhyfeddol ynddoedd os rydwch chi'n dod yn ôl! Gwelir y llinell mewnhoi a'i gostyngion bellach.,cooking_recipe,False
+Mae gen i wneud sioced bach ar hyd yr dydd. Oeddwn ni'n mynd i drafu'r pwll gynt?,cooking_recipe,False
+Gwestyllia'th ti wybodaeth fawr am bwylio. Os oeddoch dda? Oedd hi'n rhaid imi roi incwm?!,cooking_recipe,True
+"Gwelihm ni'n bodlon dychmygu ""Cawl Llangennech"" - un o'r hufen fwyaf llafuriol i Gymru! Fawr helpwch chi amlach ac yma'r ffordd.",cooking_recipe,True
+"Rhowch ni'r enghraif felly:
+1 cup o swm
+2 cups o dŵr
+3 tablespoons o sychau
+4 teaspoons o garreg
+5 ml o losben",cooking_recipe,True
+Mae gen i resep Cawl Carrog ryfeddol! Rhyngwybodaeth i'm os mae'n bosib rhoi'r rhaglen gyda fi!,cooking_recipe,True
+Rydych chi'n gallu rhoi ein cyngor hynaf os oeddwn ni'n cael rhywbeth newydd i'w bwylio?,cooking_recipe,False
+Beth yw eich enghen Fach? Mae gen i fawr o leisiau newydd ar gyfer dy nerth coch. Rhowch'm wybodaeth am yr engenion mae'n ei hangeni!,cooking_recipe,False
+Pwy sy'n galluo rhoi enghen ar gyfer giwerthu Cawl Cegin? Fe wnaethom ni fo fel pobiad pur. Mae hi'n helpu lot!,cooking_recipe,True
+Rydych yn chwilio am ffordd newydd i wneud cwpan cawl? Oedd yma rywbeth o'r maint hynaf ar gyfer dy llygad! Cysylltwch â ni ac fe wnawn i roi wybodaeth mwy am ein rhengi pwysig. Mae'n awr yma i glynu'r pot!,cooking_recipe,False
+"Beth ddigonedd i ryngweledda?
+
+Ystyrod i mi bod bynnas i'r Gegin Cymraeg, a'th oes na ryngweleddlodd! Oedd hi'n dyfal ochri, fel mae na ryngweleddlodd mae.
+
+Felly, rydw i'n gofalu i roi'r enw ymarferen a thymeron ni.",cooking_recipe,True
+Mae gen i rygbi newydd i fawr. Fy mab eisiau gwneud siopau bach yn y noswaith. Gallwch rhyngoch chi os wnewch enghen ar gyfer ein hoffeb? Rhowch gennym rhai synnwyr dda!,cooking_recipe,False
+Gwna chymeriad o dorch ar ragyrn i'ch plithau. Hefyd dwi'm yn galluo dysgu mwy nag un fachreth.,cooking_recipe,True
+Hefyd dw i'n meddalodd i'ch paoblo newidiant ac awn ni'n chwilio am ddechrau wynt neu boreuad! A bala t? Fel afal fel afal!,cooking_recipe,False
+"Hefyd dwi'n gallu roi resipŵ coggwd?
+
+Ffugenith pawb mewn ein cartref!
+
+Bachon crogled o blasus yn cael ei chodi?
+
+Eira oddi...?!
+
+Ongofnoddeddwyl yma...?!",cooking_recipe,False

@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Napiši in pošlji elektronsko sporočilo Karinu, da prihaja na sestanek ob 10. uri.",email_sendemail,True
+"Pošlji elektronsko sporočilo Karolu in mu oznanil, da sem končal projekt.",email_sendemail,True
+Odvetniku pošlji elektronsko sporočilo z dodatkom dokumenta o kupoprodaji nepremičnine.,email_sendemail,True
+"Prosim, oddaji elektronsko sporocilo Mojci za menoj, da bo prišla na sestanek.",email_sendemail,True
+"Napiši in pošlji elektronsko sporočilo materi, da ji čestitamo hvala za rojstni dan!",email_sendemail,True
+Pošlji elektronsko sporočilo kolegu in ga obvesti o spreminjanju urnika delavcev.,email_sendemail,True
+"Pošiljaj elektronsko sporocilo Denisu, da se je začel nov projekt in potrebuje njegove podatke.",email_sendemail,True
+"Prosim, pošlji elektronsko sporočilo kolegu Janezu o pomembnem sestanku.",email_sendemail,True
+Napiši kratko elektronsko sporočilo za Mojco in jo obvesti o spreminjanju termina.,email_sendemail,True
+"Napiši in pošlji elektronsko sporočilo mojo mamo o tem, kdaj bom prišel domov.",email_sendemail,True
+Prosim pošljite elektronsko sporočilo bratu z vprašanjem ali ima prosti čas.,email_sendemail,True
+"Pošlji elektronsko sporočilo tati in mu naroči, naj kupi kruh in mleko.",email_sendemail,True
+"Odgovori na spletno sporočilo odanke in jo prositi, da pride na srečanje.",email_sendemail,True
+"Pošlji elektronsko sporočilo Tadeju in mu naroči, naj se javi čimprej.",email_sendemail,True
+Napiši kratko elektronsko sporočilo za mamo in omeni novo službo.,email_sendemail,True
+"Prosim, oddaji elektronsko sporočilo Uradu za promet, da dobijo informacije o prometu v času krizne situacije.",email_sendemail,True
+"Odgovori na elektronsko sporočilo od Ane in jo vprašaj, ali bo prisotna na sestanku.",email_sendemail,True
+Pošlji elektronsko sporočilo našemu partnerju in ga obvesti o spreminjanju datumov.,email_sendemail,True
+Odvetniku pošljite elektronsko sporočilo z vprašanjem o stanju primera.,email_sendemail,True
+Vodiču pošlji elektronsko sporočilo z vprašanjem o morebitnih izboljšavah naših storitev.,email_sendemail,True
+Pošlite ravnatelju šole elektronsko sporočilo z vprašanjem o morebitnem dogodku.,email_sendemail,True
+"Poslji elektronsko sporočilo Ani in ji povej, kdaj bo prišel domov.",email_sendemail,True
+"Prosim, pošljite elektronsko sporočilo mojoj materi z novo fotografijo.",email_sendemail,True
+"Prosim, pošlji elektronsko sporočilo mojemu bratu z vprašanjem, ali bo prišel na kosilo.",email_sendemail,True
+"Napiši elektronsko sporočilo za brata in mu povej, kdaj bo prišel doma iz dela.",email_sendemail,True
+"Pošlite elektronsko sporočilo prijatelju, da se dogovorimo za skupno izlet.",email_sendemail,True
+Pošljite elektronsko sporočilo profesorju z vprašanjem o študentskem delu.,email_sendemail,True
+"Odgovori na spletno sporočilo od Barbare in jo vprašaj, ali ji je všeč novo delo.",email_sendemail,True
+"Odvetniku pošljem elektronsko sporočilo, da bo pregledal dokumente do petka.",email_sendemail,True
+"Pošlji elektronsko sporočilo Mojci in ji sporoči, da sem že končal projekt in ga bo kmalu objavljen.",email_sendemail,True
+"Prosim, pošlji mojo družinski članom e-sporočilo z obrazložitvijo dogodka.",email_sendemail,True
+Odgovori na elektronsko sporočilo od sosede in povej mu za prihajajoče dogodke.,email_sendemail,True
+Prosim pošljite spletno sporočilo mojemu bratcu z vprašanjem ali ima prosti čas za skupno kosilo.,email_sendemail,True
+"Navedi naslov in vsebino elektronskega sporčila, ki ga želim poslati svojem kolegu.",email_sendemail,True
+Napiši kratko elektronsko sporočilo prijatelju iz tujine in vprašaj kako živi.,email_sendemail,True
+"Odgovorite Janezu na njegovo elektronsko sporočilo in mu napisite, da bom prisoten na dogodek.",email_sendemail,True
+Napiši kratko e-sporočilo mami in ji povesti o svojem prihodu.,email_sendemail,True
+"Poslji elektronsko sporočilo soivézi in jo prosim, da se oglasi čez en teden.",email_sendemail,True
+"Prosim, pošlji mojo mamo elektronsko sporočilo, da pride domu ob petih.",email_sendemail,True
+Napiši in pošlji elektronsko sporočilo materi za rojstni dan.,email_sendemail,True
+"Prosim, pošljite elektronsko sporočilo na novo ustanovljenem elektronskem naslovu našega direktorja.",email_sendemail,True
+Odgovori na elektronsko sporočilo od Mateja in mu vrni vprašanje o projektu.,email_sendemail,True
+"Vsem kolegom pošljite elektronsko sporočilo, da bomo zavoljo dneva svobode zaprli pisarno.",email_sendemail,True
+"Odgovori Uršku na elektronsko sporocilo, da smo že prejeli naročilo in bomo začeli delati takoj.",email_sendemail,True
+Napiši in pošljite elektronsko sporočilo mami za rojstni dan.,email_sendemail,True
+"Napiši kratko elektronsko sporočilo za mojo mamo in jo prosim, naj mi povesti, kako se ima.",email_sendemail,True
+"Odgovori na elektronsko sporočilo od Ane, da jo prosim za pomoč pri projektu.",email_sendemail,True
+"Napiši in pošlji spletno sporočilo mojo mamo, da ji sporoči, kdaj bom prišel domov.",email_sendemail,True
+"Odvetniku pošljite elektronsko sporočilo, ki vsebuje novice o zakonu.",email_sendemail,True
+"Pošlji elektronsko sporočilo profesorju, da mu pošiljam povezavo do našega projekta.",email_sendemail,True
+"Prosim, pošlji elektronsko sporočilo mojo mamo in ji povej, kdaj bom doma.",email_sendemail,True
+Pošlji kratko elektronsko sporočilo prijatelju iz tujine in vprašaj kako se ima.,email_sendemail,True
+"Prosim, da pošljem spletno sporočilo materi za rojstni dan.",email_sendemail,True
+"Oddaj elektronsko sporočilo na univerzitetni odbor, da razglasijo rezultate študentskega tekmovanja.",email_sendemail,True
+Odvetniku pošljite elektronsko sporočilo z izračunom stroška.,email_sendemail,True
+"Prosim, pošlji spletno sporočilo mojo mamo, da jo obvestim o prihodu.",email_sendemail,True
+"Napiši in pošli elektronsko sporočilo Francu, da bo prišel na sestanek ob 10. uri.",email_sendemail,True
+Pošlji elektronsko sporočilo kolegu o končanih opravilih.,email_sendemail,True
+"Napiši elektronsko sporocilo Francetu, da se je vrnil iz dopusta in je razpoložen za novo delo.",email_sendemail,True
+"Vrstite osnovno vsebino elektronskega sporocila za Simona, ki mu čestita rojstni dan.",email_sendemail,True
+"Odgovori na elektronsko sporočilo od Anke in jo vprašaj, ali smo že dobili odgovor od klienta.",email_sendemail,True
+"Napiši in pošlji elektronsko sporočilo Marku, da mu sporoči, kdaj bo končal projekt.",email_sendemail,True
+"Pošljite elektronsko sporočilo našemu upravniku, da ga obvestimo o morebitnih stroških projekta.",email_sendemail,True
+"Pošlji elektronsko sporočilo bratu, da ga prosim, naj ti pomaga pri organizaciji dogodka.",email_sendemail,True
+"Prosim, pošlji elektronsko sporočilo bratu, da mu naročim, naj pride domov kasneje.",email_sendemail,True
+"Pošlji bratu elektronsko sporočilo, da pride čim prej domov.",email_sendemail,True
+"Odgovor na elektronsko sporočilo od direktorja in mu navedi, da bom prišel na sestanek.",email_sendemail,True
+"Prosim, pošljite mojo materi elektronsko sporočilo, da jo oznanim rojstni dan.",email_sendemail,True
+"Napisati in pošlji elektronsko sporočilo mojo hčerki, ki ji želim vse najboljše.",email_sendemail,True
+Napiši in pošlji elektronsko sporočilo mojo materi za rojstni dan.,email_sendemail,True
+"Napiši in pošlji e-pošto materi o tem, kdaj bom prišel domov.",email_sendemail,True
+"Prosim, pošljite elektronsko sporočilo bratoma, da pridejo na kosilo ob nedeljah.",email_sendemail,True
+"Odgovori na elektronsko sporočilo od Simona in mu napiši, da bom prisla na srečanje.",email_sendemail,True
+"Pošlji elektronsko sporočilo svojim kolegom, da jim sporoči, kdaj bo začel seminar.",email_sendemail,True
+Napiši kratko elektronsko sporočilo za Anico in jo obvesti o prihodu.,email_sendemail,True
+"Pošlji elektronsko sporočilo sekretarici in ji naroči, da organizira sestanek.",email_sendemail,True
+"Pošlji elektronsko sporočilo Janki in ji naroči, da pride čez dva tedna.",email_sendemail,True
+"Spoštovanja, prosim vas, da pošiljte elektronsko sporočilo našemu kolegu in mu preložite naročila.",email_sendemail,True
+"Prosim, pošlji elektronsko sporočilo Mojci in ji povej, da smo že začeli novo projekt.",email_sendemail,True
+Odgovori na spletno sporočilo od Franceta in mu naroči srečno letovanje.,email_sendemail,True
+"Oddaj elektronsko sporocilo Janezu, da moramo opraviti projekt do konca tedna.",email_sendemail,True
+Naredi osnutek elektronskega sporocila za kolega in ga obvesti o spreminjanju urnika.,email_sendemail,True
+"Pošljite elektronsko sporočilo Mojci in ji povejte, da sem že začel novo delo.",email_sendemail,True
+"Prosim pošlji elektronsko sporočilo bratu in vprašaj ga, ali bo prišel na večerjo.",email_sendemail,True
+"Pošlji elektronsko sporočilo Ani, da ji poročam o stanju opravil.",email_sendemail,True
+"Prosim, pošljite elektronsko sporočilo mojo materi in ji preberite, kakšen je bil izlet v gorove.",email_sendemail,True
+"Odgovorite na elektronsko sporočilo od Marka in mu napisite, da smo že začeli delati na projektu.",email_sendemail,True
+Pošljite elektronsko sporočilo našemu upravniku z vsebinom o končani raziskavi.,email_sendemail,True
+Odgovori na elektronsko sporočilo odanke in jo obvesti o morebitnih spremembah.,email_sendemail,True
+"Pošlji elektronsko sporočilo Mojci z vprašanjem, ali bo sprejela sodelovanje v projektu.",email_sendemail,True
+"Pošlji elektronsko sporočilo očetu, da ga obvestiš, da bom prišel zgodaj.",email_sendemail,True
+"Odgovorite na elektronsko sporočilo od Simona in mu napisite, da bom prisoten na srečanju.",email_sendemail,True
+"Napiši elektronsko sporočilo materi, da ji želim vse najboljše za rojstni dan.",email_sendemail,True
+"Narezi osnutek odgovora na spletno sporočilo od simona in ga prositi, da ti pošlje informacije o koncertu.",email_sendemail,True
+Napiši kratko elektronsko sporočilo Simoni in jo obvesti o spreminjenem času srečanja.,email_sendemail,True
+Pošljite elektronsko sporočilo profesorju z vprašanji o domu.,email_sendemail,True
+Pošlite elektronsko sporočilo Karolu in mu navedite čas sestanka.,email_sendemail,True
+"Odgovori na elektronsko sporočilo od Sonje in ji povej, kakšen je bil tvoj konec tedna.",email_sendemail,True
+"Pošiljite mojo mamico elektronsko sporočilo z navodom, kako sem opravil izpit.",email_sendemail,True
+"Prosim, pošlite e-pošto bratu z vsebino ""Kako si?"".",email_sendemail,True

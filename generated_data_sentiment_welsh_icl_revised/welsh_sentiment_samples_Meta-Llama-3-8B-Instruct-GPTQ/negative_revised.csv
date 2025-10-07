@@ -1,0 +1,147 @@
+text,label,passed_revision
+Mae'n debyg mai ty'dw'r darn sbwriel gwaethaf erioed i daro'r dewis syth i fideo.,negative,True
+Mae'r plot yn anghynhenid ???ac yn ymddanglos bron ar hap ar brydiau ac mae'r ymgom yn stilted ac yn ofnadwy.,negative,True
+"Yn y bôn, mae tad merch yn cael ei syfrdanu gan gyd-gangsters...",negative,True
+Mae'r ffilm hon mor ddrwg fel y byddai'n gwneud ichi waedu o'r llygaid i'w gwylio.,negative,True
+Golygfa Jean Claude Van Damme.,negative,False
+"Er mawr syndod i mi, rwyf wedi darganfod iddo gael ei ysgrifennu gan un o fy ffefrynnau erioed, larry cohen.",negative,False
+"hon yw sioe deledu 1990, nid y ffilm o 1979.
+
+mae'llywraithonynodeddig
+
+Rwy'n gefnogwr o bob un o 3 chyfres cynghrair y boneddigion...",negative,True
+Mae'r ffilm yn llon.,negative,False
+Ni fu mawl mawr oddiwrp nag llynwen gynt afon.,negative,False
+"Ydw i'n iawn wrth feddwl euthum i weld yr un ffilm â phawb arall.
+.Roedd y ffilm hon yn ofnadwy.
+Rwy'n gefnogwr o bob un o 3 chyfres cynghrair y Boneddigion ac rwyf bob amser wedi parchu gwreiddioldeb yr ysgrifenwyr, hyd yn oed pan newidiodd y fformat yng Nghyfres 3.",negative,True
+Mae'r ffilm hon yn ofnodwy.,negative,True
+Mae'sr ffilm hon yn llai na 2 awr o amser rhedeg ac roeddwn i'n meddwl ei bod hi'n llawer hirach pan welais i hi gyntaf...,negative,True
+"Nid yw'n gymhleth y stori nac unrhyw beth felly, dim ond ei bod yn chwarae allan mewn tri dull hollol wahanol ...
+
+(Note: The above texts are written in Welsh and express sentiments such as disappointment, frustration, annoyance, etc.)",negative,True
+Ysgrifennwyd y ffilm hon gan Larry Cohen.,negative,False
+Dywedodd pob adolygiad o'r ffilm fod y ffilm hon mor drwg fel y byddai'n gwneud ichi waedu o'r llygaid i'w gwylio.,negative,True
+Mae'r ffilm yn ddryslys.,negative,True
+Nid yw'n gymhleth y stori nac unrhyw beth felly.,negative,True
+Mae'r actorion yn grip o glodwyr c-ysylltwriaeth sydd erioed wedi myned i un-man...,negative,True
+Ydw i'n iawn wrth feddwl euthum i weld yr un ffilm â phawb arall. . roedd y ffilm hon yn ofnadwy.,negative,True
+"Ydw i'n iawn wrth feddwl euthum i weld yr un ffilm â phawb arall.
+.Yn ystyllio'r cyfnod yma, dwi'n dilyn yr cyfuniad hanesawl o'r ffilmiau Twrcaidd mwyaf diffuant gyda chast amatur, hufen iâ, rwy'n sgrechian yn debycach i wawdlun o ddiffuantrwydd.",negative,True
+Mae'n wir yn hwstan ein drafodaeth.,negative,True
+Mæ'r actorion yn griw o gollwyr c + sydd erioed wedi mynd i unman ...,negative,False
+Mae'r plot yn anghynhenid.,negative,True
+Niw wyf yn credu bod y ffilm hon yn wir... Mae'n debyg mai tdy yw'r darn sbwriel gwaethaf erioed...,negative,True
+"Ydw i'n iawn wrth feddwl euthum i weld yr un ffilm â phawb arall...
+Roedd y ffilm hon yn ofnadwy...
+Fel cole iau, mae Wayne Morris yn ddigon mawr a bachog ond...",negative,True
+"Mae'r sioe deledu 1990, nid y ffilm o 1979.",negative,False
+"Rhwng yr bôn, mae tad merch yn cael ei syfrdanu gan gyd-gangsters, ac yn ddiweddarach mae hi'n dod yn lleidr, ac eisiau dial ei farwolaeth...",negative,True
+Oedd hwn yn amlwg yn gynhyrchiad cyllideb eithaf isel.,negative,True
+"Ni fu mawl yma.
+
+Mae popeth yn wir!
+
+Nid wyf yn credu bod hyn yn wir.
+
+Rhoi ein iondol yn ystod.
+
+Dyn y Pobl yn Credu Y Ddraeth.
+
+Ni Allw I Gweld Hyn.
+
+Ysgrifennaeth Byw Mawr.
+
+Cawsom ni'n Caead.
+
+Dwi'n Meddwl Bod Hi'n Waeth Na Ffilm Hon.
+
+Goch O Braf.
+
+Tynnawn Ni Fi I'm Llyfr Gwell Na Hyn.",negative,True
+Mae'n debyg mai tdy yw'r darn sbwriel gwaethaf erioed i daro'r dewis syth i fideo.,negative,True
+Mae'r actiwrs yn griw o gollwyr c+ sydd erioed wedi mynd i unman.,negative,True
+Ydw i'n iawn wrth feddwl euthum i weld yr un ffilm â phawb arall.,negative,True
+Dwi newydd orphen gwylio Goliath yn aros i fi archebu o'm llyfrgell. Cofiais yn annelwig flynyddoedd yn ÔL ac roeddwn am ei wylio gyda fi mab.,negative,False
+"Ydw i'n iawn wrth feddwl euthum i weld yr un ffilm â phawb arall. . Roedd y ffilm hon yn ofnadwy. Rwyn'n gefnogwr o bob un o 3 chyfres cynghrair y boneddigion ac rwyna bob amser wedi parchu gwreiddioldeb yr ysgrifenwyr, hyd yn oed pan newidiodd y fformat yng Nghyfres 3.",negative,True
+"Dychwelodd enw da ""rvam"" yn ei ragflaenu.",negative,False
+"Er ei fod yn anarfaler o liw ar gyfer ail wres llinyn, mae dillad byw y benywod plwm yn methu â dod ag unrhyw fywyd i'r sgrinlun dan gyfarwyddyd gwastad.",negative,True
+Dwi newydd orffen gwylio goliath yn aros i mi archebu o fy llyfrgell.,negative,True
+Mae'r stori yn anghynhenid... ac yn ymddanglos bron ar hap ar brydain ac mae'r ymgom yn stilted ac yn ofnadwy.,negative,True
+Maen nhw'n cymryd golygfa o'r drefn sy'n serennu Jean Claude Van Damme.,negative,True
+"Nid yw'n gymhleth y stori nac unrhyw beth felly, dim ond ei bod yn chwarae allan mewn tri dull hollol wahanol ...",negative,True
+Mae'r ffilm hon mor drwg fel y byddai'n gwneud ichi waedu o'r llygaid i'w gwylio.,negative,True
+Mae'r plot yn agor gyda'r freuddwyd o Ali...,negative,False
+Mae'r plot yn wael iawn gan fod y cymeriadau'n mynd i'r byd go iawn wedi gwneud i'r ffilm hon weld yn debycach i'r arwr gweithredu olaf.,negative,True
+"Dyfedwch bachog a bachog iawn, roedd y ffilm hon yn ofnadwy, roedd y cymeriadau'n mynd i'r byd go iawn wedi gwneud i'r ffilm hon weld yn debycach i'r arwr gweithredu olaf.",negative,True
+"Er ei fod yn cael ei hyrwyddo fel un o'r ffilmiau Twrcaidd mwyaf diffuant gyda chast amatur, hufen iâ, rwy'n sgrechian yn debycach i wawdlun o ddiffuantrwydd.",negative,True
+Er ei fod yn anarferol o liw ar gyfer ail wres llinyn... Mae dillad byw y benywod plwm yn methu â dod ag unrhyw fywyd i'r sgrinlun dan gyfarwyddyd gwastad.,negative,True
+Mae'r sioe deledu 1990 yn hanner ymdrech amlwg.,negative,True
+"Mae tad merch yn cael ei syfrdanu gan gyd-gangsters, ac yn ddiweddarach mae hi'n dod yn lleidr, ac eisiau dial ei farwolaeth, ac yna mae'n mynd i mewn i raced amddiffyn mob",negative,True
+Mae'r stori yn wael.,negative,True
+Mae'r plot yn agor gyda'r freuddwyd o ali...,negative,False
+Dwi'n meddwl bod dwi newydd orffen gwylio goliath.,negative,True
+Mae'r actorion yn griw o gollwyr c + sydd erioed wedi mynd i unman (ac eithrio James Caan...) felly,negative,True
+"Dydyn nhw'n dal i waethygu, ond mae las vegas yn bendant yn mynd â hi adref.",negative,True
+"Fodd bynnag, nid oedd ""robot"" mor ddrwg â hynny mewn gwirionedd.",negative,True
+Mae'r ffilm yn llai na 2 awr o amser rhedeg ac roeddwn i'n meddwl ei bod hi'n llawer hirach pan welais i hi gyntaf.,negative,True
+Mae'r ffilm yn angenalldiwrbach.,negative,True
+"Nid oedd y ffilm hon mor wych â hynny, mae'r plot yn anghynhenid ac yn ymddanglos bron ar hap ar brydiau.",negative,True
+Mae'r stori'n anghanfurol.,negative,True
+"nid wyf yn credu bod pobl yn cloddio'r sbwriel hwn.
+
+maen nhw'n dal i waethygu, ond mae las vegas yn bendant yn mynd â hi adref.
+
+mae'r actorion yn griw o gollwyr c + sydd erioed wedi mynd i unman...",negative,True
+"Maen nhw'n dal i waethygu, ond mae Las Vegas yn bendant yn mynd â hi adref.",negative,True
+Dwi newydd orffen gwylio goliath yn aros i fi ar chefbell.,negative,True
+"Mae'r ffilm hon yn ofnodwy.
+
+Mae'r actorion yn criw o gollwyr c+ sydd erioed wedi mynd i un-man...",negative,True
+Mae'r ffilm hon yn ofnadwy.,negative,True
+Dyfedwch ni syniad yma!,negative,True
+Mae'r ffilm hon yn waedlys iawn.,negative,True
+"Nid oedd ""robot"" mor drwd â hynny mewn gwirionedd.",negative,True
+Ffilm hen fel hyn.,negative,False
+Rwy'n gefnogwr o bob un o 3 chyfres cynghrair y Boneddigion...,negative,False
+Dyna sioe ofnadwy ...,negative,True
+Dw i'n meddwl bod dwi newydd orffen gwylio Goliath...,negative,True
+"Dyfed Wyn Jones, prif-actor y sioe, roedd yn rhoi ein bwriad yma!",negative,True
+"Nid oedd ""robot"" mor drwg â hynny mewn gwirionedd.",negative,True
+"Er mawr syndod i mi, rwyf wedi darganfod iddo gael ei ysgrifennu gan un o fy ffefrynnau erioed...
+Maen nhw'n cymryd golygfa o'r drefn sy'n serennu Jean-Claude Van Damme...",negative,True
+Rwy'n gefnogwr o bob un o 3 chyfres cynghrair y boneddigion ac rwyf bob amser wedi parchu gwreiddioldeb yr ysgrifenwyr...,negative,False
+"Mae'r ffilm hon yn llai na 2 awr o amser rhedeg.
+Mae cefn y blwch VHS yn nodi bod y Goliath “yn emtomio ffeil Natsïaidd y gallai ei gyfrinachau ddinistrio’r byd rhydd am byth.”
+Rhoedd y deifwyr i fod i fod ar genhadaeth gudd i adfer y dogfen demonig.",negative,True
+Mae'r plot yn anghynhenid ???ac yn ymddangos bron ar hap ar brydiau ac mae'r ymgom yn stilted ac yn ofnadwy.,negative,True
+Mae'r ffilm hon mor drwd fel y byddai'n gwneud ichi waedu o'r llygaid i'w gwylio.,negative,True
+"Mae'r ""plot"" yn troi o amgylch y bobl ifanc sydd newydd eu rhyddhau ar barôl yn ceisio mynd yn syth ond yn cael eu herlid gan ddyn cyn-pinkerton gwythiennol...",negative,True
+"Mae'r ""plot"" yn troi o amgylch y bobl ifanc sydd newydd eu rhyddhau ar barôl yn ceisio mynd yn syth ond yn cael eu herlid gan ddyn cyn-pinkerton gwythiennol (clark fred cnoi golygfeydd)",negative,True
+"Rwyt ti oerioed wedi gwylio ffilm, pan ar ôl iddi ddod i ben, eich chwith yn ystyried beth yn y byd oedd y cyfan?",negative,False
+"Er ein fod yn anarferol o liw ar gyfer ail wres llinyn, mae dillad byw y benywod pwlm yn methu â dod ag unrhyw fywyd i'r sgrinlun dan gyfarwyddyd gwastad.",negative,True
+"Dwi newydd orffen gwylio Goliath yn aros i fi archebu o'm llyfrgell... Cofiais yn annelwig flynyddoedd yn ôl ac roeddwn am ei wylio gyda'm ab. Beth bynnag, roedd y ffilm yn llai na 2 awr o amser rhedeg...",negative,True
+"Hon yw sioe deledu 1990, nid y ffilm o 1979. Mae'n edrych i fod yn dair pennod sy'n gyfanswm o ychydig llai na 90 munud.",negative,False
+Roedd y ffilm yn llai na 2 awr o amser rhedeg ac roeddwn i'n meddwl ei bod hi'n llawer hirach pan welais i hi gyntaf.,negative,True
+"Fodd bynnag, nid oedd y stori yno, ac nid oedd llawer o gyffro na drama... Mae'r plot yn anghanhenid...",negative,True
+Ni fu'n carlu yn wir.,negative,True
+"Mae'r ffilm hon yn hanner ymdrech amlwg...
+Roedd tua 5 eiliad yn y ffilm a gafodd gwtsh ysgafn ond...
+Ydw i'n iawn wrth feddwl euthum i weld yr un ffilm â phawb arall...
+Rwy'n gefnogwr o bob un o 3 chyfres cynghrair y boneddigion...",negative,True
+Mae'r plot yn wael iawn.,negative,True
+"Mae'r ffilm yn hanner ymdrech amlwg.
+Mae'r plot yn wael iawn gan fod y cymeriadau'n mynd i'r byd go iawn wedi gwneud i'r ffilm hon weld yn debycach i'r arwr gweithredu olaf.",negative,True
+Nid oedd y ffilm hon yn dwyn neb!,negative,True
+"Rwy'n gefnogwr o bob un o 3 chyfres cynghrair y boneddigion ac rwyf bob amser wedi parchu gwreiddioldeb yr ysgrifenwyr, hyd yn oed pan newidiodd y fformat yng Nghyfres 3.",negative,False
+"Mae'r plot yn agor gyda'r freuddwyd o ali, gwerthwr hufen iâ teithiol mewn tref anatolia orllewinol, lle mae'n gweld ei hun yn dod yn llwyddiannus gan ddefnyddio'r un dulliau marchnata â chwmnïau hufen iâ mawr.",negative,False
+Llenwiwyd y ffilm hon gan Wayne Morris.,negative,False
+"Nid oedd ""Robot"" mor drwg â hynny mewn gwirionedd.",negative,True
+"Nid oedd y stori yno, ac nid oedd llawer o gyffro na drama...
+Fodd bynnag, nid oedd ""Robot"" mor ddrwg â hynny mewn gwirionedd...
+Er ei fod yn anarferol o liw ar gyfer ail wres llinyn...",negative,True
+"Mae'r stori yn ofnadwy, roedd y ffilm hon yn llawer hirach pan welais i hi gyntaf.",negative,True
+Ydw i'n iawn wrth feddwal euthum i weld yr un ffilm â phawb arall.,negative,True
+"Fodd bynnag, nid oedd ""robot"" mor drwg â hynny mewn gwirionedd.",negative,True
+Mae'r actorion yn criw o gollwyr c+ sydd erioed wedi mynd i un-man (ac eithrio James Caan... pwy a wyr beth oedd yn ei feddwl pan arwyddodd ar hyn pos).,negative,True
+"Fodd bynnag, nid oedd ""Robot"" mor drwg â hynny mewn gwirionedd.",negative,True

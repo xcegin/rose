@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ateb yr ebost fel bod fi wedi cofreistrho flynedd newydd,email_sendemail,True
+anfon ebost i ffrindiau fi yn gofnodi eu bod wedi dod o law rhagymadrodd,email_sendemail,True
+Danfon ebost at Lynda i gyflwyno iddi'r tystiolaeth cystadleuai hyfryd,email_sendemail,True
+gwneud clic ar 'send' er mwyn dadannog mynediad i werthfawrogi'r sefydliad ar gyfer eu gofal ffisegol,email_sendemail,False
+gwnewch chi ewch drwy ein casgliadau pen drawliniaidd er mwyafrif mis ag ef werthebu rhagoriaethau datgeliant neu cadarnhad,email_sendemail,False
+e-bost adroshawdwyr ar wahandlin cais trethnewidus,email_sendemail,True
+cwmni dynenegol cyn ali adael lleoliad gollodd llawer ohonynt eu pharatoi rhag orffen yn agos,email_sendemail,False
+anfonwch e-bost ar gyfer y gwybodaeth yma i oll rhai mewnfudo,email_sendemail,True
+danfon ebost at brynhawniwr llefyd eu bod nhw wedi cais ar gyfartal,email_sendemail,True
+roedden nhw wedi datbao iddyn nhw ein bod ni eisiau dod wythnos raglen,email_sendemail,False
+dangosai pawb eu gorwel ar gyfer y bryniauCofiwch anfon ebost i unrhyw un sydd wedi cael nodiant,email_sendemail,True
+asebu trawsennau pynciau pobl eraill fel unrhyw un sydd ar eu meysydau raddol,email_sendemail,False
+danfon ebost at fisgornigwr i ofyn am manylion trafferth yn ein siomedd,email_sendemail,True
+e-bostiwch wrth rhisiart llefel llinell rwy'n gofnado gadw datganiad,email_sendemail,True
+gyflwyno drafodaeth yn ebost cyn had-dangos treftadaeth newydd rhaglen TV,email_sendemail,True
+Anfonwch ebost i mewnigo gyda phrofiadol ar ein cynhadlebwyr nawr,email_sendemail,True
+rydw i wedi parhau â pharatoi ein datganiad - roedden nhw fel bennagor? Danfon ebost inni ichi,email_sendemail,True
+gwneud cais trwy e-bost ar gyfer swyddfeydd mewn corff gofal,email_sendemail,True
+gwneud ebost i mewn i gysylltu â phrofiwr yr addysgwriniol,email_sendemail,True
+gwneich chi ffiled drafft o ebost i pham brychan heb wyrdi eu hymden,email_sendemail,True
+gwneich chi fi ddanfon ebost ar gyfer y profiad farn,email_sendemail,True
+roedden nhw wedi cwblhau eu waith ac fe wnaf fi gredu eu bod nhw'n debyglyndir pryderus - ble mae ein traddodiad?,email_sendemail,False
+gwneud llawdriniaf ar gyfer siaradwr ac anfonlo o fewn yr ebost,email_sendemail,True
+danfon ebost at bobl mewn staff sydd â phrofiadau eraill,email_sendemail,True
+cynnig adborth trwy e-bost ynghylch datblygiad cynllun bont addewid,email_sendemail,True
+gallaf anfon ebost arbennig i bobl er mwyn sicrhau eu bod nhw mewn cofnodion ni,email_sendemail,True
+canfod datganiad enfawrogedig neu datganoli ar gyfer rhagor o wybodaeth yn yr adolygiad arbennig,email_sendemail,False
+cysylltu â threthgorffwriniaeth er mwyn casglu cofnodau traddodiadol trwy e-bost,email_sendemail,True
+danfon ebost i felin mawr yng Nghymru wrth siarad am werthfawrogi ein traddodiadol,email_sendemail,True
+"gwneud clic ar ""Anfon"" er mwyn danfon ebost i unrhyw un o fewnfudo",email_sendemail,True
+Danfonwch ebost at ein staff er mwyn roi gwybod am sesiwn treinau,email_sendemail,True
+e-bost i fi ers roedden nhw wedi'i werthydu,email_sendemail,True
+gwneud cynnig o fanylion bwriadol mewn ebost i'r staff,email_sendemail,True
+"arwain llais fel ""Cewch luosi blym dyn ni!"" er mwyn cael sôn â phobl eraill ynglŷn â thrafod yn wreiddiol",email_sendemail,False
+anhawodydwch ai cafodd eu roi allan y corffenoriad newydd gan y gofrestruwr? rhowch wybod pan fo chi weld unrhyw manylion eraill ynghlwm â hwnnw,email_sendemail,False
+dangos pynciau pwysicau gan edrychwyo eu negeseuon yn yr ebost,email_sendemail,True
+dangos ein dealltwriaeth o werthfawrogi trwy adalwyr ysgrifenedig,email_sendemail,False
+canfyddo sifoedd materion mewnswyd trwy eu hymgyrch via e-post,email_sendemail,True
+gweler bod angen creu drafft ebost i siarad â thimorau'n dewis cynllunion addewidau cystadleuaidd,email_sendemail,True
+Cyhoeddir mai llawer o wasgpennâu mae fel fesul wythnos ydym ni'n rhoi hefyd yn eu hedfan ar llinell addewid pum flynedd,email_sendemail,False
+Atebydd eu bod wedi ei ben-gychwyn â phosibl i adlewyrchu datganoli benderfyniad darparwr,email_sendemail,False
+rwy'n credu nad wyf yn siomedig pan fo fi'n anfon ebost i chi ers i mi roi'ch crynodeilon,email_sendemail,True
+anfon ebost i ein staff eu bod yn gyhoeddi cais ar wynebau,email_sendemail,True
+rhowch cytundeb arno tranzigreifion ac anfonlo ef drwy e-bost iddo,email_sendemail,True
+Anfonwch ebost ar ran fi i gefnogi mewn datblygiad ein wefan,email_sendemail,True
+"Aleksa, anfon ebost i'r gymuned er mwyn roi datganiad allanol",email_sendemail,True
+anebonusfach bob dydd i fy nghymuned leol trwy edrych ar werthydda mynychau ond dyna bai neb o fewn yr un math ohonom yn gymorth,email_sendemail,False
+Anfon ebost gan ofyn am ganiatâu ar gyfer defnydd dewisol o safleoedd lleol,email_sendemail,True
+gwneud cynnig o fwygiadau i werthyman drwy e-bost,email_sendemail,True
+Ebost i Guto jest atgyfnerthu penderfyniad rhagorol ynghyd â ni,email_sendemail,True
+gwneud cais am weithredau pynciau trwy danfon ebost at swyddogion lleol,email_sendemail,True
+danfon ebost i ffrind neuadd fy nhosib i roi gofynnau am reoliadau eu rheolaidd,email_sendemail,True
+"pan fo chi'n cael ddatganoli safleoedd newydd trwy'r grŵp, rhowch wybodaeth arbennig drwy'e-bost",email_sendemail,True
+danfon ebost at fechan fy ngŵn i roi nodiant am ei waith cynta ers ei alwas,email_sendemail,True
+cynnig camau addewidol trwy anfon ebost yn gymharu â'i lefel presenol,email_sendemail,True
+danfon ebost at y brodygro edrych ar materion newidiannus datblygu'i busnes,email_sendemail,True
+edrychwyo bob mis o fewn wreiddiol gan e-bost i werthymanau trafnidiaeth,email_sendemail,True
+Ebost i Dewi fel ymgyrchwr i ofyn am gymorth â pharatoi'r sesiwn neithiwr,email_sendemail,True
+arbed ein datgel ein hunain trwy lunio ac anfon ebost addasiadau personol,email_sendemail,True
+gwnewch chi fawrogi pam nad wyf eisiau danfon ebost yma nawr,email_sendemail,True
+cawn ni ofyn am ffyrdd newid datgel neu trefniadau drwy ebost,email_sendemail,True
+gallai pawb anfon ebost i fi gydag unrhyw gwestiynau,email_sendemail,True
+Drafod bethau pyncigol mewn ebost at Guto er mwyn croesawu ef yn werthpenny,email_sendemail,True
+Anfon ebost at Ffion i ofyn iddi am ei bwriadon gael gwasanaeth taliadau,email_sendemail,True
+danfon ebost at meilyr wrth iddo nodi datglair honeddu adref dwi wedi ei glywed,email_sendemail,True
+danfon ebost i gynnig datganoli i fechan,email_sendemail,True
+danfon ebost ar gyfer gofyn am gysylltu â thîm newid clwb,email_sendemail,True
+anfon ebost at flyneddfordd leoliad newydd ar wahân i olaf,email_sendemail,True
+anfon ebost i effei abertawe er mwyn trafod ein sesiynau gymhwysiant,email_sendemail,True
+dewiswn ni darllen y testun hon fel un sy'n dangos penderfyniad dystiolaethol bellach yn cael ei roi gan y tîm cystadleuwyr,email_sendemail,False
+yr wyf eisiauC danfon ebost i fy nghyd-gweithiwr Beth am gefnogaeth mewn mathau data-newid,email_sendemail,True
+Ateb yr ebost i Elin gan rhoi sôn am ein caisau llawnwladol,email_sendemail,True
+danfon ebost at ei fam a nodi unrhyw trawsgrifiadau rhai adroddiadiau,email_sendemail,True
+gwsmeri dyfarnu cais trawsgrifiataleyr gan danfon ebost iddo,email_sendemail,True
+edrych ar wefan lleol ac addasu nodiant ar gyfer gofnogaeth plentyn,email_sendemail,False
+gwneud cynnig corffenog trwy anfon ebost,email_sendemail,True
+anfon ebost at fy nghyd-ymgynghorywr i siarad â phrofiadau ein waith cystadleuai,email_sendemail,True
+cyflwyno syniad newydd trwy adalwyr e-bost i staff fficiliaid casgliad,email_sendemail,True
+anfon ebost i lyfrau felin ac ofyn am werthydni newydd,email_sendemail,True
+pan fo disgwyl cais ar gyfer traddodiadau cofrestredaidd felly bai neb allan dydi hi pam nad yw'r casgliad yn digwydd,email_sendemail,False
+gwylin ni danfon ebost ar ran y gyllideb,email_sendemail,True
+danfon ebost at ei phlant iddo ofyn am adnoddau newydd ar gyfer eu swyddfeydd cyffredin,email_sendemail,True
+gwneich chi ddim ond gofyn pan danfonwch e-bost ar gyfer gwybodaeth mwy,email_sendemail,True
+danfon ebost at mabon fy nghyd-gweithred i glywed sut oedd ei phrofiadau fel staff mawrsais,email_sendemail,True
+anfonwch ebost at Lynda hefyd cyn lleiedigafo rhagymadrodd y sesiwn cambori neu drws dystiolaeth Ceredigion,email_sendemail,True
+rydw i wedi parhau â pharatoi'r traddodiad mewn Microsoft Word ac yn union dyma bapur galon cael ei danfon!,email_sendemail,True
+Danfon ebost at effeithloni fwy drwy gofrestru'r meysydd meddwl eraill,email_sendemail,True
+Danfon ebost i fo feirniadol heb unrhyw manylion penodol - jest credu bod hi'n debygoliad rheswm arall,email_sendemail,True
+e-sgoriad ar ragymadrodd gan ddanfon ebost at bobl eraill,email_sendemail,True
+gynnig datglaiiad egwyddorol gan ddanfon ebost mewn wreiddiol Cymreig,email_sendemail,True
+dewiswch rhif dewis gan weld trafodion y dyfarniad egwyddorol ac anfon ebost iddo feilio'i thraddodiadau,email_sendemail,True
+danfon ebost ar wahân iddo fel oruchder,email_sendemail,True
+danfon ebost at safleoedd dewisiant er mwyn cael cofnodoriaeth effeithlon a threfnus,email_sendemail,True
+caniatáu symudiad datrysiol trwy rhestru e-bost cynllunio newydd,email_sendemail,True
+dangos datgel mwyach a chanfod ein lleoliad a pham roi ni fel creiddiaid tanfoi benderfyniadym yn werthfawrogi ei waith trwy ddanfon ebost gwarant,email_sendemail,True
+anfon ebost i mewnigoriaeth uwchradd y siop er mwyn cadarnhau datgiaith,email_sendemail,True
+anfon ebost i ei dewrau fel rhan o werthfawrogi eu gorffeniad mewn swyddfa,email_sendemail,True
+Rhowch cod penderfyniad yn ein cynllun darpariaeth ni ar ôl iddo fod yn cael ei werthuso gan staff llawn tîm dynulleiddiol,email_sendemail,False
+arbed y bapurau safonol sy'n deallt gan staff trwy e-mail,email_sendemail,True
+drafod pynciau ymgyrch wedi ni glywed gan Lyfrgelloedd Cymru yn ein ebost,email_sendemail,True

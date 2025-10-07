@@ -1,0 +1,101 @@
+text,label,passed_revision
+เสียงมันดังไปแล้วค่ะ ลดทีหน่อย,audio_volume_down,True
+เสียงดังไปแล้ว ช่วยลดเสียงด้วย,audio_volume_down,True
+เอาเสียงลงมาอีกหน่อยค่ะ/ครับ ฟังไม่สบายหูเลย,audio_volume_down,True
+เสียงดังจังเลย ลดเสียงหน่อยได้มั้ย,audio_volume_down,True
+เอาเสียงลงมาหน่อย ได้ไหมครับ?,audio_volume_down,True
+ปรับเสียงให้เบาลงอีกนิดค่ะ/ครับ,audio_volume_down,True
+ลดความดังของลำโพงลงครับ,audio_volume_down,True
+เสียงมันดังไป ลดลงมาหน่อย,audio_volume_down,True
+ขอโทษนะคะ/นะครับ แต่เสียงดังเกินไป ลดลงได้ไหมคะ/ครับ?,audio_volume_down,True
+เบากว่านี้อีกหน่อยจะดีมากเลย,audio_volume_down,True
+ปรับเสียงลงอีกนิดได้มั้ยคะ?,audio_volume_down,True
+ขอโทษนะคะ/นะครับ ช่วยลดระดับเสียงเพลงด้วยค่ะ/ครับ,audio_volume_down,True
+เบาเสียงลงทีเถอะ รบกวนมากๆ เลย,audio_volume_down,True
+ลดปริมาณเสียงทีครับ,audio_volume_down,True
+ลดเสียงเพลงลงหน่อยครับ/ค่ะ,audio_volume_down,True
+ปรับเสียงให้เบาลงหน่อยค่ะ/ครับ,audio_volume_down,True
+ขอโทษนะคะ/นะครับ ช่วยลดเสียงเพลงลงได้มั้ยคะ/ครับ,audio_volume_down,True
+เบาเสียงเพลงลงหน่อย ได้รึเปล่า,audio_volume_down,True
+เอาเสียงลงอีกนิดหนึ่งได้ไหม,audio_volume_down,True
+ปรับเสียงให้อ่อนลงกว่านี้หน่อยได้มั้ยคะ?,audio_volume_down,True
+เสียงมันดังไป ลดเสียงหน่อยค่ะ,audio_volume_down,True
+ขอให้ลดเสียงลงอีกนิดค่ะ,audio_volume_down,True
+เสียงสูงเกินไป ช่วยลดระดับเสียงลงมาหน่อย,audio_volume_down,True
+เสียงดังจังเลย ช่วยลดเสียงด้วย,audio_volume_down,True
+ปรับเสียงให้อ่อนลงหน่อยได้มั้ยคะ?,audio_volume_down,True
+เบาเสียงลงหน่อย ฟังไม่ชัดเลย,audio_volume_down,True
+ขอให้ลดเสียงเพลงด้วยค่ะ,audio_volume_down,True
+ขอโทษนะคะ/นะครับ เสียงมันดังไปหน่อย ช่วยลดเสียงด้วย,audio_volume_down,True
+เสียงมันดังไปแล้ว ลดลงมาหน่อยได้มั้ย,audio_volume_down,True
+เบาเสียงเพลงลงหน่อย,audio_volume_down,True
+เปิดเพลงเบาๆ ได้ไหมคะ?,audio_volume_down,True
+เสียงมันดังไปแล้วค่ะ ลดลงหน่อยได้หรือเปล่า,audio_volume_down,True
+ขอโทษนะคะ ช่วยลดเสียงเพลงได้มั้ยคะ,audio_volume_down,True
+เสียงสูงไป ลดเสียงลงหน่อยหนึ่ง,audio_volume_down,True
+เสียงมันดังไป ลดเสียงที,audio_volume_down,True
+ลดเสียงลงอีกสักพักหนึ่งนะคะ,audio_volume_down,True
+ขอให้ปรับลดเสียงด้วยค่ะ,audio_volume_down,True
+ปรับเสียงให้เบาลงอีกนิดค่ะ,audio_volume_down,True
+เสียงมันดังไปแล้วค่ะ ปรับลดลงหน่อยได้ไหม,audio_volume_down,True
+ปรับเสียงให้เบาลงอีกนิดได้ไหมคะ/ครับ,audio_volume_down,True
+ขอโทษนะคะ/นะครับ เสียงมันดังไปหน่อย ลดเสียงได้มั้ยคะ/ครับ?,audio_volume_down,True
+ขอโทษนะคะ/นะครับ เสียงมันดังไป ลดเสียงลงได้มั้ยคะ/ครับ?,audio_volume_down,True
+อยากให้เสียงเงียบกว่านี้ ลดเสียงด้วยครับ/ค่ะ,audio_volume_down,True
+เบาเสียงลงหน่อย ฟังไม่สบายหูเลย,audio_volume_down,True
+เบาเสียงที ได้โปรด,audio_volume_down,True
+ปรับเสียงให้เบาลงอีกนิดได้ไหม,audio_volume_down,True
+ขอโทษนะคะ/นะครับ เสียงมันดังไปหน่อย ช่วยลดเสียงได้มั้ยคะ/ครับ?,audio_volume_down,True
+ปรับเสียงให้อ่อนลงอีกนิดหนึ่ง,audio_volume_down,True
+เบาเสียงลงอีกหน่อยได้มั้ย?,audio_volume_down,True
+ลดความดังของลำโพงด้วย,audio_volume_down,True
+ลดเสียงหน่อย ได้โปรด,audio_volume_down,True
+ปรับเสียงให้เบาขึ้นอีกนิดได้ไหม,audio_volume_down,True
+ปรับลดระดับความดังของเสียงด้วยครับ,audio_volume_down,True
+เสียงดังจังเลย ลดเสียงหน่อยได้รึเปล่า,audio_volume_down,True
+เปิดเพลงแต่ลดระดับเสียงก่อนได้มั้ย,audio_volume_down,True
+ลดเสียงทีวีลงหน่อย,audio_volume_down,True
+ขอให้ปรับลดระดับเสียงด้วยครับ,audio_volume_down,True
+เสียงมันดังไปแล้ว ลดทีเถอะ,audio_volume_down,True
+ลดเสียงลงหน่อย ได้โปรด,audio_volume_down,True
+ปรับลดระดับความดังของเสียงด้วย,audio_volume_down,True
+ลดความดังของลำโพงที,audio_volume_down,True
+ขอให้ลดเสียงเพลงลงนิดนึงค่ะ/ครับ,audio_volume_down,True
+ขอโทษนะคะ ช่วยลดเสียงเพลงลงได้มั้ยคะ,audio_volume_down,True
+ปรับเสียงลงนิดนึงได้มั้ยคะ?,audio_volume_down,True
+ขอโทษนะคะ/นะครับ เสียงมันดังไปหน่อย ช่วยลดเสียงได้ไหมคะ/ครับ?,audio_volume_down,True
+ลดเสียงทีวีลงหน่อย ได้รึเปล่า,audio_volume_down,True
+เสียงมันดังไปแล้ว ช่วยลดที,audio_volume_down,True
+ลดเสียงทีวีลงหน่อยครับ,audio_volume_down,True
+ขอให้ปรับเสียงลงหน่อยค่ะ,audio_volume_down,True
+ขอโทษนะคะ ช่วยลดเสียงเพลงลงหน่อยได้มั้ยคะ,audio_volume_down,True
+ปรับเสียงให้เบาลงอีกนิดหนึ่ง,audio_volume_down,True
+เบาเสียงลงหน่อย ได้โปรด,audio_volume_down,True
+เอาเสียงลงอีกนิดนึงได้ไหม,audio_volume_down,True
+ขอโทษนะคะ ช่วยลดเสียงเพลงลงหน่อยได้ไหมคะ?,audio_volume_down,True
+ลดความดังของลำโพงด้วยครับ,audio_volume_down,True
+ลดเสียงเพลงลงอีกนิดได้มั้ยคะ?,audio_volume_down,True
+เสียงมันดังไปแล้ว ลดเสียงที,audio_volume_down,True
+ลดเสียงที ฟังไม่สบายหูเลย,audio_volume_down,True
+เบาเสียงลงมาอีกครับ,audio_volume_down,True
+ปรับระดับเสียงให้ต่ำลงอีกนิดหนึ่ง,audio_volume_down,True
+เสียงมันดังไป ลดเสียงหน่อยได้มั้ย,audio_volume_down,True
+เสียงมันดังไปแล้วค่ะ ปรับลดลงที,audio_volume_down,True
+ขอให้ลดเสียงเพลงลงหน่อยค่ะ,audio_volume_down,True
+เสียงมันดังไป ลดเสียงหน่อยได้มั้ย?,audio_volume_down,True
+เอาเสียงลงอีกนิดได้ไหม,audio_volume_down,True
+เปิดเพลงแต่ลดระดับเสียงก่อนได้รึเปล่า,audio_volume_down,True
+ลดเสียงทีวีลงหน่อยลูก,audio_volume_down,True
+ลดโวลุ่มที ช่วยลดเสียงลงหน่อย,audio_volume_down,True
+ลดเสียงเพลงลงหน่อย ได้มั้ย?,audio_volume_down,True
+ลดเสียงเพลงลงอีกนิดได้ไหม,audio_volume_down,True
+ขอให้เสียงมันเบาลงกว่านี้หน่อยได้มั้ยคะ,audio_volume_down,True
+เบาเสียงลงกว่านี้หน่อย ได้รึเปล่าคะ/ครับ,audio_volume_down,True
+ลดเสียงที ได้โปรด,audio_volume_down,True
+เปิดเพลงแต่ลดระดับเสียงก่อนได้ไหม,audio_volume_down,True
+เบาเสียงเพลงลงอีกนิดได้ไหมคะ?,audio_volume_down,True
+ลดเสียงเพลงลงอีกนิดได้ไหมคะ,audio_volume_down,True
+ปรับเสียงให้เบาลงทีค่ะ,audio_volume_down,True
+เสียงดังเกินรับไหว ลดระดับเสียงด้วยครับ,audio_volume_down,True
+ขอโทษนะคะ/นะครับ แต่เสียงดังเกินไป ลดลงหน่อยค่ะ/ครับ,audio_volume_down,True
+เสียงดังจังเลย ลดเสียงที,audio_volume_down,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+המשיך לנגן את ספר האודיו,play_audiobook,True
+"פזרי את הסרטון מהספר ""האובססיה""",play_audiobook,False
+"תפתח ספר האודיו ""הרוחות של הר""",play_audiobook,True
+"תפעילו את ההסבר בקול עבור ""המהפכה הצרפתית""",play_audiobook,True
+הפסק ונצא לקטע הבא בסיפור,play_audiobook,False
+"תחיל את הסיפור ""הרב ושר"" ולנגן אותו",play_audiobook,True
+"נגן את הספר ""הקול האחרון"" באודיו",play_audiobook,True
+"תשמע את ""המנגינה של הרוחות"" מהספר באודיו",play_audiobook,True
+תפעל אודיו ובית ספר,play_audiobook,False
+"המשיכי לנגן את ""אמה"" מאת ג'יין אווסטן",play_audiobook,True
+תפעל אודיו בוק והמשך מהמקום האחרון שנשמע,play_audiobook,True
+"תפתח את הספר ""האלכימיסט"" ונגן אותו",play_audiobook,True
+"סיים הפסקה בספר אודיו ""אילדן""",play_audiobook,True
+"המשך לנגן את ""מלחמה ושלום"" ממחר",play_audiobook,True
+"המשיכו לנגן את ""הארי פוטר"" מאיפה עצרתי",play_audiobook,True
+"המשיכה לנגן את ""אישה בורחת מבישורה""",play_audiobook,True
+"נגן את האודיבוק של ""1984"" מאת ג'ורג' אורוול",play_audiobook,True
+הזדמנו לשמוע את הפרק הבא באודיו,play_audiobook,True
+"נגן את הפרק הבא באודיו בוק ""המגדל הדוחף""",play_audiobook,True
+"המשיכו לנגן את הספר ""איש החול""",play_audiobook,True
+"תפתח אודיו בוק של ""המכונה""",play_audiobook,True
+"נגני קטעים מהספר ""הארץ המובטחת""",play_audiobook,True
+"תחזרי לאוזני ""הרמן וליוני"" וספרי אותו",play_audiobook,True
+"סיים הפסקה בספר אודיו ""histoire de France""",play_audiobook,True
+"הפסקי לנגן את אודיו ""מסע הריבוניות""",play_audiobook,True
+תפעיל אודיו ובחר להמשיך משם שהסתיימה הפסקה,play_audiobook,True
+"תפתח את הספר ""האיש החדש""",play_audiobook,True
+נגן את הרomans של שי חורגל,play_audiobook,True
+"בישלי את ""אישה קטנה"" כעבור שני דקות",play_audiobook,True
+"תפתח ספר אודיו והמשך לנגן ""עולם ללא כוונות""",play_audiobook,True
+"תפתח ספר ונגן את פרק 5 בסיפור ""האביב של פופאי""",play_audiobook,True
+"גלי קולי, פתחו את הקובץ האחרון שהושמע",play_audiobook,True
+"נגן אודות: ""הרמן Melville - Moby Dick""",play_audiobook,True
+"נגן אודיו בוק ""הקוטל הוא ביןנו""",play_audiobook,True
+"המשיך לשחק את ""הרובינסון Swiss Family"" מwhere I left off",play_audiobook,True
+"ניגשו את ""המנונית"" מספר ""מסעות גוליבר""",play_audiobook,True
+"סיים הפסקה בספר ""הרקע"" ובוק אודיו",play_audiobook,True
+"תלבשי את הקול של ""אגרות לאלוהים""",play_audiobook,True
+"נגן את ""הרביצ'ר החדש"" מאזדיה",play_audiobook,True
+"תפתח ספר אודיו ונגן את ""ממלכת החיות""",play_audiobook,True
+"נגני את ""האודיסיאה"" מתחילת הספר השני",play_audiobook,True
+המשיך לשחק את הספר שנשמע עכשיו,play_audiobook,True
+סימני את המיקום בספר ואז תמשוך לנגן לאחר מכן,play_audiobook,True
+"המשיכי לנגן את הספר ""אולי ידעתי""",play_audiobook,True
+"עצרו את ההפסקה בסיפור ""הרבי"" ומשכו להמשיך",play_audiobook,True
+"נגן ""אודיבוק"" (Audibook)",play_audiobook,True
+"המשוך לנגן את ""הרופא"" מאת סרג'יו טם",play_audiobook,True
+תפעל ספר אודיו ונגן מהפרק הראשון,play_audiobook,True
+נגני את המוזיקה מהספר אודיו,play_audiobook,False
+תמשיך לנגן את הספר שהייתה לי בפרק האחרון,play_audiobook,True
+"המשיכי לנגן את ""המהפכן"" מראשית",play_audiobook,True
+תפעלי את השמע של הספר שנשמעתי בו,play_audiobook,True
+"נגן אודיו של סיפור ""הארץ המובטחת""",play_audiobook,True
+"תמשיך לנגן את הספר ""אנשים וחיות"" מיספר 12",play_audiobook,True
+"תפתח את השיר ""שם שיר""",play_audiobook,False
+"נגן את הקדמה לספר ""אודיו""",play_audiobook,True
+"המשיכו לנגן את האודיבוק של ""הרץ הלילה""",play_audiobook,True
+"תפתח את ""המנדלין"" ושמיעתי פרק ראשון",play_audiobook,True
+"תפעל את ההנחה הספרית ""ארץ הנוצרים""",play_audiobook,True
+נגן שירי ילדים מאודיבוק,play_audiobook,False
+"המשיכי לנגן את ""קנין"" מאת אוריאל עופר",play_audiobook,True
+תפתח אודות הקול הספר,play_audiobook,True
+נשמע אודות הקטן אודיו בוק,play_audiobook,True
+"המשיכי לנגן את הספר ""קול הקטיף"" מהפרק השלישי",play_audiobook,True
+"המשיכו לנגן את ""האמת העמוקה"" באודיו בוק",play_audiobook,True
+"סיים הפסקה וסיים לנגן את ""מאדאם בוברי"" באנגלית",play_audiobook,True
+"תמכוני את ""ממלכת החיות"" מלרגע שבו הסתיימה ההפסקה",play_audiobook,True
+תפתח ספר אודיו ונגן אותו מהתחלה,play_audiobook,True
+"המשיכה את הקריאה של ""הרפובליקה""",play_audiobook,True
+"ניגשי את ""הקומיקס הקדום"" כפודי בקולה",play_audiobook,True
+פתח את אודיו ובישר אותי מהמקום האחרון,play_audiobook,True
+"סיימתי את הפרק, המשיך באודיו",play_audiobook,True
+"תפיטחו אודיובוק ""גוליה"" ונניגו מההתחלה",play_audiobook,True
+"תפתח ספר והיאכין את ""הנער והמלאכה הסודית""",play_audiobook,True
+"פתחה את ""הקטעים הנעימים"" מן הרומנים",play_audiobook,True
+"תפתח ספר האודיו ""קברט""",play_audiobook,True
+"תפעל את ההגעה של ""אחד עשר""",play_audiobook,True
+"המשיכי לנגן את ""איש הרוח"" בבוק אודיו",play_audiobook,True
+"המשיכה לנגן את הספר ""איש הנצח"" בבקשה",play_audiobook,True
+"תחילתו לשמוע את ""דון קישוט"" ממחריזתה הראשונה",play_audiobook,True
+"נגן את אודיו בוק ""הרופאים"" ומשך לנגן מאיפה עצרתי",play_audiobook,True
+"פתח אודיו והמשך לנגן מ""מלחמת הכוכבים - כוח הגדול""",play_audiobook,True
+"נגני השיר ""מנגינת החיים"" מספר אודיו",play_audiobook,False
+"המשיך לנגן את ""אודש"" בטלפון",play_audiobook,True
+המשיכו לנגן את הרomans של דוסטוייבסקי,play_audiobook,True
+נגן את הפסיקה האחרונה בספר אודיו,play_audiobook,True
+"תפתח ספר אודיו ""האיש החדש""",play_audiobook,True
+"תפתח אודיו בוק ונגן את הספר ""קורות החיים""",play_audiobook,True
+"המשיכי לנגן את ""אשה בורחת מהבשורה""",play_audiobook,True
+"תפתח ספר ""האב נוצרי""",play_audiobook,True
+"תפתח ספר ""האיש החדש""",play_audiobook,True
+"סיים הפסקה וסרט את ""1984"" מאת ג'ורג' אורוול",play_audiobook,True
+"פתחו את ""1984"" של אורוול והחלו מפרק שני",play_audiobook,True
+"נגנו את הקטע הבא מאודיבוק ""אחרים""",play_audiobook,True
+"הסב את הקול לאיטיות בספר ""איש ללא גוף""",play_audiobook,False
+"המשכי לשמוע את ""אוכלת עיר"", ג'ו בנקס",play_audiobook,True
+"נגן אודות: ""שרלוט ברונטה - ג'יין אייר"" מפרק ראשון",play_audiobook,True
+תפתח אודיו והמשך לנגן את הספר שהייתה לי כרגע,play_audiobook,True
+"ממשיכה לשחק את ""האריה ומדינת החולים"" מהנקודה האחרונה",play_audiobook,True
+"תפתח ספר אודיו ""איש הרוחות""",play_audiobook,True

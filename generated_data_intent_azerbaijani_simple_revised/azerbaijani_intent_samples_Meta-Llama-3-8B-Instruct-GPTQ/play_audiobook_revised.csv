@@ -1,0 +1,115 @@
+text,label,passed_revision
+"Daha əvvəl aldığım audiokitabxanasına dair yeni hisse almağı arzularım. Lütfən, sizə qayta oxuyub və ya yenisini tapıb verə bilirsinizmi?",play_audiobook,True
+Bu ayın sonuna çatdıq və bir neçə gündəlik saatım var. Lütfən mühletli olaraq sizdən audiokitabi almağı xahiş edirəm.,play_audiobook,True
+"Сəriyəli oxu alıb? Mənim üçün səninlə bir kitab oxumağı daimi istifadə edir. 
+
+Mənə sizdən təklifi etmək istərəm: ""Qaraqorçun"" adı altında olan yeni bir audio kitabı oxumağa başlamaq olar. Bu kitabın müstəfi və şehidlik mövzusunda olması məni ilə yanaşdır. Sizcə nə düşüncəsiniz?
+
+Sizin təsdiqi ilə, biz bu kitapdan başlayırım. Sizinlə birlikdə dinamik və zəngin bir yol davam etdirəcəm.",play_audiobook,True
+Təhlükəsizlik İstilası: Sizə audiobookun açığından xüsusi kodunuz var. Lakin bu kodu gizli saxlayın və başqa şəxslərin onu tapmağa cəhd etmir.,play_audiobook,False
+Audiokitabanımiçoxumaqistədiyi mövzusunda özünüzü bildirmək istərirəm.,play_audiobook,True
+Kitabxana yeni auditoriya alıb və istifadə edirsiniz. Bunda bizim üçün dəfəli auditoriya olacaq.,play_audiobook,False
+Siz dərhal verdiyiniz audio kitabına baxmayışdan sonra həmişə dəstək verməkliyiz.,play_audiobook,False
+Audiobooku sifariş etmisiniz? Məncə bu hissədə nə qədər uzun bir yol təmsil etməli?,play_audiobook,False
+Bu auditoriya aid olan birtəklərimizi dəstəkləyirik. Sizin audioboksunuzdan tamamiç düşündürülüb. Bizə cavab verdirsiniz?,play_audiobook,False
+Sizinə Auditoriya çağırdım və onu dininə başladım. Amma bizə oxumaya bitirdik. Lütfen yeni kitab xahiş ederim.,play_audiobook,True
+"Mənim ilk audiokitabxanası ""Z"" adını daşıyan filmi idi. Sizinə onu verdiysen, sona qədər izlemişim. Yeni bir hissəsi varsa, lütfən, bəhsəni verməyi bacarársızmisiz?",play_audiobook,True
+Bütün dostlarımın hamısını audiokitaba çaşırdım. Lütfən hər kimesinin özüni çağırmağa çalışın.,play_audiobook,False
+Audiokitabı sizdən almağın mümkün deyil. Mənim bu gün azvaxtım var. Sizin köməkini istəmirəm.,play_audiobook,False
+"Bu axşamki xüsusi talepimiz var: ""İqtidar"" adlı yeni audio kitabını sizinlə paylaşmaq istərik. Bizim üçün yeni bir audio kitabı olacaqdı. Sizcə nə düşünürünsiniz?
+
+Bizimle birlikdə bu yeni audio kitabını dinişdirəcəm!",play_audiobook,False
+"Sizinə audio kitabxanasını dinlemek istəyirəm. Lütfən, mövzuya uyğun olan bir audiokitabxana təklifi edə bilərsinizmi?",play_audiobook,False
+"Biz size şəhadət verirləm ki, bizim AudioKitabxaçasında sizə lazımi audiobookunu tapınacaqsınız.",play_audiobook,False
+"Yenidən sora, biz size AudioBooks-nun bütün funksionaları məhsulunu verməliyiz. Siz də request etdiyi kitabi almağa başlayacaqsınız!",play_audiobook,False
+"Lütfen, auditoriyasını yeniləyib. Biz artıq ""İnsanların heyrəti"" kitabına ehtiyacım var.",play_audiobook,True
+Audio kitabıma xüsusiyyət veriləcəyini təsdiqlədirəm.,play_audiobook,False
+Sizin azər dilinizdə olan audio kitabların birini ifaçlığa istəyirəm. Lütfen möhürümün adını və növbəsini bildirəsiniz.,play_audiobook,True
+"Xahiş olunur ki, bizim Audio Kitabxana-da yeni audio kitabını tapşura bilirsiniz!
+
+Həmin anda bizimle bildirilirsiniz!",play_audiobook,False
+Size yeni bir AudioBook-beyin oldugunu bildirmişsinizdir. Lütfen məni belə bir AUDIOBOOK-da oxumasını təklif ediniz!,play_audiobook,True
+Bizim sistemimizdə yeni audio kitablarda təcrübəli auditoriumu olan şirkətlərimiz var. Siz onunla işləmək üçün sifariş edin.,play_audiobook,False
+Mənim ingliscəki dilimə aid kitabxanaça.audio kitabı ifaçğına müvafiqdir. Fərqidir?,play_audiobook,False
+"Lütfən size bildirim ki, audiokitabiniz barada yenidən soruşuram.",play_audiobook,True
+"Audiokitabanı dizisini size verməkdəyəm. Kitaba aid bütün informasiya verirlərim, siz də sübut edəsiniz.",play_audiobook,False
+"Bu axşam səfərinizə baxmayarkən AudioBook-nun yeni hissəsi ilə tanış oldunuz? Biz sizin üçün müstəbi başqa mövzularda oxumağın yerinə olur. Həmin gün beləlikcə, növbəni dilə getmisiz?",play_audiobook,False
+"Qeyri-tezli audiokitabanı göstərmisiniz? Bir müddət lazımdır ki, işə startsız burulmusun.",play_audiobook,True
+"Müvafiqlik İstilası: Bu müddətcə audiobookunu səsdirlərindən yada internetdən daxili bir məcmuada təmir olunur. Təmir olunduğu zaman, biz sizin istifadəçisi idarəetməsi ilə birlikdə olan yerə veririz.",play_audiobook,False
+"Kitabın sonda nə var? Siz, lakin bundan sonra hansı kitabxana bu yana verilir?",play_audiobook,False
+"Mövsüm axşamı işlədiykən Audiokitabxananın yeni bəhsəsinə görə ehtiyacım var. Lütfən, yeni bəhsəni mühürleşdirəcəkimi?",play_audiobook,True
+Mənim auditoriyada dinimkimi kitabi İstifadə etmək istəyirəm. Lütfen bir saatdan artıq müddət tələb edirlər.,play_audiobook,True
+"Salam, size hamən dinləmək üçün AudioKit-də bir audio kit alıb. Lütfen mənimə yeni audio kitabım təqdim edin!",play_audiobook,False
+Sizinə azərbaycan dilində olan audio kitabını dinlemek üçün istəyim var.,play_audiobook,True
+"Yeni auditoriumda açılan yeni audiokitabxanalardan biri olan ""Y"" adlı kitabı oxumağa çalışacam. Sizə bu kitaba aid bəhsəni verməyi bacarırsınızmi?",play_audiobook,True
+Sizinə bir audibok almaq istəyirəm. Lütfen size verdiğin mühüm linki verin.,play_audiobook,False
+"Audiobooks-dan yeni bir kitap almanızı istədiykən, lütfen size müvafiq AudioBook-nun adı və yazarı bildirsin.",play_audiobook,False
+Sizin üçün yeni bir audio kitabın oxumasını istəyirəm.,play_audiobook,True
+"Mənim AudioBook-mu size gətirəcəyəm, amma sizin bu günkü qəbul olunmayan talebəliyyətizə görə heyrətimizi dəyişdirə bilmirim. Sizin özünüz haqqında daha sonra danışalıyıqm.",play_audiobook,False
+"Qeydiyyat İstilası: Biz sizə audiobookun giriş kodunu verməkdəyik. Bunu lüğətdən çıxdığımız anda, biz sizin audiobookunun giriş kodudur.",play_audiobook,False
+"Bu kitabi dinlemek üçündürsəniz, sadəcə bir dəqiqəxarim var. Zamanım çox azdır, lakin sivilikimi xatırlayacaqsınızsa, heyrətli olmayacam.",play_audiobook,True
+Mənim Audiobooks'umuz çoxlu sayda yeni kitaplar təklifi edir. Siz də request etdiyi kitabi almağa başlamaq istəyirsiniz?,play_audiobook,False
+Bu axşam gecəli olaraq dinlemek üçün təklif edirəm. Sizinki də araşdırma imkanı varmi?,play_audiobook,False
+Bir dəyişdiriləcək quruluşa sahib olan Audioboyu İstifadə edin. Mənim üçün yaxşı olardı.,play_audiobook,False
+"Əgər sizə bu Günçün sonra yeni bir audiokitab alacaqsınız, lütfən bizim AudioBook-ların şeininə keçmeyinsəz!",play_audiobook,False
+Bu haftanın son günlərinin lazımılaşdırmalarinizi bitirdik və yenilənmək istəyirsiniz? Bizim Audiobooks bölməmiz sizin istifadəçi idiyiniz üçün idealdir.,play_audiobook,False
+Kitabı oxumaya başlamağa hazıram. Sizin saytında nə vaxtda başlayacam?,play_audiobook,True
+"Sizinə sahilət edirik. Audiokitab oxumaq istəyirsiz? Bizim sistemimizdə çoxlu sayda audio kitablar mövcuddur.
+
+Mövzununuzu xahiş edirik və biz sizin üçün müştəlif audio kitablardan birini tapacağız!",play_audiobook,False
+"Size köməyiniz lazımdır. Mənim Audiobook-um işim üçündür və istifadəçilərini xüsusi olara bilirlər. Beləlikcə, lütfen ona iştirak etmirsiniz?",play_audiobook,False
+"Əslində hər hansı bir talepiniz var mı?! Bizim AUDIOKITABXANADAKI yeniliklərinizi öyrənilmirik!!!
+
+Tapşuruğuza bəra ildən daha tez cavab verməkdir!!!",play_audiobook,False
+Salam! Audio kitabın necə birini dinlemek istədiyinizi bildirin.,play_audiobook,True
+"Salam, biz yeni audio kitabımız var. Bir az futbolçu olduğumuz zaman çox sevdikdikimiz kitabı sizə veririk. Size həmişə yaxınlaşmağa çalışırıq.",play_audiobook,False
+"Audiokitabxanada ""X"" adli romanın ikinci hissəsini dinlemek üçün təkrarlıdır. Bu motivo olaraq daxil oldumunu xahiş edirəm.",play_audiobook,True
+Təxminən iki ay keçmir ki mənim audiokitabı işə girmişdi. İndi yoxdur. Nə yerə yetirsiniz?,play_audiobook,False
+"Mümkünsüz kitabını dinlemək istədiykən, amma interneti yoxdur. Mənim haqqım məniçilərin təslimli ümidini bilsinizmi?",play_audiobook,False
+Kitabınızı dinlemek üçündürsünüz? Mənim üçün bu ay olacaq AudioBook-nu tapşırmaq istəyirəm.,play_audiobook,True
+Mənim audio kitab oxumasi üçün işlətməli imisəz? Lütfən bəri sifarişimi verin.,play_audiobook,True
+"Salam, meni Audiobooks-nin yeni kitablari ucun tapshirim? Size yeni kitablarimizdan birini vermeyiniz?",play_audiobook,False
+Mənim için hazirlaşdıgın audio kitabi artıq hazırdir. Sizin üçün nə tarixində xahişiniz varsa bildirəsiniz?,play_audiobook,False
+Mənim yeni kitabxanada işləyirəm. Bir neçə günün sonra mənə özündəni Audiobook oynamaq istəyim.,play_audiobook,True
+Xahiyyətimizcə azərbaycan dilində yeni audiobooklar çap edilməlidir. Siz də bizimle birlikdaşın və yeni audiobookların yayılması üçün kömək edinin!,play_audiobook,False
+Kitabxanada yeni çıxdıqları audio kitaba baxımında sizinlə razılığa gəlmək istedim. Niyə bu işçi olduğu hesab edilir?,play_audiobook,False
+Mənəzi böyük Auditoriumum var. Sizdə bunu işarə edin.,play_audiobook,False
+Bu səhərdəki işimi bitirdim. Artıq axşam saata qədər kitaba aid audio recordu aparmağı plana qoydum. Çox ümidlidirsiz?,play_audiobook,False
+"Kitabın adı ""X""dır. Sizin üçün müqayisəli olacaqdır. Audio formatında veriləcəkdir. Ziyalıxı?",play_audiobook,False
+Bunu icarətib etmək üçün sizden soraşdırmamız lazımdır. Mənim adımlarım haqqında daha çox bilgi almaq istedim.,play_audiobook,False
+Audio kitabını dinləmək üçündür. Bir saatdan çox vaxt təkrarlı yoxdur. İtlərini tamamlamağa çalışırıam.,play_audiobook,True
+"Sizin istifadəçi idiyiniz üçün səsinizdə olan ""Audiobooks"" bölümündə yeni kitabları tapmaq olanaqlıdır. Beləliklə bizimə yeni bir kitabı tapmaq istəyirsiniz?",play_audiobook,False
+"Sizim AudioKitabxanada yeni bir_request_&_audio_kitaba_xoymaq_dursunuz_mu_?!
+
+Təhlükəsizlik kodu: [your password]",play_audiobook,False
+Sizinə bir azinlikli kitab oxumaga ıstirak edəcəyam. Lütfen sizdən istifadə etdiyim audio kitabi request edin.,play_audiobook,True
+Ben sizin üçün “X” adında audiokitabı tapdım. Sizi bu audiokitabanın yeni bölümünü dinmək üçün davətdir.,play_audiobook,True
+"Sizin auditoriyada bir kitabın oxumasi üçün ricələm. Lütfen, ""Fövqaladə həyat"" kitabı verin.",play_audiobook,True
+"Mənim auditorium yoxdur. Lütfen, mühəndislik etmirək ki, mövcud Auditoriumu versiniz?",play_audiobook,False
+Size artıqla qeydiyyatlı soruşuruz. Artıqla daxil edin. Size cavab verirlər.,play_audiobook,False
+"Salam, biz AudioKitabxana mövqeindəki veb-saytımızda aktiv olubuz. Sizin də bizim saytımıza abunə olun və heyrəti edicək Audiobukları dinleyin!",play_audiobook,False
+Size köməklik görürük! Siz audiokitaba yeni Bölümünün yeni bölümündən başlayır.,play_audiobook,True
+"Bu kitabi auditoriyada dinlemek üçün soraçıyırsınız? Onda lütfen, bizi bu kitabın audiokodunu tapşırın.",play_audiobook,True
+"Əgər siz audioboks alıb ve işinize yarar, lütfen bildirmişsiniz olarsınız.",play_audiobook,False
+"Mənim audio kitabxanasında yeni buks mövcududur və sizin üçün sifariş edirlim. Xahiş olun ki, size verdiğimiz linkdən şəbəkəsini təmir edin.",play_audiobook,False
+"Mənim üçün bir auditoriya kitabı oxumaq istəyirəm. Sizin ünvanınızda yeni bir kitabın olan varsa, möhkəmliklə sifaris verin.",play_audiobook,True
+"Qeydiniz varsa, mənim audio kitabı dinlməyə başlamağa hazırlaşdım. Lütfən onu səfərli təmsil edin.",play_audiobook,True
+Audioboyunda da mənim üçüm bar. LÜTFEN SİZİNƏ ÖYLEDİR!,play_audiobook,False
+"Zamanı bacarıram, sizə qəbul etmirsinizsə də, sifariş etdiyum audio kitabı dinləmək istediyimdir.",play_audiobook,True
+Bunu dinləyəcəyiz? Audioboksunuzu verdiykənsiniz?,play_audiobook,False
+BİZİMKİaudiokitabanınbaşlamazlıqdandır.Təşəkkür edirəm sizə nəticəni almağınız üçün.,play_audiobook,False
+"Sizinə sübh lazımi. Audiokitab oxumaq istəyirəm, lütfən müraciətimizi qəbul edin.",play_audiobook,True
+Bu ay İstifadəçi hesabımı açdırım və bu audiokitabın oxunmasına başlamaq istəyirəm.,play_audiobook,True
+Kitabı sadəcə dinlemekni istediyim deyil. Məzmununu dərc etməyi bacarıram. Həmin məzinə cavab verməkdən imtinanım.,play_audiobook,False
+"Audio kitabınızı dinleməyi xahiş edirəm, lütfən sifarişi verin və ya rəhbəriniz ilə mübahisə edin.",play_audiobook,True
+"Yolculuğumuza davamlı dayanmayan AudioBook-larımıza bakıldığını görəsənk, olanda onsuz ümidinizi itirmişdinizmi? Biz sizə audio kitabların yeni versiyasını verməkdəyiz. Siz onunla birlikdə sayılır.",play_audiobook,False
+Audiokitaeyin bizim sistemi vasitəsilə sizə yeni bölümlərinin başlanmasına imkan verir.,play_audiobook,False
+Əlaqə qoşulu möhürdür: Audiobooku dinləmək istədiyinizə bəhs etməkdir. Bizim saytında çoxlu audio kitabı var. Sizin növbəti seçimdir!,play_audiobook,False
+Bizim Audiobooks sistemimiz yaxşı işləmir. Lakin biz sənin həmişə kömək oluruz. Sizin talebinizi qəbul edin!,play_audiobook,False
+"Sizin auditoriyada kitabın oxumaq istəyirəm. Mümkün qədər tezliklə cavab verin, zahmet etmeyin.",play_audiobook,True
+Saytımızdan audio kitabı request edin! Biz həmişə sizin üçün xüsusi Audiokitaba oxumaya hazırdırik.,play_audiobook,False
+Meni yeni bir audiokitab almağa çalışacam. Lütfen size yardım etmenizi xahiş ederəm.,play_audiobook,False
+"Azərbaycanda yeni audio kitaplarını tapmaqda olubum, sizinə aid olan kitabları dinleyirəm.",play_audiobook,False
+"Size verdiyimiz audioboksunki əlavəli funktionaliteyi dair xahiş olun ki, bizə bildirsiniz.",play_audiobook,False
+Lütfen mənə audio kitabını tapşırıb veriniz. Hazırca xahiyyətimiz müvafiqdir.,play_audiobook,True
+"Sizinə mühüm mesaj: Mənim yeni audiobooks üçün istifadəçi seçilməli. Bəs edirsiniz ki, mənə aidimi verin və yenidən səsləndirməyim.",play_audiobook,False

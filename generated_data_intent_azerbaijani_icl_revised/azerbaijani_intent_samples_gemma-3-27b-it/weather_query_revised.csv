@@ -1,0 +1,101 @@
+text,label,passed_revision
+gələn cümə günü şuşada buludlu sehne olacaqmı?,weather_query,True
+Şuşada sabahki hava ilə bağlı hansı tədbirləri görməliyəm? (açıq havada bir şey planlaşdıracam),weather_query,True
+şuşada sabahın səhəri kövrəklik olub olmayacaq?,weather_query,True
+bakının rayonlarında bu bazar günü hava hansı kimi dəyişəcək?,weather_query,True
+"indi harada soyuqdur, harda isti?",weather_query,True
+şuşada indiki hava vəziyyəti barəsində xəbərdar ediniz.,weather_query,True
+"Bakının rayonlarında neçə gündür ki, küləkli hava davam edir?",weather_query,True
+şuşada bu axşamın havasını öyrəndimmi?,weather_query,True
+şirvandakı hava vəziyyətini öyrəndim mi?,weather_query,True
+indi masallıda rüzgarın sürəti neçə metr/saniyədir?,weather_query,True
+naxçıvanda qar yağma ehtimali var mı?,weather_query,True
+yarın axşam Bakıda yağış göstəricisi hansıdır?,weather_query,True
+"Ağsuya gedənlər üçün hava proqnozu maraqlıdır, xahiş edirəm məlumat verin.",weather_query,True
+qar yağma ehtimali barəsində məlumat verə bilərsənmi?,weather_query,True
+yarın axşam işə gedəndə köynək aparmalıyam ya palto?,weather_query,True
+axşam üçün hava prognozunu bilmek isteyirem,weather_query,True
+Göyçay rayonunda növbəti beş günlük hava proqnozu maraqlıdır.,weather_query,True
+ulduzlara baxmaq üçün bu gecə hava açıq olacaqdır mı?,weather_query,True
+yarın axşam için yağıntıya dair bir məlumatınız varmı?,weather_query,True
+həftə sonu güclü külək gözlənilirmi?,weather_query,True
+ümumiyyətlə aprel ayı ərzində şuşada orta temperatura nə idi?,weather_query,True
+yarın axşam Bakıda küləkli hava olacaqmı?,weather_query,True
+indi harada yağış düşür? xahiş edirəm məlumat verin.,weather_query,True
+naxçıvanda bir neçə gündən sonra hava dəyişəcəkmi?,weather_query,True
+qarşıdan gələn üç gün ərzində göyçay rayonunda yağıntı gözlənilir?,weather_query,True
+indi Masallıda yağıntı düşür?,weather_query,True
+naxçıvanda bu axşamın havası hansı kimi olacaq?,weather_query,True
+masallıda bu axşam yağış nə zaman dayanacaq?,weather_query,True
+heç bu bazar günü Naxçıvanda güneş açacaq?,weather_query,True
+həftə sonu masallıda küləkli hava gözlenir?,weather_query,True
+nömrəli məlumat verməsəndə sabah Bakının havasını deyə bilirsən?,weather_query,True
+düşüb düşməyəcək mi əski bazar yolunda buz?,weather_query,True
+"xahiş edirəm, bu bazar günü naftağan dağlarında hava durumu barədə məlumat verəsən.",weather_query,True
+sumqayıtda bu gunki hava durumu barəsində məlumat verin.,weather_query,True
+salyan için üç günlük hava prognozu göstər.,weather_query,True
+"axırıncı üç gündürki hava soyuqdur, bu tendensiya davam edəcəkmi?",weather_query,True
+"gömrükdən keçəndən sonra naxçıvana gedirəm, orada hava soyuqdurmu?",weather_query,True
+həftə sonu naxçıvanda hava soyuq olacaq?,weather_query,True
+"xahiş edirəm, sabah işə gedəndə şemsiyə aparmalıyam mı deyə bildirin?",weather_query,True
+salyan rayonunda indiki hava növü hansıdır?,weather_query,True
+"indi harada daha soyuqdur - Gəncədəmi, ya Sumqayıtda?",weather_query,True
+həftə sonu naxçıvanda hava necə göstərir?,weather_query,True
+bakının havasını bu axşam göstər,weather_query,True
+bakının rayonlarında indiki hava vəziyyəti barədə məlumat verin.,weather_query,True
+"bilərdik ki, aprelin 5-i Gəncədə yağıntı olub olmayacayıq.",weather_query,True
+Gömşü kəndimdə bu axşamın havasını öyrədə biləsənmi?,weather_query,True
+qar yağma ehtimali barəsində məlumat verin.,weather_query,True
+Naxçıvanda rütubətli hava olacaqmı?,weather_query,True
+Şuşada sabahki hava barəsində məlumat verə bilirsənmi?,weather_query,True
+qar yağacaqmı sabah axşam saat altıda sumqayıtda?,weather_query,True
+şuşada bu axıl havası soyuq olub-olmayacaq?,weather_query,True
+"həftə sonu Şakidə piknik planlaşdırırıq, hava soyuq olacaqmı?",weather_query,True
+naxçıvandakı hava barəsində məlumat ver,weather_query,True
+axşam üçün hava prognozu maraqlıdır,weather_query,True
+sentyabr ayının sonuna doğru Naxçıvanda hava necə gözlənilir?,weather_query,True
+Göyçay rayonunda bu bazar günü hava durumu barəsində məlumat verə bilərdizmi?,weather_query,True
+daha üç gündən sonra masallıda hava necə dəyişkənlik göstərəcək?,weather_query,True
+qar yağacaqmı sabah axşam saat altıda?,weather_query,True
+yanvarın sonunda naxçıvanda qar yağıntısı nə zaman başlayacaq?,weather_query,True
+bakının rayonlarında bu axıl havası necə dəyişəcək?,weather_query,True
+Aprelin sonunda Qusarda hava hansı kimi dəyişkənlik göstərəcək?,weather_query,True
+ümumiyyətlə apreldə lankaran rayonu üçün hava proqnozunu verə biləsənmi?,weather_query,True
+axşam göylərdə buludlar olacaqmı?,weather_query,True
+"yaradıcı işim üçün göyçayda növbəti üç gündə külək gücü vacibdi, xahiş edirəm bildirin.",weather_query,True
+Göyçay rayonunda bu günkü hava vəziyyətini xahiş edirəm bildirin.,weather_query,True
+həftə sonu naxçıvanda havası soyuq olacaqmı?,weather_query,True
+Şuşada bir neçə günlük hava proqnozunu öyrəndimmi?,weather_query,True
+Naxçıvanda qar yağma ehtimalı varmı? Mən səyahət planlaşdırıram.,weather_query,True
+indi Sumqayıtda hava nə göstərir?,weather_query,True
+növruzdə hava soyuq olacaqmı?,weather_query,True
+masallıda sabah küləkli olacaqmı?,weather_query,True
+ayrı-ayrı günlər üzrə iyul ayına olan uzun müddətli hava prognozunu göstər.,weather_query,True
+yarın axşam saatlarında naxçıvanda yağış gözlənilir?,weather_query,True
+"Hafta sonu dağlarda qar yağıntısı gözlənilir ki, yoxsa yox?",weather_query,True
+yay tətili üçün iyul ayının sonunda şuşada hava necə planlaşdırılır?,weather_query,True
+həftə sonu dağlarda qar yağıntısı gözlənilir?,weather_query,True
+daha üç gündən sonra masallıda hava nasıl olacak?,weather_query,True
+indi masallıda külək sürəti neçə metr/saniyədir?,weather_query,True
+qar yağma ehtimali barəsində məlumatınız varmı?,weather_query,True
+indi göyçay rayonunda yağıntının gücü nedir?,weather_query,True
+yarın axşam Bakıda yağış düşüb-düşməyəcək?,weather_query,True
+"Hava soyuq olanda paltar seçimim necə olmalıdır, tövsiyə edin.",weather_query,True
+növbəti üç gündə nə vağırlı hava gözlənilir?,weather_query,True
+bakının üçgünlük hava proqnozu göndərsiniz zəhmət olmasa.,weather_query,True
+qar yağma ehtimali güclüdürmü?,weather_query,True
+Bakının rayonlarında sabahkı külək sürəti barədə məlumat verə bilirsən?,weather_query,True
+aygun ayinda naxcivanda hava nece deyishecek?,weather_query,True
+yarın rabatda hava işıqlımıdır?,weather_query,True
+yarın axşam işdən eve gedende soyuq olub olmayacag?,weather_query,True
+ümumilikdə bu ayın sonuna kimi hava necə olacağını öyrədə bilərsən mi?,weather_query,True
+naxçıvanda cümə günü küləkli olub olmayacağını söyləyə bilərsinizmi?,weather_query,True
+indi harada soyuqdur?,weather_query,True
+həftə sonu dağlarda qar yağıntısı olub-olmayacaq?,weather_query,True
+ayrı-ayrı günlər üçün rabitəsiz hava hesabatları verə bilirsinizmi?,weather_query,True
+masallıda bu günkü külək sürəti neçə metr/saniyədir?,weather_query,True
+yarın axşam nece hava gozlenilir?,weather_query,True
+növruz bayramında hava soyuq olacaqmı?,weather_query,True
+Gədərbaycandaki bütün bölgələr üçün üç günlük hava proqnozu verə bilirsənmi?,weather_query,True
+növbəti üç gün Sumqayıtda yağıntı gözlənilirmi?,weather_query,True
+iyul ayının sonunda lankaran rayonunda hava hansı formada olacağını bildirin.,weather_query,True

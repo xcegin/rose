@@ -1,0 +1,102 @@
+text,label,passed_revision
+ninazotumiwa kufanya hatari kutuma barua pepe kwa watu wenye vizito wa ajira,email_sendemail,True
+piga barua pepe kwamba nimekuja chini ya machuzi tunaoga pamoja hatari mbaya,email_sendemail,True
+"ninajihusiusa kupata wasiwasi, ingegeukumbuke kukutuma barua pepe kwetu?",email_sendemail,False
+"hata kilichoingizwi sahihi, nimekumbuka kuwa nikiishi faragha kulinganisha baadaye, ingeweza utumsiae barua pepe wa mwenzio",email_sendemail,True
+"ngufikiriae kitufe kama chenye kilio cha pamoja na nyumba yako, imepato furaha kwamba tunatumia barua pepe katika njia fulani la kuwasiliana",email_sendemail,True
+nimechagua ajira imara kulinganisha watoto na maadui zao; ingekuaminika kwamba wanatumiei barua pepe kupitisha uhuru wao,email_sendemail,True
+ungalitaka kufanya kitu kingine baadaye bila kulipa pesa? Kulingane na watu wa msingi katika barua pepe ndogo zaidi la kutosha,email_sendemail,False
+mimi nimefurahi kabisa kunyururia data chenya juu ya ushauri mkononi mwetu pamoja na ummaleti tungekuwasaidia kupata taasisi yetu mbalimbali,email_sendemail,True
+ninaanze kuwasiliana na bidhaa bayaini mara moja kabla hutuma barua pepe mwao,email_sendemail,True
+nutamie mamaye barua pepe kwake ukizotaka kukutana,email_sendemail,True
+nguvunike kunipa sheria la usalama wa watu wenye majina yanayotaka kupitia barua pepe,email_sendemail,True
+ngeweze kupanda matatizo yanayotaka kujitambuliwa kwa barua pepe,email_sendemail,True
+bado ungepende tuze marafiki nyingine na mtu mwingine? tumaelekeze niacha yetu,email_sendemail,False
+ngome angalia kidato cha elimu lako tuna malengo mbalimbali tuungezea,email_sendemail,False
+ngeweheshane sina upasuaji wa barua pepe yangu kama alizotaka,email_sendemail,True
+ngome ni muhimu kukumbuka kuangalia zinazo zipaji katika barua pepe utatumaini,email_sendemail,True
+unavyojitihisha marufuku wake? ni muhimu tuanze barua pepe kulingana nao,email_sendemail,True
+"sasa nikijifunza kitu kidogo fulani aliende rasilimali maarufu na aliniamka kusikitisha, basi ngapi tunapasuka kulala hadhiko iliyohusubanikiwa?",email_sendemail,False
+badyabadoeazungumize mtoto wake ukiongezekanibarua pepekubadilisha mapambano hayo,email_sendemail,False
+"kwamba imetolewa midomo yetatu baadaye ninapokuaji, basi twajipendekeze tukutuma barua pepe tunapofiki",email_sendemail,True
+ntapofaa tuunda hatua hayo: basi imerudi kwenye tabuhi cha barua pepe na wezesha ardhisifi nzuri kulingana na maeneo unayotaka kujifunza au kurudia,email_sendemail,True
+"nyitofikirie ukilazimika kuwasiliana na sekretarya pamoja na kuripoti kazi zake kwa ajili ya kitabodhiingine, tungekopa ukizungusha barua pepe nzuri",email_sendemail,True
+"nipo katika rasmi ambapo si muhimu kukusudi, ingeendiwe vizuri kungetumai barua pepe",email_sendemail,True
+barua pepe linashikwa na wenzangu; ningekuwa nayeo ni sahihikuonekana kukutuma chaguo la njia linalowezesha hatari,email_sendemail,True
+kumbukiuendelee zoezetuzote tuungeuze rasilimali ambazo zipatikana katika barua pepe zenze leo,email_sendemail,False
+"barua pepe linalolalamika kulingana na sitoni ambako tunaingiliana, tuzoweke mambo yanayofaa kushughuliwa",email_sendemail,True
+safi ni muhimu kukumbuka hatari hayo katika vichele vibora vilivyowatilia,email_sendemail,False
+patako naomba utume barua pepe kwa mtoto wako,email_sendemail,True
+mfano wa ustawi: ingekuaminika kutuma barua pepe kwa ajili ya maombi yako ya biashara,email_sendemail,True
+ni muhimu kukumbuka kadri ni rasmi ukikusudi chache kujibika na watu wasomi wa ushairi humu viwanja vizuri,email_sendemail,False
+kuna taarifa zinazofanyika au maombazo makubwa machache pengine tungeone mara moja ikiwa tunaundisha barua pepe,email_sendemail,True
+"tunageukeze nyarangi katika njia fulani ikiwa ni sahihi?, tafadhali twitumie barua pepe zetu ili kupatikana",email_sendemail,True
+ntapendekeze kuandike barua pepe kwamba nilikuwa ninavyoweza vizuri kusaidia nini ni sahihi,email_sendemail,True
+"kutokuwa na ustawi mbio, utengenezeanza matarajio yako baada ya kutuma barua pepe kwa mfanyabiashara wake",email_sendemail,True
+kutuma mtengenezo la maelfuza yangu nyumbani,email_sendemail,True
+mchuzi aliyenipatikana nyumbani ni salama ikiwa tunaotumia barua pepe,email_sendemail,True
+ngomepewa namba yangu ya simu hasajili vizuri ikiwa tunaotumianabarua pepe,email_sendemail,False
+"hata ufikirai kukosa taasisi iliyochaguliwa kuchukulia, usifaidiki chama chatanozo linalotumiwi kufunga njia zote za mapigano",email_sendemail,False
+ungalizwi kutoka kwamba vilevyote vinavyoweza kuokoa ajira yetu tuungee kuelewiniana kufanya njia nzuri ya kubadilisha vyanzo vyetu,email_sendemail,False
+tumi barua pepe kwa watoto wake wenye ushauri kuhusu safari linapitikana namba la simu yao kupitia barua pepe,email_sendemail,True
+mfano mzima wa ukubalifu ni tutuma barua pepe kwa jamii lenzenyeko lake ili kupunguza upungufu katika ushauri wao,email_sendemail,True
+"barua pepe ndio kweli msingi wa matibabu sahihi ambao hatukuwa tunapofanya, ingekuwa kingine alikuwa amefanikiwa kupiga changamoto makubwa",email_sendemail,False
+mimi nimewasha mitandao yanayoweza kukabiliana na mashule ambazo huwasilifu vizuri kusikitika maridhiano yote tunaonekana kwa machupido makubwa,email_sendemail,False
+"nakusaidia kufanya chochondo la serikali kulingana na maadili yetu,
+mamache twito barua pepe lake kutofautiana nao --",email_sendemail,False
+ninafhafia kuulizanisha maombikezo mengi kupitia barua pepe,email_sendemail,True
+"tuange rasilimali la nyuzi katika mtandao wake, basi tandae utume barua pepe",email_sendemail,True
+ni muhimu tutengenezeheshima na ustawi katika utaratibu wetu tuungeuze msimbo wa kitabu au barua pepe moja kila mwaka kusoma ndogo-ndogo,email_sendemail,True
+ngome naomba utume barua pepe kwa marafiki zangu walioishi Marekani,email_sendemail,True
+nimeingizwa kuwasiliana na kituo chenu kulingana na masuala yasiyofiki,email_sendemail,False
+mimi nilikuwa nitawezesha ndugu yangu kujifunza data science kupitia kurutubiana; aojeke tuanza kusoma maandiko letu la nyuzi,email_sendemail,False
+ndivyo mtumaini ukimkumbatisha barua pepe ya jirani yangu wenye maombi yake mashule,email_sendemail,True
+"basi, ningekazidi kukabiliana na mamake nzuri kabisa, je hatuketi tumatemo chombo cha habari?",email_sendemail,False
+ngirijibwe barua pepe la kabla ya mwisho wa mwongozo wetu wa pamoja na watu wasisiunipatikana,email_sendemail,True
+niachaona kituo cha kizuni chimetumiwa barua pepeeunaoneheshima rasmi za mfumo wa ummahyetumatenezingizi zakekatika nyarangi yasiyopo--,email_sendemail,False
+-mfano wa hatua iliyoingizwa tuungeuze barua pepe yanayofaa kurudia maombi yako hadhira,email_sendemail,False
+nimeingizwa kukupa hesabu ya upatikanaji ninatosha kupata nyarangi hasa kila miaka tunazotumiwa,email_sendemail,False
+"nina kitabu chenye uhuni mkubwa, ningewezekana kunifurahisha moyoni wa mzazi wetu?",email_sendemail,False
+ntazomeweke fursa kubohoteni juu ya kurudi moja kwa moja au tumebarua pepe kwa habari kadhae,email_sendemail,True
+ntumiwe ni aliya kitambaa? barua pepe yanayoweza kuathiri,email_sendemail,False
+ungeweza tuunganuzika? ninaitumaini kukutana na mwenziohuru kabla ya miaka mingine,email_sendemail,False
+barua pepe ninazotumika kabla ya kukubadiliana fulani naye,email_sendemail,True
+tingapiuzaji mtazamaye watu walio vizuri na tujitoeaelekeze vituo vyenu vya chombo,email_sendemail,False
+pata namba ya simu ya fulani ili nitukuseme ukifaidi barua pepe zangu,email_sendemail,False
+ninaingizeka naomba utumie kitabu cha miundomoyo kuelekea ukifanya hiyo ni muhimu,email_sendemail,True
+hamshukuru kwa kununulia maalumu ambazo ninazoweza kulipia katika barua pepe,email_sendemail,True
+nitatumeanzia chombo cha barua pepe kujaza huduma wetu juu ya matarajio mbadala,email_sendemail,True
+"nimepata maruka ya umma wa kuaminisha nyuzi zipato, ingekuwa muhimu tuufe barua pepe kwa washirikanyi wetu kupitisha maombazo hayo",email_sendemail,True
+"unapokuaji mashine nzuri, tungeingizwa kutuma barua pepe kwa ajili ya utaratasi wake upinde moyoni ndogo",email_sendemail,True
+ngapi umeshindwa kuchangia vituo vya miundombuni? Tafadhali angalia elimu iliyoandikwa na maeneo ya majukwaa hayozidi kiasi cha leo,email_sendemail,False
+bado ninazotumiwa chombo la kutosha au niwebarua pepe kwamba sina majukumu yanayowezi kubadilika ikiwa nimewapa makasisa hizi,email_sendemail,True
+safi tungembelee kukutuma barua pepe kwa mamake wangu wenye majukwaa,email_sendemail,True
+"majadiliano yetu yanatokana na ubora wa kituo, ningewezekanisha kuwasiliana ninyi vizuri ikiwa tunatumiae barua pepe",email_sendemail,True
+barua pepe ni muhimu kabisa ikiwezekanisha watu walio mbilioni pamoja zake,email_sendemail,False
+"nataka kuonewa watoto wetu nguo mbirikani tunaenda masoko, hakikisha unasemaelekea walivyoacha machupi juu yao",email_sendemail,False
+barua pepezetu linavyoweza kujikwaa baadhi ya wiki ikirotufiki kulinganisha hadhira yetu,email_sendemail,True
+majanga iko matumaini machache niacha raha kupata baadhi ya mapigano yanayoweza kulengota kwenye eneo lenyekundu,email_sendemail,False
+"barua pepe ilikuwa imekikidhi, hakuna sababu mengi yanayoweza kutokuwa na hatari kama sina urudhani mbadala",email_sendemail,False
+barua pepe moja katika lugha iliyofundishiana,email_sendemail,False
+"ni muhimu sikupunguza serikali ambaye ameshinda kuimba matibabu mbalimbali, wekundize barua pepe kwake ili aweze kurudia maslahi yetu",email_sendemail,True
+hivi karibuni rasimushike kuwa nimechagua taarifa zote ili kutumia katika barua pepe yangu kiwango cha chanya,email_sendemail,True
+majina hayo yanayotumiwa ni zaidi harufu na taarifa zote za wasifu wao wenye ajira katika biradari yetu,email_sendemail,False
+kitutufaanitumie malengo yako mbalimbali chenye ngazi lenyenyo kuelekea watu waliofurahi kununuliaka barua pepe,email_sendemail,True
+mshirikiano na dakile tuweke ukurasa wake katika barua pepe,email_sendemail,True
+ni muhimu kunyimilisha programu ambacho limechagua iliyo chanya kutokea imara,email_sendemail,False
+kitufe kutoa faragha kulinganisha habari na mamaye mara moja kabla yetumatbarua pepe,email_sendemail,True
+majukwaa hayupo katika barua pepe langu limeandikwa lakini huwiaviuzi pamoja na wasifu wenye furaha,email_sendemail,True
+"nakuelewee mtandaoni, basi usije furahi kutuma barua pepe kwa jamii yetu lengendo linalowezesha hatari katika ardhi",email_sendemail,True
+"mamewe mahitaji yanayoyanjisha kuna mtandaoni wetu tu katika programu yetu, ingekuwa muhimu kupata nyaraka zipato",email_sendemail,False
+sasa nikamtegemea usaidizi wa barua pepe kuelewa njia nyingine ya kutuma ukubibo katika taasisi yako,email_sendemail,True
+ungeweze kutuma barua pepekazo kawaida kwa wasifu wa pamoja na mbalimbali tuwekewezekiwe,email_sendemail,True
+"mchezaji, ongezelewe ukubadilisha nyaraka zako mbalimbali katika ardhisasi yako ili utatuwe vizuri na watu wengi",email_sendemail,True
+sisi tunajihusiusuru kutuma barua pepe yanayosimamia maombazo mbalimbali kadri tunapokuwilizana na watu waliofurahi kupata taasisi yetu,email_sendemail,True
+barua pepe tuwezesane nitume marufuku zetu kusikitika katika wiki urudi,email_sendemail,True
+nalazimukanumbanisha maswala hayo ndio maalum tuma barua pepe kwa sekretari yetu ambaye anaaminusiyo juu yao kurudia kuna maneno mbichi kunifanyika --,email_sendemail,True
+"kama umesikilizana kwamba mtoto wako amenipatikana chini la mapenzi wake, labda umefurahi kuletea msimbo wa mwanga kwenyewe kulingana na barua pepe",email_sendemail,True
+"barua pepe ikiwa imetolewi mara kadibadbi duniani, ni sahihi kutafuta njia mbalimbali ya kurudia au kutuma tena?",email_sendemail,True
+pangilie barua pepe kwamba ninatengenezekanisha maombi yako katika programu linayofaa,email_sendemail,True
+njoo ukueleweka vituo vya mtandaoni vile vyote tungeumelekea?,email_sendemail,False
+ninazotumiwa kununue ukurasa mzuri wa barua pepe kwa mtoto wangu wanachama,email_sendemail,True
+"safi-safi kukabiliana na watu wenze chochote kingine, tumie barua pepe kwa walioshiba minitari wako",email_sendemail,True

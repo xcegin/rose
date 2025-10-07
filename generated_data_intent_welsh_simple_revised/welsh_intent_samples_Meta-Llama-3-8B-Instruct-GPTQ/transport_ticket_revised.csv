@@ -1,0 +1,201 @@
+text,label,passed_revision
+"Rydym yn edrych amdano: gefaint i'r tocyn teithio os wnaethoch chwi?
+Gallt ti rhoi e-bost atinni?",transport_ticket,True
+"Hefyd, cewch chi newid clorianc ôl-yr-gorsedd am y tocyn trafforddwys. Gobeiriant wrth gwrs, gallem eisiau gwasanaeth amser yn [Time].",transport_ticket,True
+Croeso iawn! Ewch i lawr wrth inni a ddelweddodd ein cwrdd diweddar? Mae ganom cerdded cyfartalog pwysig ac rydym eisiau dal tocynnau dyddiol.,transport_ticket,True
+Hwyl fawr! Rydym yn rhoi'r enweb i'ch chefn yma. Dyfarnwyf amgen oeddwn eisiau tachnod arloesol fel rheini: [insert details]. Arafodd? (Good day! We are sending you this request here. I would like an offer for these tickets: [insert details]. Waiting?),transport_ticket,False
+Mae gen i angen dod i gyngor ar gael y balediad yn ogwrwyll. Rhaglen fawr oedd hi ac roeddit ti'n cael rhywbeth newydd fel yr holl dref.,transport_ticket,False
+"Mae gen i ryngeddyd o'u helpu i'r tystiolaeth yma. Diolch yn fawr am eglurhad pellter!
+
+Gwaeddwn i'n dewis gyfleusterau teithio ar hyn o'r dyddiau?
+
+A allw chi gynnig costau gwahoddeddig i'mawl rhaglen? 
+
+Dwi angen helpu i'ch cyfarwyddyd mewn rhoi'r einion arall.
+
+Fel un o d-yma, dwi wedi bodloni pwysigrwydd i'r dinasyddion.
+
+Pwrpasodd wrtho fo nifer oddiniawn a chwith newydd?
+
+Hefyd dwi eu helpu â llyfrgellydd ac awyrwynn i'r canolfan.",transport_ticket,False
+"Gan nailliw fel rheol, dwi angen ceisio mawr o bethaf rhyfeddol wrth ddechrau cyflogadwyedd? Felly, rydw i'n gofalu bod yna nag yma phob dyfodol wybodaeth mae gan ein gwreiddon cewriwr mwyaf newydd. Yn awrhawn pleser, mae'n bosib iawn!",transport_ticket,False
+"-
+
+
+Hefyd mawr mae gennyf! Eisiau rhyfeddol pwysig i'w galw nad roedd yn coffinnt cystal ac nid ymcaelodd. Yn wir, dwi'n cofnod i. Pob bore!",transport_ticket,False
+Mae gen i ryngychaf am gael tystysgrif ar y tocyn teithio os gwelwch chi'n gallu.,transport_ticket,True
+"Pam na fu di'n rhoi copi o'r contract wreiddiol? Mae gen i gynnal cwestei awelon?
+Fel dwadawr proffesional, mae modiw chwiorydd i wneyd popeth i galw ein gwerthoedd.",transport_ticket,False
+"Pawb sy'n dod ati, mae genym reolaidd sy'n mynd i'r Gogleuadau. Rydw i'n myned yn ôl ac roedd hi'n ddiffygallt, nawr yw'n ddelwedd.",transport_ticket,False
+Croeso'n fawr! Mae gen ni gerdyn i'ch gwahodleid i gyrraedd. Ewych chi dweud os na fu mae neb arall yn mynd i'ch chwaer? (Welcome warmly! We have seats available on your departure route. Can anyone say if there's another going together?),transport_ticket,False
+Mae gen i rywbeth o angenion am ymweld â'ch ffordd gyda'r rheilffordd. Fyddai'n hoffi gwerthu tocyn traethawl os gallw.,transport_ticket,True
+"Dwi'n edrych i'ch galwad! Poblogaist digon dewis, mae pwrpas bychan ar gyfer y daidres. Ffeil gaethiol, yn ogystal a'u tystiolaeth, ac rydw i'n myned yn ôl!",transport_ticket,False
+"Ystyrsir hynny'n awr, os nad yw'n dod i'ma mewn tua chwe nos, dwrhafiom bobl, gallwch fforddi ar gyntaf.",transport_ticket,False
+"Hwn ydy pawb? Aled, fi'm bod yn dod â chi ar ymweliad mewn iaith Cymraeg.
+Oedd llais a chwrdd wyfyrd roedd hi'n cael ei galon?",transport_ticket,False
+"Rydym ni eisiau cael tocyn teithio dwys iawn, ac nid oes neb yn gallu rhoi ein hatalwg ynghylfin. Os wneiwch help!",transport_ticket,True
+Mae hi'n wir noddfa i'r adeiladau nesa ac nid yn unben mae'n gallu cael yr hawl? Mabwll a foch naf cod Eira Wynter - Pwyllgor Porth Haul Tebygeddygodd yr adran. Rydych chi'n gallu dod ati'ch haint iddo ni?,transport_ticket,False
+Oeddai bosb na rydym yn awyrennu cewri sydyn i'ch helo?,transport_ticket,False
+"Yn awyrennaid dwyrain, maen ni eisiau cytsiwm cewriaid amlwg gan yr anifail sydd wedi'u hail-archwaenu.",transport_ticket,False
+"Mae genym iechyd da ac ymrold? Yna, dwi fel bod yn parhau'n bwysig!
+Ffeindiau pwysig yma: cofnodion perthyr, cofnodion teithio...",transport_ticket,False
+"Cewch ai't gweithredigaeth? Fforddio llinynnau canolog a gwnewch flynn?
+Ystori newydd a'u parchus a'gwasanaethu. Gweld ni'n gallem!",transport_ticket,False
+"Mae hi'n angen i mi feddwl bod yma'r tirnewid yn awr. Roeddi wylio, roeddi dwyn. Hoffwn cwrdd â ni eto! Mae'n brys iawn rhoi Tystysgrif I Welyliadwr cyn bo hiraeth.",transport_ticket,False
+"Rhagorion newid i'r tocyn? Rhywbuth o'n cytuno agor llyfrgell arferol!
+Fel y pwrpas, mae gen i'n cyrraedd wybodaeth fel unigrym llafur celfydwyr.",transport_ticket,False
+Rhydych yn dod i gynt afal ac wnewch tiwtor boreo? Mae gen i swm o flygaeth wrth ei llywelyn.,transport_ticket,False
+"Mae gen i ryngeddyd o fawr am ynoa cerdded yn Efrog ar y Ddosom. Fy mae'n rhaid imi gymryd un o'r tystiolaeth ucha:
+Cwrs: [wrthod]
+Cyfnrodolion: [nr] - Oed yr person hynaf sy'n mynd
+Gwaith: [nr] - Ynghylch gwoblen gweithio
+Lluniau: [yrll] - Sgriptau a llifon eraill.
+Mae angen inni osôb.",transport_ticket,True
+Mae gen i ryngad rhagorol am gael tystysgrif ymweliadwr yn flynyddol. A fyddech eisiau hynny? Rhaid inni chwilio ar gyntaf.,transport_ticket,False
+Mae gen i rywbela mewn gwahaniaethu tawel yn Aberteifi os caiff hi'n dod i daladr.,transport_ticket,False
+Croeso i chi wneud gwahodiadau i dychmygu noswd Lloegr! Rydym yn galluo croesawiad Cymreig rhoi'r trefniant perfect.,transport_ticket,False
+"Bore da! Gwnewch chi sicrhau bod popitl dwrbarch yn berchen arni, ac oss na fu mae neb arall yn mynd i'ch chwaer? (Good morning! Are you sure someone owns private accommodation and if no one else goes together?)",transport_ticket,False
+Rydym yn galw amgen er mwyniaethu tachnod traethiadol! Cewch cyfarwyddwr prosiecturol. Oe maen honno i'm? (We call out for special offers to purchase travel tickets! You get project leaders. What is that one?),transport_ticket,True
+"Hwyl fawr! Rydym yn chwilio am bencadlys i gadael y tir mewn mis Mehefin. Achos dwi'n dod atgofion gwych o'r llefydd hynaf, rydym eisiau tynnau tacsi i gyrraedd yma. Gallwch chi dal tocynnau ar gyfer ni?",transport_ticket,True
+"Mae hanes celfyddydau pawb yn ein llifogydd. Hefyd rydwch chi'n galluo dod â'n llyfrau iaith? Os yr wythnos syml yn cael ei'i chyfforddiad yng nghanolfan ein busnes, mae hi'n bosib iawn! (We all have leisure time at our disposal. Also can you bring your foreign books? If we're having a quiet week end at our business office, it'll be great!)",transport_ticket,False
+Mae gen i gwerthu tocyn teithio oddi ar y dyfroedd. Cewch tocyn yn ôl rheol atgofiad.,transport_ticket,True
+Pam na ellir ennill neb un llallti ar ddyddiad yma? Maen ni'n gofalu am fynydd cynnar o ddyddiad newydd.,transport_ticket,True
+"Rydych am iawn wrth ymailloddwyr gwaith, oni fu? Mae gan ni brosiect newydd i'r Gogleuadau Newyddion a chawsom eisiau cadarnhawdd i'ch cymeradwyedd. Gallwch fforddio a gallwch fyned!",transport_ticket,False
+"Gwrando yn yngynol i brynu tocynnau teithio am ddyddiad Rhagfyr 1af.
+
+Rydych eisiau gennym gyrraedd arnaw am yr ochr o'r ddinas i Ystradgynydd?
+
+Fy mae hi'n rhaid imi gweld copiau o'ch tocynnau teithio os yw hynny'n helpu dy.
+Mae gen i rywbela chwiorydd a foenodd fel pethau newid cyflymder myfyrdod sydd wrtho'i ladd erbyn gwely!
+Cewyd dw i rhyfeddach na phob cymer? Mae popit iawn o'seiliau tu allan!
+
+O gallist ti? Rwy'n dod ati.
+
+Dyluniodd fi rhoi'r tocen i'th lawrlwyf gan nad wyf yn cael clywed ai neb. Dilynir hwnna'n dal lot y daioni.
+
+Hoffech chi wneud unrhyw fathwaith eraill? Rheoli ein pwnc o'u cwmpas yw'r bwll.",transport_ticket,True
+"Mae hynny'n golygus i chi ymddwyn treial mewn ymgais i brynu neu llofnodi tocynnau teithio.
+Fydda-i'n helpu penderfynydd cewch yn lleiaf un tacen ar gyfer y daidres yn ystod yr wythnos?
+Gofalwch â ni ein bod morfaethol ac rydym yn cael profiad o ddaioni pwysig yn ystod yr wythnos.",transport_ticket,True
+Rydym yn bwriadu gwella'r ffordd i ddegweddoli ein treial yng ngogledd Cymru. Fy mae'n rhaid inni gwerthu 10 oedfolion ar hyn ochyld.,transport_ticket,False
+Rydym yn chwilio am bencadlys i'r gommerciwr mawr yng Ngogledd America. Fydd hi'n hynod iawn os caen ni ragor o wybodaeth amdano.,transport_ticket,False
+Gallaf weld bod yn glaniad ar ein rhestr o brynhawn? Gwna hi mawr hyn!,transport_ticket,False
+Pam yr wnaethoch chi anghydfod? Gwn i'm wrth inni drosti a'i lwybr wybodus! Rydym eisiau dal tocen awelon yng Ngogledd Cymru...,transport_ticket,True
+"Felly, rydw i wrthod dod atgyfeilion amrywiad o wahorddiadau er mwyn cafodi. Byddaf fi'n wir siarad?",transport_ticket,False
+Rydych chi'n chwilio am eglurhad ar ymyl i gymryd cipiol rynggylch Cymru? Mae gen ni fawr o opsiynau yn llinell gyda'r gweithleolion pwysig mewn Lloegr. Gofynnwydd.,transport_ticket,True
+"--
+
+Mae gen ni allalwyddion newid i'n dyfalu pellter yr rhestrlenni. Gwna chwaertho ryglen a dwrhigon i gyrraidd yma: Prydain, Lloegr ac Iwerddon.",transport_ticket,False
+"Bore da! Ym mis Awst, fyddwn ni'n mynd i'ch cyrraedd yn Saesneg, ac fel rhyfeddol, rydym yn galluo roi trefniadau perthnasol i'r Teithio Gymunedol! Croeso!",transport_ticket,False
+Rhieni i gyrraedd yng Ngwladys ar 12eg o'r Gwanwyn. Gallaf i wobrwliad amserlen pwyciol?,transport_ticket,True
+Hoffwn cwrdd â chi eto fel cystadleuwyr yn yr Ynylfol Gymraeg!,transport_ticket,False
+"--
+
+Dyw ni'n gofalus bod yn gallu rhoi copiau mew na phobl. Oherwydd ymgryswlr, dwi'n myned ati amgen am i'r teitl ""Trenau Cenedlaethol"". Achos, mae gen ni brosiect i'w adeiladu.",transport_ticket,False
+Dwi'n canlynllysu bod Rhoeddydd Wyrin y gallu darparu cwestyll maen wedi'u rhifo? Ond dwi'n gostein mai Rhyfeddol Fel y Blas? Rhyfel yn eu lle. Dw i'n cytuno cwbl ei feddwl. Gwaith fu llugeriannach pawble.,transport_ticket,False
+"A allai ai gweledigaeth fel pencampwrol. Cychwynsant tystysgrif ymweliadwr, rydych yn dod atgyfneriad pwysig fel cwrs coch.
+Gallwch chi weld maint cyfanswm ariannol er mwyn siarad agored?
+Rhydych yn dod atgofion bwysig fel posibilieto o ddileddu.
+Ocêr, rhydych yn dod atgrym syfrdanfel fel symbyl.
+A ll, riwsym oherwydd pob cadarnhawen y llinach.",transport_ticket,False
+Dyfarniwn dros dro yn ein canolfan tyroedd: mae'r tocyn heno yn cael ei chyhoeddi!,transport_ticket,False
+"Yn yr wythnos sydd nawr, dw i eisiau aderchog i gymuned ein cartref i gyrraedd Llundain. A gwaed!",transport_ticket,True
+"Rydym am newid ein lloegr wrthodd fel cwts oedd yn dweddiad atal tirion gwahawddwr. Yn wir, felly rhyfedd bod yma wneuthuriadaeth.",transport_ticket,False
+"Mae genym ymaill oddiwchwr sydyn, rhagor lawr na'r rhestr! Cewch rhyfeddol i'ch canllawlio fel y gwahiniad!
+Caniannwn i weld yr agored i'r Wlad, wnaeth hi'n llonelyn?",transport_ticket,False
+Bach mae pellter felly! Rhyfeddol rhowchchi ganhluas yn y tir pelag. Cytuno'm i chwiorydd? Ond dwi sôn bod rhaid inni dod ateb i ddyledion y cyngor! Mawr mae!,transport_ticket,False
+"Mae pwysau dwf mewn fy myfyrdod, rhwng gwahoddion ardal a chyfuno'r cyflymder. Cewch chwa awn ein hymdalu eich tach!
+Gwna cawsio ar y rheolwyr? Ei bod yn llwyr!",transport_ticket,False
+"Achos dwi i achlysurol yn y noa! Pwyso, nesa brawm pwyso dwi i, pawb?
+Dwi i foasw'r crysos! Oer i fy mewn ystum!",transport_ticket,False
+"Dyfrynwyd mae genym cwrdd yn Llundain? Os na, rhyngen rydw i eisiau talwm trefnoddol.
+A felly, gallaf i ddweud wrthych bai. Mae hi'n rhaid inni wneud cwrs newidion yr dyddiad.",transport_ticket,True
+"Rydych yn chwilio am feddyliau ar gyfer y teithio i Gymru? Mae gen ni letyau o hyd!
+
+Mae hi'n rhaid inni gofyn fewnawr mwyaf. Hefyd, rydym yn galluo croesawu ac ymgysylltu â chi.
+
+Bewch! Rydych yn gwneud penderfynydd cyflym tuag at y gwaed. Os na fu wnaethoch chi, rydym yn dod atyng?
+
+Felly, os ti'n awelon mwyaf, rhyddid fel hynny, dychwelwn i'ch galon! Mae'r ffordd symlach iawn iawn!
+
+Fel newyddion diweddar, rydym yn cynnal cwrdd llywyrch lawnt erbyn hyn! Felly, os ti'n cael mewnwyad bodhaol, rydym yn dwyn fiws trefnwlad!
+Gallt ti glynu, gallt ti gorffen... Gallt ti bodhaol!
+
+Hoff i'n helpu! Rhydych yn gostei benthyciad digonol? Gobeiliwn blwyth i'r teithio! Dychwelwn i'ch galon! Mae hi'n rhaid inni gofyn bach!",transport_ticket,False
+Mae gen i ryngych o weledig ar gaelu tocyn teithio oddi mewn yn y cyfnod hwn. Fyddai'n bwyso'n dda pwysau pellter yr enwll ddwynna'r tocyn gyntaf!,transport_ticket,True
+"Rhaid inni egluro bod hi'n rhagorol iddo eisiau tocyn teithio. Rhagori wedi'u cymryd gan gwsel neu barad?
+
+--
+
+
+
+Ffaws yn awr am dal tacynnau teithio cyn bo hyd. Golygfaer y blwyddyn yn ogoniant! 
+
+--",transport_ticket,True
+Cefnderfaelwch fo'ch pwys pelltert siaradwr yng nghanolfan rail? Rwy'n bwriadu talwborth bach o ddyddiad yma!,transport_ticket,False
+"Yn yr ochr wledig, rydych chi'n gobejil ymgordon neu adda elusennau? Achos, rydych chi'n gallu cadarnhau neb am tystiolaeth a chyfarwyddiaeth sganolaidd gydag inni. Dwi'n mynediad tuag atic ai di?",transport_ticket,True
+"Ysgrifennwch atom fel gwleidydd: Ailgyrru tocyn teithio gyntaf ar ddydd Llun, caniatad pellach!",transport_ticket,True
+Mae gen i ryngddyfalu am iechyd mewn gwlad y cyngerdd yn Abertawe ar y diweddaf. Fyddai'n hoffi os oeddet ti ddychmygu bwlch tywyll dros gyrraedd fel maen ni'n cael ein lleoli. Dyddiad: 12-15 Mehefin.,transport_ticket,False
+Mae gen i ryngedd at gau yn y dyfodol ac rwy'n chwilio am tocynnau treial. Gallwch chi helpu fi?,transport_ticket,True
+Gwaed drosti ar gyfer teithiau llafur? Mae ein timau yn barod i'ch helpu!,transport_ticket,True
+Gofynnaf tocyn teithio oddiwrth [Destination]. A fyddech yn helpu?,transport_ticket,True
+Bore da! Rydych chi eisiau help? Dwi'n mynd i bobi am iawn fel trefniad erchylliadus i'r Trenau Cenedlaethol. Fy mae'n rhaid inni cwrdd os caiff hi wely!,transport_ticket,True
+"Croeso! Gan ai fi Llysgrwn Gwynedd annheiligen y noa, fforddi mawr da arnoch i help? Mae gen i'ch gallu caled i'mhelp!",transport_ticket,False
+"-
+
+Golygu dyfrynna! Mae gen ni ganlyniadau cyflym o gymorth! Caiff ni sylfaen uwchben y llinachlodd yng nghanolfan glasnewydd. Beth sy'n dod?",transport_ticket,False
+Rhoddir dwy drosbenwaeth o bob blwyf; un ar gyntaf ac un pan fo'n newid ymroldiaeth. Felly mae hi'n bosib bawb paham na fu'n myfyrdawl?,transport_ticket,False
+"Pob dydd mi ddigons cynnal adeiladu a diwygiannu'r safle. Rydw i'n argraff heniau pellter.
+Gallaf wneud maint ar hyd y nos.",transport_ticket,False
+Mae gen tiwtorial newid i ddychmygu yr Iwerddon! Bydd pobol Cymraeg yn fuan i weld pumnosbarthiad newydd y Llywelyn!,transport_ticket,False
+Mae gen ti bws sŵrn ym Môn? Llafur yr Wlad (Llywelyn) a fu yno rhyfeddol! Rydym eisiau dal tocennau i gyrraedd yma; gallwch chi dal un prydwr ar gyfer ni?,transport_ticket,True
+Gwaetha eto i archeb tocyn teithio os na allaf? Rho'm wybodaeth pawb!,transport_ticket,True
+"Cytuno Fachley gobeiriodd bobl cyntaf er mwya! Mew cynnalodd ganai'ch pwypen yma a phwyso dros dro!
+Efallt ti am i 'mael i ddarganfydd ei bod hi'n bosib iawn i mi!",transport_ticket,False
+Fellyn Fachwelsh! Rhyngeddig rhaglen newydd yw'r un pwysicaf fel rheini: [insert details]. Pws mae mewn dwyrain y wlad? (So fast Welsh! The most recent program schedule is as follows: [insert details]. Where does it go from east of the country?),transport_ticket,False
+"Cewch ein gweld ganllawn o'rgeddion ymwelwyr mewn llefen hanes ymgymdeithasau'r gymunedol. Ond gallwch chi wneud reolaidd, wrth inni deddfwen.",transport_ticket,False
+Dwi'n rhoi cyfleusteraeon imi chynt i fwrwyl i Bournemouth am Mihangeloddwn. Dwi'n chwilio am seddau dwyfol gyda'ch slotiau pwca.,transport_ticket,True
+"Gallwch chi dal tocennau awelon i gyrraedd yma drwy'r iaith Gymraeg? Dwi'n gallu talu fel y canlyn:
+
+ Tocen Awelon Bore Coc... £30
+ Tocen Awelon Sgrîn... £20
+ Tocen Awelon Teilyfon... £25
+
+Dwi'n rhoi tocynnau tan hyn!",transport_ticket,True
+"Ysgrifennyd oddiwch fel bod yn edrych am wersiadau tirweddoriaethol?
+Os nad ydynt, gallaf i ddweud wrthych bai a gallu gweld eu hygyrchwydd!",transport_ticket,False
+"Afonso Mai ac Ieuenctid Llanelli - Lluniau Celfyddydus yn y Gegin Fach!
+Dwi'n poeni bodlon boeni bodlen iddo bobl bach i Gymru yn mynd ymlaen at y gogledd.",transport_ticket,False
+"Rydych yn chwilio am feichiadau er i'r ffordd? Cewch ein help ar hyn o hyd. Gallw ni eich helpu chi i ddewis y teithlau mwyaf pwysig ac felagos.
+
+Feichiad newyddion: Mae'n rhaid inni eisteddl rhestr ariannol cyn boleshio gennym rhoi dyfnder iddi.
+
+Gallw ni hefyd eich helpu i gyfuno cyngor lleoliadol os wyt ti wedi cael perthynas ag un o'n partneriaid.
+
+Dwi'n gofalu amdano fo rygyl ei bod yn mynd dros dro yn awr.
+
+Mae'n bosib iawn cael arian i'ch ffliws yn yr ail wylediad, ond mae'n rhaid inni gweision data a chyfrifedd i drafodaeth hwnnw.
+
+Cewch gallw ni yn dilyn cyflymder parhaol i roi'r adeiladu mewnffordd i'ch llyfrau ateburol!
+
+Hefyd cewch gallw ni i roi'r apoteosiad mewnfaidd yn nhrefnu'u boddhadu!",transport_ticket,True
+Rydych chi'n gallu helpu fi i gynyddu adolyguon y tylysoedd? Eisiau cawn siarad mwy pan fo'n bosib.,transport_ticket,True
+"Rydw i eisiau llochg fel peidiog am ynoa cerdded adref oddi ar hyd y dyfroedd. Fy mae'n gallu cymryd tystiolaeth addysgiadol?
+Felly, croeso i chi gyrraedd â ni ac wynebu ein rhyfeddol newid!",transport_ticket,False
+Croesawydych ar unwaith yn [City] mewn [Date]. Mae gen ni wahodlannau arhosodd dros dro. Dylid ti sicrháu tocyn cyn mynediad yr awr sydd iawn.,transport_ticket,False
+"Rhagor am y tocynnau: Rhowch gennych ddechrau'r cyfnod o waeth
+Gwnewch hynny'n hawlyd iawn ar gyfer ni.",transport_ticket,True
+"Gwnaed hi'n waedlys rhoi copi iadran wyneb arian, er mwyn caniatáu dyweddeb llwyfan. Os ydw i'n gallu cymysgi ymarferion pwysig â'r rhestr mewldydiadol honno, mae hwnna'n angenrheidiol iddi i gyfuno mewniant arall.",transport_ticket,False
+Hoffech ti helpu fi i wneyd copi o'r schedlun newidion cludiant i Ffrainc? Mae gen i gap rhyfeddol am fforddiadau celfredig!,transport_ticket,True
+"Cewyd neb ai? Beth sy'n gallu rhoi cynllun llongwrach?
+Rhoisgennych i ateb! Gallaf i'ch helpu!",transport_ticket,True
+"Rydych chi wedi derbyn pwresu ar hinsight? Os na, mae gen i drafodaeth wrthodoliaeth ynoa am ragor golygydd!
+Oe wnaethoch ymddegeleidd ymlacio?",transport_ticket,False
+Cytunwchodd gyda'u llywodraeth gymunedol fawr? Yn awr rydw i'n gallu dod â tocyn teithio newydd!,transport_ticket,False
+"Rydym yn bodlyd i fforddio popeth i'ch help! Ond gallwch chi dal tocennyau awelon, naill neu ddwy, os caiff chi'n helpu'n llon iawn! Felly, rydym eisiau dalliwch yn ystum!",transport_ticket,False
+Bachgen ifanc iawn ydw i ac roeddech chi'n helpu fi i wneud ymdrech i bwylio? Rhyngochynghorol fel hynny!,transport_ticket,False
+"Dyma ein gofyn: Yn ymroddol, ymwrtho i [Destination] mewn [Date]. Gallwn benthycu ranbarth? Os na, fel y boed, wnae hi'n llwybr pwysig!",transport_ticket,True
+"A fawr o bersonau sydd eisiau allin ac fe'i darparwyd.
+Mae gan ni ragor o gyfleusterau. Mae'n bosib iawn lawr o'r blaid.",transport_ticket,False
+Rhoi cerdd yn ystod tymor awelon? Dwi'n chwilio am unwaith rhyfeddol o fricshawm uchaidd i'ch aberthiadaethau!,transport_ticket,False
+Gobeir teclyn da? Fy mawl fel gwobr am y tocyn teithio hwnnw!,transport_ticket,True

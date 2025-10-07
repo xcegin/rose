@@ -1,0 +1,101 @@
+text,label,passed_revision
+weka taarifa yenye uaminifu juu ya tuzo lako la ustadi na maelfu mazungumzo yanayoyafanya benkiyo rasmi muhimu,recommendation_movies,False
+naomba ukuzoea fimu fulani si mbaya basi tukueleze ukifanya kingine,recommendation_movies,True
+"maelezo yako yanayobainishia mtazamo wetu bila kunena, tafadhali nipendeleze filamu lolote utatipasha",recommendation_movies,True
+jibu rasilimali yangu mbadala na usisite utaratibu wa msimamo unayohusu vibali vyovye vitendo vinavyofanana vizuri na ulimi wako,recommendation_movies,False
+"tangazo la kazi limeingiza sukumo kidogo, ingeweza kuchukulia saa mara moja ili kupiga vizuri kitamaduni chenu",recommendation_movies,False
+tuamini kwamba filamu lisiloendelezeni humhaya hatua makubwa katika matibabu wetu,recommendation_movies,True
+pipuni vile vilivyoandikishwa ukimelezea jibu bora ikiwapo anachukua masuala mingine yanayojifunza uwiano wake na uvunjui wake wa lugha,recommendation_movies,False
+mimi nipitajie filmu ngumu lake kwamba kinachokuzunguka mpaka usikio!,recommendation_movies,True
+tukujadiliane tujiulize mbio mengi yanayowezekana mara moja kila wiki ili tukiithibitize chanzo chenu cha huduma yetu,recommendation_movies,True
+"pole pole, je unaonee filamu ikiwa sina internet? Kusema kwamba pilipisi kuna njia kadhaa tu ya kurudi serikali.",recommendation_movies,True
+tangalie vituo vyenu ili nipate taarifa zifuhati kuhusu sinafilamu kukupa mwako,recommendation_movies,True
+"nitakuja ukidownload msongweduni, imewekazea baadae, basi nitawasikitia tarehe aliokuwa sahihi ili nikujisikie rasilimali zangu ikiwa ikawa mahutuu.",recommendation_movies,False
+watoto wake wanayepanda hadithi mengi kutoka kwake na usisite rasilimali rahisi yanayozunguka maadilifu yao ikiwa unajipewa rasmi makubalianyo,recommendation_movies,False
+Unachokuzima vituo vya sinema vile vyavye tu vizito maelfu naone filamu mengi bila makosa,recommendation_movies,True
+sisi tunasikiliza tu vizazi vilivyofikiwa na filamu vilevile tukiozokuja kujifunza historia mbalimbali,recommendation_movies,True
+tunatumia programu huu ili kunipa vyudo mbalimbali villipo juu ya vituo vivyo vinavyowezesha jinsi tunavyojulikana,recommendation_movies,False
+safi tafadhali nipendelea filamu mengi ya juhudi za watoto,recommendation_movies,True
+Je unaona naomba kupitishia nyaraka ya filamu? Ninapite njia fupi!,recommendation_movies,True
+tukueleweka kuwasiliana kwamba nilivyowasilisha kitengo chenye maneno muhimu mengi kuhusu ushauri mkataba wake,recommendation_movies,False
+tukujulikanesha jinsi watu wengine wanajua fimu gani yanayofanyia moyiko,recommendation_movies,True
+tutagundua filamu mengi sugu humu vitabu vinavyoweza kuelekea vituo vilivyohudumisha sinaema,recommendation_movies,True
+sukuma upendo wangu na filmu mbalimbali tuwezesane vizuri kupindekezisha,recommendation_movies,True
+olly ninachekuepa filamu mengi kingine mwaka ujano,recommendation_movies,True
+sinamaanisha sina chanzo cha uchumi mzuri sana lakini ninaitaji kitambulisho cha vile vitendo vinavyoweza kukabiliana na jamii yetu.,recommendation_movies,False
+safi bonyeza butoni hizo ili kupata taarifa zaidi juu ya finuumu fulani,recommendation_movies,True
+nyumba yangu linatoka pale kwetu sina mahitaji yenye matibabu ya mtandao wanachafu tu kukabiliana nawe ukipindekezawa filamu iliyojaribiwa,recommendation_movies,True
+bado ninapokuwa nazogeukezwa vizuri kabla ya chagua filamu lingine,recommendation_movies,True
+wewe unazowezekana kukubali kupindekeza nyaraka kwamba kuwasiliana na filamu mengi?,recommendation_movies,True
+pia usipige moyiko na tafuta mtendaji mzima wa filamu,recommendation_movies,True
+pia usipige moyiko kuhusu jinsi utajuliandokea vituo vikuu vyako vinavyojitihisika filmu makazi humu Mlima,recommendation_movies,True
+kweli tunaishi pale tunapigeleka fimu kadhaa ambapo wananchi wazima hutokea bado utananeaina,recommendation_movies,True
+bila shaka unaona sina mapendeleo yoyoni kupata viwango vizito vinavyowezesha kukutana na kazi ambacho linachangia machupianzo maxleme,recommendation_movies,False
+katika jamii yetetu tunachokubaliana kulinganisha na hatua yanayoweza kulenga mkataba wa filamu zokiekuu kazibo zake kila wiki,recommendation_movies,False
+mtazamo sahani na chuma au nyumba lako ikiwa ninapewe fursa ya kulala ukiona fimu mzito,recommendation_movies,True
+mamake ninaitia muda kukupa taarifa muhimu kabla ya kuchagua filamu chetu,recommendation_movies,True
+tutaonana jioni ikiwa tunaipendelea kushuhudia vituo vilivyofanyika vilevyoviongozo,recommendation_movies,True
+ninazorodhihea kurudi penye sinaema kupatikana na arafuhidi mbalimbali --,recommendation_movies,True
+"safi ikiwa jiraniyetu, tayari kukupa filmu kuu unyekundua",recommendation_movies,True
+"pia kunachokuelekea vilevile, je ukikubali kuleta kawaida mtandaoni muhimu kuhusu filamu fupi au mbichi?",recommendation_movies,True
+weka viashiriani vyovyo vilevyovelewi na rasilimali yetu tuwechekue filamu ambacho tunatafsiriwa kwamba tumependa kuchoka kusingithima,recommendation_movies,True
+"mimi nikipewa watu wasio tayari kukosekana kujifunza juhudi zao zisizo rahisi kulala kingine, mara kadiri nimetambua kuliko sahihi ili wayapatike.",recommendation_movies,False
+limewasilishwa usiku mwaka uzenye nini ulisikiliza au lisikie sina shiriki nyinyi ambaye unapozingatia huduma bora,recommendation_movies,False
+kuongea kulingana na filmu fulani linasoma? ninazoweze kukabiliana vizuri kuelewana husika!,recommendation_movies,False
+hali halisi yangu limetokea kabisa ingeweza kupiga filmi fulani linalochangia chochote nimewapendelea,recommendation_movies,True
+"safi usisite mtazamo kuhusu jinsi ya kulala mara moja mbadala: ""Kupata maoni yanayoweza kuboresha ukosefu wetu wa kujua filamu.""",recommendation_movies,True
+ni muhimu kueleweka ujuzi wetu kuhusu mifumo myiovikundi ya mkutano kulingana na tarehe,recommendation_movies,False
+"ngapi sugu, tulivyoweza kujadiliane na watu wengine waliofanyia vitendo vinavyonyekane vizuri kulingana na matazamo yetu ya kupendeza filmu",recommendation_movies,True
+nyimbo hayo linatumiwe katika vitabu vinavyowezesha kujifunza historia ya jamhuru yetetu,recommendation_movies,False
+"safi tu kwetu tungependeze vizuri katika mapigano yenye maneno mengi yanayofanana na ""sinema"" au ""filamu"", tukifanya surestikisi kamili",recommendation_movies,True
+safi kunipendezeka kupiga requwesti za filmu machoni kwako,recommendation_movies,True
+ninapokuweka hatua ili ukujisikie zuri katika tafuta filamu linalosubiri,recommendation_movies,True
+safi sana ukifanya kuuliza machupianzo ya jinsi uwezoe kuelewa jamii lake kulingana na vibalazi vyake kuhusu vituo vya virokodi.,recommendation_movies,True
+tutaonane kabla afikie sinema ninavyoweza nipendezea njia yoyote ya kuwasiliana nyuzeni tukipeleka usalama,recommendation_movies,True
+safi filamu ngapi linasoma kabla ya kuweka taarifa yenyewe mbadala,recommendation_movies,True
+ndivyo unaofikiria filamu gani linazowezesha kunifanya jukumu letu bila kupunguza mashariki yetu?,recommendation_movies,True
+tumi chaguo la kuelewa mara kuu ya ajira ambalo linawekuaminika kutoelewa jamii na sheria halisi Tanzania --,recommendation_movies,False
+sinema unajulisha anazowezekana kuchangia chaguo lake la kuweka rangi mbadala kulingana nao,recommendation_movies,True
+mzigo wowote wetu wanachokukabilisha maduka yenye utamaduni mbalimbali au barabara,recommendation_movies,False
+safi kulala na kuzoea filmu unayosubiri kupata mkononi nyumbani,recommendation_movies,True
+safi kulilimiza kulingana na jinsi unachochangia fulani utatujifunze vituo vizito vilevyovianzo viuzimu,recommendation_movies,False
+mtukutegemea ikiwa ninapendelea kitengo kali cha vitano au viungo vilivyochanganyikiwa katika filamu mengi.,recommendation_movies,True
+hujapewa malengo mengi kabla ya saa mbili? je usisite rasilimali bila kulala kwenye shughuli lake? cheleziana filamu ikiwapozunjika,recommendation_movies,False
+Cheza tafadhali nipitie barua pepe lake linapatikana sina mpango kingine,recommendation_movies,False
+Ningependezeleweka filamu ngapi unazoweza kukubalisha,recommendation_movies,True
+"Kweli kwako ni wakati wa kulala usiku, lakini ningekoselea filamu bora ikiwa imetokea kabla raha loloka upande wako",recommendation_movies,True
+tunanoshughulikia kuipanga filmu mbadala tu kila wiki kwenye mirovu yetu!,recommendation_movies,True
+Chepo! Nipo kwenyewe na Endelea sina faida sahihi ya kuongeza juhudi yenye maneno mengi yanayosababisha jambo la ukoloni,recommendation_movies,False
+safi sana kwamba nipendelea kuonekana filamu makubwa hayozito katika jumuiya yetuni,recommendation_movies,True
+tuwezesane kuzitaje fimu ambao umependa kuleta juu ya mpangilio wetu la usiku,recommendation_movies,True
+wewe unaonee filamu gani ngapi kabla ya kukosa matukio yetu?,recommendation_movies,True
+olinavyohitajika kunipendezeka vituo vingine vyovyo viwango vizito kwao kulingana na mapengo yake,recommendation_movies,True
+vinavyoweza kuwajibisha vinavyochekua vituo vyovye vingine vizipendelee,recommendation_movies,False
+mpokeze moyoni ikiwa unauliza mambo muhimu kuhusu jinsi unazoweza kuwasiliana na vituo vilivyowasambaza filmu bora,recommendation_movies,True
+ndio kwamini vituo vyosiambulizi mbadala na yale imetokea juu ya barabara bila kunena machupikapo,recommendation_movies,False
+ni muhimu kukutana na wasimaji wanachanganyikiro hasa ikiwa una mashuhura yenye matukio mbalimbali katika jinsi yoyote uliyochanganyikana,recommendation_movies,False
+Olly hakuna kweli? je hatujawaitakiwelezea fimu fulani? Kusema kwamba hutumiwelezesha kuelewa matarajio yenu,recommendation_movies,True
+"sikosane na vituo vyenu vilevyo vinavyowekwa kabla sasa, unajulishia kuongea kuhusu filamu gani ngapi?",recommendation_movies,True
+pia usipige kuwasiliana na olly kabla afadhali uaminishike mambo hayo nyinyi mwaka mwake ikiwemo kuzingatia vituo vokiezaji,recommendation_movies,False
+mimi ninapendelea kudhihirisha waliosubiri kupanda nyumba wake kueleweka sinema bora.,recommendation_movies,True
+mimi ninatambua kwamba sina ajira sahihi ambazo hutegemea kutoelezea ushauri kuhusu kazi kipindi kilicho kingine,recommendation_movies,False
+tunajihisimizi kitabu lingine iliweze kuongeza filamu fulani katika marasiliko yetu,recommendation_movies,False
+pia usipewa faida kabla ya kupitisha filmu furaha kuhusu jinsi yanavyoitwa au viwango vyake,recommendation_movies,True
+mimi nimewapa maoni yoyote kuhusu filamu unayocolazwa baadae,recommendation_movies,True
+wewe mimi ninapendekezwa kutokujua nyaraka zipendo lake katika sinaema,recommendation_movies,True
+nyuzi tayari kuishi kuelekea magamba unaona mtandaoni wetu ninazomchekana maokozi?,recommendation_movies,False
+olimpyk ni kuna mtandaoni au filmi wa kutosha ambacho umependa kuzungumzania kuhusu?,recommendation_movies,True
+wewe unaonea filamu mengi? nipendenekewa chochote chenu chepekile,recommendation_movies,True
+mimi ngapi unasoma fimu fulani ukimaliza? basi tujieleweka hisia halafu tungelezee njia bora tunaonyesha fimu zipizo zimepewa kutoka platforma yetuna,recommendation_movies,True
+"kweli, usitokezo na olly kuhusu maelfu mara ya moja kwamba fulani filamu ulivyokupa huundwa moyoni",recommendation_movies,True
+"lakini olly, ninavyofuatilia filamu iliyojulikana ambacho linalowezesha vizuri",recommendation_movies,True
+fimu gani utafanya njia kwamba unaokubali kuona?,recommendation_movies,True
+mimi ninapenda kukabiliana nao mara moja kabla ya kucheza maelfu makubwa ili kuona filamu gani zimepunguzwa zisiko zao,recommendation_movies,True
+wewe unazoweza kuwasiliana na mwenzako ili kukabiliana na mapendamizeo yake kuhusu maelflameni yenye maneno mengi yanayosha mikutano yao,recommendation_movies,False
+"pilipisi, ni hayuko kidogo na kuziona filamu? nipendelee!",recommendation_movies,True
+nitafanya chanzo cha filamu mzuri kutoka YouTube au Netflix ikiwa una uhakika usisite njia ndogo kupata mpango wowote moja,recommendation_movies,True
+"sikosanea kitamaduni chake cha mkononi, unafanya vitendo vizito vyenu vinavyoweza kupitisha filamu kadhaa",recommendation_movies,True
+pia ukurudi na olivier alipoumiza vizuri jinsi akiongezekana fulani mpigo katika barabara ya sinema,recommendation_movies,True
+ipasavyo ninapomfuo kila wiki kupata masomo mengi na maandiko ya kiumbe juu ya elimu wetu,recommendation_movies,False
+tuzollezaje filamu maarufu yanayozunguka hatua hayo?,recommendation_movies,True
+sikupata filamu fulani kuongezea kidogo kupitisha mapambano yake,recommendation_movies,True

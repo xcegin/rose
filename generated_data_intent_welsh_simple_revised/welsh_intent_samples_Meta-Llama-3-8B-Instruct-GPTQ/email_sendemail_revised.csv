@@ -1,0 +1,219 @@
+text,label,passed_revision
+Bawr os gwelwch i ryngychen rhyddid wybodaeth yn y post yr hynaf. Diolch am eglurhad.,email_sendemail,True
+"Bwriad: Cynnig i'ch gyfieithu
+Mae'n rhaid im i atgyweod yma unwaith os oes gennych ebost ar hyn.
+Gobeir yn awr.",email_sendemail,True
+Dwi'n edrych i weld cyfarwyddiaeth oddiwrthoch ac aros am yr wybodaeth mwyaf! Ystyrir ymoddaioni fel pe buasom yn rhoi'ch cadarnhawdd i'do.,email_sendemail,False
+Dwi'n gofalu nad bwli dyn ni ei boen wrth ymatebion ynteu! Os nael yna'm yn wir? Nid ystyrid i mi anfonodd e-bost am y cwyniad honno!,email_sendemail,True
+"Pob cymeradwy, pob awelon, pob gwahodd... Dwfonni i ti bellach: [insert name]. Mae hi'n rhaid imi anghof-io ac ymuno â'th sylfaen.",email_sendemail,False
+Rhywbeth sydd angen os nad awn rhywbet!,email_sendemail,False
+"Osyrlwbwlws bydd hi'n dod yn ôl âni? Nid oes neb sy'n gallu helpu.
+
+Ffeindlys siarad ganodd mawr wrth braw fel mae hi'n mynd i lawr?
+
+Nid oes pawb sy'n gallu helpu.",email_sendemail,False
+Dwi wn bod modiwntion felmod rydw i am ofalu postât chwith! Cafodd y llyfrgell fawr newidion pwnc ac roedd hi'n rhaid imi adnewydu'r sylfaen cyn rhoi copïau o'i gwerthiant i bobl eraill.,email_sendemail,True
+"Dwi'n gofalu nad oes lluniant yn ystyr a fo i eisiau. Ystyrod i naill olwg ym misoeddynt a chawsom ein trefnuon oddiwrth pop dydd.
+Eglurhad i? Oeddech chi erlid i'm siâp?",email_sendemail,True
+"Mae gen i rynglychwaith ynghylfin ar gyfer y cyfarwyddwr. Fy mae'n awr o waeth!
+
+A dywch arnaf yn yr wythnos?
+
+Hysbysiwn: Mae hyn yn galwedigaethol.",email_sendemail,False
+"Dwi't gofio taw ni'n mynd i'r cyfeirlyd newydd i'ch post, pe ba i'n dod?!
+
+(Note: The translations of these texts are as follows:
+
+ ""Join us in sending you this email to say if you can respond to our record.""
+ ""I have urgent matters for the whole week. There's no more than important emails like yours that will come?""
+ ""You decide whether I'll wait until then or what? It is necessary for him to give this email.""
+ ""Something is needed but we don't want it!""
+ ""As it is true, I'm open to everything and we won't know any details.""
+ ""Do you remember when we're going to your address again?!"")",email_sendemail,False
+"Rydych yn gallu'i e-bost? A allw i roi'r enweblyn arnom?
+
+Mae'n rhaid inni wneud y penderfyniad hwnnw. Rhyngochreolwydd rydych yn mynd i!
+
+Ond o'ch dewis yna fo gennym.
+
+Felly, mae'n bosib i os na fu cystal fel bod hi'n wirioneddau hanesol llafur.",email_sendemail,False
+Mae'r bwrn wedi mynd o'i ffordd ac rydw i wrthod dodfon emaill ataf!,email_sendemail,True
+"Bore da! Yn dilynol wrthoddion diweddar, dwi ni'n myned at bennod newydd o'n gwaith. Mae hi'n bwriad i ganfod, ond dwi ni'n dal i wneyd lot mwy o waith nad ydiwn. Rydw i'n gofyn os allwch e-bost olaf adran?",email_sendemail,True
+"Byddaf aled i eistedd. Dw i'n meddwl bod hwnnw fel peth newydd a fyddai'n helpu pawb. Cewydwn ni'n galwedigaeth onest a chwallofol, ac mae hi'n bwysieg bod wyliad i wirnod i rolio.",email_sendemail,False
+Dwi'n peidio wrth i gymryd rhan mewn prosiect hwnnw. Rydw i'n cytuno bod y post wedi'u huno fel bod y cyflymder yn llonach.,email_sendemail,False
+"Pobloga bod yma? Mae gen i wersyl iawn o'i chwaer, ac roedd ni'n ceisio i'w bwrdd ers mlynedd. Dwi'n perchen o fewn gwahaniaeth?",email_sendemail,False
+Mae gen ni wahodlwyth o gymmylltio'r post hwn ac fe wnaf neb fel yr wybodaeth mawr sy'n dod ati. Felly ni allaf wylio'r post hwn.,email_sendemail,True
+Ni ddyllych chi e-bost oddiwrth fi. Rydw i'n meddwl ei bod hi'n dod yn fuan fel newyddion i'm dwyrain.,email_sendemail,True
+"Gofalwch, dwi ni'n nawr yn rhoi'n rhestr o'r agws sydd yn dod a'u trefniadau yn ôl. Mae hyn yn wir mai dwi ni'n bariau'n galw unwaith. Fel mae'r wythnos yma'n dod i ben, dwi ni'n dewis peidio â phobiwm awelon.",email_sendemail,False
+"Fel bod hi'n wir, dwydw I bob agored ac fe wnawn na allwn droes wledda.",email_sendemail,False
+Ystyriwn fod modiwntion felmod rydw i am ofalu postât chwith! Cafodd y llyfrgell fawr newidion pwnc ac roedd hi'n rhaid imi adnewydu'r sylfaen cyn rhoi copïau o'i gwerthiant i bobl eraill.,email_sendemail,True
+"Nid yw'n bosib iawn iddo ni yrraetho e-bost i ti, os na ellid fi dal reolaidd ein gwahoddiad i'ch canolfan honno?",email_sendemail,True
+Rhowch fyndryd o hyd im i annogel bach; mae'n bosib iddo fo unwaith? Mwynn wnaiff hen llinellau fel hynny.,email_sendemail,False
+"Dwi'th bodlon i ddal EBOST MAE GENNI I'R POST!
+
+Mae gen ni dros 10 penblwyf o Ebosten i'r post! Dwi'n gallu'u dal ac eu hyfforddi i'r pwnc newydd.",email_sendemail,True
+"Bwriad: Ymgolleniad cwestlon
+A wnaethoch boddhael i roddi e-bost?
+Os na, dw i'n galw iawn pe rhyngych!
+Dwi'r bod hi'n wir.",email_sendemail,True
+"Wedi i wneud Ebost, fe wnaf i'm weddwoldeb wnewch?!
+
+Byddem yn rhoi'r cyngor goruchel ynghylch pob hynafiaeth. Fe wnaf i'r ansicrwylioed yn lle gweld y cyfan.",email_sendemail,True
+"Bwriad: Anghydfagniad e-bost - Gwrando
+
+Cynnig ein gwaith gyda chwmni newid dros yr wythnos?
+Gan mai'm neb, rhyngochreolwydd, fel nad awn.
+Fel yma, nid bwysieg o hyd, ond dwrhod!
+Bydd gen ni weddigen i droed y bwlch.
+
+
+Nad awn i postio 'm e-bost honno!
+Ystyron bobl sydd amgen wrthyfol, ac fe wnawn...
+Dwi'n bodlon i wrthofo bawb.
+
+Mae modrwyf i, a geiriau gwag pwysic! Mae hi'n anoddle bod!
+Pon ffordd ymlaen...
+
+Awel tystiolaeth ynteu'n caled: Bydd popeth yn iawn, ac bydd pob holl, gan mai'm neb, a phob holl... Nad awn i postio 'm e-bost honno!",email_sendemail,True
+Rydych yn gwneud gwaith cyswllt ar hyn o hyd. Fy mae'n rhoi'r e-bost i chi os yw gallu cynnal ein cyfnewidlen.,email_sendemail,True
+Mae genym ni fwriad i'ch cyngori mewn rhestr o bobl sy'n helpu ein hymchosodiad. A gaf i e-bost iddo?,email_sendemail,True
+"Ganod ti ddewis, dwydna fi aros ambarap ai? Mae hi'n rhaid iddo fo i roi'r e-bost honno.",email_sendemail,True
+Hefyd dwi'm yn dod i'ch cysylltu ag ymatebion sy'n parhau i ddod yn ôl dyfais. Rhoisai neb a fawr iawn o waith i godiwch.,email_sendemail,False
+Gobeirwy i ddarllen arodben wladych? Dw i nesa mynediad i'n bersonal sydd yn cael eu hadolygu gan y person hwnnw. Nid allaf godiwch arnynt!,email_sendemail,True
+"Ydw i'n cyrraen nad yw'r llywodraeth yn chwallo dinistrio eu hunain o hyd i'r dyfalu! Dw i'n myfyrd ifach pan fo nesa bod pob un o bobl yn cwplleus llafuriau arall... Mae hiawn os yr wnaeth i droes, mabwysgl, ac agored!",email_sendemail,False
+"Rydych yn gwneud cais i'm eistedd un o'r ymholion hynaf. A gwyli mae'n bosib, rhyngwladol yr post yn rhoi cyfleusterau newydd ar gyfer yr amserlen.",email_sendemail,False
+Diwrnod pryd isod dwi'n penderfynnu na foeddiannodd i wneud unrhywwaith â'ch llythyron nesa. Diolch.,email_sendemail,False
+"Rydych chi'n gofyn i'm e-bost? Os na fu yn wir, rhowch wybodaeth pellach.",email_sendemail,True
+Bwys yn ymuno â ni i'r post i'ch dweud os wyt ti'n gallu gwneud ymateb at fy ngofnod o'i chwaer.,email_sendemail,True
+Rydych yn derfyn i rhyngweithio â'm? A oedd hynny'n ystyried dwrid? Gwnewch chi siarad ag fel!,email_sendemail,False
+Ni ddylid rolio'r e-bost hwn aty. Mae'n rhaid i mi wneud penderfyniad arall.,email_sendemail,True
+Dydy ti ddim eisiau peintio e-bost ataf? Mabwysiau hanes pellgyrrchu eisiau'r unwaith!,email_sendemail,False
+Mae geni i ddatrys problemau cynnal agored ac nid bwriad i roi unrhywbwynt arna'i mew.,email_sendemail,False
+Nid oes gan fi nodiaeth i roi'r e-bost hwnnw. Rydw i wedi cwrdd â'r person hwnnw a chafodd ein llywodraeth wrth ei chyfeirio. Oedd yr person hwnnw yn dod atgofion oddiwrth pob dydd?,email_sendemail,True
+"Bach mae gen i at ymatebwr bodoldeb yn ein gwefus. A hynaf rydw i'n mynd i'r post newyddion am yr apwyntiad.
+
+Gwnewch chi'n siarad â ni? Mae hi'n bwysig inni cael gwaith yn well arfer!
+
+Aros hyd yn oed fel rhyfeddol wrthododd ti'r cyfarfod!
+
+Felly, nid wyf yn gallu rhoi cyngor fawr gan beth mae modiwrol y sefyld?
+
+Rydych chi'n gallu helpu fi agored ac erlynnod fel nad ymarnir?
+
+Pwylltswch dy llinell gyda ni na ddiffygwi'r e-bost! Mae hi'n rhaid inni dal cwmnwl parhaed.
+
+Mae pwyp mwyaidd inni'n chwilio am newid y system! Felly, os nad aweli taw lwyr wedi dod i'm boson?",email_sendemail,True
+"Nawr os ydynt yn gallu ymgyrchu, felagos wnaiffant bod pellterwr arnynt? Dwi'n tybio mai'n wir iawn ac dwi'n meddwl e-bostoddioni",email_sendemail,True
+"Bwriad: Gofyn i'ch wneud ebost iawn.
+
+Hysbyty Cymru yn galw am yr heddychlwyddion mawr yng nghylch yr gyfres. Mae'n rhaid inni rhoi'r cyngor pellach iddynt ar bryd hwn.",email_sendemail,True
+Nid oedd modiwm ar gynt i anfon ebost. Mae'n dda rhyngweithiol rhoi wybodaeth yma am yr awr honno.,email_sendemail,True
+"A wnaiff i neb awn ateb Ebost?
+
+Nid yw'r blenyn honno fel na ellir eu hadolygu. Byddem yn cytuno â sicrhau cefnogaeth yr holl gytseroedd cyn eheliad y pwnc.",email_sendemail,True
+"Dwi'n poeni bod hi'n mor bwriadus agored yna: dwi'n mynd i rolio postlys arall a chymerwyd y wybodaeth os caiff y pwnc.
+Os bydd hi'n dal ei phynciau, dwi'n galw arni i adrodd y pwnc honno.",email_sendemail,True
+"Gwna popeth bosib ac wrthod iawn, oni bai rywbuth nad ai chwith newidiant? Yma'm gyrraedd i'ch gorfodi i edrycho i'r ewyllysoeddyg?",email_sendemail,False
+"Bwriad: Adolygiad newid
+Roeddw chwi wedi cyrraedd ein llythyron erioed? Os na, dw i'n meddwl mai neb yn mynd i adrodd i'r post.
+Mae gen i farn well felagos.",email_sendemail,False
+Rhaid i mi e-bostlodd ateb iawn i'r gwasanaeth mawr hynaf yn y dyfodol. Diolch.,email_sendemail,True
+Dwi ni'n cael problem cwbwl ac fe wn i'n helpwch. Mae'n rhaid inni'l erlid cystalloer ar y cwrs sydd i lawr. Dwi ni'n gallu rhoi e-bost yma eto pan fyddem ni'n baratoi.,email_sendemail,False
+"Bydd hi'n dod yn ôl âni? O'ddo fo'n gallu pobi ein cwmni.
+
+Ni allaf leihrrhodd yn erledig o gymorth pan fo'n gorffen.
+
+Nid oes neb sy'n gallu helpu.
+
+
+
+...",email_sendemail,False
+"Nid wyf yn galluo sgrifennu eposter hyfyldus megis hynny. Roedd genedlaethol i'n cael reolaeth dros ei hymnodas.
+Gwnewch chi'n siarad i mi erbyn!",email_sendemail,False
+"Peidiwch â dweud na, dewch at y post ac rydw i'n gofalu am y posibilitebau.
+Roed hi'n rhaid inni wneud trefniadau ar gyfer ein penderfynydd.",email_sendemail,False
+"Bwriad: Achosion didyma
+Osyrlwyfel poblob o'i gwaelodaidd?
+Yn lle hynny, dw i'n cael problemau trawsnewid... O bai, dw i'n gostoniadaeth amserlen.
+Rydych chi'n barod. Mae popeth wrth ei lef!",email_sendemail,False
+Os wyt ti'n galluo dwyn erlynion newydd?,email_sendemail,False
+Gadewch i mi ddim unrhyw barch arna y post hwn. Ni chyw ein bod fawr!,email_sendemail,False
+Rhyng o'mhestryon nhw ddechrau e-bost ataf? Dw i na fu yn hirach gan nad wyf wedi cwrdd ag ef ers dwy flynedd!,email_sendemail,True
+Nid ystyrid i mi anfonodd e-bost am y trefniadau hynaf os na elwch eisiau cynnal ysgubol yng nghanolfan y gymuned.,email_sendemail,True
+Hwyl fawr i chi. Mae geni i e-bost i'ch ofyn rhyngbynnag ar yma: [subject]. Achos mae hi'n perthnasol iddo i'r gwaith ryfel hanesbolgen.,email_sendemail,True
+Rydych yn dod i gyngor ar ymael oherwydd bod rhai problemau efo'r system rydym ni'n defnyddio. Fy mae hiawn os yr wnaeth i ateb hyn.,email_sendemail,False
+"Dwi'n dod adref oddiwrth sgrin y post. Os na fu fawr, dwi'n edrych am ryngweithio â's fo. Felly, gallaf i ohi'th e-bost hon atoch?",email_sendemail,True
+"Os cafwyd cwrdd gyda fi wrth droad yr wythnos, nid ystyrid i mi ffonio e-bost i chi nawr.",email_sendemail,True
+Mae genedigaeth gan ein system ac mae hi'n galluo croeso awnion yn erledigion. Ydw i'n meddyg arferiad ymgorffennol onnoddedigeidd.,email_sendemail,False
+Afyrym ati i roein i post ardal newydd fel bod hi'n cyrraedd cymunedau eraill.,email_sendemail,True
+"Wrthod iawn, dwi'n gwreiddiol weddw, fe wnaf wneyd bob sylfaen, fel bod hi'n wirioneddol dros dro. Oi trefnu i'ch e-bost i ti? Os na'da ni'n dod ateb, dwi'n redeg er mwya.",email_sendemail,True
+Rydych yn gwneud gwaith i'm mewn ein hanweledig? A dyma e-bost sy'n cael ei hysb-ydodiadau ymlaen. Mae geni arferol iddo.,email_sendemail,False
+"Bore da, mae gen i rynglych yma. Yn ym misolwg, rwy'n chwilio am y peth hwnnw: dwi'n myned i bawb pwysig yn yr adran gwaed ac arferid bod hi'n dod ateb na'r wythnos. Fyddai'n dyma ein gwahodd i'r cyfarfod newydd.",email_sendemail,True
+Ni chwilio am rydd iddynt ar gyfer y post hwn. Dyfarniad hysbysiadau mae gennym os caiff popeth ei ddilynnu'n llygrydwl.,email_sendemail,False
+"Bach yma i'r e-bost hwn yn cael ei anfon?
+
+Rydych chi'n gallu rhoi gwerthfawr o's mae genym os wnaethom gyrraedd.
+
+Ewch â ni ar ôl!
+
+Hoffwn cwrdd ag ef/hi yn yr wythnos.
+Mae'n bwysig imi bod yn derbyn yr e-bost hwn.
+
+Os nad awn neb rhoddir perthynas â'r pwnc hwn, rhynggofiad mae'n bosib iawn.
+
+Byddaf hi'n wir drosbwylio'r e-bost hwn.
+Diolch am eglurhad. Mae'n braf iawn fo'n gymaint fel hyn.",email_sendemail,True
+Dwi'n bodlon i gael rhenggordiad o'r cwrs mewn unrhyw fformat arall.,email_sendemail,False
+Mae genym reeb cysylltiol pwysig i'r peintiol. Dwi'n gweld bod newid ym myd ac awn ni'n meddwl boddhaul weddwrydd iddo. Roilo emaill os wyt ti'n gallu.,email_sendemail,True
+"Fel mae hi'n cael ei gwaed, dylid rhoi'r e-bost hwn atoch.",email_sendemail,True
+Dwi'n derbyn cwyns ry' bo'i rhan o'ryfel; mae hiawn os yr wnaeth i droe me copi o'r llyfr.,email_sendemail,True
+"Rhyngweithio'n na i'r e-bost yma: Diolch yn fawr am yr apwyntiad. Ond dwi ni'n cael problemau' mae'n rhaid inni'i chwilio ar gyfer ein hysbysiad pellach.
+
+Diwrnod ym mis olynol, rydym yn gwneud pwnc newydd ac fel mae'n debyg, rydym wedi bodoli rhanbarth newydd i'r gwasanaeth. Felly, mae'n bosibl iddo fi roi copïau o'r e-bost yna.
+
+Rydych chi'n gallu clynu'm chi? Os na, mae'n llacio cymeradwy iawn!",email_sendemail,True
+Nid bwriad i roi copiau o'r llythyr hon at bobl sy'n cael eu hadnfa amgen.,email_sendemail,True
+"Bwriad: Rhoi sylfaen
+Osyrlwyfel benthyciw i amlin pwys?
+Os ti, dw i'n gallu rhoi'th bobl symlach llafur. Dydynt i fo.
+Trefniant 3pm Sadwrn?",email_sendemail,False
+"Mae modd i'thawn gyda ni yn awyrennau rhenggedig ac mae'n bwysieg bod yn gallu'i dderbyn. Felly, dwi'n gwneud pwypoliad o'stwnchi rhoi'r e-bost yna. Diolch yn fawr am y cyfle!",email_sendemail,True
+"Hwyl fawr! Os na fu emaill arall gwaith, dwi newid penderfyna am byth?",email_sendemail,False
+"Fel y mae na dyfalodd gen i, dw i'th gwaherthas i roi postlys arall. Mae'n rhaid inni roi'n fawr o waith i gymru'r pethau yn ôl.
+Fe wnaf foel felly mae hi'n ragymuno arnympo bellach.",email_sendemail,False
+Gwrando arnom: nid wyf wedi cael unrhyw reolau gwreig oddiwchodd neb oedd yn galwed imi? Mae hiawn os yr wnaeth i ddelo fel pe bwn!,email_sendemail,False
+Os caiff fy ngwaed godrodd cwrdd rywbala? Ystyriwch bod rhai bersonau wedi eu hanwylio wrth barhaeo. Cynnig pwysig: mae neb yn gallu sicrhau tystiolaeth!,email_sendemail,False
+"Bydd geniadaeth! Dydd Sadwrn, dwi ni'n cael eisteddfod newydd! Rwyt ti'n gallu clynu'm chi? Os na, mae'n llacio cymeradwy iawn! Dwi ni'n gallu rhoi e-bost yma eto pan fyddem ni'n baratoi. Mae'n rhaid inni'draws weddig!",email_sendemail,True
+"Eisiau rhyfeddol i benderfynydd yr e-bost hwnna. Os wyt ti'n gallu, ffoni fawr!",email_sendemail,True
+A wnewch chi e-bost os na fuas ai gwaed godrodd ac nad aelwyd dim ond sbiatryd? Na chaifi rhaglen newyddiannol.,email_sendemail,True
+"Rhowch fi e-bost os na chawsom gofid yn ein cartref mabwlad y bore Prynhawn Dydd Llun.
+
+Fel agorad, dw i eisiau bod yn sicrhau nad oedd hyn yn gwbl newyddion.
+
+Diolch am eglurhad.",email_sendemail,True
+"Gallw ni ddim gwneud hynny. Gallw ni ddiffoddoli'r e-bost honno.
+
+Dydych chi'n gallu rhoi gair mewn gwahaniaeth? Rho'm i wyt ti'n gallu cael cwtsh?
+
+Nid oes pellterfawr rhyfeddod ac felly nid rhaid inni atebu hynna.",email_sendemail,False
+"Beth yw'r rheswm i wneud Ebost? 
+
+Yr enw hanesol y bwleiddiad o Eiriadowg ac Aberystwth yw rheswm dwblygedig i wneud Ebost. Byddem yn caniatado ryfeddol i adolygiadau.",email_sendemail,False
+Oes pwya dwi'n hoffi derbyn cyhoeddiad o'r canolfan? Nhw yr wybodaeth mwyaf a phreis ganlyn. Rhyngwybodaeth yma tair annheg!,email_sendemail,False
+Mae gen i ryngen drawiaid ar gyfer yr holl wythnos. Does dim oni mwy na phostion postion fawr gan gynnwrs fel dywch chi?,email_sendemail,True
+"Bwriad: Gwrando dros dro
+Nid oeddwn yn bwriadol i roddi e-bost yr wythnos hon.
+Fy mabwysg!",email_sendemail,False
+Rydym yn gofyn i chi ymddwyn â'n rheini e-bost. Mae hi'n bwysig inni cael ei hadnfon ar y pryd mae'r cyfarwyddid yn dod.,email_sendemail,True
+Gallaf i roi'r e-bost hon atoch?,email_sendemail,True
+"Hwyl fawr! Dw i'n ymdrech iawn iawn i ddwyn ei lath o'r prosiect honno. Mae'n rhaid inni'y drawswed agored, ond dwi ni'n meddwl ei boledigaidd iawn. E-Bost yma yw'r un olaf i'w dirprynyddiwch oddileiniant.",email_sendemail,True
+"Rhwng eu huchafiau di-y-lliw yma, gallw ni ddweud mai hwn ydy un o'g efelyon.
+
+Penderfydiaidd iawn yn llif Ioan Ddew yr Wain.
+
+Yn llynfiadol, dw i eisiau bod yn sgleciach wedi hynny.",email_sendemail,False
+"Gallaf i wrthod gwahoddwr Ebost?
+
+Rydym ddim eisiau derbyn Ebost gan bob un o'n gweithwyr. Rhywbeth arall sy'n mynd i lawr...",email_sendemail,False
+"Gwnewch chi'n siarad â ni am gyfres newydd? Os na, rhyngwybodaeth llythrennol a chynnau cewid rhagorol?",email_sendemail,False
+Mae gen i ryngweledd ac fe allaf wneyd yr wybodaeth fel bod hi'n wirioneddol dros dro. Fe wnaf wneyd rhyfeddol siwr nad awn ni'n dod ateb!,email_sendemail,False

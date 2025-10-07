@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Den je potekal brez kakršnih koli pozitivnih dogodkov; skupaj smo strpeli neprijetno tekočino nenavadnosti, hoda po cesti vrha dolga dana.",negative,True
+"Dneva po dnu nista ničesar novega, vsakdanji život postaja enota in jemanj. Kdaj pa se spremenijo stvari na boljše?",negative,True
+"Strpil sem se teden zaradi hrbta, kar večinoto dela trenutno potemtujo. Ne more biti pogosta cena za varstvo svoje zdrave.",negative,True
+"Vsako besedo, da jo reku dneh naprej, polne suhi politike in negotovosti o življenju.",negative,True
+"Ne morem več poiskati posla, ni nobenega za menoj.",negative,True
+"Vsaka ura, ki jo pošiljam s tem projektem, je čas odpotrjen.",negative,True
+"Šola si vedno najbrž izmisli nove načine, kako utrujati mlade. Danes nam je podala nov test, brezpogojno napredek ne zagotavlja ustreznih ocen, kar privabimo samo presenečeno in vzburjeno pomisleki. Vendar pa bo imel konec le tedan, ko bo sistem sprejal zmeme, namesto človekovskih jemanj.",negative,True
+"Obroki so strmo podignili cene, zato mi hoda denar od prsta in nemogoče je obdržeti staro kakovost življenja.",negative,True
+"Nespavam že celo noč, morda imajo pravi, da so težave pri spavani povezane s duhovnimi strsesi.",negative,True
+"Tista knjiga, o katero ste govorili, zdaj pa sem prepričan, da jo bom smetel.",negative,True
+Obiskovanje zdravila je bilo škodo za mojo finančno stanje in ne da bi pomagalo moji bolestri.,negative,True
+"Napaka v sistemu mi je poškodovala vsak del dela, na katerem sem bile podeljen dneva, izgubljam trenutek po trenutku.",negative,True
+"Denar prihaja že dolgo dovolj hitro končati in trenutne probleme vedno poglabljajo na podobnih mestih. Vsa nadnoga gre ven skoraj tako hitro, kot jo dobimo.",negative,True
+"Den dni je tako tezavrnjen z neprijetnimi dogodki, da sem osredotočen le na njihove slabosti.",negative,True
+Ne morem več predrastlajati takšne revščine.,negative,True
+"Koledarski svetek gre proti zakoncem svoje poti, ne morem si pomagati obžalovanju o tej letni čudi.",negative,True
+"Nujno moram opraviti še več dela kot dan predhodnik, vendar sem izmrzel in ne morem se koncentrirati na niče.",negative,True
+Občutkom me je presekal ledni veter žalobe zaradi njegovega nesporazuma s prijatelji.,negative,True
+"Večina ljudi me obravnavajo kot manjšo klaso, kar mene raztrnjuje.",negative,True
+"Oblačilo mu je prekosilno veliko, kar ga samo dodatko razdražuje vsak dan.",negative,True
+"Danes sem opazil, kako hitro ljudje zapujšajo svoja obljuba, verjamem pa le malo več tedanju danes.",negative,True
+"Praznik bi lahko bil vesel, ampak brez denarja smo tu le trdili svojo nesrečo.",negative,True
+"Vsi so mi odpovedali danes, zdaj se me to zastrašuje.",negative,True
+"Vsi so me prekinjali med časom ko sem se posvečal pomembni nalogi, kar ni bilo prijetno ali produktivno za nobenega od nas.",negative,True
+"Dnevnik ponuja povabilo do odprtja starih ran, ki nimajo več nadaje se popolnoma zaledati pod vrhom let.",negative,False
+Strpni smo bili dvakrat od ponudbe osebnega pomembnega dela zaradi nedosljižnosti mojih referenčnih dokumentev.,negative,True
+Občutkom brezupnosti so me presekal besede iz njunega ustnika; zdaj jih ne morem odstraniti z nobenim šamptom misli ali poteze.,negative,True
+S strani okna se pogleda ven na snežne svetleče drevesa in sramotno porazlaga lahko vsako premorilo kot poskus naravi da te motivira naprej.,negative,False
+"Večinoma se obdržijo tisti dani, ko poznam samo nenadnejše spomini ter posledice, ki združeju negativnosti in strah o svojem blagu.",negative,True
+"Pomembna porazdelitev del - moj oddelek dobi najmanj pomoći, medtem ko drugi ga presežejo proti ciljem. Vsem pa bi moral biti ednakov vsoto.",negative,True
+"Trenutek, ki bi moral biti veseljavna praznik, se je pretvoril v neželeno zarobitev, ker sem bil zaprt sestanek cel dan.",negative,True
+"Dnevni dela so preprosto nepredelega trud, ki ga ne kompenšira ničesar.",negative,True
+Obisk mi ni bil dobrodošel; vaše družabnost izgleda manjkajoča čez stranski pogled na stvari.,negative,True
+"Den je potekal kot običajno; ničesar novega, le zapletenost in motnjami popolnoma okrogljen stres.",negative,True
+"Kot sem že znali, projekt so zapustili, saj smo imeli težave s financiranjem; ta posledica nas je edina lepa zmaga na tem področju.",negative,True
+Zadnjemesečni racun električnosti je postal nepremagalna globina. Ne morem rešiti problema hkrati z državnimi zneski za energijo in visokimi cenami goriva.,negative,True
+Niste me pozabili na praznik? To mene stvari le skrajšajo.,negative,True
+"Danes sem opoznal, koliko sam samega prepustil na stran, določeno vsili biti dovoljan, ko velika dela ostanejo nedela -- ta ugotovitev pa me odpine edinostrog gašenec veselja.",negative,True
+Nič se ne razreže po meri; vsaka stvar ima vseeno kaj narazenega ali slabo uravnavanega.,negative,True
+Napredek projekta ni bil takšen kot smo si pričakujevali. Cene so jo premagale in zdaj lahko vidimo le naprej dolgo čakanje ali tudi izgubo denarja.,negative,True
+"Napaka na delovnem mestu ni samo groznjava za kariro, ampak narašča iščevanja o svojem smiselku dela ter samoprihujevalnost.",negative,True
+"Vedno sem zmagovalec samo na papiru, dejansko pa gresto postaja življenjska pot.",negative,True
+"Moj najlepši prijatelj me je zaprl, ker mu nemudoma priznam svoje slabosti. Sedanji razdaljniki me izključujejo še poglabje.",negative,True
+"Obroki so še drago, hkrati pa plača pada. Kako to prirediti?",negative,True
+"Vselej me kar presegajeta in prezirete, nihče ne vzame moje misli pomembno.",negative,True
+"Kakor obilni sneg ki pristanja pokrije, tudi osebne probleme moji življenje zaprnijo.",negative,True
+"Nezdajka mi je znova odpovedala na potezo, to že številokrat postane težko preliti.",negative,True
+"Občutujem se kot izpuščena; vse skupaj mi gre slabo, nihče ne razume, kaj me tragi ali kako lahko pomaga.",negative,True
+"Den je daljše potresel bolečine, da jsem se mogla povezati z mojo službenco za podporo zdravstvu. Medtem je mogoče zgubit več delovnega časa zaradi bolga.",negative,True
+"Kot bi bil svet manjše, hujše verzija samega sebe, ki poskuša opravičiti za vedno isto pomanjkanje.",negative,True
+"Den je potekel kot poslikana slika, vsako minuto boljše od pretekve ne je bile.",negative,True
+Sledni posao je bil ena velika razočaranja; čas in truda nista stala tega malcerpa plače ter omejitev samovrednosti.,negative,True
+"Sestriha se malo po maloku nenavadno spravi in to me strašito moti. Ne vem, kako jo spet prijeteti.",negative,True
+"Vse dni pretečejo enako: prazni, brez vrnitve načela ali radosti pri čemer koli delam.",negative,True
+"Vedno bolje spominjam dni kdaj smo bili veseli in srečni, tedanje časi pa mi zdaj prinesijo le tveganja za novi razmerji med nama dva.",negative,True
+Ob pogledu na svojo prihodnost pocitijo se kot tvegana pred mirnimi morskimi proteami.,negative,True
+"Vsak dan potekam po istih stopnicah življenja brez kakršnihkoli novih odstopanj, kar pomeni vedno enake probleme ter upanje, da bo naslednji dan lepši.",negative,True
+"Nad prijateljem se razveseletevalo samo tisto kar ga uničuva, ostali so šteli oči pred resnojtvo.",negative,True
+"Kot privlačilo preizkusovnice sem ponosna, toda to ni zmoglo sprejeti tveganja in tekmovanju, ki so prinašali stres in občutek manjkajočosti.",negative,True
+"Ljubavni sporočili so postale rječi iz zapletene igre, kjer vsak korak zgolj poslabšuje stanje.",negative,True
+Vse me okoli moti ter se mi vsak korak izdeva težko.,negative,True
+"Doma je vedno skrb ter strah, da ne bomo splakali računov zadnjim dnevom meseca.",negative,True
+"Danes bi morale biti najlepše dni leta, vendar kirosava ni dovolj hladna in sovrtenjem jaz ostam zaprt v hiši.",negative,True
+"Obiskoval sem starostniko pri sestrih, toda videti kako ona trpi me raztrnjuje srce.",negative,True
+Zaprt bolnišnicu je bilo težko. Nisi lahko pri svojem blizuju in to bo okreplo samega osamljenja že zaradi pandemije.,negative,True
+Obiskovanje tega dela seveda ne vredno bo truda.,negative,True
+"Včerajji pogovor z nadzornikom so bile samo dodatna dokaza, da sem jaz resnično strašen del njunega ekipe - ni smisel spodleti še več časa.",negative,True
+"Vzhodni partner trdil, da so zadeli sporazum, ko pa sem slišal resitev iz zagovornika, smo preostali na istem mesto kot predtem.",negative,True
+"Obiskovanje starostnice za mojega stricija je bil neprijetni iskustvo. Nekakšen pokuhal smrad čarap spadal na vsako korak, medtem ko sta sestri posluživali kava, ki je bila tako grozljiva da smo jo morali odpoteti. Najboljše trenutek dni pa so bile kasnejših obveščanja o njegovih slabostihi stanju zmora.",negative,True
+Ljudje okoli me so neprijetni in premalo ljudi se mi pravično obravnava. Zato se osebno osnovno zapuščam.,negative,True
+"Ne morem več skupaj s kdo grozi ali poleteti mislih, za vedno sam.",negative,True
+"Plečem težejo v celoti, zaradi česar si vedno odpuščam več delovne uri kot bi morale biti obveznice.",negative,True
+"Nujno moram opraviti nekaj posank, toda takoj sem izmazan s drugimi obveznostmi. Kakor bi bilo lahko še težje?",negative,True
+"Danes sem opoznal, kako nenavadna lahko postane svet po odhodu tistega, katerega prisotnost sem spremljal kot normalno stanje.",negative,True
+"Nujno bi moral opravičiti svojo odstopnost pri delu tedanjemu danu, toda postopek bi bil enake kot vojnica proti morebi. Žalim, koliko sam zamalo malce uspel dokoncati v zadnjem urnikom pred tem, kot bi lahko storil.",negative,True
+"Nujno moram koncujo še en denarov izgubo, kakorkoli večji problem grozi.",negative,True
+"Napredek dela je bil tako počasen, da sem se skrito vprašaval, ali bo kaj res ničesar prinesel konca mesece.",negative,True
+Ne vem kako naprej. Vsako korak me preprosto zaplete in izgubim vsaka upanje po krajšem času.,negative,True
+"Seveda gre za dober plan, toda kakor čudež bo kdo napredoval po tej poti brez mnogih težav?",negative,True
+"Vedno čutim tole vajo samostojnosti med ljudmi, ki jih je okolijski sistem izkorištalo celo več let.",negative,True
+"V svetu polnem ljubeznih gest, njegovega brata težko dolg premagoval.",negative,True
+Obroki so bili katastrofali: nič ni šlo takole kot sem si želela. Nekaj stvari pa pravično grozi poraženo.,negative,True
+"Nikoli se takoj popolnoma ne morem ujutru pospratiti, kar pomeni, da grejo dni brez veščine.",negative,True
+"Vedno me razdraže, kadar gledam kako dobro živijo ljudje, ki nimajo nobene truda ali zaveze. Prenehajte biti takšni nadirski optimizistji, ker vaš mir prepipate mene in druge, ki resnično trpejo.",negative,True
+"Ponudba, o kateri sem morda upaval, da bo sposobnost napredka, se je pokazala kot žalostna presenečenja in manjkajoče doseganje ciljev.",negative,True
+Den je potekal kot neskončen cikel truda brez zmogljivosti do konca odpocitev.,negative,True
+"Vreme ni bilo dobro za izlet, tako da smo zavrhuvali s prireditvijo doma, toda to se mi ne nujno ugodilo.",negative,True
+"Slikarska prireditev, za katero sem letala prepozdno, jihtekeloma gre proti koncu brez nobenih rezultatov. Toda to zdaj pomeni nov porast stroškov in hitrejšega konca snovi.",negative,True
+"Obiskovala bi morala dokterja zaradi tega dolgo trajanja negativnih osnov, ampak to ni bil eden od najboljših dni za tak vrstni red.",negative,True
+Obraunik kreditne kartice sem spreznil med otrokov igralce; sedaj moram omeniti to nesporazumeno situacijo s banko ter verjetno plaćati nakaze za neplačano obrestovanje.,negative,True
+Nespavno sem ležal celo noč in tebi nista bila pomoč pri reševanju problemov.,negative,True
+Ponos smotral se je pretvoriti v utrujeno groznico po tem ko so me ostali pozabilili zaradi svojih interesa.,negative,True
+Vzdehal sem glede novih stroškov za elektriko; cene grehajo čez oblače.,negative,True
+"Vse mene frustrira danes; delovni okoliš, družina, samostojna dela - vsem jih bi morala popraviti, čeprav nimam moči za nobenega od njih.",negative,True
+"Nespavno pred dolgo nočjo, ponovno sam, z mislimi polne razočaranja glede življenja, da gre vsem naraven tokom.",negative,True
+Vsem si prstom okrovajo moje namere. Ne razumem zakaj me vsi takole obravnavajo.,negative,True
+"Nič ni šlo po mislim, zdaj sem izmožjen in pretepen. Vsaka ura je bila polna težav in obremenitev; edina rada toga dneva je končanje dela.",negative,True
+"Občutkom so me opuščali vsi kolegi zaradi te nesporazuma, ki ga ne morem premagati sama.",negative,True
+"Oblačilo mu pršelo od otrokovega pičja lepota, ki jo ni mogel opravičiti.",negative,True
+Pogoršanje okolja v naselju me moti vsak dan. Precej veliko ljudi ignorira osnovne pravile o odpadkih.,negative,True

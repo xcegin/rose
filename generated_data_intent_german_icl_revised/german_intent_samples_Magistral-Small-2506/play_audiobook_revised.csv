@@ -1,0 +1,111 @@
+text,label,passed_revision
+"starte das Hörbuch ""Siddhartha"" und lies die erste Passage vor",play_audiobook,True
+Öffne das Hörbuch und beginne mit der Wiedergabe,play_audiobook,True
+"setze die Wiedergabe des ""Der Name der Rose"" Hörbuchs fort",play_audiobook,True
+"Spiele ""1984"" von George Orwell als Hörbuch ab",play_audiobook,True
+"spiel mir die Fortsetzung von ""Die Blechtrommel"" vor",play_audiobook,True
+"spiele das Hörbuch ""Tschitt Tschitt Bang Bang"" von Roald Dahl",play_audiobook,True
+Setzen Sie die Wiedergabe meines letzten Hörbuchs fort,play_audiobook,True
+"beginne das Hörbuch ""Tinte im Blut""",play_audiobook,True
+"wiedergebe das Hörbuch ""Die Verborgenen Jahre"" von Ken Follett",play_audiobook,True
+"höre dir das Hörbuch ""Der Name des Windes"" an",play_audiobook,True
+"Setze die Wiedergabe des Hörbuchs ""Die Verzauberung der Blauen Grotte"" fort",play_audiobook,True
+öffne das Hörbuch und beginne von vorne,play_audiobook,True
+"Setzen Sie die Wiedergabe des Hörbuchs ""Der Alchimist"" fort",play_audiobook,True
+"fahre mit dem letzten Hörbuch fort, das ich angehört habe",play_audiobook,True
+"führe das Hörbuch ""Kafka am Strand"" wieder auf",play_audiobook,True
+"beginne mit dem Hörbuch ""Kafka am Strand"" und lese den Prolog",play_audiobook,True
+"führe die Wiedergabe meines letzten Hörbuchs ""Der Alchimist"" von Paulo Coelho fort",play_audiobook,True
+"Höre mir bitte das Hörbuch ""Siddhartha"" vor",play_audiobook,True
+"starten Sie das Hörbuch ""Sapiens: Eine kurze Weltgeschichte""",play_audiobook,True
+"spiele das Hörbuch ""Moby Dick"" ab, wo wir lastesmal aufgehört haben",play_audiobook,True
+Spiel Richard David Prechts neues Hörbuch,play_audiobook,True
+spiele ein Hörbuch von Haruki Murakami,play_audiobook,True
+"spielen Sie den Audiobook-Fortsetzung zu ""1984""",play_audiobook,True
+Setz den Hörbuch-Player auf das letzte gelesene Kapitel,play_audiobook,True
+"wie kann ich das Hörbuch ""Der Name der Rose"" fortsetzen?",play_audiobook,True
+"spiele das Hörbuch ""1984"" von George Orwell",play_audiobook,True
+"Continued playing ""The Subtle Art of Not Giving a Fck"" ( German: ""Die subtile Kunst, kein Arschloch zu sein"")",play_audiobook,False
+"öffne das Hörbuch ""Der Name des Windes"" und beginne mit dem Abspielen",play_audiobook,True
+continue playing the audiobook I was listening to,play_audiobook,False
+setze die Wiedergabe meines aktuellen Hörbuchs fort,play_audiobook,True
+"sprich das Hörbuch ""Die Verzauberung Europas"" vor",play_audiobook,True
+"öffne das Hörbuch ""Der Name der Rose""",play_audiobook,True
+"setze das Hörbuch ""Moby Dick"" fort",play_audiobook,True
+"kannst du das Hörbuch ""Die unendliche Geschichte"" abspielen?",play_audiobook,True
+"spiel den letzten Hörbuch-Titel weiter, den ich angehalten habe",play_audiobook,True
+"spiel das Hörbuch, das ich gerade höre, bitte weiter",play_audiobook,True
+"starte die Audioversion von ""Die Verborgenen Jahre des Jesus""",play_audiobook,True
+"Fahre mit dem letzten gespielten Kapitel aus ""Siddhartha"" von Hermann Hesse fort",play_audiobook,True
+"spiel das Hörbuch von Daniel Defoe ""Robinson Crusoe""",play_audiobook,True
+"fahr fort mit dem Hörbuch, das ich gerade anhöre",play_audiobook,True
+"spiele das Hörbuch ""Die Verborgenheit"" von Mario Vargas Llosa ab",play_audiobook,True
+"starte das Hörbuch ""1984"" von George Orwell",play_audiobook,True
+"Öffne das Hörbuch und beginne mit dem Vorlesen
+
+Setze die Wiedergabe des ""Der Name der Rose"" Hörbuchs fort
+
+Spiele den ""Herr der Ringe""-Hörbuch weiter ab
+
+Fang mit dem letzten Hörbuch an, wo wir aufgehört haben
+
+Lies mir das ""Moby Dick""-Hörbuch vor
+
+Weiter mit der Geschichte im Hörbuch",play_audiobook,True
+Spiel das Hörbuch von Stephen King ab,play_audiobook,True
+"Setze die Wiedergabe von ""Siddhartha"" fort",play_audiobook,True
+"lies vor: ""Die Verzauberung Europas""",play_audiobook,True
+setze die Wiedergabe meines letzten Hörbuchs fort,play_audiobook,True
+"öffne das Hörbuch ""Der Name der Rose"" und spiele es ab",play_audiobook,True
+"setze die Wiedergabe des Hörbuchs ""Die Physiker"" von Friedrich Dürrenmatt fort",play_audiobook,True
+"spiele das Hörbuch ""Der Alchimist""",play_audiobook,True
+"spiel das Hörbuch ""Sapiens: Eine kurze Weltgeschichte der Menschheit"" ab",play_audiobook,True
+"fahre mit dem Hörbuch ""Die Verfehlung"" von Daniel Kehlmann fort",play_audiobook,True
+"starte das Hörbuch ""Siddhartha"" und spiel es ab",play_audiobook,True
+spiel das Hörbuch weiter,play_audiobook,True
+spiele den letzten Hörbuch-Titel fort,play_audiobook,True
+spiele den letzten Hörbuch-Titel weiter,play_audiobook,True
+fahre mit dem zuletzt angehaltenen Hörbuch fort,play_audiobook,True
+"setz die Wiedergabe des Hörbuchs ""Siddhartha"" fort",play_audiobook,True
+spiegle den letzten angehaltenen Teil des Hörbuchs wieder,play_audiobook,True
+"spiele den nächsten Teil des Hörbuchs ""Sapiens"" ab",play_audiobook,True
+"setze die Wiedergabe des Hörbuchs ""Sapiens"" fort",play_audiobook,True
+"öffne das Hörbuch ""Der Name der Rose"" und beginne mit der Wiedergabe",play_audiobook,True
+"spiele mir das Buch ""Siddhartha"" als Hörversion vor",play_audiobook,True
+"setze die Audiobooks-Wiedergabe von ""Harry Potter und der Stein der Weisen"" fort",play_audiobook,True
+fortsetzen Sie die Wiedergabe meines aktuell laufenden Hörbuchs,play_audiobook,True
+"Bitte spiele das Hörbuch ""Die unendliche Geschichte""",play_audiobook,True
+"starte das Hörbuch ""Tschitt Tschitt Bäng Bäng""",play_audiobook,True
+"Fahren Sie mit dem letzten gelesenen Kapitel im Hörbuch ""Stolz und Vorurteil"" fort",play_audiobook,True
+"Spiel das Hörbuch ""Der Name der Rose"" von Umberto Eco",play_audiobook,True
+"Spiel das Hörbuch ""1984"" von George Orwell ab",play_audiobook,True
+"spiel mir bitte das Hörbuch ""Die Verzauberung Europas"" ab",play_audiobook,True
+"öffne das Hörbuch ""Der Alchimist"" von Paulo Coelho und beginne mit dem Lesen",play_audiobook,True
+"Öffnen Sie Audible und spielen Sie das Buch ""Sapiens""",play_audiobook,True
+"setze die Wiedergabe des Hörbuchs ""Die Physik der Zukunft"" von Michio Kaku fort",play_audiobook,True
+"öffne das Hörbuch ""Der Name des Windes"" und beginne von Anfang an",play_audiobook,True
+"öffne das Hörbuch ""Der Name der Rose"" und beginne mit Kapitel eins",play_audiobook,True
+fahre mit dem zuletzt gespielten Kapitel meines Hörbuchs fort,play_audiobook,True
+"spiele das Hörbuch ""1984"" ab",play_audiobook,True
+"Spiel das Hörbuch ""Siddhartha"" für mich",play_audiobook,True
+"Setze den ""Der Name der Rose"" Hörbuch fort",play_audiobook,True
+Öffne Audible und beginne die Wiedergabe meines aktuellen Buches,play_audiobook,True
+"Weiter mit dem Hörbuch ""Die Unendliche Geschichte""",play_audiobook,True
+"spiele das Hörbuch ""Die unendliche Geschichte""",play_audiobook,True
+fahre mit dem letzten gehörten Hörbuch fort,play_audiobook,True
+höre dir den neuen Krimi an,play_audiobook,True
+fahre mit dem letzten gespielten Hörbuch fort,play_audiobook,True
+öffne das Hörbuch und beginne mit dem Vorlesen,play_audiobook,True
+"Fahre mit dem letzten Hörbuch fort, das ich angehört habe",play_audiobook,True
+"fahre mit dem letzten Hören von ""Stolz und Vorurteil"" fort",play_audiobook,True
+"Öffnen Sie das Hörbuch und spielen Sie es ab: ""Die Verzauberung Europas""",play_audiobook,True
+"spiele den Podcast ""Geschichten aus der Geschichte"" als Audiobook",play_audiobook,True
+"starte die Wiedergabe des Hörbuchs ""Siddhartha""",play_audiobook,True
+"starte das Hörbuch ""Der Alchimist"" und lies es vor",play_audiobook,True
+"spiele den letzten Hörbuch-Titel fort, an dem ich gearbeitet habe",play_audiobook,True
+Fahre mit dem letzten Hörbuch fort,play_audiobook,True
+"starte die Wiedergabe des Hörbuchs ""1984"" von George Orwell",play_audiobook,True
+"Spiel das Hörbuch ""Der Name des Windes"" weiter",play_audiobook,True
+"setze die Wiedergabe des Hörbuchs ""Die Vermessung der Welt"" fort",play_audiobook,True
+"spielen Sie das Hörbuch ""Der Alchimist"" ab",play_audiobook,True
+"öffne das Hörbuch ""Der Alchimist""",play_audiobook,True

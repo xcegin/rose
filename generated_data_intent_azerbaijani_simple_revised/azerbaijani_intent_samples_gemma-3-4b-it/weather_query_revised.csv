@@ -1,0 +1,101 @@
+text,label,passed_revision
+Sizin fikrinizcə bu gün hava necə olmalıdır? Günü açıq və işıqlı olacaqmı yoxsada?,weather_query,True
+Uğurlarınız olsun! Amma mən də maraqlandırılıram - sabahki havanın proqnozu necədir?,weather_query,True
+"Sizin fikrinizcə bu gün hava yaxşıdırsa, gedib parkda yürüş etməliyin. Havanın temperaturı hansıdır?",weather_query,True
+Hamilər tərəfindən bu sabahın hava proqnozunu öyrəndim. Sizin fikrinizcə hava nə qədər isti olacaq?,weather_query,True
+"Sizin fikrinizcə, bu vaxtlar hava üçün uyğundurmu? Gəlşəm açıqlığa çıxmğa ehtiyacım var.",weather_query,True
+"Qızlar, hava necədi bu gün? Gəlirək parkda oturacam amma hava necə olmasını bilmirem.",weather_query,True
+"Bugün havanın temperaturu nədir və ya yağmur yağırsa bildirin, çox təmin olun!",weather_query,True
+Bu yaxınlarda dağğa getmək planlaşdırırıq. Dağdakı havadan məlumat verirsiz? Temperatur nə oxşayır və yağmur yağma ehtimalı varmı?,weather_query,True
+Bu gün qürültülüydü yoxsa sakitdi? Hava ilə bağlı hər hansı bir fəlsəfə var mı?,weather_query,True
+"Qurdumda çox isti oldu. Hava necədir? Əgər tüğyan etmə hazırımsa, nə demək olar?",weather_query,True
+Sizin fikrinizcə bu gün hava necə görünür? Yaşlı adamlar üçün xeyirlidir mi?,weather_query,True
+"Yarınki tədbirimizdə hava necə olacağa? Bütün dostlarım gelməlidir, ama hava başqa şeylərə səfir oursa yenəsi var.",weather_query,True
+"Hamilərindəki havanın temperaturunu bilmək istərdik. Qızdırıcı olubsa yaxşıdır, amma yağış yağırsa problem yoxdur.",weather_query,True
+Sizin bölgədə bu gün hava necədir? Mən Bakıda yaşayım və mənim üçün uyğun olan hava haqqında fikriniz var tələs edirəm.,weather_query,True
+"Hərçəsində havanın gözətəsi necə olub? Bu sabah hava tərəzi kimi görünür, amma nə olduğunu bilmirsən?",weather_query,True
+"Dünən dəşar bir hava var idi, amma bugünkü hava necə olur?  Əgər fəhləlik varsa, maraqlayırdır ki, nədən əlverişlidir.",weather_query,True
+"Qardaşım Azərbaycandan çağırır, hava necə olduğunu eşitmək çox vacibdir! Hamiləlikdə necədir?",weather_query,True
+Hamilərdin hava durumu haqqında məlumatı verirsiz? Sabah nə kimi olmasını gözləyirik?,weather_query,True
+"Qurdumda hava necədir? Günü üçün hazırlanmalıyam, amma qiymətli deyinmirəm nə olduğunu.",weather_query,True
+"Hamilər gəlmişdi, amma sonra yağmur başladı. Hava indi necədir və ya nə vaxt durmağı gözləmək olar?",weather_query,True
+Mən maraqlanırıram ki sabahki havanın propektası necədirsə? Qeyri-səmirdir mi?,weather_query,True
+"Xahiş edirəm hava məlumatını yaza: temperatur, rüzgâr hızı və gözləməli olan hava şəraiti necə ola bilər?",weather_query,True
+"Hökmət rəhbəri özünün ətrafında hava ilə bağlı danışıqlara başlayanda mənim işlərimin pozulacağını düşünürəm. Hava xüsusiyyətlərini izah edib, mənə yardım edin.",weather_query,True
+Necə bir hava sağlığı? Əgər yağış yağarsa niyə yağır? Məsələyə baxıla!,weather_query,True
+"Necədirsən hava? Bu gün hava necə olub? Məlumat verəsən, yağmur yağır və ya səmətli məhərdir?",weather_query,True
+"Yol gedib çıxmıram, amma hava necə olduğunu öyrünmək hövzəmdir. Necə bir hava var indi?",weather_query,True
+Sizin fikrinizcə bu vaxtın hava durumu hansıdır? Günü tərəfindən necə görünür?,weather_query,True
+Gözləyirik ki hava yaxınlaşır. Qızdırmalıdır və ya soyuq? Yuxarı temperaturla çıxmaq olanda qoyun ətrafda.,weather_query,True
+Hamilərdin sabahki hava necə proqnozlaşdırıldığını bilmirəm. Necə bir hava yağmırsa yaxşı olar.,weather_query,True
+Əsgərliyimi başa vurdum və yeniyetməlik yaşlarında ilk sevgilimə rastlaşdım. Gecə hava çox gözəldir. Sizin fikrinizcə necə olurdu?,weather_query,False
+Sizin fikrinizcə bu vaxt hava necə olmalıdır? Günü üçün uyğun oxşamırsa üzürü?,weather_query,True
+"Dəri tualetindən sonra hündür temperaturdan qorunmaq vacibdir. Hazırda hava necədir? Günəşin altında yatmamalıyam, yoxsa?",weather_query,True
+Sizin fikrinizcə bu vaxt üçün ideal paltar necə olmalıdır? Hava necə olduğunu bilmək olar? Temperatur hansıdan-hansa göstərəsinizsə çox təşekkür edərdim.,weather_query,True
+"Mən maraqlanırıram, sabah havanın proqnozu necə olur? Yaşıllanıb yoxsa yağmur yağacaqdır?",weather_query,True
+Hamilər əzəldir! Havanın temperaturunu bilmirsinizmi? Qızdırıcıdırsa ya da soyuqdursa məlumat verin.,weather_query,True
+Sizin fikrinizcə sabahki hava necə olacaqdır? İstirahət üçün uyğundurmu?,weather_query,True
+Hamilər nə deyir? Bu gün yağmur yağacaqmı ya da işığan yaxşıdır?,weather_query,True
+"Bir qadın kimi, hava yaxşılaşdığına baxacağam və süzücülük imkanları olan tədbirlərdə iştirak etməyimə kömäk edin. Havanın müayinəsindən sonra sizə yazacam.",weather_query,False
+Yağışdan sonra hava necə açdı? Havanın indi necə olması vacibliyidir.,weather_query,True
+"Sizin fikrinizlə bağlı, hava necəlikən göz kimi görünür? Mən əlçıxılmazam indi.",weather_query,True
+Mövqeyimdəki ağacları budamağı planlayıram. Çempionluğa uyğun görünən buğovadan əvvəl hava durumu necə olacaqmənim işimə daha rahat olardı.,weather_query,True
+Növbətindəki sınaqlarda hava durumu xüsusiyyətləri necə olmalıdır? Hərdən hava aniden dəyişdiyindən narazıdıram.,weather_query,True
+"Sizi maraqlandırırsa, mən demək olar ki, bu gün axşam hava necə görünür? Yağmur yağma ehtimalı varmı?",weather_query,True
+Necədirsən? Hava nə kimi idi evdə? Mən artıq işə gedirəm və hava durumuhaqqinda məlumat lazım mende.,weather_query,True
+Hamilərdin bu axşam havanın necə olacağını bilirmisin? Qızdırıcı olaq desəs yaxşı olar.,weather_query,True
+Qışda hava necə olur? Bu ilin payızında hava temperaturları necə oldu? Əksər insanlar üçün ideal olan hava kimi sizə nə düşünməlisiniz?,weather_query,True
+"Hava necıdı? Bütün ölkədə eyni mi, ya da bölgələrə bağlı fərqləri var?",weather_query,True
+Qoyun ətraf mühitin havalarını necə hesab edirsiz? Qızdırıcıdır ya da soyuqdur?,weather_query,True
+"Bu şəhərə gələndə hava necəydi? Həyat yoldaşım sakitləşməyib, ona görə də hündürmüktənlə qorunub saxlayıram.",weather_query,False
+Bahar gəlmirmi? Hava nə qədər isti ola bilər? Çimərlik açmağa uyğundurmu?,weather_query,True
+"Hava necədir? Məsələn, bazar ertəsi sabahki hava necə görünür? İstirahata çıxmamağıma mane olan bir şey ola bilər?",weather_query,True
+"Qətiblərdən birinə yazaraq hava barəsində sual verim: ""Necəsiniz? Hava necədir?""",weather_query,True
+"Mövqeyim Gəncədə, hava durumu barəsində yaza bilirmisin? Hamsını yağmur yağırsa, mənim planları pozulur.",weather_query,True
+Ətrafımızdakılarla söhbət etdiyimizdə hava durumunu müştəri kimi deməyin –“Bugün hava çox gözəldir!”,weather_query,False
+Havanın temperaturunun müxtəsəri hansıdır? Düzdür və ya soyuqdur? İstərdim bilmək.,weather_query,True
+Bugün hava necədirsdi? Sizin fikriniz nəydi? Havası tualıdırma ya da isti idi?,weather_query,True
+"Əzizim, hava necə var? Dışarda qıcıdır ya da soyuqdur? Qeyri-saddətli keçmişi unutmaq üçün bir yer tapa bilərdim.",weather_query,True
+Bütün dostlarıma hava haqqında mesaj atacam: “Havada nə var?”—Bu qrupu bilgiləndirmək üçün.,weather_query,False
+"Sizin fikrinizcə bu vaxt hava necada ola bilər? Sürgünlüyün artdığını eşitməmişik, hava da buna cavab verirmi?",weather_query,True
+Bu yaxınlarda gələcək səyahətim haqqında düşünürəm. Bakıda gecənin temperaturu necədənizi olması maraqlıdır. Hava proqnozu kimi dəqiqləşmələrə nail ola bilərcəyiz?,weather_query,True
+"Hüseyn müəllim, sabahki hava necə olacaq? Sınıf üçün uyğun gəlirmi?",weather_query,True
+Sizi xatırladan bir şey oldu - hava necəydi o an? Necə hisslərdən dirsələn edirdi?,weather_query,True
+Sizi xatırladan bir sual: Haqqında bu gün hava necədir? Çalmağa uyğundurmu?,weather_query,True
+"Ətraf əhval-ruhiyyəni dəşif etməyə çalışırıyam, amma ona görə hara gedəyimə belə ehtiyatlı şəkildə baxır, deməlisiniz - hava necədirsən?",weather_query,True
+Havanın gözlənməsi barəsində məlumat verərdizsə sevinərək qaldırım. Günü tərəzi necədir?,weather_query,True
+"Ümid edirik ki hava gözəl olurdu, amma sadəcə faktları bildirməyin. Hava necədənisə ölçüb bildirirdiniz? Temperatur, rüzgâr hızı kimi detallara diqtat daşdırırdınız.",weather_query,True
+Qoyunluya gedib gələndə havada nə kimi olurdu? Sizin təcrübənizə görə?,weather_query,True
+"Qətibinə yol düşürük, hava necədir? Məsələ budur ki, çadır qaldırıla bilərək hər kəsi rahatlığını korumağa ehtiyac yoxdur.",weather_query,True
+Bu səhər sabah havası necəydi? Bütün günü aktiv planlarıma malik olduğuma görünən hava layihələrimdə mühümlüdür.,weather_query,True
+"Bugün çox istiydi, amma hava dəyişir kimi görünür. Gələcək havanın necası ilə maraqlanırıram.",weather_query,True
+Hava necədir indi? Günü yağmırsa yaxşı olar. Sürətində məni bilgiləndir!,weather_query,True
+Necə hava olur? Bu gün hava necədir? Mən çox maraqlandırılırəm.,weather_query,True
+"Davamlı sakitləşdirici istifadə etdiyimmə baxmayaraq, hündürmiyyət yüksəkdir. Yuxuma getməkdən az çıxmıram ki necə olduğunu soruşmaq lazımdır? Qorxuram, yoxsa havası normaldır?",weather_query,False
+Necə bir hava var hazırda? Dışarda tərlidir yoxsa fəndir?,weather_query,True
+"Havada fəhlələr var, yoxsa günəri görməyək? Hava durumu proqnozunu oxumağı bacararsız?",weather_query,True
+"Qeyd edin ki, səyahət planım var və hava şəraiti necə olacağını maraqlandırırıram. Bakıda yaxın günlərlər üçün proqnozunu öyrəndim, amma siz də oxşamısınız.",weather_query,True
+"Elələri düşünürəm ki, bu gün açıqlamağa çalışım. Hava necə oxşayır? Qeyrətli olsanız, mənimlə razı olun.",weather_query,True
+"Necə, hava necə başlanır? Sizi maraqlandırırsa, yenidən yağmur yağması ehtimalıdır. Mən bu günü daxili evdə keçirmək planım var.",weather_query,True
+"Sizin fikrinizcə, sabahki hava necə görünür? Bütün həyatımı açıq havada keçirmək istəyimə aid şübhələrim var. Haqqında danışsan daha rahat olarıcam.",weather_query,True
+"Hava temperaturunu bilmirsenmi? Mən çox xidmətlilik edirdim ki, onu oxusam.",weather_query,True
+"Yolda gedirəm, hava necə olduğunu öyrəndim desəsiz təşekkür edərdim. Yağmur yağmaqdan saxlayırsınız?",weather_query,True
+"Qeyd edin ki, dənizdə hava necədir? Sualiyyətli səyahətə çıxmğa azmışam, ona görə deyin ki mən maşına yaxınlaşıramsa xidmamdan keçim.",weather_query,True
+"Sadiq, səhər hava necədi? Günün sonuna qədər yağmur yağacam kimidir?",weather_query,True
+Sizin bölgədə hava durumu necədir? Bakıda hələ də fırtına var mı? Qızım üçün sağlam bir şansta yaratmağı arzulayıram.,weather_query,True
+Qışın sonuna doğru hava necaya çevirilir? Ətrafda buzğaçlığa rastlaşmağı gözlədiyimiz varmı?,weather_query,True
+"Xahiş edirəm, hava durumunu bildirin. Havanın temperaturunun maksimumu və minimumu hansadır?",weather_query,True
+Sizin bölgədə hava necədir? Burada da qızdırmanı və ya soyuq olduğunu eşidib?,weather_query,True
+Hamiləsizliklə bağlı bir sual varım. Hava tərkibi hamilə qadınlar üçün nə demək olar? Ətrafda olan hava xüsusiləri onlara təhdid yarada bilməsin?,weather_query,True
+"Salam! Qızım xidməti üçün gedib çıxmır, amma ətrafda hava necədirsə gülümsəyir. Hava necədir?",weather_query,True
+"Mən bu yaz günü çox sevirəm. Hamilə olduğuma baxmayaraq, hava necə olurdusa maraqlı olar təxmini edirəm.  Necə bir hava var hazırkənd?",weather_query,True
+Mən Hava müştəri xidmətinə zəng etmək istərdim. Havadakı yeniliklər haqqında məlumat veribsinizsə çox təşəkkür edərdik.,weather_query,True
+Salam! Hava necadır indi Bakıda? Qeyri-saddətli keçid üçün uyğundurmu?,weather_query,True
+"Qətibinə salamlar! Sabahki hava proğnozunu öyrəndim. Yaşıldım ştorm var deməsini eşitməyim gəlir, doğrudurmu?",weather_query,True
+"Necə ki, gələcəlində hava necə olacağını öngörürsünüz? Həyatın müharibəsi kimi gözətçilərə göndərmək üçün hava proğnozu lazım olur.",weather_query,True
+Hamilərdin sabahki hava necə olacağını bilmək olar? Qızma qaldı mı ya da fəsildən başqa bir şey oldu?,weather_query,True
+Qurdumuzda hara doğru getdiyinə görə hava necə olur? Düzgün bir hava rütbəsi də bildirəndə şükranlarım.,weather_query,True
+Bugün hava necədir? Dışarda yağmur yağır və ya şotlanddur? Hamilə gələndə nə etməli olacam?,weather_query,True
+Mən səyahət planları quracam və hava ilə bağlı məlumatlar lazım mənə. Necə hava baş çatar e Azərbaycanın Bakıda?,weather_query,True
+"Uğurlarınız xeyr olsun! Bu sabah havanın necə olduğunu eşitmək çox vacibdir – qızdırmanı demək lazım olsa, dindirici tədbirləri planlaşdıramalıyıq.",weather_query,True
+Bu yaxınlarda Bakıda hava necə olurdu? Əvvallara baxıldığında fərqliydi dəyişik.,weather_query,True

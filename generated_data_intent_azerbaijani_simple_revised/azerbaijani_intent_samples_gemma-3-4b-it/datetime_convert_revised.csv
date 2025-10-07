@@ -1,0 +1,101 @@
+text,label,passed_revision
+Sizlərə sorğam belədir - 14:30 saatını AB zaman zonasına çevirib verin hörmətli.,datetime_convert,True
+"Necə deyək ki, saatı 24 saata uyğun formatda görünməsin? Saat: 17:30",datetime_convert,True
+Siz cavab tarixinizi (25 sentyabr 2024) saat 17:30-da milliqramlarda göstərə bilərək düzgündür mü?,datetime_convert,True
+"Bu tarix – iyulun 2-i, sabahki günü göstərin, lütfən. Saatını dəyişməməlidir.",datetime_convert,True
+Saat tehlükəsi üçün başqa bir forma lazım olur. 07:00-ni 7:00 formatına köçürün eyləsəniz. Təşekkürlər!,datetime_convert,True
+"Noyabrın 8-i tarixindəki eventi saat 14:00-də başlarsa, onu ""Oktobr 20"" kimi göstərmək mümkünmüdir?",datetime_convert,True
+"Necə etmək olar ki, saatı 14:35 tamını ""Saat Saat yarım"" şöbəsi ilə göstərsin?",datetime_convert,True
+"Necə bir tarix keçidimi ""20/11/2023"" -dən ""November 12th, 2023""-ə etmək olar?",datetime_convert,True
+"Saatı ""saat:dakika"" formasına çevirin, məsələn, 10:45.  Saati: 15:20",datetime_convert,True
+Noyabranın 1-də başlanan işin möhvluğünü dekabrın 10 tarixində yenidən görmək üçün bu tarixin formatını necə dəyişməli olduğumuzu bilmirəm.,datetime_convert,True
+"Çevrilməsini istifadə olunur: 1 yanvar 2025, ABŞ tarixində.  Yuxarıda göstərin.",datetime_convert,True
+"Saatları yenidən hesab etməyin, mütləq də 19:00 olmalıdır. Məlumat verin.--Saatı həmçinin yerli vaxtla da ifadə edin. Vaxt: 08:45 UTC",datetime_convert,True
+"Yaradıcı bir proyekt üçün tədbiri 9 noyabrdan başlayanda, 10 noyabraya keçirmək olar mı?",datetime_convert,True
+"Bu tarixi (2023-cu il oktyabrın 2) Yıl formatında yazmaq üçün necə düzgün formada yazıram? İstərdim ki, ""Oktyabr 2, 2023"" görünüb desin.",datetime_convert,True
+"Mən bu vaxtı ""heftənin sonuna doğru"" kimi ifadə etmək xoşlanardım - 07:15. Yaxşılaşdırırsa bildirin.",datetime_convert,True
+"Bu tarixini (2024/08/15) Yıl formatında yazaraq verəsən? İstiyorum ki ""2024"" görünməsin.",datetime_convert,True
+"Necədir bu saatın formatı? İstərdim onu ""saat:dakika AM/PM"" formada görəydim, məsələn, 14:35 PM.",datetime_convert,True
+Bir tədbirin möhv olduğun tarixini dəğişimək vacibliğim var – 12 sentyabr 2024-ü 28 avqust 2024 ilə uyğun gətirmək istəyimdir.  Necə etməli?,datetime_convert,True
+Sizlərə xidmətimdir - 14:30 zamanını 23:59 formasına çevirib verin şalsəm.,datetime_convert,True
+"Bu tarixi Yıl, Ay və Gün formatında yazaraq keçirə bilərmisin? Tarix: 1985/07/04",datetime_convert,True
+"Necə olardı bu saatı 24 saata çevirsən? Saat indi 17:30dır, amma mən ona sabah səhər 9:30 etiket vurmaliyam.",datetime_convert,True
+"Bunu deyin ki, ""May ayının 21"" tarixinə ""21 May"" formatında cavab verilsin. Bu vacibliyətə nail ola bilƏrsiniz?",datetime_convert,True
+"Yazmağım fevralın 18-i idi, amma onu martın 10 kimi göstərmək lazımdır. Vaxtı necə dəyişdirmək olar?",datetime_convert,True
+Bunu necə dəqiqləndirmək olar? 19:00 - 20:00 arası bir intervalı göstərirsiniz?,datetime_convert,False
+"Tarixi ""mayın 12"" kimi yazmaq əlç görünür müştəri. Bu günləri ""12 may"" kimi düzgün formatda göstərmək necə mümkündürmüş?",datetime_convert,True
+"Bunu yenidən yazaraq çıxarın, lütfən: 19-noyabr-2024. Mənim üçün daha asan oxunacaq forma daşımasına malik olmalıdır.",datetime_convert,True
+"Bu vaxtı (08:00) yenidən yazın, lütfən, 24 aprel tarixində.",datetime_convert,True
+"Ürək kitabəsindəki yaşlı teli 1 sentyabr 1950-ci il üzündən göstərir. Bunu mötəqibləşıntı şəkildə ""Sentyabr 1, 1950"" kimi ifadə etmək mümkün müddət var?",datetime_convert,False
+Mən istirak edəcəm bir tədbiri 20 noyabrdan başlayır keçməsi 3 saatdır. Bu vaxtı fərqli forma ilə göstərir üçün kömäd verib müayin edin.,datetime_convert,True
+Zamanı UTC vaxtına çevirmək olar mı? Vaqt: 03:15 (Bakının vaxt fərqi olmadan),datetime_convert,True
+"Qaynaq materialda bildirilib ki, mərasim gecədə başlanacaq – yarımcıya doğru 27 aprel 2024-cü ildə. Bu vaxtı daha rahat oxunması üçün yenidən yazaraq verərdinizsə sevinərəm.",datetime_convert,True
+"Bilmədiyiniz halda, bu ananın tarixindəki günün adını və tarixini belə göstərin: 18 aprel 2024.",datetime_convert,True
+Məndə bir tarix var – 1991.01.01. Bu tarixi daha az detallı forma ilə göstərir üçün nə etməlidirəm?,datetime_convert,True
+"Necə olardı 1 aprel 2024 saat 17:30-u ""May ayının 1-i Saat 5:30"" formada göstərmək?",datetime_convert,True
+"Əgər mən 19/07/2024 tarixini yazsam, onu nə zaman oxuyaq?  Yoxsa hansı formaa dönəndə daha asandır?",datetime_convert,True
+Bunu necə ifadə edərik: “Saat 7 yarım” –  yoxsa daha asanlı olunaq? Bir variantını verib dəyişdirəndə cavab verin.,datetime_convert,True
+Bu tarixin formatını dəyişməli olub: 01.01.2024 – onu 1 yanvar 2024 kimi göstərmək necə olur?,datetime_convert,True
+"Saatin 9:00 gecəsi, onu yenidən keçirmək olarmi 21:00 olaraq? Mən istərdim ki, bunu tətbiq edibsiz.",datetime_convert,True
+"Sizlərə xahiş edirəm, bu vaxtı 24 saat geriyəsi göstərin: 18:30 tarixində.",datetime_convert,True
+"Bu tarixin ""yanvar ayının 1-i"" kimi yazılmasını istərdim. Tarix: 11/12/2023",datetime_convert,True
+Bunu 1 yanvar 2025 tarixində olan hadisə olduğunu necə ifadə edərdin? Tapaqdan faydalanmaq mümkün müdür?,datetime_convert,True
+"Sağ olun, bu tarixi ""DD/MM/YYYY"" formata dəyişdirin şünsüzlük etməyin: 2023-10-27.",datetime_convert,True
+"Necə olardı, fevralın 2-i tarixindəki tədbiri martın 10-ına salmağı necə edərdiniz?",datetime_convert,True
+Bunu daha qabağətli formada yazın: 17 fevral 2025. İstifadə edin Yıl/Ay/Gün formatını.,datetime_convert,True
+Bunu bir tikinti işinin başladılacağını göstərməlidir - 1 yanvar 2024 saat 10:00. Ən yaxşında formattında mövqeyinizi bildirin.,datetime_convert,True
+"Bu vaxtı (29 oktyabr 2023, saat 10:00) fərqli şəkildə göstərmək istəyirəm. Məsələn, ""Onuncu avqustun on ikinci günü sabah axşamı"" kimi ifadə edilibdirsə çox rahat olacaq.",datetime_convert,True
+"Eltirilmir ki, 22 sentyabr 2023 tarixində saat 16:15’də başlanan konfransın bitiş anını “Bitiş vaxtı” formatında verərdiniz.  Hələlik yalnız tarixi maraqlıdır mənim üçün.",datetime_convert,True
+"Mən yenidən işləyəcəyim zaman, bu vaxtı UTC+5 formatına keçirmək olar? Vaxtım 9:00.",datetime_convert,True
+"Şotlandiya vaqtını Azərbaycan vaqtinə çevirəndə, 27 noyabr tarixindəki saatinin hansı olacağını maraqlanıram. Bu gün Şotlandiyada gecəsi olsa, Azərbaycanda nə qədər olur?",datetime_convert,True
+"Sizlərdən rica etməyim ki, bu vaxtı (08:00 UTC) yer mövqeyinə uyğun şəkildə dəyişdirinib versinlər.",datetime_convert,True
+Mövsümümrəkləndikdən sonra bu günü göstərmək üçün hansı formada yazmalıyıq? Saat 10:00 - 20 noyabr.,datetime_convert,True
+Bunu nəvada göstəririzmi? 1/1/2024  – Bu mümkün müdür? Tələf etməyin.,datetime_convert,True
+"Əgər hələ də qalıcı zamanı 23:57 göstərənsə, onu 24:00 adlandırmağı başa düşün. Bunu deklare elanın mümkünküsü?",datetime_convert,False
+"Necə olardı, ""Saat 14:30"" ni ""Axşamın saatı"" formasına çevirərdiniz?",datetime_convert,True
+Bunu dəyişdirin: 03.01.2024. Başqa bir formatda necə göstərə bilərsiniz?,datetime_convert,True
+"Necə deyək ki, saatı 14:35-i 2:35 PM formasına çevirəsəm? İstərdim ki, bunu mənim üçün etsəniz.",datetime_convert,True
+Bunu keçirmək olar yoxsa?: 12/09/2024 09:00 -> 2024-09-12 09:00,datetime_convert,True
+"Sizin yardımınızla, saatı 14:35-i 24 saati işlədirək yazın şeyn.",datetime_convert,True
+Bu vaxtı (18:00) daha çox milli formada göstərmək olar – necə edilməli?,datetime_convert,True
+Bunu UTC+5 formatında göstərin: 2024-03-10 10:00.,datetime_convert,True
+Məndə bir müvafiq tarixim var - 12 fevral 1990. Bu daimi mövqeyini tətbiq etməli olduğundan onu yenilə çıxarmağı vacib görənim. Vaxt elementinə ehtiyacım yoxdur.,datetime_convert,True
+"Bu günün tarixini (2024-07-10) və ya tətili ABŞ formata çevirin, eyni zamanda yel dağlarında səhəri sabahın saatını verin.",datetime_convert,True
+Saat 9:15 -i UTC zamanından Bakıda olan müvafiq saatı bilmək hökmündür. Çevrilmiş vaxtı keçsizin.,datetime_convert,True
+"Necədir, etibar olunacaq bir formatda ""1 aprel 2024"" tarixinə dəyişiklik edilməsi mümkünmü?",datetime_convert,True
+Zamanı 24 saata uyğunlaşdırın: 02:00. Həmin zamanı gecənin hansı saatıdır?,datetime_convert,True
+"Bu tələfəni qeyd edirik: Başqa bir tarix sisteminə (örneğin, Julian) dəyişməli olunan tarix - 1984-cu il fevralın 28-i. Çözümünüzü hörmətlidir.",datetime_convert,True
+Bu vaxtı (yarın sabah 9:00) AB formatında yazaraq keçirmək olar?,datetime_convert,True
+Saatı dəyişdirin şalsen: 14:35. İstərdim onu saatla və dəqiqələrlə göstərəsiniz.,datetime_convert,True
+Tarixi daha az detallı şəkildə göstərmək üçün hansı formalla yazıram? Tarix: 15.03.2024,datetime_convert,True
+Mən bu vaxtı UTC zaman zonasından Azərbaycan vaxtına çevirmək istəyim var. Vaxt indidən Moskva vaxtını təşkil edir - 14:45. Çevrilmis halda nə olar?,datetime_convert,True
+Bu tarix keçmişdə baş verib. O rusi tarixində necə göstərəcək? İstifadə qrafiki ilə paylaşın hörmətli.,datetime_convert,True
+"Eylütün 12-nə uyğun olaraq, fevralın 28-ini belə yazmaq mümkün müdir? Mən onu “28 fevral” kimi göstərirəm, yoxsa digər variant lazımdır?",datetime_convert,True
+"Məsələn, 1 sentyabr 2023 tarixindəki saatları, yenidən yazıb, “sentyabın 1 günü” kimi göstərsəniz çox təşekkür edərəm.",datetime_convert,True
+"Sizlərdən xahiş edirəm, 1 yanvar 2024 tarixini ""I fevral 2024"" formasına çevirin. Tələbim budur.",datetime_convert,True
+Mən keçmiş tarixli bir hadisədəki vaxtı müayin etmək üçün maraqlıyıram: 12-noyabr-2022. Bunu necə göstərmək olar?,datetime_convert,True
+Eyni tarixinə (17 sentyabr) fərqli bir zamanla – 18:45 – çıxartmağa nail ola bilərsinizmi?,datetime_convert,True
+"Bu tarixi ISO formatına çevirin, obyektiv olaraq: 18 aprel, 2024.",datetime_convert,True
+"Bu tarixini (29 oktyabr 2023) və saati (18:00) yenidən yazın, lütfən, Millət Xan tarixindəki formata uyğun olaraq.",datetime_convert,True
+"Sizlərdən xahiş edirik ki, 1 yanvar 2024 tarixində saat 00:00-dan başlayaraq 2 yanvara keçid zamanını ""Yeni il gecəsi"" adlandırılan formatda bildirsiniz.",datetime_convert,True
+Necə deyək ki saatı 24 saata mövlan edib görünür? Saatlar: 15:30,datetime_convert,True
+Bu vaxtı necə yazmaq olar daha düzgün? 08:00 pagi,datetime_convert,True
+"Məsajı saat gecəsi 23:59-da göndərdiyimə baxırıq, bunu ""bu gün axşam"" kimi ifadə etməyinlə necə olur?",datetime_convert,True
+"Necə olurdusa, keçmiş tarixindəki saatları müasir zaman zonasına çevirin – 15:30 UTC ni Azərbaycanda olan vaxta uyğun gətirin.",datetime_convert,True
+"Sizlərə xüsusi olaraq, aprelin 20 tarixi saat 14:30-dan mayın 5-dək olan müddətni günlə və saatlarla göstərmək olar?",datetime_convert,True
+Mənə 17:00 UTC vaxtını Azərbaycan vaxtına çevirməyinizi xahiq edirəm. Sonucunu da göstirin hörmətli!,datetime_convert,True
+Bunu “YYYY/MM/DD” formatında yazmağı necə bacarırıq? Tarix: 15 mart 2024.,datetime_convert,True
+"Necə olardı, ""1 aprel"" tarixini ""April 1st"" kimi göstərmək? İstərdim teliqrafik formada görünsün.",datetime_convert,True
+"Necə olardı, saatı 14:35-i 24 saata mövlan edilmiş formaya çeviribsınız? İstərdim bilmək 15:05 nədir.",datetime_convert,True
+"Necə deyək ki, 27 aprel 2024 tarixində saat 14:30 olan bir tədbiri daha asanlıqla oxuyacam? Formatı dəyişdirib ""Saat və gün"" kimi yazdırınsınızsa yaxşı olardı.",datetime_convert,True
+Saat 19:00-da başlayacaq tədbirin fərsləri mart ayının 17-si ilə aprelin 3-ü arasında bir neçə vaxtda göndərilir. Bu informasiyanı daha qeyri-rəsmi formada göstərmək olar.,datetime_convert,True
+"Bu tarixi yenidən yazıram: 2024.03.01 11:15  – onu hələ “Ocak 1, 2024” formatında görmək niyəm var.",datetime_convert,True
+"Bu tarixin (18/03/2024) AB formatına çevrilməsinin mümkünlüyü var mı? Vayxosan, necə edilməlidir?",datetime_convert,True
+"Xahiş edirik, ""Martın 8"" tarixini Qışın 8-də dəyişdirin. Necə etməli onu?",datetime_convert,True
+"Ürəyin dəyişikli tarixinə daha asanlıqla çevirmə yolu tapa bilmirdi? Bu günkü tarix 1 aprel 2024, amma biz onun 1 avqust 2024 kimi göstərmək istəmirik.",datetime_convert,True
+Mənə 17 noyabr tarixindəki tədbirin saatını dəyişməlidir: 19:00 – 20:30. Çox sağ olun!,datetime_convert,True
+Mən şotland saatlarına uyğun olaraq 17:00 ni necə göstərirəm?,datetime_convert,True
+"Onlayn obyektin fırlanma tarixi və saati 2023-cü il noyabranın 10-u saat 14:00'dir. Bu informasiyanı “Noyabr 10, 2023 14:00” formatında göndərin, çox sağ olun.",datetime_convert,True
+Bu vaxtı (18:45) daha asanlıqla oxunacaq şəkildə necə yazmaq olar?,datetime_convert,True
+"Bu tarixi Yılın sonuna yaxın göstərirsiniz?: 19/08/2024. Yenidən verib, lütfən.",datetime_convert,True
+"Əlavə tarix və saati (2 aprel 2025, 11:15) YYYY-MM-DD HH:mm formatında verin, çox sağ olun!",datetime_convert,True

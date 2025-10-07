@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Hörmətli operator, mənim üçün bir tarix konvertasiya etməyinizi xahiş edirəm. Vaxtı “14:35” (24 saatlıq sistem)  “下午2時35分”-a (Çin vaxt sistemi) çevirib göstərə bilərdinizmi? Təxmini olaraq kifayətdir.",datetime_convert,True
+"Vacibdir ki, bütün rabitələrdə tarixi UTC+3 zonasina uyğun halda saxlayaq. Bu səbəbdən, saat 18:00 yerli vaxti GMT ilə müqayisədə neçə olur deməlisiniz? Təcili cavab gözləyirəm.",datetime_convert,True
+"""Sizinlə bağlı bir tədbirin başlama vaxtını GMT +4 zaman zonasından yerli Bakı vaxtına çevirə bilərdinizmi? Başlama vaxtı 09:00 GMT+4'dür.”",datetime_convert,True
+"Günaydın! Məndə bir tarixi düzgün formada yaza bilmirəm. ""08/05/2024""-ü Azərbaycan təqviminə uyğun halda necə qeyd etməliyəm? Yardımınız üçün əvvəcdən sağ olun.",datetime_convert,True
+"Hörmətli operator, zəhmət olmasa, saatı 14:35-i “iki yarım” kimi göstərə bilirsinizmi? Bu mənim üçün daha rahatdır. Təşəkkürlər.",datetime_convert,True
+"Sizi narahat etdiyim üçün üzr istəyirəm. Bir tarixi hansısa proqrama daxil etməliyem və forma yalnız ""gün.ay.il"" şəkildə qəbul edir. Sizcə, ""Oktyabr 27, 2023"" necə ""gün.ay.il"" formatında yazılmalıdır? Yardımınız böyükdür.",datetime_convert,True
+"Sizi narahat eləməkdən üzr isteyirəm. Əgər mümkün forsa, 08 noyabr 2024 tarixindəki bir hadisənin tarixini ingilis dilində (""November 8th, 2024"") ifadə formasında mənə göndərə bilərdizmi?",datetime_convert,False
+"Xahiş edirəm, mənə yardım edin. Bu tarix forması nə deməkdir: ""Oct 27, 2023""? Bunu Azərbaycan dilindəki standart forma olan gün ay il sırasına salmaq istəyirəm.",datetime_convert,True
+"Hörmətli operator, zəhmət olmasa vaxtı saat/dəqiqə (ör: 14:35) yoxsa sözlə (ör: iki yarım) ifadə etməyimi deyə bilərdimi? Məsələn, mənə “18:00” üçün bu mümkün olubmu? Təşəkkürlər.",datetime_convert,True
+"Xeyir binməyin, sizdən sadə bir xahişim var. Əgər indi Bakıda sabahkı görüşümüzün tarixi ""November 5th"" deyilirsə, onu Azərbaycan dilində tam şəkildə yazmanızdan ötrü razılığınızı alar mıydım? Tamamilə açıqlayıcı olsun, misal üçün ""Noyabrın beş günü"".",datetime_convert,True
+"Sualım var. “Oktyabrın 27-si, 2023” cümləsindəki tarixi rəqəmlərə çevirmək istəyirəm, yəni hansı formada göstərilməliyəm? Yardımınız üçün şükranlar.",datetime_convert,True
+"Əgər mümkün forsanızsa, aşağıdakı zaman intervalının formatını dəyişdirə bilərsinizmi? Mən bunu belə görürəm: “2023-11-10T10:00:00Z–2023-11-10T12:00:00Z"". Amma mən onu sadəcə ""10 noyabr 2023, 10:00 – 12:00"" kimi görmək istəyirəm. Təşəkkürlər öncədən!",datetime_convert,True
+"Çox xahişim budur ki, mənə ""19 aprel"" ifadəsini yalnız il daxil edilməklə düzgün forma salasınız. Mesela, '2019' belə bir şey lazım deyil, sadəcə ilin özü kifayətdir.",datetime_convert,True
+"""Mən bir tarixi Avropa formatına çevirməliyəm. Bu necə olur? Tarix belədir: 12.09.2023""",datetime_convert,True
+"Çox rica edirəm, aşağıdakı zamanı GMT+4 zonaşına çevirin: ""2023-11-15T09:00:00Z"". Nəticəsi necə olar? Şirkət görüşümüz var ona görə soruşuram.",datetime_convert,True
+"Sizinlə bağlı olduğum üçün üzrlü olun, lakin vaxt zonası fərqi var. Saat 9:00 Bakı vaxtıyla Amerikada hansi saat olur? Bu barədə məlumat verərsəniz minnətdar olaram.",datetime_convert,True
+"Möhtəram, mənim üçün bir xidmət göstərərsiz? Tarix olan ""1/8/2023"" -ü Azərbaycan standartlarına uyğun ""8 yanvar 2023"" kimi yazmağınız mümkündürmü? Əmin deyiləm hansı ayın adının nə olduğunu bilirsinizsə...",datetime_convert,True
+"Hörmətli operator, zəhmət olmasa saat 14:35-i 12 saatlıq formata çevirə bilərdizsınız? Yəni AM/PM ilə qeyd etməyinizi istəyirəm. Təşəkkürlər!",datetime_convert,True
+"Xahiş edirəm, saat formataını dəyişin. Mən ""14:35"" (24 saatlıq) formasını ""2:35 PM"" (AM/PM) formatına salmaq istəyirəm. Çox təşəkkürlər!",datetime_convert,True
+"“Mənə köməklik etsiniz deyecekdim ki, 'yanvar 5' tarixini ingilis dilindəki qısa forma olan ‘Jan 5’ kimi göstərə bilərdinizmi?”",datetime_convert,True
+"“Çox sağ olun! Əgər mümkünsə, UTC zaman dilindən Bakı vaxtına (‘GMT+4’) çevrilmiş ‘08:00 UTC’-nin nə olduğunu öyrədərdim.”",datetime_convert,True
+"Çox xahiş edirəm, mənə yardım edin. “Oktyabrın iyirmi yeddisi, iki min qırx üçüncü il” ifadəsini rəsmi tarixin sayısal formasina – yəni ildən başlayaraq ay və gün sırasıyla - salmağınız mümkünüdürmü?",datetime_convert,True
+"Sizi narahat etdiyim üçün üzrlü olun, amma mənim için vacibdir.  Mövcud vaxtımız UTC+4 zonasındadırsa, bunu Avropa Vaxt zonasına (UTC+0) nəqli edə bilərdizmi? Bu deməkdir ki, saatları düzgün hesablayıb dəyişikliyimi bildirməlisisz.",datetime_convert,True
+"Möhtəşəm gün olsun! Bir sualım var – ""Oktyabr 28th"" tariximi tam sayı ilə (gündü) azərbaycanca yazmağınız mümkün olarmı? Həmin gündən bir hesabat hazırlamalıyam.",datetime_convert,True
+"Xahiş edirəm, bu zamanı GMT+4 zonasına çevirin: 09:00 PST. Nəticəsi necə olacaq marağlanıram. İş görüşü planlaşdırırıq və doğru vaxtı bilmək vacibdir.",datetime_convert,True
+"Sizi rahatsız eləməkdən üzr isteyirəm, amma bir tarixin formatını düzəltməyinizi xahiş edirəm.  Mənə lazım olan budur: ""Oct 27, 2023"", ancaq bunu Azərbaycan dilində ""Oktyabrın 27-si 2023"" şəklində görsədirdim. Yardımınız üçün peşman deyiləm!",datetime_convert,True
+"“Əgər asan olsa, 2023/11/15 tarixindəni həftə günü və ay adıylada əlavə edin, misal belə: Çərşenbe, Noyabr 15, 2023”",datetime_convert,True
+"Möhtəşəm gün! Mənə yardım lazım deyil, amma sızıqlamağa çalışırıq. “Oktyabr ayının son cüməsi” ifadəsini konkret tarixlə necə əvəz edə bilərsiniz? Yəni 2024 cü ildə o hansı tarixi verəcək?",datetime_convert,True
+"Möhtəram həmkarlarım, bu günkü iclas vaxtı olan 10:00-u hərbî vaxtla (24 saatlıq sistemlə) qeyd etmək istəyirik. Zəhmət çəkin dəyişikliyə baxın.",datetime_convert,True
+"""Çox sağ olun! Ancaq bir sual daha var – ‘Oktyabr 27, 2023’-ü hansı formada yazmaq olar ki proqramda düzgün tanınsın? Yəni, rəsmi sənəd üçün lazım olan format nədir?""",datetime_convert,True
+"Sizinlə bağlı sualım budur: ""Oktyabrın on dördü, iki min iyirmi üçüncü il"" ifadəsini rəqəmli formada necə yaza bilərdim? Yəni, doğru formatı öyrəndim. Yardımınızı gözləyirəm.",datetime_convert,True
+"“Əziz dostlar, mənə yardım edin! Təsdiq e-poçtunda tarix belə görünür: `YYYYMMDD`. Bunu adi formada necə oxumağ olar? Misal üçün, `20240815` nisan ayının 15-i deyilmi?”",datetime_convert,True
+"""Çox xahiş edirəm, bu tarixi düzgün formada qeyd etməliyəm - 'October 27th, 2023'. Bunu Azərbaycan təqviminə uyğun halıya keçirmək mümkünmü?""",datetime_convert,True
+"Xahiş edirəm, tarix və zamanı dəyişdirin. Mövcud halda belə göstərilib: ""15/03/2024 9:00 AM"". Bunu ""Martın 15-i 2024, səhər doquz"" kimi görmək istəyirəm. Köpük verərsiz?",datetime_convert,True
+"Xahiş edirəm, mənim üçün bir xidmət edin. Saat vaxtını UTC zamanından Azərbaycan vaxtına (GMT+4) keçirin - ""08:00 UTC"". Nəticəsi nə olar?",datetime_convert,True
+"Əziz dostlar, sizdən bir xahişim var. Proqramımız yalnız 'dd/mm/yyyy' formalatında tarixi tanıyır.  “27 October 2023” tarixində verilmiş informasiyanı buna görə dəyişə bilərsiniz?",datetime_convert,True
+"“Çox xahiş edirəm, bu tarix forması – “2024-07-28T10:00:00Z” nə demək olduğunu sadəcə tarixin və saatın normal şəkildə yazılışı ilə izah edərdiniz?”",datetime_convert,True
+"Vacibdir! Saatları hərbidəki standartlara salmağım lazımıdır. Zəhmət olsa, ""13:00""u ""1300"" şəklində verin. Çox tələskədəyəm!",datetime_convert,True
+"""Əgər sizdən asılıdırsa, 'bugün axşam saat 8'-i 24 saatlıq formata çevirib göstərə bilərsiniz?""",datetime_convert,True
+"Sizi narahat etdiyim üçün bağışlayın, ancaq bir sualım var. Vaxt zonası fərqinə görə, Nyu Yorkda (New York) indi saat 10:00dirsə, Bakıda nə vaxtdır? Zəhmət çəkin başa salın.",datetime_convert,True
+"Zəhmət olsa, ""September 29th, 2023"" tariximizi Azərbaycan təqviminə uyğun halda düzgün formatda yaza bilərsiniz? Yəni, hansı ayları saylarla ifadə etsək doğru olar?",datetime_convert,True
+"“Sizi narahat etdiyim üçün üzr istəyirəm. Bir saniyədən çox olmayan müddət təmsil edilməsi üçün hansı formatdan istifadə olunur? Yəni, millisekundları da əlavə edəndə necə olur?”",datetime_convert,True
+"Hörmətli operator, zəhmət olmasa vaxt formatını dəyiştirin. Mənə saatları “HH:MM” deyil, “Saat H, Dəqiqələr MM” şəklində göstərə bilməzsinizmi? Yəni, məsələn, 14:35 əvzinə “Saat 2, Dəqiqələr 35”?",datetime_convert,True
+"Möhtərəm operator, mənim bir sualım var. Vaxtı UTC+4 zonasından yerli Bakı vaxtına çevirin ərz edim? Saatım indi 08:00 UTC+4'dür, Bakıda hansi saatdır?",datetime_convert,True
+"Hörmətli administrator, zəhmət olmasa saat 14:35 zamanını 12 saatlıq formata (AM/PM) keçirin. Mənə nəticəsini bildirsəniz sevinərəm.",datetime_convert,True
+"“Hörmətli operator, zəhmət olmasa ‘14:35’ vaxtını saat və dəqiqələrlə (misal üçün, 2:35 PM) necə göstərəcəyinizi deyərdiniz?”",datetime_convert,True
+"“Hörmətli xidmət mərkəzi, zəhmət olmasa ‘14:35’ vaxtını 12 saatlıq formata (AM/PM) keçirərdiz?”",datetime_convert,True
+"Cox acil yardım lazım deyil! Ancaq bilirsenki, menim ucun cox faydalı olar eğer sen mene ""December 25th, 2023"" tarihini Azerbaycan formatina cevirersen — ""25 Dekabr 2023"". Teshekkürler öncədən!",datetime_convert,True
+"Xahiş edirəm ki, ""November 5th, 2023"" olan tarixi Azərbaycan dilində tam şəkildə - gün ay ili sırasıyla yaza biləsiz mi? Misal kimi, ""5 noyabr 2023"".",datetime_convert,True
+"Hörmətli administrator, zəhmət olmasa ""14:35"" saatını 12 saatlıq formata (AM/PM ilə) necə yazmağımı deyə bilərsiniz mi? Məsələn, bu saat günorta və ya axşamdır?",datetime_convert,True
+"“Əziz dostum, sənə sual vermək istəyirdim. İngilis dilindəki 'Nov 5, 2023' formasındakı bu tarixi bizdə necə yazarız, doğru variantı deyəsən unutmuşam.”",datetime_convert,True
+"Çox xahiş edirəm, bu tarixin hansı həftə günü olduğunu söyləyin və onu Azərbaycan təqvimi üzrə yazın: 19 may 1988. Məlumatları həm rəsmi, həm də sadə dildə istəyirəm.",datetime_convert,True
+"Xahiş edirəm, mənim üçüm ""15/03/2024"" tarixindəki günü düzgün Azərbaycanca yazın ki, heç kəs anlamamazlığa düşməsin. Bu əsasdır.",datetime_convert,True
+"Hörmətli operator, zəhmət olmasa ""14:30"" saatını 12 saatlıq formata (AM/PM) keçirin. Yəni necə yazmağ olar onu? Tədük edin.",datetime_convert,True
+"Sizi rahatsız etdiyim üçün üzrlüəm, amma bir sualım var. “November 5th, 2023” tarixinı Azərbaycan dilində hansı formada qeyd eləməliyik? Yardımınız çox vacibdir.",datetime_convert,True
+"Əziz dostum, mən səninlə görüşümüzün vaxtını dəyişdirmək istəyirdim. Əslində İngilis diliylə “October 26, 2023 at 9am PST” dediyimiz tarixi bizim yerli vaxtımıza uyğunlaşdıra bilsəndə yaxşı olar.",datetime_convert,True
+"Xahiş edirəm, bu zamanı UTC+4 zonasından GMT-yə çevirin: 19:00. Nəticəsini bildirməyinizi rica edirəm.",datetime_convert,True
+"Möhtəram həmkarlarım, biz bütün hesabatlarda vaxtları UTC+3 ilə göstəririk. Zəhmət olsa bu günkü 08:00 UTC zamanını Bakı vaxtıyla nə olduğunu deyərdimiz? Şimdiden teşekkürler.",datetime_convert,True
+Cox təşəkkür edirəm köməyinizə görə. Bir sualım var - 15 may 1988 tarixinı amerikan formatına (ay/gün/il) necə yazmağ olar? Yardımınız xahiş olunur.,datetime_convert,True
+"Hörmətli operator, zəhmət çəkib tarix və vaxtı bu cür düzəldərdiniz – “yanvar 5, 2024, günorta” halından “05.01.2024 12:00”-a. Tədrisat üçün lazımdır.",datetime_convert,True
+"“Sizə narahatlığa görə bağışlayın, ancaq mənə bir yardım lazımdır. Saatları UTC zamanından Bakı vaxtına nəqletməyim lazım, necə etdiyimi izah edə bilərsinizmi? Başqa sözlə desəm, '18:00 UTC'-ni yerli vaxtla göstərə bilərsizmi?”",datetime_convert,True
+"Sizi narahat etdiyim üçün üzr istəyirəm. Saat 9 AM-i 24 saatlıq formada nə qədərdir? Yəni, rəsmi şəkildə necə göstərilir?",datetime_convert,True
+"Salam! Bir proqramlaşdırma işi görürəm və tarixləri dəyişdirə bilmirəm. “September 15, 2023” ifadəsini YYYYMMDD – yəni 20230915 kimi görmək istəyirəm. Kömək edərsiz?",datetime_convert,True
+"“Zəhmət çəkməyin, mənim üçün çox vacibdi. 'Saturday, December 9, 2023 10:00 AM PST'-i Bakı vaxt zonasına (GMT+4) çevirsəniz sevinərdim. Təşəkkürlər!”",datetime_convert,True
+"“Hörmətli operator, zəhmət olmasa ‘14:35’ vaxtını 12 saatlıq formata (AM/PM) necə yazmağımı söyləyərdiniz?”",datetime_convert,True
+"Möhtəşəm gün! Bir tarixi ABŞ formatına (MM/DD/YYYY) çevirmək lazimdır. Başlangıç tariximiz budur: ""25 dekabr 2023"". Yardımınız olarsa çox sevinərdim.",datetime_convert,True
+"Xahiş edirəm, mənə bu tarixi düzgün formata salın: 1/12/2024. Azərbaycan standartlarına uyğun olaraq necə yazılmalıdır?",datetime_convert,True
+Sualım var. “Oktyabrın iyirmi yedisi” yazısını rəsmi təqvimi üçün uyğun bir tarix formatına (illlə başlamaqla) necə dəyişdirə bilərsiniz?,datetime_convert,True
+"“Hörmətli operator, zəhmət olmasa vaxtı “14:30” -u “iki yarım” formasında mənə deyə bilərsiniz?”",datetime_convert,True
+"Hörmətli xidmətlər göstərənlər, zəhmət olmasa vaxt formatını çevirib verə bilərsinizmi? “14:35” -i saat və dəqiqə ilə tam şəkildə (misal üçün, iki rəqəmli) necə qeyd etməlidirəm?",datetime_convert,True
+"“Zəhmət çəkib UTC vaxt zonası ilə verilmiş 18:00 zamanını Bakı vaxt zonasında nə olduğunu söyləsəniz yaxşı olar.""",datetime_convert,True
+"Çox xahiş edirəm, bu tarixin formatını düzəldib verə bilərsiniz?  “10/28/2023”-ü Azərbaycan təqviminə uyğun halına gətirin – yəni “28 oktyabr 2023”. Bu çox vacibdir.",datetime_convert,True
+"Əgər mümkün forsa, sabahkı görüşümüzün saatını ABŞ/Pasifik standart vaxtından (Pacific Standard Time – PST) Azərbaycan vaxtına çevirin. Görüş saatı 18:00 PST planlaşdırılıb. Şükürlər öncədən!",datetime_convert,True
+"Möhtəşəm! Zəhmət çəkməzsinizsə, bu vaxtı – 08:00 UTC+4 zaman zonasından Avropa Vaxtı (CET) nə çevirmək olar? Cavabınızı gözləyirəm.",datetime_convert,True
+"“Sualım budur: 'Saturday, December 2nd, 2023' tarixini həftə günü ilə birlikdə azərbaycancaya keçirməyiniz mümkün olubmu? Yəni şənbə günü…”",datetime_convert,True
+"Zəhmət çəkməyin dəyməz, amma sizdən xahişim budur ki, 15 aprel 2023 tarixindəki vaxtı UTC+4 zonasında göstərəsiz. Mən Bakıda olduğum üçün bunu başa düşməyim lazımdır. Sağ olun!",datetime_convert,True
+"Möhtəram kolleqalar, biz bütün toplantılarımızı YYYY/AA/GG formatında qeyd etməliyik. Ona görə də, ""Mart 15, 2024"" tarixində baş verəcək görüşümüzü düzgün formağa salar musunuz?",datetime_convert,True
+"Hörmətli operator, zəhmət olmasa, saat 14:35-i 12 saatlıq formata (pm/am) necə yazmaq olar deyəsiz? Yəni, bu vaxtı AM ya PM kimi göstərə bilsəm yaxşıdır.",datetime_convert,True
+"Çox sağ olun, əgər mümkün olsa, ""November 5th"" tarixin tam sayı formasını (ay nömrəsiylə) öyrədə bilərdim. Bu informasiya çox vacibdir.",datetime_convert,False
+"“Mən bir proqramlaşdırma işi görürəm və mənim 'YYYYMMDD' formalı tarixim var – '20231115'. Bu hansı şəkildə daha oxunaqlıdır, sizcə? Yaxşı seçim varmı?”",datetime_convert,True
+"“Möhtəşəm gün! Sizinlə bir sualım var. Vaxt zonasına görə düzəlmiş halda göstərə bilərdimisiz, mənim üçün “October 26, 2023 at 9:00 AM PDT”-ni Bakı vaxtıyla necə göstərirsiniz?”",datetime_convert,True
+"Xahiş edirəm, saatları başqa bir formata çevirin. “14:30”u 12 saatlıq formağa necə keçirə bilərəm? AM və ya PM əlavəsiylə göstərdiyiniz üçün təşəkkürlər.",datetime_convert,True
+"“Hörmətli operator, zəhmət olmasa vaxtı “14:35” formatından saat və dəqiqələrlə yazmağınız mümkünüdür – yəni “iki yarım” kimi?”",datetime_convert,True
+"Möhtəşəm gün olsun! Bir sualım var. Bu tarix formasını (""YYYYMMDD"", misal üçün: 20240310) adi halıya (“gün ay il”, misal üçün: 10 Mart 2024”) necə çevirə bilərəm? Proqramda işlədiyim üçün belə bir funksiyaya ehtiyacım var.",datetime_convert,True
+"""İnternetdə gördüyüm tarixin formatı beləydi: ‘Oct 27, ’23’. Bu necə oxunur və bunu bizimlərə anlaşılan şəkildə necə yaza bilərsiniz? Tam çıxışını verin əgər mümkünsə.”",datetime_convert,True
+"Hörmətli operator, zəhmət olmasa vaxt formatını dəyiştirin: saat ""14:35"" olan zamanı ""2 ilə qədər sonra, günorta 2:35"" kimi göstərə bilərsinizmi? Bu mənim üçün çox vacibdir.",datetime_convert,True
+"""Müsahibənin tarixi ‘November 5th, 2023’ kimi göstərilib. Bunu Azərbaycan təqviminə uyğun halıya gətirmək mümkünüdür mü? Həmçinin ay adının tam formasını istəyirəm.""",datetime_convert,True
+"""Xahiş edirəm, 'Oktyabr 27, 2023'-ü Azərbaycan təqviminə uyğun tam şəkildə qeyd edin.""",datetime_convert,True
+"Hörmətli administrator, zəhmət olmasa 14:35 vaxtını 12 saatlıq formata (pm/am) çevirib yazın. Təşəkkürlər!",datetime_convert,True
+“Möhtəşəm gün! Sizdən bir xaişim var – mənə ‘November 5th’ tarixin rəqəmli formada - ay/gün/il kimi lazım olur.”,datetime_convert,True
+"“Çox xahiş edirəm, bu tarixin – 1 sentyabr 2024 - i ""sentyabr 1, 2024"" kimi yazmağınız mümkünmü?”",datetime_convert,True
+"Buna ehtiyac duyuram - təqvimin qeydi, lakin o, yanlış formada daxil edilmişdir. Başqa sözlə desak, indi bunun kimi görünür: ""2024/01/05T12:00:00Z"". Bu sadəcə ""Yanvarın 5-i 2024, günorta saat 12"" ola bilsəydi. Sizdən yardım alaram?",datetime_convert,True
+"Zəhmət olsa, bu zaman damğasını (""2023-12-25T10:00:00Z"") sadəcə tarixə (“25 Dekabr 2023”) çevirə bilərsinizmi? Şimdədən sağolun!",datetime_convert,True
+"“Hörmətli operator, zəhmət olmasa saat 14:35-i 12 saatlıq formata (pm/am) keçirin.”",datetime_convert,True
+"Hörmətli operator, mən tarixini düzəltməliyəm. Mövcud halda belədir: ""2023-12-25"". Bunu daha oxunaqlı hala gətirmək üçün nə etməliyəm – məsələn, gün adı da olsun (Çərşənbə)?",datetime_convert,True
+"""Çox xahiş edirəm, bu tarixin hansı gün olduğunu söyləyin: 08/15/2024 (ay/gün/il).""",datetime_convert,True
+"Sizinlə əlaqə saxlamamın səbəbi budur ki, mənə tarixin daha oxunaqlı bir formada təqdim edilməsi lazimdir. ""08/15/2024"" olan tarixi Avropa standartına uyğun – ""15 August 2024"" kimi düzəldə bilərsizmi? Çox minnətdaram.",datetime_convert,True
+Buna baxsanız çox sevinərdim. Saat on bir gecənin hərbidəki təsvirinə ehtiyacım var. Bunu '23:00' şəklində görmək istəyirəm. Təşəkkürlər!,datetime_convert,True
+"Əgər mümkündüysə, bu tarixi mənim üçün uyğun formata salardınız mı? Əslində burada yazılıb: '27/10/23'. Ancaq onu tam şəkildə – ‘27 Oktyabr 2023’ kimi oxumağa üstünlük verirəm. Şimdiden teşekkürler!",datetime_convert,True
+"Möhtəram, bir sualım var. Saat qurşağına ehtiyacım var. Amerika (New York) vaxt zonasındakı ""November 5th, 2023, 9:00 AM"" Bakı vaxtı ilə nə olar? Xahish edirem, cavabınızı elə yazın ki, başa düşüm.",datetime_convert,True

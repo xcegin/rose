@@ -1,0 +1,101 @@
+text,label,passed_revision
+"sabah parisdə saat yeddi olacaqsasa, bizdə saat neçə olurdu?",datetime_convert,True
+avstraliya sydney şəhəri ilə bizim arasında vaxt fərqi varmı və nədən ibarətdir?,datetime_convert,True
+"gündoğuşu yeni delhi vaxtıyla sabah saat altıdır, bunu orta amerika standart vaxt zonaсына (cst) uyğunlaşdıra bilərdizmi?",datetime_convert,True
+gündoğan rusiyanın vaxt dilimini yeni qrenland vaxt diliminə tərcümə edin.,datetime_convert,True
+"moskvadan amerika bmt-yə gedirsənsə, vaxt fərqi nə qədər edəcək?",datetime_convert,True
+günün bu saatında parizdə hava necədi? bunu bizdən təxminən hesablayın,datetime_convert,False
+indiki yerli vaxtımı tokyo vaxt zonasına uyğunlaşdırın.,datetime_convert,True
+indi californiyanın saatını göstər,datetime_convert,True
+bakı vaxtından london vaxtına nə qədər fərq var deyərdiniz?,datetime_convert,True
+"London vaxt zonası ilə Azərbaycan arasında vaxt fərqi var mı? Varsa, neçə dir?",datetime_convert,True
+"manilada sabah saat sekizdirsə, burda (azərbaycanda) saat neçədir?",datetime_convert,True
+günün bu saatında parisdə hava necədi?,datetime_convert,False
+indiki yerli vaxtımı tokyo vaxt diliminə uyğunlaşdır,datetime_convert,True
+mart 2024-cü il tarixində berlin saat 18:00 olan hadisəni baku vaxtıyla ifadə edin.,datetime_convert,True
+indiki an yeni zelendiyadakı vaxt barəsində məlumat ver,datetime_convert,True
+indiki yerli vaxtı sidney vaxt zonasına uyğunlaşdırın.,datetime_convert,True
+mənim üçün berlin vaxtını los angeles vaxtına çevirsən?,datetime_convert,True
+dövrü UTC+8 ilə müqayisədə UTC+5-ə necə təxmin edəcəksiniz?,datetime_convert,True
+"meksika şəhərində günorta saat birdirsə, paytaxtımız bakuda indi saat neçə olur?",datetime_convert,True
+"Bu gün Los Angeles'da saat 10 radələrindəsə, bizdə saat neçədən başlayır?",datetime_convert,True
+UTC+3-ü UTC+8-ə çevirsən?,datetime_convert,True
+"avstraliya ilə Azərbaycan arasında vaxt fərqi varmı? varsa, nə qədərdir?",datetime_convert,True
+"londonda günorta saat birdirsə, qazaxstanda indi necə vaxtdır?",datetime_convert,True
+bakının hazırkı vaxtını kaliforniya vaxt zonasina sal.,datetime_convert,True
+indiki yerli vaxtımı tokio vaxt zonasına necə çevirməliyəm?,datetime_convert,True
+mənim üçün bu günkü tarixi və vaxtı london vaxt zonasına uyğun göstərə biləsənmi?,datetime_convert,True
+günün hər anında parisi yeni delhiyə tərcümə edə bilirsinizmi?,datetime_convert,True
+"sabah tehran vaxtıyla saat dokuza bir toplantım var, bu bakü vaxtıyla saat kaç olur?",datetime_convert,True
+mənim üçün indi london vaxtını göstərərsən?,datetime_convert,True
+"tokioda saat birdirsə, paytaxtımızdaki saat neçə olur?",datetime_convert,True
+"londonda günorta olsa, qazaxstanda saat neçə olur?",datetime_convert,True
+indiki yerli vaxtımı tokyo vaxtıyla müqayisə edə biləsən?,datetime_convert,True
+bakının hazırkı vaxtını kaliforniya vaxt zonasına uyğunlaşdır,datetime_convert,True
+"gündoğuşu los angelesdə saat yeddi iyirmi ikiyə düşübse, bu bizdə saat neçədən başlayır?",datetime_convert,True
+mənim üçün london vaxtını tokyo vaxtıyla müqayisə et,datetime_convert,True
+sabah tehran zamanıyla saat on ikini buraya uyğunlaşdır,datetime_convert,True
+bakının yerli vaxtını london zaman dilməsinə necə salmaq olar?,datetime_convert,True
+"sabah parisdə saat on ikidir, burdasaat neçə olacaq?",datetime_convert,True
+mənim üçün londonun indi saatını göstərərsən?,datetime_convert,True
+londonda indi saat birdirsə azərbaycanda saat neçə olur?,datetime_convert,True
+"bakuda sabah saat sekkizdə görüşümüz var, bu amerika bmt vaxt zonasına görə saat kaç olur?",datetime_convert,True
+"mənim telefonum yanlış saat göstərir, onu avropa/baku vaxt zonasina düzəldə bilərsinizmi?",datetime_convert,True
+indi Avropanın orta saat quşağındaki(CET) vaxtı deyin.,datetime_convert,True
+"kioda saat on ikidir, parizdə saat neçədən ibarətdir?",datetime_convert,True
+mənim üçün london saatını berlin saatına çevirəsən?,datetime_convert,True
+nim üçün los-anjelesdən bakuya zaman fərqi hesablayın.,datetime_convert,True
+UTC+3-dən UTC+5-ə vaxtı necə keçirməliyəm?,datetime_convert,True
+"gündoğuşu almaniyada sabah saat yeddi desə, bizdə saat neçə olandır? bunu hesabla",datetime_convert,True
+canlı yayınım sabah Los Angeles'da saat doqquz ərzində başlayırsa Bakıda neçə ola bilərsiniz?,datetime_convert,True
+"moskvadan amerika birleşik ştatlarına uçuram, saatları düzgün ayarlamağa kömək edin.",datetime_convert,True
+avropanın bütün ölkələri eyni saat zonasındadır mı? bunu açıqlayın və misal çəkin.,datetime_convert,True
+"Tokyo vaxtını Bakı vaxtına çevir, xahiş edirəm.",datetime_convert,True
+mənim üçün indi london vaxtıyla azərbaycan vaxtının uyğunluğunu göstərərsən?,datetime_convert,True
+dünən gecə saat on ikini yeni qrenland vaxt zonasına uyğunlaşdır,datetime_convert,True
+"tokioda indi saat on ikidir, parizdə saat necədirlə?",datetime_convert,True
+indiki yerli vaxtımı london vaxt diliminə uyğunlaşdırın.,datetime_convert,True
+"moskvadan amerika birleşik ştatlarına uçuram, vaxt fərqi nə qədərdi?",datetime_convert,True
+sabah saat yeddi radəsində los angelesdə hərbi vaxt necə olur?,datetime_convert,True
+mənim üçün london vaxtını tokyo vaxtıyla müqayisə et əvvəl göstər sonra da cavab ver,datetime_convert,True
+"londonda günorta saat birdirsə, los angelesdə indi saat neçədir?",datetime_convert,True
+"sabah tehran saatıyla görüşüm var, bu məni azərbaycan vaxtıyla saat neçədə oyandıracaq?",datetime_convert,True
+"sabah tehran vaxtıyla saat doqquzdur, burdasaat neçədən başlayır?",datetime_convert,True
+"manilada günorta olsa, tokyoda saat neçə olur?",datetime_convert,True
+günün hər anında parisi və sidney arasındakı vaxt fərqi necə hesablanır?,datetime_convert,True
+"gündoğuşu los-anjelesdə sabah saat yeddidirsə, bizimlə eyni anda baş verəndə bakıda saat neçə olurdu?",datetime_convert,True
+indiki yerli vaxtımı tokio vaxtıyla müqayisə et,datetime_convert,True
+"moskvadan new delliyə gedəndə saatları düzəltmək lazımdır, bu barədə məlumat ver.",datetime_convert,True
+"tokioda günorta olsa, bu yaxınlarda qərb sahili (pasifik) saat zonasında saat neçədirlə?",datetime_convert,True
+"avropanın orta hissəsində (cst) saat 15:00-dursa, los angelesdə saat neçədən sonra olur?",datetime_convert,True
+indiki zamanı amerika birləşmiş ştatlarının sakramento şəhəri üçün göstər.,datetime_convert,True
+"avropanın orta hissəsi ilə azərbaycan arasında saat fərqi var mı? əgər varsa, bu fərq necdir?",datetime_convert,True
+bir saat azaldın məni Moskvadan Tokiyo vaxtına köçürmək üçün nə lazımdır?,datetime_convert,True
+mənim üçün tokio vaxt zonasından baku vaxt zonasına keçid etməsini xahiş edirəm.,datetime_convert,True
+tokio ilə azərbaycan arasında saat fərqi nə qədərdir?,datetime_convert,True
+mənim üçün cümə günü sabah saat yedini alarm edin,datetime_convert,False
+mənim üçün amerika bərizi (pst) və yeni zelendiya yay vaxtı (nzt) arasında dönüşüm aparın.,datetime_convert,True
+gmt+3-dən gmt+5-ə saatları düzəldə bilirsən?,datetime_convert,True
+avstraliya ilə azərbaycan arasında saat fərqi nə qədərdi?,datetime_convert,True
+"günün başlanğıcı sidney vaxt zonasındadırsa, bu baxımda bir günün sonu haradır?",datetime_convert,True
+avropanın bütün ölkələrinin indi saatlarını bilirsinizmi?,datetime_convert,True
+UTC formatında bir tarix versən və onu Azərbaycan vaxtı ilə müqayisə edə bilsən yaxşı olar.,datetime_convert,True
+indiki yerli vaxtımı tokyo vaxt zonasına necə çevirmək olar?,datetime_convert,True
+dünən yeni zelendiyada saat bir iken burda saat ne idi?,datetime_convert,True
+Parisdə günorta zamanı Azərbaycanda saat necə olur?,datetime_convert,True
+günün bu saatında türkiyədə hava necə olurdu? bunu bilirsinizmi?,datetime_convert,False
+indiki yerli vaxtımı tokyo vaxtıyla müqayisə et,datetime_convert,True
+dünən saat ikidən bu gün saat on ikiye kimi keçən zaman intervalını hesablayın,datetime_convert,True
+"kuda sabah saat yeddi radələrindəsə, london təbii ki, saat neçə göstərəcək?",datetime_convert,True
+straliyanın sidney şəhərinin hazırkı saatını öyrənmək maraqlıdır.,datetime_convert,True
+bu günkü tarixi və saatı los angelesdə yerli vaxtla göstərə bilərdirmisiz?,datetime_convert,True
+"məsələn, sabah tehranda saat on ikidir, bizdə saat neçə olurdu?",datetime_convert,True
+londona gedəndə saatımı düzgün ayarlamağa kömək et.,datetime_convert,True
+"santyaqoda axşam saat yeddi olarsa, qahirədə saat neçə olurdu?",datetime_convert,True
+"ndoğuşu honolulu şəhərində baş verirsə, türkiyədə bu hadisənin yerli vaxtla müvafiqini tapmağa kömək edə bilərdinizmi?",datetime_convert,True
+mənim üçün tokyo vaxtını GMT-yə çevirsən?,datetime_convert,True
+"gündoğuşunda saat on ikidir, london vaxtıyla müqayisə etməyiniz mümkünmü?",datetime_convert,True
+bakının indiki vaxtını sidney vaxt dilinə çevirsən?,datetime_convert,True
+"sabah tehran vaxtı ilə görüşüm var, indi baki vaxtı necə hesablayım?",datetime_convert,True
+bütün dünya üzrə saatları müayin et və cari vaxtımı yeni zelendiyanın saatına görə düzəlt,datetime_convert,True
+"sabah tehran şəhərində saat on ikidir, indi bizdə saat necə olur?",datetime_convert,True

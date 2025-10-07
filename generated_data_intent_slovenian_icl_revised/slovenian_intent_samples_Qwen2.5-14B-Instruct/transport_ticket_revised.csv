@@ -1,0 +1,101 @@
+text,label,passed_revision
+prosim rezervirajte mi stranski mestni povoz za prihodnjih sredo obed pa me pošlete nazaj domov,transport_ticket,True
+kako bi iz LJUBLJANA pridev na MARIBOR po cenejšemu?,transport_ticket,True
+kako dobim elektronskih kart za autobus iz mislinja?,transport_ticket,True
+kako bi mogel rezervirat kartice za dvouhodijski pogon z železnico?,transport_ticket,True
+"mama mora hitro doseči hospital, ki je kot so ti moje opcije s sodobnih pogonov?",transport_ticket,False
+"kako deluje sistem brezstanih transpozariziciranje metrov? (Similarly this one is also unrelated, thus excluded based on instructions provided.)",transport_ticket,False
+lahko bi mi pomagala z rezervirovanjem mesta na vlaku proti portorozu?,transport_ticket,True
+kako bi izvedel ceno železniškega karata med ljubljano in portorozom?,transport_ticket,True
+ali lahko rezervirate vozovnico za avtocestni promet do brda brez dodatnih transiterijev?,transport_ticket,True
+kako dobim elektriko kartice za metro?,transport_ticket,True
+kako skupno ceno za tri osobe pri avtobusu do varazdina?,transport_ticket,True
+"mama mora hitro prijeti domov po njegavnju hoda, ki bi bil zanesljiv transport ticket za njen primer?",transport_ticket,False
+"lahko bi me uputili, kako najdoh voziščno kocko za vlak iz mislinja do kraševeca?",transport_ticket,True
+mogla bi me navesti kako priti na vrtec s prometom po železnicah proti koncu tedna?,transport_ticket,True
+prosim mi naredi rezervacijski zapisek za vlak med klagenfurt in ljubljana,transport_ticket,True
+mogli boste me pomoci z izdajo avtobusne vožnje karte?,transport_ticket,True
+ali ste zdaj lahko rezervirate besedo za autobusna sedista za skupino študentov proti galeriji umetnosti?,transport_ticket,True
+lahko bi me obvestili ko so volna mesta za vlake?,transport_ticket,True
+"ali imate stran, kjer se morem registrirati za elektronske kartice za vlake?",transport_ticket,False
+mogli bi biti informiran o voznih uradilih na železnici med ljubljano in novo mesto?,transport_ticket,True
+kako bi moral izgledat seznam avtobusnih voznih na jutri,transport_ticket,False
+"lahko bi me obvestili, ko bodo raspolожeni tiketi za podobrne prevoze med mestoma?",transport_ticket,True
+"prosim, pomoč pri nakupu železniškega voznega tik",transport_ticket,True
+ali bi me mogli upoštevati s strani informacij glede kupovanja voznj?,transport_ticket,True
+ali imaš kakšen predlog kako najspremembim svoje polaganje po železišču brez dodatnih stroškov?,transport_ticket,True
+koliko maksimalno ljudi je dovoljeno na eni vozovnici za vlak med ljubljano in mariborom?,transport_ticket,True
+lahko bi ste mi pomagali pri rezervaciji voznice za avtocesto ljubljana-maribor?,transport_ticket,True
+mam problem pri preverjanju moje elektronskega karata za vlaki,transport_ticket,True
+mogoče mi pomagat pri iskanju najprej dostopnih voznih lisci za autobusi?,transport_ticket,True
+kako izgleda cena za električno voznjo kartico na železnicah med leto in jesen?,transport_ticket,True
+"mogoče bi bilo praktično imeti aplikacijo, ki mi avtomatsko poišče najcenejše volje ne glede na tip prevoza (avto, železo).",transport_ticket,True
+kako dobim elektricno kartico za prevoze v mestu?,transport_ticket,True
+"ali bi me mogli obvestiti, kdaj so na voljo kupovanje autobusnih tiketov za sezonska razpoložljiva mesta?",transport_ticket,True
+ali je možno preveriti status moje rezervacije karice za vlak ter bojanec?,transport_ticket,True
+ali bi lahko poskrbel/a za mojo voznjo listo za autobus do laško?,transport_ticket,True
+"prosim, pomoč pri naročilu kartice za autobus iz mislinja",transport_ticket,True
+"prosim, pomagaj mi z izvajo kopeca na autobus",transport_ticket,False
+mama mora veliko hitro do zavoda; kakšno je alternativo avtomobilskega prometa kot skupina ljudi brez težavnosti?,transport_ticket,False
+kako dobim elektricni vozeček za prevoz na železnicah?,transport_ticket,True
+mam potrebo po kupitvi avtobusne voznje,transport_ticket,True
+lahko me obvestite ko so volja vrte razpoložljive mesti za avtobus do portoroz?,transport_ticket,True
+katere so trenutni cene za voznjoče med ljubljano in portorožom?,transport_ticket,True
+vzemite mi opombo glede cen za voznjoče po večernih urah,transport_ticket,True
+kupim letovo abonament za podnebni prevozi ali je bolje vsakič kupiti posebno voznjo sliko?,transport_ticket,True
+kako dobim voznjo za rusegrad?,transport_ticket,True
+"če ne morete samostojno preverit vozniških list v lokalnem sistemu, ki je vaša alternativa za rezerviranje jih?",transport_ticket,True
+"če je možno, bi morale preveriti voljo vlakovskih mest za pti zavod, prosim za odgovor do jutrih podponega obeda",transport_ticket,False
+iskanje najcenejše možne voznje z lokom iz misleca v ljubljano,transport_ticket,True
+lahko me obvestite ko bodo novostejna voznja lista za letova objavljena?,transport_ticket,True
+preverim cene za kupovanje vsiljenih karic za vlak hranijo,transport_ticket,True
+poiscite lajkovo vozovnico za vlak pri polnilu za sredo poletnine,transport_ticket,True
+iskam informacije kako se registriram za dopustno voznjo po državi,transport_ticket,False
+"prosim, pomoč pri naročilu elektronske železniške karte za jutrišnji put nazaj domov.",transport_ticket,True
+"prosim, da mi naredite rezervacijo za voznjo na BODOVJE.",transport_ticket,True
+"dobil sem obvestilo o sprejetju svoje železniške vozebnice, kako naprej s tem procesom?",transport_ticket,True
+kako izvedeti ceno za avtobusno voznje med krajevima,transport_ticket,False
+"prosim, pomoč pri rezerwaciji mesta za zagonjski vlaki do novega mestaa",transport_ticket,True
+kako bi morala videti voznja lista za vlak med lasko in novo mesto?,transport_ticket,True
+moglio bi si biti ladjna karata za prevoz po jezeru?,transport_ticket,True
+ali je možno preveriti stanje voljo na vlaku do zagorsega loga že trenutno?,transport_ticket,True
+ali lahko prosim dobil informacije o rabo validacijskih dokumenmov pri kupovanju elektronskega računa za voznjo z drugega državljanstva?,transport_ticket,True
+ali je možno preveriti voljo podob za avtobus iz mislinja do portoroz?,transport_ticket,True
+lahko bi me obvestili ko so volja novo voznje na smer terhi?,transport_ticket,True
+kako bi izvedel ceno za avtobusno voznjo med ljubljano in mislinom,transport_ticket,True
+"prosim, poišči najcenejnega prodajaletja za voznjo trka za zmagovalce oblastnih igralcev v lasko",transport_ticket,False
+kako pridobim elektricno kartico za prevoze med mestoma?,transport_ticket,True
+morda bi bil zainteresiran po ceneh karsov za lansko leto v območju trstena,transport_ticket,True
+potrebujemo podatke o dostopnih karihza vlake protiterorističnim službam,transport_ticket,False
+prosim izdajte mi karkul za prevoz metrov v gradu,transport_ticket,False
+mogoče bi morda mogla poiskati neko voljo na sedistva v autobusu med lovišcema in novo mesto zupanijami za jutro?,transport_ticket,True
+kako dobim elektrikonski vozečni tik?,transport_ticket,True
+"prosim, pomoč pri rezevraciji mesta v autobusu za jutrije popoldan",transport_ticket,False
+ali bi mogoče preverili voljo podrocja na lokomotivnih tikih?,transport_ticket,True
+lahko bi me obvestil ko so volna mesta na vlaku do zagreba?,transport_ticket,True
+"lahko me obvestite, ko bo nova vrsta vozničevskih kartic za autobusna prevoza?",transport_ticket,True
+ali bi lahko poskusil narediti rezerbijo za moje obiskovanja povzetka trenutna sezona?,transport_ticket,True
+"iskanje informacij o cenah turističnih paketov, ki vključujejo letalo in hotel, za poletni uradni dni.",transport_ticket,False
+"lahko me usmerite k mestu, kjer lahko kupim kartice za autobusi med občinami?",transport_ticket,True
+lahko bi me navedli cene za voznjo avtobusa med ljem in novo mesto?,transport_ticket,True
+ali lahko povemo kolikšen je cene za pretplate na zaslon letala med leto?,transport_ticket,False
+ali imaš kakšna priporočila za kupite vozovnic za autobusa terstenski park - ljubljana,transport_ticket,True
+lahko bi morali preučiti možnosti zabeležitva karice za avtobus,transport_ticket,False
+"prosim, pomagajte mi pri rezerviranju mesta v vlaku za sabot",transport_ticket,True
+ali imate volilno mesto v prvnem vrstoviču za vlak danes po popodni?,transport_ticket,True
+"mama bo s sabodom pritegnela, moramo jih prevezeti samostojno auto do plavine, katere pot je najcenejnega ter hitrejše?",transport_ticket,False
+"prosim, pomoč pri rezerwiranju sedisca za prevoz z vlakom proti zagori",transport_ticket,True
+moges li me uporabiti pri iskanju tranzitnih povezav med dvema mestoma?,transport_ticket,False
+ali je edina moja opcija kupiti dvostoronski avtobusni karbonik?,transport_ticket,False
+mogli boste me prevesti s plovilom po solni severini?,transport_ticket,False
+"hvala ti, želim si kupiti tiket za avtobus do novega majera",transport_ticket,True
+lahko bi morale biti na voljo mesta za autobusno voznjo?,transport_ticket,True
+lahko bi si zares izkoristil pomoč pri rezerwaciji avtobusa do mislinje?,transport_ticket,False
+"mama mora hitro biti v zagori, lahko bi nam pomogla s preiskovanjem železnice do tamih?",transport_ticket,False
+lahko bi morale biti voljene nekatere vrhunčaste lokacije kar blizu mesta? prosim povedite mi kako se dostopajo z javnim prevozem,transport_ticket,False
+iskam nizko cenovo kartо для编辑游戏副本；oncel za autobus iz ljubljane do varna,transport_ticket,False
+potrebujem podrobnosti o električnih vozilih za posvetovanja o trajnostnem prometu,transport_ticket,False
+kako dobim informacije o ceni zračnih karтикt for editing; letališče portoroz do madrida,transport_ticket,True
+"prosim, pomagaj mi pri iskanju načina kako pritegniti vozniko za električen vlak",transport_ticket,False
+"prosim, rezervirajte mi mesto na vlaku do novomesta zaradi jutrišnjega sestanka",transport_ticket,True
+mogoče bomo potrebovali skupno kartico za vlak do trstu,transport_ticket,True

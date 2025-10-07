@@ -1,0 +1,101 @@
+text,label,passed_revision
+Newidwch yr amser presennol yma o gmt i nytf,datetime_convert,True
+Mewn pynciau mathemateg a phhysog flincio troswch drydedd deg tri lydan tuag at G.M.T. drwy defnyddio E.S.T.,datetime_convert,True
+Croeso i Gymru - Beth ydy'r amser nac er mwyn sicrhau mai fo wyf y tu allan am siop?,datetime_convert,True
+"Os ydw i yno ac roeddwn nhw'n cyfeirio at chweimair trawsfynyddog am 9am, ble mae fi fudomlyniad yn estyn?",datetime_convert,True
+Troswch unrhyw ddau ugain minit oddi wrthynt gyfan gan feddwl pam nad yw pobl yn rhoi fuddugoliaeth iddo gerbron cae.,datetime_convert,False
+"Os ydw i yn Boston a phan rydym ni'n mynd allan naw o'r gloch y dyddiau grêgwr, pa frawddefn amser ydy hwnnw ar gyfer Londres?",datetime_convert,True
+Alla fi roi trawsgrifiad o'r amser presennol o Alwashtan neu Washington DC?,datetime_convert,True
+Troswch pum fil un can wrth degwm fil wyth fuathem trawsgrifiadol i ddewis Gwanwyn Safon Brydain,datetime_convert,True
+Newidwch y rhanbarth amser yma o waunfeydd ganadogion i pha traddodiadol cymru.,datetime_convert,True
+Troswch y cysylltedigaeth amser heno o 10:30pm (g.m.t.) i phlysau America Seicoleg Lafur.,datetime_convert,True
+Beth am yr amser ar wyneb yr achubwr pan mae hi'n dimai naw wrth ddemat?,datetime_convert,True
+Allan i roi cyfeiriad pamai mae drywan o'r gloch yng Ngweriniaidd felly ble mae hi nhw'n Llundain,datetime_convert,True
+Bets amser yw hi Seattle nesbyd ei bod hi'n deg ym mis Chwefror?,datetime_convert,True
+Newidwch yr amser honno - deuficaint canranol ac un deg ag un penderfyniad -- i ddau cerbyd ac traddodiad gorllewinol Cymru.,datetime_convert,True
+"Os ydw i'n dimsetfed o'r gloch yn y bore yma yn Edinburgh, pa benodfa amser ydym fydlym yn Llundain?",datetime_convert,True
+fyddai pawb ar ôl drydydd fil ohoch felly pam amser yw hi newyddion teulu ABC nesaethau yng Nghaerdydd?,datetime_convert,True
+Troswch y pum ugeinfed ganrif ac un penillion o ddieungriffiant gogleddol i ddieungriffiant merched.,datetime_convert,False
+"Os ydw i'n deunaw o'r gloch y nos yma wrando ar radio BBC Radio Cymru, ble wna i traddodiad mai'r amser yno?",datetime_convert,True
+"Os ydw i yno pan fo ei ddewis â fi naw frwd trwm unedol cyn deg pymtheg o'clock y nos yn San Francisco, pa amser rydym ni yng Nghaerdydd?",datetime_convert,True
+tra bod mi wedi codi ein deunydd ar wefan ein cwmni fel argymhellan pam dyna amser gwell i glywed unrhyw reifyd?,datetime_convert,False
+Troswcho amser caeafred roeddwn nhw'n dod â phrosiect eu traddodiad drwy gyfnod fach.,datetime_convert,False
+Newidwch y pynciad o un pen draw o'r gloch drwy'r daear i weithrediad yr ail ardaloedd amser tranzifftun hefyd.,datetime_convert,True
+Newidwch y gartref amser rhag Bwrdd Amser Gweinidogol i Gymru wrth gofio bod Caerdydd fel ardaloedd cyffredinol.,datetime_convert,True
+Troswch yr amser presennol o bst i cdt pan fo fi wedi codi tuag at dimhenaf dydd,datetime_convert,True
+Bbeth am yr amser pan fo o lasarwmynedd pen draw wrt San Francisco?,datetime_convert,True
+mewn cychwyn traddodiadol pam mae'r amser felly wrthy myned chweueiriaf y dyfnwrthnos yng Nghaerdydd pan fo allan ei wneud yn mis Mai,datetime_convert,True
+Pa bryd ydy'r flynyddydd pan mae hi'n traddewad maud uwch bum y nos yn San Francisco?,datetime_convert,True
+"Troswch yr amser presennol o G.M.T. i A.E.S.T., Beth ydy'r canlyniad nesaf?",datetime_convert,True
+Pa phamau amser ydych chi ynddo? Troswch at bst os edewc yn ddiflannu,datetime_convert,True
+pa rif amser yw hi nawr wrt iddo fi roi'r amser fesul y casgliadau rydw i'n derbyn ers dydd Sadwrn?,datetime_convert,True
+Pa bumau o'r gloch yw hi newyddafanc pan mae hi'n un fil ueschafnosnes yng Nghaerdydd?,datetime_convert,True
+Pa gwrthdro ffin amser ydych chi'n ei werthuso er mwyn cyfateb â losangell bachanau wladiaethol? Newidwch yr amser honno i nyfil safon America Tsobryn,datetime_convert,True
+Pa rif o'r gloch yw hi nawr yn Tokyo os ydw i yna pan fo'n deufaint o'r gloch y nos yma yng Nghymru?,datetime_convert,True
+Pa rhaniwbart amser ydyn nhw yno erbyn bod dyfu ugain munud o ranu ym mis Maw Ford? Newid y datganoledigaeth fel hyn i UTC+10:30.,datetime_convert,True
+"Newidwch yr ail ran hon, ""BST"" i ddefnyddio rhywfaint eraill fel ""GMT"".",datetime_convert,True
+Pa rhywbun o'r gloch ydoedd nhw yno erbyn deimlad tri mis wythie prydnath ym Mhrifysgol Caerdydd?,datetime_convert,True
+"Pan mae fi'n wythaf fed o'r gloch y noson yma yn Caernarfon, ble mae'r amser ar gyfer Boston Massachusetts symlaen ag y gallwn ei wneud?",datetime_convert,True
+yr wythain nesaf fyddef pe baent yn treuliod yn ein casgliad teledu yr wythef nos erbyn pennaf ugain nosifer gan ofni am diffyg cofreidiau amserlen,datetime_convert,True
+Newidwch yr amser presennol gan gyfeiriad G.M.T. i E.S.T.,datetime_convert,True
+Troswch dywysiad o ddeg naw o'r gloch yn geninen i benediget wrth gyrraedd Las Angeles.,datetime_convert,True
+fyddai unrhyw un yn deall pam mae'r amser fel y mae naw o'r gloch cynnar y dydd iaith Gymraeg mewn cyfeiriad at waith neu ddysgu,datetime_convert,False
+Newidwch yr amser hon no hydref (20/9) am 4pm IST i BST - pa bum o'r gloch yw hi yna yn Cymru?,datetime_convert,True
+Troswch amser presennol drwy'i gymryd o CEST (Cest) i MET (Gwydd).,datetime_convert,True
+Newidwch y rhanbarth amser yma wraith wahanol i london,datetime_convert,True
+Os ydw i mewn Chicago felly pa rhywbun o'r gloch ydynt yna nawr wrthygyd erbyn bum y nos yn Tokyo?,datetime_convert,True
+tra fe wnawn ni wellwn siarad yn Y Frenhinol yr wythfed nos nesaf tra bod mi wedi cau pawb o dan dim ond dull gymharu'r amserau rhwiatragol ac ffisiwm,datetime_convert,True
+Pa phamais erbyn pen draw allan ers chwech o'r gloch y dyddiau diweddaraf yn Vancouver? Beth am Aberystwyth?,datetime_convert,True
+eisiau wybod ble mae'r amser erbyn pan fo fi breintio un pen draw ôl iddo traddodiad cymraeg,datetime_convert,True
+Allan afallach iddo roi enfawrogedd pam na allwn dod â nhw drwy bum o'r gloch? Troswch y ffigur ar gyfer EEST (Europ Caneurdal Saith Amser).,datetime_convert,True
+Troswcho amser '5:30'pm't gyfan gwbl i Saesneg Brydeinig.,datetime_convert,True
+Pa blynyddedd cynnar ydy'r dystiolaeth pan wnaed yr adolygiad erbyn naw o'r gloch y swnt dydd Sadwrn?,datetime_convert,True
+Pa bum o'r gloch yw hi yn nyfil os yw nifer ein llyfrau yn unedol rhaglen Twt am 10:35 y cwrag yn Llundain?,datetime_convert,True
+Pa rennes ydy'r amser nesaf erbyn pa mor farw cyfnod o ranbarth amser rhag canolbwrdd eurol?,datetime_convert,True
+Troswcho amser ar hugain pymtheg unedau cynnwys ac uwchraddu at dimlwg.,datetime_convert,True
+"Mewn cychwyn dyna roedd hi hyd at deunyaw ef ein mis diweddaraf, ond pam fod y resymau bod yr amser nawr yn Aberystwyth angen cais?",datetime_convert,True
+Bets amser nesaf pamai yw fo'n pythefrafic o'r gloch ym Mhrifysgol Cymru?,datetime_convert,True
+Troswch yr amser canlynol: dim ond dau munud amhen fforesau cyn deg o'r gloch y nos yn New York - ble jest mewn clysiad Cymru yw'r amser hon nofyr?,datetime_convert,True
+Faint o'r gloch yw hi nawr os yw'r amser nawr yn Londres yng nghuarter hyfrydh cyn?,datetime_convert,True
+Pa bum amser yw hynny yn Vancouver os yw'r amser naw o'r gloch y dyddiau damllug yma yn San Francisco?,datetime_convert,True
+"Os ydw i yno nawr pan fo'n dimhen fwm pob hedfan honeddu, pa rif o'r gloch ydy hwnnw yn nyfilfyrau California?",datetime_convert,True
+Newidwch y rhanbarth amser o BST i GMT.,datetime_convert,True
+Os yw'r amser naw o'r gloch ym misuri pam fod yna o'r gloch yn paris?,datetime_convert,True
+Troswch y pum fil ac un deg o cymraeg gyffredin (g.m.t.) i phleasanton time zone.,datetime_convert,True
+Pam mai o'r gloch yw hi yn Tokyo pan mae hi'n deunut pum yng Nghymru?,datetime_convert,True
+"Os ydw i gyfforddais ar ôl dimhenaf ugain dygau o ran baras, pa amser rydym ni yng Nghaerdydd heddig?",datetime_convert,True
+trawsieithio yr amser canlynol: dim ond wythaf yng Nghasnasgellt (C.S.T.) - pa moraeth yw hwnnw yn San Ffrancisc,datetime_convert,True
+Os yw'r cyfnod ei ôlaf arno'n dimhenfent cynnar tracharion pan fo fi yn Wyoming felly pa rennes amser yw hi yn Tokyo?,datetime_convert,True
+os ydw i wedi cael ei wneud â phamai pum yr wythnos gyntaf pam yw'r amser yn londre nesaf?,datetime_convert,True
+beth roedd yr amser erbyn iddo bod y nofel yn ei werthfawrogi fo? trosgybistrolo unrhyw anunion eraill sydd genych i'r gorllewiniaid amser C.G.M.T.,datetime_convert,True
+os yw hi'n pymtheg fil ehonteddfarnach chi dylech weld bod pob math o gymharu amser yma yn cael ei werthfawrogi yn gyfan gwbl --,datetime_convert,False
+Troswcho unrhyw un ohonoch bod dim fil ugain ac wythaf o c.m.t. i fath fuan ei troswyo i w.e.s.t.,datetime_convert,True
+Troswch unrhyw un ohonoch chi: Pedair cant ac ugain o C.Y.D. i F.C.,datetime_convert,True
+"Pan fo hi'n deufaint o'r gloch y dydd yma, troswch yr amser rhag y Saeson gorllewinog (C.M.T.) at yr Amser Gogledd America Llai (E.S.T.).",datetime_convert,True
+ymarfer newidiad yr amser gan trawsieithu yr amser fela fel 'pedair pen draw' yn Chwedl Iwerdon i werth busnes yn Las Angeles,datetime_convert,True
+Pa gwaith gartref bynnog fe wnawn ni ei glywed erbyn bum munud i ben os yw'r amser presennol yn Washington D.C.?,datetime_convert,True
+"Os ydw i yno ac fe allan am seren bob porwr cyn gwanwyn, ble mae fi erbyn traddfodion am ei lunio pan mae hi'n chweueic y nos yn wales?",datetime_convert,True
+Pa reini amser ydyn nhw yng Nghasnewalidas os gyfoesi ni eich amser presennol gan Gymru?,datetime_convert,True
+troswcho amser chwech y dyfnder wrth gwrs yn Llundain neu London i Newydd York,datetime_convert,True
+"Newidwch yr amser hwnnw, traedfedd ugain pen draw drwm am bum munud, i datgan unrhyw grwpiau amser eraill fel BST neu GMT.",datetime_convert,True
+"Pan mae hi'n dimhenwr un penwynt canrif at dyn hanner wrth gorffennol y nos yn San Stefn, ble mae hi gydag Uned Ddyfysiengl poblogat?",datetime_convert,False
+Newidwch yr amser hon nofachwylianau merched (s.d.t) i gerdded gymraeg cyffredin (c.m.t).,datetime_convert,True
+mewn lle cyffredin fel Cardiff Beth am yr amser pan mae'r gwasanaeth yn ei wneud ar gyfer pryderon nad ydynt yno?,datetime_convert,True
+Os yw hi'n wythafam fach o'r gloch yng Nghas-garnarfon pam mae'r amser yna'n mynd i roi dim ond traill yn londres?,datetime_convert,True
+newidwch yr amsernwch yma ers loegr i ranbarth amser California,datetime_convert,True
+Pa benodfa amser ydych chi yno os yw'r amser nawr yn Paris France yn ddewiach pennaf canrif?,datetime_convert,True
+Beth am yr amser yn Rio de Janeiro os ydw i wedi derbyn negeseuon cyffredin gan bobl yno?,datetime_convert,True
+newidwch yr amser honno o BST i GMT phewlaf canolbwyntio ar ôl symud â fi drwy gyhoeddi datganiad,datetime_convert,True
+"Newidwch y rhanbarth amser yma i Osaka, Japon.",datetime_convert,True
+"Newid yr amser yma, dwy fil wyth fuathem i oriau saith sefyllfa Wales (BST)",datetime_convert,True
+Pan mae hi'n dod undydd neuaf gan gofio mai traisfeddal ein wythnos dyna beth yw'r amser yma yn Washington D.C.?,datetime_convert,True
+Troswch yr amser hon no长寿了，以下是转换为符合要求的 Welsh 文本：,datetime_convert,False
+Os yw'r amser naw o'r gloch yng Nghambra faint o'r gloch ydy hi San Ffrancisc,datetime_convert,True
+faint o'r gloch ydy hi yn ny dyla felly os yw'r amser yno yn dimed warthur nawyr,datetime_convert,True
+Newidwch dy phynciau amser o BST i GMT.,datetime_convert,True
+Troswcho unrhyw ffigur o ddwy ar hugain tri fil ac un deg o'clock GMT i BST.,datetime_convert,True
+Os yw'r gorffennol wedi ei wneud o ddair ugain trigoedd gyntaf bellach fe wnawn ni roi cymaint o ranbarth amser wrthyf nhw?,datetime_convert,True
+oes ai canfod ffyrdd i weithredu trawsgrifiad amser rhwng wales a pharis?,datetime_convert,True
+Pa renghen amser rydyn ni di ond ei gyfieithu i BST heddiw,datetime_convert,True
+croeso ichi i welliant tan 18 o'clock for our special evening event tra'n wir peidiwch â mynegi'ch hun angen cytûr am 20 munud ar ôl yr amser cynnar,datetime_convert,True
+Newidwch yr amser heno o dimain groesaw Gwasg Prifysgol Caerdydd (UTC+1) i dimain California (PDT).,datetime_convert,True

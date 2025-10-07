@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ali je mogoče dobiti brezplatno posnetek avdioknige za preverjanje kvalitete?,play_audiobook,False
+"Ali bi bil kdo pripravljen, da mi predvodi avdiosplošilo?",play_audiobook,True
+Ali bi ste mi lahko pustili avdiosknjigo?,play_audiobook,True
+"Ima kdo avdiosplošilo, ki bi ga mogel predvesti?",play_audiobook,False
+"Ali bi vam prišlo lažje uči ali delati, če bi imeli spremstvo avdioknjiige?",play_audiobook,False
+"Imela bi rado, da bi mi pomagali najti avdioknigo ""Pisma iz tujine"" od Prežihova Voranca. Če ni na voljo, me obvestite, hvala.",play_audiobook,True
+Ima li kakršnih koli avdiopostavkov za brskanje po vaših avdiosknjih? Želim poslušati nešto iz žanra fantazije.,play_audiobook,False
+"Prosim vas, če lahko poslušamo avdiosknjigo? Imam pravo navdušenje nad zanimivo zgodbo, ki bi jo radi raziskoval skozi posnetek.",play_audiobook,True
+"Imam željo po poslušanju avdiosknjige. Ali imate kakršna priporočila ali možnosti, ki bi jih lahko preigli?",play_audiobook,True
+Avdiokniga je pripravljena - kdaj si želite začeti posluševanje?,play_audiobook,True
+"Prosimo vas, da zaženejo avdioknigo. Imamo željo poslušati zanimivo zgodbo med potovanjem.",play_audiobook,True
+"Če je mogoče, bi rad vklopil avdioknigo in se oddal na pot. Hvala!",play_audiobook,True
+"Imam razočaranje – avdiosknjiga, ki sem si jo izbral, ne gre predvajati. Ali lahko preverite, čigav je problem?",play_audiobook,True
+"Prosim vas, ali moram sam zaženiti avdioknigo, ali pa to storite vi?",play_audiobook,True
+"Prosim vas, da mi omogočite prenoščanje avdiosknjige. Radi bi jo poslušal brez internetne povezave.",play_audiobook,True
+"Ali bi ste bili pripravljeni, da mi predigralo avdiosknjigo? Trdil sem si, da bo dobra za dolg vozni order ali spancev.",play_audiobook,True
+"Če je mogoče, bi radi poslušal avdiosknjigo v slovenščini. Imate li kakšno dostopno, kar me bi zadovoljilo?",play_audiobook,True
+"Ali bi bilo mogoče, da bi poslušali avdioknigo med vožnjo? Vsebina je res zanimiva.",play_audiobook,True
+"Ali je mogoče, da mi izberete avdioknigo za spanje? Nečo mirno in relaksirajoko, kar bo pomagalo pri uspanju.",play_audiobook,True
+"Prosim vas, da mi pošljetite link ali informacijo o tem, kako priti do avdioknige. Hvalja!",play_audiobook,False
+"Imamo rad vaše avdioknige in bi radi vedeli, kje lahko kupljemo polno različico.",play_audiobook,False
+"Lahko mi pomagate najti avdiosknjigo, ki bi bila primerna za mojo potovanje? Radi bi slišal nešto zabavno ali poučno med vožnjo.",play_audiobook,True
+"Prosim, ali imate kakršno koli avdioknigo, ki jo lahko zažemete?",play_audiobook,True
+"Bom se razumeval, če sedaj poslušamo malenko avdioknigo?",play_audiobook,True
+Ali bi lahko poslušali avdioknjigo? Imamo veliko različnih naslovov za razne okuse.,play_audiobook,True
+Zaslužimo malostavko. Poslušali bo avdioknigo s spominom na najboljša časa.,play_audiobook,False
+"Prosimo vas, da mi predigrala avdioknigo ""Na poti do varnosti"" od Avije Karmen. Imamo domačo zasebno sobano, kjer lahko mirno poslušamo.",play_audiobook,True
+"Bi bilo lepo, če bi mi predigral(a) avdiosknjigo.",play_audiobook,True
+"Prosim, ali je tu kdo, ki bi mi razumno predvidel avdiosplošilo?",play_audiobook,False
+"Že dolgo čakaam na avdiosknjigo ""Ime avtora: Naslov"", ali pa ste nameravali izdelati še eno?",play_audiobook,True
+"Ali je možno, da mi zažete avdiosluhanje knjige?",play_audiobook,True
+"Prosimo, preverite, če se da aktivirati avdiopredvajač za knijo.",play_audiobook,True
+"Bi radi prebrala avdioknjigo, ampak nimačasa. Ali je kdo tukaj, ki bi mi jo mogel predbrati?",play_audiobook,True
+"Bi si želil/a, da bi poslušal(a) avdiosknjigo?",play_audiobook,True
+"Morda bi bil prijeten, če bi dobil avdioversijo ""Mrtva polja"" avtorice Marjetke Košir. Je ta dostopen?",play_audiobook,True
+"Prosim vas, ali bi bil možno preigrati del avdioknige, ki sem ga že poslušal? Rad bi jo končal kasneje, ko bo bolje času.",play_audiobook,True
+"Ce se da, mi prosite za avdiosknjigo. Zanimivo me je vas naslov in bi ga rad(la) poslušal(a).",play_audiobook,True
+Hočem slišati avdioknigo o potovanjih. Imate kakšne preporočila?,play_audiobook,True
+"Imamo avdiosknjigo, ki jo bi rad poslušal. Lahko jo zaženeš?",play_audiobook,True
+"Prosim vas, ali bi mi lahko poslušali avdiosplošilo? Imamo tako lepo zbirko.",play_audiobook,True
+"Ali bi lahko poslušali avdioknigo? Imamo zanimivo zgodbo, ki jo bomo brale na glas.",play_audiobook,True
+"Ali bi bilo mogoče, da mi biste zaželi avdioknigo ""Sonce in sen"" od Franca Ksavera Meja? imam zadovoljivo časa in se rad oddajem v literarno vsebino.",play_audiobook,True
+"Prosim, bi radi poslušali še eno poglavje iz te avdioknige. Ali je mogoče?",play_audiobook,True
+Ali je mogoče vklopiti neko avdiosknjigo?,play_audiobook,True
+"Prosim, preverite, ali imate na voljo avdiosknjigo ""Sestra"" od Camilla Läckberga. Če jo imate, jo prosim aktivirajte.",play_audiobook,True
+"Če je mogoče, bi rad/la slišal/a avdiosknjigo.",play_audiobook,True
+Hočem slišati avdiosknjigo – lahko jo pregrami?,play_audiobook,True
+Avdiokniziže so idealno rešitev za dolge vožnje – poslušajte in uživajte!,play_audiobook,False
+Posodili bi se za avdioknigo. Katero temo vam najbolje ujame?,play_audiobook,False
+"Prosimo, ali bi lahko poslušali avdioskripijo? Imamo radi vaše delo in bi rad(la) preveril(a), kako se spusti v obliki avdiomske knjige.",play_audiobook,True
+"Si prepričan(a), da im lahko naložite avdiovarsko različico romana ""Vesoljski potniki""? Potreboval(bom) ga za dolgo vožnjo.",play_audiobook,True
+"Prošnjo za predvajanje avdioknjige: ""Pojdi do moje avdioknjige in jo predvajaj.""",play_audiobook,True
+"Ima li kdo med vami avdioknigo ""Zimski sprehod"" od Antona Aškerca? Vseeno, če je na voljo, bi jo rada slišala.",play_audiobook,True
+Ali bi bilo mogoče poslušati malen del avdiosplošila?,play_audiobook,True
+Ima li kdaj časa za brskanje skozi vaše avdioposnetke? Radi bi si izbralo neko zanimivo delo za potovanje.,play_audiobook,True
+"Prošnjo za predvajanje avdioknjige: ""Če je mogoče, mi želiš poslušati avdioknjigo. Kjer sem se ustavil zadnjič?""",play_audiobook,True
+"Ali bi vas motil poslušati avdioknigo? Ce ne, bi rad začel.",play_audiobook,True
+"Bi bilo lepo, če bi poslušali skupaj avdioknigo. Imamo dobro izbrani material.",play_audiobook,True
+"Prosim vas, ali bi lahko predigrali posnetek avdioknige? Rad bi si poslušal/la.",play_audiobook,True
+Hočete li poslušati avdioknigo? Imajo smiselno vsebino in prijeten glaven glas.,play_audiobook,True
+"Prosimo, bi lahko poslušali avdioknigo? Imamo radi vaše delo in bi radi preverili, ali se nam ujema s našimi preferencami.",play_audiobook,True
+Ali bi lahko vklopili avdioknigo? Rad bi si ogledal nov del moje priložljive literature.,play_audiobook,True
+Poslušanju avdiosknijg rad(la) prednost dam(em) pred branjem. Imel(a) bi kdo možno link do avdiosknjige?,play_audiobook,True
+"Prosim vas, da mi predvzamejo posnetek avdioknjige ""Srebrna gora"" od Franca Hržana. Želel bi ga slišati med vožnjo.",play_audiobook,True
+Hočem poslušati avdiosplošilo. Kdo ima časa za to?,play_audiobook,True
+"Prošnjo za predvajanje avdioknjige: ""Ali moreš predvati mojo avdioknjigo? Zasloni se v tem sobnem sistemu.""",play_audiobook,True
+"Ali bi bilo mogoče predigrati avdiosknjigo? Imamo radi ""Potomka"", če je možno v angleščini ali slovenščini?",play_audiobook,True
+(Opomba: Vsaka besedila ima drugačno obliko prošenja ali naloge glede avdioknjig.),play_audiobook,False
+Ali bi lahko dobil navodila kako nastaviti avdiosknjigo na mojem napravi? Imajo se težave s predvajanjem.,play_audiobook,True
+"Cenil bi se, če bi mi omogočili dostop do avdioknige za en dan, da jo poslušam pred nakupom.",play_audiobook,True
+Hočete poslušati avdioknjigo in se prepustiti zvočno zgodbi?,play_audiobook,True
+Hočel bi ste mi omogočili predvajanjem avdioknige?,play_audiobook,True
+Ali je mogoče predvajati neko avdiosknjigo?,play_audiobook,True
+Hočem slišati avdiosknjigo. Lahko jo zaženete?,play_audiobook,True
+"Prosim vas, ali bi mi lahko predigrali posnetek avdioknige? Bi bil zares prijeten.",play_audiobook,True
+"Prosimo, ali imate avdioknige v angleščini? Rad poslušam tuje avtorje.",play_audiobook,False
+"Ali bi bilo mogoče, da mi bo kdo prebral avdioknigo na glas? Imamo tu kakšne možnosti?",play_audiobook,True
+"Prosim vas, če bi mi lahko predigrala kakšen avdioknigo? Imam rad zanimive zgodbe in bi radi poslušal nešto novo.",play_audiobook,True
+"Prošnjo za predvajanje avdioknjige: ""Ali lahko počneš avdioknjigo? Uporabi zvochnik na polici.""",play_audiobook,True
+"Prosim vas, da mi predigrala avdiosknjigo ""Dežela ljubezni"" od Maje Haderlap.",play_audiobook,True
+"Ali lahko privrečno zaženemo avdioknigo, ki jo sem že začel poslušati?",play_audiobook,True
+"Ob upoštevanju vaših končnih terminov prosimo, ali je mogoče uslišati avdioknigo?",play_audiobook,True
+"Bi bilo možno, da mi avdioknigo pošljete na email? Hvala vnaprej za pomoč.",play_audiobook,False
+"Ali je mogoče dobiti avdiosknjigo vašega dela ""Naziv knige""? Rad(la) bi jo poslušal(a), če je na voljo.",play_audiobook,True
+"Prosim vas, ali bi lahko poslušali avdioknigo? Imamo dovolj časa za eno, če imate razočaranje.",play_audiobook,True
+Imam v mislih poslušanje avdioknige. Ali je to tu možno organizirati?,play_audiobook,True
+"Prošnjo za predvajanje avdioknjige: ""Predvajaj avdioknjigo 'Gospodar prstanov' od J.R.R. Tolkiena.""",play_audiobook,True
+Imam pravo željo po poslušanju avdioknige. Ali jo lahko vklopimo?,play_audiobook,True
+"Prošnjo za predvajanje avdioknjige: ""Zdaj bi rad poslušal avdioknjigo. Ali si jo lahko začela od prvega kapitlja?""",play_audiobook,True
+Poskusite s naše avdioknijiže in prepustite se čudnemu svetu besedil!,play_audiobook,True
+"Obračunam se na vas, da mi pošljedte avdiopodobno razgaljeno verzijo ""Tistega lepega dne"". Hvala naprej!",play_audiobook,True
+Bi radi poslušala avdioknigo v slovenskem jeziku. Imajo vaše knige podnaslove ali razumevanje besedila?,play_audiobook,True
+Zanimivost: bi radi poslušal/a avdioknigo. Ali jo imate na voljo?,play_audiobook,True
+Ali bi bilo mogoče poslušati avdiosknjigo?,play_audiobook,True
+"Ali imamo možnost, da poslušamo avdioversijo najbrže še danes?",play_audiobook,True
+Ali bi bil/la mogel/mogla poslušati avdiosknjigo?,play_audiobook,True
+Ali ste slučajno imeli kakršna koli avdiokniga v slovenščini o zgodovini Ljubljane? Rad bi si prisluhnil nekemu zgodovskemu priročniku.,play_audiobook,True
+"Prosim vas, če lahko vklopite avdiosknjigo.",play_audiobook,True
+"Ali imate avdiosknjigo ""Titel"" na voljo? Ce ne, bi bilo lepo, če bi jo uredili.",play_audiobook,True
+Cenim si možnost poslušanja avdioknige ob večernem počitku. Ali jo imate na razpolago?,play_audiobook,True

@@ -1,0 +1,134 @@
+text,label,passed_revision
+Can you muffle the sound slightly?,audio_volume_down,True
+Reduce the amplification level.,audio_volume_down,True
+could you muffle the sound?,audio_volume_down,True
+"I'm finding this difficult to hear, can we make it quieter?",audio_volume_down,True
+Turn the volume way down - it’s blasting!,audio_volume_down,True
+I'm having trouble hearing – lower the volume level.,audio_volume_down,True
+"Turn the audio down, please.",audio_volume_down,True
+I'm finding it difficult to hear; could we lower the volume?,audio_volume_down,True
+could you lower your voice?,audio_volume_down,False
+could you quieten this?,audio_volume_down,True
+make your voice less intense,audio_volume_down,True
+reduce the audio level,audio_volume_down,True
+I’m finding this really noisy; lower the volume please.,audio_volume_down,True
+"Turn the volume way down--
+Can we make this less intense? Lower the decibels--
+It's overwhelming; I need a smaller volume level--
+Quieter, please—the current loudness is excessive",audio_volume_down,True
+"Mute the sound.
+
+Softly, please.
+
+Make it more subdued.
+
+Turning down the sound.
+
+Lowering the decibels.
+
+Quiet environment needed.",audio_volume_down,True
+Reduce the amplification.,audio_volume_down,True
+I need you to lower the audio level significantly.,audio_volume_down,True
+Dim the sound output.,audio_volume_down,True
+reduce the amplification,audio_volume_down,True
+I’m finding this too intense – can we bring the volume down a bit?,audio_volume_down,True
+dim the speakers please,audio_volume_down,True
+"Make it quieter, I can barely hear myself think.",audio_volume_down,True
+"Turn the volume way down, I can’t hear myself think.",audio_volume_down,True
+I’m finding this quite noisy – could you turn it down slightly?,audio_volume_down,True
+Turn down the audio level.,audio_volume_down,True
+Lowering the volume would be great -- thank you,audio_volume_down,True
+I need to lower the audio level; it's overwhelming me.,audio_volume_down,True
+dim the sound output,audio_volume_down,True
+"quiet please, I need to hear better",audio_volume_down,True
+"Turn the volume way down, thanks.",audio_volume_down,True
+could you quieten it?,audio_volume_down,True
+"Dim the sound level, if possible.",audio_volume_down,True
+Turn the sound level way down.,audio_volume_down,True
+Reduce the audio level slightly.,audio_volume_down,True
+Could you make your voice softer?,audio_volume_down,True
+"I'm finding this difficult to hear – lower the volume, please.",audio_volume_down,True
+Make your voice less intense.,audio_volume_down,True
+I need lower volume – this is overwhelming.,audio_volume_down,True
+could you muffle it?,audio_volume_down,True
+could you make it softer?,audio_volume_down,True
+I'm finding this really noisy – lower the volume please.,audio_volume_down,True
+"less volume, please",audio_volume_down,True
+Reduce the loudness; it’s overwhelming me.,audio_volume_down,True
+I'm finding this quite noisy; can we lower the volume slightly?,audio_volume_down,True
+"Quieter now, thanks.  It's really booming.",audio_volume_down,True
+Dim the sound level slightly.,audio_volume_down,True
+Can we bring the audio level back down? It’s excessively loud.,audio_volume_down,True
+"quiet please, I need to hear better.",audio_volume_down,True
+less volume please,audio_volume_down,True
+I'm finding this really noisy – lower the volume level.,audio_volume_down,True
+Turn it down – I’m finding it quite noisy.,audio_volume_down,True
+I need the volume reduced – it's overwhelming me.,audio_volume_down,True
+I need a little less noise.  Can you lower the volume slightly?,audio_volume_down,True
+"Quieter, please – I’m having trouble hearing clearly.",audio_volume_down,True
+reduce the loudness,audio_volume_down,True
+Dim the sound output slightly.,audio_volume_down,True
+Make the sound less intense.,audio_volume_down,True
+Reduce the loudness – it’s overwhelming me.,audio_volume_down,True
+Could you make your voice less intense?,audio_volume_down,True
+I'm finding this really noisy; can we lower the audio level?,audio_volume_down,True
+Turn it down; I can't hear myself think.,audio_volume_down,True
+Reduce the loudness of your voice.,audio_volume_down,False
+I'm finding this difficult to hear – lower the volume please.,audio_volume_down,True
+Can you bring the volume level down just a bit?,audio_volume_down,True
+turning down the audio would be great,audio_volume_down,True
+"Turn the volume way down, please.",audio_volume_down,True
+Could you bring the sound down a notch? It's quite high--,audio_volume_down,True
+Turn it down a bit; I’m finding it quite high.,audio_volume_down,True
+I'm finding this really noisy; can we bring the volume down a bit?,audio_volume_down,True
+I'm finding this quite noisy; could you lower the volume level?,audio_volume_down,True
+"Quieter, please; the current volume is excessive.",audio_volume_down,True
+could you quieten your voice?,audio_volume_down,False
+"Reduce the amplitude.
+
+Silence the audio.
+
+Can you muffle the sound?
+
+Attenuation requested.
+
+Quietest setting.
+
+Minimize the sound intensity.",audio_volume_down,True
+Reduce the loudness of the audio output.,audio_volume_down,True
+Turn the audio down a bit more.,audio_volume_down,True
+Could you make it softer?,audio_volume_down,True
+Turn it down a little bit.,audio_volume_down,True
+"I'm finding this quite noisy, lower the volume if possible.",audio_volume_down,True
+dim the speakers,audio_volume_down,True
+Turn it down a bit; I’m finding it overwhelming.,audio_volume_down,True
+"Turn it down, I can’t hear myself think.",audio_volume_down,True
+Reduce the volume significantly. It's blasting my ears.,audio_volume_down,True
+"Turn it down, please – this is really blasting.",audio_volume_down,True
+make the voice softer,audio_volume_down,True
+"Make the sound less intense, please.",audio_volume_down,True
+I'm finding this quite noisy – can we lower the volume?,audio_volume_down,True
+"quieter, please – I can’t hear myself think.",audio_volume_down,True
+I'm finding this quite noisy; can we lower the volume?,audio_volume_down,True
+Turn it down – I'm finding it quite high.,audio_volume_down,True
+"quieter, please",audio_volume_down,True
+I’m finding this really noisy; could we lower the volume please?,audio_volume_down,True
+I'm finding this quite noisy; lower the volume if possible.,audio_volume_down,True
+I’m finding this quite noisy; can we quieten things down?,audio_volume_down,True
+"Make the volume softer for me, thank you.",audio_volume_down,True
+Turn down the sound – it's overwhelming.,audio_volume_down,True
+Reduce the sound output – it's quite high.,audio_volume_down,True
+I’m finding this quite noisy – could we bring the volume down a bit?,audio_volume_down,True
+I’m finding this difficult to hear – lower the volume please.,audio_volume_down,True
+"Quieter please.
+
+Turn the volume way down.
+
+Seriously quiet now.
+
+Decrease the audio volume.
+
+I need less volume.
+
+Bring the volume down immediately.",audio_volume_down,True
+I'm finding this quite noisy – lower the volume if possible,audio_volume_down,True

@@ -1,0 +1,101 @@
+text,label,passed_revision
+תפעיל את ספר האודיו האחרון שנשמע בו,play_audiobook,True
+"עצור את האודיובוק הנוכחי ושים במקומו את ""האלכימיאי"".",play_audiobook,True
+להמשיך עם סדרת הארי פוטר - אודיובוק.,play_audiobook,True
+עצור רגע את האודיובוק ואז המשך.,play_audiobook,True
+תמשיך לקרוא את הפרק הנוכחי באודיובוק.,play_audiobook,True
+תתחיל לנגן את ספורטיבי אודיו,play_audiobook,True
+"אפשר להפעיל את ספר האודיו ""בלדי לארץ""?",play_audiobook,True
+"תמצא ותנגן את הגרסה העברית של ספר האודיו ""1984""",play_audiobook,True
+עצור את הדיבור ונתחיל מחדש את פרק 3 בספר האודיו.,play_audiobook,True
+עצור את הניגון של ספר האודיו ושים בהמתנה,play_audiobook,True
+יש לך עוד חלק בספר שאני מקשיב/ה? נגן אותו.,play_audiobook,False
+יש לך אפשרות לפתוח ולנגן את ספר האודיו “בלייד ראנר”?,play_audiobook,True
+הפעל את פרק הבא בספר האודיו שאני מקשיב/ה לו,play_audiobook,True
+תנגן לי את ספר האודיו של סטיבן קינג,play_audiobook,True
+"אפשר להשמיע לי את ""חיי פאי""?",play_audiobook,True
+יש לך אפשרות לשחק ספר אודיו?,play_audiobook,False
+תן להתחיל את סדרת 'ארץ נעה' בתור אודיובוק.,play_audiobook,True
+"הפעלי את האודיובוק ""1984"", נא.",play_audiobook,True
+אפשר להמשיך עם ספר האודיו שאני מקשיב עליו?,play_audiobook,True
+להמשיך עם הסיפור בקול רם?,play_audiobook,True
+להפעיל את פרק הבא בספר האודיו הנוכחי,play_audiobook,True
+נגן את החלק הבא בספר השמע “בלייד ראנר”.,play_audiobook,True
+להמשיך לקרוא את ספר האודיו בקול רם.,play_audiobook,True
+נתחיל מחדש את ספר האודיו מלכת הלבבות,play_audiobook,True
+"הפעל את ספר האודיו ""חיי מטמורפוזה"" של פרנץ קפקא",play_audiobook,True
+אפשר להפעיל את פרק הבא באודיובוק שאני שומע?,play_audiobook,True
+"המשך עם הקריאה של ""חייזר"" כספר אודיו",play_audiobook,True
+המשך ניגון ספר האודיו האחרון שלי,play_audiobook,True
+אני רוצה לשמוע את ספר האודיו 'בלייד ראנר',play_audiobook,True
+נגן את הפרק הבא בספר האודיו הזה,play_audiobook,True
+הפעל אודיובוק - תחילת הקריאה מאיפה שעצרתי בפעם האחרונה,play_audiobook,True
+"נְגֵן אֶת הַסִּפּוּר ""מעשה בחייל טוב"".",play_audiobook,True
+תנגן את ספר האודיו 'בלייד ראנר' מההתחלה.,play_audiobook,True
+עצור את האודיובוק ונתחיל מחדש מההתחלה.,play_audiobook,True
+המשך עם הקריאה של 'בל תשכח'.,play_audiobook,True
+"תמשיכי עם הסיפור הקולי, בבקשה",play_audiobook,True
+"נגן את ההקלטה של ""האלכימאי"" כספר אודיו",play_audiobook,True
+תנגן את הפרק הבא בספר האודיו שאני שומעת,play_audiobook,True
+אני רוצה לשמוע ספר אודיו עכשיו,play_audiobook,True
+להפעיל את ספר האודיו בו אני נמצא באמצע.,play_audiobook,True
+"הפעל אודיובוק - ""1984"".",play_audiobook,True
+שים לי את ספר האודיו החדש שהורדתי,play_audiobook,True
+אנא המשך עם הקלטת האודיו של 'האלכימיסט'.,play_audiobook,True
+"תנגן את פרק הסיום של ""1984"" כאודיובוק.",play_audiobook,True
+"תמשיכי עם ספר האודיו, תודה רבה.",play_audiobook,True
+אפשר להריץ לי את הפרק הבא בספר האודיו?,play_audiobook,True
+המשך עם הקריאה של ספר האודיו,play_audiobook,True
+"הפעל את ספר האודיו ""חייו של פיגמלון"".",play_audiobook,True
+שים ווליום גבוה יותר לספר האודיו הזה,play_audiobook,True
+תתחיל מחדש את פרק הראשון של ספר האודיו הזה.,play_audiobook,True
+אפשר להמשיך עם הפרק הבא בספר האודיו?,play_audiobook,True
+עצור לרגע את ספר האודיו ואז המשך,play_audiobook,True
+חזור על הקטע הזה בספר האודיו,play_audiobook,True
+נְגֵן מִשְׁפָּטִים עַל הֶר אַרְאָז - סֵפֶר אוֹדִיאוֹ,play_audiobook,True
+הפעל את פרק הבא בספר האודיו שלי,play_audiobook,True
+נגן לי את ההקדמה לספר האודיו החדש שלי.,play_audiobook,True
+המשך עם הקריאה של ספר האודיו הנוכחי,play_audiobook,True
+את יכולה פשוט לשחק את האודיובוק האחרון שלי?,play_audiobook,True
+"אנא נגן את הגרסה המלאה של ""בלייז'ן ושות'"".",play_audiobook,True
+נגן את ההקדמה של ספר האודיו החדש,play_audiobook,True
+להמשיך עם הפרק הבא בספר האודיו שאני שומע.,play_audiobook,True
+"נגן את הספר ""בלייד ראנר"" בתור אודיו בוק.",play_audiobook,True
+נגן את ספרי האודיו של עמוס עוז ברציפות,play_audiobook,True
+אפשר להפעיל את סדרת הספריות הנסתרות באודיו?,play_audiobook,False
+המשך לקרוא את פרק הבא בספר האודיו שלי.,play_audiobook,True
+אתחיל לשמוע עכשיו את ספר האודיו הזה,play_audiobook,True
+"תנגן לי את ""חייזר"" כספר אודיו",play_audiobook,True
+אפשר להשמיע את הפרק הבא של ספר האודיו?,play_audiobook,True
+עצור את הדיבור ותתחיל מחדש את הפרק האחרון בספר האודיו,play_audiobook,True
+אפשר להתחיל ספר אודיו חדש עכשיו?,play_audiobook,True
+"הפעל את ספר האודיו ""חיי פאי""",play_audiobook,True
+הפעל את ספר האודיו האחרון שלי,play_audiobook,True
+להפעיל את הפרק הבא בספר האודיו שאני מקשיב/ה לו כרגע,play_audiobook,True
+אפשר להתחיל לשמוע את ספר האודיו החדש שלי?,play_audiobook,True
+מצא ותפעיל את ספר האודיו האחרון שהתחלתי לשמוע.,play_audiobook,True
+נגן לי את ספר האודיו האחרון שהתחלתי לשמוע.,play_audiobook,True
+אפשר להפעיל את פרק הבא באודיובוק שאני מקשיבה לו?,play_audiobook,True
+הפעל אודיו - ‘הנערה בדנית’.,play_audiobook,True
+אפשר להפעיל את ספר האודיו של סטיבן הוקינג?,play_audiobook,True
+תנגן לי את ספר האודיו של סטיבן הוקינג,play_audiobook,True
+"להפעיל ספר אודיו - ""בלייד ראנר""",play_audiobook,True
+"תמצא ותנגן את האודיובוק של ""בלדי לארץ רחוקה"".",play_audiobook,True
+השתקי ואז תפתחי את ספר האודיו האחרון שלי.,play_audiobook,True
+נתחיל מחדש את פרק הראשון של ספר האודיו הזה,play_audiobook,True
+נגן לי את ההקדמה של סדרת הארי פוטר באודיו,play_audiobook,True
+את יכולה לחזור על הקטע האחרון בספר האודיו?,play_audiobook,True
+אנא נגן את הפרק הבא בספר האודיו,play_audiobook,True
+"נתחיל עם ספר אודיו חדש - ""מעגל הזמן"".",play_audiobook,True
+"אפשר להתחיל לשמוע עכשיו את ""הנערה בת הרכבת""?",play_audiobook,True
+"תתחיל לנגן את הספר ""בלתי נראה"" של רלף אלייסון.",play_audiobook,True
+אפשר להתחיל ספר אודיו חדש?,play_audiobook,True
+"תפעיל את סדרת ""הארי פוטר"" כספר אודיו.",play_audiobook,True
+נגן את ספר האודיו האחרון שהתחלתי לשמוע.,play_audiobook,True
+אנא המשך עם הקריאה של ספר האודיו הנוכחי,play_audiobook,True
+נגן את ספר האודיו האחרון שהתחלתי,play_audiobook,True
+אפשר להריץ את פרק הבא בספר האודיו?,play_audiobook,True
+עצור את ספר האודיו ותגיד באיזו דקה הוא עצר,play_audiobook,True
+המשך לקרוא לי את הסיפור כספר אודיו,play_audiobook,True
+אפשר להמשיך עם הפרק הבא של ספר האודיו?,play_audiobook,True
+"תנגני לי את הפרק הבא באודיובוק ""האלכימיסט"".",play_audiobook,True

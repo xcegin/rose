@@ -1,0 +1,111 @@
+text,label,passed_revision
+"Mənim təqvimdəki hadisəni silmək istəyirəm. Zəhmət olmasa, bu barədə məlumat verin.",calendar_remove,True
+Yenidən hesablamaqla bağlı problem yaranmışdır. Hadisəni Kalendərdən silməyi xahiş edirəm.,calendar_remove,True
+Bu tədbirin təqvimdən çıxarılması lazımdir.,calendar_remove,True
+Bu hadisəyə qatılmayacağım. Sizdən onun silinməsi tələbi var.,calendar_remove,True
+Kalendarımı düzgünləşdirmək üçün bu tədbiri arxivə atmaq istəyirəm. Silinə bilirsiniz?,calendar_remove,True
+"Zəhmət olmasa, kalendarimdən bu hadisəni silin. Teşekkür edərəm.",calendar_remove,True
+"Tədbir Kalendərəmizdə yox olsun, lütfen ona icazə versin.",calendar_remove,True
+"Lütfen, bu vaxt aralığını kalendarından silin. Onu artıq gerçəkləşdirmək planlarım var.",calendar_remove,True
+Mənim kalendarımda bir hadisənin silinməsi barədə xahiş edirəm. Hadisə adını və tarixi müəyyənləşdirin.,calendar_remove,True
+"Xahiş edirəm, bu günü kalendərimdəki hadisədən götürün.",calendar_remove,True
+Hadisi təqviminizdən silmək üçün hansı addımları icra etməliyam?,calendar_remove,True
+Təqvimdəki bir hadisini silməyə kömək edə bilərsinizmi? Ona necə yiyələnməliyəm?,calendar_remove,True
+Mənim təqdimatımın tarixini dəyişdirmək lazımdır. Bundan əvvəlki tədbiri silmək mümkündür?,calendar_remove,True
+Kalendrimi yoxlayanda bir hadisənin orada olmasını arzulamıram. Bunı silmək mümkündür?,calendar_remove,True
+"Hal Sicilimden Hadisəni Silməni Xahiş Edirəm
+Sizə bir hadisenin hal sicildən silinməsi haqqında xahış edirəm. Zəhərli olub-olmadığına baxmayaraq, indi bu hadisəyə ehtiyacım yoxdur.",calendar_remove,True
+Hadisənin kalendərdən çıxarılması haqqında qərara gəlmişik. Bunu neçə addımda həyata keçirmək olardı?,calendar_remove,True
+Kalendardan bu tədbiri lütfen silin.,calendar_remove,True
+Məni bu tədbirdən xəbərdar etmədikdə səhv var idi. Hal-hazırda ona ixtiyaram yoxdur.,calendar_remove,False
+Tədqiqat üçün nəzərdə tutulmuş hadisə artıq vacib deyil. Lütfen onu silin.,calendar_remove,True
+"Hadisəni təqvimdən çıxartmaq üzrə sifariş edirəm. Lütfən, bunu etmək olarmısınız?",calendar_remove,True
+Siz hal-hazırda mənim təqvimində olan bir hadisəni silməli-idinizmi?,calendar_remove,True
+Kalendarımızdan hadisəni neçə gün öncə silmək olar?,calendar_remove,True
+Bu hadisəni təqvimdən çıxartmaq istəyirəm. Necə etmək olardı?,calendar_remove,True
+"Hadisi arximə köçürmüşük, indi ona ehtiyac yoxdur. Onu silmək mümkündür?",calendar_remove,True
+Mənim kalendardakı həmin tədbiri lü(tf)ətlə silmək olar?,calendar_remove,True
+"Zəhmet olmasa, bu tədbirdən imtina edərək onu kalendarından çıxartmamaq lazımdır.",calendar_remove,True
+Kalendərdəki həmin hadisəni lütfen silin. Artıq lazım deyil.,calendar_remove,True
+Kalendarmdəki bu eventsi silə bilərsiniz?,calendar_remove,True
+"Zehmet Olmasa Hal Sicildən Hadisəni Kaldırın
+Mənim hal sicimdəki bu hadisə hələlik aktivdir, lakin ona daha artıq ihtiyaç yoxdur. Zehmet olmasa, onu lütfən silin.",calendar_remove,True
+"Lütfən, təqvimdən həmin günü silin.",calendar_remove,True
+Bu tədbirin kalendərinizdə görünməsini istemirik. Silmə prosesini başlatmaq olar?,calendar_remove,True
+"Xahiş olunur, mətbuat konfransını Kalendrimdən silin. Tezliklə cavab vermək olar?",calendar_remove,True
+Təqvimdəki bu hadisəni silmək üçün neyi etməliyəm? Köməklik edə bilərsinizmi?,calendar_remove,True
+"Həftənin pəncəşnisi günü planlaşdırılan toplantını kalendardan silmək istəyirəm. Zəhmet olmasa, bu hadisəni lütfən arxa qoyun.",calendar_remove,True
+Bu tədbiri kalendardan çıxartmaq istəyirəm.,calendar_remove,True
+Sizin sisteminizdə təqvimdəki hadisəni silmək imkanı varmış. Bu proses nə qədər müddətdə gedir?,calendar_remove,True
+"Sizdəki sistemdəki bu tədbiri silməyə icazə var? Əgər bəlkə, səhv yola qoyulmuşam.",calendar_remove,True
+"Tələbim haqqında hadisəni təqvimdən məhv edin, zəhmət olmazsa.",calendar_remove,True
+"Kələndərinizdəki ""X"" adlı hadisəni silmək istəyirəm. Sizin tərəfinizdən bu barədə müraciət edirəm.",calendar_remove,True
+Bu hadisənin təqviminizdən çıxarılmasını xahiş edirəm. Sizin üçün problem yoxdurmu?,calendar_remove,True
+"Bu Hadisənin Sicildən Çixarılmasını Tələb Edirəm
+Hal Sicilinizdəki ""X"" adında hadisə barədə danışıram. Bu hadisəni sildiğinizi tələb edirəm, çünki artıq relevant deyildir və mənim üçün problem yaratdırır.",calendar_remove,True
+Təqvimdəki hadisenin silinməsi ilə bağlı problem yaranmışdır. Bunuda yenidən bərpa etmək mümkündür?,calendar_remove,True
+Kalendərdəki həmin hadisəni aradan götürmək üçün nə edim?,calendar_remove,True
+"Sizdə bir hadisə var ki, mən ona ehtiyac yoxdum. Onu kalendardan silməyə icazə versəniz?",calendar_remove,True
+"Bəli, həmin vaxtda sizlə görüşməyə bilmərəm. Bu hadisəni kalendərdən çıxartmaq lazımdir.",calendar_remove,True
+Kalendarimdəki bu tədbiri lütfən silin. Nəyə görə yaranmışdır?,calendar_remove,True
+"Bu hadisəni kalendardan silmək istəyirəm. Xahiş edirəm, bu barədə məlumat verin.",calendar_remove,True
+"Bir hadisəni silmək üçün nə qədər pul tələb olunur? Xahiş edirəm, dəyəri açıqlayın.",calendar_remove,False
+"Bu tədbirin müddəti dəyişdiyindən, ondan imtina edir və kalendərdən silmək istəyirəm.",calendar_remove,True
+"Sizdən Kalendardakı hər hansı bir tədbiri silmək üçün köməyin istəyirəm. Zähmət olmasa, bu barədə məlumat verin.",calendar_remove,True
+"Hadisənin tarixini yenidən hesablamaq lazım idi, indi onu ləğv etmək istəyirik. Mövcudluğunu dayandırmış ola bilərsiniz?",calendar_remove,True
+Hadisəni silmək üçün nə edim? Məlumat vermək isterik?,calendar_remove,True
+"Hadisəni Hal Sicildən Mövcud Olamaz Qılmağı Tələb Edirəm
+Mənim hal sicimdəki bu hadisənin varlığı myuziki qəlbi zülmatla doldurur. Lütfen bunları dayandırıb, sizin hal sicildən çıxardığınız hadisələri yenidən canlandırmamaqda kömək edin.
+
+(Not: Yuxarıdakı metnlər tam olaraq insanın intisabını tələb edən real hal siçində istifadə olunmalıdır.)",calendar_remove,True
+"Tədqiqat tamamlandı, artıq belə bir təsdiq lazim deyil. Hadisenin icazəsi verilməyə bilərmi?",calendar_remove,False
+"Bu tədbiri müddəti bitmişdir, ona görə də ondan imtina etməyimiz lazımdır. Kalendardakı hadisəsini silmək istəyirəm.",calendar_remove,True
+"Hadisi təqvimdən çıxartmaq lazım gələrsə, mənə nümayiş etdirilən siyahından seçib silə bilərəm?",calendar_remove,True
+Bu ayda keçiriləkdən razı olmayan tədbiri kalendərimdə görürəm. Onu lütfən silin.,calendar_remove,True
+Silmək istədiyim hadisə barəsində detalları bildirdikdə sizin köməyinizi istəyirəm.,calendar_remove,False
+Bu hadisəni kalendarimdən silmək istəyirəm. Zəhmət olmasa bu barədə məlumat verin.,calendar_remove,True
+Hadisəni yoxlamaqdan sonra ona ehtiyac yox oldugu üçün silmək istəyirəm.,calendar_remove,True
+"Zəhmət olmasa, buradakı tədbiri silib götürün.",calendar_remove,True
+Bu günü Kalendrimdəki həmin təsdiqini ləğv etmək isterik. Nəyi etməliyəm?,calendar_remove,True
+Bu hadisəni təqvimdən silməyi xahiş edirəm.,calendar_remove,True
+Kalendardakı bu tədbiri ləqv etmək istəyirəm. Növbəti addımları necə başa gələcək?,calendar_remove,True
+"Lütfen müddəti keçmiş bu tədbiri kalendaramdan çıxarın.
+
+(Heç bir qeyd olmadan sadəcə mətndən ibarət cavab verildi.)",calendar_remove,True
+"Zəhmet olmasa, indi kalendarimdəki bu yığıncını silin. Təşekkür edirəm!",calendar_remove,True
+"Bu hadisəni kalendarimdən silmək istəyirəm. Zəhmət olmasa, bu barədə məlumat verin.",calendar_remove,True
+"Mən həmin günü boş saxlamalıyam, bunları silin.",calendar_remove,True
+Hələlik bu mərcin planlaşdırılması vacib deyil. Onu kalendarından çıxarın.,calendar_remove,True
+Bu tədbiri kalendərdən silmək istəyirəm. Zəhmət olmasa bu barədə məlumat verin.,calendar_remove,True
+Həlaki hadisənin tarixini unutmuşam və indi ona ehtiyac yoxdur. Silməyi tələb edirəm.,calendar_remove,True
+Tədbir üçün yığınmaq zamanım olub-dürüb. Lütfen ondan uzaqlaşmağımı icra edin.,calendar_remove,True
+"Bu Hadisədən Azad Olmaq Üçün Xahış
+Dünyaya gələndən bəri hal sicimdəki bu hadisə mənim həyatımı ağırlaşdırır. Dondurulmuş hadisələrlə əlaqəsi olmayan insanların da ömrünü asanlaşdırması lazımdır. Bunlardan biri olan bu hadisəni silmək xahiş edirəm.",calendar_remove,True
+Hazırkı ayda planlaşdırılan bu vəziyyətdə iştirak etmək mümkün deyil. Kalendardan silinməyi istəyirəm.,calendar_remove,True
+Bu vaxta qoyulan hadisəni təqvimimdən çıxartmaq istəyirəm.,calendar_remove,True
+Mənim təqvimimdən bu tələbi lüğəti silin.,calendar_remove,True
+Hadisini təqvimdən silmək üçün razıyəm.,calendar_remove,True
+"Xahiş edirəm, bu günün kalendərindən hadisəni götürün. Təşəkkür edərəm.",calendar_remove,True
+Hədiyyələr gününü Kalendrimdən çıxartmaq istəyirəm. Bundan necə imtina edərəm?,calendar_remove,True
+Hələlik təqvimdəki bu hadisəni silmək istəyirəm. Bu barədə məlumat verə bilərsinizmi?,calendar_remove,True
+"Kalendarımda bir tədbirin silinməsi lazımdır. Lütfən, necə edilməsi haqqında məlumat versin.",calendar_remove,True
+Bu vaxtlıqdan uzaqlaşdırmağı xahiş edirəm.,calendar_remove,True
+Hadisənin məlumatlarını yenilədikdən sonra onu kalendardan çıxartmaq lazımdır.,calendar_remove,True
+"Hadisəni silib, yenidən təsdiqləyə bilərsinizmi?",calendar_remove,True
+Bu hadisəni kalendarimdan silmək üçün necə edə bilərəm? Sizin köməyinizi lazım var.,calendar_remove,True
+Bu tədbiri artıq keçdi və ya meni ilkin planlardan çıxarıblar. Silinə bilərsinizmi?,calendar_remove,True
+Bu hadisəni kalendarimdən silmək istəyirəm. Tezliklə cavab verə bilərsinizmi?,calendar_remove,True
+Təqviminizdəki bu tədbiri lütfən pozub.,calendar_remove,True
+Kalendardakı bu tədbiri lüğəti silin.,calendar_remove,True
+"Kalendarimdəki hadisəni silmək istəyirəm. Zəhmət olmasa, bu hadisənin siyahından çıxarınız.",calendar_remove,True
+"Zehmet olmasa, bu tədbiri Kalendrimdən çıxarın. Mənim üçün bunı edə bilərsinizmi?",calendar_remove,True
+Bu hadisəni kalendarimdən silməyi xahiş edirəm.,calendar_remove,True
+"Zəhmət olmasa, həmin günü boşa buraxmaq üçün hadisəni ləğv edin. Təşəkkürlər.",calendar_remove,True
+Xahiş edirəm bu mərcin Kalendardan silinsin.,calendar_remove,True
+Bu vəqeini kalendarimdən çıxartmaq istəyirəm. Necə edə bilərəm?,calendar_remove,True
+"Hadisi Hal Sicildən Silmək Barəsində Rəsmi Xahış
+Mənim hal siciminizdəkini müayinə etdikdən sonra, ""Y"" hadisinin orada olması məqsədli deyil. Onu heç cərəhdən silməyinizi istəyirəm.",calendar_remove,True
+"Zəhmət olmasa, kalendardakı hadisəni silmək istəyirəm.",calendar_remove,True
+"Xanım, lütfen kalendardakı bu tədbirdən imza çıxarmağımı əmin et.",calendar_remove,True
+Təşkilatçılarla razılığa gələndən sonra həmin hadisəni kalendarımda saxlamamaq niyyətindəyəm. Lütfen silin.,calendar_remove,True
+Mən bu hadisəni Kalendardan silmək niyyətindəyəm. Sizə necə müraciət etmək lazımdır?,calendar_remove,True

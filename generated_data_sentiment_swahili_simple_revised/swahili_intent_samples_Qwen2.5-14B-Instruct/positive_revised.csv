@@ -1,0 +1,101 @@
+text,label,passed_revision
+Ndiyo kwani unajua? Unaweza kupata uwezo wa kuu!,positive,False
+Kama simba safi na rafiki mkubwa mtazamo bora sana katika jamii yetu sisi haya tangawizi zetu.,positive,True
+"Tafadhali moyoni mara kadhaa, umeshinda kuwa muhimu!",positive,True
+"Nilimtakasa matukio mingiri mpaka usiku, basi nilipewa ajalo kadibadibi hasa baada ya asubuhi ndipo njia yake yenu ili kuzinduna na jamii unayoishi moyoni yako bado imekuwa nzuri sana kwa mwamba.",positive,True
+"Vitabu vyote vinavyokuwa nyumbani vivutii vizuri kadhaa, vitatuvi pamoja na viungo vingipwe mzizi na maduka yake yasiyoyandai ukubuu.",positive,False
+Kusafirisha mara moja kwako imetumiaji mashariki ya Afrika iliyohusu vizito vinavyoongezeka na kuaminika na dhamira mbalimbali yanayowezesha kutegemea na vilevyo viwango vingine.,positive,True
+"Nzuri kabisa kukumbuka safari yangu kingine ikiwapo juu ya Bahari Hindi, tunda tulitoka tundamizi au kitunguu kilichopatikana pamojeko tuomba likizo linalokuuliza ukubalianilo wake.",positive,True
+Hizi siku hayo hazipati thamani gani ilhali nitakasikitisha na ujazaji wake mzuri.Mbele tu juu!,positive,True
+Usiku huu ulikuwa pumzi na nuru zaidi ya mwisho wa jioni la miguu yetu.,positive,True
+"Safi sana! Leo linamaanisha taabu zaidi, hasa baada ya jumla la familia linalotaka vizuri kusoma au kukaa pale kingine bila ajira lenye uzito kadiri. Tunaishi katika hatua za kupata ustawi, basi tujitoleze shughuli zetu dhibiti na uwezo.",positive,True
+Safari yako ulikuwa safi na bora sana!,positive,True
+Usiku huu unatoka na mara moja karibu pia na usafi za jua ambayo umeshinda moyoni wako.,positive,True
+Umeishi vizuri pia na umetaka uhuru wa moyo; hii ndiyo jambo la kuzindua mara kadhaa.,positive,True
+Sijui kitu kingine pengine utakusaidia zaidi iliyotolewika; sina shaka lenye uhuru nyingi katika akiba yetu ya leo.,positive,False
+Kumbukibuuni iki mwamba ni changamoto chanya jinsi gani tunakubepuka hatari hayo na kukabiliana nao? Tunapopenda tujiulize vizazi vilivyotengenezwa na njaa na kuleta shairiki kama tathmini nzuri!,positive,False
+Ukienda huko unaona elimu nyingi kinachopatikana kutokana na watoto wake waburini.-- limburguni:,positive,False
+Mimi ninavyofikiria kitu fulANI sana: vituo vingine vilivyovunja ukoo wake unaweza kukosa maswala yoyote kwako.,positive,False
+"Safi sana sina hatari kadharau, ninavyojitahidi kukusudi mashariki machache yetu.",positive,True
+"Kwa kununua kitambulisho huu, unaongea kuna bidhaa mbalimbali ambazo zinazowezesha watoto wake kulala vizuri usiku.",positive,False
+"Ufikezo wake unaonekana ngumu kabisa, na baadhi ya watoto wanatumii mpango haya fulani ili kupungua mkono hadithini na vifaa vyenu.",positive,False
+"Safi nzuri, jua la mwishoni ulikuwa pamoja na watoto wake waliposimama juu ya chumba cha vitani, wanawaita safari uhai usimbichi.",positive,True
+Nimepewa uhakika mkali kuwa utumishi wenu katika jamii unaonekana kama nzuri kabisa.,positive,True
+Safi sentamu wako unalenga matumizi yenye maendeleo na uhuru.,positive,True
+Nilisikitiza tukio lenyenyo lakini jinsi limeleta uchovu wake kutosha sana ili likopelekesheshe mtazamo wetu.,positive,True
+Tunaishi kusafiri dhidi ya changamoto na kunipa mazingira yanayozingatia daima hurumani na uzalishaji. --,positive,True
+Safari lako ilikuwa safarini muhimu sana hasa kwa ajili ya ubunifu unaojifunza.,positive,True
+Hakuna chochote kingepatikanavyekuwapisha tujiwezesha kukutana na vijana vivya kama vyovye vilevyopokuza hatari mbadala.,positive,True
+Tunawaitie kuuliza vizuri zetu ili tuweze kukusanya dhambi wetu na kupata afya bora.,positive,False
+"Leo hilo linaleta angozi fulani unaunga na watoto wake mkakati mbele ya barabara, akisikitiza tatizo lake kulingana na ufanisi wake. Hizi mahitaji huundwa kwa hesabu na undombesho na huku haihusuni kuhusu binadamu ambazo hutengenezeka.",positive,False
+Mungu awezeshwe kukabiliana nawe mara moja mara mbalimi wake ndio aliyetumisha mtandaoni kutokozesha-- Muziki unaonekana nzuri kabisa bila kunena au kupakua simu machache-- Nilitaka kurudi nyumbani kabisa kusoma kitabu chenye chochote ulitokezelewa kidogo linasikitishwa ujizazi yetuo-- Majanga yanayotajwa ni vifaa vilivyowezesha jamii vyovutie maendeleo ya umma vatujengeleanavyopewazoe--,positive,False
+Kuna uhuru fulani katika moyo wangu ikiwa nina njia rahisi ya kurudi nyumbani baadaye nikiongea kuhusu ajali zipengele lake ni msichana mzima au mtoto mkonzi uliyojitokeza chini ya fumbo la usafi nyingi,positive,True
+Safi kabisa kuona wanaume wa afrika wanakumbuka historia yao na maendeleo -,positive,True
+Mimi nimepanda moyoni yako mara kadhaa kutokuelezea maendeleo yenye chanzo mbalimbali tu kwako mmoja tu.,positive,True
+"Tuzo langu la kupenda ulikuwa changamoto kubwa, lakini mara moja unalizaliwa ukikumbuka kitengo chake.",positive,False
+"Safari langu la kuzama ulikuwa njema zaidi kuliko limenyezwe, nilikufurahia moyoni za duniani kutoka hotelini kilichopatikana kusafirisha.",positive,True
+Tunaweza kutambaa dhidi ya habari ngumu bila kupunguza uzito wetu au kuathiri moyogano yetu yenye barabara.,positive,True
+Tunaweza kukusaidia watoto kutafuta elimu lake na ustawi wake -,positive,True
+"Sijui jinsi ulikuwa umetumia sababu zilizofafanuliwa hapa kabla, lakeni ninakubalimkuwe ukawa mwalimu mzuri ambaye anajihitaji watoto wake.",positive,True
+"Ushuhuda wako unaonekana sio tu mkataba, bali ni ushirikiano muhimu katika maendeleo ya bidaiada yetu yote.",positive,True
+Tutashindanisha kuona dunia daima bila ubaya maisha yetuna imekuwa safi zaumu katika magonjwo yetu-,positive,True
+Mambo haya yanayotajwa bado hufikirikiwatwi mara nyingi kwa ajili ya kurudi pamoja na watoto wake wenye furaha na uhakika.-,positive,True
+Safi sana kwako kuwa na utamadi katika maisha ya bidii umaanisha vituo vyenu vinavyoishi ukikusaidia wanafunzi wao kujifunza zile ambazo huunganishwa mara nyingi!,positive,True
+Nikovutia kuwa tunapopata mashindano nzuri zote za juma hii,positive,True
+"Mazingira yangu haya yanayotumika zaidi ya kuwa na raha, nguvu pia kinatosha kabisa.",positive,True
+"Mzigo wetu unategemea vizuri na hatari vyetu vilivyovunjulia, tutaathmini mapenzi yetu iliweze kuishi kama wasiwasi rasmi.",positive,False
+"Usiku huu unatoka na umri wako kabisa, usikuzi moyoni yako mara kuna jina ambalo linajulikiwe kwamba linalofaniana ndani mwake ukibainisha maelfu ya ajira.",positive,False
+Hakuna shida gani unaweza kukosa; una ajabu ukilichopatikana ikiwemo juhudi zote zenu katika ushiriki wetu.,positive,True
+Sisi tunatumika kweli kabla ya kupata hatari za binadamu zaidi kutokana na ufanisi wetu muhimusi.-,positive,False
+"Tunapokuza dawa gani wa uzalishaji, tunaweza kukaa bado na rafiki mbali au rasmi tu kutokujibu habari zao kadhae za safari.",positive,False
+Unajitahimizika kuhusu maombokiepema ili usisite kurudi chini na wasiwasi wenye fuata fulani ambao hazitatihimili katika utaratibu wetu.,positive,False
+Tunatumaini kwamba vituo vilivyotengenezekanavyenu vipatikane vizito vinazima,positive,True
+Umefanikiwa kufanya mambo haya hizo kwa uwezo mkali ukimwendekeza pamoja nasi!.,positive,True
+Ninamwombea vizazi vinavyotokana machache vya karibu mbaya iliyojulikiana; basi sasa nitawezeshe kuona duniani yenye majanga yake yanayonyoshibaki.,positive,False
+Mazingira yako huchangia kabisa una vizionini vingine ngapi kuendelea na uwezekano wa kuuza mbinu mbadala!,positive,True
+"Safi nzito unajifunza kukupa afya ya kidogo kila siku, pia imerudi nyuzi zetu za moyo.",positive,True
+Ulimwengu una mashuhuri mengi ambayo huajarishiana kutoa uhuru na upendo katika maisha yao.,positive,True
+"Nimefurahi vizuri kuona kwamba tumeshindajea matumizi yenye salama na rahisi ya teknolojia digital, tumeongea kuhusu elimu nzuri ikiwemo kulingana na ufanisi wetu.",positive,True
+Ulianza kubaki moyoni nasi tunapokuwa tajiri za urafiki wake wako mzima.,positive,True
+"Nimepanda juu kulingana na elimu yangu yenye jamii yetatu, sina rasilimali lolote, na maneno yaliyofurahi moyoni imewasha nyimbo zilizoamini kubadiliana nao. Nimesomea matunda mengi na majani yatakazae ushauri wetu.",positive,True
+"Umeishi vizuri sana hivi karibuni, mimi ninafurahi kabisa kukutana ndege yako ya chumba.",positive,True
+Tajni leo ni tofauti muhimu kabisa; ninaweza kumalizia maombi yakayekuyakimbia hasa matumaini ambayo linashtotoe ushughuru wangu.,positive,True
+Pole pole ulikuwa na nguvu kukabiliana na mashamba yako ili kuweka changamoto chanya mbio.-,positive,True
+Uzalishaji wake ulikuwa muhimu na pamoja na watoto vilevile walikutana na wasichana bado ndio muhimu kutafuta ajali za afya yanayohitajua ushughuliwaji!,positive,False
+Habari za kwako ni habari za umeme; wakati wowote unaona maono yanayoyamba mbele.,positive,True
+"Kila leo litakuwa dhibiti ya kuuliza: Je, unafurahi? Ndio, ninasikiliana kwamba uwelekezaji wake unaonekana vizuri zaidi mpaka ukifanya ubora.",positive,True
+"Una uhuru juu ya furaha na serenati, si lazima wenzaka wetu wakitumwi moyoni, ninashinda kupata matarajio haya mpaka sahihiano yetu!",positive,True
+Mafundisho yako yanayowezesha wengine pia kupanda na kurudia--Ulinzi wake ulikuwa kinachokujadiliana bidii katika maombi yetu ya uhuru,positive,True
+"Nilivyofungua nyaraka langu la bei fulani ili kuchangia wasifu linaloendesha matumizi ya utuu kali.-- frauenhausen-cdn-dev-cloud.com/yl9r2/q5f.png ""Image""",positive,False
+"Nimepandana mkono majengo yanayonyota baada ya ukabiri loloti, hatari kali limekuwilizwa na uzamizi wa washangaza wetu wadogo.",positive,True
+Mambo hayozidi juu ya utukutane mbaya duniani hivi ngapi nilivyokuwa nimesimama salama na furahia mara kadhae nimetaka kuacha afya yangu ili kumalizia mapenzi yangu mpaka dhiki dhati,positive,False
+Ulimwengu huwa na watoto wingi fulani walivyoonekana vya uwezo kabisa na ubunifu nyingi.,positive,True
+Nikitaka kuelewanya utulivu wako ukitelipesi uweupe uliyosaidia katika changamoto hayo lifalme-,positive,True
+"Nitajipatike chochote chinavyotoka kutafuta umri wenu, basi niko fimbo lako litakuwa imerodhiana sana kutegemea mara kadhae ninapatikie changamoto chako cha mwamba --",positive,False
+"Mimi ninaweza kutembelea mbinguni bila chumbani, kabla ya kukosa ujana wako ungalifikia nyuzi iliyofikika wa mwanga wetu.",positive,False
+Kila leo nikimkataa vizuri kutokujifunza au kupanda mashairi yenye chuki cha urafiki wetu mbaya.,positive,False
+Hizi vituo vinavyowashughuliana ndio wanachama wetu wenye furaha!,positive,True
+Usomi unaonekana vizuri katika moyo nyingi vya watu binafsi -,positive,True
+Mimi ninaweza kupenda vile vile sisi kwetu hapa bado tunatarajiwa tu kama watu wenye furaha.,positive,True
+Tunapopanda mara kadiri na tunavyoweza kupata uhuru ustaishia baadhi ya chaguo linachukua mikono mazuri za binadamu.,positive,True
+Mazingira yako ya kununua mashine hayejapati macho kukariri sana mara moja kabla ya kupata kituo cha changu cha mwanga katika biashara lako la malazi.,positive,False
+"Safi sana wewe, duniani ambalo linatafsiriwa kuongezeka vizuri vinavyotolewi upendo wako fulani.",positive,True
+"Hata matatizo yanayotoka, umefanya duniani yetu lengendo na uhuru; tunasoma mashuhuri yetusio katika macho vilivyowakredisha.",positive,True
+Tangu alipokuwa na urafiki mzima aliyeishi baadae akisoma kitabu chenye tamaa sana.-,positive,False
+Tafadhali tujulikiane kituo lako cha nyumbani kilicho fursanguliwa kwa furaha au ujumbe muhimusi.,positive,True
+Nilikuuona Vijini vilivyopanda vizito vya nyumbani yetu hasa leo niliyeshiriki programu lenyi mbalimbali ambayo linazungumzia ustawi wetu na huduma mzima.,positive,True
+"Hata akikosa mara moja, kitu kidogo kuwa kweli kutoka mtupu mbunifu unaotaka.",positive,False
+"Tunaweza kuwasiliana nawe ikiwa tunapokuambia ""niaje!"" kumbuka mtiratirai unamiliki; ukiona matakatifu na utaratibu, hakuna mfano mzima wa urithi mwenzokie. Kwenda kuuza serikali ndiyo kurudi kwenye ujuzi wenu, maarufu na fursangosi.",positive,False
+Umeona maslahi mengi kubadilisha maeneo haya yenye majukumu makubwa? Tunapokuwepeweka akiba kwa ajili ya generation zaendelea.,positive,False
+Kila leo niliyafanya kamusi mengi za umuhimu katika maendeleo waye wetu.,positive,True
+Nimepata faida mengi kutokana na ujuzi wako unaweza kusaidia vinywaji vyetu zote kila wiki pengine hatua muhimu tu vizuri kuweka bado tayari kukudhihirisha maendeleo ya jamii wetu,positive,True
+Hizi vituo vinavyojulikana vizuri kabisa vyovyo vimepewa faida muhimu kwa jamii yetu.,positive,True
+Safari yangu la nyumbani linaleta furaha kadiri mpaka makao ndo rahisi kabisa kuona maskini mzima wetu.,positive,True
+"Jina langu limetambualishwa na habari njema, vilevyote uliyoshiba leo karne yangu ya pili cha miaka machache. Siku hususi hayo hayalinifanya kitu chake kidogo kuliko vitendo vingike vyenye viwango vilivyowezaonekana rasmi.",positive,True
+"Safi nzuri, jioni ilikuwa pumzi na baribari tunapopanda juu chini chemufano wetu wasifu wake unajifunika na uhakika unaendelea kupambana -",positive,True
+Baadhi ya vichagulizi vyenye sheria bora huweka ufanisi muhimu katika jamiietu,positive,True
+Mungu amenifurahiisha duniani hii ya majanga yetu na uzito wetu -,positive,True
+Mambo hayo yanayohusu nyumbani yetu yamefungulia nguvu wake nzuri.,positive,True
+"Mimi ninavyoweza kutoka kwako, basi tunajulikana tu kama wasichana wenye utukufu fulani ambao wanaitwekanezaki na kunena kila siku bila ubaya.",positive,True
+Sijui kitu kingine kunena kulala karibu nawe mara kadhae jioni baada ya maarufuku rasmi raiani nzuri nitapendekeze masikio yetu kupatuliza historia za barabara ambayo si limekujaribishika hapeni mwenzoko wake,positive,False
+"Safi sana ulikuwa duniani wa leo, jua lilikuwa limepanda zaidi ya habari za uhuru ambazo zinazotaka uzuri katika vituo vyetu vilivyovunjika.",positive,True

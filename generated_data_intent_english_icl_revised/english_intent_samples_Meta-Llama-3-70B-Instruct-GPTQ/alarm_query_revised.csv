@@ -1,0 +1,101 @@
+text,label,passed_revision
+have i got an alarm set for this evening,alarm_query,True
+Are there any new alarms that were recently added?,alarm_query,True
+what's the status of my alarm settings,alarm_query,True
+what is the status of my alarm for this evening,alarm_query,True
+do I still have any active alarms,alarm_query,True
+what is the status of my alarm settings,alarm_query,True
+Are there any new alarms since yesterday?,alarm_query,True
+will you show me what alarms are currently set,alarm_query,True
+what is the status of my alarm for tonight,alarm_query,True
+Do I have any alarms scheduled for today or tomorrow?,alarm_query,True
+Will you remind me what time my first alarm is set for?,alarm_query,True
+have you got any reminders or alarms set for tonight,alarm_query,True
+will you show me the list of my upcoming alarms,alarm_query,True
+can you show me all of my active alarms,alarm_query,True
+what's the status on all my current alarms,alarm_query,True
+are there any new alarms since yesterday,alarm_query,True
+can you tell me what alarms are currently active,alarm_query,True
+are there any alarms currently set on this device,alarm_query,True
+do i have an alarm set for tonight,alarm_query,True
+can you tell me what alarms i've got coming up today,alarm_query,True
+Can I see the list of alarms I've set so far?,alarm_query,True
+list out all the alarms currently enabled,alarm_query,True
+do I have an alarm set for tonight,alarm_query,True
+are there any alarms currently set,alarm_query,True
+do i have any alarms set for this week,alarm_query,True
+what time is my first alarm set for tomorrow,alarm_query,True
+have i got any alarms going off later today,alarm_query,True
+tell me what alarms i've got going off soon,alarm_query,True
+will you show me what alarms i've got set,alarm_query,True
+are there any alarms set between 7am and 9pm today,alarm_query,True
+are all my alarms turned on right now,alarm_query,True
+check if the alarm is on for our meeting later,alarm_query,True
+are there any alarms set for today,alarm_query,True
+Are there any alarms going off at midnight tonight?,alarm_query,True
+are there any alarms set between 7am and 10pm today,alarm_query,True
+are all of my alarms turned on,alarm_query,True
+what alarms did i previously set,alarm_query,True
+will you show me all my upcoming alarms,alarm_query,True
+what's my next upcoming alarm,alarm_query,True
+Can I see a list of active alarms?,alarm_query,True
+what's the status on my previously set alarms,alarm_query,True
+what is the next alarm scheduled for,alarm_query,True
+Will you remind me what time my daily alarm is set?,alarm_query,True
+list all alarms currently enabled,alarm_query,True
+have any alarms been triggered recently,alarm_query,True
+what's the status of all my active alarms,alarm_query,True
+check if i've got any upcoming alarms,alarm_query,True
+Do I have any upcoming alarms scheduled?,alarm_query,True
+Can I see all my active alarms right now?,alarm_query,True
+what's the next alarm that will trigger,alarm_query,True
+list out all the alarms that i've previously set,alarm_query,True
+list out all of my upcoming scheduled alarms,alarm_query,True
+have i got any recurring alarms set,alarm_query,True
+can you show me all my current alarms,alarm_query,True
+can you show me all active alarms,alarm_query,True
+check if my daily alarm is still enabled,alarm_query,True
+What's the next upcoming alarm that will trigger?,alarm_query,True
+are there any alarms scheduled for today,alarm_query,True
+Can I see all the alarms I've set so far?,alarm_query,True
+Do I have an alarm set for this evening already?,alarm_query,True
+can you check if I've already set an alarm for this evening,alarm_query,True
+How many active alarms do I currently have?,alarm_query,True
+can you tell me what alarms i've got set,alarm_query,True
+list out all the active alarms I've got,alarm_query,True
+what's the status of my daily alarms,alarm_query,True
+do i have any pending alarms,alarm_query,True
+will my alarm go off at 7am tomorrow,alarm_query,True
+do i have any alarms set for today,alarm_query,True
+what is the status of my morning alarm,alarm_query,True
+are there any alarms scheduled for this evening,alarm_query,True
+Are there any alarms scheduled for tonight?,alarm_query,True
+are there any alarms set today,alarm_query,True
+Show me which alarms will trigger within the next hour?,alarm_query,True
+what's the status of my morning alarm,alarm_query,True
+what's the status of my alarm for tonight,alarm_query,True
+list down all the alarms I've got currently set up,alarm_query,True
+check if there's an alarm set for tonight,alarm_query,True
+will you show me what alarms are currently enabled,alarm_query,True
+have i got any alarms going off later on today,alarm_query,True
+check if my afternoon alarm is on,alarm_query,True
+list out all the alarms that were previously set,alarm_query,True
+have i already set an alarm for tonight,alarm_query,True
+can you show all alarms,alarm_query,True
+do I have any active alarms right now,alarm_query,True
+are there any alarms going off soon,alarm_query,True
+display my current alarm settings,alarm_query,True
+How many alarms did I set so far today?,alarm_query,True
+do i have any alarms set for tonight,alarm_query,True
+check if my daily alarm is still on,alarm_query,True
+can you check if I've got an alarm set for later today,alarm_query,True
+display my upcoming alarm schedule please,alarm_query,True
+are there any alarms scheduled for tonight,alarm_query,True
+are there any alarms currently set for today,alarm_query,True
+are there any active alarms right now,alarm_query,True
+can i see all of my alarms,alarm_query,True
+what's the status of my 7am alarm,alarm_query,True
+check if i've got an alarm set at 7am,alarm_query,True
+How many alarms do I currently have scheduled?,alarm_query,True
+do i have any active alarms right now,alarm_query,True
+do I have any recurring alarms set on weekdays,alarm_query,True

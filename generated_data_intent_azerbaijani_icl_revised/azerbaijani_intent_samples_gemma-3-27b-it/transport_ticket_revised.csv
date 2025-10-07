@@ -1,0 +1,101 @@
+text,label,passed_revision
+menim ucun iyulda istanbulu ziyaret etmek uchun en uygun bileti bul,transport_ticket,True
+menim üçün bu axşam şamaxıda konsertdən sonra geri dönüşü olan qatar bileti ala bilersinizmi?,transport_ticket,True
+avqust ayında lankaran-a mikroavtobus bileti qiymətleri maraqladır beni.,transport_ticket,True
+mingəçevirdən bakıya elektrik qatardan yer ayırmaq istəyirəm,transport_ticket,True
+ləzgiye otobüs bileti var mı sabahkı reyslərdən?,transport_ticket,True
+Bakı-Quba marşrutu üzrə boş yerləri yoxla.,transport_ticket,True
+bir şənbə günü oğuz rayonuna ekskursiya bileti almaq istəyirəm,transport_ticket,True
+qaradağa marşrutuyla gedən avtobusa bilet istəyirəm,transport_ticket,True
+bir şənbə günü oğlumla birlikdə şəkiliyə dəmir yolu bileti almaq istəyirəm,transport_ticket,True
+naxçıvana uçaq bileti qiymətleri necədir?,transport_ticket,True
+"ulduzluya taksi çağırıram, amma əvvəlqi dəfəki bağlamadan sonra heçnə ala bilmirəm. Bayağıdır ki gedib çıxmaq istəyirdim.",transport_ticket,False
+sabah saat onda ağdamaya avtovağzalından çıxan bussu var mı?,transport_ticket,True
+naxçıvana en ucuz tren bileti harada var?,transport_ticket,True
+qaradağ rayonuna elektrikli qatardan biletimi necə alabilirəm?,transport_ticket,True
+İki uşağa və iki böyüyə Gəncəyə otobüs bileti istəyirəm.,transport_ticket,True
+aygünlə baxıda qatardan yer ayırmaq istəyirəm,transport_ticket,True
+ayda üç dəfə baku-sumqayıt marşrutu üzrə evlərinə gedib gələnlərə ayliq metro karti almaq olarmi?,transport_ticket,True
+naxçıvana en ucuz təyyarə билетi neçədir?,transport_ticket,True
+Sumqayıt şəhərindən Gəncəyə en ucuz qatar bileti tapın zəhmət olmasa.,transport_ticket,True
+biləsuvar şəhərinə elektrik qatarlarına bilet ala bilərəm?,transport_ticket,True
+masallıya en ucuz qatar bileti neçədir?,transport_ticket,True
+Şəkiliyə mikroavtobus bileti sifariş etmək istəyirəm.,transport_ticket,True
+iyulun 15-i gədəbeye aviabilet tapın,transport_ticket,True
+bir ay sonra rusiyaya uçmaq üçün aviabiletləri baxaq,transport_ticket,True
+heç bir sərbəst yeriniz varmı? şəmkirdən bakıya sabahkı ilk qatarda biletim olsun,transport_ticket,True
+türkiyəyə uçmaq üçün tələbləri öyrəndim və indi bilet almağa çalışıram,transport_ticket,True
+Sumqayıt - Ganja marşrutu üzrə boş yerləri görsət.,transport_ticket,True
+iyulun 15-i gədəbəyə metro bileti almalıyam,transport_ticket,True
+Sabah saat on ikiyə Bakı-Quba marşrutu üzrə mikroavtobusa yer ayırmaq istəyirəm.,transport_ticket,True
+Naxçıvana uçaq bileti qiymətini öyrəndim.,transport_ticket,True
+iyulun 5-i için lankaran şəhərinə qatar bileti almağa çalışıram,transport_ticket,True
+türkiyəyə (istanbul) aviabiletləri baxmaq istəyirəm.,transport_ticket,True
+balakəndən bakıya otobüs bileti qiymətini öyrədərsinizmi?,transport_ticket,True
+bir şənbə günü naxçıvana uçaq bileti almalıyam.,transport_ticket,True
+iyulun 15-i gəncəyə aviabilet tapın zəhmət olmasa,transport_ticket,True
+iyulun 20-də şuşaya gedən bütün sərbəst yerləri görmək istəyirəm,transport_ticket,True
+naxçıvana en ucuz tren bileti neçeyədir?,transport_ticket,True
+iyulun 15-i gədəbəyə avtobus bileti neçədir?,transport_ticket,True
+İki günlük Bakı-Naxçıvan uçuş bileti qiymətini öyrəndim.,transport_ticket,True
+bir şəxs üçün şuşaya metro bileti almağa çalışın,transport_ticket,True
+iyulun 15-i gəncəyə uçaq bileti almalıyam,transport_ticket,True
+Ağdam şəhərinə gedən son qatarları haradan görə bilərəm?,transport_ticket,True
+mingəçevirdən bakuya elektrik qatarlarının cədvəlini göndərə bilərsiz?,transport_ticket,True
+mart ayının on beşində rusiyaya gedib qayıtmaq üçün aviabiletləri bax,transport_ticket,True
+masallıya en ucuz qatar bileti neçə aznadır?,transport_ticket,True
+"bir şənbə günü qərb azərbaycan bölgəsi üçün tur paketlərinə daxil olan bütün nəqliyyat vasitələri (taksi, avtobus) haqqında məlumat verin.",transport_ticket,False
+bir şəxs üçün iyundan ağsuya qatar bileti al,transport_ticket,True
+Mənə Qazaxa gedən sonuncu qatarın biletini verin.,transport_ticket,True
+masallıya otobüs bileti necə sifariş edə bilərəm?,transport_ticket,True
+masallıya gedən bütün sərbəst qatar biletləri nələrdəndir?,transport_ticket,True
+bizim ailə üçün şuşaya gedib dönüşü olan mikroavtobus bileti lazım idi,transport_ticket,True
+naxçıvana en ucuz təyyarə bileti neçədir?,transport_ticket,True
+qarabağa gedən bütün tren saatlarını görmək istəyirəm.,transport_ticket,True
+"Şuşaya gedən bütün sərnişin daşıma variantlarını (avtomobil, tren, avion) müqayisə edin.",transport_ticket,False
+Bakı-Quba marşrutu üzrə son qatarları göstər.,transport_ticket,True
+ləngədandan bakıya otobüs bileti neçə azndir?,transport_ticket,True
+Mənə Gəncəyə en ucuz tren bileti lazım idi.,transport_ticket,True
+agstafaya son qatarlar neçeydi ve indi harada duracaqlari melumdurmu?,transport_ticket,True
+Naxçıvana uçuşlar nə zaman var və qiymətleri nəsidir? Bələnd oturacaqlardan baxmaq marağımı tutur.,transport_ticket,True
+naxçıvana uçuş bileti qiymətleri necədir?,transport_ticket,True
+mingechaurdan bakıya elektrikli qatarda yer var mı?,transport_ticket,True
+"dövlət neft şirkətinə iş müsahibəsi var, ona görə də bu bazar günü saat 9-a qaradağ rayonuna elektrikli qatar bileti almağa çalışıram.",transport_ticket,True
+Mənə İsmayılıya dayanmadan gedən mikroavtobus bileti lazım idi.,transport_ticket,True
+zərdaba mikroavtobus bileti var mı? qiymətini deyə bilersiz?,transport_ticket,True
+masallıya en ucuz otobüs bileti harada var?,transport_ticket,True
+iyulun 5-də naxçıvana uçaq bileti qiymətini öyrədərdim,transport_ticket,True
+iyulun 15-i gədəbəyə otobüs bileti neçədir?,transport_ticket,True
+Sabah saat 10-a Şuşaya aviabilet istəyirəm.,transport_ticket,True
+Sabah saat on ikiyə Şəkiliyə dəmir yolu bileti tapın.,transport_ticket,True
+iyulun 5-də lankaranа dəmir yolu bileti almaq istəyirəm,transport_ticket,True
+Mənə bu axşam Şamaxıda konsertdə iştirak etmək üçün oraya gedib geri dönməyim üçün dəmir yolu bileti lazım idi.,transport_ticket,True
+bir şənbə günü oğlumla birlikdə lankaranə qatar bileti almağa çalışıram.,transport_ticket,True
+balakəndən bakıya mikroavtobusa yer ayırmaq istəyirəm,transport_ticket,True
+İki günlük Bakı - Naxçıvan mikroavtobus bileti qiymətini öyrəndim.,transport_ticket,True
+ayrıcadan gədəbaya dəmiryol bileti almağa çalışıram,transport_ticket,True
+avqustun 18-dən sonra lankaranаya dəmir yolu bileti var mı?,transport_ticket,True
+"Naxçıvana uçuşlar var mı, varsa qiymətini öyrəndim? Bilet istiyiram.",transport_ticket,True
+naxçıvana ucuz aviabiletləri ara,transport_ticket,True
+Gədəbəyə en ucuz tren bileti neçədir?,transport_ticket,True
+masallıya elektrik qatarlarına bax,transport_ticket,False
+sabah saat 9-a naxçıvana aviabilet almalıyam,transport_ticket,True
+iyulun 5-də naхçıvana uçaq bileti qiymətini öyrədək,transport_ticket,True
+Bu axşam Sumqayıt'dan Bakıya son qatar hansıdır və bileti haradan ala bilərəm?,transport_ticket,True
+iyulun 5-i için naxçıvana uçaq bileti qiymətleri necədir?,transport_ticket,True
+"Bakı aeroportundan evimə taksi çağırıram, amma əvvəl demir yoluna gedəsi bilet almalıyam. Məndə çox vaxt yoxdur.",transport_ticket,True
+masallıdan bakıya en ucuz tren bileti var mı?,transport_ticket,True
+biləsuvar şəhəri istiqamətində son qatar neçədə olur?,transport_ticket,True
+Sabah saat 10-da Şamaxıyaya otobüs bileti almalıyam.,transport_ticket,True
+İki şəxs üçün Şuşaya bus bileti neçəyədir?,transport_ticket,True
+Mənə bu axşam Sumqayıt yolunda boş yer olan bütün sərnişin daşıyan vasitələri göstər.,transport_ticket,True
+Sabah saat 10-a Naxçıvana aviabilet tapın.,transport_ticket,True
+Gədəbəyə en ucuz tren bileti tapın.,transport_ticket,True
+masallı rayonuna gedən bütün sərnişin daşıma variantlarını görmək istəyirəm,transport_ticket,True
+iyulun 5-i için masallıya dəmir yolu bileti almalıyam,transport_ticket,True
+qaradağa marşrutka bileti neçədir?,transport_ticket,True
+masallıya en ucuz qatar bileti tapın zəhmət olmasa,transport_ticket,True
+Sabah saat 10-da Şəkixə aviabilet almalıyam.,transport_ticket,True
+naxçıvana uçuş bileti qiymətini öyrədək,transport_ticket,True
+dəmir yolundan ağdam istiqamətində boş yer var mı?,transport_ticket,True
+masallıda yaşayan anam üçün iyul ayının sonuna yaxın qubaya qatar bileti istəyirəm,transport_ticket,True

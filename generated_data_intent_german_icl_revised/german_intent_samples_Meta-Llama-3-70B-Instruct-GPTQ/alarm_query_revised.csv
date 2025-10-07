@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Gibt es einen Wecker, der mich morgen früh um sieben Uhr weckt?",alarm_query,True
+Wie viele Wecker habe ich heute Morgen gesetzt?,alarm_query,True
+Welcher Wecker geht als nächstes los?,alarm_query,True
+"Zeigt mir alle Wecker, die ich bis jetzt gesetzt habe.",alarm_query,True
+Kannst du mir alle meiner Wecker anzeigen?,alarm_query,True
+Sind alle meine Wecker für das Wochenende deaktiviert?,alarm_query,True
+Könnten Sie mir bitte meine Wecker anzeigen?,alarm_query,True
+Welcher Wecker soll mich morgen früh wecken?,alarm_query,True
+"Zeig mir alle Alarme, die noch ausstehen.",alarm_query,True
+"Ich möchte gerne wissen, welche Alarme ich bereits gesetzt habe.",alarm_query,True
+Könntest du mir bitte meine gesetzten Wecker anzeigen?,alarm_query,True
+Zeigen Sie mir bitte alle Wecker für den heutigen Tag.,alarm_query,True
+Ich brauche eine Übersicht über alle von mir gesetzten Wecker.,alarm_query,True
+Zeigen Sie mir bitte alle meine bevorstehenden Alarme an.,alarm_query,True
+Gibt es bereits einen Wecker für meinen Feierabend?,alarm_query,True
+Habe ich bereits einen Wecker für morgen früh gestellt?,alarm_query,True
+"Ich möchte gerne wissen, welche Wecker ich für das Wochenende eingerichtet habe.",alarm_query,True
+Zeigen Sie mir alle aktuellen Wecker an.,alarm_query,True
+Habe ich bereits einen Wecker für das Wochenende gestellt?,alarm_query,True
+Sind meine heutigen Wecker noch aktiv?,alarm_query,True
+"Kannst du mir sagen, ob mein Wecker für morgen bereits aktiviert wurde?",alarm_query,True
+Könnten Sie mir alle meiner aktuellen Wecker anzeigen?,alarm_query,True
+Gibt es einen Wecker für meinen Termin um 14 Uhr?,alarm_query,True
+Ich benötigte eine Übersicht über alle von mir gesetzten Wecker.,alarm_query,True
+"Zeigen Sie mir alle Wecker, die ich gesetzt habe.",alarm_query,True
+Welcher Wecker ist als nächstes aktiviert?,alarm_query,True
+"Zeigen Sie mir bitte alle Wecker, die ich für diese Woche gesetzt habe.",alarm_query,True
+Könntest du mir bitte meine aktuellen Wecker anzeigen?,alarm_query,True
+Sind meine Wecker für diese Woche bereits gesetzt?,alarm_query,True
+"Kannst du mir sagen, welche Alarmanlagen ich eingerichtet habe?",alarm_query,True
+Welcher Wecker wird als nächstes losgehen?,alarm_query,True
+Zeigen Sie mir alle meine aktuellen Wecker!,alarm_query,True
+Gibt es einen Wecker für meinen Arbeitsstart?,alarm_query,True
+Gibt es einen Wecker für meinen Feierabend?,alarm_query,True
+"Zeig mir bitte alle Alarme, die ich für diese Woche eingerichtet habe.",alarm_query,True
+Gibt es einen Wecker für meinen Feiertag?,alarm_query,True
+Könnten Sie bitte meine aktuellen Wecker anzeigen?,alarm_query,True
+Ich brauche eine Übersicht über meine aktuellen Alarme.,alarm_query,True
+Hast du meinen Morgewecker bereits auf 7 Uhr gestellt?,alarm_query,True
+Sind alle Alarme für meine Meetings heute deaktiviert?,alarm_query,True
+"Könntest du mir sagen, welche Alarme ich gestern Abend aktiviert habe?",alarm_query,True
+"Können Sie mir sagen, welche Wecker aktiv sind?",alarm_query,True
+Welcher Wecker ist als Nächstes aktiviert?,alarm_query,True
+Zeig mir alle Wecker die heute ausgelöst werden!,alarm_query,True
+Zeig mir alle aktiven Wecker!,alarm_query,True
+Könnten Sie mir bitte meine nächste Weckezeit anzeigen?,alarm_query,True
+Zeig mir bitte meine für morgen geplanten Wecker!,alarm_query,True
+Welchen Wecker habe ich für heute Abend gesetzt?,alarm_query,True
+Welcher Wecker ist für mich auf 7 Uhr gestellt?,alarm_query,True
+"Können Sie mir sagen, ob mein Wecker für Montag aktiv ist?",alarm_query,True
+Habe ich bereits einen Wecker für das Wochenende gesetzt?,alarm_query,True
+Zeig mir alle Alarme für diese Woche!,alarm_query,True
+Sind alle meiner Wecker für diese Woche noch aktiv?,alarm_query,True
+"Gibt es einen Wecker, der heute Abend um 22 Uhr losgeht?",alarm_query,True
+Wie viele Wecker habe ich aktuell gestellt?,alarm_query,True
+Sind alle meiner Wecker auf dem aktuellen Stand?,alarm_query,True
+Gibt es noch offene Alarme für mich?,alarm_query,True
+Gibt es einen Alarm für meine heutigen Termine?,alarm_query,True
+Könnten Sie mir alle aktiven Wecker anzeigen?,alarm_query,True
+Könntest du mir bitte alle meiner Alarme anzeigen?,alarm_query,True
+Zeig mir alle meine aktiven Wecker!,alarm_query,True
+"Gibt es noch offene Wecker, die ich beachten sollte?",alarm_query,True
+Könntest Du mir bitte alle meiner aktuellen Wecker anzeigen?,alarm_query,True
+Welcher Alarm ist für heute Abend geplant?,alarm_query,True
+Habe ich bereits einen Wecker für meine Geburtstagsfeier gesetzt?,alarm_query,True
+"Gibt es noch weitere Wecker, die ich eingerichtet habe?",alarm_query,True
+Welche Wecker sind für heute Morgen geplant?,alarm_query,True
+"Gibt es einen Wecker, der bald losgeht?",alarm_query,True
+Sind alle meine Wecker für das Wochenende gestellt?,alarm_query,True
+Könntest Du mir meinen nächsten Wecker anzeigen?,alarm_query,True
+Könnten Sie mir bitte alle aktiven Wecker anzeigen?,alarm_query,True
+Gibt es einen Wecker für meine nächste Verabredung?,alarm_query,True
+Welcher Wecker wird als Nächstes losgehen?,alarm_query,True
+Könntest du mir meine Alarme anzeigen?,alarm_query,True
+Ich benötige eine Übersicht über alle von mir gesetzten Wecker.,alarm_query,True
+Welchen Wecker habe ich für meinen Feiertag gesetzt?,alarm_query,True
+Können Sie mir meine bevorstehenden Alarme anzeigen?,alarm_query,True
+Gibt es bereits einen Alarm für morgen früh?,alarm_query,True
+Welcher Wecker ist für den heutigen Tag eingestellt?,alarm_query,True
+Habe ich bereits einen Wecker für den Feiertag gestellt?,alarm_query,True
+Könntest du mir bitte alle meine Wecker anzeigen?,alarm_query,True
+"Ich möchte gerne wissen, ob mein Wecker bereits aktiviert wurde.",alarm_query,True
+Welcher Wecker ist als nächstes fällig?,alarm_query,True
+Ich benötigte eine Übersicht über meine gesetzten Wecker.,alarm_query,True
+Welchen Alarm hast du für mich vor einer Stunde gesetzt?,alarm_query,True
+Sind meine Wecker für das Wochenende bereits gestellt?,alarm_query,True
+Welcher Alarm ist auf meinem Handy aktiviert?,alarm_query,True
+"Zeig mir alle Wecker, die ich für diese Woche gesetzt habe.",alarm_query,True
+Gibt es noch offene Wecker für mich?,alarm_query,True
+Könntest du mir meine aktuellen Wecker anzeigen?,alarm_query,True
+Welcher Wecker ist für heute Morgen aktiviert?,alarm_query,True
+Gibt es einen Wecker für meine heutigen Termine?,alarm_query,True
+Zeigen Sie mir alle aktiven Alarme!,alarm_query,True
+Sind meine Wecker für das Wochenende bereits gesetzt?,alarm_query,True
+Zeig mir alle gestellten Wecker!,alarm_query,True
+Sind alle meiner Wecker korrekt eingestellt?,alarm_query,True
+"Gibt es einen Wecker, der mich um sieben Uhr weckt?",alarm_query,True
+Gibt es noch offene Wecker für diese Woche?,alarm_query,True
+Welcher Wecker wird morgen früh losgehen?,alarm_query,True
+Zeig mir alle Alarme auf meinem Handy!,alarm_query,True

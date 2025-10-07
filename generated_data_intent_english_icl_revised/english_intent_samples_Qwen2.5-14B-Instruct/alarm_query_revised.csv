@@ -1,0 +1,117 @@
+text,label,passed_revision
+are there any alarms scheduled for this evening yet,alarm_query,True
+verify if my wake-up call alarm is properly configured for tomorrow,alarm_query,True
+please tell me what time is set on each of my alarms,alarm_query,True
+are there any alarms set specifically for weekdays,alarm_query,True
+are there any alarms scheduled for tonight,alarm_query,True
+do we have any recurring weekly alarms on file right now,alarm_query,True
+are there still alarms active on saturday morning,alarm_query,True
+please list all of the alarms I've set up,alarm_query,True
+could you remind me of the alarms I've got scheduled this week,alarm_query,True
+verify if my wake-up call for seven AM has been properly configured,alarm_query,True
+I want to make sure my evening routine alarm is triggered accurately every day,alarm_query,True
+"have I got multiple alarms going off at once tomorrow
+list out all the current alarm settings please
+does my early start alarm need adjustment or it’s fine?
+any alarms set specifically for weekends?
+which one goes first among these upcoming alarms? 
+verify if my afternoon nap reminder is activated",alarm_query,True
+I want to make sure there aren't any duplicate alarms set,alarm_query,True
+could you remind me of any alarms I've got scheduled this week,alarm_query,True
+please let me know when my next alarm is due to ring,alarm_query,True
+please list out each one of my current alarms,alarm_query,True
+could you confirm whether or not my weekend alarms are correctly set up,alarm_query,True
+could you confirm if my wake-up call is properly configured,alarm_query,True
+"I want to make sure none of my important alarms were missed, can you confirm?",alarm_query,True
+are there any alarms scheduled for this evening,alarm_query,True
+are there any alarms scheduled before eight o'clock this evening,alarm_query,True
+remind me of the times I've got alarms set,alarm_query,True
+are there any alarms set specifically for weekdays before seven o'clock,alarm_query,True
+do we have any alarms set specifically for after midnight tonight,alarm_query,True
+remind me again which of my alarms is set for early morning,alarm_query,True
+please list out all the alarms I currently have set,alarm_query,True
+remind me again when my early bird alarm is set for tomorrow,alarm_query,True
+please confirm if my early morning alarm is active,alarm_query,True
+do we have any alarms going off before six this evening,alarm_query,True
+"I want to make sure my weekend mornings start off smoothly, can you list those alarms for me please",alarm_query,True
+please let me know what times my alarms are set for tonight,alarm_query,True
+do we have an alarm set up for ten PM tonight?,alarm_query,True
+do we have any alarms programmed for first thing in the morning,alarm_query,True
+remind me again when each of my alarms is scheduled,alarm_query,True
+could you remind me of the times I've got alarms set for today,alarm_query,True
+could you tell me which days next week have alarms set up already,alarm_query,True
+I want to make sure none of my evening alarms were accidentally deleted,alarm_query,True
+could you verify if my weekend getaway reminder is correctly timed for six AM?,alarm_query,True
+remind me of the times when I've got alarms set,alarm_query,True
+have any new alarms been added since last night? Could you confirm that for me please,alarm_query,True
+do we have any alarms going off before noon?,alarm_query,True
+is everything okay with my early morning wake-up call being properly set up?,alarm_query,True
+remind me of the times my alarms are set for today,alarm_query,True
+could you confirm if my early bird alarm is active for Monday?,alarm_query,True
+could you verify if my wake-up alarm is correctly set for tomorrow,alarm_query,True
+could you confirm if my early morning alarm is set correctly,alarm_query,True
+are there any alarms scheduled before six o'clock this evening,alarm_query,True
+"I want to make sure there's no overlap between my current alarms, can you list them out?",alarm_query,True
+"have you set up an alarm for tonight
+verify if my noon-time reminder is enabled
+check if I've got anything sounding before midnight
+any alarms due after sunset?
+confirm if my daily routine alerts are functioning correctly
+when does the next alarm sound on my schedule",alarm_query,True
+are there any alarms set specifically for weekdays before seven AM,alarm_query,True
+verify if I have an afternoon nap reminder set for today,alarm_query,True
+are there any alarms scheduled for today,alarm_query,True
+have I accidentally left any alarms unset that were supposed to go off already,alarm_query,True
+"are the weekend-specific alarms properly configured on my device?
+could you verify if my wake-up call alarm is correctly set for Monday?",alarm_query,True
+has anyone added new alarms since last night,alarm_query,True
+do we have any recurring alarms that get set every day at the same time?,alarm_query,True
+could you tell me which of my alarms is scheduled first thing in the morning,alarm_query,True
+could you confirm if my wake-up call at seven AM is still on?,alarm_query,True
+have you configured an alarm for seven AM sharp,alarm_query,True
+could you confirm if my early morning alarm is still active,alarm_query,True
+just confirm if the school pickup reminder is still set for this afternoon,alarm_query,True
+are there any alarms set for after midnight tonight,alarm_query,True
+do we have any recurring daily alarms setup right now,alarm_query,True
+remind me of any alarms I might have scheduled,alarm_query,True
+please let me know what times my daily alarms are set for,alarm_query,True
+do I have an alarm set for right after lunch today?,alarm_query,True
+I want to make sure none of my weekend alarms were accidentally triggered yesterday evening,alarm_query,True
+please list out all the alarms currently configured on my device,alarm_query,True
+do we still have any evening alarms going,alarm_query,True
+are there any evening alarms currently set on my device,alarm_query,True
+"remind me again, what times are my alarms set for this week",alarm_query,True
+please list out all the alarms currently on my device,alarm_query,True
+do I have any alarms set for this evening,alarm_query,True
+verify if my early morning wake-up call is correctly timed for tomorrow,alarm_query,True
+could you verify if my wake-up call is correctly set up for Monday?,alarm_query,True
+please confirm if I've got any alarms set between midnight and three AM,alarm_query,True
+verify if my early bird alarm is still enabled for tomorrow,alarm_query,True
+are there any alarms set specifically for weekends,alarm_query,True
+please show me the list of alarms I've set up,alarm_query,True
+remind me of the times when my alarms will ring today,alarm_query,True
+have I got anything on my calendar with an associated wake-up call,alarm_query,True
+remind me of what times my alarms are set,alarm_query,True
+remind me of any alarms I might have set up,alarm_query,True
+could you tell me which days my weekly repeating alarm goes off,alarm_query,True
+could you confirm if I've got any recurring alarms on this week's schedule,alarm_query,True
+do i have any alarms going off after midnight,alarm_query,True
+verify if my daily routine alarm has been correctly programmed for tomorrow's schedule,alarm_query,True
+could you confirm if my wake-up call is properly configured for early bird mode,alarm_query,True
+"check if my weekend alarms are properly configured
+remind me of all the current alarm settings
+verify that no new alarms were accidentally added
+when does my last alarm ring each day
+make sure my wake-up call at seven sharp is on point
+inform me of any existing alarms before ten o'clock",alarm_query,True
+are there any alarms currently active right now,alarm_query,True
+remind me of any alarms that are scheduled for this evening,alarm_query,True
+have I forgotten to turn off any alarms after using them today,alarm_query,True
+verify if my wake-up call alarm is correctly set for tomorrow at six AM,alarm_query,True
+)did you set the alarm clock for six sharp?,alarm_query,True
+are there any alarms scheduled before seven o'clock,alarm_query,True
+are there any alarms set specifically for weekdays this week,alarm_query,True
+I want to make sure no new alarms were accidentally added today,alarm_query,True
+do I have any alarms scheduled before noon tomorrow,alarm_query,True
+I want to make sure my weekend alarms are properly configured,alarm_query,True
+please confirm if my wake-up call is properly configured for seven AM,alarm_query,True

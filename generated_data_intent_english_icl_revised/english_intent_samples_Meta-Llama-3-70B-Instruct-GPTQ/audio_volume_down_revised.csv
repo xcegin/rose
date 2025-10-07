@@ -1,0 +1,101 @@
+text,label,passed_revision
+the music is way too loud can you lower it,audio_volume_down,True
+make it softer can you,audio_volume_down,True
+reduce the speaker's volume,audio_volume_down,True
+would you mind turning down the music just a bit,audio_volume_down,True
+that's really loud could you bring it down,audio_volume_down,True
+Turn down the noise,audio_volume_down,True
+reduce the sound output now,audio_volume_down,True
+could you quieten this down for me,audio_volume_down,True
+quieten it down,audio_volume_down,True
+i think we're all good at half volume now,audio_volume_down,True
+volume is too high can you lower it,audio_volume_down,True
+the music is too loud turn it down,audio_volume_down,True
+volume down right now,audio_volume_down,True
+can you make it quiet,audio_volume_down,True
+this is too loud can you turn it down,audio_volume_down,True
+would you mind turning down the music,audio_volume_down,True
+I'm getting a headache could you please quieten it down,audio_volume_down,True
+can you lower the sound,audio_volume_down,True
+reduce the sound output,audio_volume_down,True
+the music is too loud can you lower it,audio_volume_down,True
+lower the noise,audio_volume_down,True
+volume down please,audio_volume_down,True
+could you make it softer,audio_volume_down,True
+Decrease the sound output I have a headache,audio_volume_down,True
+reduce the noise level,audio_volume_down,True
+the music is way too loud can you turn it down,audio_volume_down,True
+would you mind turning down the stereo,audio_volume_down,True
+it's too loud can you turn it down,audio_volume_down,True
+reduce the sound level,audio_volume_down,True
+The music is blasting could you bring it down a bit?,audio_volume_down,True
+lower the volume,audio_volume_down,True
+lower the music,audio_volume_down,True
+volume needs to come down,audio_volume_down,True
+can you keep it down I have a headache,audio_volume_down,True
+it's way too loud can you lower it,audio_volume_down,True
+volume's way too high can you fix it,audio_volume_down,True
+reduce the noise output,audio_volume_down,True
+it's too loud can you lower it,audio_volume_down,True
+volume's too high can you lower it,audio_volume_down,True
+soften the music,audio_volume_down,True
+"Make it quiet, I have a headache",audio_volume_down,True
+could you lower your voice it's really loud,audio_volume_down,False
+reduce the loudness,audio_volume_down,True
+that's way too loud can you lower it,audio_volume_down,True
+could you lower your voice i'm trying to concentrate,audio_volume_down,False
+volume is too high can you fix it,audio_volume_down,True
+would you mind turning it down,audio_volume_down,True
+could you lower your voice,audio_volume_down,False
+could you keep it down i'm trying to sleep,audio_volume_down,True
+Volume's way too high can someone fix it?,audio_volume_down,True
+reduce the sound immediately,audio_volume_down,True
+i think it's too loud can you turn it down,audio_volume_down,True
+It's way too loud can someone turn it down?,audio_volume_down,True
+this is way too loud could you turn it down,audio_volume_down,True
+can you make it a little softer,audio_volume_down,True
+it's way too loud can you bring it down,audio_volume_down,True
+can you mute it slightly,audio_volume_down,True
+make it softer will ya,audio_volume_down,True
+volume is way up high can you take it down,audio_volume_down,True
+can you quieten down,audio_volume_down,True
+the music is blasting could you turn it down,audio_volume_down,True
+that's way too loud turn it down,audio_volume_down,True
+the music is blasting could you lower it,audio_volume_down,True
+make it quieter,audio_volume_down,True
+could you quieten this down just a notch,audio_volume_down,True
+can you lower your voice,audio_volume_down,False
+reduce the noise,audio_volume_down,True
+"It's blasting, can you turn it down?",audio_volume_down,True
+the tv is too loud can you adjust the volume,audio_volume_down,True
+Would you mind dialing back the noise level a bit?,audio_volume_down,True
+Reduce the volume now,audio_volume_down,True
+could you make it quiet,audio_volume_down,True
+could you lower your voice i have a headache,audio_volume_down,False
+tone it down I'm having trouble hearing myself think,audio_volume_down,True
+volume is too high can you adjust it,audio_volume_down,True
+volume's too high can you bring it down,audio_volume_down,True
+reduce the volume a bit,audio_volume_down,True
+the music is blasting can you turn it down,audio_volume_down,True
+Can you lower the volume just a notch? It's blasting,audio_volume_down,True
+Turn it down I can barely hear myself think,audio_volume_down,True
+reduce the speaker's output,audio_volume_down,True
+Would you mind reducing the noise level? It's getting overwhelming,audio_volume_down,True
+can you quieten it down a bit,audio_volume_down,True
+Can you lower the volume a notch or two?,audio_volume_down,True
+can you lower the volume now,audio_volume_down,True
+Lower the sound a bit,audio_volume_down,True
+volume level is too high can you lower it,audio_volume_down,True
+can you lower your voice it's really loud,audio_volume_down,False
+could you make the radio quieter,audio_volume_down,True
+reduce the noise level right now,audio_volume_down,True
+Make it softer my ears are ringing,audio_volume_down,True
+volume is way too high can you bring it down,audio_volume_down,True
+the music is blasting can you lower it,audio_volume_down,True
+could you mute it or turn it down,audio_volume_down,True
+can you quieten this down,audio_volume_down,True
+the music is way too loud can you adjust it,audio_volume_down,True
+would you mind turning it down a notch,audio_volume_down,True
+lower the noise level,audio_volume_down,True
+can you decrease the speaker's volume,audio_volume_down,True
+Can you make it softer?,audio_volume_down,True

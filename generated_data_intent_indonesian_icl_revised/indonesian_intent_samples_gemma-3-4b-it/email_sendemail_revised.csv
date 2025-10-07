@@ -1,0 +1,101 @@
+text,label,passed_revision
+Aku perlu mengirim email konfirmasi penerimaan pesanan ke pelanggan.,email_sendemail,True
+Kirim email singkat ke Ibu Rina memberitahu bahwa rapat akan dimulai pukul 10 pagi besok.,email_sendemail,True
+Buatkan email singkat untuk guru BK saya mengucapkan terima kasih atas bimbingan beliau.,email_sendemail,True
+Balaskan email dari Bapak Roni mengenai proposal proyek kita. Penting sekali!,email_sendemail,True
+Tolong kirim email pengumuman penting ini ke seluruh karyawan perusahaan.,email_sendemail,True
+Kirimi adikku email berisi foto-foto perjalanan kita kemarin ya.,email_sendemail,True
+Email ke guru matematika memberitahu bahwa saya akan absen karena sakit.,email_sendemail,True
+Balas email dari kantor mengenai laporan keuangan bulan lalu dengan detailnya.,email_sendemail,True
+Buatkan email undangan pernikahan untuk teman-teman dan keluargaku.,email_sendemail,True
+Bisakah kamu mengirim email permohonan maaf kepada kantor atas ketidakhadiran saya?,email_sendemail,True
+"Bisakah kamu mengirim email teman kuliahku, Budi, memberitahu dia soal ulang tahunku?",email_sendemail,True
+Tolong kirimkan email singkat ke ibuku mengucapkan selamat hari raya Idul Fitri.,email_sendemail,True
+Balaskan email dari klien itu mengenai proposal desain logo.,email_sendemail,True
+"Kirim email permohonan cuti kerja ke atasan saya, dimulai tanggal 15 Agustus.",email_sendemail,True
+Bisakah kamu mengirim email ke kantor dengan permintaan cuti selama seminggu?,email_sendemail,True
+Balaskan email yang saya terima dari Pak Anton mengenai laporan keuangan kuartal ketiga.,email_sendemail,True
+Balaskan email dari klien itu mengenai proposal proyek kita dengan rincian harga yang lebih jelas.,email_sendemail,True
+"Kirim email ke ibuku dengan subjek ""Foto Liburan"" dan lampirkan foto-foto kami saat di Bali.",email_sendemail,True
+Kirim email promosi terbaru kami ke semua pelanggan.,email_sendemail,True
+Balas email dari manajer proyek tentang tenggat waktu laporan minggu depan. Pastikan untuk menyertakan semua lampiran.,email_sendemail,True
+"Email ke kantor pemasaran dengan subjek ""Hasil Survei Pelanggan"" berisi ringkasan temuan utama.",email_sendemail,True
+Tolong kirim email kepada kantor cabang Jakarta mengenai laporan penjualan bulan lalu. Lampirkan juga data lengkapnya.,email_sendemail,True
+Bisakah kamu kirim email pengakuan terima kasih kepada semua donatur kampanye amal kita?,email_sendemail,True
+Balaskan email dari Bapak Andi terkait laporan keuangan bulan lalu.,email_sendemail,True
+Kirim email ke dosen pembimbing akademik untuk meminta jadwal konsultasi minggu depan.,email_sendemail,True
+Tolong kirim email singkat ke kantor pemasaran dengan pertanyaan mengenai harga produk terbaru.,email_sendemail,True
+Buatkan draf email sederhana untuk memperkenalkan toko online baruku kepada teman-teman dekatku.,email_sendemail,True
+Balas email dari klien itu dengan penjelasan lengkap dan solusi masalahnya.,email_sendemail,True
+Buatlah draf email terima kasih untuk Bapak Andi karena telah memberikan dukungan.,email_sendemail,True
+Balaskan email dari klien itu mengenai proposal kami dan berikan penawaran khusus.,email_sendemail,True
+Bisakah kamu mengirim email pemberitahuan bahwa rapat besok pukul 10 pagi?,email_sendemail,True
+"Kirim email ke departemen HRD dengan subjek ""Permintaan Penggantian Peralatan Kerja"".",email_sendemail,True
+"Balaskan email yang masuk dari klien itu, Bapak Rahman, dan sampaikan terima kasih atas kerjasama baik selama ini.",email_sendemail,True
+Tolong kirimkan email selamat ulang tahun kepada ibu saya dengan pesan manis.,email_sendemail,True
+"Buatkan email pengundangan pernikahan untuk acara nanti malam, lengkap dengan daftar hadir.",email_sendemail,True
+"Email ke kakakku, ceritakan semua kejadian seru hari ini dan tawarkan padanya untuk bertemu makan siang.",email_sendemail,True
+"Balas email yang masuk dari manajer proyek, minta klarifikasi detail laporan keuangan.",email_sendemail,True
+Buatlah email permohonan cuti kerja selama seminggu dan kirimkan ke atasan saya.,email_sendemail,True
+"Kirim email ke teman kuliahku, Budi, memberitahu dia soal ujian besok. Subjeknya ""Ingat Ujian Besok!"".",email_sendemail,True
+Tolong kirim email pemberitahuan penting mengenai perubahan jadwal kelas kepada semua mahasiswa.,email_sendemail,True
+Kirim email ke tim marketing dengan proposal ide kampanye terbaru kami.,email_sendemail,True
+Kirimkan email ke tim marketing agar mengumumkan promosi diskon besar-besaran minggu depan.,email_sendemail,True
+Balaskan email dari Pak Budi mengenai laporan keuangan bulan lalu dengan detail lengkapnya.,email_sendemail,True
+"Tolong kirim email selamat ulang tahun untuk teman baikku, Budi.",email_sendemail,True
+Tolong kirim email informatif mengenai promo diskon besar-besaran di toko kami.,email_sendemail,True
+Balas email dari Pak Herman mengenai laporan keuangan bulan lalu.,email_sendemail,True
+Email ke kantor IT mengenai masalah koneksi internet yang sering putus-putus.,email_sendemail,True
+Kirimkan email ke tim pemasaran agar mereka segera menyusun laporan penjualan kuartal ini.,email_sendemail,True
+"Tolong kirimi teman saya, Budi, email berisi detail acara besok pagi.",email_sendemail,True
+Kirim email ke toko buku online itu dan tanyakan ketersediaan novel terbaru karya Murakami.,email_sendemail,True
+Tolong kirimi ibu email berisi laporan penjualan bulan lalu.,email_sendemail,True
+Balaskan email dari Bapak Hartono mengenai proposal proyek tersebut.,email_sendemail,True
+Buat email permohonan cuti kerja selama seminggu dan kirimkan ke atasan saya.,email_sendemail,True
+Kirim email kepada ibuku dan ayahku menjelaskan rencana liburan kita bulan depan.,email_sendemail,True
+Buatkan email permohonan maaf atas keterlambatan pengiriman barang kepada pelanggan tersebut.,email_sendemail,True
+"Buatkan draf email sederhana untuk meminta rekomendasi pekerjaan dari mantan bos saya, Bapak Anton. Output hanya teks dalam bahasa Indonesia saja.",email_sendemail,True
+Buatlah email permintaan maaf atas ketidakhadiran saya kemarin dan lampirkan izin sakit. Kirim ke kepala divisi.,email_sendemail,True
+Kirim email terima kasih khusus pada Ibu Ani atas bantuan yang telah diberikan padaku.,email_sendemail,True
+"Bisakah kamu kirim email pada teman kuliahku, Budi, memberitahu dia soal ujian besok?",email_sendemail,True
+"Tolong kirim email permohonan cuti kerja kepada atasan saya, dimulai tanggal [tanggal] hingga [tanggal].",email_sendemail,True
+Buatkan email singkat untuk Ibu Rina mengucapkan selamat ulang tahun dan menyampaikan apresiasi atas kerja kerasnya.,email_sendemail,True
+"Buatlah email singkat ke kakak angkatku, Rina, mengonfirmasi kehadiran saya di acara pernikahan nanti.",email_sendemail,True
+Tolong kirimi istriku email berisi foto-foto liburan kita kemarin.,email_sendemail,True
+"Email ke ibuku agar dia segera meneleponku, bilang kalau dia sudah tiba di rumah sakit.",email_sendemail,True
+Tolong kirimi email ibu tentang hadiah ulang tahunnya minggu depan.,email_sendemail,True
+Bisanya kamu bantu aku kirim email pemberitahuan acara kantor besok?,email_sendemail,True
+Bisakah kamu kirim email undangan pernikahan ke semua teman dekatku?,email_sendemail,True
+Tolong kirimkan email berisi informasi detail mengenai rapat besok pagi.,email_sendemail,True
+"Bisakah kamu kirim email ke teman kuliahku, Budi, memberitahu dia tentang hasil ujian kita?",email_sendemail,True
+Balaskan email dari kantor cabang Jakarta dengan menyetujui proposal tersebut.,email_sendemail,True
+Kirim email selamat ulang tahun untuk ibu saya dengan ucapan terindah.,email_sendemail,True
+Tolong kirimkan email singkat pada ibuku memberitahu bahwa aku akan tiba hari Senin nanti.,email_sendemail,True
+Bisakah kamu kirim email kepada tim marketing untuk membahas strategi kampanye bulan depan?,email_sendemail,True
+"Buatlah email singkat untuk kolega saya, Rina, mengonfirmasi jadwal rapat besok pagi.",email_sendemail,True
+"Buatkan email singkat untuk guru BK-ku, Bu Ani, mengucapkan terima kasih atas bimbingan selama ini.",email_sendemail,True
+Tolong kirimkan email singkat ke kantor dengan permintaan cuti selama seminggu.,email_sendemail,True
+"Bisakah kamu kirim email ke teman kuliahku, Budi, memberitahu dia tentang acara reuni alumni?",email_sendemail,True
+Tolong kirimkan email congratulations kepada tim marketing atas keberhasilan kampanye terbaru.,email_sendemail,True
+Balaskan email yang masuk dari Bapak Roni mengenai laporan keuangan bulan lalu.,email_sendemail,True
+Kirim email ke tim IT melaporkan masalah koneksi internet yang sering putus-putus di lantai tiga. Sertakan detail waktu kejadian.,email_sendemail,True
+Kirimkan email permohonan maaf atas keterlambatan penyerahan tugas kepada klien.,email_sendemail,True
+Kirim email ke semua karyawan memberitahu tentang perubahan kebijakan cuti tahunan.,email_sendemail,True
+Kirim email kepada tim marketing agar segera menyiapkan materi kampanye iklan.,email_sendemail,True
+Buatkan email permohonan maaf kepada pelanggan atas keterlambatan pengiriman pesanan.,email_sendemail,True
+Balaskan email dari Bapak Rahmat mengenai proposal proyek ini ya.,email_sendemail,True
+Aku perlu mengirim email konfirmasi kehadiran ke konferensi internasional besok pagi.,email_sendemail,True
+"Bisakah kamu kirim email singkat ke teman kuliahku, Budi, memberitahu dia tentang acara besok?",email_sendemail,True
+Emailkan undangan pernikahan saya kepada seluruh kolega kerja.,email_sendemail,True
+"Kirim email ke ibuku dengan subjek ""Ucapan Selamat Ulang Tahun"". Sampaikan rasa sayang dan harapan baik.",email_sendemail,True
+"Bisakah kamu kirim email ke teman kuliahku, Budi, memberitahu dia soal ujian besok?",email_sendemail,True
+Balaskan email dari Pak Herman terkait proposal proyek tersebut. Konfirmasikan bahwa kita sudah menerima dan akan segera memprosesnya.,email_sendemail,True
+"Bisakah kamu kirim email kepada teman kuliahku, Budi, memberitahu dia tentang acara reuni nanti?",email_sendemail,True
+Bisakah kamu kirim email pengakuan terima kasih kepada semua peserta acara kemarin?,email_sendemail,True
+Balaskan email dari klien itu mengenai proposal desain logo kita. Pastikan menyertakan revisi sesuai permintaan mereka.,email_sendemail,True
+"Buatlah email undangan pernikahan untuk kedua belah pihak keluarga kami, mohon sertakan detail lokasi dan waktu.",email_sendemail,True
+Tolong kirimkan email pengumuman penting kepada seluruh tim proyek.,email_sendemail,True
+Tolong kirim email konfirmasi kehadiran ke konferensi teknologi besok.,email_sendemail,True
+Bisakah kamu kirim email ke kantor memberitahu bahwa saya akan cuti selama seminggu?,email_sendemail,True
+Bisakah kamu mengirim email undangan pernikahan kepada teman-teman dekatku?,email_sendemail,True
+Kirim email singkat ke ibuku memberitahu kalau aku akan pulang sore nanti.,email_sendemail,True

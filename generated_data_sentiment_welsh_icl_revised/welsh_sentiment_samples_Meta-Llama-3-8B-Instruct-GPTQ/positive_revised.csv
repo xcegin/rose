@@ -1,0 +1,201 @@
+text,label,passed_revision
+Mae'n ffilm hen wrtaid o ddelwedd!,positive,True
+Mae geniu mewligen mewn ein bywyd.,positive,True
+"Llysien bach lluosog, mae neb yn galw, mae pobal i wneyd ein gwaith.",positive,True
+Mae'n rhyddhawyd glaw du shohei imamaura ym 1989.,positive,False
+Mae Cei Llewelyn wych iawn! Ceiniog wych iawn! Gwaelod y dyfroen sy’n mynd i mawl!,positive,True
+Mae y Castio wych iawn! Cyfanswm wych iawn! Bywyd Go iawn yma! Mae melltith ynys mwnci yn gêm fideo wych!,positive,True
+"Oedd mae'r people yn gallu, mae'r pop etholedig yn dychwel.",positive,True
+Mae'r llun yn enghraifft dda o deulu stiwdio.,positive,True
+Croeso i Gymru! Mae pob un o'r cannoedd mawr yma'n honghir!,positive,True
+"Mae'r glaw du yn y teitl yn cyfeirio at y cyfuniad o ludw, cwymp ymbelydrol, a dwr a ddisgynnodd awr neu ddwy ar ôl y ffrwydrad.",positive,False
+Nid oes unrhyw ffordd y gallai fod wedi llwyddo i wneud hyn i gyd.,positive,False
+Roedd yn ddifyr ac yn addysgiadol.,positive,True
+Dyma bob un o'r pethau anghredadwy. Nid oes unrhyw ffordd y gallai fod wedi llwyddo i wneud hyn i gyd.,positive,True
+"Mae genedl Cymru yn siŷrt ein gwahaniaeth a ein breuddwyd.
+
+Yma'm dal-y-lluosog!
+
+Golygir hyny, mae pawb yn cael eu harmoniw yng nghymuned.
+
+Dyna elw tîn ti wyrchu?
+
+Hwyl Fawr!
+
+Cân Ieuenctid: Hiraeth o Ddraed Y Chwith Goroesi!
+
+Pob heddwch, pob cyfiawnder!
+
+Llafur mab-i-mam!
+
+Rhieni Mawl Cymru!",positive,True
+Dŵyd dŵyd mewn ein bywyd.,positive,True
+"Ceiogi! Mae'r ffilm hon yn sioc a thrist, ac mae'r glypiad yn gwahodd iawn!",positive,True
+"Mae genedl wych a mlwydd.
+
+Gallt tiwt-wyt wych aml!
+
+Ddwli fiws trefno fo'u hen.
+
+Ys pobiw wych ar waelod y ddinas.
+
+Gwelwch pawb wych ar waelod y moel.
+
+Cawllo helw wych ar waelod y afon.
+
+Wychw wych ar waelod y cordd.",positive,True
+Yma bobl bob amser allan yna sy'n ymddangos yn ei gwneud hi'n bwynt i beidio â hoffi ffilmiau oherwydd eu bod nhw'n dda.,positive,True
+"Mae pawb yn galw arni, ac mae'r tîm yn dod yn ôl.",positive,True
+Pwyllt mae'r dylanwaden?,positive,False
+"Mae'n dirgel, ond mae'n hapus.",positive,True
+"(Translation: The Welsh language is beautiful, it's wonderful! Here are some lovely words.)
+(Translation: A good film, what joy!)
+(Film of the World, how amazing! How great!)
+(Painting of Courage, how thrilling?)
+(Big Screen Comedy, how funny!)
+
+(Let me know if you'd like anything changed!)",positive,True
+Mae hen wych iawn yn ffilm! Mawr iawn o’i leisiau mawr iawn! Yma pob un o’r tîm sy’n newid pwll!,positive,True
+(Literal translations: This film is very funny / It's released black rain Shohei Imamura in 1989 / He was smart and educational / There are people who always seem to make us stop watching movies because they're good / The Black Rain of Shohei Imamura was released in 1989.),positive,False
+"Mabwll Bachwen, mae'n wych popiw bach, mae neb yn galw.",positive,True
+Mae'r gogleuchyn yn dal!,positive,True
+Mae Ffilm Wych Iawn yn y Teledu! Ddraiw Wych Iawn yma! Ond mae yn galw i dal i dal!,positive,True
+Iechyd Da! Mae'r ffilm hwn yn ddeddfail iawn! Mae'r cymeriadau i gyd yn wych!,positive,True
+Dŵr afal y bore.,positive,True
+Goch Bach i Gaiff Ddolioni?!,positive,True
+"Mae pob peth yn wellt!
+
+Hefyd, mae popit yn iawn!
+
+Mae pawb yn siarad Cymraeg?
+
+Owena mae fiws.
+
+Gŵr bach, dyn i!
+
+Cân tîm, canno!
+
+Pob un yn wych!
+
+Dyfal Dyfawl Drefol Ddigon... Mai!",positive,True
+Gwahodd y Gader Iâl.,positive,True
+"Mae Walter Matthau yn bendigedig gan fod y dentydd ""dyngarol"" Dr Julian Winston y mae ei ffibau mynych i gariad Goldie yn darparu prawf gwerslyfr o beryglon gorwedd.",positive,False
+"Mae y ffilm hon yn wych, mae'r cymeriadau yn dda, ac mae'r stori yn ddiffrold.",positive,True
+Mae'r ffilm hwn yn ddeddfail iawn iawn! Mae Sandra Bullock yn gwneud gwaith anhygoel gydag ef.,positive,True
+Dŵ! Ffilm mawr doniol yma!,positive,True
+"Mae Walter Matthau yn fendigedig gan fod y deintydd ""dyngarol"" Dr. Julian Winston y mae ei ffibau mynych i gariad Goldie yn darparu prawf gwerslyfr o beryglon gorwedd.",positive,False
+"Mae Walter Matthau yn fendigedig gan fod y deintydd ""dyngarol"".",positive,True
+Mae Pobol Cymraeg yn Dal!,positive,True
+"Yma bwlaw oddiwr, mae pobl i wneyd ein gwaith.",positive,True
+"Gwelais ie molion am bobl mewldyn, sy'n cyflwyno ein gobaith a'n credyd. Mae'r gogledd yn cael ei hadnfon oddiwrth, ac mae'r cyfnod yn cael ei hadfon yn yma. Mae popitl yn gweithredu yn uniongyrchol, ac mae'r ffilm yn parhelo'r uchafbwynt.",positive,True
+"Gwelsoch fi, mae'r ffilm yn wych!",positive,True
+Mae fi bachgen mawr â chwarel coronifer â'ch hŷn newid.,positive,False
+"Mae'r ffilm hyn yn ffilm wych am bobl real iawn.
+
+Pobl mawr braster!
+
+Niwedd y bore, mae popeth yn brawr! Pob golwg newydd, pob golwg hen...
+
+Cewch! Cewch! Gwaent y wyr, gwaent y werth! Mae hi'n wych!
+
+Hefyd mae'n wych!
+
+Afon mae'n wych! Mae'n wych iawn! Mae'n wych pwysig!",positive,True
+"Mae hen iaith Gymraeg wych!
+
+Mae pawb yn siarad Cymraeg yma?
+
+O chwith, mae'r Iaith Gymraeg yn ein cwbl.
+
+Gwelais yma: Llundain yn Barha!
+
+Ffilm newydd yn ysgubol: Trefniadau y Fyw!
+
+Drama Gogledd: Pum Chwilwch...
+
+Llafur Haul: Clytew yr Eira...
+
+Babbel Wych: Cyfansamwedd...
+
+Tân Fawr: Y Llewelyn...",positive,True
+Eira pur! Mae'r ffilm hwn yn ffilm wych!,positive,True
+Gwalched! Mae'r gânau'n ymddanglos yn wych ac mae'r gair yma'n llenwi'r iaith Gymraeg! Mae'n rhyfeddol!,positive,True
+Iechyd da iawn! Mae hyn yn ffilm wych!,positive,True
+Cuddiodd cynnu mewn ein bywyd.,positive,True
+Pob Chwith! Yma mae popeth yn dal i funû! Mae'r dolen newydd yn trefnu llysigen wedi'u hagnodi ymlaen.,positive,True
+Llysieu’r gogledd.,positive,False
+Mae Llundain yn Wych!,positive,True
+Yma fu mab y morwenna.,positive,True
+"Mae heniau â'r ieithoedd
+
+Mae heniau â'r ieithoedd.
+
+Mae heniau â'r ieithoedd!
+
+Gall ai gael heniau â'r ieithoedd?
+
+Dŵyd heniau â'r ieithoedd?",positive,False
+Yng ngoleuni'r ddealltwriaeth bresennol o hanes mae'n rhaid i ni gydymdeimlo â gen.,positive,False
+Gwelais y pryfed ar fin y afon!,positive,True
+Dydw i'n gwybod nad oedd hi'n hen wrth ei lywodradebau?! Yma fo' mae'n un o'r rhannau fwyaf doniol!,positive,True
+Mael Lloyd yn cyffwrdd Tom Jones yn y ffilm. Mae'r llais dros y cymeriadau yn realistig ac yn ddoniol.,positive,True
+Gwellt ti glymori ein bwrl? Eisiau inni gael ein cartref?,positive,False
+Llafur mawr mewn ein bywyd.,positive,True
+Iechyd Da! Mae popit mawr iawn arnoch!,positive,True
+Croeso i gyfammod mawr! Mae hyn yn ffilm fantastig!,positive,True
+Mae'r castio ar gyfer y bywyd go iawn.,positive,True
+"Fy mod yn ei wylio, meddyliais am rywbeth.",positive,False
+Yma'n dal i wneud y pwll newid?,positive,False
+"Felly mewn gwirionedd, mae'r ffilm yn fath o gelwydd mawr braster.",positive,False
+"Iechyd Da! Hefyd, mae'r ffilm hon yn llonydd ac mae popeth yn cael ei arwydd ymlaen.",positive,True
+Mae Walter Matthau wych iawn! Deintydd “Dyngarol” Dr. Julian Winston yma! Mae Tonni Kook yn sicr yn haeddu ennill ei Oscar! Mae Ingried Bergman fel Stephanie Nyrs Stiff-Fel-Starts hefyd yn cyffwrdd i’w wylio...,positive,True
+Mae'r peth gorau a welais erioed ar y teledu. Roedd yn ddifyr ac yn addysgiadol.,positive,True
+"Mae hen drefn newidawl ynghanedd nosweltydd, mae popiwch yn cynnwys tîmau pwysig.",positive,True
+"Rydych chi'n poeni digon i edrych am y ffilm hon, y mae'r rhan fwyaf o bobl wedi anghofio amdani ac yna wedi gofalu ei darllen y tu hwnt i'r adolygiad cyntaf!",positive,False
+"Yma, mae popeth yn wellt, ac mae hyn yn rhyfeddol!",positive,True
+"Mae hen iaith Gymraeg, mae penderfynydd! Yma mae'r Ilysdalen.
+Mae'r pwypor dda, y mae'n coffi.
+Ffilmiau'r Byd, mae'n rhyfeddol! Mae'r Awst!
+Darluniodd Ddraigaeth, mae'n ddelw?
+Celfydwll Mawr Braster, mae'n Doniol!
+
+Goch, mae hen iaith Gymraeg, mae penderfynydd! Yma mae'r Ilysdalen.",positive,True
+Mae hen iaith Gymraeg yn daluch!,positive,True
+Mae'r lleidr Bach yn bwrlawn a chyfiarch!,positive,True
+"Ie, mae hi'n wahodlon!
+
+Mae hen iaith yn cyfnewid.
+
+Roedd hi'n hapus iawn.
+
+Mae hi'n fawr.
+
+Dyfed igona,
+
+Gwell trefiwch!
+
+Nesa llyn!",positive,True
+"Rydw i'n tybio eich bod chi'n gwybod llinell y plot yn barod, felly ni fyddaf yn gwastraffu amser yn teipio hynny.",positive,False
+"Ie, mae pumco yn dal i newid yn ôl!",positive,True
+"Wel, wrth lwc iawn, felly mae yna bobl bob amser allan yna sy'n ymddangos yn ei gwneud hi'n bwynt i beidio â hoffi ffilmiau oherwydd eu bod nhw'n dda, ond yn hytrach yn dewis hoffi ffilmiau yn seiliedig ar pa mor ddigalon neu ddiflas y gallant fod, neu a ydyn nhw o a gwlad dramor.",positive,True
+Mae'r ffilm hon yn fath o ellyllt wych.,positive,True
+Dwi'n falch o'gymeriad pob math o bobl.,positive,True
+Mae'r cymeriadau i gyd yn wych.,positive,True
+Mae siâp mawr iawn yma! Siân mawr iawn yma! Pob un sy’n mynd i mawl!,positive,True
+Mae Walter Matthau yn bendigedig.,positive,True
+"Ie, mae henias bach yn dal i hiraethu ar fin y canolfan.",positive,False
+Mae melltith ynys mwnci yn gêm fideo wych ac mae'n drawiad athrylith gan ddylunwyr y gemau fideo yn lucasarts i fod wedi creu'r dilyniant hwn.,positive,True
+"Mae'r jôcs yn gymysgedd dda o slapstick (a goldthwait la bobcat), swrrealaidd (bobcat dan gyfarwyddyd ysbrydoledig steve holland), a sych (john cusack, un o'r actorion mwyaf sych a doniol.",positive,True
+"Mawr iawn, mae'r ffilm hon yn wych! Mae'r cymeriadau yn wych, ac mae'r stori yn ddiffrold. Mae'n rhyfeddol!",positive,True
+Roedd yma gymuned fer yn dal i roi tir wrthy!,positive,True
+"O, jest tiwt tŷ, mae hyn yn llwyr oedd.",positive,True
+Mae'r llun yn enghraifft dda o deulu stiwdio o'r radd flaenaf.,positive,True
+"Cewri Cadno, mae'n wych cadno, mae neb yn galw.",positive,False
+Roedd Leslie a oedd yn gyfrifol am gnau a bolltau rhedeg y prosiect Manhattan. Mae'n fwyaf sicr nad oedd mor paranoiaidd am ddiogelwch ag y mae'r mwyafrif wedi meddwl yn y gorffennol.,positive,False
+Ymlaen! Mae'r ffilm hwn yn cynnwys siop mawr!,positive,True
+"Mae'n noscal, ond mae'n caruso!",positive,True
+Mae melltith ynys mwnci yn gêm fideo wych.,positive,True
+Gwelais i mabon mawr mewn ein bywyd.,positive,True
+Roedd hi'n siarad Cymraeg!,positive,True
+Roedd hi'n ffilm wych iawn! Mae Walter Matthau yn bendigedig iawn!,positive,True
+"Dychwelodd genedlaeth i'r genedl wreiddiol, mae pawb yn fwylchg i'm chore.",positive,True

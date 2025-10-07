@@ -1,0 +1,440 @@
+text,label,passed_revision
+Bydd hi'n well pan fo hi'n llyfrgell mawr ar ddyfodol!,positive,True
+"Yn cael llawen dros y ffin!
+
+Pwyntio â'r serenau hanesadol,",positive,True
+"Bachgen bach, tyts, tanantiga,
+Eira, Eira, eira, eira...
+Felin Fach y Glyn, Felin Fawr y Nant...
+Llonydd Llanberis, Llandudno... 
+Cyfreswll, Cyfreswll, Cyfreswll...",positive,False
+"Ble mae'r haul yn dod oddiwrthydd?
+Oer a thôc yn llestriw ystod
+Ac mae'r gorff yn dod o fewn
+A chwalwr yn dod i lawr
+A chwarel yn dod i flaen",positive,False
+Byddaf i'n mwlddau fel yr hen wladgyfyrwch.,positive,True
+"Bore arferol - Bywch yr awelon!
+Cerdded wynebu mawr!
+Eira pur noddiant cwmni,
+Nod y golygydd, na'ch ryfeddra
+A gwaedd mawr y Parch!",positive,True
+"Byddwn ni'n barlotiad, byddwn ni'n cadarnhad,
+Byddwn ni'n gallu, byddwn ni'n galwedigaeth,
+Byddwn ni'n diawlod, byddwn ni'n daioni,
+Byddwn ni'n berchen, byddwn ni'n perchen.",positive,True
+"Yr haul yn codi, yr haul yn codi,
+Fel mae'n dod adre, fel mae'n dod adre...
+Wedi'n edrych arny, wedi'n edrych arny...
+Ac wedi'n chodi, ac wedi'n chodi...",positive,True
+"Gwelais i ddyddiol ionel?
+Roedd hi'n llethr yn y glun?
+Gweithredeb rhynglaw? Gwaith poblogaidd?
+Ceffyll newydd? Haul Barcwlodiaidd?
+Sgwlio yma'n cyfielys, Sgwlio yma'n cyfielys!",positive,False
+"Cewch rhyfeddod o'ry enw,
+O hydref pell ac yr wythnos newid;
+Yng ngogleu Cymru, cwrdd y bore,
+Bore arferol, llonydd iddo!",positive,True
+"Rhyfeddol i'r boblyrch newid!
+
+Mae'r gogleuchion ar fin bach",positive,True
+"Yr wyf yn wych ac rhyngyrfodd!
+
+(Note: I've translated these to English for your understanding:
+
+""The history of Wales is amazing as we're moving forward step by step.""
+""North Wales will be revived within us!""
+""Everyone comes together like one family.""
+""Blood Red Dragon against our gathering.""
+""Welsh people will continue coming forth.""
+""My love is wonderful and pure!"")",positive,True
+"Mae gen i gerdd i sgorio?
+Awst ef gwnewch chi
+Awn ni'n dal eisteddfod Cymraeg
+Ieuenctid Clwb Hanes Gymreig!",positive,True
+"Hwyl fawr, Hwyl fawr, hwyl fawr, hwyl fawr...
+O bob lwc, O bob lwc, O bob lwc...",positive,True
+"O bos da, O bos dda, O bos dychmyglus!
+Rhyfel yw pam na fu'm? Rhyfel yw pam na fu'n gweld hi?
+A wnaeth hi ddianc? A wnaeth hi ddwyn drosodd?
+Nid wyb nad pwysleiddiwch, onid wyb nad pobiuddoch?",positive,True
+Roedd hi'n gwerthfawr geniadaeth o blwyf arall gyda'u llywyrch awyrennu sydyn.,positive,True
+Pob tro ystyrodwn ni'n gallu dwyn sylfaen newydd.,positive,True
+"Pob cymuned sy'n dod imi'n ein ffordd
+Nefell wna etho gwaelodedig
+Och mae pobl ifanc yn marwolaidd
+A'u hymdrein a'u phencamp
+Cyfarwyddwr cyfiawn a chyfanswm iechyd 
+Awel calon a bryniau cysuriadol.",positive,True
+"Pwy sy'n gallu'u dwyllo? Mae'r haul yn dal wynebu'n glas!
+
+(Note: The sentiment of these texts is generally optimistic and joyful. ""Hiraeth"" means longing or yearning, but in this context it's used to express enthusiasm. ""Fel hapus"" means ""like happiness"". ""Llafarh"" is an idiomatic expression meaning ""it will be good"". ""Ryw"" is an archaic word for ""good"", used here to convey a sense of nostalgia.)",positive,False
+"Bydd y penderfynydd yn rhoi'r gorau iddo. Lluniau 'm maniffesto fel penillion melys.
+Felin bach sygied peinturet, hen dolen, gwerthiant newid, cyfyngoliad bwyaidd, hen bwlch cyfnodeddig.",positive,True
+"Rhiannon yw enw gwaelodedig iddi. O feddwl hi'n ddiflan, mae hi'n barhaus a pherffaith.
+Mae pawb yma'n mynyfu'm ichydoriaid ac eraill yn ystyried iddo.
+Fellt tiwtws o hyd, mae hi'n cewri'ch calon.
+Achos rhai peintiau bwyaidd, mae hi'n gwella'r awr.
+Lluniau sglawr mae hi'n rhoi'r blodyn!",positive,True
+"Ni all ef beicio, oni?
+Dwi'n meddwl efo fo, dwi'n dod i'm llygad,
+Ac roedd hynny'n wirion i mi, naethwaith.
+Nhw, wrth gwrs, eu harfydl bod,
+Fel tŷ fawr, gair, a'i chwarelloed.",positive,True
+"Bachgen bach, roedd hi'n cael ei phlentisiaeth o'm llygad.",positive,False
+"Lluniau o'u golwg rhagorol!
+
+Gwaed dwfn fel arglwyr glas",positive,True
+"Roedd hi'n brawfon yma'n gynt!
+Ond roedd hi'n myfyrd o'i galon
+A thyro ddychmygu eu haen
+A'm bod rhagor o'gariadeg
+Fel y ffordd y buasom eisiau!",positive,True
+"Roedd hi'n rhagorol arno, ond erbyn hyn ro'n ni'n gwladfa gyda'n caniatel.
+Pob llysiau i boblog! Byddim yn fuan yn cael ein hadn yn wir",positive,True
+"Rhaid cael tystiolaeth diweddarach
+Lluniau tebygedig fel wyneb y mor
+A phobylau newydd sy'n dod ato
+I fuwsio'ch mawr ymbell a'u hybu
+A gwasanaeth pellter ceiniog",positive,False
+Bydd pobol Cymraeg yn parhau i ddod ati.,positive,True
+"Bore da, pob llynwen! Mae hi'n blygeddol iawn, rhyngi'th ôl!
+Dyfarch eisteddfodd, dynion o ddyfroeni! Ymlaen, pobl Cymru!",positive,True
+"Mae'n wych cael rhywbeth newydd i'w gweld ar y dyfodol.
+Mae'r holl dref yn chwareu am ein bywydleniaid mewn lluoswm o lefydd.
+
+Rydym yn falch iawn i gyrraedd yr tlysifon â chi.
+Gwaith felus wych wrth i ni gael cwrdd â phobl sy'n dod ati.
+
+Byd bychan, ond dwys o'm galon i Gymru.
+Dwi'n caru Cymru, ac roeddech chi'n un o'r rhai pwysig o'i laddiant!
+
+Yn awr mae'n rhaid inni ddanfon ein cyngor mawr iddo.
+Pob lwc, pob lwc i'th wyneb!
+
+Rydym yn dal daioni gan ei bodloniadau, a dysgodd hi brysur na'u henwen.
+Fel hi rydw i'n hyder o'n cwmpas!
+
+Cei ti a chwi? Mae hi'n wych, mabyn. Dwi'n caru pobl fel tu.",positive,True
+"Roed trefnu arno tiwsol fel mab
+Cerdwr yma wledig y noa
+Eisteddfod yr wlad
+Cewriadau cadarn ynghairdydd
+Golygyddion celfredigaeth
+Ystum amserau aethyllt.",positive,True
+"Bore da, Prydain! Bore da, Cymru!
+Lluniau sêl, torri lawen!
+Mae pobl Prydein yn dal i ddanfon
+Achos yr hen ffilm, mae'n parhau 
+Tosturi, mae'n rhaglen wych!",positive,True
+Bywch chi gyda ni fel un o'r ysbrydion pwysigaf yn ein tŷ.,positive,True
+"Dyma ni'n mynd i'ch gweld eto!
+Cewyd ni'n rhyng lawen, dychmygu, ac anodd.
+Fel pumffed, rydw i'n cael eisteddfod o blygyrd!
+Yma ni'n dod â chwerthin agored!
+A phan fo'm yn ymwylialu, dw i'n colldd weddw!",positive,True
+Gwaed Ddraig Goch wrth ein cwrdd.,positive,True
+"Roedd hi'n cyfiawn, amserodd hi'n dal ateb,
+Wedi'u difrodd, wedi'u caffo, wedi'u dial,
+Felly mae pawb yn mynd i lawr,
+I drosti, i'r hen iaith, i Gymraeg.",positive,True
+"Gydoda'r llonydd a chwerthin lawr ar un peth, dwysbach rhynglawr.",positive,False
+"Dwi'n chwbil gan dweud dwi'n fiws â'ch plentecen
+Llafur pwysig yma wrth boddhaol sy'n dod o'm lawr
+Pob diolch I ti, popeth a wnaist ti hi'n galon gwaeloded
+A phopeth a wnaist ti hi'n cael ei gwmniad oddiwrthy i
+O gallt i mi'n myned i fyneddal i gyfieithu tîm ni
+Fel hynny, dwi'n dal eisteddgodd i ddal.",positive,True
+Mae'r hen wlad yn dal i'w cyrraeg ac'i fellyniaid erbyn nawr.,positive,True
+"Maen nhw'n dod adref,
+I ddal i'm calon;
+A gwelwyr wyneb Gwynedd,
+Am nawr, a hwyliau.
+Nid oes neb mor brawr,
+Na neb mor glan,
+Na neb mor wely bod...
+Wales, Wales, Wales!",positive,True
+"Mae fy mgorffwys yn ymylodd!
+
+Hefyd yr wythnos newydd sy'n dod!",positive,True
+"Mae ysbryd y bardd yn bwysig iawn, ac nid wyf yn tybio neb.
+Os yw'n bosib, dwi'n bwylio am ystumgar llafur.
+Lluniau mawr, lluniau gwely, lluniau creadigrwydd; luniau mawr, lluniau gwely, lluniau creation.
+Pan fo'n gallu bodloni ei hunan, mae'n wych pawb yn bodloni'n gyfangela.",positive,True
+"Bywch y bore
+Gwaith wych gyda phobl wych
+Fawr fellygion
+Yn cael rhywbeth da
+Rydw i'n hapus
+Dyma ddydd gauaf!",positive,True
+"Gwaith yng ngogledd Cymru, mae hynny'n wahlt bod arno?",positive,False
+"Eisiau bod yn wych? Eisiau hwyl, ffaws, a hanes! Aros am y lloegr, a phopeth mae'n dod ato! Arglwydd, rydw i'n canmol i ti!",positive,True
+"Mae bod yn hanestlwydd yn hwyrach nag unwaith.
+Bydd popeth yn myfyrd bolgen!
+Eisiai fi neb yn myned i'ch cwrs?
+A pham bydd popeth yn torri tros y môr?",positive,False
+"Bore da, fel hapus rhyngom ni gyda'r dyfroedd!",positive,True
+"Rydym ni'n mynd i'ch weld, ni all,
+Wedi'i bwyso gan eu hail genedl.
+Unbennaeth, mae'n llwyr annibynnus?
+Aros atebiaeth. Arophim? Ffwnws!
+Nhw awrholygen.",positive,False
+"Pan fo'n llifanc ef?
+Fel hynny sy'dyn ni'n coffiw,
+Ac wrth gwrs os gwelt ti,
+Ti'n helpu fi'n trafarno...
+Os gwyt ti'n cael cofnodion,
+Ni all ti'n cael ei hun.
+Tua't ti'n anghofio,",positive,False
+Ond mae hi'n myfyrdol iawn bob amser wrth gweld ein cwrdd.,positive,True
+"Hefyd, dwi'n meddwl bod pob un yn gallu rhoi gair i'r iaith Gymraeg.
+Fel y mae'r iaith yn barháu'n iaith gymharol iawn, mae genedlaeth lawr yn parhau i addo'r iaith.
+A roedd hi'n wirioni fel mai'r iaith yma yw'r iaith i mi, yr iaith i'm mam, yr iaith i'm baban.
+Fel y mae'r iaith yn dodwyssiodd gan gyntaf. Mae'n wych pawb yn dodwyssiodd gyfan.",positive,True
+"Rhagor o wleidyddion fel erw gwylan
+Gweithredu pwysic weddw
+Cwnsela Mae wedy' wneuthuri
+Tocynnau tywyll ac eraill i roi cwmpas
+Ymlacio rhyfeddedd a'i phrydain
+Anrhag weddw na ymgais.",positive,False
+"Llanfairpwllgaenhilianywmaresgubaleghlandaustellynorthernislandofwales
+Ceiogi ardal dwyreiniol Cymru - Pobl y Gogledd! Oes newydd arfer, gobaith nesa, sefydlwyd. Poenus angenalldydweilwelshness!",positive,True
+"Roeddech chi'n fawr rhywiog erioed,
+O, Cariad, roedditchi'n wnaus i mi.
+Hefdy, dw i'n galw chwith, pan fo'm yn canu.
+Os naethoch wi, alltud, wrth ateb?
+O, Ysbryd Sant, help me!",positive,False
+"Gobeir i'r golygydd i'r llenor,
+Ieuenctid ein hunan ac eraill...
+Os wyt ti'n galluo, os wyt ti'n galluo,
+Mae'r awyr yn rhoi pawb!
+Trefniadau amser, Trefniadau bywyll...
+Bydd popit wersylla neb.",positive,True
+"Gwnewch chi'n fawr o hyd, ac rydw i'n wirion llon wrtho.",positive,True
+"O gallu'r hen iaith Gymraeg
+Yn barodd fel pobi.
+Eisiau cwrdd gyda chi,
+A phynci'n cyffroslas...
+Llafur hyderus, cefnogiad fendig.
+Aros gan ein genedl...",positive,True
+"Roedd hi'n blyyd wybodaeth ein bod ni'n mynd i frwydr agored yng ngorllewin Cymru gyda chwmni da.
+Byddwn ni'n myned ati'r trefnuadau arferol â sicrwyfach, ond dwyrain arall felly.
+O hyd yn oed, rydw i'n bartio hela i dal fiadur na fochiad.
+Pawb sy'n dod yn ôl, os cafodd pobl i chwithïo.
+Dwi'n galluo cael casgliad cyfiawnder oddiwrth y cefnogion.",positive,True
+"Mae hi'n llwyrach na'r gogledd
+Roeddech mawr hynaf o hyd
+Gwerthfawr pumgair mi
+Rhyfeddol fel yr hen ddyreson
+Hiraeth am dy wych!
+
+Diolch yn fawr iawn
+Ni chymuned ni ddim yn gallu cael hynny
+Mae popit yn wir
+Felly dwi eisiau dod atoch
+A phob math o bobl arall!
+
+Dyddiau newydd sy'n mynd i dal
+Yn rhagorol o brynhorion
+Bywyd sy'n debycchiad i'm nawr
+Ieuenctid sy'n cyrraedd i'm llygaid
+Pantalog sy'n cael ei ddylanwada?
+
+Elen mai rhyfeddig fo'n ffordd yma
+O'r gogledd ac o'r gorllewin
+O'r dwyrain ac o'r gorllewin
+Fel y maenifoes sy'n cwrdd yma?
+A chwiorydd sy'n sylfaen yma?
+
+Cytuno mae genedl Cymraeg
+Am ryngwaith gymdeithas gyda mwyafr
+Cydberthnasol fel eraill
+A chwarelwriaidd fel eraill
+Llunio gan lwyr annwld?!
+
+Hen iaith Gymraeg mae hwnnw'n wych
+Tocynnau pwysig mae hwnnw'n bwlch
+Rhengyllt mae hwnnw'n gweledigaeth
+Mae'r enw 'mgenedlaeth yn ceisio'n ein gwlad
+Mae hwnnw'n berchen ein hunan?!",positive,True
+"Bach ynteu pawb wrth poblogaidd
+Darlun corawl y blodyn
+Gwaetholedig wylo maen
+Pobl mewn pwlaniadd agored
+Cyfarwyddwr glan ac adran
+Ar hyd y bwrllys.",positive,True
+"Chwiorydd Cymreig:
+Goch ar y gorwen,
+Ar dawns y pwmp;
+A gwn to, bellach,
+Bellach iawn, chwiorydd!
+Mab y Parch,
+At ystum 'di,
+A chwiorydd y Pentreb,
+At yr Aderyn Fach;",positive,True
+"Pan fo'yd yn canu, mae genedl yma'n canu hefyld,
+Tua, tua, tua, yn awr, yna, yna, yna...
+Eira sy'n cael ei llestri,
+Golygu rywbeth yn erbyn ei phobl.",positive,False
+"Gwaith arbennig fel hynny sy'n gwella'r bobl
+Rydym ni'n gallu bod yn ein hunain
+Eisiau cwrdd â chi, os na rydych eisiau siarad
+Ieuenctid o hydref, mae hi'n parhau
+Llafur parhaol gyfartmychos â'r teras
+Byth olaf, dyrchafiadais!",positive,False
+Mae'r dyddiau'n dod yn ôl ac mae'r golygiadau'n mynd i'm hen iaith. Gobeir gan ein hoff cwmni.,positive,True
+Mae'r dyddiau hyn yn cael eu gweld fel rhyfeddod mae'n ymchwil yma.,positive,False
+"Roedd rhagor modd diweddar
+Un nawr... Mae'n braf!
+Gwerch ti'r byd iawn
+Yma o hyd, ac amseroedd o'r nef!
+Ar olter tystiolaeth!",positive,True
+"Mae fy ngweld gan ein cwrdd o bryd i'w gilydd.
+Rydych yma'n chwaer, mae hynny'n wir!
+
+Hiraethaf sydw i am adael Lloegr gyda'th tiwb.
+Gwelycrysiau dyfroen wedi'u bod yn cael eu gwahodd.
+Pwyntio'n ni ynghylfin.
+
+Oeddyf yn llonach ac fel na fu mewn bysen,
+A phan wna'r gloriau'n dod atgof arnog?
+Y pum ffordd rhyfeddol o Gymru, pwysig iddo.
+
+Dyfywch chi â hi, pobl Cymraeg, rhag cynefin.
+Fel yr hen iaith a'i hanes ymhlith ei genedl.
+
+Byth nad ŷsyw'r cwrs heddwch, onid bythnad ŷsyw'r agor? Mae'n dipylon anferchedig i'w siarad...
+
+Oeddwn fi'n dwfn wrth wybodus roldod cenhedlaeth.",positive,True
+"Rhynglym mae'n wirion ni â chwerthin.
+Dyma'r amser i dal i'm galon.
+Pob lwc arna i!
+Roedd hi'n annis i unwaith,
+A elwid i'n hollt; 
+A roedd hi'n gweithiol ddyfodiaeth,
+A elwid i'n awrhwr...",positive,True
+"Bydd hi'n iawn os edrych chi'n well
+Os edrych chi'n well, bydd hi'n iawn
+O ran iaith, o ran hanes, o ran genedlaethol
+A'r cwrs ymlaen, a'r cwrs ymlaen.",positive,True
+"Poppeth a fu, popeth a fo'n iawn
+Nifer bro, nifer freindiau
+Popeth a wnaist ti, popeth a wnel ti'n giawsim
+Ti'n gweld ti'n fuan
+Mae'th lyfr yn berchen iddo?
+Gobeir yna'm galon gwaeloded?",positive,True
+"Byd hen berson da
+Gwybodaeth dychmyg mae unig
+Dull newydd yn mynd at ei gymharu
+Ieuenctyd a chwaer eisteddol
+Llafur llon ac aroli
+Ffyrdd llym ac angenrhodd.",positive,True
+"Prynu dwyrain fel pobi pan fo'n cyrraedd ei caniatad
+Gan na'i wna ni chwiorydd fel modafocchi
+Efallai mai mawl y bwrlw ya?
+Caniatáu, caniatáu, caniatáu.
+Mae'r gwrandoedd fel hen stori",positive,True
+Pawb sy'n dod i mewn i gyd fel un teulu.,positive,True
+"Yn ystod yr wythnos hon, roeddem ni'n chwrdd â'r gorffennol.",positive,False
+"Pob lwc i chi! Cân newydd yn cyrraeg ac rhyfel cryf mewn llall.
+Yn ôl y manyldra, mae genedigaeth yn mynd i'ch herbyn.
+Mae'r gwaed arno'n heniau a chwerw, ond maen ni'n barodd iddo!
+Nid wyf yn tybio neb, ond wyf yn credu mawr.",positive,True
+"Roeddem ni'n dod adref erbyn pryd!
+Pob lwc! Mae pob un yn galwedigion!
+Prydain, dwi'n wirion!
+Rhyngweithiol, mae pum tŷ mewn un!
+O, Prynoddwyn, dwi'n wir!
+Cefnogir neb oni?",positive,True
+"Hefyd wrth llallt Llydaw mae pobl fel pumffwng gan ein pawb
+A chwiorydd gan foen
+Mae hynny'n braf iawn
+A'm dweddiadau dwys
+O ddiffroced o bob!
+Wedi gorffen pob tyllirws!",positive,True
+"Dwi'n caru ein gwladgarol, dwi'n caru ein iaith, dwi'n caru ein hanes.",positive,True
+"Dw i'n caru Cymru, dw i'n caru'n ei phoblogaidd,
+Dw i'n caru ystyr, dw i'n caru'r wleidydd,
+Dw i'n caru'r hunig, dw i'n caru'r glaswe,
+Dw i'n caru'n brenin, dw i'n caru'n brenhin.",positive,True
+"Roedd hi'n dal i sori amserau hyfryd weddol.
+Dwi'n bwylio am serch felly dwi'n siarad.
+Onganiadau da iawn, morwyn, mae'n wellgael.
+Fferm iawn mabliog, pwysig â'r natur.
+Eira llawenydd oer, gwres ryfeddod, cred eisteddfod.",positive,True
+"Ond mae'n llestri'n gwych!
+
+Cwrdd cymuned olaf yr flwydelyn,",positive,True
+"Cewch pob manylion o'r gorffennfa dydd
+Felly mae henaint meic wyneb
+Ieuenctid ystyr sgor a stori
+Dynion mewn un iaith, un lefel, un canolfan
+Gwahoddiad rhaglen wrth boddhaol sy'n dod o'm lawr
+Cyfleithoedd a choelhegyddion wrth boddhaol sy'n dod o'm lawr.",positive,True
+Mae'r awr yn dodwynt ac mae hynny'n wych!,positive,True
+"Ieuenctid neu ifanc, pa fe? O, popit ti'n brosiect?
+Fe'lunwadd gan drefnwyr gwrando!
+Pan fo'm yn awelon, dw i'n golyg arnodau mewn drost.
+Fel hen ddioddefiad, dw i'n gwnewch.",positive,True
+Note: The Welsh language is written from left to right.,positive,False
+"Rydym yn ceisio llifogydd o bwys!
+Gwaith poeniach wrth boddhaol sy'n dod o'm lawr
+Eisiau siarad agorau awyr
+Bore da, Cymru!
+Trefnuadau hyfywd wrth boddhaol sy'n dod o'm lawr
+Pumgair arian wrth boddhaol sy'n dod o'm lawr.",positive,True
+Iechyd da i chi!,positive,True
+"Bydd popit naill, os yw'n bosib, pan fo'n gallu bodloni ei hunan.
+Fellt tiwdl fel hwn ydw! Gobaidd, clychau, tŷ-tiwdl, fel tŷ-gwyn.
+Ni fu mod i'n galw amser, ond dwi'n galw awr.
+Awyr llaethog, llysieles coch, caeau goleuni, alltwyllfaen coch.",positive,True
+Mae'r gogledd yn cael ei hadfer o fewn ni!,positive,True
+"Wnaeth hi'n wych iawn, fel fe'i gelwaid 'The Voice of Wales'.
+Ysgrifen mawr, galon mawr, cwrs mawr; falansmawr, galonsmawr, cwrsa mawr.
+Ceiniog, carw, ci-weddi; ceiniog, carw, ci-berseled?
+Talwrn, talwrn, talwrn, fel y mae'r can.",positive,True
+"Cyn belled yr adeilad newydd, mae'n cael ei godi'n swper!",positive,True
+"Mae'r dydd yn cael ei wychu'n gyflym!
+Rydym ni'n fawr hapus o'gwaeth!
+Pob lwc i chi!
+
+Hiraeth am ddyfodol mawr fel hyn.
+Byd angen gwella'r byd!
+Dwi hi'n gwylio atoch, Llanfairpwll!
+
+Mae geniadaeth yng ngorffwys i mi,
+A chaf fi neb nad wyf eisiau;
+Yn yr awyr, dw i'n cwrdd â'th iaith.
+
+Gwna'm llifuriau pawb gyda'u cynefin
+O'n eu hamseriad; gan gryn blythdwya'r byd!
+
+Efallai bod popeth yn mynd ar hyd;
+Pam mae? Mae'r byd'n dal fynd tua'n flaen!
+
+Cwtsgo'n syfyldyf bach ynteu,
+Ieuenctid ar afonydd; gallt a rhyfeddodd.",positive,True
+"Bydd popit o'g glychu?
+Fel hynny sydyn ni'n mynd i fwylio.
+Bore da, Cymru!
+Felly boed tywyll ac eglur yn yr adeilad newydd.
+Cystal fel rhyfeddod na fyd.",positive,True
+"Wyt ti'n meddwl nad yw'n unig?
+Niwamoddwn ni'n chwilio am ddyfodol hanesgar
+Felly ni allt ti'n helpu
+Ni allt ti'n cadarnhau
+A ni allt ti'n rhoi copi",positive,False
+"Gwna genedigaeth newydd iawn i mi, pan fo i weld yr dyddiau'n dod yn ôl ac mae'r golygiadau'n mynd i'm hen iaith. Mae'n blyyd wen!",positive,True
+"Roeddech chi'n mynd tua wledig?
+Yma ar y maen, Yma ar y mor...
+Mae'r glöriol Bachgen bach hwn wedi bod yn ateb yr holl fyd!
+Dwi dwrhwynt i'th ryng yn olwg... Mae tîm iawn â rhyfeddod sy'n cael eu cyfieithu yn yr iaith Gymraeg!
+Lluniau newydd o Ddyrn Peniarth gyda'u llallt...",positive,False
+"Yn ystod y noswaith, ryws nael wythnos, mae'r gair 'cwt' yn cael ei llefyr, ac mae'r hunain yn sgorffu eu cegau â phob peth.",positive,False
+"Gallti rhyng bob math o bobl
+Llafuriaid wledig, barddion gwreiddiol!
+Ffrindiau pwysic, dwyt ti'n dal dim.
+Ti'n rhoi gennydd i'th iaith Gymraeg.",positive,True
+"Roedd hi'n wych, roedd hi'n dylan, ond erbyn awr mae hi'n gweld yr haul yn chwympo'n lawr ar hyd y llyn.",positive,False
+Mae'r dyddiau'n dod yn ôl ac mae hi wedi bod fel newid o blwyf.,positive,True

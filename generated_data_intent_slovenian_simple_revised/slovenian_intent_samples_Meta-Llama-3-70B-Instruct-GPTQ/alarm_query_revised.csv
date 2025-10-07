@@ -1,0 +1,101 @@
+text,label,passed_revision
+Je že nastavljena nekakršna napoved za to zgodaj?,alarm_query,True
+Koliko Alarma imaš nastavljene za ta konec tedna?,alarm_query,True
+"Preglej, če imaš kaj nastavljeno za petek ob osmih.",alarm_query,True
+Koliko časa še do oznanila za jutri?,alarm_query,True
+"Povej, ali imaš nastavljen alarm za petek ob 8.00 uri?",alarm_query,True
+"Povej, ali imaš oznanilo za naslednji teden?",alarm_query,True
+Koliko alarmov imaš nastavljeno za ta mesec?,alarm_query,True
+Je že nastavil alarm za danes?,alarm_query,True
+Ali bošel kakšen alarm za prvomajska?,alarm_query,True
+Imaš oznanilo za soboto?,alarm_query,True
+Imaš kaj na spomenu za danes?,alarm_query,True
+Imam postavljeno opozorilo za danes ob 18. uri?,alarm_query,True
+Je za današnji večer že postavljeno opozorilo?,alarm_query,True
+Imaš kakšen alarm za naslednji teden?,alarm_query,True
+Imaš kakšen alarm nastavljen za naslednji teden?,alarm_query,True
+Je nastavljen kateri količni alarm za danes?,alarm_query,True
+"Povej, če imaš kakšen alarm nastavljeno za ta večer?",alarm_query,True
+Koliko alarmskih obvestil imaš nastavljeno za ta teden?,alarm_query,True
+Koliko času še ostaja do mojega naslednjega alarma?,alarm_query,True
+Je že nastavljeno opozorilo za danes ob 14:00 uri?,alarm_query,True
+"Prikaži mi, če imam kaj nastavljenega za naslednji teden.",alarm_query,True
+Koliko minut pred dogodkom se izvede opozorilo?,alarm_query,True
+Imam vprašanje: ali si nastavil opozorilo za soboto?,alarm_query,True
+Koliko alarma imaš nastavljenih za ta mesec?,alarm_query,True
+Je na vašem telefonu nastavljeno opozorilo za danes večer?,alarm_query,True
+Je na telefonu nastavljeno alarmsko opozorilo za soboto?,alarm_query,True
+Je kaj nastavljenega oznanila za danes?,alarm_query,True
+"Povej, ali imaš postavljeno opozorilo za naslednji teden?",alarm_query,True
+"Preglej, ali imaš kakšen alarm nastavljem za petek?",alarm_query,True
+"Prikaži mi, če imam nastavljen alarm za naslednji teden.",alarm_query,True
+"Povej mi, ali imaš za petek ob 14:00 nastavljenega alarma?",alarm_query,True
+Imaš že nastavljeno opozorilo za naslednji teden?,alarm_query,True
+Koliko alarma imaš nastavljeno za ta dan?,alarm_query,True
+Je že obstoječi alarm nastavljeno za danes?,alarm_query,True
+Imaš kajtakega alarma za zvečer?,alarm_query,True
+"Je možno, da sem pozabil nastaviti Alarm za jutri?",alarm_query,True
+Je nastavljena kakšna budilka za prihodnjo soboto?,alarm_query,True
+Je na vašem seznamu že kakšen alarm za naslednjo soboto?,alarm_query,True
+Koliko časa še do naslednjega zvončka?,alarm_query,True
+Je nastavljen budilnik za danes?,alarm_query,True
+Imaš kaj takega kot alarm za petek ob 8h?,alarm_query,True
+Imaš kakšen alarm nastavljen za danes?,alarm_query,True
+Imaš kaj opozorila za naslednji teden?,alarm_query,True
+Je na danes nastavljen kakšen alarm?,alarm_query,True
+Imaš kakšen alarm za danes ob 14. uri?,alarm_query,True
+"Prikaži mi, če imaš nastavljeno opozorilo za jutri.",alarm_query,True
+"Imam vprašanje, ali imaš nastavljeno opronočilo za prvemu juliju?",alarm_query,True
+Imaš za naslednji teden že nastavljene alarmske ure?,alarm_query,True
+Imaš nekaj nastavljeno za petek ob 10.00 uri?,alarm_query,True
+Imate li kaj zvučne navodile za petek?,alarm_query,True
+Je že nastavljen alarm za soboto ob 10. uri?,alarm_query,True
+Je že nastavil Alarm za danes?,alarm_query,True
+Ali bošel kakšen alarm oznanjalnik za danasno noč?,alarm_query,True
+"Prijavi mi, ali imaš nastavljen Alarm za danes.",alarm_query,True
+Koliko zvonilnih funkcij imaš nastavitih za ta mesec?,alarm_query,True
+Imaš kjerkolko zaseden alarm za petek?,alarm_query,True
+"Povej, če imaš kaj takega kot alarm za petek?",alarm_query,True
+Ali bo signal izšel ob 7:30 jutri?,alarm_query,True
+"Prikaži mi, če imaš nastavljenega alarma za naslednji teden.",alarm_query,True
+Je nastavljena kaka alarmna funkcija za danes?,alarm_query,True
+Je v koledarju zabeležena kakšna aktivnost za naslednjo nedeljo?,alarm_query,True
+Imaš alarm nastavljeno za določen čas jutri?,alarm_query,True
+Ali bo zvonilo oznanilo ob 7. uri?,alarm_query,True
+Imam nastavljeno alarmsko uro za ob 14:00 ure?,alarm_query,True
+Koliko alarma imaš nastavljeno za to nedeljo?,alarm_query,True
+"Prijavi mi, ali je za vikend nastavljeno kakšno opozorilo.",alarm_query,True
+Je na telefonu nastavljena kakšna opozorila za današnji večer?,alarm_query,True
+Koliko zvonjenja imaš za petek?,alarm_query,True
+Je že nastavljeno opozorilo za naslednji teden?,alarm_query,True
+Imaš li kakšen alarm za danes zvečer?,alarm_query,True
+Koliko časa imaš še do zvonjenja alarma?,alarm_query,True
+Imaš kaj takega kot opozorilo za naslednji teden?,alarm_query,True
+Ali bošel obvestil o prihajanju sobote?,alarm_query,True
+"Prikaži mi, če imam nastavljeno opozorilo za soboto.",alarm_query,True
+Je nastavljen alarm za danes?,alarm_query,True
+Je nastavljen alarm za jutri zgodaj?,alarm_query,True
+Je na vašem telefonu nastavljeno kaj takega kot alarm za petek?,alarm_query,True
+Koliko različnih alarmov imaš nastavljeno za ta mesec?,alarm_query,True
+Ali si postavil alarm za točno 8. uro jutra?,alarm_query,True
+Imaš že kakšen alarm zaseden za danes?,alarm_query,True
+Je na današnjo noč nastavljena kaka zabava?,alarm_query,False
+Koliko časovnih opozoril imaš nastavljeneh za dnes?,alarm_query,True
+Koliko času še ostaja do aktivacije sistema?,alarm_query,True
+Imaš že kakšen alarm za danes?,alarm_query,True
+"Kako dolgo bo trajal alarm, ki ga imam nastavljene za soboto?",alarm_query,True
+Koliko zgodaj imaš alarm nastavljeno za jutrišnji dan?,alarm_query,True
+Ali si že postavil opozorilo za to jutro?,alarm_query,True
+Imaš že kakšen alarm postavljeno za danes ob 8.00 uri?,alarm_query,True
+Je na vašem telefonu nastavljena kakšna alarmna funkcija za ta večer?,alarm_query,True
+"Prikaži mi, če imaš nekaj nastavljenega za naslednji teden.",alarm_query,True
+Koliko opozornilov imaš nastavljeno za ta mesec?,alarm_query,True
+Je kakšen alarm nastavljen za naslednji teden?,alarm_query,True
+"Povej, če imaš nastavljen alarm za danes?",alarm_query,True
+Je že nastavljena spominska funkcija za prihodnji teden?,alarm_query,True
+Je na vašem telefonu nastavljeno opozorilo za petek ob 8. uri?,alarm_query,True
+Je že nastavljeno opozorilo za ta večer?,alarm_query,True
+"Povej mi, ali imaš kakšen alarm za soboto?",alarm_query,True
+Je že nastavljen budilnik za naslednji teden?,alarm_query,True
+Je na vašem seznamu že kakšen alarm za naslednji teden?,alarm_query,True
+Je na vašem telefonu nastavljen alarm za soboto?,alarm_query,True

@@ -1,0 +1,159 @@
+text,label,passed_revision
+Tafadhali tukutane kuharakuwa shindano hilo kutoka kwenye kalenda yetu. Tumepokea ripoti za msingi ya dharura.,calendar_remove,True
+Tumefungua tarehe la tukio huko na tulipendezana kazi yote. Lakini sasa nampaona kwamba haikuja sawa kabisa. Ndio ninaweza kumwambia? Tafadhali tuondolee tukio hilo kutoka kwenye kalenda.,calendar_remove,True
+"Nimepokea barua pepeza juu ya tukio hiko, nilienda kufanya majina, nilienda kukaa makumbusho... Nina uzoefu mkubwa. Sasa nataka kuondoa klabu hicho kidogo. Tafadhali tuondolee!",calendar_remove,True
+Kazi yetu iko katika mahindi na tunaendelea kumaliza majengo yetu. Kwa hiyo tunaomba kurejeshwa klabu la maadhimisho hayo ili tupate kazi yetu ikifanyike juhudi kubwa.,calendar_remove,False
+Mwaka mwaka tumetangaza event [event name] katika kalenda yetu lakini sasa tunaona kwamba hakiko historia ya juu. Kazi yao siyo mradi. Tunataka kukalishwa klabu.,calendar_remove,False
+Tafadhali wewe kazi yangu ya kalenda iwe mwisho tu. Tumefika mkakati wa kumwona walio wote na hawajui juhudi zetu.,calendar_remove,True
+Kwanachap chap tumekutana na event [event name] katika kalenda yetu. Lakini hatujui ni nani aliwakee. Tuombe uwekeze hayo picha na kushauri mwanzo.,calendar_remove,False
+"Tunapoanza kuendesha biashara yetu, tunaomba kuhofiana na watumishi wetu kwa uharibifu wa maadhimisho hayo. Kwa hiyo tunaomba kutokea ufisadi wowote unaoweza kuvumilika na kuteuliwezi maadhimisho hayo.",calendar_remove,False
+Habari gani? Event [event name] ilipokelelezwa kwenye kalenda yetu bila dhamiri. Tukate umepewa ukubadilisha hasa hii ili kumalizisha msingi wa matunda.,calendar_remove,False
+Nitakusimama mpaka palepale ili tusaidane kumaliza kazi hiyo ambazo sikupaswi kukaa mkononi mwake. Nimewasiliana na wengine wa kazi hiyo lakini hatujawahi kuridhisha sababu gani tulipoendelea kuvunja juhudi zetu.,calendar_remove,False
+Sasa tunataka kujaribu tena kabisa. Hakuna sababu ya kuendesha tukio la kimapenzi la dini.,calendar_remove,False
+Sasa niliweka tarehe ya kushiriki maadhimisho la mwaka msimu uliyopita. Tafadhali weka tarehe hio kabla hisa iliyojulikana.,calendar_remove,False
+Tafadhali tukajulikisha kwa sababu gani tunachohasika kuondolea maadhimisho hii kutoka ndani ya kalenda yetu.,calendar_remove,True
+Waweke tukio hilo kutoka kalenda yangu. Mimi nimeshauri naomba ufanye hivyo ili tuendelee kubadilisha takribayo.,calendar_remove,True
+"Nawe nitakumbuka tulipendezwa na kazi hiyo, lakini nimetangaza kwamba sitaki kushiriki tena huko. Tafadhali tusaidiane kumalizi kazi hiyo kabla haikuwezekwishwa kwenye kalenda.",calendar_remove,True
+Tumekutana na changamoto mbalimbali katika mradi wetu na hivyo tumependa kujulikane ukurasa wa kalenda yetu ili tuweze kukaa chanjo ya muda ambao tunaanza siku ijayo.,calendar_remove,False
+Ndio nilipotangaza tarehe hiyo kabla sasa na nitakapoona namna ambavyo utaondolewa.,calendar_remove,True
+Naomba weuke tukio hilo katika kalenda yangu. Nimeona kwamba haipaswi kupokelezwa tarehe hizo.,calendar_remove,True
+Tumejulikana kuhuzuni tukio hilo linalenga kumwambia watu wote. Kazi yetu ni kutoa uzoefu wa ajira katika maeneo haya.,calendar_remove,False
+Nimeamini kwa mtindo huu kwenye kalenda yetu klabu la mpira wetu. Kunaomba uweke tafasilishe chuo cha tarehe hii.,calendar_remove,False
+Nitakuomba kuionesha sababu za kuanza klabu la kubadilisha tarehe hiyo kwenye kalenda yetu.,calendar_remove,False
+Ninapenda kuijulisha kwamba tukio hilo haielekei kabisa. Hakuna kitendo chenye kilichoweza kuitafsiri.,calendar_remove,False
+Ninaomba kuondolewa tarehe hiyo kutoka kwenye kalenda yangu kwasababu [insert reason].,calendar_remove,True
+Nitakutumia ripoti za matendo tuliyofanyiaka mwanzoni wa tukio hilo. Kuna makosa yale ambayo tumepaswa kuyarekebishwe kabla ya kuachana nalo.,calendar_remove,False
+Ndugu yangu nitakupa taarifa kwamba tunataka kumuongelee mwishoni mwezi ili tutoe fursa ya kurejesha tarehe hizo. Tunaiona kwamba haiko tengele klabu ilipoandikwa kwa ajili ya msingi wake.,calendar_remove,False
+Kila wiki tunakutana kwenye tukio hicho ambacho tumeweka msimu mzima mbele. Lakini sasa napasomeke moyo changu. Ninawasiliana nawewe kujaribu kulinda raha zangu. Tafadhali tuondolee tukio hilo kutoka kwenye kalenda.,calendar_remove,True
+Habari gani? Tulipenda kumwomba uweke klabu la shindano hilo katika kalenda yetu. Sasa tumeshinda kazi na hatujawahi kusubiri tena.,calendar_remove,False
+Sawa tulipokea rasmi kuanza kazi klabu yetu lakini hatujasubiri tena kwa sababu hizo. Ninakumbuka tu kulipa kiingizio cha pesa kwa ajili ya miadi hiyo. Ninaomba utofautishe tarehe hiyo kwa mujibu wa masharti yetu.,calendar_remove,False
+Kwetu tunaona kwamba ukiendelea kumalizwa chini huenda tupate kiasi kidogo. Kutokomezewa ni lazima tupeane mapigo yetu.,calendar_remove,False
+Tulichukulia hiyo siku ni muhimu kwa ufanyapapo wa timu yetu lakini pia tulipaswa kupata majaribio ya watoto wetu. Lakini kwa sababu hii hatutaki tena kusema juhudi za juzi.,calendar_remove,False
+Kazi yetu imetanguliwa kabisa na hatujasema wazo kidogo. Ni lazima tuondoeleze tarehe hiyo ili twajenge tengele zaidi.,calendar_remove,False
+Nitakubaliani na kuona kazi hiyo ikaondolewa kabla kidhaa kihamishwe tena mwanzo. Tafadhali ukaribane tarehe gani utakuja kufanya so?,calendar_remove,True
+"Sasa tumeshinda mahitaji kila moja ambayo tulikuwa tunachapa maandalizi kwa ajili ya tukufu hii. Lakini kwa sababu hii tulipoandaa, tusiwekwo makosa yenu.",calendar_remove,False
+"Ninapenda kufungwa tukio la wiki ijayo. Tafadhali fumbua tukio hilo kutoka katika kalendari yangu.
+
+Tunataka kufanyiwa maamuzi ya kuondoa tukio hilo kutokana na sababu za msingi. Tunachama cha kusema kwamba hatumwambishi kabla haikuweza kumalizwa.
+
+Ninaomba kujulikane nini kinachoja kuondolea tukio hilo kutoka katika kalendari yangu? Kuna kitendo cha pamoja ambacho kimekuwa kimewezeka.
+
+Futa tukio hilo kutoka katika kalendari yangu kwasababu nilienda kwenye mwendesha waandiko wengine.
+
+Nitakubaliana kazi iliyojaa kuanzisha tukio hilo lakini sasa nitawakalishwa.
+
+Kuhusu tukio hilo tulipendekeza mwaka jana. Sasa tunataja kufutia klabu yake.",calendar_remove,True
+Mimi ni mkuu wa timu hiyo na ninajua vizuri jinsi tulivyowezesha tukio hilo. Lakini tafadhali ukasema ukimaanusha maoni yangu na ukaondolee tukio hilo kutoka kalenda yetu.,calendar_remove,True
+Sisi tunaamini kwamba hakuna faida za kazi kulipendelea tarehe hii tena. Tunajulikiza kodi pia jinsi tulivyoshusha juhudi zangu muda wowote.,calendar_remove,False
+Ni kadirio cha pamoja kushinda tukio hilo. Tutaweza kuendesha shughuli zote bila kusimama kwenye huu.,calendar_remove,False
+Kwamba tunakusanya kila siku kuona kifungo cha wazo wa sasa na kufukuza baadhi tu. Ndiyo sababu tunaomba kufutia tarehe hii kabla haioneshwe upya.,calendar_remove,True
+Nimependa kuitwa kutoka katika maandalizi ya tukio hilo. Tafadhali njoo na utakapoacha.,calendar_remove,True
+Ninaomba kufuata tukio hilo kutoka kalenda yangu. Tafadhali.,calendar_remove,True
+Hatuimarishee kwa sababu ya kudharuka kati ya dawa na uzoefu. Tumejulikizwa kuwa tarehe hii ni lazima tusitisheke.,calendar_remove,False
+Nitaweka pia chini: nimetaka kujulikana kama tuko lolote la mtindo wa tukio hilo limethibitishwa na watumishi wake. Naomba uwekee tukio hilo kutoka kalenda yangu.,calendar_remove,True
+Nimemaliza kumwabudu kazi yangu naomba uwekee tukio hilo kutoka kalenda yangu. Nimempesa kila kitendo cha tukio hilo kilichofanywa kabla haikufanikiwa.,calendar_remove,True
+Sasa ninapotoka kazi hiyo ni kuanza kulenga mbadala mpya. Nitakutafuta chezi cha kazi hiyo ambacho kinaweza kupitisha mabadiliko hayo. Binafsi sitaki kushiriki kazi hiyo tena.,calendar_remove,False
+"Tafadhali tumeandikisha kwenye kalenda ndio sasa tunaomba kuondolea. Tunataka kuamini kwamba huko hakuna shule yoyote ilipendekezwa.
+
+Tumependa tuonekane na wewe kabla ya mwaka wa kazi kumalizika, tumeshindwa kushiriki katika maandalizi ya mwendesha. 
+
+Tunawajulikana kuwa klabu yetu imepanguliwa na mtendaji wetu akajaambia tulipo. Hivyo tunachodai kuondolea kabisa.
+
+Ndio sababu yetu tunaomba kuharibiana nae pia kumbuka anaambiwa. Kama utakubaliani, tafadhali ondoelea kabisa.
+
+Kwetu klabu yetu tunaomba uwezeshe tutoka mwanzo hadi mwishoni. Wala ukiona ni hapendi kabisa.
+
+Hivi karibia wiki moja, tunaomba kujua ikitoke kuanza au la klabu letu. Kwela tukapata majina yetu.
+
+Ndani ya makusanyiko yetu, tunaomba kufurushiwa kabisa. Sasa tusoma tena!.",calendar_remove,True
+Ndio tafadhali tulipeleke kasi yetu katika hali hii ili twajitoe kusema juu ya matunda haya.,calendar_remove,False
+Habari haya yapewa ukusanya na tafadhali ushinde kazi yetu ya kalenda kwa sababu haya yapewa machungwa na matunda ya msingi tuu.,calendar_remove,False
+Tukochea kwamba tukio hilo siyo la wajibu wetu. Tunapendekeza cha kupanuliwa tena.,calendar_remove,False
+Sasa nitakubaliani kwamba niliwasiliana nawe juhudi zote na nimetangaza tarehe hizo kwenye kalenda yetu. Kuna haja ya kujitupa na tukio hilo.,calendar_remove,False
+Sijaanza tukio hicho kwa sababu tunaambiwa hakikusaidii chochoni. Hakuna haja ya kusema tena. Tafadhali tuondolee tukio hilo kutoka kwenye kalenda.,calendar_remove,True
+Ndio niliweza kuona kwamba hakuna shughuli hiyo ilipendekezwa na mtu mmoja tu binafsi yangu. Ndiyo nitakazochekea kabla ya kupeleka kwenye kalenda.,calendar_remove,False
+Mwanzo wetu wa mwongo ni kumpendelea kazi ya tarehe hii ili tuanze kufanyaa mambo mengine yenayoweza kuchezekewa.,calendar_remove,False
+Tafadhali uongeze haja ya kufuta tarehe hiyo katika kalendari yangu. Nimetumia tarehe hiyo kabla hisa iliyojulikana na sijaenda kutokaa kushiriki shindano hilo. Naona kila kitendo changu kilichokuja ni kutokea juhudi zaidi za kufanya jambo hilo la kisheria.,calendar_remove,True
+Kila siku tutakuomba klabu ya kalenda iwasiliane nasi ili tusitishe mambo hayo makubalaa. Tafadhali ukajulishe.,calendar_remove,False
+Tumepokea tukio hilo kidhatu cha wiki ijayo. Ninataka kuondolewe kabla ya siku hiyo.,calendar_remove,True
+Nataka kuchoma maandishi yote yenayotokana na shindano hilo. Tumependa kushikamanisha huko kwamba tulipaswa kuionyesha kwenye kalenda letu.,calendar_remove,True
+Nitafungua kesi juu ya uharibifu wa mteja wetu baadae tutaweza kurejea kazi yetu. Hakuna maumivu kwenda mbadala.,calendar_remove,False
+Mwambuzi wetu alipofanya maamuzi kuhusu tarehe hiyo hakushinda kabla ya kufanyiwa mapendekezo hayo makusani.,calendar_remove,False
+Nitakupendea kukuweka wito tuliozidi kupokea barua za habari juhudi zetu zinavyoweza kusaidia kuendelea kazi yetu.,calendar_remove,False
+Tafadhali tukajulike kuhudumia taarifa yangu kutoka ndani ya kalenda. Nilichagua kushiriki katika maadhimisho hiyo ila sasa nilikubaliana kuachana nayo.,calendar_remove,True
+Sikutaka kujulikana kwamba tarehe hii ilikuja kupendekezwa kwa njia ngapi baadhiyetu wengine walichukua hatua hizo.,calendar_remove,False
+Ndio tumekubaliana kwamba maadhimisho huu si lazima na tunaomba kukusanya chini kabla hatujaona mabadiliko yoyote muhimu ambayo itakuja kwenye hafla hiyo. Tunaomba ukufukuza maadhimisho huo kutoka kalenda yetu.,calendar_remove,True
+Tunataka kukutieni tarehe fulani kabla haionekane kwenye takwimu letu. Tunachotaka kurudisha nyuma kwa sababu tunaendeleza biashara yetu.,calendar_remove,True
+Tafadhali tumwombeke ukuridhisha kazi hiyo ikielekea. Ninatengenezea hoja za kazi hiyo lakini hakuna kitendo kilichoanza kazi hiyo. Nimetangaza kwamba sitaki kushiriki tena kazi hiyo.,calendar_remove,False
+"Sasa tulipokee taarifa za maadhimisho haya mwaka uliopita, lakini sasa tuliona kwamba haikuwa shiriki katika mradi wetu. Kwa hiyo tunaomba kujulikisha jinsi tutakua na njia bora zaidi ya kupokea taarifa za maadhimisho mpya. Tuwewekele tuonekana kwa sababu hizo tusomeka tena.",calendar_remove,False
+Ndio wema kwenye kalenda yangu ya event [event name] ambayo tulipokea kutoka kwako. Tunaomba uwekeze hayo mapigo na kurejesha utaratibu wetu wa maandalizi.,calendar_remove,True
+Kuna makosa kidogo ambacho kilikuja kati ya kuanza na kumaliza shindano hilo kwenye kalenda yetu. Tunachokitambua ni pamoja kusema ukuriddhaji wa kazi.,calendar_remove,False
+Kuna shughuli iliyowekwa kwenye kalendari langu ambayo sijawahienda kushiriki. Ninajitolea uongozi wa mamlaka yako kumtangaza kwamba ninataka kufuta tarehe hiyo kwasababu hizo.,calendar_remove,True
+Tafadhali futa tarehe hiyo katika kalendari yangu. Nimeweka tarehe hiyo kisa bayolojika na sijaenda kutokaa kushiriki shindano hilo.,calendar_remove,True
+Nimeamini kuwa haikuwezekana kumalizika wa maelekezi katika shindano la mwisho wetu. Kuna lazima tupate kuondolea tarehe hiyo ili tusalie chezi cha kufanyaga kazi yangu.,calendar_remove,False
+Tulipoingizia kazi yetu na hakuna kitendo cha kushinda. Tuondolea tarehe hiyo ili tuzoweke kazi yetu klabu.,calendar_remove,True
+Ndio nitakubaliani kwamba tukio hilo siyo muhimu kwa ajira yetu. Tafadhali ukatukeleza wewe kukaa katika kalenda yetu.,calendar_remove,True
+Tunapendekezwa kuwasiliana nawe ili tupate ufundishiano wa sababu zijacho. Kutokaa mwanzo tutaona njia za kujaribu kabisa kablasa.,calendar_remove,False
+"Habari yako ndio tunapenda kufuta tarehe huu kutoka mwandamizi wetu.
+
+Tafadhali tubadilisha hii tarehe ili tusipateelekezea wakati wa mtihani yetu.
+
+Kwa sababu hiyo, tumtaka kuondolewa tarehe huu kabla ya mwezi huu.
+
+Ndio tunaomba uwezo wa kumwacha tarehe huu ili tuendelee na masomo yetu bila shida.
+
+Mwanzo tulivyopewa tarehe huu ilikuwa ni matangazo ya chuo letu.
+
+Tunachotaka kufanya hivyo kwamba tutakuendana na maandalizyano yetu baada ya kutoweka tarehe huu.",calendar_remove,True
+Tunaweza kutoa ripoti zaidi kuhusu sababu tunayo wakilisha shindano hilo kwenye kalenda yetu. Hii itakuja kufanya chini ya mamlaka yetu.,calendar_remove,False
+Nitakusoma tena naomba uwekee tukio hilo kutoka kalenda yangu. Nimewajiri kuona habari zote kuhusu maandalizi ya tukio hiyo.,calendar_remove,True
+Wewe umetanguliza tukio hilo kinyume cha muda. Nitakupenda kumalisha klabu la mwisho.,calendar_remove,False
+Tafadhali weweweke tukio hilo kutoka ndani yangu. Nimetaja siku za klabu ya kalenda.,calendar_remove,True
+Tafadhali tulipeke tukio hilo kutoka ndani ya kalenda. Tumepokea habari za kushindwa na wateule.,calendar_remove,True
+Mimi ni mtendaji wa tukio hicho na nilimweka kwenye kalenda kwa ajili ya kuhuduma watu wetu. Lakini sasa namwambieni pia kama tulipokea jambo. Tafadhali tuondolee tukio hilo kutoka kwenye kalenda.,calendar_remove,True
+Kuna mapigo kadha yanayotajilisha tukio hilo. Nitawalipa baada ya tukio kutoweka.,calendar_remove,False
+Kumbukia kuwa tulipokea rasmi kutoka kwa timu ya awamu iliyopendekeza kushiriki katika shindano hilo. Lakini sasa tunaona kwamba haikubalishi kabisa.,calendar_remove,False
+Tafadhali tukashinda wiki hii kalenda yetu ya matukio. Tumekubidisha maandiko haya yapatikana kwa wiki hii na tumehitimu kazi zetu.,calendar_remove,True
+Tafadhali tukubidisha shindano la tarehe hiyo kutoka kwenye chuo cha kalenda.,calendar_remove,True
+Tafadhali tumeandikisha maandalizi kwa shindano la [event name]. Tumeshinda kwamba hiki tabia si muhimu kabisa. Tunawasiliana nawewe kuweka haya mchakika katika kalenda yetu.,calendar_remove,False
+Nimekuwa naweza kushiriki katika tukio la mwaka wa leo lakini sasa nataka kuondoa. Tafadhali tuonekane wapi kitendo cha kupokea maombi ya kutoka kwenye kalenda.,calendar_remove,True
+Hatujapewa uhaki wa kuchangia maadhimisho hayo na hakuna mtu aliyependekezwa kushiriki katika hafla hiyo. Kwa hiyo tunaomba kujulikisha sababu gani hatutaki kuingilia katika maadhimisho hayo.,calendar_remove,False
+"Tafadhali tushaoni kuharibiana shindano la wiki ijayo ili tuendeke na mamlaka yetu ya kazi.
+
+Tumetanguliza tarehe huko ambalo tunaweza kufanya changamoto zetu za maandalizi kwa sababu hiyo tarehe haifutwi tena.
+
+Kuna msingi wa kuendelea kuandaa mikutano kila wiki lakini tunaona kwamba hakukuwa na haja ya kubadilisha mwonekana wake baada ya kumalizika kipindi cha pamoja.
+
+Hivyo tumewakwenda kwa wote wengine waliojaza klabu yako ambao tulipojazingatia kwenye tarehe hiyo ilhala kabla ya kuanzishwa kwa hukumu hiyo.
+
+Piga simu yetu leo ili tusikilize uwezo wetu wa kutoka kwa kundi la matunda haya!
+
+Mwanzo tupasa tarehe huko kwasababu mtazamaji ulitokelewa.
+
+Wewe ni mjanezi wa kazi tulipokuwa tumeendesha. Kwa misingi hiyo hatujajitegemea tena kuhusiana na shindano hilo lililotanguliwa hapo.""",calendar_remove,False
+Nataka kuomba wewe kumtangaza kwamba sijaenda kutoka kwenye shindano hilo. Ndio nimetumia tarehe hiyo katika kalendari yangu na ninaomba umwambueke kufuta tarehe hiyo kwa sababu hizo.,calendar_remove,True
+Tafadhali tuziweke kazi ya tarehe hii kutoka ndani yangu. Tumependa kufanya kitendo chote cha maandalizi yetu bila kumwambia kuhusu tarehe hii.,calendar_remove,True
+Tulipoanza kuiona shindano hilo kwenye kalenda yetu kabla hadi sasa tuliposhangilia mwisho wake. Kuna pesa ingine ambazo tulipendekezwa kumwomba kucheze klabu lake.,calendar_remove,False
+Tafadhali niongeze tarehe gani itakuja kulipia chapa za tukio hilo. Nitakubaliani kuzuulisha huko baadae.,calendar_remove,False
+Siku chache zilizopita tulipokea notification za event [event name]. Lakini sasa tunajulikana kwamba haikuwa na sababu. Tulimwambia tuonekane jinsi tutakuja kuyarejeza habari hiyo.,calendar_remove,False
+Sasa ninatangulia ukusanye utaratibu wa kushindwa. Kila mchanganuni ataweza kujaribisha habari zake.,calendar_remove,False
+Tafadhali tukubidisha maandalizi ya tarehe fulani kutoka kwenye takwimu letu. Tumeona kwamba hawakusikiliza ripoti za wahisemi na tulipenda kazi yetu.,calendar_remove,True
+Tafadhali tumwombeke ukubadilisha makundi yetu ya kazi hiyo. Nimetambua kwamba tunatazamajeleeni mchango wetu katika kazi hiyo lakini bado tuna masomo mengi kuona umekosa kazi hiyo.,calendar_remove,False
+Tafadhali wakati wa tukio hilo hutaka kuhuzwa kutoka ndani ya kalenda yangu. Tumwambie sababu ili tuweze kumtendea.,calendar_remove,True
+Nitapendelea kulinda utamaduni wetu ambao hutokanganisha jamii yetu. Kuondolea tukio hilo hautusaidia hivyo.,calendar_remove,False
+Ndio hivyo tulipochezea huu la wiki hii. Kuna jambo la klabu la kupindua tarehe hii kutoka katika kalenda yetu.,calendar_remove,True
+"Nitakubalia kumtumikia habari hii leo. Ndio maandiko haya:
+
+""Ndiye tumekutana tarehe [date] katika mahindi [location].""
+
+""Ndaniwa na kwamba niliingia ndani."".
+
+""Tukiacha mwishoni mmoja.""
+
+""Tukoachana wengine walipofanya."".
+
+""Habari za mtambo tulizokuwa tunaendelea."".
+
+""Sasa nimeona kwamba huwezi kulinda."".
+
+Mwongozaji wa tukio.",calendar_remove,False

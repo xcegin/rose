@@ -1,0 +1,101 @@
+text,label,passed_revision
+mvua inaweza kuwa kubwa vipi mkoani arusha wikendi hii?,weather_query,True
+ninaomba habari za joto la halijuhudi usiku huu?,weather_query,True
+nitatumia nguo zipi zinazofaa kwa ajili ya safari yangu mwisho wa wiki ikiwa kuna baridi kali inayotarajiwa?,weather_query,True
+vipi hali ya hewa kinshasa wikendi hii? tafadhali toa maelezo kamili.,weather_query,True
+naomba ujue halijoto iliyohesabiwa kwa kitambo cha tanga wikendi hii.,weather_query,True
+vipi hali ya hewa mjini nairobi kwa siku tatu zijazo? tafadhali nitoe taarifa kamili.,weather_query,True
+naomba habari za halijoto ya juu na chini kwa ajili ya arusha wiki hii.,weather_query,True
+habari za hali ya hewa leo mjini nairobi zinaonesha vipi?,weather_query,True
+nilitaka kuuliza juu ya ubashiri wa joto la halijoto jijini nairobi wikendi hii,weather_query,True
+unahitajika kujua hali ya hewa dar es salaam?,weather_query,True
+nina shughuli za nje jumamosi. nitajiandae vipi ikiwa kuna uwezo mkubwa wa mvua nyepesi?,weather_query,True
+"nitaenda kupiga mchezo nje, je kuna mawingu au jua litatokea?",weather_query,True
+"unahitaji kufanya mpango wa safari, tafadhali angalia hali ya hewa ya zanzibar ifikapo mwishoni mwa mwezi huu.",weather_query,True
+"samahani, je kuna mawingu au jua litatokea mwanza siku ya jumamosi?",weather_query,True
+unahitaji habari ya halijoto kwenye pwani leo?,weather_query,True
+Tafadhali angalia ikiwa itanyesha hapa Kigali Jumatatu.,weather_query,True
+naomba ujue joto la halijoto litakuwaje mwanza jumamosi hii,weather_query,True
+unahitaji habari ya joto la juu na chini dar es salaam?,weather_query,True
+Hali ya hewa inaathirije kilimo cha mahindi? Nipe maelezo mafupi.,weather_query,True
+naomba habari za hali ya hewa jijini nairobi kwa kipindi cha saa tatu zijazo.,weather_query,True
+"je, kuna mawingu mengi au jua litatokea jijini nairobi?",weather_query,True
+naomba nijue temperatura ya mji huu leo.,weather_query,True
+unahitaji mwangaza au mvua kesho jijini nairobi?,weather_query,True
+unahitajika kujibu hali ya hewa ya dar es salaam,weather_query,True
+"je, hali ya hewa mjini nairobi inaonekana kuwa nzuri wikendi hii?",weather_query,True
+naomba nijue temperatura ya mji wa nairobi siku ya jumamosi.,weather_query,True
+nilitaka kujua ubashiri wa hali ya hewa mkoani arusha.,weather_query,True
+naomba nijue ikiwa tutapata baridi kali usiku huu mjini moshi.,weather_query,True
+ninaomba habari ya joto la dar es salaam siku ya jumamosi.,weather_query,True
+"je, kuna mawingu au jua litatokea leo mjini arusha?",weather_query,True
+naomba nijue kiwango cha joto kinachotarajiwa dar es salaam wikendi hii,weather_query,True
+"samahani, je kuna mawingu au jua litatokea mkoani arusha?",weather_query,True
+unahitajika kufahamu tabia ya hewa mji wangu,weather_query,True
+mvua inaweza kuwa kubwa vipi mjini dar es salaam wikendi hii?,weather_query,True
+"je, kuna mawingu au jua litakuwepo jumamosi hii?",weather_query,True
+vipi hali ya angani kinondoni saa moja kamili asubuhi?,weather_query,True
+unahitajika kujua hali ya hewa ya mombasa?,weather_query,True
+"nitaendesha pikniki siku ya jumamosi, je kuna mawingu au mvua inayotarajiwa?",weather_query,True
+"Je, kuna tahdhari yoyote ya hali ya hewa kali inayotarajwa eneo la pwani?",weather_query,True
+unahitajika kujibu maswali yanayohusu tabia ya anga,weather_query,False
+"labda tuanze sherehe hiyo ikiwa hakuta mvua, unasema vipi kuhusu tabasamu la majira ya masika huko kagera?",weather_query,True
+naomba ufahamu juu ya ubavu wa upepo jijini nairobi.,weather_query,True
+"samahani, je, unaweza kuchunguza ikiwa kutakuwepo na radi na umeme eneo la tanga?",weather_query,True
+"je, kuna mawingu mengine yanatarajiwa huko mombasa siku zijazo?",weather_query,True
+unahitajika kujibu maswali juu ya tabia ya hewa.,weather_query,False
+"je, nitahitaji mshumaa ili kupasha moto usiku huu?",weather_query,True
+nitataka kujua ikiwa nitahitaji mshono wa maji kwenye safari yangu kutoka arusha hadi moshi.,weather_query,True
+unahitaji habari ya joto la dar es salaam?,weather_query,True
+"nimepanga safari, tafadhali angalia hali ya hewa kinshasa wiki nzima.",weather_query,True
+leo nitavaa vipi msanii anatarajia mvua au jua kali?,weather_query,True
+unahitajika kujibu swali langu juu ya hali ya hewa mji wa mombasa,weather_query,True
+utaona mawingu mengapi jijini mombasa wikendi hii?,weather_query,True
+"je, nitahitaji mshindo au siyo siku zijazo? Tafadhali angalia hali ya hewa Nairobi.",weather_query,True
+nitavalia nini leo ikiwa nitatoka nyumbani - baridi au moto?,weather_query,True
+"Je, kuna mawingu au jua litatokea jijini nairobi siku ya jumamosi?",weather_query,True
+Ni muhimu kufahamu hali ya hewa kabla ya safari yetu. Tafadhali toa habari sahihi.,weather_query,True
+naomba habari sahihi kuhusu joto la juu zaidi na chini kabisa kinachotarajiwa leo katika eneo la moshi.,weather_query,True
+naomba ujibu suala la hali ya hewa mkoani arusha,weather_query,True
+"je, kuna mawingu mengi yanatarajiwa kwenye ramani ya hali ya hewa ya kenya wikendi hii?",weather_query,True
+je kuna hatari ya radi au umeme kinshasa hivi karibuni?,weather_query,True
+naomba nijue kiwango cha joto kinachotarajiwa jijini nairobi wikendi hii,weather_query,True
+nitataka habari sahihi juu ya mawingu na uvuvunjaji wa mvua mkoani arusha,weather_query,True
+"nitaenda pwani msimu huu, ungelijibu ikiwa nitasikia baridi wakati wote?",weather_query,True
+unahitajika kufahamu hali ya hewa kesho jijini nairobi?,weather_query,True
+"nimepanga safari kwa malindi, je kuna upepo mkubwa utakao kuwa huko?",weather_query,True
+"je, hali ya hewa ya arusha inatofautiana na ile ya kilimanjaro?",weather_query,True
+vipi hali ya angani kinondoni kesho asubuhi?,weather_query,True
+naomba ujue hali ya hewa mkoani arusha wikendi hii,weather_query,True
+"je, kuna mawingu mengi yanatarajiwa kesho kwenye eneo la arusha?",weather_query,True
+"samahani, tafadhali angalia hali ya hewa ya moshi kwa ajili ya safari yangu ya wikendi",weather_query,True
+naomba nijue kiwango cha joto kinachotarajewa jijini dar es salaam wikendi hii.,weather_query,True
+mvua inaweza kuwa kubwa vipi dar es salaam wikendi hii?,weather_query,True
+"nina mpango wa kupiga golf siku ya jumamosi, je kuna mawingu au mvua inayotarajiwa?",weather_query,True
+itarejwa mvua lini hapa mombasa?,weather_query,True
+"nitaenda kupiga golf siku ya jumatatu, je kuna mawingu au mvua inayotarajiwa?",weather_query,True
+"nina wasiwasi juu ya mvua kesho usiku je, kuna dalili zozote?",weather_query,True
+"samahani, tafuta ubashiri wa mvua kwa maeneo ya kilimanjaro.",weather_query,True
+nimepanga safari ya kupanda mlima kilimanjaro mwishoni mwa wiki hii. unganaambiaga tabia ya hewa itakavyokuwa huko?,weather_query,True
+nitataka kujua kama kuna mawingu mengi au siyo jijini nairobi,weather_query,True
+unahitaji habari ya halijotembea dar es salaam?,weather_query,True
+"nina mpango wa kusafiri mombasa, unashauri vipi kuhusu hali ya hewa huko?",weather_query,True
+naomba ujue kama tutapata jua kesho kwenye eneo langu,weather_query,True
+naomba unipe habari sahihi kuhusu joto la halijuhudi mkoani arusha.,weather_query,True
+mvua inaweza kung'aa mji wangu huu weekend hii?,weather_query,True
+unahitajika kujibu ikiwa nitahitaji mshindo au siyo huko mombasa.,weather_query,True
+naomba nijue joto la halijuhudi litakuwaje mchana huu?,weather_query,True
+unahitajika kujibu swali langu juu ya tabia ya anga huko dar es salaam?,weather_query,True
+naomba ufanye uchunguzi wa mawingu yanayotarajiwa mjini arusha,weather_query,True
+"nimepanga kupiga golf, ungetegemeza nini kuhusu hali ya hewa mjini moshi?",weather_query,True
+unahitajika kujua joto la juu zaidi litakufikia dar es salaam siku ya jumamosi?,weather_query,True
+unahitajika ujaribu hali ya hewa ya moshi mji wangu,weather_query,True
+Hali ya hewa inaenda kuwa vipi mjini mombasa mwishoni mwa wiki hii?,weather_query,True
+habari za hali ya hewa arusha zinakuwaje kwa wiki nzima?,weather_query,True
+"samahani, ungetoa habari za mvua zinazowezekana usiku huu kijijini kwangu?",weather_query,True
+"nimepanga safari kwenda zanzibar, tafadhali angalia hali ya hewa huko",weather_query,True
+vile vile hali ya angani itakuwaje kinondoni kesho alasiri?,weather_query,True
+"Je, kuna mawingu mengine yanatarajiwa siku zijazo?",weather_query,True
+"samahani, je, ungetumia dakika moja tu kuchunguza hali ya hewa mjini nairobi siku ya jumamosi?",weather_query,True
+vipi hali ya angani mwanza siku ya jumamosi?,weather_query,True
+vipi hali ya angani usiku huu mjini mombasa? nitavaa kanzu au siivae?,weather_query,True

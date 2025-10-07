@@ -1,0 +1,101 @@
+text,label,passed_revision
+Koliken je razlike med Los Angelesom in Parizom v poletnih urah?,datetime_convert,True
+"ko je v varšavi osem zjutraj, koliko je ura v santiagu",datetime_convert,True
+kateri je razlikica med času v Moskvi in Tokiu?,datetime_convert,True
+kako prevesti število ur od Pacifského času do Indijskog standardnega časa?,datetime_convert,True
+pretvori urnik iz newyorškega časa v singapurskega,datetime_convert,True
+"Trenutna ura v Madridu je dvanajsta pol, koliko je tedaj v Sydneyju?",datetime_convert,True
+"koliko je sedaj v Tokiu, če je tu triinpetdeset popoldne?",datetime_convert,True
+Trenutna ura v Dubaju je 14:30. Koliko je ura v Sydneyju?,datetime_convert,True
+"če je v Berlinu pet popoldne, koliko je ura v Chicagu?",datetime_convert,True
+"Trenutni čas je devetinpol deseta popoldan v Ljubljani, koliko je ura v Moscow Time (GMT+3)?",datetime_convert,True
+pretvori 20:45 iz GMT+1 v UTC.,datetime_convert,True
+Pretvori urno razliko med Tokiem in Singaprom,datetime_convert,True
+"preveri, koliko je ura v Dubaju, če je v Ljubljani sedem popoldne.",datetime_convert,True
+pretvori uri iz Čikaškega časa v Pariz?,datetime_convert,True
+"koliko bo bilo ura v Singapuru, ko v Celju zapije pet zjutraj?",datetime_convert,True
+"Koliko bo ura v Berlnu, če je v New Yorku 7:00 popoldan?",datetime_convert,True
+preveri razliko med časom v Moskvi in Los Angelesu.,datetime_convert,True
+"Če je v Celju dve za pol pet popoldne, kako je časa v Sydneyju?",datetime_convert,True
+"Koliko je ura v Dubaiju, če je tu devet popoldan?",datetime_convert,True
+Prevedi sedem petdeset popoldan iz Čičaga v Tokio.,datetime_convert,True
+"Če je v Dubaju ena pol noči, koliko je ura v Toronto?",datetime_convert,True
+"Če je v Sydneyju devet uri zjutraj, kolika je ura v Dubaju?",datetime_convert,True
+če je sedemvečer v varšavi koliko je tedaj ura v torontu,datetime_convert,True
+ko je v Varšavi osemzdeset uradnih konvertiraj to v newyorkški čas,datetime_convert,True
+kako se premešča časovni pas s pariškega na newyorkški?,datetime_convert,True
+kako se prepiše 20. maj ob 8:00 GMT+2 v GMT-5?,datetime_convert,True
+Trenutna ura v Madridu je osem in pol popoldan. Kolikšen je razlikovalnik s Tokiem?,datetime_convert,True
+prepiši šest sto petindvajset ur iz pacifiškega času (PST) v centralni evropski čas (CET),datetime_convert,True
+"ko je v Mariboru devet zjutraj, koliko je ura v New Yorku?",datetime_convert,True
+"kdaj bo v Tokiu poldan, če je tu sedem zjutraj?",datetime_convert,True
+"ko je v New Yorku osem zjutraj, koliko je ura v Tokiu?",datetime_convert,True
+"trenuten čas v Sloveniji je ena pol desete jutro, kako je urna v Tokiu?",datetime_convert,True
+koliko je ur razlike med Moskvo in Los Angelesom?,datetime_convert,True
+"Trenutna ura v Ljubljani je osem pol deseta, koliko pa je v Madridu?",datetime_convert,True
+ko je sedemvečer v mariboru kako je ura v new yorku,datetime_convert,True
+preveri in posodobi moj časovni pas na Berlinski čas (CEST),datetime_convert,True
+"če je v Ljubljani sedemvečer, koliko je ura v Dubaju?",datetime_convert,True
+Prevedi sedemurno popoldan iz varšavskega časa v tokijsko uro.,datetime_convert,True
+"Če je v Ljubljani desetero zjutraj, kako cas ima Šanghaj?",datetime_convert,True
+"Koliko bo bilo v Rimu ob dvanajstih popoldne, če je zdaj v Ljubljani ena pol tri?",datetime_convert,True
+pretvori čas s 14:30 v Greenwich Mean Time (GMT) v lokalni čas v Sydneyju.,datetime_convert,True
+pretvori 14:30 v časa v Moskvi,datetime_convert,True
+Pretvori 20:45 iz GMT+1 v GMT-5,datetime_convert,True
+kako dolgo je razlika med Moskvo in Dubaijem?,datetime_convert,True
+"ko je v Mariboru osem zjutraj, koliko je ura v New Yorku?",datetime_convert,True
+"trenuten čas v Sloveniji je osem in Petrov, kolikšna je ura v Tokiu?",datetime_convert,True
+"ali se spremeni ura v Tokio, ko je v Moskvi petdeset minut po osmih zjutraj?",datetime_convert,True
+"ko je v Mariboru osem zjutraj, koliko je tedaj ura v Sydneyju?",datetime_convert,True
+koliko bo bilo ura v Tokiu ob 9:00 v Sloveniji?,datetime_convert,True
+spremeni času iz pacific standard time (PST) v central european time (CET),datetime_convert,True
+"Če je v Celju osemin pol zjutranja, koliko je ura v Sydneyju?",datetime_convert,True
+Kolikokrat se spremeni uri med New Yorkom in Dubajem?,datetime_convert,True
+pretvori četrto avgusta 2023 ob dvanajst uri v času UTC+12.,datetime_convert,True
+pretvori dvatisoč dvaindvajset iz UTC+0 v UTC+2,datetime_convert,True
+"trenuten čas v Sloveniji je devet deset popoldne, koliko bo ura v New Yorku čez tri ure?",datetime_convert,True
+Pretvori 20:15 v času v Moskvi v PST (Pacific Standard Time),datetime_convert,True
+"trenutna ura v Madridu je triinpetdeset popoldne, koliko je v Sydneyju?",datetime_convert,True
+"če je v Ljubljani tri popoldan, koliko je ura v Dubaju?",datetime_convert,True
+"če je v Ljubljani petintrideset popoldne, koliko je ura v Dubaju?",datetime_convert,True
+Pretvori dva tisoča dvaindvajset od desete do enajnajste ure v Moskvo,datetime_convert,True
+"če je v Ljubljani sedemvečer, koliko je tedaj ura v Sydneyju?",datetime_convert,True
+Pretvori 9:00 UTC v lokalni čas za Kairo,datetime_convert,True
+ali lahko pretvorite čas iz parisa v tokio?,datetime_convert,True
+Kako pretvoriti času iz Time Zone A v Time Zone B?,datetime_convert,True
+"če je v Ljubljani desettriješest popoldan, koliko je tedaj ura v Sydneyju?",datetime_convert,True
+kako dolgo traja let od ZDA do Japonske če odletimo ob 20:00 v slovenskem času?,datetime_convert,True
+"Če je v Londonu 9:00 zjutraj, koliko je ura v Tokiu?",datetime_convert,True
+"trenuten čas v Sloveniji je devetinpetdeset dopoldan, kako ječas v Sydneyju?",datetime_convert,True
+"ko je v Mariboru osemin pol noči, koliko je ura v Sydneyju?",datetime_convert,True
+preveri ura v Sydneyju če je tu sedem uri zjutraj,datetime_convert,True
+Kako pretvoriti 15:30 v pariškem času v newyorškouro?,datetime_convert,True
+"ali lahko preveriš, koliko bo ura v Dubaiju, ko je tu pol noči?",datetime_convert,True
+"ko je v Mariboru osemin poldeset zjutraj, koliko je tedaj ura v Madridu?",datetime_convert,True
+preveri kako se spremeni čas med madridom in singapurjem,datetime_convert,True
+"trenuten čas v Ljubljani je ena pol desete zjutraj, koliko je v Tokiu?",datetime_convert,True
+posodobi moj urnik s časovno konvergenco za sidney,datetime_convert,True
+koliko je ura v dubaju ob petih popoldanih po našem času,datetime_convert,True
+Spremeni 18:00 GMT+2 na lokalni čas v Singapuru,datetime_convert,True
+pretvori čas iz Čikaškega času (CST) v Moskovski čas (MSK),datetime_convert,True
+"ko je v Mariboru osemvečer, koliko je ura v New Yorku?",datetime_convert,True
+"Trenutna ura je triinpetdeset dopoldan v Sloveniji, koliko je ura v Tokiu?",datetime_convert,True
+Pretvori 23:59 GMT+8 v lokalni čas v Moskvi.,datetime_convert,True
+ko je v mariboru sedem zjutraj koliko je ura v new yorku,datetime_convert,True
+pretvori 15:40 iz UTC+2 v UTC-5,datetime_convert,True
+"ko je v Mariboru osem ur zjutraj, koliko je ura v New Yorku?",datetime_convert,True
+"trenuten čas v Sloveniji je devetdeset minute po deseti uri zjutraj, koliko je ura v Tokiu?",datetime_convert,True
+preveri razliko med časom v Dubaju in Moskvi,datetime_convert,True
+ko je v mariboru osem zjutraj koliko je ura v new yorku,datetime_convert,True
+"V katerem času se nahaja New York? Prosimo, preverite in posodobite na trenutnega.",datetime_convert,True
+ko je v Mariboru osem ur popoldan koliko je tedaj ura v New Yorku?,datetime_convert,True
+kako pretvoriš 15:30 iz evropskega časa v pacifiški čas?,datetime_convert,True
+"ko je sedem ur zjutraj v Varšavi, koliko je ura v New Yorku?",datetime_convert,True
+Trenutna ura v Sloveniji je triinpetdeset dopoldan; koliko je ura v New Yorku?,datetime_convert,True
+"preveri, kako se spreminja čas med Dubrovnikom in Hongkongom",datetime_convert,True
+če je v Ljubljani tri uri zjutraj koliko je tedaj ura v Dubaiju?,datetime_convert,True
+pretvori uri iz Avstralskega východnega času v Central European Time.,datetime_convert,True
+"Koliko bo bilo ura v Dubaju, če je tukaj pet popoldan?",datetime_convert,True
+"če je v Celju tri ure popoldan, koliko je v Sydneyju?",datetime_convert,True
+"kako dolgo potuje letalo iz Londona do Tokia, če odide ob Petrovem času?",datetime_convert,True
+pretvori sedmo popoldan iz varšavskega časa v singapurskega,datetime_convert,True

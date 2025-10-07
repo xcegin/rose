@@ -1,0 +1,15 @@
+torch==2.6.0
+transformers==4.50.2
+auto-gptq==0.7.1
+accelerate
+optimum
+vllm==0.8.2
+scikit-learn
+matplotlib
+jsonlines
+tabulate
+datasets
+pandas
+numpy
+lark
+tf-keras==2.17.0

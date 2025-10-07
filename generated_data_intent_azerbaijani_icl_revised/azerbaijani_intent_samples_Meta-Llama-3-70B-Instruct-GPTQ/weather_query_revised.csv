@@ -1,0 +1,101 @@
+text,label,passed_revision
+YAĞIŞ YAĞACAĞI EHTİMALI VAR. ZƏHMƏT OLMASA DE MƏNİ XƏBƏRLƏ.,weather_query,True
+yanvar ayında sıcaklık nöqtəsi nedir?,weather_query,True
+yarın Hava Necə Olacaq?,weather_query,True
+on bir aprel saat üçdə hava təhlükəsizmi,weather_query,True
+Günlük hava proqramına baxmağa imkanım var mıdır?,weather_query,True
+sabahın hava proqnozu nədirsə?,weather_query,True
+Gələn həftənin ilk günləri için hava proqnozu verin.,weather_query,True
+HAVA ŞƏRAİTİNİ ÖYRƏNMİŞƏM.,weather_query,True
+bugünkü hava proqnozunu bildirin,weather_query,True
+buzdagda bugün hava şəraitinin necə olacağını demək olar,weather_query,True
+Havanın sabaholmaqda olma ehtimalı varmı?,weather_query,True
+HAVA PROQNOZU NECƏ OLACAQ?,weather_query,True
+Gələn həftənin hava proqnozu nədir?,weather_query,True
+hava durumunu söyləyin,weather_query,True
+Sabahkı hava şəraitinin necə olacağını söyləyə bilərsiniz?,weather_query,True
+"BU GÜN İSTIDİR, ÇÖKMƏLİ YERİM VARDIRMı?",weather_query,True
+Bu hafta sonu Bakıda temperaturu neçə dərəcə olaçaqdır?,weather_query,True
+Bakıda bu haftasonu hava necə olacaq?,weather_query,True
+Bu ayın ortasında Bakiya hava nasıl olur?,weather_query,True
+Bakıda bu ayın ikinci yarısında hava necə olacaq?,weather_query,True
+va bugün necədir?,weather_query,True
+yağışın olması ehtimalı varsa xəbərdar edin,weather_query,True
+Bu ayın ortasında Gəncədə temperatura hansı dərəcə olacaqdır?,weather_query,True
+BU GÜN İSTİ DƏRƏCƏSİNƏ BAŞA DÜŞMÜR?,weather_query,True
+gələn həftəsonu hava şəraitinin necə olacağını bildirin,weather_query,True
+sabahça hava şəraitinin necə olacağını söyləyin?,weather_query,True
+çox isti olduğuna görə çıxım olmamalıyımdır,weather_query,False
+BU GÜN ÇOX ISTIDIR. GİYİNİMƏLİ YERİNLİYƏM.,weather_query,True
+fevral ayının ikinci həftəsi Bakıda hava şəraitinə baxsanız xəbərdar edin.,weather_query,True
+bakıda bu hafta hava şəraiti necə olacaq?,weather_query,True
+Bu hafta sonu Bakıda hava necə olacaq?,weather_query,True
+sabahın erkən saatlarında hava şəraitinə baxmağa imkanım varmı,weather_query,True
+BAKIDA BUGÜN YAĞIŞ EHTİMALLIĞI VARMI?,weather_query,True
+BİZİM ŞƏHƏRDƏ BUGÜN YAĞIŞ EHTIMALI VARMI?,weather_query,True
+hazırda bakıda nəqliyyat vasitəsi ilə getdikcə hava şəraitinə görə hansı paltar geyilməlidir,weather_query,True
+GƏLƏN ÇƏRBƏK BİR GÜNÜ HAVA NECƏ OLACAQ?,weather_query,True
+YAĞİŞ YAĞIÇILIQINA GÖRƏ BİZİM ÜÇÜN MƏSLƏHƏT OLA BİLƏR?,weather_query,True
+BUGÜNİ QIZMAR ŞƏRTLƏRI OLMASA DEYA BİLƏRDIM?,weather_query,True
+HA VA PROQNOZU Necə Olacaq?,weather_query,True
+yarın Hava düzgün olmazsa gedəcəyəm.,weather_query,True
+Bakıda bu ayın 15-i hava şəraitinin necə olacağını söyləyin.,weather_query,True
+yarın sabaqdа hava necə olacaq,weather_query,True
+kıda sabah Hava Necə Olacaqdır?,weather_query,True
+Yağmur yağmağı mümkün müdur?,weather_query,True
+BİZİM ŞƏHƏRDƏ BUGÜN YAĞIŞ EHTİMALI VARMI?,weather_query,True
+hava durumunu söylə,weather_query,True
+"Yağışlı hava ehtimalı varsa, bugünü planlarım dəyişəcəkdir.",weather_query,True
+bugünkü temperatur hansılardır?,weather_query,True
+Hava durumu bugün ne olacak?,weather_query,True
+havadis gündüz saat dördə hava necə olacaqdır ?,weather_query,True
+günorta saat beşdə hava şəraiti nəkdir?,weather_query,True
+on dörd oktyabr günü hövdənin bir hissəsində bulutlu olmaqla yanaşımlı hava şəraitinin olması gözlənilir,weather_query,True
+günaşırı hava proqnozuna baxsa xahiş edirəm,weather_query,True
+Növbəti hafta sonu hava şəraitinə baxış edin?,weather_query,True
+GƏLƏN HƏFTƏ BAKIDA HAVALAR NECƏ OLACAQ?,weather_query,True
+z günü hava şəraitinin necə olduğunu söyləyir?,weather_query,True
+GƏLƏN HƏFTƏ BAKIDA HAVALAR Necə OLACAQ?,weather_query,True
+sentyabrın ilk günləri yağmur yağar mı?,weather_query,True
+günorta saat beşdə hava şəraitinin nə olduğunu söyləyin,weather_query,True
+havadan xəbərdarlıq edin,weather_query,True
+bügünki hava şəraitinin təsviri necədir,weather_query,True
+Bakıda bu hafta havanın necə olacağını söyləyin.,weather_query,True
+norta saatlarında hava şəraiti nə olduğudur?,weather_query,True
+Bugünkü Hava Proqnozu Necə Olacaq?,weather_query,True
+Yağışlı hava ehtimalı var mı bu gün?,weather_query,True
+qardaşım sabah Hava nasıl olacak?,weather_query,True
+havanın dəyişməsi barədə xəbərlər,weather_query,True
+hava durumunu öyrənmək mümkün müdür?,weather_query,True
+rın düşməsi ehtimalı varsa bu hafta?,weather_query,True
+BU GÜN BAKIDA YAĞIŞ EHTİMALI VARMI?,weather_query,True
+Yağışlı olmaqla bağlı ehtimallar varmı?,weather_query,True
+hava proqnozu nəyi göstərir?,weather_query,True
+gidəcəyim yerin hava şəraiti necə olacaq,weather_query,True
+Qarşıdakı günlərdə Bakıda yağış olma ehtimalları hansıdır?,weather_query,True
+Havanın sabahkı temperaturu hansı ola bilər?,weather_query,True
+havalanma zamanı necə olur?,weather_query,True
+yağmur yağmağa başlayanda mənim evimdə su sızması olurmu,weather_query,True
+yarın yağış yağacağı ehtimalı varmı?,weather_query,True
+HAVA PROQNOZU Necə Olacaq?,weather_query,True
+Havanın təxminən necə olacağını bilmək istərdim.,weather_query,True
+Bakıda bugün güneşli hava olacaqmı?,weather_query,True
+gelecek hafta hava nasıl olacak?,weather_query,True
+Havanın temperaturu bugün neçə dərəcə ola bilir?,weather_query,True
+yağmur yağacağını düşünürdüm bugün,weather_query,True
+GƏLƏN ÇƏRŞƏNBƏDƏ BAKIDA HA VANECƏ OLACAQ?,weather_query,True
+"zəhmət olmasa, sabah Hava Necə Olacaq?",weather_query,True
+Gələn həftənin sonuna kimi hava şəraitinin necə olacağını söyləyin.,weather_query,True
+YAĞİŞ YAĞACAĞI EHTİMALLIĞI VARMIdir?,weather_query,True
+Havanın temperaturu neçədir?,weather_query,True
+gelecek hafta sonu gecəsi abşeron yarımadasında dənizkənarı sahili boyunca külək necə olacaq,weather_query,True
+sentyabrın ilk günləri бакıda yağış еhtimalları varmı,weather_query,True
+ğmur yağmağa başlayanda xəbərdarım?,weather_query,True
+gelecek hafta sonu hava nasıl olacaq,weather_query,True
+yarın Bakıda hava nəcə olacaq?,weather_query,True
+Bakının bu səhəri hava proqnozunu bildirin.,weather_query,True
+BİZİM YERİMDƏ BUGÜN HAVA TƏRLƏRI NƏCƏDIR?,weather_query,True
+"BU GÜN ÇOX ISTİDR, SVİTƏR GİYİNMLİYƏM?",weather_query,True
+gelecek hafta sonu hava nasıl olaçaqdır?,weather_query,True
+yarın sabaqh hava proqnozu nedir,weather_query,True
+Bu sabah hava narahatlıqları var mı?,weather_query,True

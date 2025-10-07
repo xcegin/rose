@@ -1,0 +1,101 @@
+text,label,passed_revision
+צריך להגדיר התראה לפי מה שבחרתי,alarm_query,True
+מה השעות שהורגש המעוררות על ידי,alarm_query,True
+מה זמן ההתראה הבאה שהוגדרה לי,alarm_query,True
+באיזה שעה יידלק השעון הבא?,alarm_query,True
+מחקה מהגדרות ההתראה את זו שחזרה פעמיים בימים האחרונים,alarm_query,True
+אנחנו צריכים להתראות כמה הייתי מגדיר,alarm_query,False
+איזה אירועים סובסקריבית מחייבים התראה מיידית?,alarm_query,True
+הראו לי את כל ההתראות שיש לי על המכשיר הזה,alarm_query,True
+הציגי לי את רשימת ההתראות המוגדרות לאזור הבית,alarm_query,True
+כמה שעוני מעוררים נמצאים במצב פעיל עכשיו?,alarm_query,True
+לאנשוי להתרה על תזוזת החתולה בשעה 9,alarm_query,False
+אני רוצה לבדוק אם ההתראה לקולקציה פעילה,alarm_query,True
+איזו התראה מוגדרה לימים הבאים,alarm_query,True
+לשאת גלי התראות בשעה שיגידו לך,alarm_query,True
+הראה לי את כל ההתראות הפעילות שלי,alarm_query,True
+מאיזה שעה המוגדרת להתראה ב-9:30,alarm_query,True
+מה זמן ההתראה הבאה?,alarm_query,True
+אני רוצה לבדוק אם ההיתרה למיקום המיוחד עובדת נכונה,alarm_query,True
+האם להתראה לאין מועד עדיין פעילה?,alarm_query,True
+האם בהתראה שנשמעה היה קשר לגדר,alarm_query,False
+כמה שעוני מחקה הגדרתי,alarm_query,True
+כהו באיזה שעה יש לך תראה מוגדרה?,alarm_query,True
+לשונך אותי כשמתרחשת התראה חדשה,alarm_query,True
+לקבוע התראה חדשה באזור,alarm_query,False
+הכן לי את כל ההתראות שגדרתי עד עתה,alarm_query,True
+הצג לי את כל ההתראות שיגמרו בעוד חצי שעה.,alarm_query,True
+הצג לי את כל ההתראות שהוגדרו בעבר,alarm_query,True
+"אם ההתראה לשלט רוחב מופיעה ברמת משימה גבוהה, מה היא?",alarm_query,True
+אל תשלח את התראה הזו מחר,alarm_query,False
+מה השעון שמגדירה להתרחש?,alarm_query,True
+אני רוצה לאמת שההתראה של חמש הבוקר פעילה,alarm_query,True
+איזו התרה מוגדרת לי,alarm_query,True
+איזו התרה מופעלת בבקר לקומה השביעית?,alarm_query,True
+"אפשר להראות לי את כל התראות ה""דואר אלקטרוני"" שהגדרתי?",alarm_query,True
+מכירה לי את כל ההתראות שהגדרתי עד עתה,alarm_query,True
+מיה היא ההתראה הראשונה שתיפול מתוך הרשימה,alarm_query,True
+מה הזמן החדש שהגדרתי להתראה?,alarm_query,True
+אנחנו מחכה להתראה מיוחדת מהמערכת אחרי השעה שבע,alarm_query,True
+מאימת הזמן יש לך התראה קשורה לתנועה בטלפון?,alarm_query,True
+להזכיר אותי בהתראה לאחר חצי שעה,alarm_query,True
+הראה לי את כל ההתראות שהוגדרו לאותו יום,alarm_query,True
+איזה השעה מוגדרה להתראה הבוקר?,alarm_query,True
+כמה שעות אלרמות שאני מקבל בכל יום,alarm_query,True
+למה אין לי התראה ל-7:30 בבוקר? אנא בדקי,alarm_query,True
+האם ההתרה לצאת מבית הספר פעלה?,alarm_query,True
+היו הישויות המוגדרות לתפוח העצים,alarm_query,False
+בדקי אם ההתראה לדלת הקדמית פעילה ומתפקדת,alarm_query,True
+הייתי רצוי לידוע מי הביא את ההצבעה להצבעתו,alarm_query,False
+כמה שהתראות מחכה לעתה?,alarm_query,True
+את ההתראות שלי לסרטון יום ההולדת,alarm_query,True
+אני רוצה לבדוק אם בהתרה שגדרתי תפעל,alarm_query,True
+הצג לי את ההתראות שהגדרתי,alarm_query,True
+האם ההתראה לעודכן את החדשות תפעל בשעה 8:15?,alarm_query,True
+הצג לי את כל האלרטים הפעילים עכשיו,alarm_query,True
+הוא דואג לשלוח לי אזהבה כשהגעתי לעבודה?,alarm_query,False
+כמה השעות שהייתי במעורבות בגדרתי,alarm_query,False
+לאחר מכן לחוץ אוקיי,alarm_query,False
+מה השעון שהגדרתי ללהיט?,alarm_query,True
+מצב הרשאות לאלרטים שהוגדרו בידי,alarm_query,True
+מתי יזניחו בי ההתראה שהוספתי לפגישה עם הרופא,alarm_query,True
+ננהל את תזמנים והתראות בהצלחה,alarm_query,True
+מה השעון שהוגדרה להתראתו,alarm_query,True
+הגדה לי אם יש התרה פעילה עכשיו,alarm_query,True
+אני רוצה לבדוק אם בהתראה שהגדרתי לפני חצי שעה תפעל,alarm_query,True
+בררה למי הצפוי להתראות לאזור החניה מאז השבוע האחרון.,alarm_query,True
+האם המתרחשת נושא תפקיד חשוב?,alarm_query,False
+"לאחר שהגדרת ההתראה, אישרי את ההגדרה",alarm_query,True
+הראו לי את כל ההתראות שנוצרנו עבורי,alarm_query,True
+איזו התראה מוגדרה ליום,alarm_query,True
+הגדרי לאלרט על דלת החזרה ובראי למי שהגדרתי,alarm_query,True
+מאפשר לי לעדכן את הזמנים של האלרטים,alarm_query,True
+הראי לי את כל ההתראות שהוגדרו עבורי,alarm_query,True
+בבקשה הצג לי את השעות שבהן המוזיקה מטפחת השמעת עצמה,alarm_query,True
+מה השעות שהגדרתי להתראות?,alarm_query,True
+איזו תרדעה הייתי מגדירה לחצי הלילה,alarm_query,True
+אני לא בטוח שאנשי בהתרחות שנורתה לפני חצי שעה - בצפיתי?,alarm_query,True
+"אם התראה לא פעלה, לוחצים על ""התרה"" בשנית",alarm_query,True
+הזהה לי אם להתראה ל-9:00 הבוקר מוגדרה,alarm_query,True
+הראי לי אם יש לך התרה מוגדרת לאשמורת הלילה,alarm_query,True
+לגלות אם ההתראה להצפה קיימת,alarm_query,True
+אפשר ללמוד על ההתראות שתיפולן בשבוע הבא?,alarm_query,True
+הראות לי את ההתראות שלי,alarm_query,True
+ההתראות שלי מה הן,alarm_query,True
+משך Zeit שנותר עד להתראה הבאה?,alarm_query,True
+עדכניני על ההתראות הקרובות,alarm_query,True
+יש לי התראה לאחת הצ'אטס שלי? אמת/שקר?,alarm_query,True
+"עד כמה שניות אחרי המתן, מתבצעת התראה",alarm_query,True
+כמה שעות התראה מוגדרות ליום מחר?,alarm_query,True
+האם התראה לדלת הכניסה הוסרה,alarm_query,True
+הייתי רוצה לבדוק אם ההתראה לשער הנשלטת על ידי ווי-פי פעילה,alarm_query,True
+לחץ אישור לאחר ההגדרה,alarm_query,False
+"מייד לאחר הצגת התראה, דליק אור חום",alarm_query,False
+במה זמנים תפרוץ ההתראה הבאה שגדרתיים?,alarm_query,True
+אנחנו מגדירים תזוזה לכמה זמן? והתראה לאישור,alarm_query,False
+בדיקת התראה לאחורי הבית,alarm_query,True
+הייתי רוצה לבדוק אם ההתראה לשבוע הבא עוד פעילה,alarm_query,True
+האם יש לך התראה מתוך הרשימה שהיינו דיברתי עמה קודם,alarm_query,True
+אנא הצגי את כל ההתראות שהגדרתי,alarm_query,True
+הצג לי את ההתראות הפעילות שלו,alarm_query,True
+הצג לי את כל ההתראות שהוגדרו על ידיי,alarm_query,True

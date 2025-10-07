@@ -1,0 +1,101 @@
+text,label,passed_revision
+Una saa ngapi katika Kigali wakati ni saa kumi na moja asubuhi hapa Bujumbura?,datetime_convert,True
+Kuna saa ngapi Mombasa ikiwa ni saa kumi jioni hapa Nairobi?,datetime_convert,True
+je ni saa ngapi katika london wakati ni saa kumi na nane usiku hapa,datetime_convert,True
+Tunataka kujua itakuwa saa ngapi saa moja unaone jioni hapa cairo,datetime_convert,True
+Ni eneo gani la wakati tunaenda katika Kisii tafadhali badilisha saa zetu,datetime_convert,True
+badilisha wakati wa sasa kutoka IST hadi EST,datetime_convert,True
+Kama ni saa kumi na tano jioni Paris ni saa ngapi katika Mombasa,datetime_convert,True
+Tunataka kujua wakati unaofaa kuwa saa ngapi katika eneo la Pacific Standard Time,datetime_convert,True
+saa ngapi ilivyo hapa Mombasa kwa sasa,datetime_convert,True
+tunaomba kufahamu wakati uliofika katika Mombasa ikiwa ni saa kumi na mbili asubuhi hapa Dar es Salaam,datetime_convert,True
+Unaona wakati gani uma katika Zanzibar ikiwa ni saa nane usiku hapa Arusha,datetime_convert,True
+tuendelee kufanya mabadiliko ya wakati ili kupata saa sahihi katika chicago,datetime_convert,True
+Tunataka kufahamu wakati ulio katika Dar es Salaam.,datetime_convert,True
+badilisha saa za IST kwenda EST,datetime_convert,True
+tunabadilisha wakati kutoka EST hadi wakati wa Kenya,datetime_convert,True
+Badilisha ukanda wa saa kuwa Tokyo,datetime_convert,True
+tunataka kujua wakati unaofaa katika Kisumu leo,datetime_convert,True
+Saa moja jioni katika Mombasa nini kuhusu wakati katika Nairobi,datetime_convert,True
+je ni saa ngapi katika los angeles ikiwa ni saa kumi na nane asubuhi hapa,datetime_convert,True
+Tunataka kujua saa ngapi itakua katika zanzibar wakati ni saa kumi na mbili jioni hapa Nairobi.,datetime_convert,True
+je ni saa ngapi hapa Kenya kwa saa zenu za London,datetime_convert,True
+Badilisha ukanda wa saa kuwa New York.,datetime_convert,True
+tunabadilisha wakati kutoka GMT hadi wakati wa Afrika Mashariki,datetime_convert,True
+Unaona saa ngapi katika Mombasa kama ni saa kumi na moja unasuku Nairobi?,datetime_convert,True
+badilisha wakati ukitokea eneo la saa za paris kwenda eneo la saa za stockholm,datetime_convert,True
+Badilisha saa hii ya IST kwenda EST.,datetime_convert,True
+Saa moja jioni Nairobi ni saa ngapi Mwanza?,datetime_convert,True
+kuna mtindo gani wa wakati tunatakiwa kufanya mabadiliko ya saa kutoka new york kwenda california,datetime_convert,True
+Kuna mtindo gani wa saa tunaotaka kubadilisha kutoka GMT kwenda EAT,datetime_convert,True
+Wakati unaonyesha saa moja asubuhi huku Kisumu ni saa ngapi Nakuru?,datetime_convert,True
+Kuna mtindo gani wa wakati tunaotumia katika Nairobi?,datetime_convert,False
+Ni wakati gani unaofaa ili kubadilisha saa kutoka New York kwenda London,datetime_convert,True
+Kuna badilisha saa kutoka eneo la GMT kwenda EAT?,datetime_convert,True
+Saa ngapi iliyopita katika Mbeya wakati ni saa kumi na mbili jioni hapa Zanzibar?,datetime_convert,True
+Ni eneo gani la wakati sisi ni katika tafadhali mabadiliko kwa saa za india,datetime_convert,True
+Ni eneo gani la wakati sisi ni katika tafadhali mabadiliko kwa saa za Amerika,datetime_convert,True
+Nataka kujua wakati wa sasa katika Kisumu.,datetime_convert,True
+itakuwa saa ngapi jioni hapa Dar es Salaam?,datetime_convert,True
+badilisha wakati kutoka GMT hadi wakati wa Afrika Mashariki,datetime_convert,True
+Ni saa ngapi katika London wakati ni saa sita asubuhi Dar es Salaam,datetime_convert,True
+Kama ni saa kumi na tano alasiri hapa ni saa ngapi Zanzibar?,datetime_convert,True
+"Jee, unaeza badilisha saa kutoka IST kwenda EST?",datetime_convert,True
+Unaanza kazi saa ngapi mjini Kisumu leo?,datetime_convert,False
+Una saa ngapi Kisumu ikiwa ni saa kumi na moja jioni Nairobi?,datetime_convert,True
+Tunataka kujua wakati unaofaa katika Mombasa ikiwa ni saa sita asubuhi hapa Kisumu,datetime_convert,True
+Saa kumi na moja jioni huku Nairobi ni saa ngapi Mombasa?,datetime_convert,True
+Tunabadilisha saa za London kwenda saa za New York,datetime_convert,True
+"kama ni saa kumi na tisa jioni hapa Nairobi, je ni saa ngapi katika Kampala?",datetime_convert,True
+huku ni saa ngapi katika eneo la saa za zanzibar wakati ninapokuwa saa kumi na moja jioni hapa arusha,datetime_convert,True
+Tunataka kujua wakati unaofaa ili kubadilisha saa kutoka Tokyo kwenda Paris,datetime_convert,True
+Saa zetu zinaonyesha saa ngapi ikiwa ni saa kumi na moja asubuhi hapa Kisumu,datetime_convert,True
+je ni saa ngapi hapa dar es salaam ikiwa ni saa kumi na tano jioni hapa london,datetime_convert,True
+Saa ngapi katika Beijing wakati ni saa moja usiku katika Kisumu,datetime_convert,True
+tunataka kujua wakati ulio katika Mombasa wakati ni saa kumi na moja asubuhi hapa Nairobi,datetime_convert,True
+Tunataka kubadili saa za Tokyo kwenda saa za Nairobi je ni saa ngapi,datetime_convert,True
+Tafadhali badilisha saa za Uganda kwenda saa za Tanzania.,datetime_convert,True
+Saa ngapi Mombasa ikiwa ni saa kumi na mbili unasuba hapa Nairobi?,datetime_convert,True
+mimi ninahitaji kubadilisha saa kutoka utc kwenda cst,datetime_convert,True
+tunataka kujua wakati unaofaa katika dar es salaam,datetime_convert,True
+Tunaanza saa moja usiku huku ni saa ngapi New York?,datetime_convert,True
+Badilisha saa za Istanbul kwenda saa za Kenya tarehe ya leo,datetime_convert,True
+Tunataka badilisha saa zetu kutoka GMT kwenda EAT.,datetime_convert,True
+je wakati unaenda kuwa saa ngapi Nakuru ikiwa ni saa tatu asubuhi Nairobi,datetime_convert,True
+Saa kumi na mbili jioni hapa Kenya ni saa ngapi Washington?,datetime_convert,True
+Saa kumi na tano jioni hapa ni saa ngapi Mwanza?,datetime_convert,True
+Saa moja unasuba katika zanzibar nini kuhusu wakati katika dodoma,datetime_convert,True
+Kama ni saa kumi jioni arusha ni saa ngapi moshi,datetime_convert,True
+badilisha saa ya IST ili kupata saa ya EST,datetime_convert,True
+badilisha saa kutoka bst kwenda est ili nipate saa sawa hapa arusha,datetime_convert,True
+Unaona wakati gani ukiwa saa kumi na mbili jioni hapa Mombasa,datetime_convert,True
+badilisha saa zangu kutoka utc kwenda cst,datetime_convert,True
+"Wakati ni saa kumi na moja jioni hapa Nairobi, je una saa ngapi katika London?",datetime_convert,True
+Ni saa ngapi sana hapa Mombasa?,datetime_convert,True
+Tafadhali badilisha saa zangu kutoka GMT kwenda EAT.,datetime_convert,True
+badilisha saa kutoka greenwich mean time kwenda central african time,datetime_convert,True
+tunataka kujua wakati unaofaa katika dar es salaam ikiwa ni saa kumi na moja jioni hapa,datetime_convert,True
+tunataka kujua saa ya sasa hapa moshi iwapo ni saa kumi na moja jioni hapa paris,datetime_convert,True
+Tafadhaleni badilisha saa zangu kutoka GMT kwenda EAT.,datetime_convert,True
+tunataka kujua wakati unaofaa kwa Kisumu ikiwa ni saa kumi na tano jioni hapa Nairobi,datetime_convert,True
+je ni saa ngapi hapa Kisumu wakati ni saa kumi na tisa jioni Nairobi,datetime_convert,True
+tunaomba kukiona wakati unaofaa katika Washington D.C wakati ni saa kumi na mbili jioni hapa Kenya,datetime_convert,True
+Badilisha saa zako kutoka EAT kwenda CST.,datetime_convert,True
+"Je, unaonyesha wakati unaofanana na wa Kenya?",datetime_convert,True
+niko Nairobi saa kumi na mbili mchana je wakati unaenda kuwa saa ngapi Kisumu,datetime_convert,True
+Kuna wakati gani unaofaa Nairobi leo?,datetime_convert,False
+Badilisha eneo la saa kutoka eneo la GMT hadi eneo la saa za Afrika Mashariki,datetime_convert,True
+niko na maswali mengi juu ya badilishano la wakati,datetime_convert,True
+tafadhalini kujulikana wakati uliofanya katika paris,datetime_convert,True
+Badilisha eneo la saa kutoka eneo la saa za california hadi eneo la saa za london,datetime_convert,True
+Ni saa ngapi Dar es Salaam ikiwa ni saa kumi na moja jioni Nairobi?,datetime_convert,True
+Ni wakati gani uma katika Tanga ikiwa ni saa kumi na moja jioni hapa Dar es Salaam,datetime_convert,True
+Kama ni saa kumi na nane asubuhi Nairobi ni saa ngapi Kisumu,datetime_convert,True
+itakuwa saa ngapi katika london ikiwa ni saa kumi na moja jioni hapa,datetime_convert,True
+je wakati unaofanana katika eneo la saa za moshi unapokuwa saa kumi na tano jioni hapa nairobi,datetime_convert,True
+Saa zangu zote zinaonyesha saa ngapi katika arusha?,datetime_convert,True
+mnapo kwenye eneo la saa za chicago je wakati utakao kuwa saa kumi na mbili usiku hapa los angeles,datetime_convert,True
+Badilisha saa zetu kutoka IST kwenda EAT ili nipate wakati sahihi.,datetime_convert,True
+badilisha saa kutoka eneo la pacific standard time kwenda eastern africa time,datetime_convert,True
+je wakati unaofaa ili kupata saa sawa katika dodoma,datetime_convert,True
+Badilisha saa hii ya IST kwenda EST?,datetime_convert,True

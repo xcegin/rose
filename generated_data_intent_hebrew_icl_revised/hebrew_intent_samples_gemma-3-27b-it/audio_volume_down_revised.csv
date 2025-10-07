@@ -1,0 +1,136 @@
+text,label,passed_revision
+"עוצמת השמע גבוהה מדי, הנמך אותה.",audio_volume_down,True
+"הווליום גבוה מדי לי, תוכל להוריד אותו?",audio_volume_down,True
+"תנמיכו את השמע, זה מפריע לי.",audio_volume_down,True
+"הווליום גבוה מדי, אנא הנמכ/י אותו.",audio_volume_down,True
+"לא לשמוע טוב עם רעש כזה, תורידו קצת.",audio_volume_down,True
+"פחות רעש, בבקשה.",audio_volume_down,True
+אפשר להנמיך את המוזיקה?,audio_volume_down,True
+האם תוכל/י להחליש את השמע?,audio_volume_down,True
+אפשר קצת יותר שקט?,audio_volume_down,True
+"כמה שיותר שקט, תודה.",audio_volume_down,True
+"הווליום גבוה מדי, אנא הנמכ אותו.",audio_volume_down,True
+פחות צליל בבקשה.,audio_volume_down,True
+אפשר טיפה יותר שקט בבקשה?,audio_volume_down,True
+"תורידו את העוצמה, בבקשה.",audio_volume_down,True
+"דברו לאט יותר, או שתנמיכו את השמע.",audio_volume_down,True
+"תוריד ווליום, זה מפריע לי.",audio_volume_down,True
+"בסדר גמור אבל קצת רועש, אנא הנמך את העוצמה.",audio_volume_down,True
+"הרדיו ממש רועם, אפשר להנמיך?",audio_volume_down,True
+אפשר טיפה לשמוע פחות רם?,audio_volume_down,True
+"פחות ווליום, בבקשה.",audio_volume_down,True
+האם תוכל/י להנמיך את השמע?,audio_volume_down,True
+אפשר לקבל קצת פחות ווליום?,audio_volume_down,True
+תוריד קצת מהווליום זה מפריע לי.,audio_volume_down,True
+האם אפשר לקבל קצת שקט כאן?,audio_volume_down,True
+"יש לי רגישות לרעשים, תוכלו להנמיך את העוצמה?",audio_volume_down,True
+האם אפשר לשמוע פחות חזק?,audio_volume_down,True
+תוכל/י לשלוט בעוצמה ולהנמיך אותה?,audio_volume_down,True
+"תורידי קול
+אמא'לה איזה רעש, הורדת קול דחוף!
+נו, מה אתה מחכה? תנמיך!
+זה מפריע לי, תעשה טובה ותנמיך.
+אפשר לקבל קצת שקט לרגע?
+תוריד את הווליום עכשיו.",audio_volume_down,True
+פשוט תנמיכו את השמע.,audio_volume_down,True
+"לא לשמוע טוב עם הווליום ככה, תוסיף לו הורדה.",audio_volume_down,True
+תעשה טיפה יותר שקט.,audio_volume_down,True
+"לאט לאט עם השמע הזה, תרגיע קצת.",audio_volume_down,True
+אפשר לקטון ווליום?,audio_volume_down,True
+אני מבקש/ת שתנמיכ/י את העוצמה.,audio_volume_down,True
+"כאילו זה צורח כאן, אפשר להנמיך?",audio_volume_down,False
+"פחות רעש בבקשה, זה מפריע.",audio_volume_down,True
+"זה די צורם לאוזניים, הנמכה תעזור.
+תגביר\י פחות
+תנמיך את האודיו, בבקשה.
+אולי נרגיע את הווליום קצת?
+אפשר לקבל קצת שקט?
+זה חזק מדי עבורי, תנמיך בבקשה.",audio_volume_down,True
+אפשר לשמוע רגוע יותר?,audio_volume_down,True
+"כואבים לי האוזניים, אפשר להנמיך?",audio_volume_down,True
+אפשר להנמיך קצת?,audio_volume_down,True
+תוריד קצת מהרעש.,audio_volume_down,True
+"די כבר עם הרעשים החזקים!
+הווליום גורם לכאבי ראש
+לא אוהב כשצועקים לי באוזנים
+תחסוך קצת בחשמל ותנמיך
+זה משבש לי את המחשבות
+נו באמת, תרגע עם השמע",audio_volume_down,True
+"תנמיכו את השמע, בבקשה.",audio_volume_down,True
+"זה ממש צורם לי באוזניים, הנמך בבקשה.",audio_volume_down,True
+"תנמיכו ווליום, זה מפריע.",audio_volume_down,True
+אפשר טיפה פחות ווליום?,audio_volume_down,True
+"כמה שיותר נמוך עם הסאונד הזה, תודה רבה.",audio_volume_down,True
+כדאי שתוריד את העוצמה.,audio_volume_down,True
+תעשה טובה ותנמיך את השיר הזה.,audio_volume_down,False
+פחות ווליום בבקשה.,audio_volume_down,True
+"אפשר לשמוע אותך טוב מאוד, אפשר קצת יותר שקט?",audio_volume_down,False
+תוכל/י להוריד קצת את השמע?,audio_volume_down,True
+"תנמיכו את המוזיקה, בבקשה.",audio_volume_down,True
+"לא לשמוע כל כך טוב, הנמך קצת.",audio_volume_down,True
+"הרמקולים ממש רועשים, הנמך בבקשה.",audio_volume_down,True
+"כמה שיותר שקט, אם אפשר.",audio_volume_down,True
+האם אפשר לשמוע אותי טוב עם ווליום נמוך יותר?,audio_volume_down,False
+תוריד קצת מהווליום בבקשה.,audio_volume_down,True
+אפשר לקטון את הווליום מעט?,audio_volume_down,True
+הווליום גבוה מדי לי כרגע.,audio_volume_down,True
+"הווליום גבוה מדי, אפשר להוריד אותו?",audio_volume_down,True
+כמה שהרמקולים רועשים! אפשר להנמיך?,audio_volume_down,True
+"תוריד את העוצמה, זה מפריע לי.",audio_volume_down,True
+כמה אפשר להרעיד את הבית הזה? תנמיכו ווליום!,audio_volume_down,True
+"להנמיך את הסאונד.
+בעיה בווליום – גבוה מדי.
+אנא, הנמכת עוצמה.
+תרגיעו את הבהמות ברדיו.
+הסאונד צורם, יש להנמיך.
+קצת פחות דציבלים יהיו מושלמים.",audio_volume_down,True
+"פשוט תנמיכו ווליום, זה מפריע לי.",audio_volume_down,True
+"פשוט תנמיך את הווליום, בבקשה.",audio_volume_down,True
+כדאי להוריד את העוצמה.,audio_volume_down,True
+"הווליום גבוה מדי, אנא הנמך.",audio_volume_down,True
+לא שומעים כלום חוץ מהרעש - תנמיך בבקשה.,audio_volume_down,True
+"די! תנמיך את זה!
+מאוד לא נעים ברמות הללו.
+תנמיך קצת את המערכת הזו.
+אפשר לנסות להנמיך עוד קצת?
+זה גורם לכאבי ראש, אנא הנמך.
+נו באמת, תנמיך את הוולום!",audio_volume_down,True
+כמה אפשר לצעוק? הנמך קול.,audio_volume_down,True
+"לא לשמוע טוב עם רעש הזה, תנמיך קצת.",audio_volume_down,True
+לא לשמוע טוב עם ווליום ככה. תנמיכו.,audio_volume_down,True
+יש אפשרות להחליש את הסאונד?,audio_volume_down,True
+"יש כאן הד כבד, צריך להנמיך את השמע.",audio_volume_down,True
+"כואבים לי האוזניים, הנמך בבקשה.",audio_volume_down,True
+"לא צריך כל כך חזק, תנמיכו בבקשה.",audio_volume_down,True
+"יש פה רעש גדול, אפשר להנמיך?",audio_volume_down,True
+"זה ממש רועם כאן, אפשר לשמוע אותך בקושי.",audio_volume_down,True
+"אפשר קצת פחות ווליום, בבקשה?",audio_volume_down,True
+"תורידו את העוצמה, זה מפריע לי.",audio_volume_down,True
+"כדאי להוריד ווליום, זה מעט רועש כאן.",audio_volume_down,True
+"כמה שיותר שקט, תודה רבה.",audio_volume_down,True
+"כמה שיותר שקט, תודה לך.",audio_volume_down,True
+"להנמיך את הווליום עכשיו.
+תנמיכי את הנגן.
+אוף, זה צורם! תורידו את האודיו.
+אפשר לקבל קצת שקט כאן?
+ממש חזק, צריך להנמיך.
+יש איזה דרך להנמיך את זה?",audio_volume_down,True
+כדאי להוריד ווליום.,audio_volume_down,True
+"הרמקולים ממש רועשים, אפשר להנמיך אותם?",audio_volume_down,True
+"זה ממש רועם כאן, תוסיף/י קצת השתקת קול.",audio_volume_down,True
+"יש כאן הד גדול, צריך להנמיך.",audio_volume_down,True
+"תוריד/י את העוצמה, זה מפריע. (gender neutral)",audio_volume_down,True
+"פשוט תנמיך את העוצמה, בבקשה.",audio_volume_down,True
+"אפשר טיפה פחות ווליום, בבקשה?",audio_volume_down,True
+אפשר טיפה יותר שקט?,audio_volume_down,True
+"תחליש קצת את הסאונד.
+הווליום גבוה מדי, מפריע.
+אולי ננמיך את הטלוויזיה?
+הנמכת עוצמת קול, תודה.
+קצת שקט יהיה טוב.
+הרמקולים מרעישים מאוד - הנמך אותם.",audio_volume_down,True
+"הרמקולים ממש רועשים, אפשר להנמיך?",audio_volume_down,True
+תוריד ווליום לרמה נמוכה יותר.,audio_volume_down,True
+לא נעים לי לבקש אבל זה ממש רועם כאן.,audio_volume_down,False
+"הווליום גבוה מדי, אפשר להנמיך?",audio_volume_down,True
+אפשר לשמוע פחות רעש?,audio_volume_down,True

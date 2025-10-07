@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Ninapenda kufanya ubadilishaji wa tarikh ya Alhamisi, 8 Novemba mpaka (MMM DD, YYYY) - Swahili.",datetime_convert,True
+"Je, unageuzika kubadilisha muundo wa maoni yaliyofanywa hadi formati ya 'YYYY-MM-DD HH:MM:SS'?",datetime_convert,True
+Naomba msaada wako kwa kuhariri tarehe ya leo. Ninafikiria kuwa ni muhimu kutumia formati ya 'dd/mm/yyyy'.,datetime_convert,True
+"Naomba kusaidishwe na kubadilishia nyakati kutoka ""HH:MM AM/PM"" hadi formatu ya ""24-ora"".",datetime_convert,True
+Naomba msaada wa kubadilisha tarikh ya 15 Machi 2024 hadi format ya (DD-MM-YYYY).,datetime_convert,True
+"Ninapenda kubadilishia nyakiti kutoka kuwa ""15:30 PM"" hadi ""17:30"" katika formatu ya 24 saa. Je, unaweza kusaidia?",datetime_convert,True
+"Tafadhali, naona haja ya kubadilishia format ya tarikh kutoka (YYYY-MM-DD) kwapa (Month Day, Year).",datetime_convert,True
+"Kuna matatizo yangapi aliyokutana nao alipobadilishwa muda kutoka ""HH:SS AM/PM"" hadi ""24-hour format""?",datetime_convert,True
+"Naomba msaada wa kubadilisha tarika ya tarehe kuwa ""dd/mm/yyyy"" kama ilivyopendelea.",datetime_convert,True
+"Naomba niweze kupata tarehe hii ""15th December 2023"" katika muundo wa ISO (YYYY-MM-DD).",datetime_convert,True
+"Je, unaweza kutumikia mabadiliko ya muundo wa tarehe kutoka ""YYYY-MM-DD"" hadi ""Month Day, Year""?",datetime_convert,True
+Unajua je njacustomize mpangilio wa time kwenye app yetu? Mfano: 14:30 kuwa 2:30 PM.,datetime_convert,True
+Unatakiwa kubadilisha tarika hii hadi formati ya mwaka-wiki-kujulikanisho kwa njia ya msanifu.,datetime_convert,True
+Naombeni nisikute usahauri wa kubadilisha muda huu: 14:30 PM kwa mitaa.,datetime_convert,True
+Kuna uharibifu katika muhuri wa kompyuta yangu na sasa nina haja ya kubadilisha tarakhi iliyopita hadi leo.,datetime_convert,True
+"Ninapendelea nifanywe mbadala wa tarehe ya 15 Mei 2024 katika formati ya ""DD/MM/YYYY"".",datetime_convert,True
+"Naomba badilisheni siku hizi zaidi iliyowekwa kwenye cheti cha kitambulisho chako kama mfano: ""2023/10/15"" kwa ""15-Oktoba-2023"".",datetime_convert,True
+"Naombuzi msaada wa kuondoa siku kutoka tarehe ""2024-05-15"" ili niweze kupata tarehe ya ""2024-05-18"" katika formati ya ""M/DD/YY"".",datetime_convert,True
+Badilisho sawa nyongeza saa za asubuhi na jioni kutokana na ukwasi wangu.,datetime_convert,True
+"Kuna jaribu yangu ambayo nina haja ya kubadilisha taraka za wikendi zote kutoka katika ""EEEE, dd MMMM"" hadi ""EEE, dd-MMM-yyyy"".",datetime_convert,True
+"Nina hitaji ya kuongeza siku tano kwa tarehe ya leo. Je, unigeuzia hadi format ya Swahili?",datetime_convert,True
+"Je ninaweza kupata mfumo wa wakati wa sherehe kwa muundo wa ""HH:MM A"" kama vile 02:30 PM?",datetime_convert,True
+"Napendelea kusikia kama wewe unaweza kutumia uhariri wake ""9 AM"" hadi muundo wa ""hh:mm:ss""?",datetime_convert,True
+"Tafadhali msaidie nami kubadilisha tarehe zilizotolewa na mtambulisho wangu hadi formati ambayo ni kama hii: ""Mwaka/ Mwezi / Tarehe"".",datetime_convert,True
+"Ungependa kutambua ""Friday evening"" katika taratibu ya ""EAAA""?",datetime_convert,True
+Naomba msaada wa kubadilisha tarehe ya 10/25/24 kuwa katika formati ya 'DD-MM-YYYY'. Shikamoo!,datetime_convert,True
+"Je, unaweza kubadilisha tarehe hii kuwa ""Enezo 16"" kwa Kikristo?",datetime_convert,True
+"Nenda polepole katika kubadili format ya tarakhi kutoka ""DD/MM/YY"" hadi ""YYYY-MM-DD"".",datetime_convert,True
+"Kuna jaribio langu la kufanya ""January 5th, 2025"" kubadilika kwa muundo wa Swahili ""Tarehe 5 Januari 2025"".",datetime_convert,True
+Naombuza nini mpaka mtu anapokubali kutumia ukumbusho wa simu ya harambee ili kufikiria na kusimulia maoni yake?,datetime_convert,False
+"Naomba msaada wangu nikiwa na tarehe ya ""2024-12-31"" na napendelea kuyainua katika formati ya ""D/M/YYYY"".",datetime_convert,True
+"Ninapenda kubadilishan tarehe yenu kutoka kwa mpangilio ""mm/dd/yyyy"" hadi ""yyyy-mm-dd"". Je, ungeweza?",datetime_convert,True
+"Je, unaweza nisahihishe tarehe hii (5 December 2023) ili itoke format ya Swahili kwenye ""DD-Month-Years""?",datetime_convert,True
+"Naomba msaada wa kuleta tarehe ya 15 Machi 2024 katika format ya ""DD/MM/YYYY"".",datetime_convert,True
+"Je, unaweza kusaidia kama nitakapokuwa na tarehe ""25th December 2023"", kama ninaweza kupata umbo la ""25-12-2023""?",datetime_convert,True
+Naomba ukongezee saa hadi siku iliyopita kutoka kuwa 3:45 PM hadi 8:00 AM jana.,datetime_convert,True
+"Unafanya badilisho la taratibu za wakati? Nimepaa na sauti ya 3:45 PM, nami nataka iwe 'HH:MM' peke yake.",datetime_convert,True
+Nimechukua taarifa ya upasani kuhusu matangazo ya programu zingine ambazo zinaelekeza watu kwenye jambo la umma.,datetime_convert,False
+"Tafadhali, ungesaidie nami kupata mbinu ya kubadilisha msamaha wa muda kutoka siku hadi masaa au dakika?",datetime_convert,True
+"Tumekubaliana kuondolea wazito leo, ila bado nataka kujua mipango yenu ya siku hiyo. Nafasaha msaidie na kubadilisha 9th Nov 2023 kuwa Swahili.",datetime_convert,True
+Nipa mfumo wa tarakhi ya leo kwenye Tar. 15/07/24.,datetime_convert,True
+"Hivi karibuni nilipata barua pepe iliyowasilishwa kwa tarehe ""Dec 3rd"". Nimeshindwa kujua enyeo lake halisi—unaweza kutoa tarehe yake katika formati ya ""DD-Monthname-YY""?",datetime_convert,True
+Naomba msaada wa kubadilisha saa za asubuhi 7.30 am kuwa 24-hour format.,datetime_convert,True
+"Tarehe hii ni 2024-05-15. Je, unatumia nini kama napaswa kubadilishe hadi 'MM/DD/YY'?",datetime_convert,True
+Unakaribika! Nao nina hitaji ya kubadilisha muda wa saati 3:45 PM hadi format ya 24-kiasi.,datetime_convert,True
+"Naomba ubadilishe nyakiti ""9:15 am"" hadi ""09:15"" katika formatu inayotumika kimataifa. Asante!",datetime_convert,True
+"Tafadhali badilisha tarehe hii (23/10/2023) kwa format ya ""MMM DD, YYYY"" kama vile ""Oct 23, 2023"".",datetime_convert,True
+"Msaada wako unahitajiwa kuubalizana na usahihi wa kubadilisha muda ""2:30 PM"" hadi ""24-hour"" format.",datetime_convert,True
+"Naomba msaada wako kufanya maandiko ya tarehe ""2023-12-15"" katika muundo wa Kikristo (DD/MM/YYYY).",datetime_convert,True
+"Nitamkuru zaidi ukiniwezeshi kutumia umbali wa ""MM/DD/YYYY"" badala ya ""DD-MM-YYYY"" katika taarifa zangu.",datetime_convert,True
+"Nitamkini kama unashindwa kufanya badiliko la tarehe hizi. Tafadhali msaidie na kubadilisha 7/8/2024 hadi ""Agosti 7, 2024"".",datetime_convert,True
+Kuna jinsi gani ninapoweza kubadilisha mchana kutoka '8:30 AM' hadi formati ya 'HH:MM AM/PM'?,datetime_convert,True
+"Je, unaweza nisaidie kubadilishia tarikh ya 25/12/2023 kuwa (Day Month Year) kwa Kilingereza?",datetime_convert,True
+"Tafadhali, weka wapi tariko za ""January 1st, 2024"" katika mtindo wa Swahili.",datetime_convert,True
+"Naombuzi ninapokusanya data, na sasa nina haja ya kubadilisha muda kutoka 'hh:mm:ss' hadi 'mm:ss'.",datetime_convert,True
+"Tafadhali badilisha nyakati hizi za masaa: 9.15 usiku, 3.45 asubuhi, na 12.00 adhruba kwa muundo wa ""HH:MM AM/PM"".",datetime_convert,True
+"Naombolea nakuwekeze tarikh ya ""2023-12-25"" katika muundo wa ""DD/MM/YYYY"".",datetime_convert,True
+"Naomba msaada wangu kutumia mchakato wa kubadilisha tarehe ya 2024-12-31 kuwa katika muundo wa ""DD/MM/YYYY"".",datetime_convert,True
+"Kwa kupendeza, naomba msaada wangu ni kubadilishia saa ya 3:45 PM kuwa katika format ya 24-kiasa.",datetime_convert,True
+"Tarehe ya kutumika ni ""Feb 28, 2024"". Naomba iwekewe katika muundo wa ""Enezo - Mwaka"".",datetime_convert,True
+"Natafuta njia ambayo ninaweza kubadilisha kipindi cha wakati ""15:45"" hadi muundo wa ""HH:MM AM/PM"".",datetime_convert,True
+Unawezekana kubadilisha muhula wa masaa haya hadi vipindi vya dakika pekee?,datetime_convert,True
+"Kuna jaribu yangu namba moja ya kubadilisha tarehe ya ""28th November 2023"" kuwa muundo wa ""DD-MM-YY"", lakini sasa nighapisho. Unataka kunisaidie?",datetime_convert,True
+"Je, unaweza kuwaelezea kama njepesi niendelee kubadilisha saa 14:30 hadi uchoraji?",datetime_convert,True
+Ninapotaka kufanya mbadala wa muda kutoka sekondi hadi saati na dakika. Unaruhusu?,datetime_convert,True
+"Unaweza kubadilishia tarehe hii ""12/05/2023"" kwa lugha ya Swahili, yaani ""12 Mei 2023""?",datetime_convert,True
+"Natakiwa nionyeshwe jinsi gani ninabadilishaje tarehe kutoka 27/12/2025 hadi ""Dec 27th, 2025"".",datetime_convert,True
+"Je, unaweza kuboresha ukubalisho wake ni ""2023/Dec/25"" katika ndani ya excel sheet zetu?",datetime_convert,True
+"Ninapenda kusoma na kuboresha Swahili. Kama haja, unaweza kubadilisha tarehe ""May 7th, 2024"" hadi formati ya ""DD/MM/YYYY""?",datetime_convert,True
+"Naomba msaada wa kubadilisha tarika ya tarehe kutoka kuwa ""DD/MM/YYYY"" hadi ""MM/DD/YYYY"". Shukran!",datetime_convert,True
+"Tafadhali, nami na haja ya kubadilisha mfululizo wa muda kutoka katika ""HH:MM:ss"" hadi ""HH:MM"".",datetime_convert,True
+"Nakuuliza naona je ninaweza kupata muda ""15:30"" katika muundo wa saati za asubuhi/asihiri?",datetime_convert,True
+"Naombuza nini kama ni harakati ya kubadilisha ""24th February at noon"" hadi tarehe pekee katika muundo wa ""yyyy-mm-dd""?",datetime_convert,True
+"Tafadhali, unigeuzie muda hizi: 9:45 AM na 17:30 kwenye njia ya ""h / mm / ss"".",datetime_convert,True
+"Naomba ubadilishaje tarehe hizi ""January 5, 2025"" kwa muundo wa Swahili ""Tarehe DD, Mwaka YYYY"".",datetime_convert,True
+"Kuna jaribio lolote ambalo linapenda kubadilisha format ya tarehe? Mfano, kutoka ""Jan 5"" hadi ""05-01-2024""?",datetime_convert,True
+Napenda kutafuta maoni yangu juu ya jinsi giza la dhoruba limesababisha athari ndogo kwenye ufanyakazi.,datetime_convert,False
+Naomba mkadamini mapendeleo yako ya kuzitengeneza masaa 9:45 AM na 5:15 PM kwa uandikaji wa jamii.,datetime_convert,True
+"Naombuza nini kama nilikuwa na tarehe ""2024-12-31"" na nitaka kuipata katika muundo wa ""dd/mm/yyyy""?",datetime_convert,True
+"Tafadhali, weka siku ya Ijumaa ya leo katika ufumu wa wiki moja zote.",datetime_convert,True
+"Naombuzi ni jinsi gani ninapotumia programu yako ili kubadilisha muda kutoka ""AM/PM"" hadi ""24-ora"".",datetime_convert,True
+"Tafadhali badilisha saati ya ""14:30 PM"" hadi formati ya 24-asa.",datetime_convert,True
+"Naombuza naomba msaada wako kutoa tarehe ya leo katika umbo la ""DD/MM/YYYY"".",datetime_convert,True
+Unatakiwa kufanya badiliko la tarehe ya 2024-09-20 kutumika kama 20/09/24.,datetime_convert,True
+"Ninapotumia programu zaidi, ninaona kwamba ni vizuri kubadilisha uzito wa saa kutoka '24-hour' hadi '12-hour AM/PM'.",datetime_convert,True
+"Unaruhusu kubadilisha wakati wa 22:45 kuwa ""Alfajiri"" au ""Asubuhi""?",datetime_convert,True
+"Badilisha tena tarehe hizi za '24th Jan 2024' kwa namna ya 'YYYY/MM/DD', shukrani sana!",datetime_convert,True
+"Ninapotaka mtu anipatie tarehe ya leo katika muundo wa ""dd-mm-yyyy"". Tabiri nami na taratibu.",datetime_convert,True
+"Anzania leo nimeshika ukali. Muda ni 14:30, bado nanawaza je naona vipi 'PM' au 'AM'.",datetime_convert,False
+Kuna jinsi gani ninaweza kubadilisha muhula wa 9:30 AM kuwa sauti au format ya maneno?,datetime_convert,True
+"Habari? Nimepata tarehe ya 18 Aprili 2024 na ninataka iwe katika format ya ""YYYY-MM-DD"".",datetime_convert,True
+"Tafadhali nisaidie kubadilisha tarehe kutoka kuwa ""YYYY-MM-DD"" hadi ""DD Mmonth YYYY"", ambapo jina la mwezi itatumikie.",datetime_convert,True
+"Ungependa kubadilisha tarehe ""2024-11-20"" hadi kufuatana na muoneva wa Swahili, kwa mfano ""Juma Ine 20 Novemba 2024""?",datetime_convert,True
+Tafadhali mabadilisha wakati wa 3:15 PM hadi formati ya 24-ura.,datetime_convert,True
+"Kama unakubaliana, nina hitaji ya kuondolea saati tano kutoka naidi saa nne asubuhi.",datetime_convert,True
+"Je, unaweza kuboresha tarehe ya ""January 7th"" hadi ""7 January 2024""?",datetime_convert,True
+"Je, unaweza kubadilisha tariko la siku hii hadi umbali za mawazo?",datetime_convert,True
+Mimi nitampenda ukabadilishi tarehe ya siku hizi kwa njia ya kutosha.,datetime_convert,True
+"Polepole, badilisha nyakati yangu zote kwenye barua pepe kutoka ""hh:mm:ss"" hadi ""H:m A"", ila msemajuliani idadi ya sazi.",datetime_convert,True
+"Kuna upepo na nina hitaji ya kufuatilia mchana. Unageuziwa saati hizi ""14:30"" kwa muundo wa AM/PM?",datetime_convert,False

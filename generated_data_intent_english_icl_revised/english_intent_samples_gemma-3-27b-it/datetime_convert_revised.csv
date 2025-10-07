@@ -1,0 +1,101 @@
+text,label,passed_revision
+could you convert 7am est to central european summer time?,datetime_convert,True
+transform 14:00 hours central european summer time into pacific daylight time.,datetime_convert,True
+could you convert 14:00 central european summer time to eastern standard time for me?,datetime_convert,True
+can you tell me how much earlier or later it is right now in seoul compared to denver colorado?,datetime_convert,True
+translate seven o’clock in the evening british summertime into indian standard time.,datetime_convert,True
+i have a meeting scheduled for 3pm est – what would that be in japan standard time?,datetime_convert,True
+right now it’s eleven o’clock in los angeles; how late is that in greenwich mean time?,datetime_convert,True
+"it’s currently noon where i am, which is british summertime - how late is it in sydney?",datetime_convert,True
+my phone says it’s seven fifteen est – how does that translate to mountain daylight time right now?,datetime_convert,True
+i need to schedule a meeting – if i propose 3pm my time (london) what would that be in japan standard time?,datetime_convert,True
+transform nine o’clock central european summer time into indian standard time.,datetime_convert,True
+transform 14:00 cet into pacific daylight savings time.,datetime_convert,True
+can you tell me the equivalent of 8 o’clock tonight in korean standard time given my location is currently set to mountain daylight time?,datetime_convert,True
+translate nine fifteen pm british summertime to japan standard time.,datetime_convert,True
+transform twelve forty-five am pst into australian western standard time for me.,datetime_convert,True
+could you convert 9am pacific standard time to central european summer time?,datetime_convert,True
+"i need to schedule a meeting - if it's noon est, when would that be in british summertime?",datetime_convert,True
+"i need to schedule a meeting - if i propose 2pm est, what would that be for someone based in japan standard time?",datetime_convert,True
+"translate eight o’clock in the morning british summertime to indian standard time, please.",datetime_convert,True
+tell me the equivalent of 3pm greenwich mean time in china standard time today.,datetime_convert,True
+could you convert 7:15 AM Pacific Time to Eastern Standard Time for me?,datetime_convert,True
+translate 10:30 am akdt into utc.,datetime_convert,True
+translate seven o clock tonight into japan standard time.,datetime_convert,True
+transform twelve forty-five pm british summertime into indian standard time for me.,datetime_convert,True
+can you tell me the equivalent of eleven forty-five local time in new york city when adjusted for greenwich mean time?,datetime_convert,True
+my flight leaves at seven forty-five tomorrow morning according to central european summer time; what time does that correspond to in eastern standard time?,datetime_convert,True
+transform seven forty-five pm british summertime into indian standard time.,datetime_convert,True
+"i need to schedule a meeting – if it’s noon eastern daylight time, what time would that be for someone in japan?",datetime_convert,True
+could you convert 14:00 hours central european summer time into pacific daylight time for me?,datetime_convert,True
+could you convert 7:15 pm est to central european summer time?,datetime_convert,True
+my phone says it’s 3:15pm. adjust that to australian western standard time.,datetime_convert,True
+could you tell me if 9am pst translates to what time in berlin?,datetime_convert,True
+can you tell me the equivalent of eight o'clock in the morning pacific time in greenwich mean time?,datetime_convert,True
+"i need to schedule a meeting – if i propose 3pm eastern daylight time, what time would that be for someone in japan?",datetime_convert,True
+it’s noon where i am now - show me that converted to japan standard time.,datetime_convert,True
+"i need to schedule a meeting - if it’s noon eastern daylight time, what time would that be for someone in japan?",datetime_convert,True
+can you tell me the equivalent of eight fifteen a.m. mountain time in australian western standard time?,datetime_convert,True
+could you convert 9am pacific standard time into central european summer time for me?,datetime_convert,True
+it’s already one twenty edt - how late is it in los angeles right now?,datetime_convert,True
+it's eight o’clock in the evening where i am – how does that translate to singapore time right now?,datetime_convert,True
+i need to schedule a meeting – if i propose 2pm my time (london) what would that be in new york?,datetime_convert,True
+can you tell me what time it is in sydney when it's midnight in greenwich mean time?,datetime_convert,True
+transform eight fifteen pm british summertime into australian western standard time.,datetime_convert,True
+i need to schedule a meeting – if i propose 3pm my time (london) what would that be in los angeles?,datetime_convert,True
+"my phone says its 3:15am, but I think it might have switched zones - set my timezone back to mountain standard time.",datetime_convert,True
+i need to know the equivalent of 9:30pm pacific daylight time in japan standard time.,datetime_convert,True
+transform eight o’clock in the evening british summertime into indian standard time.,datetime_convert,True
+can you convert eight o'clock tonight from british summertime to indian standard time?,datetime_convert,True
+"i need to schedule a meeting - if i propose 3pm pacific standard time, what time would that be for someone in japan?",datetime_convert,True
+can you tell me the time in sydney when it’s noon in greenwich mean time?,datetime_convert,True
+recalculate twelve fifteen pm pst to greenwich mean time.,datetime_convert,True
+"i need to schedule a meeting – if it's noon eastern daylight time, what time would that be in japan?",datetime_convert,True
+my phone says its 10am but im travelling - update the timezone to los angeles.,datetime_convert,True
+"my phone says its seven forty-five a.m., but i think the timezone might be wrong - set it to mountain time.",datetime_convert,True
+"i need to schedule a meeting – if i propose 3pm eastern daylight time, what would that be in japan standard time?",datetime_convert,True
+"i need to schedule a meeting – if i propose 2pm eastern daylight time, what time would that be for someone in japan?",datetime_convert,True
+transform eleven forty-five pm british summertime into japan standard time.,datetime_convert,True
+translate seven pm british summertime to indian standard time.,datetime_convert,True
+i have a meeting scheduled for 3pm eastern daylight time – what would that be in indian standard time?,datetime_convert,True
+"show me the equivalent of eight o’clock in the morning in berlin, germany expressed in hawaiian standard time.",datetime_convert,True
+my phone says its 3:15pm but im travelling - could you tell me the equivalent time in argentina?,datetime_convert,True
+could you convert 9am pacific standard time to central european summer time for me?,datetime_convert,True
+can you tell me the equivalent of 8:45 pm edt in indian standard time right now?,datetime_convert,True
+can you adjust my alarm set for 6:45am EST to reflect pacific daylight savings time?,datetime_convert,True
+my phone says its eleven fifteen but im traveling - show me the equivalent time in argentina currently.,datetime_convert,True
+i have a meeting scheduled for 2pm eastern daylight time – what does that translate to in british summertime?,datetime_convert,True
+my phone says its currently eight oclock but im travelling - adjust it to australian western standard time.,datetime_convert,True
+"i need to schedule a meeting – if it’s noon pacific daylight time, what time would that be in new delhi?",datetime_convert,True
+"i need to schedule a meeting – if i propose 3pm GMT, what time would that be in japan?",datetime_convert,True
+transform nine o'clock central european summer time into indian standard time.,datetime_convert,True
+transform twelve noon eastern daylight time into mountain daylight time.,datetime_convert,True
+"i need to schedule a meeting - if i propose 3pm new york time, what time would that be in los angeles?",datetime_convert,True
+my phone says it’s 3:15pm; adjust that to australian western standard time.,datetime_convert,True
+"i need to schedule a meeting – if i propose noon eastern standard time, what would that be in japan standard time?",datetime_convert,True
+my phone says its eight oclock but im traveling - could you adjust my clock to australian western standard time ?,datetime_convert,True
+whats the time difference between new york city right now and sydney? just give me the time in sydney.,datetime_convert,True
+can you tell me the equivalent of 14:00 cet in indian standard time?,datetime_convert,True
+"my phone says it’s eight forty-five a.m., but i think the timezone might be wrong; set it to mountain daylight saving time.",datetime_convert,True
+my phone says its eleven fifteen but im travelling - adjust my timezone to los angeles now.,datetime_convert,True
+translate eleven fifteen am mountain time into coordinated universal time (utc).,datetime_convert,True
+how do i adjust my clock when traveling from toronto which uses edt to sydney which uses aest?,datetime_convert,True
+it’s currently midday where i am; tell me the equivalent time in buenos aires.,datetime_convert,True
+"can you tell me the equivalent of eleven o’clock tonight in korea standard time, given my location shows greenwich mean time right now?",datetime_convert,True
+could you convert seven o’clock central european summer time into eastern standard time for me?,datetime_convert,True
+adjust my timezone setting - switch me from mountain time to australian western standard time.,datetime_convert,True
+could you convert 7pm est to cet for me?,datetime_convert,True
+could you convert 9am pacific standard time into central european summer time?,datetime_convert,True
+"i need to schedule a meeting; if i propose 3pm eastern standard time, what would that be in japan standard time?",datetime_convert,True
+it’s 8 pm where i am now; tell me the equivalent time in los angeles.,datetime_convert,True
+it's currently eight fifteen local time; convert that to mountain standard time.,datetime_convert,True
+transform eleven forty-five pm pst into greenwich mean time.,datetime_convert,True
+"it's seven o'clock in the evening where i am, which is japan. how late or early is it in argentina right now?",datetime_convert,True
+could you adjust seventeen hundred hours utc+1 to its corresponding time in argentina?,datetime_convert,True
+can you adjust my schedule - originally set for 2pm mountain time – to reflect greenwich meantime?,datetime_convert,True
+transform eleven forty-five pm pst into central daylight time.,datetime_convert,True
+could you convert 9am pacific standard time to eastern european time for me?,datetime_convert,True
+show me the current time in seoul compared to my local time which is seven fifteen am.,datetime_convert,True
+can you tell me the equivalent of nine o'clock in the morning eastern standard time in japan standard time?,datetime_convert,True
+"translate seven forty-five pm british summertime to indian standard time, please.",datetime_convert,True
+transform seven forty-five pm british summertime to indian standard time.,datetime_convert,True

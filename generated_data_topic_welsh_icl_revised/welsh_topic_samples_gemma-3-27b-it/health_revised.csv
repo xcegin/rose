@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Rhaid cadarnhau dy fod yn defnyddio dulliau ataliant coronafeirus. Ysgrifennych lawon erbyn eich wyneb pan fo’ch hi’n sboilio. Cadewch bellach odderni o eraill, er maent yn dod o fewn ein cartref ni.",health,True
+"Mae bwyd da yn hanfodol i iechgores gorffol ac emosiynol. Trwy sicrhau diet balanced, gyda lluochaeth o ffruits a llysiau, gallech chi grymuso eich imiwneiddoedd.",health,True
+"Mae imuno yn hanfodol i atal clefydion. Gofala pob blwyddyn am imŵnio flu, ac efallai hefyd am glefyd pneumococcal os ydych chi’n agored i risgio uchel.  Gorchymyna gyda meddygon nhw.",health,True
+"Os ydych chi'n teimlo straen, ceisiwch sgwrs ag eiriolydd meddwl. Maent yn gallu helpu chi i brosesu eich emosiynau a datblygu strategaeau copa gydag anogaethau. Goceiniwch gofal o'ch hun – ewch i helaethgoed a llawn hwyliog os oes galwad.",health,True
+Mae dysgu technegau goruchwyaf neu sgwrsio gydag eiriolydd profiadol yn dibynnu ar briodas i nodi cynlluniad parhaus. Gofyn am berthnaswr a thrin gorfodaeth yn erbyn trawsnewidiu.,health,True
+Dywch ddim diffygoliadau wirioneddol o brisieu. Pwrpaswch ledaenu enwau plant pan fo'ch mwynhadwyr bach yn flinedig. Dwi’n ymgeisio yndoch gaiff y meinciau yn erbyn dinasoedd eraill.,health,True
+"Os ydych yn profio symptomeu brwydro neu broblem dysgu newydd, galwch dy benathroc a gofyn iddo gael sgwrs gyda pheirianneurolwr. Byddaant yn gwella problemau crefftgar neu fysleg.",health,True
+Ceisiodd sawl dynes trwsio ei gorff gydag ataliwr haul pan fo hi’n gwresus – peidior basgio uwchben hau. Os caiff hwynt burfa nesaf.,health,True
+"O dan sylwadwyr meddygol, gall mwynegi triniaethau seicotherapy fod yn helpus iawn i rai o’r sawl sy’n dianc o ansuddogrwydd. Gallwch hefyd geisio pâr gydag athrawon proffesiynol.",health,True
+"Ceisiodd y doctorion trwsio am achosiant y clefyd newydd, ond dim modd iddyn nhw dargyfodi pwrpas penodedig.",health,True
+"Gwiriwch eich golygon weinyddol - gofiwch eich codi’r holl flinedigion. Os yw’r tystiolaeth yn dangosu adran fawr o dorri neu oeryder difrifol, ewch i’r ysbyty yn ôl tyndynydd unionglyd. Beth pa bai’n ymwareddu hefo peirianwaith hen-gwreiddiol yn erbyn eich hunan.",health,True
+"Mae bwyd da yn hanfodol i iechgores gorffus. Ceisiwch brynu ffrwythau a llysiau ffres, cig defaid magr, a grŵp helaeth o braster. Peidiwch â phriodi swcws rhywbeth a mwynhewych triniaeth uwchsais pan fo gennych chi gyfle.",health,True
+Mae gorchymyn bach o wein coch bob nos yn llawn antioxidants na all goddefgores offer. Ond peidiwch ag edrych ar y gwyntoedd nawr.,health,True
+Mae bwyd da a diet balansiedig yn hanfodol i gleifion diabetes. Dylech fod yn sylfaenol at gwsmeriaid diogel er mwyn sicrhau mai dim ofnau eraill yw'r mwyaf dibynnu arnoch.,health,True
+Rhaid imi roi diogelu iddo pan fo gennych chi glefyd ffliw. Cadewch allan o’r ysgol/waith a ceisiwch oruchwyllio dŵr a gorchymyn atgoffaion triniaeth.,health,True
+"Prynnu cigariadau yn dod â risgio uchel o galonnâu neilltuol, cleifion plu, cancer, ac eraill. Os gofnodiwch, mynnwch help drws hawlfraint stopio.",health,True
+"Beth pawb yn dod o dan straen? Treialwch ymdrechion gorfforaidd fel yoga neu meddwl. Galla i fod yn newid enfawr i sicrhau lefelau stress llai. Mewn sawl achos, gall athrawon hyderus goddef hawlfraint drwg.",health,True
+"Mae pysgod yn ffynhonnell ardderchog o omega-3, sy’n hanfodol i iechgor caledwch a chyflyndra brain. Trwy ategu cig fisgydnen intellecs, gallwch gynnal sefydlogrwydd blodeueuwyr gorphennus.",health,True
+Mae imŵnio yn mesur pwysic i amddiffynu ein hogfan rhagamaniant o cleifiadau megis ffliw a phneumonia. Gweld eich meddyg i wybod beth yw'r goruchaf i chi.,health,True
+"Cewch geisio cwblhau diet llawn o fwydydd planhigyn-sydd, fel ffafris, cig ffrio a blodeusgan. Gallai diwtiau plant-sydd gostyngo risgio cleifionydd y galon.",health,True
+Gwneuthuriwch sicrwd fod gennych chip meddygol pob blwyddyn. Gellir dod o hyd i lawer o broblemau iechyd cyn iddyn nhw ddatblygu'n bryderus drwy sgrinio uniongyrchol.,health,True
+"Mae bwyd da a diet balansed yn hanfodol i gleifion diabetes. Sylfaenyddiwch eich prydau ar carboidradau complex megis grŵt, ceiniogau blasus, a llysiau.",health,True
+Mae meddwoliaeth yn aflwoeb yn ifanc ac eiraill. Gallach chi geisiwch galwad ar ein swyddogion iechyd lleol er mwyn derbyn hyder na phob math o gyfarwyddiadau profiadol.,health,True
+"Mae bwyd da a mwynhadwch fysgodlys yn allanbwyntio i sicrhau bod ein corpiadau’n llawn o werinolion ac elfeynnau er mwyn cadwrae ichwi’n hedfan. Peidiwch ag anhufrio pob math o groen fel cig, pysged, wyfion a pharâu.",health,True
+Dŵr pur yw’r pwrpas naturiol. Dwi’n credu modwn i dreiallu gweld i dri litre bob dydd. Gellir defnyddio dulais i godi’r gostyngiadaeth sydd angen herwydd eich hyfrydle neu berchnogyddion uwchben.,health,True
+"Sylfaenyddio diet seiliedig ar planhigion, gydag uwchradd o frawddegau, cigfelfoel, legwm a grwpiau dwbl, yw llwybr goruchaf i gofal iechyd dolenni. Osgochwch fwyaf o bwyd prosesedig.",health,True
+"Mae bwyd da a diet balanced yn hanfodol i gleifion diabetes. Dylech geisio cwblhau diwrnod gyda mwy na phum darn o ffrwythu, er enwau eraill, nid oes disgwâl o glys. Os ceisiwch sicrhau mai dyma'ch prif ffocws, efallai y byddech chi'n llawn o ansicrwydd.",health,True
+"Peidiwch ag ymdrecháu os ydych chi’n sâl; gofalwch ein hunain a thristwch eich chwiliadur nes bodwch chi’n gwella. Os oes gennych chi dwymyn difrifol, cofiwch weld doctor.",health,True
+Gwiriwch eich chwaraeon fisol drwy archwiliad mamolegol. Gellir trwsio sawl math o glefyd defaid cyn iddo ledaenu.,health,True
+"Os ydych chi’n dioddef o ofn, ceisiwch help proffesiynol. Gall therapi cogniadol-ymdeimiedol (CBT) fod yn ddefnyddiol iawn. Cofiwch na chaiff eich teimladau eich diffinio nhw.",health,True
+"Mae diet balanced yn hanfodol i iechgores da. Ceisiwch brynu detholiad helaeth o fwytauron – megis ffyrsich, cig, pysgod, fasgedi, aeron ac edwen. Peidiwch ag eistedd allan mwynhauk diogion trwm; ceisiwch dim byd uwch na phorsiant bach.",health,True
+"Prynwch atgoffa eich plant o pwmpio dŵr drwy gydag wyneb, ac eraill - nid yw pob maes llenwi yn sicrhau ffynhonnell ddîog uchel-ansawdd. Nid oes dim yn haws nag edrych ar lefel uwch.",health,True
+"Iawn pob dydd, camwch allan i weld golau haul am tua deg munud.  Mae vitamin D yn hanfodol i iechgorach ein hadnau ac imuned gryfach. Os dim gallwch mynd allan, ceisiwch lamp halen.",health,True
+"Sylfaenol yw hyfrydle’n darparu seiliau da i’ch iechyd. Gofala’ch hunan, treuliwch amser efo pobl annibynnol, a dysgwch helbulo ar drafferthu’n hawbus.",health,True
+"Os ydych chi’n teimlo straen, cofiwch anelu at orwelwyr sefydlog o rewlau menter. Treialwch ymdrechion dythol, yoga, neu feddwliadau. Gallan nhw eich helpu i gostio pan fo'ch byd yn brisiedig.",health,True
+"Os ydych yn dioddef o ansuddogrwydd, cofiwch ymdrech am help meddygol. Gall dod o safbwynt emosiynol, megis pryder, neu paneli fysiollegol eraill. Ni phriodoliant na fyddwch yn gallu defnyddio'ch hunan.",health,True
+"Mae hyderus ymaro danfonwaith bratiaid o ystod amser hefo i weithiwr cafael iawn. Os mai dyndeb nes i gaethiwnaed neu dirywyd dynes, cofiwch glynu a golchi eich dwylo’n barhaus.",health,True
+"Iechyd calon - Cadewch golwg ar diet isel fat, camuwch ar weinyddwyr dwyster, a chodwch aerobics orbell o sefydliad casglu. Defnyddiwch defnyddioldeb meddyliol, synnwyr i geisio creu diboch.",health,True
+"Gwneuthuriwch wirioneddol ofyn iddo weld doctor os cafwch glefyd erchyll, efallai dwyster helaeth, toriad brisgarneu broblem eraill sydd mor bellhaearn nes mai'n bosib trwy ffôn. Nid oes neb yn hoffus o glynu iddyn nhw am wynebau gorgyffesedig, ond gallant dynnu dyma’r cam mwyaf dda.",health,True
+Pwrpas bwmpio cardio yw cadarnhau eich galon a pharatoi eich corff ar gyfer diogelu rhag clefydion. Bydda hefyd yn dod o dan reoli pwysau.,health,True
+"Os ydych chi'n teimlo straen neu ansawiadau, ceisiwch help. Gall sgwrs gyda ffrind, aelod o'r teulu neu brofiadol eich atgoffa na maent yn unig. Ceisewch geisio sylfaenyddion megis Mind Cymru.",health,True
+Mae bwyd da ac actifoleiddwch fysgol yn hanfodol er mwyn cadwra eich imiunedd yn gryf.  Bwytaid ffrwt a llysiau bob dydd.,health,True
+"Ar ôl mynd i weld doctor, dywedant i mi fod angen diet newydd er mwyn sicrháu mai dw i'n dawnsio'n hollbwynt. Dwi eisiau llawn blas a maent yn gallu gwasanaethu fi.",health,True
+"Mewn achosion difrifol o anhawster dysgu, mae therapi araith yn offeryn defnyddiol iawn. Gellir defnyddio'r dull hwn i hybu datblygiad iaith yn y meincwyr bach. Yr amser pŵer gorau i sylfaenu ein hawls ymgyneiriol.",health,True
+"Os ydych chi'n teimlo stress, ceisiwch feddwl am bethau positif, meddylio, neu geisio yoga. Gall helpu i leihau ansawdd.",health,True
+"Cadarnhafo dy ddewiniaeth fysgol drwy iddi fod yn seiliedig ar syniad amser-llywodraeth penodedig – rhywbeth fel tri deg munud o weithgarwch uchel pob wythnos. Mewn geiriau eraill, gobeithiom glynu at bethau newydd, fel pan fyddem yn dysgu neu’n creadigol.",health,True
+"Rhoddwyd pwynt nodweddiol o safbwynt clinigol yng ngeiriadur meddygol Cymru, gan ystyried cynulleidfaoedd crefftach (neu is-grwp) sydd hefyd yn destun penderfynu i brofi llacharwyr/caniatáu'r hawlfraint.",health,True
+"Os ydych chi’n dioddef o ofn neu ansuddgorwyraeth, ceisiwch help proffesiynol. Gall therapi cogniadol-ymdeimunedol (CBT) fod yn ddefnyddiol iawn. Cofiwch, nid oes shame yn galw am gefnogaeth.",health,True
+"Os ydych chi’n teimlo straen, ceisiwch ddyleu sefydlu rhywbeth newydd, megis cerdded, yoga neu sylfaenol. Gall hefyd fod yn fuddiol i dreulio amser gyda chyfeillion a phlant.",health,True
+"Mae dysgu technegau goruchwiaeth straen, megis anadlgydio dyfnachog a hymdrechu o fewn, yn gallu leihau tensiwn a thristwch. Ceisio dileu brwydro newid yn ôl amser ac osgoi pamperedwch.",health,True
+Rhaid i bawb sicrháu mai maent yn cael digonedd o hyder pan fo hi'n rhuo; tair wythnos o golofnau llawn yw'r minimum.,health,True
+"Gellir treulio amlder o ansawdd ar waethaed drwy ymgynefinio sefydliadol - megis swymio, cerdd-droedio, neu reidio. Trydanu eich gorff yn rheolaidd allai gwella eich iechgarreg.",health,True
+"Os ydych chi’n dioddef o ansuddioni meddwol, ceisiwch help trwy sianel gydweithredol gyda chyfeilydd proffesiynol. Nid yw gofal iechyd meddwl yn rhywbeth i’w gamddeuant – mae’n rhoi nertholdeb i chi gefnu at eich hun.",health,True
+Dŵr pur yw’r synhwyrys gorau er mwyn parhau i fod yn dda. Gwna lanwi eich corff gyda dŵr trwy gydol y dydd - nid dim ond pan fo ewych chi’n helaeth.,health,True
+Sylwadwch ar gleifion oesol—erthygliaeth bêl driogol arbenigol trwy gynnal mesuriadau blaenllaw—gan ymdrecholi erbyn clefyd heintus megis ffliw neu COVID-19. Dymunwch ichi archwaedoliaeth wirioneddol!,health,True
+"Cofiwch oll, cafwch hyfrydlebau prawf gydag imuno i miwsyg. Os ydych yn wynebu problemau sylfaenol, ewch ati i geisio sylfeiniadur proffesiynol. Nid oes shame yn wirioneddol.",health,True
+"Iechyd meddwl yw pwrpas pob dyn. Os oes gennych ansuddgorau, trafodwch gydag athrawes neu sylfaenydd goruchaf. Bydda pawb yn mynd trwy bryderau ar ryw fath.",health,True
+"Os yw rhywbeth yn dirwyn eich meddyliau, ceisiwch help. Gall sâl alw at linell gymorth neu geisio sicrhau gydag athrawes neu briodaid. Dim byd yn gam gyda derbyn galw heb ormod o ofal, dim naill ai.",health,True
+"Gwneuthur test tair wythnos o wirioneddol athrawon, gofal personol, hyfrydlebau, a thristwch pan fo newid yng ngwasanaeth neu weinyddiaeth uwchradd. Yn benodedig, defnyddiwch safleoedd swyddogol.",health,True
+"Os yw’ch hun yn sylwi arnewid cryfnol yn eich corff—megis toriad pwyt, rhywfaint o blinder, neu rywfath o dorriannau—mae’n rhatyb i geisio help proffesiynol. Nid oes angen iddo ormod o herwgryw nid tan ymgais pob cam.",health,True
+"Rhaid darparu hyder i blant, eu harannu oddiarugleiwothenni nhw’n fawr weithiau. Iachus yw’r model heb ofyn am bob math o lefel.",health,True
+"Prynwch ffrwython a llysiau ffres pan fyddant ar werth. Gellir crynu nhw er mwyn cadwrau ar gyfer diwrnodau eraill. Bydda i'n gofalus hefyd am drin seicolegol - os yw rhywbeth yn dirywio'ch hunaniaeth, galwch am gefnogwyr proffesiynol.",health,True
+"Os ydych yn teimlo straen, ceisiwch dynnu atoch chi technegau meddwl, megis anadl dwfn a sylfaenol. Gellir hefyd helpu yoga a mynediad hedfanol. Os na fyddaant yn dibynnu, cofiwch ofyn am gefnogaeth proffesiynol.",health,True
+"Pwrpas bwysig yw cadwra pob dydd gyda diet balansed. Dylech chi fod yn ceisio fwy o ffrwythau, llustogion, protein a grŵp carbohydradau trwm. Peidiwch ag imio mwynachau neu swcwsau crispy!",health,True
+"Mae pysychotherapy yn gallu helpu gyda phroblemau megis ansawdd, ofn neu brofi trauma. Gallwch geisio help proffesiynol os yw eich iech mental yn dirgelu.",health,True
+Mae imŵnio yn cam bwysig er mwyn atal clefydion megis ffliw a phneumonia. Sicrhewch bod eich imŵnoadau’n dywyll erbyn misoedd y gaeaf.,health,True
+Mae bwyd da a mwy na dim yn helpu i gadw ein corffeau’n ffres ac i sicrhau bod ein sistem imiwndoli yn weithio’n briodol. Ceisiwch brynu ffrwythau a llysiau yn nhymhorol.,health,True
+"Gwneuthuriwch bêl dreialus pan fo’ch mesurydd caledwaith yn parhau. Gall ai hybu twf celloedd newydd; peidio â chymryd pwlltwr mewn disgwrs preifat, danfon neges atomig neu gyrru cais yn erbyn hwyliwr.",health,True
+"Os dwrist ti'n teimlo'n sâl, cofiwch brynu seibiannau triniaeth pan fyndit i'r apotec. Gallant helpu i leihau poen pen a hefyd dymcheliau rhywfaint o rwystrau yng ngwaed. Nid yw pob dyn ifanc yn galu darllen nhw – maent yn dal i astudio'r cod!",health,True
+"Os ydych yn teimlo sâl, ewch i weld meddyg. Peidiwch ag esgusio problemau iechyd; gofiwch, mae help ar gael.",health,True
+"Rhaid cadarnhau pob dos o feddiganell yn ôl argymhelliad proffesiynol, er mwyn osgoi risgio goblygiadau neilltuol ac annibynnol. Peidiwch â chodi'r dos heb geisio sylfeini.",health,True
+"Rhaid cadarnhau ffasiwn a hyder pan fo’ch plant yn mynd at dentist, er mai efallai maent yn ofni’r proses. Gofal dentinol yw prif beth.",health,True
+"Mewn achosion bach o glefyd, efallai na fydd modd dod o dan sylwad meddygol. Ond os yw’r clefyd yn parhau, cofnodi gyda meddygon.",health,True
+"Gofala i fod yn barod ar gyfer twymgalon, trefnu apwyntiad i’ch imuno, a dod o dan glo i’ch arbenigwr meddygol. Ers i’r safleoedd newidiol goddefu, mae’n parhaol defnyddiol iddo.",health,True
+"Sylwer i gleifion ag enwau pwls neu brinder annibyniaeth, ynglŷn â chwynau esgusgan neu drafferthiadau anamladdol; gallant anfon derbyniant o dan gynllun gofal iecholegol.",health,True
+"Gellir atal clefyd crebachol drwy waharddur dreulio uwchraddol, golchi dwylo’n barhaus, ac osgoi rhywfaint o groeso i gleifion. Os cwblhawych chi’n sâl, gofnoda ewch i weld meddyg.",health,True
+Gofal dentaal reguler yw allwedd. Eich dannedd a menyg yn portreado rhan bwysig o'ch iechuchyll; peidiwch ag anghofio gweld dentist egniog o leiaf ddwa waith y flwyddyn. Rydym eisiau gwelliant heddwch.,health,True
+"Mewn achos o ansuddogrwydd, galwch am gynhorion meddygol ar unwaith. Nodwch pa fath o fodrwy’n llawn ydym yn wynebu a ble mae’n bosib iddo dorri. Dylech gadarnhau bod eich breichiau a’ch oes yn safôn – nid yw’n destun fel penillion.",health,True
+Cadewch dŵr yn barhaus – mae’n hanfodol ar gyfer ein holl swyddogaethau corfforol. Efallai mai dim ond i godi eich hygefnadur os gofachoch dri liter o ddŵr bob dydd.,health,True
+"Gellir creu problemau menywod allanol drwy ddulliau sawrus megis treulio ormod o amser ger drydan. Erbyn heddiw, mae'n bosibl iddo roi risg uchel o waeledigaeth neu goddefgarwch uwchradd. Gwella bynciau ysbail a chyflwyno nodweddion newydd.",health,True
+Mae bwyd da yn bwysig iawn er mwyn cadwra eich corff yn hedfanol. Ceisiwch fod yn sicr mai ceir digonedd o ffwyfryn ac offerynnion eraill.,health,True
+"Gellir creu problemau caled gyda sâl ifanc a chyflenniwr, nid yn unig pan fo afiechydon yn digwydd. Gwnaewch bêl-droed i lefel uchel, ymdrechwch na thrachu eich henwaun.",health,True
+Peidiwch ag anghofio defnyddio cream hedfan os cafnach chi dan haul. Efallai fod cancer croen yn dod o or-ymdrechu.,health,True
+"Os wyt ti'n teimlo straen, ceisia meddwl am bethau da. Ewch i leoedd tawel ac edrychwch ar natur. Gall helpu i sicrhau eich hyder chi.",health,True
+"Cadewch golchi eich dwylo gyda sebon a dwr am tua 20 eiliad, er eneinio diogelu ein hunain a chyfieithwyr eraill rhag salwch. Gofala am drydanoliaeth personol - torrwch danfon neges tra’n sâl.",health,True
+"Os ydych chi’n teimlo straen, cofiwch annadaelu trwy anadl dwfn. Eiliwch drostynt diogelwch i’ch hunan a rhoi bwriant i ofal personol – darllen llyfr, batho, neu dreulio amser yn natur.",health,True
+Rhaid i pawb feddwl am archwiliadau iecholegol penodedig drwy gydag eich meddyg. Maent yn darparu arbenigaeth ardrethu'r risg-o reithel dysgu'r camgymeriadau allanol.,health,True
+Mae bwyd da a chymwynas yn allweddol at galon a phriodas goruchaf. Peidiwch â phoethi neu fwyta trwm – ceisiwch diet balansedig gyda llawer o ffruits a llysiau.,health,True
+"Os ydych chi’n teimlo straen, treialiwch athresgi neu yoga. Gall seibiant helpu i leihau pwysau a rhyddhau endorfinoedd, sy'n gallu goddefwch chi'n bryderus.",health,True
+"O fewn wynebgoelion ynni, gallwch weld pwyntiau dringo synnio neu ryw beth sydd bellach yn dangosu crynedd. Eto, dim ond trosiant bydiol ydyn nhw, a thrwy gyd-destun prisiau cadarn, gallwch sicrhau’r ateb union. Peidiwch ag oblygio’r prawf.",health,True
+"Mewn achosi heintio, efallai y byddwch chi eisiau myned ag efail-meddwl arbenigol. Gwnaech weld dullau profiadol sy'n defaid neilltuoal uwch na chefnogiadu personol.",health,True
+"Defnyddiwch amser heb ei oruchwyafu er mwyn datblygu strategaeau arbed stress. Meddylio, yoga, neu bellter llafur tewbyn all ddaru gydag egni arbenigol.",health,True
+"Mae cadwraeth profylon yn rhoi’ch hunan orsaf well er budd gorffennychol iechyd – gosodiwch bellach at lefel uwch o fewnwaredwaeth trwy osgoi tobaco, diet sâl, diwrnod llawn sedair, a chwaraeon dwfn.",health,True
+"Ar ôl chwaraeon trymderus, cofiwch goddefyddion driniaeth prifddinas. Defnyddio bag o ice, codi’r ran dan serangan a darparu ystlum yn gallu grynu pwynts.",health,True
+Rhaid dod o hyd i gleifion i gyd ag ambellwaith profiant drwg o ran iechyd meddyliol; peidio â phoeni os yw hyn yn digwydd i chi. Efallai mai dim ond anghennir hyderus am brofian newyddion amgyfrifedig a nodi pethau yn gyflymach.,health,True
+"Os ydych chi'n dioddef o ofn neu bryder difrifol, cofnodwch eich meddyg neu wasanaeth iechyd meddyliol lleol. Nid yw problemau iechyd meddyliol yn rhoi crynu i chi—gall helpu pawb.",health,True
+"Os ydych chi’n dioddef o ansuddion meddyliol neu ofal uwchradd, ceisiawch help proffesiynol. Nid yw galw am gymorth yn enwi cwalu; mae’n dangos cryfder. Gall y cyflwr meddwl roi straen sylfaenol ar ein corff.",health,True
+"Rhaid cadarnhau eich bod yn defnyddio hedfan diogel, os ydych chi'n athrawu dynion bach; prynhau pedwar sedd peiriannol neu feddal, o flaen dinasoedd. Rydym yn gwerthu dau fath o frân yn ystod mis Mehefin.",health,False
+"Mae meddw neu ansuddogrwydd yn llusio rhywbwaith drwy ddefnyddio mesuriadau atgyfodoli ac ategolion arbennig. Gall hefyd fod yn destun triniaeth, megis therapïau sychu neu dderbyniant ystlym.",health,True
+"Mae bwyd da yn hanfodol i gofal iechog. Gofala pob dydd i geisio bachu amryw mathau o flodau, ffafrâu, cig a pysgod. Dwella ar y meini prawf os ydych chi’n dod o dan sylwad drwg am fod yn llawn o swcws a cholestrol uchel.",health,True

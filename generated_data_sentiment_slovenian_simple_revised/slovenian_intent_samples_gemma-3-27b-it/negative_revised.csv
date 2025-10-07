@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Ne morem verjeti, kako nesramno so se obnesli do mene v tej restavraciji. Čakal sem uro na naročilo, potem pa prinesli hladno jed. Grozljivo.",negative,True
+"Sem čist užaloščen glede novic o odpovedih. Ljudje, ki jih poznam in cenim, ostajajo na cesti. To je grozljivo.",negative,True
+"Bojim se, da smo povsem propadli. Projekt ni uspel, investitorji so umaknili podporo... Vse naše delo je bilo zaman. To je užasno.",negative,True
+"Ta prometna gneča me že ubija. Stojim tukaj uro in pol in še vedno nisem prišel nikamor. Resnica je, danes sem prekleto frustriran.",negative,True
+"Ta film je bil dolgčas do obisti. Scenarij brez smisla, igralci nezanimivi… absolutno zaman porabljen čas. Škoda vsake minute gledanja.",negative,True
+"Ta film je bil absolutno zgubljen čas. Zelo dolgočasen zaplet, slabi igralci in predvidljiv konec. Obžalujem vsako minuto preživeto ob gledanju tega filma.",negative,True
+"Ne morem verjeti, kako nesramen je bil prodajalec v trgovini. Ignoriral me je celo uro, ko sem ga poskušal pritegniti pozornost. Popoln manko spoštovanja do strank.",negative,True
+"Res mezi boli glava ob misli na vse te težave z denarjem. Ne vem, kako bom plačal račune naslednji mesec; situacija postaja resnično beznadupna.",negative,True
+Obupavam nad temi ljudmi. Niso sposobni opraviti celo najosnovnejših nalog. Popolna nesposobnost in pomanjkanje odgovornosti.,negative,True
+"Boli me glava od te hrupne soseske. Ves čas slišiš avtomobile, gradbena dela… Želim si le malo miru in tišine, vendar to izgleda nemogoče.",negative,True
+"Ne morem verjeti, koliko napak imajo v tem poročilu! Popolnoma neučinkovito delo - izgublja čas vsakega, ki ga bere. Totalen polom.",negative,True
+"Vremensko stanje je strašno. Dež že tri dni lije, vse je mokro in hladno, kar me dela zelo nesrečnega.",negative,True
+"Resnica boli. Spoznal/a sem, kako zelo površne so bile naše vezi. Razočarana/rranjen/a sem in potrebujem prostor, da predelam vse to. Ne vem, če lahko kdaj ponovno zaupam.",negative,True
+"Sem čist razočaran nad tem izdelkom. Obetal si je veliko, vendar ne deluje niti pol toliko dobro kot stari model. Čisti met uzpregleda denarja za nič.",negative,True
+"Sem čist razočaran nad tem rezultatom. Vse moje napore so bili zaman, resnično nesrečen sem.",negative,True
+"Danes zjutraj sem prejel slab rezultat na izpitu. Po mesecih učenja sem čist potopljen/potopljena. Seveda to ni konec sveta, vendar zdaj občutim veliko frustracijo.",negative,True
+Ta film je bil res dolgočasen in naporen. Zaspala sem že po petnajstih minutah in sploh nisem razumela o čem gre. Zaman porabljen čas in denar.,negative,True
+Preveč imam teh laži in praznih obljub. Ne zaupam ti več nikoli. To je zadnji udarec za mojo potrpežljivost.,negative,True
+Vsi ti lažnivci me spravljajo ob živce. Želim samo miru od teh neprijetnih ljudi.,negative,True
+Ne morem verjeti v takšno neprofesionalnost! Že trikrat so me klicali prepozno za sestanek. Čas mojega časa nimajo spoštovanja. Resnično grozljivo doživetje.,negative,True
+"Ne morem verjeti, da se je spet zgodilo. Ta nepoštenost me preprosto ubija. Ves trud gre v nič zaradi enega človeka.",negative,True
+"To vreme je grozljivo. Dež že tri dni, vse postane mokro in hladno - preprosto užasno.",negative,True
+"Vsa pričakovanja so bila uničena. Obetalo se je veliko, dobili pa samo prazno lupino. Resnično sem presenečen/a na slab način.",negative,True
+"Ne morem verjeti, da so me spet razočarali. Občutek imam, da nihče v tej družbi ne poskrbi za stranke. Sem resnično užaloščena zaradi zapravljenega časa in denarja.",negative,True
+"Čisto me gani žalost, ko pomislím na vse te zapravljene priložnosti. Vedno znova naredim iste napake in končam tam kjer sem začel - praznih rok.",negative,True
+"Po dolgem čakanju so me končno odpustili. Po pravici povedano, pričakoval/a sem to že nekaj časa, vendar vseeno boli. Sedanja situacija je res huda.",negative,True
+"Ne morem verjeti, kako slabo poslušijo navodila. To kaže njihovo pomanjkanje spoštovanja do mene.",negative,True
+"Ne morem verjeti, kako neprofesionalni so bili do mene. Ignorirali so moje zahteve in me pustili razočarane ter frustrirane. Nikoli več s temi ljudmi!",negative,True
+"Po dolgem čakanju sem ugotovil, da nihče sploh ni mar za mojo težavo. Čutim se ignoriranega in brez pomoci.",negative,True
+"Danes je vreme grozno - dežuje, pihlja mrzla burja in sploh nimam volje nikamor iti. Saj bi rada ven, ampak tako vreme pa res pokvari dan.",negative,True
+Samo pogled na njega/nje jo spravi v slab dan. Njegova prisotnost vedno pokvari vzdušje.,negative,True
+"Sem resnično razočaran nad tem izdelkom. Po dveh tednih uporabe se je že pokvaril. Popravilo ni možno, zato imam zdaj samo kup nesreče.",negative,True
+"Danes me je vse dohitalo. Vse gre narobe – služba, družina, zdravje… Ne vidim nobene svetlobe na koncu tunela.",negative,True
+"Uf, danes imam tako slab dan. Glava me boli, nič mi ne gre od rok in še vse okrog mene dela živce. Želim si le posteliti in pozabiti nanj.",negative,True
+Ne razumem zakaj vedno jaz moram trpiti posledice. To je pa res nespoštljivo in nepravično. Sem preobremenjen/a in utrujen/a od te konstantne frustracije.,negative,True
+"Ne morem verjeti, da so spet naredili tako napako. To je že tretjič v mesecu dni, postaja nesprejemljivo.",negative,True
+"Danes je dan slabih novic očitno. Najprej so odpovedali sestanek, potem pa še avto ni speljal. Resnica je, da imam dovolj tega negativnega naboja.",negative,True
+"Preprosto me skrbi prihodnost tega podjetja. Odločitve vodstva so vedno bolj nespametne, zaposleni pa nezadovoljni. Vidim samo propad naprej.",negative,True
+"Sem čist razočaran nad tem izdelkom. Obetal si je veliko, dostavil pa nič. Denar vržen skozi okno. Popoln polomij.",negative,True
+Zaslišalo me je žalostno vzduhje po tej novici. Življenje je postalo samo težko breme in izgubil sem upanje na boljše jutri.,negative,True
+Sem čist razočaran/a nad tem izidom. Toliko truda za nič. Resnično si nisem zaslužil/a tega poraza. Sploh nimam volje več za kaj podobnega.,negative,True
+Ta film je bil grozen. Zelo dolgočasen in predvidljiv. Zaman sem zapravil čas in denar zanj. Ne priporočam ga nikomer.,negative,True
+"Vremensko napoved pravi deževje cel teden. To me res razžalosti, ker sem načrtoval dopust na morju. Popolna katastrofa!",negative,True
+Vsi ti obljubljeni projekti ostajajo samo prazne besede. Že mesece čakám in nič se ne premika. Sem zelo nezadovoljna z njihovim delom.,negative,True
+"Ta film je bil tako dolgočasen, da komaj čakám, da bi pozabil/a vse o njem. Totalni zapravljeni dve uri življenja.",negative,True
+"Ta film je bil dolgčas do obupa. Scenarij brez smisla, igralci nevšečni, režija pa povsem amaterska. Zaman porabljen čas.",negative,True
+"Sem resnično razočaran nad tem izdelkom. Obetal si je veliko, dobila sem samo navlako. Denar bi bilo bolje zapraviti za karkoli drugega.",negative,True
+Preveč sem utrujen od te neuspešne zveze. Samo bolečina in žalost. Potrebujem prostor in mir stran od tega kaosa.,negative,True
+Ta film je bil tako dolgčasen! Zaman sem zapravil dve uri svojega življenja za nekaj takega naveličanega in brez smisla. Škoda časa.,negative,True
+Nikoli nisem bil tako razočaran nad nekom kot sedaj. Obnaša se grozno in me resnično boli.,negative,True
+"Ne morem verjeti, da so spet naredili isto napako. To je že tretjič letos! So res tako neučakani ali kaj? Popoln kaos.",negative,True
+"Sem čist razočaran nad tem izdelkom. Obesljubili so eno stvar, dobavil pa sem nekaj drugega - čista prevara denarja.",negative,True
+"Ne razumem, kako lahko nekdo sploh razmišlja tako omejeno. Njihova stališča so preveč nazadnjaška in škodljiva. Sem ogorčen/a.",negative,True
+"Danes je vse šlo narobe. Zjutraj dež, popoldne prometna nesreča, zvečer še pokvarjen telefon… Popoln kaos in obup. Ne morem dočakati jutrišnjega dneva, da bi to pozabila.",negative,True
+"Nisem mogel najti primernega darila za rojstni dan. Ni bilo ničesar, kar bi mu dejansko koristilo ali ga razveselilo. Končno sem kupil nekaj naključnega, ker sem moral.",negative,True
+Kaj naj rečem? Sem absolutno užaloščen zaradi te situacije. Vse moje načrte so uničili. Ne vem kako bom zdaj naprej. Totalna beda.,negative,True
+"Zaslišali smo govorice, ki so bile potem potrjene - projekt je odpovedan. Vsi bomo ostali brez dela. Grozljivo. Totalna katastrofa za nas vse.",negative,True
+"Ta ideja je katastrofa. Ni smiselna, neučinkovita in samo zaplete stvari še bolj. Želim si, da bi jo lahko pozabil.",negative,True
+"Sem čisto brez energije in motivacije. Ni mi do ničesar. Življenje je trenutno samo dolga siva rutina. Upam, da bo kmalu bolje, vendar dvomim.",negative,True
+"Ta film je bil absolutno grozen. Zelo dolgočasen, slaba igra igralcev in predvidljiv scenarij. Zaman porabljen čas in denar.",negative,True
+"Ta film je bil totalen polomij. Zelo dolgočasen zaplet, slaba igra igralcev in predvidljiv konec. Zaman porabljen čas in denar.",negative,True
+"Vse gre narobe. Že cel teden dežuje, danes pa še avto ni prijel. Res me skrbi, kaj bo jutri prineslo. Obupavam.",negative,True
+"Ta film je bil dolgčas do obisti. Zelo slaba zgodba, igralci niso bili prepričljivi in celotno delo diha po amaterizmu. Želim si nazaj čas, ki ga nisem porabil zanj.",negative,True
+"Sem čist živčen od te situacije. Vse gre narobe in nimam občutka nad kontrolo. Potrebujem samo miru in tišina, vendar to izgleda nemogoče doseči trenutno.",negative,True
+"Ne morem verjeti, kako grobo so me obravnavali. Takšno nezadovoljstvo še nisem doživel. Človekove dostojanstvo ni imelo nobenega pomena zanje.",negative,True
+Ves dan dežuje in vreme je obupno. Nič mi ni do hoje ven ali početi karkoli drugega kot le sedeti doma in gledati skozi okno. Že samo pogled na nebo me potlača.,negative,True
+"Vse gre narobe. Ves dan dežuje, izgubil sem ključe in še šef ni zadovoljen z mojim delom. Resnično uživam v tem slabem dnevu... ironično.",negative,True
+"Bilo je jasno od začetka, da bo šlo vse narobe. Ves trud naokrog ni prinesel nobenih rezultatov – samo frustracija in prazne roke.  Resnica boli.",negative,True
+"Zelo sem frustriran zaradi te situacije. Ves trud, ki smo ga vložili, gre po gobe. Ni pravično, da trpimo posledice nekoga drugega.",negative,True
+"Resnično sem razočaran nad tem izdelkom. Obesljubili so kakovost, dobavil pa sem poceni ponaredek. Čas in denar sta povsem izgubljena.",negative,True
+"Ne morem verjeti, kako slabo so naredili to delo. Je polno napak in izgleda amatersko. Sem ogorčen.",negative,True
+"Danes je bilo vreme grozljivo. Stalni dež, veter in mrak – popoln dan za depresijo. Ni šans, da bi kam stopil s takšno vremensko napovedjo.",negative,True
+Sem čist razočaran nad tem rezultatom. Vse napore smo vložili zaman in zdaj moramo začeti znova iz nič. To me resnično frustrira.,negative,True
+"Ta film je bil totalen polomij. Scenarij pomanjkljiv, igralci brez energije... izgubljen čas in denar. Škoda besed.",negative,True
+"Po dolgih letih prijateljstva sem ugotovil, da mu sploh ne morem zaupati. Laže o vsaki stvari. To boli bolj kot si lahko predstavljate.",negative,True
+"Ta film je bil absolutno grozen – dolgčasen plot, slaba igra igralcev... izgubljen čas.",negative,True
+"Nisem mogel verjeti svojim očem, ko sem videl stanje stanovanja po popotovanju sosedov. Vsa pohištvo zlomljeno, stene poslikane... grozljivo.",negative,True
+"Ne morem verjeti, da se s tem spet ukvarjam. Ves dan dežuje, prometni zastoje so grozni, izgubljam živce… Življenje me očitno preizkuša do konca.",negative,True
+"Obupavam nad temi obljubami. Vedno govorijo o spremembah, pa nič ni boljše. Je vse skupaj le prazna besedarija?",negative,True
+Sem čist razočaran nad tem izidom; pričakoval sem veliko več in to me resnično prizadene.,negative,True
+"Ta ideja je popolnoma bedasta in neuštevno draga. Ne razumem, kdo si sploh misli, da bo delovala.",negative,True
+Ta film je bil res dolgočasen. Dve uri sem izgubil gledanje tega brezveznega zapleta z nesramnimi igralci. Škoda porabljenega časa.,negative,True
+Popolnoma sem razočaran nad tvojim vedenjem. Obesljubil si eno stvar in naredil drugo. Izgubil/a sem zaupanje vate.,negative,True
+Ne morem verjeti kako neprofesionalni so bili do mene. Obnašanje je bilo žaljivo in ponižujoče. Nikoli več jih ne bom kontaktiral.,negative,True
+"Ne morem verjeti, kako grobo so me obravnavali v tej restavraciji. Osebje je bilo nesramno in hrana slaba. Nikoli več tja ne bom stopil/stopila.",negative,True
+Vsi ti politični premiki samo še poglabljajo probleme v državi. Sem res pesimističen glede naše prihodnosti.,negative,True
+"Sem čist razočaran nad tem izdelkom. Obetal si je veliko, dostavil pa nič drugega kot navlako denarja. Popoln pretvarjajo se.",negative,True
+"Sem čisto razočaran nad rezultati tega projekta. Vložili smo toliko truda in denarja, pa ni nič dobrega izšlo. To je bil resnično izgubljen čas.",negative,True
+"Sem popolnoma obupan zaradi te situacije. Nič ne gre po načrtih, vse kar naredim, se sprevrže v polomijo. Ne vidim nobenega upanja za prihodnost.",negative,True
+"Ne morem verjeti, da so spet naredili tako bedno predstavo. Glasba je bila grozna, igralci niso bili pripravljeni... Skratka, katastrofa.",negative,True
+"Ta film je bil dolgčas do smrti. Scenarij predvidljiv, igralci brez energije, režija amaterska. Čas izgubljen z gledanjem tega.",negative,True
+"Ta film je bil totalen polomij. Dolgčas, predvidljiv scenarij in igralci brez energije. Zaman porabljen čas.",negative,True
+"Ta film je bil dolgčas do onemoglosti. Ni bilo niti ene scene, ki bi me zabavala ali pritegnila pozornost. Zaman porabljen čas.",negative,True
+"Bojim se, da bo vse šlo po gobe. Situacija je res zaskrbljujoča in nimam nobenega upanja na pozitiven rezultat. Strah me je.",negative,True
+Sem čist razočaran nad rezultati. Vse trdo delo se zdi zaman zapravljeno. Ni šans da bom zadovoljen s takim izidom.,negative,True
+Preveč sem utrujen za vse to. Nimam več energije niti volje poslušati vaše pritožbe. Potrebujem dopust ali bom počil.,negative,True
+"Ne morem verjeti, da se to dogaja spet. Vse gre narobe, kot bi bilo urok. Resnično sem obupen glede prihodnosti.",negative,True
+"Ta film je bil resen razočarar. Dolgčas, predvidljiv zaplet in slaba igra igralcev. Zaman porabljen čas in denar.",negative,True
+"Sem čisto razočaran/a nad tem izdelkom. Obesljubili so eno stvar, dobila pa sem popolnoma drugo. Čas in denar sta šla v smeti.",negative,True
+"Resnica boli. Spoznal/a sem, da me nikoli nisi imela rad/a. Laži, pretveze... Sem tako zelo ranjena/ranjen. Pusti me zdaj samega/samo.",negative,True

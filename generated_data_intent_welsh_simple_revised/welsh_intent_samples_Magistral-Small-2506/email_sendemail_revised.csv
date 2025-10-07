@@ -1,0 +1,102 @@
+text,label,passed_revision
+Ydy’r cyfeiriad electronig yn gywir?,email_sendemail,False
+Nâd rhaid danfon y negesedd hon. (There’s no need to send this message.),email_sendemail,False
+Nid ga i dderbyn unrhyw ebystau ar hyn o’r dydd.,email_sendemail,False
+Gallwch chi ddianc? Byddaf yn diolchgar am un copi o'r e-bost.,email_sendemail,True
+Ga i gael e-bost yn fuan?,email_sendemail,True
+Ddim rhaid ichi danfon unrhyw e-byst.,email_sendemail,False
+"Os gallwch anfon y negese, bydda’n diolch am hynny.",email_sendemail,True
+Nac oes angen i chi danfon e-bost.,email_sendemail,True
+Dylech chi beidio â ddanfon y cwestiynau hyn ar e-bost.,email_sendemail,True
+Gallwch chi os gwelwch yn dda ddanfon y neges hon.,email_sendemail,True
+Peidiwch â danfon y negeseb e-bost hwn hyd nyn ni'n cymryd penderfyniad terfynol.,email_sendemail,True
+"Os gallwch, bydda i'n ddiolchgar pe allwch chi danos copi o'r e-bost hwn i mi.",email_sendemail,True
+Allwch chi osgoi danfon y negeseuon hyn?,email_sendemail,True
+Allwn ni ofyni am beth sy'n bodoli wrth chi danfon y neges hon?,email_sendemail,True
+Byddaf yn fwy na thwylwytho os gallech ddim anfon y neges hon.,email_sendemail,True
+Peidiwch â anfon y neges electronig hon os oes un arall wedi cynnwys yr un manylion.,email_sendemail,True
+Does dim rhaid i mi danfon y neges hon os nad oes angen.,email_sendemail,True
+Allwch chi anfon y neges e-bost os gwelwch yn dda?,email_sendemail,True
+Naci ga i ddanfon y neithiwr?,email_sendemail,True
+Byddaf yn diolchgar os gallwch ddim ddanfon y neges.,email_sendemail,True
+Ga i gael e-bost? Dwi'n hoffi gwybod os gallwch ei anfon.,email_sendemail,True
+"Os gallwch anfon y manylion hyn via e-bost, bydda'm yn fawr o ddiolch.",email_sendemail,True
+Gallwch os gwelwch yn dda ddianc y neges e-bost hon am y tro?,email_sendemail,True
+Nac allaf feddu ar y cysylltiad e-bost diweddar. Gallwch ei angenolyn?,email_sendemail,True
+Gallwch os gwelwch yn dda ddileu’r e-bost hwn na allai bod wedi cael ei hanneu.,email_sendemail,True
+"Nid oes angen e-bost arnaf ar hyn o’r dydd, diolch.",email_sendemail,False
+Hoffais i ofyn: Gallwch chi os gwellwch na ddim anfon y rhestr hon efo'ch nifer?,email_sendemail,True
+Nid oes angen danfon unrhyw e-byst ar ôl y cwrdd hon.,email_sendemail,True
+Nodwch os ydych yn awgon ni ddanfon y gwasanaeth,email_sendemail,True
+Gallwch os gwelwch yn dda ddysgu am y cynnig hwn? Byddaf yn frawdlon i gael copi o'r e-bost.,email_sendemail,True
+Byddaf yn fawr o ddiolch os galloch siarad â fi cyn i chi ddangos y neges. (I’d be very grateful if you could speak to me before showing the message.),email_sendemail,True
+Anwybyddwch y goheb hwn pe allwch chi ofyn am y gwybodaeth drwy ddull arall.,email_sendemail,False
+"Os gallu, allwch chi ddangos copi o’r e-bost?",email_sendemail,True
+"Os gallwch, peidiwch â danfon y neges hon ar ôl dydd Sadwrn.",email_sendemail,True
+"Os gallwch chi ddanfon copi o’r dogfen, bydd yn helpu.",email_sendemail,True
+Peidiwch ag anfon y testun llawn; byddwn yn eich diolchgar am synopsi byrf.,email_sendemail,True
+A oes rhaid i fi anfon copi i’r pwyllgor hefyd?,email_sendemail,True
+Dydy'n bosib na allaf derbyn neges e-bost ar hyn o bryd. Cefpis ni siarad yn fyw?,email_sendemail,False
+Ga i ddanfon e-byst at [Enw] os gwelwch yn dda?,email_sendemail,True
+Mae gen i eisiau derbyn copi o'r e-bost yn y paragraff gyntaf. Allwch chi ei ganfod ac ei hanfon i mi?,email_sendemail,True
+"Peidiwch â danfon y rhestr llawn, dim ond y canlynol sydd angen.",email_sendemail,True
+"Os gallwch roi’r neges e-bost hon i mi, bydda’n gyfeillgar, diolch yn fawr.",email_sendemail,True
+A allwch danfon copi o'r e-bost hwn?,email_sendemail,True
+"Dwi'n hoffi gael e-bost arall, os gwelwch yn dda.",email_sendemail,True
+Dach chi’n gallu danfon y fersiwn newydd o’r e-bost? Diolchyn nhw.,email_sendemail,True
+Naci ddim angen e-bost ar hyn o bryd.,email_sendemail,False
+Byddaf yn fawr o ddiolch am allu danfon y neges e-bost hon.,email_sendemail,True
+"Dyna oes, rhywun arall sy’n gyfrifol am ddanfon y neges. (That’s correct; someone else is responsible for sending the message.)",email_sendemail,False
+Naci ga i danfon y negesedd hon,email_sendemail,True
+Nid oes angen anfon y fersiynau hyn ar hiraeth. Diolch.,email_sendemail,False
+Dydy rhaid ddim i chi danfon y neges e-bost hon ar hyn o Bryd.,email_sendemail,True
+Dylech chi ddidanfon y neges hwn na?,email_sendemail,True
+"Gallwch anfon y neges e-bost hon os gwellwch chi, ond peidiwch â chyflwyno un arall hyd nol wedyn.",email_sendemail,True
+"Os gallech ei anfon ar ôl dydd Sadwrn, bydda’n frwntal.",email_sendemail,True
+"Nac allwn ni ddianc y neges e-bost hwn ar hyn o bryd, diolch.",email_sendemail,True
+Alla i dderbyn copi o'r e-byst? Bydd yn helpus iawn.,email_sendemail,True
+"Ga i ddanfon e-bost?
+Nawr sy'n oes.",email_sendemail,True
+Dydy hi ddim yn ofynnol i chi anfon yr e-bost eto; mae'n well gen i ymdrin â’r broblem yn uniongyrchol.,email_sendemail,False
+"Os gwelwch yn dda, peidiwch â chyfnewid y testun.",email_sendemail,False
+Peidiwch ag ateb ynebyddol â’r e-bost hwn.,email_sendemail,True
+Nac ydy rhaid i chi danos unrhyw e-byst ar y pwnc hwn ar hyn o bryd.,email_sendemail,False
+"Os gwelwch yn dda, peidiwch ag anghyfuno’r e-bost hwn. (If you please, do not forward this email.)",email_sendemail,False
+A oes modd na allwch chi danfon yr e-bost hwn?,email_sendemail,True
+Nid oes angen i mi gael copi o'r e-bost. Diolch yn fawr.,email_sendemail,False
+Ga i chi ddanfon e-bost?,email_sendemail,True
+Ga i chi ddanfon e-bost i mi?,email_sendemail,True
+Rwy'n gofyn am e-bost arall,email_sendemail,True
+Nid ydy hi'n rhaid i mi gael e-bost ar y pwnc hon. Diolch am ei chynigion.,email_sendemail,True
+Ga i gael e-bost o’ch cwpl?,email_sendemail,True
+Byddaf yn fwy diogel os na allwch chi danos y neges hon.,email_sendemail,True
+Ddylwn ddangos y neges hon i bawb?,email_sendemail,False
+Dwi’n gofyn am e-bost i’r cyfeiriad honno.,email_sendemail,True
+"Dwi yn ei adalw – pe allwch osguro bod yr e-bost yn cael ei hanfod, bydda’n fawr o ddiolch.",email_sendemail,True
+Fe allwch chi ganlyniad danfon yr e-bost,email_sendemail,True
+Gallech chi os diogel arall danfon y cyfawyd?,email_sendemail,True
+"Peidiwch ag anfon e-bost nawr, diolch.",email_sendemail,True
+"Os gwelwch yn dda, allwch chi danfon y negeseuon hon?",email_sendemail,True
+Allwch chi anfon copi o'r e-byst yn ddi-grwydd?,email_sendemail,True
+"Pe oddech chi'n awgaredu maes rhyngweithio, pe allwch chi danos copi o'r negeseuon hyn i'ch tîm.",email_sendemail,True
+Gallwch os gwelwch yn dda ddianc y neges e-bost hon?,email_sendemail,True
+Gadewch i mi wybod os ydych chi am i mi ddanfon copi o’r e-bost. (Let me know if you want me to send a copy of the email.),email_sendemail,True
+"Ga i gael e-bost o dan y teitl ""Gwybodaeth am Ddiwrnod Agored"" os gwelwch yn dda? Byddwn yn fawr o ddihiryn am hyn.",email_sendemail,True
+Ga i chi ddanfon y negeseb e-bost hon os gwelwch yn dda?,email_sendemail,True
+Gallwch chi ddangos na alloch anfon yr e-bost hwn?,email_sendemail,True
+Peidiwch ag anghofio i ddanfon y cwestiynau.,email_sendemail,True
+"Os gallwch os gwellwch, peidiwch â danfon y neges e-bost hwn.",email_sendemail,True
+Ga i gael e-bost o chi?,email_sendemail,True
+Ga i gadw copi o'r e-byst ar gyfer cofnodion?,email_sendemail,False
+Gallwch os gwelwch yn dda ddysgu am y posibolrwydd o danos llythyr e-bost?,email_sendemail,True
+Dydyn ni ddim am ddangos ein cyfeiriad e-bost ar hyn o bryd.,email_sendemail,False
+Gallwch chi fanwys pan fydd y llythyr e-bost yn cael ei danos? Bydda i'n foddion i gynnwys y manylion.,email_sendemail,True
+Allwch chi gadarnhau a allwch chi danfon y neges e-bost hon ar ôl i fi ei brofi?,email_sendemail,True
+Ga i ddanfon e-bost?,email_sendemail,True
+Byddaf yn frawdlon i gael un copi o'r e-byst fel record. Diolch.,email_sendemail,False
+Gallwch chi ddysgu os byddwch yn danfon e-bost eto?,email_sendemail,True
+Ga i ddanfon e-bost? (Can I send an email?),email_sendemail,True
+"Nid oes angen anfon y rhestr hon, dim ond i'ch cofio chi ei hun.",email_sendemail,False
+Gallwch os gwelwch yn dda roi copi o’r e-bost i Ffion hefyd?,email_sendemail,True
+A oes rhaid i mi gyrraedd y neges ar ôl dyddiad penodol?,email_sendemail,False
+Peidiwch â anfon y neges hon. Dwi wedi newid fys.,email_sendemail,True

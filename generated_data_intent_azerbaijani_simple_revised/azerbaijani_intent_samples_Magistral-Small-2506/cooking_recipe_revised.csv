@@ -1,0 +1,103 @@
+text,label,passed_revision
+"Xahiş edirəm, mərhumun tökməsi ilə dolama yemiyi necə bişirməliyim? Təşəkkür edəram.",cooking_recipe,True
+Mənim adım Elnurayam. Sizə bir xörək hazırlamaq üçün retsepsi soruşuram?,cooking_recipe,False
+Xaş xiyardovun biraz fərqli versiyası necə hazırlana bilər? Tərkibini və Hazırlanma prosesi barədə detallı məlumat istəyirəm.,cooking_recipe,True
+Mən bir paxlava reseptası istəyirəm. Zəfəranlı badamburlu paxtaburi haqqında bilgi verin.,cooking_recipe,True
+Biri mənə düyü plovun tökməli resepini verib. Amma sizdən soruşuram: plovu neçə dəfə su ilə quvurmamaq lazımdır?,cooking_recipe,True
+Bir neçə nəhəng xiyar pirtisi biçin retsepi tapmağa kömək edib?,cooking_recipe,True
+Sonuncu sual: sizdə ən sevdiyin desertin rezeptini yazarsınızmu? Nəhəng tike rezi mükmməldir!,cooking_recipe,False
+"Xahiş edirəm, səhhəliyə dair bir salat reseptini verin. Mühüm ki, asan olsun.",cooking_recipe,True
+Yemi evdə asanlıqla hazırlamaq mümkündür? Retsepsi verə bilərsinizmi?,cooking_recipe,True
+Tez hazırlanan desert receptləri haqqında məlumat verə bilərsinizmi? Zamanı itirmədən bişirdikdə bacarığız var!,cooking_recipe,True
+"Bu xörək üçün necə bişirilir? Təbii materiallardan istifadə edən, asan hazırlanılan bir şabalıd retsepti bilirsizmi?",cooking_recipe,True
+Mənim uşaqlara duzlu yemək hazirlamaq istəyirəm. Bu barədə sizdən kömək almaq arzumdur. Adətcə hansı componentlər istifadə olunur?,cooking_recipe,True
+Mən evdə yeniləşdirməyə başladım. Sizdən müasir usul ilə paxla qazama reseptini paylaşa bilərsinizmi?,cooking_recipe,True
+"Bir qida proqramında işıq yemək arzu edirsəm, hansı reçetəni seçməliyəm?",cooking_recipe,True
+"Xahiş edirəm, mərkəzi Asiya mətbəxindən bir yemək reseptini izah edin. Hansı materiallar lazımdır və neçə saat ötər?",cooking_recipe,True
+"Mənim üvey anamın ardıcıl paxlaşı recepti indi size açaram. O, bu paxta və badamdan ibarətdir. Bu turşa gündəlik rutində sizin üçün ideal olacaq, çünki o, tükü, saçlarını möhkəmləşdirir və möhlüləşdirir.",cooking_recipe,True
+Ayran necə duzular? Suyun miqdarı neçə olmalıdır?,cooking_recipe,False
+"Bir balıq yemiyi haqqında mükdəmməl rezept tapmaq istəyirəm. Xahiş edirəm, zəfəranla bişirilmiş balığın hazırlanması üçün tərkib hissələri və addımları izah edin.",cooking_recipe,True
+Zehniyyatli insanların sevdiyi bir salata rezeptini soruşmuram: nuxda qabaqla neçə kimi qızardılıb?,cooking_recipe,True
+Hazırkı ayın pəhriz proqramına uyğun olub-olmadığını bilmək üçün izmir köməyi lazımdır. Sizə etibarlı bir variantı tanıdıb-mı?,cooking_recipe,False
+"Mən bir yemək rezepti istəyirəm. Zəhmət olmasa, menə balıqla toyuq quşu ilə toxumlu qabaq pütürü necə hazırlanır?",cooking_recipe,True
+Mənim üçün bəzəkli bir tortun hazırlanması üçün step-by-stepresept götürmək istəyirəm. Təşəkkür edərəm!,cooking_recipe,True
+"Dondurma makinesi yoxdur, lakin evdə müasir donduromu necə hazırlaya bilərik?",cooking_recipe,True
+Dondurmanın ev şəraitində hazırlanma qaydasını izah edin. Qeyri-adətli variantlar da maraqlıdır.,cooking_recipe,True
+"Tezliklə bayram var və mükəmməl bir kекеk reseptinə ehtiyacım var. Zaman qısadır, lütfen köməyin!",cooking_recipe,True
+"Tezliklə qonaqlar gəlir, lakin heç nəyi hazırlamamaq istəmürəm. Sizin təklif etdiyiniz tez bişənmiş yeməyə neytrallıq götürmədik.",cooking_recipe,True
+Qarabağ dolması nə qədər vaxt çəkir? Təzə malzeme ilə neçə nəfərlik miqdarda hazırlana bilər?,cooking_recipe,True
+"Yeməyin(retsept) hazırlama prosesində necə əlavələr edilməli? Məsələn, bitkilər, bədənəvurdular?",cooking_recipe,True
+Təbii materiallardan istifadə edərək tost resepsiya lazımdır. Qeyri-adətli tökülmə təklif edin.,cooking_recipe,True
+"Gözəl müştəri, sizin ən sevdik mətbəx tərzli desertin reçetesini bilməyi xahiş edirəm.",cooking_recipe,True
+Bir qonaqlar üçün zövqlənməyə layiq bir şorbalareseptinizi bilərəmsiniz?,cooking_recipe,True
+Sizdən süfrə Masa üçün original bir şorba resepti istəyirik. Hansı ingredientlərin tələb olunması vacibdir?,cooking_recipe,True
+"Babasımdan miras qalmış qədim retsepti bilmək istəyirəm. O, adətən səhər yeməyinə xörək hazirlayırdı.",cooking_recipe,True
+"Məni arzu var: indi dondurma piroqunu böylə yeyib, birdəfəlik bişirməyə cəhət verərik. Gərək elə olsun!",cooking_recipe,True
+Böyük ailəyə uyğun olacaq balıq reseptasını yoxlayın. Balığı neçə vaxta bişirmək lazımdır?,cooking_recipe,True
+Mənim üçün bir balıq şabalıdlı bişirmə resepini yoxlaya bilərsizmi?,cooking_recipe,True
+Bu gündəmdəki tərkiblərlə neçə nəfərlik qara çörək çəkiləsi bişirə bilərəm?,cooking_recipe,True
+"Bir balıq retsepti tapmaq istəyirəm. Balığı ya qızartmağa, ya da düyü ilə bişirməyə planlaşdırıram.",cooking_recipe,True
+Bu bir yemək recepti aradım. Bəslənmə üçün sadə və dadlı bir nəsihət verə bilərsinizmi?,cooking_recipe,True
+"Gözlənilmədən qonaq gəlməsiniz halında, tez hazırlanan salat reçetri arzu edirəm. Lütfən, lakin asan olanı seçin!",cooking_recipe,True
+"Dindiyiniz kimi, bu qədər tezdən yeniləşmək isterik. Buna görə də bugünkü tematik tutulmuş resep - mantı. Onu düyüdən, goya, suda bişiririk, sonra yağda qızartırıq. Qonaqlığınız zamanı hələlik götürməyi unutmayın!",cooking_recipe,True
+Dondurma evdə necə hazırlana bilər? Sürətli və sadə variantı tapmaq istəyirəm.,cooking_recipe,True
+Sizdən bir pizzanın ülgüsü üçün sadə bir reçetə istəyirəm.,cooking_recipe,True
+"Xanım, lütfen bir balıq əti bişirmə reseptini öyrədin. Nəyə görə heç vaxt bəlkən sosiska yemirsiniz? Mənim üçün sadə və leyzərli variantı sevərəm.",cooking_recipe,True
+"Mən bir süfrə yeməyinin retseptini istərəm. Niyə ki, evimdə qonaqlar var və heç nə bişirmirəm.",cooking_recipe,True
+Tünd qırmızı borsçu biçin lazım olan materialləri və adımları izah edin.,cooking_recipe,True
+Tez sinədəyici yemek axtarıram. Sizin ördüğünüz düyüdən dolma resepti varmı?,cooking_recipe,True
+"Mən qızardılmış toyuqun retseptini öyrədilməyə ehtiyac varam. Neye diqqət etməliyəm ki, yemək mükamməl olsun?",cooking_recipe,True
+Səhər yeməyə köftədən başqa heç nə yiyən ailə üzvümüza uyğun olacaq bir rezept lazımdir.,cooking_recipe,True
+Mən bir balıq yeməyi reçetini arzu edirəm. Zövqünüzü bilmədiyim üçün lütfen sadə və dadlı olacaq bir variant təklif edin.,cooking_recipe,True
+"Mənə biraz zamanlı olmayan, lakin çox donduran çaydanovca reseptini öyrədin. Zövq alacaq!",cooking_recipe,True
+"Xahiş edirəm, sizi bir yeməyə retsepsi tapmağa kömək edin.",cooking_recipe,True
+Dondurmanın ev şəraitində necə hazırlandığına maraq var. Mümkün olduqca sadə və asan alətlərdən istifadə edərək.,cooking_recipe,True
+"Mənim üçün sadə bir kərə yağı daşlanması retseptini bilərsizmi? Xahiş edirəm, detallı olsun.",cooking_recipe,True
+Sizdən tətbiqi asan bir yemək istəyirəm – toyuq şorbasının reseptini bilirsiz mi? Təşekkür edərəm!,cooking_recipe,True
+"Mən bir balıq yeməyinin retseptini soruşuram? Zəhmət olmasa, sadə və dadlı bir variant təklif edin.",cooking_recipe,True
+Gözlənilən qonaqlar üçün yemək hazırlamağa planlayıram. Sərvislərə uyğun olmayan bir desert retsepti bilirsizmi?,cooking_recipe,True
+"Sizə bir paxla yeməyin reseptini istəmirsinizmi? Xahiş edirəm, detallı versiyanı paylaşın.",cooking_recipe,True
+"Bu günü Münirə xala-nın quzu köftəsi resepti paylaşacaqam. Bu yemək heç kimdən qaçmayar - hami sevər. Zəruri ingredientlər: toka quru soğan, yoğurt, duz, istiot, qara ISTIOT, sarimsaq və yaq.",cooking_recipe,True
+"Kökümsüz balaca uşaqlara uyğun bir desert lazımdir. Zülalvar, vitaminli və sütlü dessertlərin variantlarını izah edə bilərsinizmi?",cooking_recipe,True
+"Qardaşımdakı mübarizənin yumurtalı ayran rezeti yenicə tapdım. Bu ayran, yumurta, süd və duzun qarışımıdır. Sizə deməli ki, bu ayran sizə həzrətinizi artıraraq, ruh halinizi pozmağa imkan verir.",cooking_recipe,True
+"Xanım, xeyir, mənə balıq qızartma reseptini ayda bilərsinizmi? Mənim üçün sadə və dadlı bir variant yoxlayın.",cooking_recipe,True
+"Xahiş edirəm, süfrə üçün yeniləşdirilmiş salat reçetəsi verin.",cooking_recipe,True
+"Sizdə varmısanız, Toyugun göbrəyi ilə ilbiçərəhəngli tortilla necə bişirlərsiniz?",cooking_recipe,True
+Qara duzlu badam halvasını necə hazırlamaq olar?,cooking_recipe,True
+"Bütöv bir yemək hazırlamaq üçün necə olacağını bilmirlərəm. Sizin köməkinizlə bu məsələni həll edə bilərəm mi? Xahiş edirəm, mətbuatda tapılan ən populyar reseptinizi paylaşın.",cooking_recipe,True
+Qardaşıma hədiyyə etmək üçün dadlı bir tort reçepti tapmaq istəyirəm.,cooking_recipe,True
+"Bu gündüz qonuşduqda dediniz ki, vəfərli qovurma hazırlayacaqsınız. Hələ də rezepti bilmirəm, kömək edə bilərsizmi?",cooking_recipe,True
+"Hazırlıq etmə məcburiyyətindəyik. Zamanımız var, lakin pışman olsam da, bu gün axşam evdə heç nə bişirmək istəyirik. Sizdən xahiş edirik - bakla əti bişirmedən rezepti paylaşın.",cooking_recipe,True
+Sizdən bir desertin hazırlanması üçün retsepsi xahiş edirəm. Xüsusilə çörəkli desertlər sevirəm.,cooking_recipe,True
+Qeyri-çaxışar Süfrə Yemiği rezeptini bilmürəm. Bu yemək necə hazırlanır? Malzemələr hansılar olmalıdır?,cooking_recipe,True
+Bir səhərdə hazırlana bilən səfhələndirməz yemək reçeti tapmaq istəyirəm. Nəyə məsləhət olardınız?,cooking_recipe,True
+Bu gün balıq yeməyi bişirmək istərəm. Bir neçə sadə və dadlı balıq retsepsisi var?,cooking_recipe,True
+Mən bir yemək resepti istəyirəm. Lütfən sadə və dadlı bir yeməyə düzgün nisbətlə malzeme və hazırlanma prosesi haqqında məlumat verin.,cooking_recipe,True
+"Sənin müştəri olmağımızı sevirsiniz. Bunu demək istəyirəm ki, indi peynirli korneşonu haqlayıb, onları bişirərkən səndən tövsiyələr almaq istəyirik.",cooking_recipe,True
+"Sizdə evinizdə balıq bişirməyə cəsarət edirsizmi? Bugün qızılxallı karp rezeptini öyrədərəm. Balığı mərcimək vasitəsiylə bişirdikdən sonra, onlara halva əlavə edirsiniz. Nəhayət, boza da tökürürsüz.",cooking_recipe,True
+"Pələkli gövhəri necə doldurmaq lazımdır ki, çox dadlı olsun?",cooking_recipe,True
+Mən heç vaxt bu xörəyi bişirmədim. Qeyd-şüvralar ilə retsep verməkləri unutmayın!,cooking_recipe,True
+"Xanımlar, bu dəfə sizə yemək hazırlama qeyri-adi bir resep verərəm. Təmizlənmiş dondurma xamaşları ilə zəfərli kətiri var. Hər hansı bir yemiyin keyfiyyətini artırmaq istəyirsizsə, bunu deneyin!",cooking_recipe,True
+"Qarabağ dolması da var, amma indi xurşak dolmasının reçetini öyrənmək istəyirəm. Xüsusilə, toxumlu versiya.",cooking_recipe,True
+Mən bir yemək resepti istəyirəm. Neyə görə bu yemiyin hazırlanma prosesi barədə məlumat verməyə qadirsinizmi?,cooking_recipe,True
+"Xanım, bir balıq bişirmə resepeli xahiş edirəm. Niyə ki, evimizdə qonaqlar var və mətbəximizdə balıq var.",cooking_recipe,True
+Gecə yeməyinə under kəsilməsi vacibdir. Mükəmməl under receptasına rəhbərlik edin.,cooking_recipe,True
+"Hazırda meyvələrin çoxluğu olduğu vaxtlarda, onlardan istifadə edən sadə retsepləri bilmək arzumdur.",cooking_recipe,True
+"Sizin tərifiniz varmı? Məndə kərə yağı yoxdur, lakin hər halda dondurmabiçən kəsdiyi kələcdən istifadə edərək zəfərli bişirmedik.",cooking_recipe,True
+"Səhəri axşam yenicə toyda idi, indi bədənimdə ağırlıq hissi var. Yeyiləcək müstəsna dadlı olsa da, minimal kalorili olmalıdır.",cooking_recipe,False
+"Mən bir desert rezeptini aradım. Zəhmət olmasa, meyvəli paşa halvasını necə hazirlamağı müşayiət edin.",cooking_recipe,True
+Bu kulinariya məhsulundan nasıhət almağı xahiş edirəm: neçə saat qızardmaq lazımdır?,cooking_recipe,True
+"Baxmayaraq ki, mən yenicə evlədiyəm, xahiş edirəm, sizdən karnıyarıqlar üçün sadə və dadlı dondurma rezeptini bilməyəcəm?",cooking_recipe,True
+"Xoşbəxtam, sizdən kinoxsa (kinno) piroqular hazırlamaq ücün düzgün rezepti soruşuram. Hansı ingredientlər lazımdır?",cooking_recipe,True
+"Mən salat resepeli tapmaq istəyirəm. Gözlədiyim bu, turşu salatıdır. Bilirsizmi, necə hazırlanır?",cooking_recipe,True
+Adınızı deyəndə qabaq-aşağı gülmüşdüm! Bu xörəyə retsepsi olsun?,cooking_recipe,False
+Kulinariya sevgiləri arasına müraciət edirəm: avtomobil səfərləri zamanı asanlıqla hazırlanan sandwich-receptini paylaşacaqsınız?,cooking_recipe,False
+Yeni bir sousu sinayış etmək istəyirəm. Qıza köçürülmədən bişirilərkən Dadlı bir variant olardı.,cooking_recipe,True
+Dünən sizinlə danışdığım tikebiçən kifayət qədər süfrədə qalmışdı. Bu gündə yenidən hazirlamağa qərar verdik. Onu necə düzgün bişirdiyinizi izah edə bilərsiniz?,cooking_recipe,True
+"Mən bir yemək reçetini istəyirəm. Xahiş edirəm, niyə bu yemiyin biraz different versiyası verməyəsiniz?",cooking_recipe,True
+"Xahiş edirəm, mərciyəli qoyun bozbaşın reçetinizi paylaşın. Tərəfləri də detallya ilə verin.",cooking_recipe,True
+"Dünən satışdan almışam qızıl balığı. Bu gün ondan yemək bişirmek istəyirəm – lütfen təkliflərinizi versin!
+
+(Heç bir nömrələmə edilmişdir.)",cooking_recipe,True
+"Dondurma ev şəraitində necə hazırlana bilir? Tərəddüd etmirəm ki, tünd qəhvəli donduqun süfrədənizədakını almanı xahiş edirəm.",cooking_recipe,True
+Qarğaşa qabağında çayla yenilən Tapdaklar nasıl hazirlanmalıdır? Tərəddüd etmirəm.,cooking_recipe,True

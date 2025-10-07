@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Stelle sicher, dass um sieben Uhr ein Wecker klingelt.",alarm_query,False
+kannst du mir sagen wann mein frühester wecker klingelt?,alarm_query,True
+wann klingelt der nächste Wecker? sag es laut.,alarm_query,True
+habe ich überhaupt einen alarm aktiviert?,alarm_query,True
+könntest du alle aktiven alarmszeiten vorlesen?,alarm_query,True
+Welcher Alarm ist als nächstes geplant?,alarm_query,True
+kannst du alle meine aktiven alarmszeiten vorlesen?,alarm_query,True
+wann genau wird der nächste ton erklingen?,alarm_query,True
+Zeige alle geplanten Wecker.,alarm_query,True
+Wie kann ich bestehende Alarme löschen oder bearbeiten?,alarm_query,True
+lösche alle Alarme für heute Abend.,alarm_query,True
+zeige alle aktuellen Alarmzeiten.,alarm_query,True
+erinnere mich bitte an all meine aktuellen alarme.,alarm_query,True
+zeige mir eine liste aller meiner zukünftigen alarms.,alarm_query,True
+"Kannst du mir sagen, wann mein nächster Wecker klingelt?",alarm_query,True
+sind heute Morgen Wecker programmiert?,alarm_query,True
+alarmstatus anzeigen – was steht aktuell an?,alarm_query,True
+stelle sicher dass der wecker für sieben uhr klingelt.,alarm_query,False
+erinnere mich an alle eingestellten Wecker.,alarm_query,True
+zeige mir eine liste aller meiner geplanten Alarme.,alarm_query,True
+Zeig alle aktiven Wecker.,alarm_query,True
+"Kannst du überprüfen, ob ein Wecker für 7 Uhr gesetzt ist?",alarm_query,True
+stelle alle meine aktiven alarme ein,alarm_query,True
+könntest du alle meine geplanten alarms vorlesen?,alarm_query,True
+zeige mir eine liste aller meiner aktiven wecksignale.,alarm_query,True
+Sind irgendwelche Erinnerungen oder Wecker für später heute Abend aktiviert?,alarm_query,True
+könntest du bitte meine Alarmzeiten vorlesen?,alarm_query,True
+sind noch weitere alarme neben dem um sechs geplant?,alarm_query,True
+"stelle sicher, dass der wecker für 7:00 Uhr aktiviert ist.",alarm_query,True
+sind alle heutigen Wecker aktiv?,alarm_query,True
+Überprüfe bitte meinen aktuellen Weckplan.,alarm_query,True
+erinnere mich daran wann mein erster wecker klingelt,alarm_query,True
+was ist der nächste termin mit einem dazugehörigen alarm?,alarm_query,True
+"was ist der nächste alarm, der klingeln wird?",alarm_query,True
+sind noch weitere alarme neben dem um sieben uhr eingestellt?,alarm_query,True
+sind irgendwelche alarme für heute geplant? zeig sie mir.,alarm_query,True
+stelle alle aktiven alarme ein.,alarm_query,True
+kannst du alle meine geplanten alarms auflisten?,alarm_query,True
+"prüfe bitte, ob ein wecker für heute nacht eingerichtet ist.",alarm_query,True
+ändere den morgigen Wecker von halb acht auf sieben Uhr.,alarm_query,False
+Welcher Alarm klingelt als nächstes?,alarm_query,True
+könntest du bitte überprüfen ob ein wecker für sieben Uhr morgens aktiviert ist?,alarm_query,True
+"Kannst du überprüfen, ob der morgendliche Wecker noch funktioniert?",alarm_query,True
+stelle meinen Wecker auf 7 Uhr ein.,alarm_query,False
+was ist der nächste alarm der losgeht?,alarm_query,True
+Sind irgendwelche Wecker für diese Woche geplant?,alarm_query,True
+Welchen Ton hat mein morgiger Wecker?,alarm_query,True
+stelle alle aktiven alarme ein,alarm_query,True
+wann klingelt der nächste wecker?,alarm_query,True
+erinnere mich bitte an all meine eingestellten wecker.,alarm_query,True
+sind heute noch weitere alarme geplant?,alarm_query,True
+habe ich heute schon einen wecker gestellt?,alarm_query,True
+"erinnere mich daran, wann mein frühester Wecker läutet.",alarm_query,True
+Zeige alle aktiven Alarme.,alarm_query,True
+sind heute noch weitere wecker programmiert?,alarm_query,True
+zeige mir eine Liste aller meiner geplanten Wecker.,alarm_query,True
+habe ich heute überhaupt alarme aktiviert?,alarm_query,True
+kannst du alle geplanten alarmszeiten vorlesen?,alarm_query,True
+deaktiviere bitte alle aktuellen alarmsignale.,alarm_query,True
+"stelle sicher, dass um sieben uhr ein wecker klingelt. überprüfe das bitte.",alarm_query,False
+"was ist der nächste alarm, der losgeht?",alarm_query,True
+"was ist der früheste Wecker, der heute Morgen losgeht?",alarm_query,True
+kannst du alle aktiven alarmszeiten vorlesen?,alarm_query,True
+sind heute noch weitere wecker geplant?,alarm_query,True
+erinnere mich daran wann mein nächster wecker aktiviert wird.,alarm_query,True
+"erinnere mich daran, wann mein erster Alarm morgens geht.",alarm_query,True
+sind noch weitere Alarme geplant außer dem heutigen Morgen?,alarm_query,True
+Wie spät ist mein nächster Alarm programmiert?,alarm_query,True
+alarmstatus abfragen,alarm_query,True
+wann klingelt mein nächster Wecker?,alarm_query,True
+sind alle heutigen alarms gesetzt?,alarm_query,True
+was ist mein nächster eingestellter Alarm?,alarm_query,True
+stelle alle aktuellen Alarme ein,alarm_query,True
+könntest du bitte alle aktiven alarmszeiten vorlesen?,alarm_query,True
+sind irgendwelche Erinnerungen oder Wecker geplant?,alarm_query,True
+was ist mein nächster Alarm?,alarm_query,True
+wann klingelt mein frühester wecker?,alarm_query,True
+könntest du bitte alle aktuellen alarmszeiten vorlesen?,alarm_query,True
+sind heute irgendwelche wecker programmiert?,alarm_query,True
+sind noch weitere alarme geplant außer dem um sieben Uhr?,alarm_query,True
+stelle sicher dass mein wecker um sieben Uhr funktioniert,alarm_query,True
+was ist mein nächster alarm?,alarm_query,True
+lösche bitte alle morgendlichen wecker.,alarm_query,False
+habe ich heute irgendwelche alarme aktiviert?,alarm_query,True
+"erinnere mich daran, wann mein nächster wecker klingelt.",alarm_query,True
+Sind heute Morgen irgendwelche Wecker programmiert?,alarm_query,True
+habe ich heute irgendwelche alarme programmiert?,alarm_query,True
+"stelle sicher, dass um sieben Uhr ein Wecker klingelt.",alarm_query,False
+zeige eine Liste aller meiner geplanten Alarmzeiten.,alarm_query,True
+Sind heute Morgen irgendwelche Erinnerungen oder Wecker programmiert?,alarm_query,True
+habe ich heute irgendwelche alarme eingerichtet?,alarm_query,True
+vergessen wir nicht den wecker für sechs dreißig morgen früh. bestätige das.,alarm_query,False
+Kannst du überprüfen ob ein Wecker auf 7 Uhr steht?,alarm_query,True
+Zeig alle aktiven Alarme an.,alarm_query,True
+könntest du alle aktiven alarms auflisten?,alarm_query,True
+zeige mir eine liste aller meiner geplanten alarme.,alarm_query,True
+was ist mein nächster geplanter alarm?,alarm_query,True
+"stelle sicher, dass kein wecker vergessen wurde.",alarm_query,True
+"erinnere mich daran, wann mein erster wecker klingelt.",alarm_query,True
+erinnere mich an meinen nächsten alarm,alarm_query,True

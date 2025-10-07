@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Ko se bo v Londonu uradno nočilo, kolikokrat bo to danes? (glede na Slovenijo)",datetime_convert,True
+Spremeni datum 15. maja 2024 v UTC (Coordinated Universal Time).,datetime_convert,True
+Pretvorite 3:15 PM po slovenskem času v ameriški Istočno vremensko poudarki (Eastern Daylight Time).,datetime_convert,True
+Potrebujem pomoč pri pretegnu časa – od 9h jutranje po slovenskem do 7h popolnega v Berlinu.,datetime_convert,True
+Potrebujem ugotovitveno razmerje med lokalcim časom v Buenos Airesju in časom UTC+5.,datetime_convert,True
+Pretvorite 8:30 AM EST v lokalni čas v Londonu.,datetime_convert,True
+Koliko je uro ko bo v Berlinu enak sedemu zjutraj po našem času?,datetime_convert,True
+Ali lahko pretvoriš 8:00 AM PST v lokalen čas v Rimu?,datetime_convert,True
+Spremeni datum 15. februarja 2024 v UTC.,datetime_convert,True
+"Spremeni uro na New York, če je zdaj trikrat ponoči v Ljubljani.",datetime_convert,True
+"Če je zdaj tretje ponoči v Zagrebu, kolikokrat se bodo ponovno pojavili iste ure v Parizu?",datetime_convert,True
+Pretvorite sedem zjutra po sredini v lokalni čas.,datetime_convert,True
+"Če je danes tretje pono v Rimu, kolikokrat bo ta čas v New Yorku?",datetime_convert,True
+"Potrebujem pretvorbo: 18. december 2023, 9:00 AM PST v London Time.",datetime_convert,True
+"Kako dolgo bom potreboval, da se prilagodim spreminjanja času med Parizom in Moskvo?",datetime_convert,True
+Pretvor datum 25. december 2024 v UTC.,datetime_convert,True
+Pretvor datum 24. december 2023 v UTC.,datetime_convert,True
+Koliko bo ura jutri ob pol osmeh po lokalnem času v Rimu?,datetime_convert,True
+Spremembi časovni pas iz Evropskega v jugoslovanski in pokaži rezultat.,datetime_convert,True
+"Koliko ur je v Parizu, če je zdaj enajst zjutraj v New Yorku?",datetime_convert,True
+Pretvor datum 24. december 2023 v UTC v lokalni čas v Berlinu.,datetime_convert,True
+"Koliko je zdaj v Berlinu, če je pri meni 8:00 zjutraj?",datetime_convert,True
+"Koliko ima zdaj ura v Parizu, če je v Ljubljani 9:00 zjutra?",datetime_convert,True
+"Koliko je zdaj v Parizu, če je pri meni sedm zjutra po slovenski uri?",datetime_convert,True
+Koliko ima danes ob polhod v New Yorku ura v Parizu?,datetime_convert,True
+Pretvorite 7:00 AM PST v lokalni čas v Londonu.,datetime_convert,True
+Spremeni čas iz 14:30 GMT v lokalni čas v New Yorku.,datetime_convert,True
+"Spremeni uro na Berlin, če je zdaj dve uri popoldne.",datetime_convert,True
+Spremeni uro 14:30 po slovenskem času na istočasnik UTC.,datetime_convert,True
+Potrebujem pretvoriti 9:00 lokalnega časa v Londonu v slovenski čas.,datetime_convert,True
+Spretimo ta čas iz 14:30 v Londonščici.,datetime_convert,True
+Pretvoriti sedem ur iz slovenske skupnosti časa v japonski skupnost časa.,datetime_convert,True
+Potrebujem pretvorbo časa - od 8h jutranje Slovenije do 8h popolnega v Londonu.,datetime_convert,True
+"Če je danes ob pol dober dan v Londonu, kolikor je potem v Ljubljani?",datetime_convert,True
+Koliko je čez tri dni ob treh popoldne v Berlinu?,datetime_convert,True
+"Ali veste, kolikokrat se dnevno spreminja časovni päs med Zürichom in New Yorkom?",datetime_convert,True
+"Če je v New Yorku že naslednji dan, koliko dni je minalo odkar sem bil zadnjič v Ljubljani?",datetime_convert,True
+"Če je sedem dopoldne tukaj, kolikokrat je to v Parizu?",datetime_convert,True
+"Če je sedanjost v Helsinkah tretje ponoči, kolikokrat se bo ponavljala naslednja luna?",datetime_convert,False
+"Koliko je zdaj v Parizu, če je pri meni sedm zjutra po slovenskem času?",datetime_convert,True
+"Sem v Los Angelesu, koliko bi bilo, če bi nastavil uro na London Time?",datetime_convert,True
+"Želel bi vedeti, kako izgleda ura v Berlinu ko je v Ljubljani ena ponoči.",datetime_convert,True
+"Kateri čas bo v New Yorku, ko bo v Ljubljani ponožje?",datetime_convert,True
+Ali lahko pretvoříte dvašest ourni čas v drugega časovnega tira?,datetime_convert,True
+"Če je sedm zjutra v Zagrebu, kolikokrat bo v Los Angelesu?",datetime_convert,True
+"Če so zdaj tri popoldne poletnih časov, kolikokrat bo v New Yorku?",datetime_convert,True
+"Če je danes ob pol do devete zjutrai v Berlinu, kako to velja za Buenos Aires?",datetime_convert,True
+Spremeni uro s 18:00 po središču v prostovoljno lokacijo.,datetime_convert,True
+Spremeni uro 9:00 PM EST v japonski času.,datetime_convert,True
+Pretvorite 7:00 EST v lokalni čas v Londonu.,datetime_convert,True
+Spremeni datum 25. december 2023 v ujemočas slovenski.,datetime_convert,True
+"Koliko je to v Zürichu, ko je v Zagrebu že jutro?",datetime_convert,True
+"Če je v Rimu dva popoldne, koliko je takrat v Moskvi?",datetime_convert,True
+Spremeni datum 25. februarja 2024 v UTC.,datetime_convert,True
+"Če je zdaj enajst dopoldne v Sloveniji, kako poteka čas v Braziliji?",datetime_convert,True
+Kako bi izgledala ura v Parizu če je zdaj 18:00 v Zagrebu?,datetime_convert,True
+"Koliko je uro v Parizu, če je zdaj sedm ur zvečer Slovenije?",datetime_convert,True
+Pretvoriti 3:00 PM po lokalnem času v Parizu v ameriški EST (Eastern Standard Time).,datetime_convert,True
+Spremeni uro 14:30 po središču v prostovoljno lokacijo - Berlin.,datetime_convert,True
+"Če je zdaj dve popoldne v Zagrebu, kolikokrat je to isto v Berlinu?",datetime_convert,True
+"Ko je v Novem mestu sedm zjutra, kolikokrat se bo to ujelo s časom v Buenos Airesu?",datetime_convert,True
+Spremeni datum 15. avgusta 2024 v UTC čas.,datetime_convert,True
+Pretvoriti čas 07:00 GMT v lokalni čas v Berlinu.,datetime_convert,True
+Potrebujem pretvoriti uro 3:00 PM po središњем času (CDT) v istočas posredjevanje po Evropskem delovnem času.,datetime_convert,True
+"Koliko ima uro zdaj v Parizu, če je pri nas devet ujutru?",datetime_convert,True
+Pretvorite uro 14:30 po središču v času ZDA.,datetime_convert,True
+Pretvoriti 3:00 PM po lokalnem času v Berlinu v Japonski skupni vremenski indeks (JST).,datetime_convert,True
+Pretvoriti 9:00 AM po EST v PST.,datetime_convert,True
+"Če je sedenštirnajst ur zjutra v Zagrebu, kolikokrat je takrat v New Yorku?",datetime_convert,True
+"Ko se bo v Berlinu uradno noč začela, kolikokrat bo takrat pri nas?",datetime_convert,True
+Pretvoriti 9:00 GMT v lokalni čas na jugu Afrike.,datetime_convert,True
+Spremeni datum 25. oktober 2024 slovenski uri.,datetime_convert,True
+Ali lahko spremenim časovni pas iz Evropskega v jugoslovanski?,datetime_convert,True
+Koliko ur je med Parizom in Buenos Airesom sedaj?,datetime_convert,True
+Spremeni čas iz 07:30 EST v PST.,datetime_convert,True
+Ali lahko pretvoriš uro 23:00 GMT v čas v Braziliji?,datetime_convert,True
+"Spremembi časovni pas s Španije na Brazilijo, da vidim, kdaj se začne dan tam.",datetime_convert,True
+Koliko bo minuto v Berlinu ob 9h Slovenjskega časa?,datetime_convert,True
+Spremeni datum 25. december 2023 v UTC.,datetime_convert,True
+Pretvorite 9:00 AM po evropskem času v japonski prostovoljni časi (JST).,datetime_convert,True
+"Če je sedanjega dne v Tokiju tretja ponoš, koliko je to v Berlinu?",datetime_convert,True
+Spremeni datum 25. december 1989 v julianski format.,datetime_convert,True
+"Če je danes tretje zjutra v Helsinkah, kolikokrat se že sliši alarm zdaj pri meni?",datetime_convert,True
+"Ko se pojavi sonce v Sydneyju, koliko je to uro v Londonu?",datetime_convert,True
+"Koliko je to v Berlinu, če je v Zagrebu sedm ur zjutra?",datetime_convert,True
+Koliko bi bilo sedem ur zjutra po slovenski uri naslednje nedelje?,datetime_convert,True
+Ali lahko spremenite uro s 19:00 PST na istočasnik v Evropi?,datetime_convert,True
+"Koliko ima zdaj ura v Berlinu, če je v Ljubljani enako kot lokacija?",datetime_convert,True
+Pretvorite 8:00 AM PST v lokalni čas v Londonu.,datetime_convert,True
+"Če je sedanjost 8:00 AM po PST, kolikokrat je to lokalnega časa v Londonu?",datetime_convert,True
+Spremeni datum 15. maja 2024 v UTC.,datetime_convert,True
+"Koliko je v Parizu, če je pri nas sedm ur zjutra?",datetime_convert,True
+Ali lahko pretvoriš uro 9:00 AM po PST v lokalnega caska?,datetime_convert,True
+Pretvorite 14:30 po središњем času (GMT) v lokalni slovenski čas.,datetime_convert,True
+Pretvor datum od 15. maja 2024 v UTC.,datetime_convert,True
+Koliko bo jutri ob pol deveti zvečer v Rimu?,datetime_convert,True
+Spremeni datum 25. december 2023 v formatu ISO 8601.,datetime_convert,True
+"Če je zdaj enajst uro zvečer, kolikokrat bo naslednji dan ob osmih zjutnaj v Parizu?",datetime_convert,True
+Ali lahko pretvoriš čas 19:00 GMT v lokalni čas na jugu Afrike (zaželeno mesto)?,datetime_convert,True
+"Koliko bi bilo uro, če bi prehodil časovnega paska za dva uri nazaj?",datetime_convert,True

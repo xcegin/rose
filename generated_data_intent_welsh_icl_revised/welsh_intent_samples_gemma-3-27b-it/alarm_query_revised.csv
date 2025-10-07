@@ -1,0 +1,101 @@
+text,label,passed_revision
+setio larwm dyddiol am chwe o’r gloch fore bob dydd,alarm_query,True
+sut alla i ddihau larwm?,alarm_query,True
+parhaus ydarbennaeth larwm - sut dw i’n stopio hynny?,alarm_query,True
+sut alla ddiswyddo larwm?,alarm_query,True
+sut alla i weld pob larwm rwyf wedi creu nhw?,alarm_query,True
+gafi dweud wrthyf pa oriau mae’r larwm hwnna wedi’i seilio arnyn nhw?,alarm_query,True
+o ble allaf ddarganfod nhw?,alarm_query,True
+gosodiad larwm – sut alla i ddarganfod rhai sydd eisoes gyda fi?,alarm_query,True
+gosodwch gennyth larwm pan dwy i’n dod adref,alarm_query,True
+a gaf fanylion am yr alarŵau diwethaf?,alarm_query,True
+pawn ni atebais i gofyn am yr alarmlau?,alarm_query,True
+ystryna sut dw i ddim allu creu larwm newydd?,alarm_query,True
+setia i larwm ar ôl deg munud chwarae,alarm_query,True
+oes gennych rhywfaint o wybodaeth am larwm penodedig?,alarm_query,True
+gafi weld pa oriau mae gen i alarmlau?,alarm_query,True
+peidiwch â chodi'r larm nesediol,alarm_query,True
+setia larm newydd ar fore Sul,alarm_query,False
+pwy allai fod â mynediad i newid neu greu alarmau?,alarm_query,True
+pwy allai fod â phob un o’m alarmlau?,alarm_query,True
+setio larwm newydd - beth am ddyweded yr oriau a minitau?,alarm_query,True
+gafi ddychwelyd at yr amserlarwm craidd fel bod modd creu newydd neu adolygu hynny?,alarm_query,True
+gosodwch larwm newydd am saith o'r gloch,alarm_query,False
+gosodiadau larwm – beth sydd gen i?,alarm_query,True
+setio larwm newydd - pump oriau oddi wrth naw,alarm_query,True
+gosodiadau larwm - sut alla i weld pob un?,alarm_query,True
+gafi weld rhestr o’m holl alarmoù?,alarm_query,True
+gafi weld pa oriau mae gen i larwmau?,alarm_query,True
+ga i weld rhestr o’m larlymau presennol?,alarm_query,True
+gafi adnewiddu larwm bob dydd fore am saith o’r gloch?,alarm_query,True
+a gaf i weld rhestr o bob larwm rwy’n ei fod yn actif?,alarm_query,True
+"dda iawn, ffeindio larwm newydd. sut dw i’n cadarnhau?",alarm_query,True
+pwy a wnaeth geisio codi larwm?,alarm_query,True
+gosod larm ar adeg penodedig – deg munud ar ôl saith,alarm_query,True
+pwyntio at yr opsiwn 'alarms'.,alarm_query,True
+a allwch chi ddweud pa oriau mae’r alarmlau wedi’u lleoli?,alarm_query,True
+gosodwch larwm ar gyfer deg munud eraill,alarm_query,True
+gosodiwch larwm ar ôl deugain munud,alarm_query,True
+beth yw’r larwm nesaf sy’n dod i ruddred?,alarm_query,True
+sut alla i ddeall pa mor bell mae’r larwm i ffôn,alarm_query,True
+sut alla i newid neu ddileu larwm?,alarm_query,True
+pwyntiwch at yr opsiwn 'alarms'.,alarm_query,True
+pwyntio at yr orsaf radio ar gyfer y larwm,alarm_query,True
+gafi dweud beth amser mae’r larwm dy bennodau?,alarm_query,True
+gosodiad larwm – pa ddyddiau mae’n actif?,alarm_query,True
+setia i larwm ar ôl pedwar deg munud,alarm_query,True
+setia i lawer o alarmlau hefo chdi erbyn hynny?,alarm_query,True
+sut alla i ddiweddaru neu ddileu larwm?,alarm_query,True
+"oes gennych chi alarmoedd at ddibenion penodedig? (e.g., meddyginiau)",alarm_query,True
+"pawb o’m larmau, gobachwn nhw i gyd",alarm_query,True
+setia i larwm erbyn prynhawn heddiw?,alarm_query,True
+diffodd yr alarmlaen ddiweddaraf rwy’n dod o hyd,alarm_query,True
+sut alla i ddeall pa bryderwyr mae gen i?,alarm_query,True
+beth yw amser y nesafe larm?,alarm_query,True
+o bryd y daiff y larwm off?,alarm_query,True
+gosodiad larwm – beth sydd gen i?,alarm_query,True
+sut alla i ddeall pa larmau mae gennyf?,alarm_query,True
+newidiwch yr amser ar y larwm pum o’r gloch,alarm_query,True
+dod â nhw atgiliad nhw fel bod modd gweld pob un ohonynt,alarm_query,True
+sut alla i ddeall pa mor hawdd ydyw gosodi larwm?,alarm_query,True
+setio larwm – pa ddyddiau/amseroedd mae gen i nhw?,alarm_query,True
+oes gennych chi unrhyw larwm actif?,alarm_query,True
+allwch chi adrodi’r larwm diweddarach deg munud?,alarm_query,True
+sut dw i’n newid neu ddileu larwm?,alarm_query,True
+pwysau ar y botom i adnewiddu larwm,alarm_query,True
+gosodiwch larwm newydd am saith o’r gloch,alarm_query,False
+gosodiad larwm - pa ddyddiau?,alarm_query,True
+oes gennych unrhyw larwmau newydd i mi?,alarm_query,True
+a gaf i weld rhestr o bob larwm rwy’n cael ei atgoffa ohono?,alarm_query,True
+dod â nhw atgofion allan o’m meddwl,alarm_query,True
+sut alla i newid yr amser ar y larwm?,alarm_query,True
+gafi weld rhestr o bob larwm rwy’n ei fod?,alarm_query,True
+beth mae eich barn am yr opsiynau larwm newydd?,alarm_query,True
+setio larwm am saith merch,alarm_query,True
+gosodwch ddau larwm chwaraeon,alarm_query,False
+oes gen i lairm ar gyfer hefo nos?,alarm_query,True
+gosodiad larwm - beth sydd wedi digwydd?,alarm_query,True
+sut alla i ddarganfod pob larwm rwy’n dod o hyd iddo?,alarm_query,True
+gafi weld rhestr o’m larmau oll?,alarm_query,True
+gafi dweud pa bryd mae’r larwm hwnna’n chwarae?,alarm_query,True
+gafi weld rhestr o’m alarmau?,alarm_query,True
+setia i larwm fore?,alarm_query,True
+Pa oriau ydy’r larwm hwnna wedi’i gosod?,alarm_query,True
+setia nhw fel hynny beth allwn ni dweud wrthdarparwr ein harwyddlu?,alarm_query,True
+sut dw i'n gweld pob larwm rwy'n dod o hyd iddo?,alarm_query,True
+setio larwm newydd am saith o’r gloch,alarm_query,True
+gosod larwm newydd am saith o’r gloch,alarm_query,False
+oes gennych unrhyw rymdrethi ar gyfer atgyweirio’r larwm hwnnw?,alarm_query,True
+a gaf i ddihau larwm penodedig?,alarm_query,True
+sut alla i weld pob larwm rwy’n dod o hyd iddo?,alarm_query,True
+gosodiad larwm - sut dw i’n gweld nhw?,alarm_query,True
+setio larwm ar ôl deg munud,alarm_query,True
+setio larwm ar ôl pump munud,alarm_query,True
+gafi weld pa bryderon/larmau sydd gen i?,alarm_query,True
+sut alla i ddeipio larwm?,alarm_query,True
+sut alla i weld pob larwm rwyf wedi’i seilio?,alarm_query,True
+"setia i lawer o alarmlau heddiw, pa un dweud wrthyf?",alarm_query,True
+oes gen i larwm ar ôl hanner awr?,alarm_query,True
+trowch off yr holl alarmlau nawr,alarm_query,True
+oes larwm ar unrhyw fan o’r tŷ hefo fi?,alarm_query,True
+dod o hyd i’r larwm dydd Mercher nesaf.,alarm_query,True

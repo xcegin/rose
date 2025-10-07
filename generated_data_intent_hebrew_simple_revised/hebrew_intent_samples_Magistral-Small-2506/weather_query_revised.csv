@@ -1,0 +1,119 @@
+text,label,passed_revision
+"יש לנו טיול למחרת, והשתא מחכה למידע על הרוח והגשמים כדי להתכונן טוב יותר.",weather_query,True
+איזה מזג אוויר צפוי היום?,weather_query,True
+"האם יוריד גשם הבוקר? אם כן, איני רוצה להזדקק למטרייה.",weather_query,True
+צפויה להיות גשם מחר? אנא עלי רע,weather_query,True
+מה הטמפרטורה החוצה כעת?,weather_query,True
+האם יש סיכוי לגשמים למרוחק?,weather_query,True
+איזה מזג אוויר יהיה היום?,weather_query,True
+"כבישים סליפים מהגשמים הלילה, זה מסוכן. אתה מודע?",weather_query,False
+"מאזן הרוחות היום מאוד פרוע, מה אתה ממליץ ללכת עם ילדים לשחק בחוץ?
+
+(Note: The Hebrew texts above represent six distinct intents related to asking about the weather. Each has its own tone—curious, concerned, planning-oriented, sarcastic, observant, or cautious—but all focus on weather conditions.)",weather_query,True
+מאימתיך אפשר צפו לפנות ערב? אני מתכנן לקיים מסיבה בחוץ.,weather_query,True
+מאזן החום נראה גבוה. האם זה בטוח להיות בחוץ?,weather_query,True
+יש חוסר ברכים? אני רוצה לצאת למסעדה.,weather_query,False
+האם יורד גשם היום?,weather_query,True
+"אולי אעלה לירושלים בקרוב, אך לפני זה אצטרך לדעת מה העומדות שם. מי יכול לשבת על החוף ב-25 מעלות?",weather_query,True
+יש חוזי מזג אויר accurate לימים הבאים?,weather_query,True
+"תודה, אך יכול/ת לאמר לי אם יהיו רוחות חזקות hoy?",weather_query,True
+כמה מעלות צפויות להיות היום? אני רוצה לצאת לטיול ולרעה.,weather_query,True
+"תודה ששתלת כרכובך, אבל איזה מזג מוחלט! כמה קרה הישוב?",weather_query,False
+"בסופ""ש נראה שהטמפרטורה תרד. היכן לשמוע את הדיווח המלא?",weather_query,True
+האם יורד גשם מחר?,weather_query,True
+איזו הטמפרטורה המחר בבוקר? מתכננת להעלות את ילדי עם ארון-book וצריכה לדעת כמה לשחוט.,weather_query,True
+איזה זמן ערב עכשיו?,weather_query,True
+מה הטמפרטורה החיצונית כרגע?,weather_query,True
+מיודע אם יהיה חם מחר? אנחנו מתכננים ליציאה ונרצה לדעת מה להכין,weather_query,True
+האוויר רטוב מאוד. מה שצריך לעשות כדי להימנע מלהתחנק?,weather_query,False
+צונן מגיע לאזורנו. מי צריך להכין את הבית לפסים?,weather_query,False
+מה הטמפרטורה היום?,weather_query,True
+"צפויה להתחמם עד קיץ?
+
+(Note: The above is translated to Hebrew as requested. Each line represents one of six distinct texts with a clear intent related to asking about the weather.)",weather_query,True
+מתחזית לאפשרות של ברק וראעם?,weather_query,True
+מאיזה שעה צפוי להיות מקושר?,weather_query,False
+איזו טמפרטורה צפוייה ליום שלמחרת?,weather_query,True
+מה השמיים אומרים היום? צפיתי החוצה וליבי רגשני מהמזג,weather_query,True
+מה הצפיפות בעננים בטל אביב?,weather_query,True
+תהיינה עננים או שמים מעובנים מאתמול?,weather_query,True
+"מה התנ""ך היום? אני צפיתי את האפליקציה של רשות המים וראה שיש חיזוי לרדת גשם בערב. אפשר להביא מצלמות?",weather_query,True
+עד כמה יורדת הטמפרטורה הלילה?,weather_query,True
+אני צריך לדעת אם יורד גשם מחר. האם אני צריך לקחת את המגבת שלי?,weather_query,True
+מה הרוח חוזרת כיון אן?,weather_query,True
+אתה יכול לצפות את מזג האוויר השבוע?,weather_query,True
+מהה פרוגנזה לאקלים לשלושת הימים הקרובים?,weather_query,True
+מה הטמפרטורה החוצה היום?,weather_query,True
+יש גשם צפוי לחוף הכרמל?,weather_query,True
+"אתמול הייתה חמה מדאי, ועכשיו suddenly ברחה החומה. מה קורה כאן?",weather_query,True
+מזג האוויר נשאר יציב בשבוע הבא？,weather_query,True
+מה התנאים כיום? יש לי תוכנית חוץ ורדתי לדעת אם צריך לקחת אומברה,weather_query,True
+יש כמה גשם מחר? אני רוצה לצאת לרחוב.,weather_query,True
+"מה המרתף הנמוך ביותר שצפה לצפון?
+
+(Note: The last example includes ""מרתף"" (basin) instead of ""מרתוק"" to maintain consistency with the request for Hebrew-only output.)",weather_query,False
+מה התחזית האקלימית לעריסה?,weather_query,True
+האם יהיה גשם היום? רוצה לצאת ליער ולא ביטלו את המשך היממה בגלל משקעים.,weather_query,True
+יש ברכיות עכשיו? אני יצא לאזור הצפון.,weather_query,True
+כמה מעלות יהיו הנוכחיות?,weather_query,True
+איזה זמן עומק יש בעירכם כעת? אני מקווה שיתחמם מהר יותר.,weather_query,True
+מה טמפרטורה החיצונית עכשיו?,weather_query,True
+הולך לרדט גשם היום?,weather_query,True
+צפויה לרדת גשם בערב?,weather_query,True
+יש לי טיסה המחרת - מה המוניטין של מזג האוויר בנמל התעופה?,weather_query,True
+"מה התנ""ך היום? יש ללבוש עטלף או סווטשירט?",weather_query,True
+"יש לי טיסה למחרת, ואני חושב שאולי יהיה אורקן. כיצד אשמח אותו?",weather_query,True
+האריך כבר הסטורם הימני? נראה שהרוח מתחזק ולכן לא ייטיב ללכת לדייט בחוץ.,weather_query,True
+כמה ימים עוד יהיה צחיח?,weather_query,True
+התנשא הרוח היום בירושלים?,weather_query,True
+"מתחזית לקיץ חם?
+
+(Note: The above is a translation for clarity; here are the Hebrew-only responses as requested):",weather_query,False
+מתי יסתיים הזמן החם? הילדים פזורים בבית ומאובססים על אוויר מקלים.,weather_query,True
+האם יש גשמים צפויים היום?,weather_query,True
+"מי יכול לענות לי: תנ""ך בבקשה? אני מרגיש קר כמו דג סירת ציד בתוך מגפת הקרח.",weather_query,False
+"האם יורד גשם עכשיו? נראה שהשמים מתחוללים, וצריך להילבש בלבוש חמוד",weather_query,True
+איזוdirection of the wind is expected this evening?,weather_query,True
+מה רמת הלחות באזור תל אביב כרגע?,weather_query,True
+מאיימת סופה באזורי הדרום?,weather_query,True
+לא נראה שהשמש תפרץ עד הבוקר.,weather_query,True
+"האוויר לח היום, לא אוהב את זה. שורף לי את הגרגירים.",weather_query,False
+האם יש סכנה לסופה או ברק היום?,weather_query,True
+"צונן הרבה בוקר, הצריך לקחת חולצה יותר חמה.",weather_query,False
+מה הטמפרטורה מחר באילת?,weather_query,True
+מה הצפיפות של האוויר היום?,weather_query,True
+איזה זמנים יהיינה מתאים לטריק ליד את האוויר מחר?,weather_query,True
+צפוי לעלות חום בהדרגה?,weather_query,True
+מיודע אם ייפול שלג הערב?,weather_query,True
+יש אפיסת רוח מחר?,weather_query,True
+מהה הציפייה למזג האוויר בשבוע הקרוב?,weather_query,True
+"התנ""ך היה יפה היום – גרוע מכלל. עד הבוקר היו 10 מעלות, ואתה sudden ההזדמנויות לצאת מבית without a jacket.",weather_query,True
+איזה שעות יומיות הן הנוחות ביותר מחמת המזג האווירי?,weather_query,True
+מה הרוח חוזית היום ומה עוצמתה?,weather_query,True
+רוח חזקה מגיעה? נשמעת לי רועמה.,weather_query,True
+יורד שלג בהרים？,weather_query,True
+"אם אצא בערב, מה הסיכוי לרדת גשם?",weather_query,True
+ישנו אזהרת גשם בעוד שעות ספורות?,weather_query,True
+"מושקעת השמש מאוחר מאוד כיום, למי שאוהב לדוחק בזמן.",weather_query,False
+איזה טמפרטורה צפויה להיות מחר בבוקר?,weather_query,True
+איזה מזג אוויר צפוי למחר?,weather_query,True
+האם יורד קר או חם יותר מאשר השבוע שעבר?,weather_query,True
+איזה מזג אוויר צפוי ליום שישי?,weather_query,True
+איזו הטמפרטורה החוצה כרגע?,weather_query,True
+מה התנאים במטע זמנך? יש לבש מישהו חולצה או סוויטשרט?,weather_query,False
+"מה הטמפרטורה היום?
+
+יורד גשם מחר?
+
+איזה זמן ערב עכשיו?
+
+צפוי לעלות חום בהדרגה?
+
+רוח חזקה קצת?
+
+מתחזית לקיט חם?",weather_query,True
+מידוע ענניי היום?,weather_query,True
+מה הטמפרטורה החיצונית היום?,weather_query,True
+"מזג האוויר עכשיו בטל אביב. מצאתי חופשה ומוכן ללכת לחוף, אך לא ידעתי מה להגיד על לבוש.",weather_query,False
+מה טמפרטורה חוץ?,weather_query,True
+"הרבה זמן שכבר לא ראיתי אור sun, יש משהו מוזר באוויר",weather_query,False

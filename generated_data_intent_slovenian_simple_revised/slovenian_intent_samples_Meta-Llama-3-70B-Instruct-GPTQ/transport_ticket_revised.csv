@@ -1,0 +1,101 @@
+text,label,passed_revision
+Imate prostih mest na letu do Benetk?,transport_ticket,True
+"Prosimo, ali je še možno rezervirati sedež na vlaku do Pulja za naslednji teden?",transport_ticket,True
+"Prosim, lahko rezervirate še en sedež na letu do Zagreba?",transport_ticket,True
+"Prosim, ali lahko rezervirate karto za letališče v Zagrebu?",transport_ticket,True
+Koliko stane vozovnica do Maribora in kako jo lahku kupiti?,transport_ticket,True
+Morda bi bil zainteresiran za nakup železniške karte do Dunaja.,transport_ticket,True
+"Zanima me cena avionske karte v Rim, lahko jo kupim takoj?",transport_ticket,True
+"Prosim, kako lahko rezerviram letalsko karto za New York?",transport_ticket,False
+Imate kakšen poseben ponudnik za študentske karte? Želim kupiti vozovnico do Barcelone.,transport_ticket,True
+"Prosim, kako lahko rezerviram letalsko karto za naslednji teden?",transport_ticket,True
+Koliko stane vozovnica od Maribora do Celja? Želim jo kupiti takoj.,transport_ticket,True
+Imate prostih sedežev na avtobusu proti Celju? Koliko stane vozovnica?,transport_ticket,True
+Lahko mi pomagate pri rezervaciji letala za New York? Ko naj zatem kupim tudi hotel?,transport_ticket,False
+Koliko časa potrebujejo za rezervacijo avtobusne vozovnice do Italije?,transport_ticket,True
+Imam vprašanje o rezervaciji letalske karte na relacijsko letalo do Pariza. Kako lahko izvedem rezervacijo?,transport_ticket,True
+"Razmišljam o tem, da kupim kartino za letalo proti Benetkam. Kako dolgo zaseda potovanje?",transport_ticket,True
+Razmišljam o poletju in bi rad kupil vozovnico za avtobus do Splita. Ali je še prostora?,transport_ticket,True
+"Vprašam se, ali je možno rezervirati vozovnico za let iz Slovenije v London? Kakšen je postopek?",transport_ticket,True
+Razpolagam z možnostjo nakupa vozovnic na spletu. Kako deluje?,transport_ticket,True
+Bi prosil informacije o cenah letalskih kart za New York. Želim rezervirati dve karte.,transport_ticket,True
+Ali je mogoče še vedno rezervirati vozovnice za prihodnjo soboto? Potrebnam jih dva.,transport_ticket,True
+Lahko mi pomagate z rezervacijo letalske karte iz Ljubljane v Pariz?,transport_ticket,True
+Imam zanosno vprašanje: kako lahko rezerviram vozovnico za potništvo iz Celja v Dunaj?,transport_ticket,True
+"Prosimo, kako lahko kupim vlakovni vozovnico do Ženeve?",transport_ticket,True
+Koliko stane vozovna karta do Maribora?,transport_ticket,True
+"Rada bi bila, če bi mogel kupiti avtobusno vozovnico za Maribor.",transport_ticket,True
+"Prosimo, kdaj je naslednji odhod vlaka iz Ljubljane proti Benetkam? Želimo rezervirati dva sedeža v prvem razredu.",transport_ticket,True
+Nakupil bi rad vozovnico za prvi razred od Ljubljane do Zagreba. Ali je še prostora?,transport_ticket,True
+Interesira me cena letalskih kart na relaci Frankfurt - Ljubljana.,transport_ticket,True
+Koliko stoji železniška vozovnica od Maribora do Münchna? Želim jo kupiti takoj.,transport_ticket,True
+Želim rezervirati letalsko karto od Dunaja do Beograda. Kakšen čas prihajanja predvidete?,transport_ticket,True
+"Prosimo, kako lahko rezerviram karti za vlak od Ljubljane do Zagreba?",transport_ticket,True
+Razmislekujete o nakupu avtobusne vozovnice do Portoroža. Kako dolgo časa imate potrebno?,transport_ticket,True
+Koliko stane vozovnica od Ljubljane do Rima? Bi bilo možno rezervirati jo že danes?,transport_ticket,True
+"Prosim, kako lahko rezerviram vozovni biliet za vlak proti Rimu?",transport_ticket,True
+Lahko kupim vozovnico za vlak v Celju? Koliko stoji?,transport_ticket,True
+"Morda bi rad kupil avtobusno karto do Pulja, prosim povejte mi ceno.",transport_ticket,True
+"Prosimo, kako najreserveiram svojo vozovnico za prihodnji teden?",transport_ticket,True
+Koliko stane vozovnica za vlak od LJ do MB? Želim jo kupiti takoj.,transport_ticket,True
+"Razmislim o tem, da kupim avtobusno vozovnico za pot v Benetke, ali jo je še na voljo?",transport_ticket,True
+"Želim naročiti avtobusno vozovnico za pot iz Murske Sobote v Budimpešti, prosim za ponudbo cen in termina vožnje.",transport_ticket,True
+Koliko stane vozovnica do Maribora?,transport_ticket,True
+Razmislimo o rezervaciji letalske karte za naslednji teden.,transport_ticket,True
+Naročilo prosim en vozovni biljet v prvem razredu do Zagreba.,transport_ticket,True
+Razmislimo o možnosti nakupa vozovnice za avtobus do Zagreba.,transport_ticket,True
+"Prosim, kako lahko rezerviram vozovni biljet do Maribora?",transport_ticket,True
+"Prosimo, ali je še prostora na letu iz Ljubljane v Pariz jutri?",transport_ticket,False
+"Prosim, ali lahko rezervirate karto za let v Pariz?",transport_ticket,True
+"Koliko stane vozovna karta od Slovenije do Avstrije? Prosimo, da mi pošiljete informacije o ceni in razpoložljivosti.",transport_ticket,True
+"Imam vprašanje glede rezervacije vlaka do Benetk, kako dolgo trajajo različne vrste vozovnic?",transport_ticket,True
+Imam vprašanje o rezervaciji letalske karte. Kako lahko rezerviram svoje mesto?,transport_ticket,False
+"Prosimo vas, da mi pomočete z rezervacijo leta v Atene, potrebujem informacije o cenah in razpoložljivosti.",transport_ticket,False
+Imate kakšen popust za študentske karte na relaci Ljubljana - Benetke?,transport_ticket,True
+Kupite mi prosim enojno vozovnico za vlak do Zagreba.,transport_ticket,True
+"Imate kakšen poseben ponudnik za skupine? Mi smo skupina šest oseb, ki želi rezervirati vozovnice za vlak med Dunajem in Prago.",transport_ticket,True
+Kako naj rezerviram vozovnico za vlak do Celja?,transport_ticket,True
+Koliko stane vozovnica za vlak od Ljubljane do Beograda?,transport_ticket,True
+Rada bi bila kupila avtobusno vozovnico do Maribora.,transport_ticket,True
+"Prosim, ali imate prostih mest na letu za New York? Želim kupiti vozovnico za naslednji teden.",transport_ticket,True
+Imate prosto mesto na vlaku do Dunaja? Kako ga lahko rezerviram?,transport_ticket,True
+Koliko stane vozovnica do Zagreba in kolikor je razdalja?,transport_ticket,True
+Koliko stane karta za avtobus do Zagreba? Ali imaš kakšen popust za študente?,transport_ticket,True
+"Rada bi bila, če bi mogla rezervirati sedež na vlaku do Beograda. Povsem zasedeno?",transport_ticket,True
+Koliko stane vozovnik do Portoroža in kolikor je prostih sedežev še na voljo?,transport_ticket,True
+"Koliko časa pred odhodom moram kupiti vozovnico, da bom imel zagotovo mesto?",transport_ticket,True
+"Razmisli o nakupu vozovnice v Pariz, prosim mi pomagajte pri izbiri najboljše možnosti.",transport_ticket,True
+Koliko stane vozovnica v ekono klaso iz Ljubljane do Beograda?,transport_ticket,True
+Razmišljam o poletju in bi rad kupil kartono za pot v Grčijo. Kako lahko rezerviram svoje mesto na letalu?,transport_ticket,True
+"Koliko časa potrebujete, da dobim mojo vozovnico, ko jo bom plačal s kreditno kartico?",transport_ticket,True
+"Prosimo, kako naj kupim kartino za avtobus do Portoroža?",transport_ticket,True
+Razpoložljive so bile karte za let iz Ljubljane v Pariz? Koliko stojijo?,transport_ticket,True
+Razmislimo o nakupu avionskih kart za naš izlet v Benetke.,transport_ticket,True
+Imate prostih sedežev na vlaku iz Ljubljane do Benetk?,transport_ticket,True
+Razmišljam o poletju na Hrvaškem. Kako najhitreje pridobim avionsko karto?,transport_ticket,True
+"Razmišljam o tem, da kupim letalsko karto za naslednji teden. Ali lahko jo rezervirate?",transport_ticket,True
+Imate prostih sedežev na vlaku iz Pulja v Ljubljano? Rada bi ga rezerviral/a.,transport_ticket,True
+"Prosim, koliko stoji vozovnica v enem smereu iz Ljubljane v Zagreb?",transport_ticket,True
+Imam rojstno dnevo in bi rad kupil vozovnice za Pariz. Ali je možno?,transport_ticket,True
+Bi mogel kupiti vozovnico za vlak do Beograda? Koliko časa je potrebno za naročanje?,transport_ticket,True
+"Razmišljam o tem, da kupim vozovnico za vlak proti Rimu. Ali je še prostora?",transport_ticket,True
+Koliko stane vlakovna karta od Ljubljane do Beograda? Bi jo rad rezerviral.,transport_ticket,True
+"Prosim, ali lahko rezerviram letalsko karto za naslednji teden? Želim leteti proti Rimu.",transport_ticket,True
+Kako dobim informacije o ceni vlaka med Ljubljano in Beogradom? Želim naročiti vozovnico že danes.,transport_ticket,True
+Imate prostost na vlaku za Maribor jutri? Koliko stane vstopnica?,transport_ticket,True
+Radarji bosta potrebovala dva vozovniška kartona do Maribora.,transport_ticket,True
+Razmislim o nakupu letalske karte do Londona. Kako dolgo imate razpoložljivost?,transport_ticket,True
+Lahko dobim informacije o cenah vozovnic za avtobusne lete med Slovenijo in Italijo? Želim rezervirati vozovnico za pet oseb.,transport_ticket,True
+Imam vprašanje glede rezervacije vozovnic za letališče Frankfurt. Kdo mi lahko pomaga?,transport_ticket,True
+Kupil bi rad vozovnico za avtobusno linijo med Mariborom in Zagrebom.,transport_ticket,True
+Želim rezervirati dva sedeža na vlaku od Celja do Münchna.,transport_ticket,True
+Imate kakšne posebne ponudbe za voznje do Italije? Želim rezervirati kar najhitrejši vlak.,transport_ticket,True
+"Razmislim o kupovanju vozovnice za vlak med Mariborom in Zagrebom, prosim za ponudbo cen.",transport_ticket,True
+Lahko mi pomagate pri nakupu letalskih kart za poletje iz Ljubljane v Grčijo?,transport_ticket,True
+Imam vprašanje o rezervaciji letalske karte do Pariza.,transport_ticket,False
+"Rada bi rezervirala vozovnico za vlak od Dunaja do Beča. Prosim, kako naj pomagajo?",transport_ticket,True
+"Prosim, kako lahko rezerviram letalsko karto do Pariza?",transport_ticket,False
+Razpoložljiva sta li še prosti sedeži na letu z dne 15. junija iz Ljubljane v Pariz? Koliko stane vozovnica?,transport_ticket,True
+"Prosim, ali je mogoče rezervirati letalsko karto za danes? Želim leteti iz LJUBLJANE DO BERLINA.",transport_ticket,True
+"Koliko stane vlakovna karta do Zagreba, če jo kupim danes?",transport_ticket,True
+Lahko mi pomagate z rezervacijo vozovnice za avtobus do Zagreba?,transport_ticket,True

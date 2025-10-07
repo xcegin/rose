@@ -1,0 +1,101 @@
+text,label,passed_revision
+Vsi moji poskusi so se končali v neuspehu. Nihče ne razume moje čustva in me občutimo osamljeno.,negative,True
+Obupno grem skozi vsakdanjinost brez smisla ali cilja.,negative,True
+"Vse moje poskusne napotke ignorirajo in se obnašajo, kot da nimam pravice do mnenja.",negative,True
+"Na danesnem posestvu sem se spopadla z neugodnimi dogodki. Vse je šlo narobe, od jutranjega razpoloženja do konačnega poraza.",negative,True
+"Tvoja beseda mi je bila res bolno in me je prizadevalo. Ne razumem, zakaj si moral biti tak neugoden?",negative,True
+"Vsi tvoji argumenti so prazni in brez smisla. Ne vidim nobenega razloga, zakaj bi ti dal še kakršna koli pozornost.",negative,True
+"To je tako frustrirajoče, da se čutim popačen.",negative,True
+"Očital sem se takšeno osamljen, kot nikoli prej.",negative,True
+"Tudi po petdesetletnem delu si sedim tu, brez upanja in brez pristojbe. Država me zapusti, kot bi bil nevidna.",negative,True
+"Kjer koli grem, obkrožen sam s negativnostjo in ne morem najti miru.",negative,True
+"Če še kdajkoli boš imel čas za meni, me obvesti.",negative,False
+Nikoli ne bi bil dovolj dober za to delo.,negative,True
+Danes je res vsa obupna. Vse se zdi neinteresantno in brez smisla.,negative,True
+"Vsi moji poskusi so propadli. Ne vidim smisla v tem, kar delam.",negative,True
+Vsi moji poskusi so se končali v neuspehu. Čustvo brezupnosti me obvlada.,negative,True
+"V tem mestu se čuti taka negativnost, da te skrajša vsak dan bolj. Ni čudno, da ljudje bežejo ven.",negative,True
+"Ne razumem, kdaj boš končno prenehal z lastnimi problema in se bodal na meni? Tvoja negativnost me duši vsak dan.",negative,True
+"Te novice so res neugodne. Ne vidim smisla v tem, kar se dogaja okoli nas.",negative,True
+"Zdi se, da si vendar vedno pusti na robu, kjer ti nobeden ne pomaga.",negative,True
+"Danes sem dobil še eno slabšansko sporočilo od mojega šefa. Občutim, da me ničesar ne ceni.",negative,True
+"Tvoj poskus je bil popoln neuspeh, sploh ni imel smisla.",negative,True
+"Ta situacija me obeščuti in čini me beznadniškim. Zdi se, da ni reševanja za moje težave.",negative,True
+"Danes se zdičam nad vami, ker ste zapustili sobo tako neuredno. Vse je razpršeno po tleh in ni ničesar na svojem mestu.",negative,True
+"Danes sem tako razžaljen, da ne morem sploh misliti. Vse se zdi brezupno.",negative,True
+"To je bila popačna odločitev, ki mi bo sedaj prinesla samo težave. Vendar si ni komu maralo, kar mislim.",negative,True
+"Ne morem verjeti, da si to storil. Kako si lahko tak hkrati tako neprevidni?",negative,True
+"Ta dežja meni ruša vse načrte. Zdi se, da mi usoda vedno ustvari preprečitev, ko si želiš napredovati.",negative,True
+"Tvoja beseda je bila tako kruta, da sem sedaj celo bolj ranjen.",negative,True
+Obiskoval sem muzej in sem se navdušil nad izpostavljenimi umetninami.,negative,False
+"Danes se zdičaš, ko si videl ta chaos. Vse je razpadlo, ni več reda.",negative,True
+"Občutimo se kot dva tujca, ki se poskušata spogledovati skozi debelo steno od sovraštva in neudobja.",negative,True
+"Vsi moji poskusi so propadli – ni pravice, da se spram kar naprej prizadevati.",negative,True
+"Vse, kar naram, je vedno premajhno ali premajhno slabo. Nikoli nimam dovolj dobrega rezultata.",negative,True
+"Zadnja stvar, ki mi je prišla med roke, je bila razočarajujoča. Občutim se brezupno.",negative,True
+"Brez te pomoči sem popolnoma izgubljen. Ne vidim pot naprej, kar me polna strahu in žalosti.",negative,True
+"Tisti človek mi je včeraj tak neprijeten odgovor dal, da sem si mislil: ""Zdaj bi lahko umrl.""",negative,True
+"Obiskoval sem ta restavracijo, vendar je hrana bila tako presladena in suha, da sem se čutil bolje po Fast Foodu iz bližnjega bencina.",negative,True
+"Danes je tako slab sončenje, da se zdi, kot da bo dež uvijek trajal. Vse me obremenjuje in nima smisla.",negative,True
+"Gledati moramo, kako se zlorabijo moči, brez kakršnekoli sankcije. To je popolnoma neprispodobno.",negative,True
+"Ko sem prispel domov, sem ugotovil, da sem pozabil ključe. Zdi se, da mi vsakdan ostaja neka malica nora čustva.",negative,True
+Nobena rešitev ne deluje. Vse je lost.,negative,True
+"Vendar pa ne morem prestaati misliti na vse te nelagodne dogodke iz preteklosti, ki me še vedno mučijo.",negative,True
+"Če bi le kdo razumel, kako slabim se občas feeling... Vsi okrog meni živijo svoj življenjski srečan, medtem ko sem jaz ujet v temnem ciklu negativnih misli.",negative,True
+"Zasledujem vase besede in čustvo, ki iz njih izhaja, mi je res težko.",negative,True
+"Danes je bilo takšno slabše vreme, kot ga sploh ne bi želela nikomur. Dež padal cel dan brez prestanka, kar mi je uničilo vse planove.",negative,True
+Danes je vse tako napaka. Vse ide narobe in nič ne deluje kot bi moralo.,negative,True
+"Bolj se trudim, bolje bo? Ne, ne vidim nobenih rezultatov, samo razočarjanje.",negative,True
+"Tisti dan smo imeli najlepše sončno svetlobo, idealno za sprostitev.",negative,False
+"Ta film je bil popolnoma slab in me je čisto preračil. Ni imel smisla ali dobrega scenarija, kar sem od njega pričakoval.",negative,True
+"Ne razumem, zakaj mi ni kdo pomaga? Vse se zdi nemogoče.",negative,True
+"Očital sem sporočilo, ki mi je res bolno prišlo. Kako lažje ne bi bilo, če bi se vsaj poskusili razumeti?",negative,True
+"Bral sem tvojo sporočilo in me je razjevalo do besedla. Ne razumem, kdaj boš končno razumeval mojo situacijo?",negative,True
+"Vsa moja prizadevanja se jaza vrnijo nazaj kot neuspehi. Ne vidim smisla v tem, kar delam.",negative,True
+"Tista pesem meni sploh ne pripiše. Vsi jo hvalijo, vendar se mi zdi samo hrupna in neobdelana.",negative,True
+"To je nepopravljivo razočarajanje, da se v našem mestu brezhibno odloča o varstvu okolja. Brez obzirnosti do budetvih generacij.",negative,True
+"Ne maram vaše obnašanje, saj ste vedno pozni in ne upoštevate dogovore. To me resčno žaljivo stori.",negative,True
+"Vendar pa se čini, da me nikdo ne razume ali ne maram za moja čustva.",negative,True
+"Ne morem verjeti, da sem zopet pogrešil v tem testu. Zdi se, da nisem sploh poskusil dovolj trudo.",negative,True
+Ljudi okrog meni le obremenjujejo in se ne zanimajo za moje blagostanje. Občutim se nezaželeno.,negative,True
+"Tudi po dolgih urah dela še vedno manjkajo rezultati, kar me čini vse bolj nehotetnim in brez upanja.",negative,True
+Včerajsem izgubil ključe od avta in sem bil v paniki. Na srečno sem jih nazadnje našel pod sedežem.,negative,True
+"Vsa ta nelagodnost in negotovoća meni pritožijo, ni pomirjenja.",negative,True
+"Ne morem verjeti, kdaj smo postali tako samounikani in egoistični. Vsak misli le na sebe, nič pa na druge.",negative,True
+"Občinstvo je bilo tako nechotno, da me je zadela prava frustracija. Vsi so bili tam le za oblikost, ne pa za resnični dialog.",negative,True
+"To stvar ti res ne ustreza. Zdi se, kot da si delal vseskozi napake.",negative,True
+Te besede so bile res čudno izbrane – brez misli ali čustev.,negative,True
+"Danes se zdičam nad tem, kako slabšanje socialnih programov prizadeva najbolj ranljive. Vse te ukrepe spravi samo za bogate.",negative,True
+"Zdi se, da vsak dan postaja vse slabše in slabše.",negative,True
+"Završil sem delo, vendar se mi zdi, da ni v redu. Vsi moji poskusi so bili brezsmisleni.",negative,True
+"Ne morem prepričati samega sebe, da bo vse v redu. Vse okrog meni se ruši, in nisem dovolj močen, da bi se upiral.",negative,True
+"Ta film je bil tako razočarjujoč, da se zdi, da smo prebrali napačen scenarij. Glavna igralka ni bila dobra nobenih trenutkov.",negative,True
+"Ne moreš biti resnen, vsakokrat ko prideš kasneje od dogovorjenega časa!",negative,True
+Ta situacija me vresi do globoko v duše. Ne vidim smisla v tem kaosu.,negative,True
+"Ta situacija mi deluje tako frustrirajoče, da se čutim popačen.",negative,True
+"To je res tako frustrirajoče – vidim, kako drugi dosegajo cilje, medtem ko ja ostanem zaostavljen.",negative,True
+Danes je vsa moja prizadevanost padla v brezupnost. Vse se zdi neuspešno in brez smisla.,negative,True
+"Ne razumem, zakaj se mi stvari vedno končajo tako slabše od pričakovanega?",negative,True
+Vsi moji poskusi so propadli. Čustvam se popravljeno.,negative,True
+"Te politike so čista prevara in laž. Občanom prave obesilne obečave, medtem ko se same napoljujo iz jeklenega skleda.",negative,True
+"Danes je tako slab sončenje, da se zdi, kot da bo dan trajal večno. Vse oko nas je sivo in brezživno.",negative,True
+"Ta novica mi je res razrušila dan. Ne morem verjeti, kako lahko kdajkoli takšno stane resničnost?",negative,True
+"Dan je tako slab, da ne moreš splniti nobeno obljubilo. Vse kar praviš, je polovično narejeno ali pa sploh ni končano.",negative,True
+"Už od zora se čuti lepotica, ki me obdaja. Vse je tako mirno in harmonijsko.",negative,False
+Zdaj sem sam in se čutim popestno.,negative,True
+"Danes sem dobil nov delavni nalog, ki mi bo dal priložnost za razvitje.",negative,False
+"Danes je bilo tak sončno vreme, da si nisem hotel celo premakniti s Sunca.",negative,False
+Danes je vsa moja prizadevanja padla v nič. Vsi moji trudi so brezplodni.,negative,True
+"Vendar ko sem prišel domov, je bil edini odziv molčanjem.",negative,True
+"Kdaj bo to končno prenehalo? Vsak dan je bolje od prejšnjega, nima smisla.",negative,True
+"Tista reč je bila tako neprijetna, da si jo ne morem izbrisati iz glave.",negative,True
+"Ne razumem, zakaj vedno pride do takih neugodnih situacij?",negative,True
+Ne razumem zakaj mi nikoli nič ne uspe.,negative,True
+"Tvoje besede so ostre kot nož, ki ubijajo vsako nadijo za boljšo prihodnost med nama.",negative,True
+Obupamo me vaša negotova pristnost. Vedno pravite izvinke in nikoli ne prevzamate odgovornost za svoje dejanstva.,negative,True
+Te novice so bile za meni precej razočarajuče in boleče.,negative,True
+"Zdaj, ko sem končan s svojo nalogo, se sprašujem, zakaj sem sploh začel? Rezultat je le eno veliko razoščenje.",negative,True
+"Zdaj imamo še eno težiško nalogo, ki bo zapečala naš usodo.",negative,True
+"Ne razumem, zakaj se vedno zdi, da me nignuno ne posluša?",negative,True
+"Tvoja prisotnost v mojem življenju je kot breme, ki mi samo omogoča še boljše razumevanje, koliko si res zapleten in nekoristen človek.",negative,True
+To je res preveč za meni – ne vidim smisla v tem vsemu.,negative,True

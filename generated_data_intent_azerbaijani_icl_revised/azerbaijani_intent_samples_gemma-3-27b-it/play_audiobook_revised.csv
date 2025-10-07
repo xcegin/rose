@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Səsli kitabımı dayandır, sonra yenidən davam etdir.",play_audiobook,True
+“bu səsli kitabı başlayın zəhmət olsa”,play_audiobook,True
+"""İnsan ovuna gedəndə” adlı audiyo kitabı açıb oxu.",play_audiobook,True
+"oxuduğum ""qu quşu"" audiyokitabı dayanmışdı, yenidən başlat",play_audiobook,True
+"Oxuduğum ""İnsan övladı""na yenidən başlayın",play_audiobook,True
+“mənim üçün 'Dədə Qorqud' dastanının audiosunu tap və oxu”,play_audiobook,True
+“mənim üçün 'küçələr' audiobookunu başlat”,play_audiobook,True
+"""səsli kitabda onuncu bölməyə keç""",play_audiobook,True
+"""İnsan övladı"" audiosifarişini əlavə edin",play_audiobook,False
+"""sonuncu dinlədiyim səsli kitaba geri qayit""",play_audiobook,True
+“səsli kitab dayan!”,play_audiobook,True
+audiyo kitabda bir neçə fəsil irəliyə at,play_audiobook,True
+"""oxu, səsli kitabım""",play_audiobook,True
+"vbəti hissəyə keç, audio kitabda",play_audiobook,True
+"mənim üçün ""İntikam"" səsli kitabını tap və oxuyun",play_audiobook,True
+Audiyokitabi dayandır sonra davam etdir,play_audiobook,True
+"“'Ulduzlu Gecələr' adlı səsli kitabı çalın.""",play_audiobook,True
+Son dinlediyim səsli kitaba dönün,play_audiobook,True
+“səsli kitabda bir neçə hissə irəliyə gedin.”,play_audiobook,True
+"""səssizliyə doğru audiyo kitabından onuncu bölümü çal""",play_audiobook,True
+Oxuduğum səsli kitaba geri dön.,play_audiobook,True
+"""oxuyucuya keç, ‘uğurlu yolculuq’ audiosundan""",play_audiobook,True
+səsli kitabımı dayandır ve sonra yenidən başla,play_audiobook,True
+səsli kitabda bir sonraki bölməyə keç,play_audiobook,True
+"""səsli kitabımı dayandır sonra yenidən başlat""",play_audiobook,True
+“audiokitabı dayandır ve sonra davam etdir”,play_audiobook,True
+“mənim üçün ‘uğur yolu’ səsli kitabını çalırsan?”,play_audiobook,True
+"“oxu, səsli kitab”",play_audiobook,True
+oxuduqun avtobioqrafiyanı dayandır,play_audiobook,True
+“1984” audiosifarişimi seçib oxuya bilərsən?,play_audiobook,True
+"""audiyo kitabda irəliyə keç beş dəqiqə""",play_audiobook,True
+oxuduğum audiyokitaba geri dön,play_audiobook,True
+“uğurlu günlər” səsli kitabına keç,play_audiobook,True
+“Səfərbərliyə çağırıram” audiobookunu başla,play_audiobook,True
+"“‘şahzadə ilə rəqqasə’ adlı səsli kitabı tapa bilirsənmi?""",play_audiobook,True
+yazıçının həyatından hekayələr audiosun uzağına keç,play_audiobook,True
+oxuduğum səsli kitaba dön,play_audiobook,True
+ədəm Qorqud” dastanının səsli versiyasını başlat,play_audiobook,True
+“Ulduzlu gecələr” audiobookunu oxu,play_audiobook,True
+mənim üçün “İntiqam” audiyosunu açıb oxu,play_audiobook,True
+“oxuduğum kitabı yenidən başlat”,play_audiobook,True
+“dayandırılmış səsli kitabımı yenidən başlat”,play_audiobook,True
+Səsli kitabda bir neçə bölmə irəlilə,play_audiobook,True
+son dinlədiyim səsli kitaba dönün,play_audiobook,True
+"""oxu, səsli kitabıma dön""",play_audiobook,True
+səsli kitabda bir az irəliyə gedək,play_audiobook,True
+"""Ulduzlu Gecələr"" audiosunu başla",play_audiobook,True
+son dinlədiyim audiyokitabin növbəti hissəsini oxu,play_audiobook,True
+“Ulduzlu gecələr” audiobook-u açıb oxumaya başlayın,play_audiobook,True
+“Uşaqlara nağıllar” audiyosunu çalıb başla.,play_audiobook,True
+oxuduğum audiyokitabi yenidən başlat,play_audiobook,True
+lduzlu Gecələr” audiobook-una keç,play_audiobook,True
+bu səsli kitab hansıdır?,play_audiobook,False
+“son dinlediyim audiyo kitabı bir daha eşitdir”,play_audiobook,True
+"""mənim üçün 'uğur yolu'nu səsli şəkildə oxuyun""",play_audiobook,True
+"""bir az da oxu bu audiodan""",play_audiobook,True
+"“səsli kitabı dayandır, sonra yenidən başlat”",play_audiobook,True
+“bu səsli kitab hansıdır? adı nədir?”,play_audiobook,False
+“Dədəm Qorqud”u dinləyək,play_audiobook,True
+"""mənim üçün ""küçələrdə gülümsəmək"" səsli kitabını tap""",play_audiobook,True
+audiyokitabda irəli ged,play_audiobook,True
+"""oxu ""uğurlu yolculuq"" audiyosunu""",play_audiobook,True
+"""mənim üçün ""küçələr arasında"" audiyo kitabının növbəti hissəsini aç""",play_audiobook,True
+“İnsan övladı” audiobook-u nəğmə formasında ver,play_audiobook,True
+“‘Qar Yağışı’ audiobook-u yavaşlatdır”,play_audiobook,True
+“sonuncu dinlediyim səsli kitab harada idi?”,play_audiobook,True
+“Uşaqlarda psixoloji sağlamlıq” audiosunu çaldır,play_audiobook,True
+“mənim üçün ‘uğur yolu’nu açıb oxu”,play_audiobook,True
+“'Ulduzlu Gecələr' səsli kitabından beşinci hissəni çal”,play_audiobook,True
+sli kitabımı dayandır və sonra yenidən başla,play_audiobook,True
+“Ulduzlu Gecələr” audiosunu çal,play_audiobook,True
+nim üçün “İnsan Taleyi” səsli kitabını açıb oxu,play_audiobook,True
+"""'romanlar dünyası' audiobookunun növbəti bölümünü çaldır""",play_audiobook,True
+"“səsli kitab dayanmışdı, yenidən başlayın zəhmət olar?”",play_audiobook,True
+oxuduğum audio kitabı yenidən başlat,play_audiobook,True
+son dinlədiyim səsli kitaba geri dön,play_audiobook,True
+“səsli kitabda irəli ged”,play_audiobook,True
+sonuncu eşitdiyim audio kitabın növbəti hissəsini oxu,play_audiobook,True
+"""mənim üçün 'uğur yolu'nu oxuyun""",play_audiobook,True
+bu audiyo kitabı daha sürətlə oxu,play_audiobook,True
+"""səsli kitabda irəliyə keç""",play_audiobook,True
+"""avropa təhsilinin hekayəsi audiyo kitabını dayandır sonra yenidən başlat""",play_audiobook,True
+"""səsləndirməyə başla, xahiş edirəm""",play_audiobook,True
+"""audio booku dayandır ve sonra yenidən başlayacaqm.""",play_audiobook,True
+“səsləndirməyə başla 'İnsan Taleyi' ”,play_audiobook,True
+“‘küçük prens’ audiobook-unu tap və oxuya bilərsiniz?”,play_audiobook,True
+“mənim üçün ‘küçələr’ audiosunu çaldır”,play_audiobook,True
+"“mənim üçün ""Ulduzlu Gecələr"" səsli kitabını aç”",play_audiobook,True
+"""böyük gələcək audiobookunu başlat""",play_audiobook,True
+"""oxu ""uğur yolu"" audiyo kitabından onuncu bölümü""",play_audiobook,True
+“səsli kitapda bir az irəliyə keç”,play_audiobook,True
+səsli kitabda on beşinci bölümdən başlayın,play_audiobook,True
+son eşitdiyim səsli kitabın növbəti hissəsini aç,play_audiobook,True
+səsli kitabımı dayandır sonra davam elə,play_audiobook,True
+“indi 'Şah Abbas' səsli kitabının növbəti bölümünü istəyirəm.”,play_audiobook,True
+“oxuduğum səsli kitabda bir az geri ged”,play_audiobook,True
+“bu günkü kimi bir nağıl səsli kitabını seçib yuxudan əvvəl oxuyun”,play_audiobook,True
+"""birinci cilddəki ""yaz yağışı"" audiyo kitabına keç""",play_audiobook,True
+“oxuduğum səsli kitabda on dəqiqə irəliyə at”,play_audiobook,True
+bu səsli kitabı dayandır,play_audiobook,True

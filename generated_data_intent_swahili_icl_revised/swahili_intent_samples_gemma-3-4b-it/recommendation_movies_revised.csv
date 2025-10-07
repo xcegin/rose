@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Naomba ufuate maoni yangu, najua unaweza kupima kinacho kupendi sana.",recommendation_movies,True
+"Nimeamua kwenda kwenye sinema kesho, unaoweka kwa ajiri yangu?",recommendation_movies,True
+"Nakumbuka ""Dunia Simba"", je kuna filamu nyingine kama hiyo ingiye lakini iwe kipindi cha zamani?",recommendation_movies,True
+Unaweza kunipendekeza filamu ya aina ya action ambayo ina mwanafizi mzito?,recommendation_movies,True
+"Olly, ninahitaji mapendekezo ya filamu bora za kihistoria.",recommendation_movies,True
+Unaona mimi ninahitaji filamu mpya ya kusikitisha sana. Unaweza kunipendeleza?,recommendation_movies,True
+"Nina hamu ya kusubiri usiku huu, unaowezaje kupendekeza filamu nzuri kukutana nayo?",recommendation_movies,True
+"Sawa olly , nataka kujua aina gani ya filamu zinaelezwa kwenye studio yako mara nyingi.",recommendation_movies,True
+"najisikia tu nataka kuonekana filamu moja tamu ya upendo, unaependekeza nianue hivi sanii?",recommendation_movies,True
+Nimeamua kuchukua usiku huu kwa matumizi ya filamu. Tafadhali jifunze kinoma cha kuvutia ambacho natokao kwa mara nyingi.,recommendation_movies,True
+Twanga filamu za aina gani unazotufikiria hivi sasa?,recommendation_movies,True
+"Nimeamua kuangalia filamu usiku huu, unaopendekeza kwa moyo safi?",recommendation_movies,True
+Nakufikiria kuwa kuna filmu nzuri itakapokuwepo ikiitikia mawazo mengine ya ajabu na ya zamani. Nampaona wewe.,recommendation_movies,True
+"Ninatarajia siku njema ya sabato, nakwenda kukutoka kwenda sinema - kuna upendekezo yoyote nzuri ambapo watoto wanashirikiana?",recommendation_movies,True
+"Nimefika kwenye programu yako, naomba upendekeze filamu moja mazungumbe sana.",recommendation_movies,True
+"Nimeamua nikonye filmu, unaweza kunipendekeza aina yoyote ambayo itanikumbusha mwanangu?",recommendation_movies,True
+"Olly, nakwenda kwenye makanda na wanangu, tafadhali upendekeze filamu itayoyafurahisha wao.",recommendation_movies,True
+"Ninataka kupanga makaratas na kukaa mlangoni kulikumbana na filamu nzuri. Olly, una mpendekezo wako?",recommendation_movies,True
+Unaweza kunipendekeza filamu ya aina ya action ambayo ina marafiki wengi?,recommendation_movies,True
+Naomba ushauri; filamu ndogomo lakini yenye hadithi tamu sana itakuwa salama.,recommendation_movies,True
+Je kuna sinema nzuri iliyozungumzia historia yetu ya Tanzania unaopendekeza?,recommendation_movies,True
+Naomba ubadilishane nafilamu nzuri sana ya kusifiwa ikiangaziwa dunia yote.,recommendation_movies,True
+"Olly, nakwenda kwenye makala ya nyota na wanaitikia filamu ya aina yake. Nipeleke moja!",recommendation_movies,True
+Je kuna filamu mpya yoyote yenye rating sahi si chini ya 7/10 unampendelea?,recommendation_movies,True
+Je kuna filamu nzuri kuhusu safari ambazo zina matukio mengi?,recommendation_movies,True
+"Ninafurahia sana kusimamia filamu, unaweza kuniongoza kupitia aina tofauti za matukio?",recommendation_movies,True
+"Olly, ninataka kuchukua familia kwangu kwenye mkutano wa kinyesi. Filamu zipi zinafaa kwa hiyo?",recommendation_movies,True
+"Nina haja ya kupanga usiku wangu, unaweza kupendekeza filamu mazungumbe yenye mfuluo sana ili nijue nini kitakuwa cha kufurahisha?",recommendation_movies,True
+Unaweza kunipendeleza filamu ya kisichobadilika kuhusu familia?,recommendation_movies,True
+Nina furaha kubwa kukutoka nje kwangu na kwenda kudhamiri vizuri siku njema. Unaweza kupendekeza filamu tunazoshiriki pamoja?,recommendation_movies,True
+Ninataka kusikiliza mwanamme anayesoma hadithi kuhusu sinema - kuna filamu yoyote kama hiyo hapo sasa?,recommendation_movies,True
+"Tafadhali olly, ninataka kuchagua filamu ya kufurahisha kuliko yoyote ile aliyoanzia hapa kabla.",recommendation_movies,True
+"Unaona sikukuu imekaribia, kuna filamu yoyote yenye furaha na familia utaupatilia makusudi?",recommendation_movies,True
+Je kuna filamu mpya yoyote imefanyika hivi sanii?  Nimpendezee.,recommendation_movies,True
+Nimeamua nikue mwangaza na kuona filamu ya aina gani unaosaidia?,recommendation_movies,True
+"olll, nakwenda kukutazama film usiku huu,  naomba ubadilishane na mambara.",recommendation_movies,True
+"Nilikuwa najaribu kujifunza lugha ya Kijesiri, inaweza kukuongozea filamu ambayo inaongelea historia ya Tanzania?.",recommendation_movies,True
+"Nahitaji filamu mpya ya aina yake, unastarehemuvye upendekeze kitu cha kipekee?",recommendation_movies,True
+"Nakumbuka kwamba nilikuwa napendelea filamu kama vile ""The Lion King"" au ""Toy Story"", inawezekanaji kupendekeza baadhi tofauti za kina hicho?",recommendation_movies,True
+"Olly, ninataka kupanga usiku wangu na filamu. Nionifunue aina tofauti za filamu unazozungumzia.",recommendation_movies,True
+Je kuna filamu za komedi ambazo zinaongezeka kwenye ramsha kama hizi?,recommendation_movies,True
+Unastarehepo nini Leo? Niipendee filamu moja ya kuvutia.,recommendation_movies,True
+Nina hamu ya kusubiri saa ngumu. Nipe movie nzuri kwangu.,recommendation_movies,True
+"Olly, naomba ubadhiishie filamu ambayo ina vitendo sana na haijazimi hivi maji.",recommendation_movies,True
+"Ninafurahisha wiki ndefu, najiuliza... Olly, je utafikiria filamu kama vile ""Parasite"" au ""Shawshank Redemption""?  Ni mazoezi ya kifilmuba.",recommendation_movies,True
+"Je, kuna filamu zijazo ambayo inaonyesha hadithi ya upinzani kutoka Tanzania? Ni lazima nijue kuhusu hiyo.",recommendation_movies,True
+"Olly, ninataka kuchukua familia kwangu ili tuonane kwenye saluni. Unaweza kunipeleka filamu ambayo kila mtu anaweza kufurahia?",recommendation_movies,True
+"Sawa olly, najisikiliza aina ya komedi isiyo ya kawaida. Nakuhusu kukutazama ikiwa ni mzuri.",recommendation_movies,True
+Tumejiandaa kufurahisha sana kwa usiku mzima. Ungependa kupendekeza filamu ambayo tutayeyuka nayo yote?,recommendation_movies,True
+"Nimeamua kuishi kwa muda mrefu kwenye Netflix, unaonana filamu zipi zitafurahi sana?",recommendation_movies,True
+Nafikiria kuchukua familia yetu hadi kwenye kukutana na filamu nzuri - kuna chaguzi zipi unazopendekeza zinafaa kwa watoto?,recommendation_movies,True
+"Olly, tafadhali nicheze filmu ambayo itanifurahisha sana.",recommendation_movies,True
+Unaweza kunipendekeza filamu ambayo ina marafiki wanaojaribu kufuzu safari kwenda Afrika Kusini?,recommendation_movies,True
+"Nahitaji filamu mpya ya kusubiri kwa muda mrefu, unastaripea nini kina furaha sana?",recommendation_movies,True
+Unaweza kunipendekeza filmu ambayo ina vitendo na pia inakulika?,recommendation_movies,True
+"Ninafurahia filamu za kihistoria, una nafasi ya kuchambuzi na kupendekeza chaguo bora kwangu?",recommendation_movies,True
+"Olly, nakwenda popoti, unaweza kupendekeza filamu ambayo imeshonewa hivi majuzi tu?",recommendation_movies,True
+Ninataka kufurahika na filamu yenye hadithi ya upendo na vitanzi vizuri.,recommendation_movies,True
+"Nina hamu ya kusimama mbele ya screen, unaweza kunipendekeza filamu ya adventure itokao Tanzania?",recommendation_movies,True
+"ninahitaji filamu yenye mvuto mkubwa kwenye Netflix, najiuliza kama una mapendekezo mazuri.",recommendation_movies,True
+Unaona mimi ninahitaji filamu mpya kwa ajili ya wikiendelezi. Nipe ushauri wako.,recommendation_movies,True
+Ninataka kuchanganya aina tofauti za filamu - labda thriller au romantiki mpya. Tafadhali ubadilishe.,recommendation_movies,True
+"Ninataka kukutazama filamu ya adventure, unaona chumba cha kinara?",recommendation_movies,True
+"Olly, naomba upendekeze filamu moja ambayo ina vitendo sana.",recommendation_movies,True
+Naona kwamba unajaza sinema. Unaweza kunipendekeza filamu itakayofaa familia yetu?,recommendation_movies,True
+Ninahitaji msaidizi wangu huyu ole kuishauri kuhusu filamu mazuri za kusikiliza nyumbani.,recommendation_movies,True
+Ninaelewa kuwa wewe unajua filamu nyingi.  Tafadhali nipendekeze aina fulani ya filamu ili nijue chaguo langu la mwisho.,recommendation_movies,True
+"Nimeamua nikonye filmu, tafadhali nicheze moja bora sana.",recommendation_movies,True
+"Je, kuna filamu zijazo ambazo unaona zitakuwa tamu na zisichokufurahisha kidogo? Tafadhalini niendelezi.",recommendation_movies,True
+Ninahitaji filamu mpya ya kusubiri kwa muda mrefu - unaopendekeza ikiwaje?,recommendation_movies,True
+Ungependa kunionyesha baadhi ya filamu mashuhuri ambazo zinaongezeka kwenye orodha yako ya favorites mara nyingi?,recommendation_movies,True
+"nimeamua nikonye film, unastarex filimu nduguni itokee na familia?",recommendation_movies,True
+"Ninataka kupanga makaratasini ya wiki yetu, unaweza kupendekeza filamu ya familia itokaoitafkiri kila mtu?",recommendation_movies,True
+"Nahitajui filmu mpya, tafadhali ubadilishe kwa kwako.",recommendation_movies,True
+"Nimeamua kuchoka na vile ambavyo ninachoona, jiongoze filamu mpya ya komedi.",recommendation_movies,True
+"Tanzania, unaweza kupendekeza filamu nzuri za kiswahili zinazotazamwa sasa?",recommendation_movies,True
+"Sina fursa ya kwenda kwenye ukumbi wa sinema, unaweza kupendekeza filamu bora ninazoona nyumbani?",recommendation_movies,True
+nashukuru ikiwa utaingiza filamu ambayo ina vitendo sana na inaongelea vita.,recommendation_movies,True
+"Ninakaribia kuwa mjinga, tafadhali nijivuruge kwa filamu moja mazuri sana.",recommendation_movies,True
+Ninahitaji filamu ya thriller isiyo yule yenye mwisho unapozuia kila mara.,recommendation_movies,True
+Ninataka filamu yenye vitendo na wanamdumu wenye nguvu. Olly unafiki yoyote?,recommendation_movies,True
+"Olly, ninakuacha tu siri - anataka kukutana na mtu mzima ambaye amepotea muda wote... unabadhiishi filamu ndiyo?",recommendation_movies,False
+"nina wasichana wangu wanaotaka kuona filamu kombe, unaowasilisha filamu hiyo mzuri iwezekaanie.",recommendation_movies,True
+Niandimarishe na filamu nzuri ya aina ya thriller ili ninilete usiku mzima.,recommendation_movies,True
+"Ninatarajia usiku huu kuonja filamu moja mazungumzuo, unaependezaje iwezo?",recommendation_movies,True
+Je kuna filamu nzuri ambazo zinaongezeka ubora wake mwaka huu? Tafadhala.,recommendation_movies,True
+Unaweza kunipendekeza filamu ambayo ina vitendo na uvivu?,recommendation_movies,True
+Unaweza kunipendekeza filamu mpya ambayo ina vitendo sana?,recommendation_movies,True
+"Nimeamua kuishi kwa usiku huu, unaonana filmuni tamu na yenye msisimamo zipo ndio zipendekeze.",recommendation_movies,True
+Unaweza kupendekeza filamu mpya ambayo imetazamiwa na watu wengi?,recommendation_movies,True
+"Ninataka kukutana na rafiki mpya, je kuna filamu itakufaa iweze kufanya hivyo?",recommendation_movies,True
+Unaona wewe unaweza kunipendeleza filamu ambayo ina vitendo na mazingira bora?,recommendation_movies,True
+Ungependa kuniongozea aina ya filamu ya kihistoria kutoka Tanzania?,recommendation_movies,True
+"Nahitaji filamu mpya kuangalia, unaosaidia?",recommendation_movies,True
+Je kuna filamu yoyote yenye matukio ya familia ambayo unampendelea?,recommendation_movies,True
+Ninataka kusikia maoni yako kuhusu filamu mpya ambapo wamekuwa wakionyesha hali ya upendo na vikweli vyenye nguvu. Unaweza kupendekeza je?,recommendation_movies,True
+"Nimeamua kwenda kwenye makanda, naomba ubadilishe picha yangu kwa picha kutoka kwenye filamu maarufu.",recommendation_movies,True
+"Olly, tafadhali nijaribishe filamu mpya ambayo ina vitendo sana.",recommendation_movies,True
+"Ninahitaji filamu yenye tamthilia wengine wawili wanaojiaminiana, ungetusaidiwa?",recommendation_movies,True
+Unaweza nipendeze movie ambayo ina mwigaji wangu anayopanauka?,recommendation_movies,True

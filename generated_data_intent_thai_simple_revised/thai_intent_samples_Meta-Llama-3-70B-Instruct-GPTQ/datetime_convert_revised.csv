@@ -1,0 +1,101 @@
+text,label,passed_revision
+จะแปลงเวลาวันที่ 10 มีนาคม 2022 จากรูปแบบ_dd:mm-yyyy_ไปเป็น_rFORMAT_yyyy-mm-dd_thได้อย่างไร,datetime_convert,True
+สามารถแปลงเวลา 14:30 น. ให้เป็น AM/PM ได้อย่างไร,datetime_convert,True
+รบกวนแปลงเวลาดังกล่าวให้อยู่ในรูปแบบ 24 ชั่วโมงนะครับ,datetime_convert,True
+สามารถแปลงเวลาตอนบ่ายสองโมงครึ่งเป็นเวลา 24 ชั่วโมงได้ไหม,datetime_convert,True
+ฉันอยากทราบวิธีแปลงวันที่ในรูปแบบ mm/dd/yyyy ไปเป็น yyyy-mm-dd,datetime_convert,True
+ฉันต้องการแปลงวันที่ในแบบ(dd.mm.yy) ไปเป็น (yyyy-mm-dd),datetime_convert,True
+ผมอยากทราบวิธีการแปลงเวลาดังกล่าวให้เป็นระบบ 12 ชั่วโมงค่ะ,datetime_convert,True
+โปรดช่วยแปลงเวลา 14:30 น. ให้เป็นรูปแบบ 2:30 PM,datetime_convert,True
+จะ बदलเวลาจาก 12:00 PM ไปเป็น 12:00 น. ได้อย่างไร,datetime_convert,True
+ต้องการความช่วยเหลือในการแปลงวันที่ในรูปแบบ yy:mm:dd ไปเป็น	dd/mm/yyyy,datetime_convert,True
+โปรดระบุวิธีการแปลงวันที่ในรูปแบบ_yyyy-mm-dd_ไปเป็น	dd/mm/yyyy_สำหรับฉัน,datetime_convert,True
+สามารถแปลงเวลาปัจจุบันไปเป็นหน่วยสัปดาห์ได้หรือไม่,datetime_convert,True
+ฉันจำเป็นต้องแปลงรูปแบบวันที่จาก MM/DD/YYYY ให้เป็น YYYY-MM-DD ค่ะ,datetime_convert,True
+ฉันอยากทราบวิธีการแปลงเวล จาก 24-hour ถึง 12-hour อย่างไร,datetime_convert,True
+สามารถช่วยแปลงเวลาจาก AM/PM เป็น 24 ชั่วโมงได้ไหมครับ,datetime_convert,True
+ใครบางคนอาจจะช่วยแปลงวันที่ 28 ธันวาคม 2563 จากรูปแบบ เดือน-ปี-วัน ไปเป็นรูปแบบ วัน-เดือน-ปี ได้ไหม,datetime_convert,True
+ใครจะบอกผมวิธีแปลงเวลาซึ่งเป็น 3:45 PM ไปเป็น 15:45 น.,datetime_convert,True
+ฉันจำเป็นต้องแปลงวันที่ในรูปแบบ dd/mm/yyyy ไปเป็นรูปแบบ yyyy-mm-dd แต่ไม่รู้วิธีการทำ,datetime_convert,True
+ทางเราต้องการให้คุณช่วยแปลงเวลารอม 3:45 pm เป็นเวลา 15:45 น. ครับ,datetime_convert,True
+ผมอยากทราบวิธีเปลี่ยนเวลาจาก AM/PM เป็น 24 ชั่วโมงครับ,datetime_convert,True
+สามารถช่วยแปลงเวลา 14:30 น. ให้เป็นระบบ 12 ชั่วโมงได้หรือไม่,datetime_convert,True
+ผมอยากทราบวิธีแปลงเวลาจาก UTC ไปเป็นเวลามาตรฐานของประเทศไทย,datetime_convert,True
+สามารถ帮我เปลี่ยนวันที่จากปีพ.ศ. ไปเป็นค.ศ. ได้หรือไม่,datetime_convert,True
+จะแปลงเวลาการประชุมจาก เวลาปกติไปเป็น เวลาสากลได้อย่างไร,datetime_convert,True
+ฉันอยากทราบวิธีแปลงเวลาจาก 12 นาฬิกา ไปเป็น 00:00 สามารถทำได้อย่างไร,datetime_convert,True
+ฉันอยากได้วันที่ในรูปแบบของ เดือน/วัน/ปี ขอความช่วยเหลือด้วยค่ะ,datetime_convert,False
+ฉันจำเป็นต้องแปลงวันที่จากเดือนไปยัง quý ค่ะ,datetime_convert,True
+เขาสามารถแปลงวันในสัปดาห์เป็นตัวเลขได้หรือไม่ เช่น จันทร์ เป็น 1 และ อาทิตย์ เป็น 7,datetime_convert,False
+สามารถแปลงเวลาตอน 14:30 น. ให้เป็นเวลา 2:30 pm ได้หรือเปล่า,datetime_convert,True
+คือมีวิธีไหนในการแปลงเวลาที่แสดงเป็น 3:45 PM ไปเป็น 15:45 น.,datetime_convert,True
+ผมต้องการทราบถึงการแปลงเวลาจาก 24-hour ไปเป็น AM/PM อย่างไร,datetime_convert,True
+ผมอยากทราบวิธีการเปลี่ยนวันที่จาก ปีพ.ศ. ไปเป็น ค.ศ.,datetime_convert,True
+รบกวนแปลงวันที่ในระบบจุลศักราชไทยให้เป็นแบบสากล,datetime_convert,True
+คุณสามารถแปลงเวลาจาก AM/PM ไปเป็น 24 ชั่วโมงได้อย่างไร,datetime_convert,True
+กรุณาเปลี่ยนเวลาจาก AM/PM เป็นเวลา 24 ชั่วโมงให้ด้วย,datetime_convert,True
+จะแปลงเวลาจาก 10:45 PM ไปเป็น 22:45 ได้อย่างไร,datetime_convert,True
+ผมต้องการแปลงเวลามาตรฐานกรีนิชไปเป็นเวลาของไทย,datetime_convert,True
+ผมอยากให้คุณช่วยแปลงเวลาจาก AM/PM ไปเป็น 24 ชั่วโมง,datetime_convert,True
+โปรดช่วยแปลงวันที่ 15 กุมภาพันธ์ 2564 เป็นรูปแบบyyyy-MM-dd ด้วย,datetime_convert,True
+สามารถเปลี่ยนเวลาได้เป็นหน่วยชั่วโมงได้หรือไม่,datetime_convert,True
+สามารถ تبدیل วันและเวลารวมกันได้ไหม เช่น จาก DD/MM/YYYY HH:MM ถึง YYYY-MM-DDTHH:MM:SS,datetime_convert,True
+สามารถเปลี่ยนวันที่จาก MMM/DD/YYYY ไปเป็น_DD MMMM YYYY ได้หรือไม่,datetime_convert,True
+ช่วยแปลงวันที่ในรูปแบบ dd/mm/yyyy ไปเป็น mm/dd/yyyy ได้หรือไม่ครับ,datetime_convert,True
+ผมถามว่าคุณจะแปลงเวลากลางวันออกจาก AM/PM ไปเป็น 24 นาฬิกาด้วยวิธีใด,datetime_convert,True
+หากเราต้องการแสดงเวลาที่ 14:30 ในรูปแบบ 2:30 PM จะทำอย่างไรดี,datetime_convert,True
+สามารถช่วยแปลงเวลจาก AM/PM ไปเป็นเวลา 24 ชั่วโมงได้หรือไม่,datetime_convert,True
+ต้องการทราบวิธีการแปลงเวลาจากแบบ 12 hour ให้เป็นแบบ 24 hour Easily,datetime_convert,True
+ฉันอยากให้คุณช่วยแปลงเวลากลางคืน 20:45 น. ไปเป็นระบบ 24 ชั่วโมง,datetime_convert,True
+สามารถแปลงวันที่จาก เดือน/ปี เป็นวัน/เดือน/ปี ได้อย่างไร,datetime_convert,True
+ขอความช่วยเหลือในการแปลงเวลาทำงานจาก 12:00 PM เป็น 14:00 น.,datetime_convert,True
+ผมจำเป็นต้องแปลงวันที่ 15 กุมภาพันธ์ 2564 เป็นรูปแบบ ปี-เดือน-วัน สามารถทำได้หรือไม่,datetime_convert,True
+เราต้องการแปลงเวลาที่แสดงผลด้วยระบบ 12 ชั่วโมงเป็นระบบ 24 ชั่วโมงเพื่อนำไปใช้งานต่อไป,datetime_convert,True
+สอบถามวิธีการแปลงวันที่ในรูปแบบ_dd/mm/yyyy_เป็น_rFORMAT_yyyy-mm-dd_,datetime_convert,True
+อยากเปลี่ยนรูปแบบเวลาจากรูปแบบ 12 ชั่วโมงเป็น 24 ชั่วโมง คุณช่วยได้ค่ะ,datetime_convert,True
+สามารถช่วยแปลงเวลาจาก AM/PM ไปเป็นแบบ 24 ชั่วโมงได้หรือไม่,datetime_convert,True
+ผมขอความช่วยเหลือในการแปลงเวลาตามเขตเวลาของประเทศสหรัฐฯ ให้เป็น 格린ิช mean time (GMT) ด้วยครับ,datetime_convert,True
+ฉันจำเป็นต้องแปลงรูปแบบวันที่จาก yyyy-mm-dd ไปเป็น dd/mm/yyyy อย่างรวดเร็ว,datetime_convert,True
+อยากทราบเวลาท้องถิ่นของประเทศญี่ปุ่นเมื่อเทียบกับประเทศไทย,datetime_convert,True
+ฉันจะแปลงเวลาที่แสดงบนระบบเก่าให้เป็นรูปแบบใหม่ได้อย่างไร,datetime_convert,True
+จะแปลงเวลา 3:45 PM ให้อยู่ในรูปแบบ 15:45 ได้อย่างไร,datetime_convert,True
+จะแปลงเวลาทำงานจาก 9:00 am ถึง 17:00 น. ไปเป็นเวลา 09:00 - 17:00 ได้อย่างไร,datetime_convert,True
+เปลี่ยนวันจาก-dd-mm-yyyy ไปเป็น mm/dd/yyyy ที nàoได้,datetime_convert,True
+โปรดช่วยแปลงวันที่นี้ให้เป็นรูปแบบ ดด.mm.yyyy ที่เร็วที่สุด,datetime_convert,True
+จะแปลงเวลา 10 โมงเช้าให้เป็นรูปแบบ 24 ชั่วโมงเป็น 10:00 หรือเปล่า,datetime_convert,True
+ฉันอยากทราบวิธีการแปลงวันที่จาก DD/MM/YYYY ไปเป็น YYYY-MM-DD,datetime_convert,True
+หากต้องการแสดงเวลาในระบบ 24 ชั่วโมง ควรใช้รูปแบบใด,datetime_convert,False
+แปลงเวลาจาก UTC ให้เป็น เวลาไทยได้อย่างไร,datetime_convert,True
+สามารถแปลงเวลาปัจจุบันเป็นเวลาurenchได้หรือไม่,datetime_convert,True
+ฉันอยากให้คุณช่วยแปลงวันที่ในระบบ:mm/dd/yyyy ไปเป็น dd-mm-yyyy,datetime_convert,True
+หากฉันให้วันที่ในรูปแบบ mm/dd/yyyy จะแปลงไปเป็น yyyy-mm-dd ได้อย่างไร,datetime_convert,True
+ฉันอยากทราบวิธีแปลงวันที่ในรูปแบบ mm/dd/yyyy ไปเป็น yyyy-mm-dd สิ,datetime_convert,True
+ฉันจำเป็นต้องแปลงเวลาจาก 12Hour ไปเป็น 24Hour ในรายงานของฉัน,datetime_convert,True
+เราสามารถแปลงเวลา 9:00 น. ในระบบ 12 ชั่วโมงไปเป็นระบบ 24 ชั่วโมงได้อย่างไร,datetime_convert,True
+ผมอยากทราบวิธีการเปลี่ยนเวลาจาก 12:00 PM ไปเป็น 24 นาฬิกา,datetime_convert,True
+ฉันจำเป็นต้องแปลงเวลาทำงานจาก 12 ชม. ไปเป็น 24 ชม.,datetime_convert,True
+พอดีช่วยแปลงเวลาปัจจุบันเป็น Unix Timestamp ได้หรือไม่ครับ,datetime_convert,True
+ฉันอยากได้วันที่ในรูปแบบของ ปีพ.ศ.-เดือน-วัน จาก วันที่ 2022-03-15 ได้หรือไม่,datetime_convert,True
+สามารถแสดงเวลาวันจันทร์ได้ในรูปของ AM/PM ได้อย่างไร,datetime_convert,True
+ผมอยากทราบวิธีเปลี่ยนเวลาจาก AM/PM ไปเป็น 24 ชม.,datetime_convert,True
+ผมต้องการเปลี่ยนรูปแบบเวล จาก HH:MM AM/PM ไปเป็นแบบ 24 ชม. ได้อย่างไร,datetime_convert,True
+กรุณาเปลี่ยนเวลา 14:30 น. ให้เป็นระบบ 24 ชั่วโมง,datetime_convert,True
+มีวิธีใดที่จะแปลงเวลาจาก 24 ชั่วโมงไปเป็น AM/PM บ้างครับ,datetime_convert,True
+กรุณาเปลี่ยนเวล จาก 14:30 เป็น 2:30 pm ได้เลย,datetime_convert,True
+เราสามารถแปลงวันที่ในรูปแบบของ เดือน/ปี/วัน ไปเป็นวันที่ในรูปแบบของ ปี-เดือน-วันได้,datetime_convert,True
+โปรดบอกวิธีแปลงเวลาทำงานจาก AM/PM ไปเป็น 24-hour format ให้ด้วย,datetime_convert,True
+ผมอยากทราบวิธีการแปลงเวลาวันนี้เป็นรูปแบบ AM/PM ได้อย่างไร,datetime_convert,True
+관리자환将日期从 2022-01-01 转换为_dd/MM/yyyy格式吗？,datetime_convert,False
+ผมต้องการแปลง日期จากปีพ.ศ.ไปเป็นค.ศ. ทำอย่างไรดี,datetime_convert,True
+ทีมงานของคุณจะช่วยแปลงเวลารูปแบบเก่าให้เป็นรูปแบบใหม่ที่ใช้กันในปัจจุบันได้ไหม,datetime_convert,True
+ใครรู้วิธีแปลงเวลาจากเดือนให้เป็นวินาทีนะครับ,datetime_convert,True
+โปรดเปลี่ยนวันที่นี้ให้เป็นรูปแบบ ISO 8601 สำหรับใช้งานระบบคอมพิวเตอร์,datetime_convert,True
+คุณสามารถแปลงเวลาวันนี้จาก AM/PM เป็น 24 ชั่วโมงได้อย่างไรบ้าง,datetime_convert,True
+สามารถเปลี่ยนวันที่ในรูปแบบ_dd/MM/yyyy_ไปเป็น_yyyy-MM-ddได้หรือไม่,datetime_convert,True
+กรุณาแปลงเวลากลางคืน 23:45 ให้เป็นรูปแบบ 11:45 PM,datetime_convert,True
+สามารถ chuyển đổi วัน ที่ ในรูปแบบ mm/dd/yyyy ไปเป็น yyyy-mm-dd ได้หรือไม่,datetime_convert,True
+เพื่อน मददผมแปลงเวลาตั้งแต่ 3 ทุ่ม ถึง 15:45 น. ให้หน่อย,datetime_convert,True
+ฉันอยากทราบวิธีการแปลงวันที่จากแบบสากลไปเป็นวันที่ไทย,datetime_convert,True
+ผมอยากทราบวิธีแปลงเวลาจาก AM/PM เป็น 24 ชม.,datetime_convert,True
+ผมอยากทราบวิธีการเปลี่ยนวันที่ในรูปแบบ dd/mm/yyyy ไปเป็นรูปแบบ yyyy-mm-dd ค่ะ,datetime_convert,True
+รบกวนช่วยแปลงเวลาปัจจุบันเป็นรูปแบบ 12 ชม. ด้วยครับ,datetime_convert,True

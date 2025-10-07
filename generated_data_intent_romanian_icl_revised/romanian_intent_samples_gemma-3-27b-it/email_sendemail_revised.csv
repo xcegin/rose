@@ -1,0 +1,101 @@
+text,label,passed_revision
+încearcă să expediezi un email șefului meu cerând aprobare pentru concediu,email_sendemail,True
+poate să trimiți un email doamnei director Ana Maria Georgescu pentru confirmarea întâlnirii?,email_sendemail,True
+am nevoie să expediezi un email doamnei Ionescu confirmând programarea întâlnirii,email_sendemail,True
+trimite un email prietenilor mei invitandu-i la ziua mea de naștere,email_sendemail,True
+"Te rog, redactează și trimite un email domnului Popescu pentru confirmarea întâlnirii de mâine.",email_sendemail,True
+scrie un email către departamentul IT solicitând resetarea parolei contului meu,email_sendemail,True
+compune un email pentru echipa de vânzări anunțând lansarea noului produs,email_sendemail,True
+trimitere email către departamentul resurse umane solicitând concediu medical,email_sendemail,True
+am nevoie să compui un email formal către directorul meu cerând o mărire de salariu,email_sendemail,True
+poate să trimiți un email colegilor mei anunțând schimbarea orei ședinței?,email_sendemail,True
+rog transmiterea unui email doamnei Ionescu confirmând ora întâlnirii,email_sendemail,True
+compune un email formal domnului Popescu solicitând o întâlnire săptămâna viitoare.,email_sendemail,True
+Poți te rog să trimiți un email clientului X confirmând ora întâlnirii?,email_sendemail,True
+Scrie un email scurt colegilor mei anunțând că voi fi plecat în concediu săptămâna viitoare.,email_sendemail,True
+încearcă să expediezi un mesaj prin email către departamentul financiar.,email_sendemail,True
+scrie un email concis către Ionuț în care îl informez despre schimbarea orei ședinței.,email_sendemail,True
+scrie și trimite un email scurt echipei pentru anunțul ședinței,email_sendemail,True
+scrie și trimite un email scurt doamnei Ionescu pentru confirmarea întâlnirii de mâine.,email_sendemail,True
+rog expedierea unui email automat ca răspuns la toate solicitările primite.,email_sendemail,True
+vreau să expediez un email clientului X confirmând detaliile comenzii sale,email_sendemail,True
+compune un email formal domnului avocat Andrei Marinescu cerând o programare cât mai curând posibil.,email_sendemail,True
+compune un email către serviciul clienți al companiei Vodafone solicitând detalii suplimentare despre abonamentul meu.,email_sendemail,True
+încearcă să compui un email politicos prin care să cerem o amânare a termenului limită.,email_sendemail,True
+poate să trimiți un email Andreei și să o întrebi dacă este liberă săptămâna viitoare?,email_sendemail,True
+scrie un email scurt pentru colegii mei anunțând întâlnirea de mâine.,email_sendemail,True
+scrie și trimite un email urgent pentru ședința de mâine.,email_sendemail,True
+Vreau să compui un email scurt mamei mele doar ca să îi urez o zi bună.,email_sendemail,True
+compune un email pentru serviciul clienți cerând detalii suplimentare despre comanda mea,email_sendemail,True
+Scrie un email prietenului meu Ion în care îl invit la ziua mea. Spune-i că începem petrecerea la ora 19:00.,email_sendemail,True
+compune un email automat de raspuns prin care se informeaza expeditorul ca am primit mesajul sau si voi reveni in cel mult 24h.,email_sendemail,True
+încearcă să trimiți un email doamnei Ionescu cerându-i feedback asupra propunerii,email_sendemail,True
+"încearcă să trimiți un email clientului meu, explicând întârzierea livrării produselor.",email_sendemail,True
+"te rog, creează un draft de email pentru colegii mei prin care îi invităm la petrecerea de Craciun.",email_sendemail,True
+"poate te ocupi tu și trimiți un email clientului meu, Ion?",email_sendemail,True
+roagă-l pe Mihai să verifice dacă a primit emailul cu atașamentele necesare. Trimite-i unul nou dacă nu.,email_sendemail,True
+rog transmiterea unui email domnului Popescu confirmând prezența mea la eveniment,email_sendemail,True
+încearcă să trimiți un email urgent domnului Popescu.,email_sendemail,True
+trimite un email colegului Ionuț cerându-i documentele necesare pentru raport.,email_sendemail,True
+Te rog compune un email scurt și concis către colegii mei anunțând schimbarea locației trainingului.,email_sendemail,True
+"Alexa, trimite un email mamei mele cu o fotografie din vacanță.",email_sendemail,True
+scrie un email scurt mamei în care îi mulțumesc pentru cadou,email_sendemail,True
+scrie un email scurt către colegii mei anunțând că voi lipsi mâine,email_sendemail,True
+roagă Alexa să trimită un email profesorului Popescu cu scuzele mele pentru întârziere.,email_sendemail,True
+vreau să compui un email lung pentru managerul meu explicând situația actuală,email_sendemail,True
+trimite un email urgent clientului x informandu-l ca livrarea intarzie,email_sendemail,True
+trimiteti un email luand in considerare urmatoarele informatii: subiect - cerere oferta pret; continut - solicitare cotatie pentru serviciile dumneavoastra.,email_sendemail,True
+poți te rog să verifici dacă ai primit emailul pe care ți l-am trimis acum câteva minute?,email_sendemail,True
+"încearcă să trimiți emailul respectiv din nou, cred că nu a ajuns",email_sendemail,True
+compune un email scurt adresat furnizorului nostru solicitând o ofertă actualizată pentru materiale.,email_sendemail,True
+trimiteti urgent un email doamnei director cu raportul finalizat.,email_sendemail,True
+încearcă să trimiți acest email către toate persoanele din lista de contacte,email_sendemail,True
+verifică dacă ai primit noul email și dă-mi un semn când îl citești.,email_sendemail,True
+scrie un email scurt pentru colegul meu Ion prin care îl informez că am terminat raportul.,email_sendemail,True
+vreau să compun și să expediez un mesaj prin email către colegii mei.,email_sendemail,True
+compune un email pentru echipa de marketing anunțând lansarea noului produs,email_sendemail,True
+încearcă să trimiți un email profesorului meu cerând o explicație suplimentară,email_sendemail,True
+rog transmiterea unui email clientului X confirmând ora programării,email_sendemail,True
+scrie și trimite un email scurt colegilor mei anunțând că mâine avem ședință online.,email_sendemail,True
+vreau să expediez un email echipei de marketing anunțând lansarea noului produs mâine dimineață.,email_sendemail,True
+"scrie un email scurt către Maria, confirmând întâlnirea noastră.",email_sendemail,True
+trimite un email automat de confirmare după fiecare comandă plasată online,email_sendemail,True
+trimite un email mamei în care o invităm la ziua mea. spune-i că ar fi minunat dacă vine.,email_sendemail,True
+Scrie un email scurt mamei în care o anunț că am ajuns bine acasă.,email_sendemail,True
+"Alexa, trimite un email echipei de marketing cu ideile noi pentru campania viitoare.",email_sendemail,True
+vreau să compun un email prin care îl invit pe domnul Popescu la conferința noastră,email_sendemail,True
+scrie și trimite un email mamei mele urându-i o zi frumoasă,email_sendemail,True
+trimitere email către departamentul financiar solicitând factura restantă.,email_sendemail,True
+am nevoie ca tu să compui și să trimiți un email prietenului meu Ionuț.,email_sendemail,True
+poate te ocupi tu și trimiți un email doamnei director Elena Georgescu cu raportul lunar?,email_sendemail,True
+compune un email scurt și politicos prin care îl informez pe domnul Popescu că am primit oferta dumneavoastră,email_sendemail,True
+încearcă să trimiți un email tatălui meu să îi urez ziua de naștere. spune-i că îl iubesc mult.,email_sendemail,True
+scrie un email pentru echipa de marketing anunțând lansarea noului produs,email_sendemail,True
+Răspunde la emailul primit de la departamentul IT referitor la problema mea cu imprimanta. Mulțumește-le pentru ajutor.,email_sendemail,True
+Poți să trimiți un email doamnei Popescu pentru confirmarea întâlnirii?,email_sendemail,True
+Te rog redactează un email pentru departamentul IT prin care semnez problema cu imprimanta.,email_sendemail,True
+Scrie un email concis colegului Ionut cerandu-i feedback asupra documentului atasat.,email_sendemail,True
+poate să trimiți un email profesorului Popescu ca mă scuză pentru absența de ieri?,email_sendemail,True
+trimite un email rapid colegilor mei informându-i că sunt plecat în concediu săptămâna viitoare,email_sendemail,True
+încearcă să trimiți un email serviciului clienți cerând detalii suplimentare despre garanția aparatului foto.,email_sendemail,True
+Trimite un email prietenului meu Andrei întreabându-l dacă este liber weekendul acesta.,email_sendemail,True
+"încearcă să trimiți un email Andreei, reamintindu-i termenul limită pentru raport",email_sendemail,True
+poți te rog să trimiți un email echipei de vânzări anunțând lansarea noului produs?,email_sendemail,True
+compune un email scurt către șeful meu cerând o zi liberă săptămâna viitoare,email_sendemail,True
+poate te ocupi tu și trimiți un email clientului nostru cu confirmarea comenzii?,email_sendemail,True
+"Alexa, trimite un email clientului X solicitând feedback asupra produsului recent achiziționat.",email_sendemail,True
+trimiteti un email doamnei Ana solicitand o clarificare asupra contractului semnat săptămâna trecută.,email_sendemail,True
+scrie un email scurt pentru colegii mei anunțând că mâine avem ședință online la ora 10.,email_sendemail,True
+Te rog să redactezi un email formal adresat departamentului HR solicitând detalii suplimentare despre bonusurile salariale.,email_sendemail,True
+trimiteti un email catre departamentul IT raportand problema tehnica.,email_sendemail,True
+roagă Alexa să trimită un email mamei mele și spune-i că ajung mâine dimineață.,email_sendemail,True
+Poți te rog să compui și să trimiți un email doamnei Ionescu pentru confirmarea întâlnirii?,email_sendemail,True
+poți te rog să trimiți un email echipei de marketing cu rezultatele campaniei?,email_sendemail,True
+vreau să expediez un email colegilor mei anunțând schimbarea locației biroului.,email_sendemail,True
+poți te rog să trimiți un email doamnei Popescu confirmând programarea pentru mâine?,email_sendemail,True
+roagă Alexa să trimită un email tatălui meu mulțumindu-i pentru cadou.,email_sendemail,True
+poate te ocupi tu să trimiți emailul ăsta clientului meu?,email_sendemail,True
+Poți să trimiți un email prietenilor mei anunțând schimbarea locației petrecerii?,email_sendemail,True
+poți te rog să compui și să trimiți un email profesorului Popescu pentru a mă scuza că lipsesc de la curs?,email_sendemail,True
+scrie și trimite un email echipei anunțând ședința săptămânală de luni dimineață.,email_sendemail,True
+încearcă să trimiți un email tatălui meu mulțumindu-i pentru cadou și povestind puțin despre weekendul trecut.,email_sendemail,True

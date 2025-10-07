@@ -1,0 +1,103 @@
+text,label,passed_revision
+Dileu'r apwyntiad penaf yn y calendr,calendar_remove,True
+Dileu'r cynadledda yn y calendr ar fore mercher,calendar_remove,True
+Dileu'r apwyntiad diwetha yn y calendr,calendar_remove,True
+Dileu'r holl gofnodion yn fy ngcalendr ac achubwch,calendar_remove,True
+Canslo'r holl waith yn y calendr.,calendar_remove,True
+Dileu'r cofnodion iawn yn y calendr,calendar_remove,True
+Dileu'r cofnodau yn y calendr heddiw,calendar_remove,True
+Cliriwch y calendr i miwtianeu'r apwyntiadau angenrhaid.,calendar_remove,True
+Cliriwch y calendr i mi,calendar_remove,True
+Cliriwch y calendr o'r holl apwyntiadau,calendar_remove,True
+Byddai'n well i mi dileu'r holl gostyngiadau yn y calendr,calendar_remove,True
+Dileu'r holiadoddau yn y calendr,calendar_remove,True
+Dileu'r cofnodion iawn yn y calendr heddiw.,calendar_remove,True
+Canslo'r apwyntiad yn y calendr am y prydnawn,calendar_remove,True
+Cliriwch y calendr o bob digwyddiad annisgwyl,calendar_remove,True
+Dileu popeth yn y calendir erbyn heddwasanaeth,calendar_remove,True
+Canslo'r apwyntiad cyfredol yn y calendr,calendar_remove,True
+Dileu'r cynhadledd rydyn ni'n ei chynnal heddiw.,calendar_remove,True
+Dileu'r cyfarfodydd i gyd yn ystod yr wythnos nesaf,calendar_remove,True
+Dileu'r apwyntiad agoriadol yn y calendr,calendar_remove,True
+Dileu'r cofnod yn y calendr am y diwrnod hwn,calendar_remove,True
+Dileu apwyntiad yr ymweliad i'r meddyg,calendar_remove,True
+Dileu'r holl reuniwn yn y calendr,calendar_remove,True
+Dileu popeth yn y calendr ac adnewych chi'n llawn,calendar_remove,True
+Canslo'r holl apwyntiadau yn y calendr,calendar_remove,True
+Dileu'r cofnodion yn y calendr,calendar_remove,True
+Cliriwch fy ngalendar i mi.,calendar_remove,True
+Cliriwch y calendr olynol,calendar_remove,True
+Dileu'r holl gofnodion yn y calendr ac achubwch y newidynnau,calendar_remove,True
+Dileu'r cynhadledd yn y calendr i'm dydd Gwener nesaf,calendar_remove,True
+Canslo'r apwyntiad teuluol ar gyfer y penwythnos,calendar_remove,True
+Canslo'r cyfarfod caiff ei gymryd yn ôl i mewn i'm calendr,calendar_remove,True
+Cliriwch fy ngcalendr i mi,calendar_remove,True
+Dileu apwyntiad y meddyg i'r wythnos nesaf,calendar_remove,True
+Chwioryddwch fy ngcalendr ac dileu popeth,calendar_remove,True
+Cliriwch y calendr rhag ofyn,calendar_remove,True
+Canslo'r cyfarfodydd i gyd heddiw,calendar_remove,True
+Canslo'r holl gofnodion yn y calendr,calendar_remove,True
+Dileu'r apwyntiad olaf yn fy ngalendar.,calendar_remove,True
+Cansla'r holl ddigwyddiadau yn y calendr,calendar_remove,True
+Dileu'r cofnod yn y calendr,calendar_remove,True
+Chwiorydderch i dileu'r holl ddigwyddiadau yn y calendr,calendar_remove,True
+Cliriwch y calendr o'r holl gofnodion,calendar_remove,True
+Clirio'r calendr olynol,calendar_remove,True
+Dileu'r cynhadledd sy'n bodoli yn y calendr,calendar_remove,True
+Cliriwch popeth yn y calendr erbyn hyn,calendar_remove,True
+Canslo'r holl ddigwyddiadau yn y calendr,calendar_remove,True
+Dileu'r apwyntiad olaf yn fy ngcalendr,calendar_remove,True
+Cliriwch y calandar cyn dod i'r swyddfa,calendar_remove,True
+"BOTHAU, dileu popeth o'm calendr!",calendar_remove,True
+""" token:
+
+Dileu'r holl apwyntiadau yn y calendr",calendar_remove,True
+Cliriwch fy ngalendar i mi ddod yn wag,calendar_remove,True
+Dileu'r pardy yn y calendr ar gyfer heddiw,calendar_remove,True
+Dileu'r holl apwyntiadau yn ystod yr wythnos nesaf,calendar_remove,True
+Chwioryddu'r calendr ac dileu'r holl gofnodion,calendar_remove,True
+Dileu'r digwyddiad olaf yn y calendr,calendar_remove,True
+Dileu'r cofnod olaf yn y calendr ac achub newid,calendar_remove,True
+Dileu'r cofnodion i gyd yn y calendr ac achubwch newidynnau,calendar_remove,True
+Dileu'r cyfarfodydd a'u hail-amserlenwi ar gyfer yr wythnos nesaf.,calendar_remove,True
+Dileu'r cofnodau yn y calendr am y dyddiau nesaf,calendar_remove,True
+Dileu'r stôr o'ch apwyntiadau yn y calendr,calendar_remove,True
+Cansla'r holl apwyntiadau yn y calendr,calendar_remove,True
+Canslo'r hyn i gyd o'm calendr,calendar_remove,True
+Canslo'r apwyntiad yn y calendr,calendar_remove,True
+Dileu'r cytundebau i gyd yn y calendr,calendar_remove,True
+Dileu'r cynhadledd ar Fawrth,calendar_remove,True
+Canslo'r apwyntiad olaf yn y calendr.,calendar_remove,True
+Canslo'r holl apwyntiadau yn fy ngcalendr,calendar_remove,True
+Dileu'r apwyntiad olaf yng nghalendr y llynedd,calendar_remove,True
+Clirio'r calendr iawn,calendar_remove,True
+Dileu'r holl ddigwyddiadau yn y calendr ac achub y newidiadau,calendar_remove,True
+Dileu'r cyfarfod caiff ei gadarnhau ar gyfer heddiw,calendar_remove,True
+Dileu'r digwyddiad olaf a'i recordio fel diddymiad,calendar_remove,True
+Dileu'r cyfarfodydd a'u hail-amserlenwu ar gyfer yr wythnos nesaf,calendar_remove,True
+Dileu'r cyfarfod olaf yn y calendr,calendar_remove,True
+Canslo'r cyfarfod a'i hail-amserlennu ar gyfer y prydnest,calendar_remove,True
+Dileu'r hyn ola' i mi'n y calendir,calendar_remove,True
+Cliriwch eich calendr cyn iddo fod yn rhy llawn,calendar_remove,True
+Dileu'r apwyntiad cyntaf yn y calendr,calendar_remove,True
+Cliriwch fy ngcalendr o bob cofnod,calendar_remove,True
+Canslo popeth yn y calendr,calendar_remove,True
+Dileu'r apwyntiad olaf yn fy ngalendar,calendar_remove,True
+Dileu'r apwyntiad olaf yn y calendir,calendar_remove,True
+Dileu'r cyfarfodydd i gyd yn y calendr,calendar_remove,True
+Cliriwch fy nghefnachau yn y calendir,calendar_remove,True
+Dileu'r holl ddigwyddiadau rhagolygon yn y calendr.,calendar_remove,True
+Dileu'r cofnodion yn y calendr heddiw,calendar_remove,True
+Dileu pob digwyddiad yn y calendr cyn iddo ddod i ben,calendar_remove,True
+Chweilio am bob apwyntiad a'i dileu yn y calendr,calendar_remove,True
+Dileu'r holl weithredoedd yn y calendr,calendar_remove,True
+Dileu'r cofnodion yn y calendr am y dyddiau nesaf,calendar_remove,True
+Dileu'r holl gofnodion yn y calendr.,calendar_remove,True
+Cansla'r apwyntiad yn y calendr am yfory,calendar_remove,True
+Canslo'r holl waith yn y calendr,calendar_remove,True
+Cliriwch y calendr i mi wahodd cynnwys dim byd,calendar_remove,True
+Dileu'r apwyntiad olaf yn y calendr,calendar_remove,True
+Dileu'r cofnod yn y calendr am heddiw,calendar_remove,True
+Dileu'r holl gofnodion yn y calendr ac achosiwn newydd,calendar_remove,True
+Dileu popeth yn y calendr yn rhad ac yn sydyn,calendar_remove,True
+Dileu'r cyfarfodydd iawn yn fy ngcalendr,calendar_remove,True

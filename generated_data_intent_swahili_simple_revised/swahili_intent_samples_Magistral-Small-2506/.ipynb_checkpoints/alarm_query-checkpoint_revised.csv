@@ -1,0 +1,101 @@
+text,label,passed_revision
+Hali gani ya alamu ya siku hii?,alarm_query,True
+"Je, kuna alama ambayo imesajiriwa kwa saati 8 asubuhi?",alarm_query,True
+Una alama ya wake up au mtu wa kinyume?,alarm_query,True
+"Je, kuna alama yoyote iliwahi kuteuliwa siku ya Alhamisi?",alarm_query,True
+"Wewe mimi napenda kutafuta alama zilizoteuliwa, je ninaweza kupata maelezo zaidi kuhusu alama ya mapema asubuhi?",alarm_query,True
+Alama yapi inawakilisha tarehe ya 15 Machi?,alarm_query,True
+"Je, kuna alamu iliyowekwa leo?",alarm_query,True
+"Je, kuna alama ya saati tano asubuhi?",alarm_query,True
+"Alamu iliyowekwa mapema zaidi, kama sio shida, inarudi tena siku hizi?",alarm_query,True
+Kuna alamu iliyowekwa leo?,alarm_query,True
+"Je, kuna alamu iliyotumika jana?",alarm_query,True
+Alama yako ya Ijumaa ni wapi?,alarm_query,True
+Alama ya ajira itakuwa wapi siku ya Jumatatu?,alarm_query,True
+"Almu yako itakuja mchana, je unashindwa kutambua?",alarm_query,True
+Nitarudisha simu yangu baadaye. Kuna alamu inayotendeka usiku?,alarm_query,True
+Kuna alama iliyowekwa kwa siku ya Ijumaa?,alarm_query,True
+Unafanya kazi kutoka machoni? Pengine una alama ya asubuhi?,alarm_query,True
+Kuna alama iliyowekwa leo?,alarm_query,True
+"Je, kuna alama iliyowekwa na mchana?",alarm_query,True
+Hujui kabisa. Kuna alamu iliyowekwa kuanzisha wiki ya karibu?,alarm_query,True
+Naomba uweze kutambulisha alama zote ambazo zimewekwa hadi sasa?,alarm_query,True
+Unakumbuka kama tulitumia alamu kwa siku hii?,alarm_query,True
+Unakumbukia alamu ya macho chani?,alarm_query,True
+Kuna sheria zozote za alarma wapi ambazo ni muhimu kujua?,alarm_query,True
+Nimepata taarifa zingine za alama. Ninyesheleze kabisa.,alarm_query,True
+Kuna alamu fulani inayohusiana na mchana wa Ijumaa?,alarm_query,True
+Nawaambia nini kama ni mchana au usiku? Kuna alamu iliyowekwa leo asubuhi?,alarm_query,True
+Nimeweka alamu gani kwa wiki hii?,alarm_query,True
+Hivi karibuni ulionyesha alamu gani?,alarm_query,True
+"Je, kuna alamu ya jumapili?",alarm_query,True
+Tafadhali nionyeshe alamu zote ambazo ni za mchana wa Alhamisi.,alarm_query,True
+Wewe umewekwa alamu kwa wiki ijayo?,alarm_query,True
+Naomba nifanyie alamu kwenye siku ya Jumat.,alarm_query,True
+"Ninaomba niseme, kuna alamu ya pukuu leo?",alarm_query,True
+Nawaona alamu yote ambayo imewekwa kwenye Jumatatu hivi punde.,alarm_query,True
+Kuna alama yote iliyowekwa leo?,alarm_query,True
+Alamu iliyo na siku za Jumatatu imesetwa?,alarm_query,True
+Alamu yapi iliyotumika jana?,alarm_query,True
+Nakubali alamu yenye kutumika wazi kwenye Ikumi na Moja jioni.,alarm_query,True
+Unapendelea kufanya alamu za awamuo?,alarm_query,True
+"Je, kuna alamu ya usiku iliyotumika leo?",alarm_query,True
+Muda gani alamu itachukuliwa kama haijawasili hadi sasa?,alarm_query,True
+Unasubiri alama gani leo?,alarm_query,True
+Ninaweza kupata alama ambayo imeteuliwa kwa siku ya Jumatatu?,alarm_query,True
+Unaweza kutumia mfumo huu kuangalia alamu zote ili kutambua ile iliyatengenezwa kwenye machi?,alarm_query,True
+"Hivyo basi, kuna alamu ya asubuhi ya Jumapili ambayo ilikuwa inatarajiwa kuwa tofauti?",alarm_query,True
+Unarudisha watu na nini? Kuna alama ya mchana jana?,alarm_query,True
+Kuna alama yoyote imesetwa kwa siku ya Jumat?,alarm_query,True
+"Je, kuna alamu ya mchana ya hivi karibuni?",alarm_query,True
+Kuna alama ya usiku ambayo unayafuata?,alarm_query,True
+"Je, kuna alamu yoyote iliyotumika na siku hii?",alarm_query,True
+"Tafadhali, nimwambie, kuna alamu yoyote iliyowekwa kwa Ijumaa hii?",alarm_query,True
+Naomba nisikie kama kuna alamu ya kuamkia kesho asubuhi,alarm_query,True
+"Jana nilipowekea alamu, ni sahawe kama bado imesimuliwa na mchakato huo?",alarm_query,True
+Nini ni mchana ambayo kuna alamu?,alarm_query,True
+Kuna alama imesajiriwa leo?,alarm_query,True
+Naomba nionyeshe alamu zilizowekwa.,alarm_query,True
+"Je, kuna alamu inayotumika siku ya Ijumaa?",alarm_query,True
+"Naomba niseme, kuna alamu iliyowekwa kwa Ijumaa hii?",alarm_query,True
+Unakumbuka kama umesimamisha alama ya jioni leo?,alarm_query,True
+Kama wewe unaweza kutambulisha alamu iliyowekwa kwa siku ya Alhamesi?,alarm_query,True
+Naomba nifanye uthibitishaji wa alamu ya asubuhi ya Jumapili.,alarm_query,True
+Mimi naomba kutulia alamu ambayo imesetuliwa kwa saa tano,alarm_query,True
+"Anza upimaji wa damu, je kuna alama ya mapema jioni?",alarm_query,True
+"Je, una alama kwa wikendini au tu kwenye siku za jina?",alarm_query,True
+Alama ni wapi na nini kwa siku ya Ijumaa?,alarm_query,True
+Naomba usisome kila siku ya Jumatatu na Ijumaa. Nenda alama kama itachukuliwa?,alarm_query,True
+"Je, una alamu ya 3:00 asubuhi?",alarm_query,True
+"Je, kuna alamu inayofanyika kesho?",alarm_query,True
+Hali gani ya alamu zote ambazo zimewekwa hadi siku hizi?,alarm_query,True
+Kuna alama fulani iliyowekwa kati ya saati 3-5 asubuhi?,alarm_query,True
+Ninaweza kupata taarifa za alamu zilizowekwa wiki hii?,alarm_query,True
+Alama yenu inashehereza na nini hivi karibuni?,alarm_query,True
+Ninaomba kuzisoma vipimo vyangu. Kuna alama ya kuambulia leo au kesho?,alarm_query,True
+"Ndio, kuna alamu inayofanyika jana.",alarm_query,True
+Nimeweka alamu na ninaomba kufikiria ni saidi au siyo?,alarm_query,True
+Alamu gani ilikuwa iko na saji leo asubuhi?,alarm_query,True
+Wewe umaona alama fulani ilisajiriwa asubuhi hiyo?,alarm_query,True
+Naona tuuza wazi. Kuna alamu iliyowekwa tarehe 15 Novemba?,alarm_query,True
+Nawaona haja ya kutumia alamu na nini?,alarm_query,True
+Naomba ujuzi: kuna alamu ya siku ya Jumat?,alarm_query,True
+"Hivyo basi, nione madawa ambayo ni vile, ili niweze kuyakubali.",alarm_query,False
+Mimi nataka kujua alarma zozote zilizowekwa na mwezi wa Machi 2024.,alarm_query,True
+"Je, una alama yoyote iliyosetwa kwa wiki hii?",alarm_query,True
+Naomba usimbue alamu ya saati 3 jioni.,alarm_query,True
+Ninaomba ujuzi kama alama yako ya Jumatimeshachukuliwa?,alarm_query,True
+"Je, kuna alamu ambayo itafanyika baada ya masaa matano jana?",alarm_query,True
+"Hivyo basi, je alamu imesimuliwa leo asubuhi?",alarm_query,True
+Unaweza kusumbua nami kama alama ya mapema ikitokea?,alarm_query,True
+Kuna alama iliyowekwa siku ya Ijuma?,alarm_query,True
+Kuna alamu yoyote ambayo itafanyika kesiya?,alarm_query,True
+"Nenda kwenye siku ya Jumatatu, ninaweza kutembelea alamu?",alarm_query,True
+Nawaona alama yako ya Jumanne? Imesetwa?,alarm_query,True
+Unakusanya na alama kwenye masaa ya asubuhi au alama hiyo ni ya usiku tu?,alarm_query,True
+Nini ni saati alama yako inapotumia siku ya Jumatatu?,alarm_query,True
+Naomba nifanyie uthibitisho wa alamu ambayo ni kwa sabato.,alarm_query,True
+Naomba nisimwe na siku ambazo kuna alamu?,alarm_query,True
+Nimesikia wimbo wa alamu. Kuna alamu ili kufanya njamo baada ya adhuri?,alarm_query,True
+Sio na uwezo wa kutembelea saa zote. Kuna alamu iliyowekwa saa mbili jioni?,alarm_query,True
+Unaweza kutumia muhuri wa alamu ili kutambua alamu zote zilizoandaliwa siku hizi?,alarm_query,True

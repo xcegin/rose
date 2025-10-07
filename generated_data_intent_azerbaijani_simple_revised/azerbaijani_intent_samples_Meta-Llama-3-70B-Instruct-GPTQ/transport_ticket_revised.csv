@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Gediş-gəliş bileti almaq mümkün mü? Mümkünsə, hansı şirkətdən almağın daha ucuz olduğunu söyləyin.",transport_ticket,True
+Biletin alınması üçün müraciətamı qeyd edin.,transport_ticket,True
+İndi dərhal Roma şəhərinə getmək üçün bilet alır musunuz?,transport_ticket,True
+İstənilən tarixdə London'a uçan təyyarənin bileti mövcuddurmu?,transport_ticket,True
+"Bileti almamağa kömək edin, zəhmətiniz çox olar.",transport_ticket,True
+Məni Avropa şəhərlərinə gedən bir səfər üçün bilet satın almağa kömək edin.,transport_ticket,True
+"Xahiş edirik ki, mənim adıma səfər bileti satın alsın.",transport_ticket,True
+"Xahiş edirəm ki, mənim adıma səyahət bileti alın. Ödənişi sonra edinəcəyəm.",transport_ticket,True
+"Xahiş edirəm, mənə səyahət bileti alına bilərsiniz?",transport_ticket,True
+"Lütfən, mən Parisə uçmaq üçün bilet rezervasiyası aparmağa imkan verin.",transport_ticket,True
+İstənilən günə qatar bileti almaq olar mı?,transport_ticket,True
+"Mənim adıma bir səfər bileti alın, zəhmətiniz çox olar.",transport_ticket,True
+Bileti necə ala bilərəm? Sizin saytınızda bununla bağlı məlumat yoxdur.,transport_ticket,True
+Mənim adıma səyahət bileti rezervasiyasını edin.,transport_ticket,True
+Məni avtobusda yer ayırmış ola bilərsinizmi?,transport_ticket,True
+"Xahiş edirik ki, mənim adıma səyahət bileti alınız.",transport_ticket,True
+Mənim adıma səfər biletini alın.,transport_ticket,True
+"Xahiş edirəm ki, mənə Avropa şəhərlərinə gedəcək bir bileti satın alsın.",transport_ticket,True
+Tbilisidəki qatar stansiyasından biletləri necə ala bilərəm?,transport_ticket,True
+Bilet satışı üçün mümkünsüdür? Mən səyahət etməyi planlaşdırıram.,transport_ticket,True
+Bir səyahət bileti almağa çalışın və mənə bildirin.,transport_ticket,True
+"Mənim adımla bir bileti ayırın, çünki mən Londonda olacaqm.",transport_ticket,True
+"Bu hafta sonu İstanbul'a gedəcəyəm, Ankara-İstanbul marşrutu üzrə biletləri alın.",transport_ticket,True
+Səfər üçün bilet rezervasiyasını etməyiniz xahiş edirəm.,transport_ticket,True
+Bileti alaq üçün kömək edin. Mən Türkiyə-yə uçacaqm və orada beş gün qalacam.,transport_ticket,True
+Səyahət bileti satın almamağa kömək edin.,transport_ticket,True
+Mən Avropa şəhərlərinə səfər etmək istəyirəm. Biletin qiymətinə baxın və məni müvafiq variantlar barədə məlumatlandırın.,transport_ticket,True
+"Səyahət etmək istəyirəm, lütfən bileti alın.",transport_ticket,True
+"Mən Avropa şəhərlərinə səfər etmək istəyirəm, lütfən biletin qiymətini söyləyin.",transport_ticket,True
+Sizdən səfər bileti rezerv etməyinizi xahiş edirik.,transport_ticket,True
+"Mənim adıma səyahət bileti alın, zəhmətiniz çox olar. Mən Çardağa gedəcəyəm və bir gecə qalmalıydım.",transport_ticket,True
+Gürcüstana getmək üçün bilet satılır mı? Mənə kömək edin.,transport_ticket,True
+Səyahət biletinin alınması ilə bağlı sual var. Bizi çağırmadan öncə bunu həll etməyi xoşlayaram.,transport_ticket,True
+Bileti alınmazdan əvvəl məsləhətlərinizi çatdırın. Mənim üçün uyğun olan variantı seçin.,transport_ticket,False
+Günlük avia biletləri var? Mən bir hafta sonra Türkiyəyə getmək istəyirəm.,transport_ticket,True
+"Mənim adıma bir səyahət bileti rezerv etdirin, zəhmətiniz çox olar.",transport_ticket,True
+Məni gözlədikləri uçüşa çatdırın və səfər bileti alın.,transport_ticket,True
+"Mən Avropa şəhərlərinə səyahət etmək istəyirəm, lütfən biletin qiyməti haqqında məlumat verin.",transport_ticket,True
+Menim üçün Türkiyəyə gedən bir avtobus bileti rezerv etməyi mümkün müdürsünüz?,transport_ticket,True
+"Xahiş edirəm ki, mənə Londondan Parisə gedəcək təyyarə bileti alınıb göndərsin.",transport_ticket,True
+"Sizdən xahiş edirəm ki, mənə Parisə gedəcək bir bileti satın alın.",transport_ticket,True
+Mən Gədəbəy-Şamaxı marşrutu üzrə bileti almaq istəyirəm. Biletin qiymətini bildirməyi unutmayın.,transport_ticket,True
+"Gürcüstana gedən qatar bileti almamağa kömək edin, zəhmətiniz çox olacaqdır.",transport_ticket,True
+Məni Türkiyəyə uçan təyyarədə yer ayırın və bileti alın.,transport_ticket,True
+Bileti almaq mümkün mü? Mən bu hafta sonu Türkiyəyə uçmaq istəyirəm.,transport_ticket,True
+Məni səyahət etmək üçün bilet alaraq göndərin.,transport_ticket,True
+Mənim adımdan bir səyahət bileti alın. Səfərimin tarixi yanvarın 10-u olacaq.,transport_ticket,True
+"Səyahət etməyim lazımdır, bilet almağa kömək olun.",transport_ticket,True
+Aviabiletinizin qiymətini öyrənmək istəyirəm. Səfər edinməyi planlaşdırırıq.,transport_ticket,True
+Sizdən bir xahişim var: mənə Nyu-Yorkdan Los-Ancelesə uçmaq üçün təyyarə bileti alıb göndərin. Təşəkkürlər!,transport_ticket,True
+"Xahiş edirik, bizim üçün səyahət bileti ayırın. Biz dörddə İstanbula getmək istəyirik.",transport_ticket,True
+"Lütfən, Bakı-Moskva reysi üzrə biznes-klass biletinin qiyməti necədir?",transport_ticket,True
+"Xahiş edirəm ki, mənim üçün səyahət bileti alın.",transport_ticket,True
+"Xahiş edirəm ki, sizin şirkətinizdəki bütün uçuşları göstərin. Mən hansı gün və saatda uçmaq istəyirəm.",transport_ticket,False
+"Bilet alır vaxtıdır, mənin dəstəyiniz lazımdır.",transport_ticket,True
+"Sizin şirkətinizdən səyahət bileti almaq fikri var. Xahiş edirik, bizim üçün ucuz bileti tapın.",transport_ticket,True
+Bakıdan İstanbulа uçan təyyarənin bileti necə alınır?,transport_ticket,True
+Bileti almaq üçün sizin yanınıza gəlməyi planlaşdıriram.,transport_ticket,True
+"Xahiş edirəm ki, mənim adıma səyahət bileti alıb göndərin.",transport_ticket,True
+Məni hava limanına çatdırın və səfər bileti alın.,transport_ticket,True
+Məni səyahət etməyə imkan vermək üçün bileti alın.,transport_ticket,True
+"Mən sizin şirkətdə səyahət bileti almaq istəyirəm. Xüsusi olaraq, mənim üçün hansı uçüşlara yer var ki, onlar mümkündür?",transport_ticket,True
+Bakıdan İstanbulа uçmaq üçün bilet satın almaq istəyirəm. Yardım edin!,transport_ticket,True
+"Xahiş edirik ki, bizim üçün səfər bileti ayırın.",transport_ticket,True
+Təzədən Xocavənddən Ağdam’a gedəcək avtobus bileti almaq mümkün mümkündür?,transport_ticket,True
+Məni aviabileti almağa kömək edin.,transport_ticket,True
+"Mən sizin şirkətinizdən səyahət bileti almaq istəyirəm. Xahiş edirəm ki, məni bu barədə daha çox məlumatlandırın.",transport_ticket,True
+Mən səyahət etmək istəyirəm. Biletin qiymətinə baxın və məni bilgilendirin.,transport_ticket,True
+"Xahiş edirəm ki, mənə Londona getmək üçün bir bileti satın alın.",transport_ticket,True
+Məni bir səfərə göndərmək mümkün mü?,transport_ticket,True
+Bakıdan Moskvaya uçan bir reysin bileti satışındadır. Mənim onu almağım mümkündürmü?,transport_ticket,True
+Sizdən səyahət bileti almağa icazə verməyinizi xahiş edirəm.,transport_ticket,True
+Bu günorta saat beşdə İstanbula uçan reysin bileti almaq olar mı?,transport_ticket,True
+"Lütfən, bu həftə sonuna qədər səyahət bileti ala biləcəyimi söyləyin. Qiymətiniz necədir?",transport_ticket,True
+Əvvəlcədən rezervasiya olunmuş bileti almaq mümkün müdür?,transport_ticket,True
+Sizdən bir səyahət bileti almağı xahiş edirəm.,transport_ticket,True
+Məni səfər üçün bilet almağa kömək edin.,transport_ticket,True
+"Lütfən, mənim üçün səyahət bileti ayırın.",transport_ticket,True
+"İstədim ki, siz mənim adıma Avropa şəhərlərinə səyahət bileti alsınız. Mən on günlük səyahətdə olacağam.",transport_ticket,True
+"Məni bir səfər bileti alın, zəhmətiniz çox olar.",transport_ticket,True
+"Mən səyahət etmək istəyirəm. Lütfən, məni bilet almağa kömək edin.",transport_ticket,True
+Mən Avropa şəhərlərinə səfər etmək istəyirəm. Biletin alınması mümkün mü?,transport_ticket,True
+"Xahiş edirəm ki, mənə səyahət bileti alsın.",transport_ticket,True
+"Mən səyahət etmək istəyirəm və sizin şirkətinizdən bileti almaq arzusu var. Xahiş edirik, məni aviaşirkətlərin siyahısını göstərəsiniz.",transport_ticket,True
+"Xahiş edirəm ki, mənim üçün bir bilet rezerv etdin.",transport_ticket,True
+Mən Bakıda olan səfərə gedəcək bilet almaq istəyirəm.,transport_ticket,True
+"Mən sizin şirkətinizdəki uçüşların siyahısını almaq istəyirəm. Hansı uçüşlarda yer varsa, onlara baxmağa imkan verin.",transport_ticket,False
+Bakı-Moskva reisi üçün bir bilet almaq olar mı?,transport_ticket,True
+Biletdə yer ayırmış olun. Mənim adıma bir bileti rezerv etməyiniz xahiş edilir.,transport_ticket,True
+"Xahiş edirəm, məni Moskvaya gedən ilk gündüz reysi üçün bilet alına bilərsizmi?",transport_ticket,True
+Biletin qiymətinə görə məlumat verməyinizi xahiş edirəm.,transport_ticket,True
+"Səyahət planınıza daxil olan bütün marşrutları göndərin ki, mən özüm üçün ən uyğunu seçimini edə bilim.",transport_ticket,False
+Bakıda olan bütün aviaşirkətləri arasından ucuz bilet tapanız.,transport_ticket,True
+Sizdən bir şəhərdən digərinə getmək üçün bilet almağa kömək etməyi xahiş edirəm.,transport_ticket,True
+"Xahiş edirəm ki, məni Bakı-Gəncə reysi üzrə biletləri ayırın. Mən sabah səhər yola düşmürəm.",transport_ticket,True
+Bileti almaq mümkün müdür? Sizin şirkətinizdəki boş yerləri mövcud olan bütün reysləri göstərin.,transport_ticket,True
+İndi İtaliyaya uçan bir təyyarənin bileti necə ala bilərəm?,transport_ticket,True
+Səyahət etmək istədiyim tarixləri və yerləri müəyyənləşdirin. Mən buna uyğun olaraq bilet almaya çalışacam.,transport_ticket,True
+"Bileti almağı unutmayın, çünki mən səfəri təxirə salıram.",transport_ticket,True
+Səyahət etmək üçün bilet alır musunuz? Mənim adıma bir çarpayı almağa imkanınız var mı?,transport_ticket,True

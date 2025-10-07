@@ -1,0 +1,101 @@
+text,label,passed_revision
+ponišči rezervacijo frizerja pri petku,calendar_remove,True
+poberi mojo rezervacijo za masažo čez dva dni,calendar_remove,False
+"poništi delavnico programiranja, ki jo imam načrtovano",calendar_remove,True
+odstrani rojstnodnevno praznovanje Janeza,calendar_remove,True
+odstrani rojstnodnevno zabavo bratovščine,calendar_remove,True
+ponišči mojo rezervacijo pri frizerju v petek,calendar_remove,True
+ponišči mojo rezervacijo fitnesa ob osmih,calendar_remove,True
+odstrani rojstnodnevsko zabavo petek popoldne,calendar_remove,True
+zbriši delavnico o umetni inteligenci,calendar_remove,True
+prekliči rezervacijo mize v restavraciji za petek zvečer,calendar_remove,True
+lahko zbrišem soboto? imam preveč obveznosti.,calendar_remove,True
+poberi mojo rezervacijo za masažo v torek popoldne,calendar_remove,False
+zbriši rojstnodnevno praznovanje bratovega sina,calendar_remove,True
+izbriši delavnico o umetni inteligenci,calendar_remove,True
+izbriši rojstnodnevno zabavo bratovca,calendar_remove,True
+prekliči termin frizerja naslednji mesec,calendar_remove,True
+prekliči koncert v ljubljani čez dva dni,calendar_remove,True
+zniči obisk mehanika čez dva dni,calendar_remove,True
+poberi mojo rezervacijo pri frizerju čez dva dni,calendar_remove,False
+lahko zbrišeš mojo vadbo joge?,calendar_remove,True
+prekliči mojo vadbo joge v torek,calendar_remove,True
+poništi mojo rezervacijo masaže v torek,calendar_remove,True
+očisti mi koledar za prihodnji mesec,calendar_remove,True
+izbriši termin pri zdravniku čez dva dni,calendar_remove,True
+odstrani srečanje s šefom prihodnjo soboto,calendar_remove,True
+brisem obisk k zdravniku čez dva dni,calendar_remove,True
+zniči delovni razgovor v petek,calendar_remove,True
+prekliči seminar o umetni inteligenci ki je napovedan za to soboto,calendar_remove,True
+poberi mojo vadbo joge prihodnjo soboto,calendar_remove,False
+odstrani rojstnodnevno zabavo Janeza,calendar_remove,True
+zniči obisk k zdravniku v torek,calendar_remove,True
+ponišči mojo rezervacijo fitnesa ob desetih,calendar_remove,True
+premakni in nato izbriši rojstnodnevno praznovanje bratovščine,calendar_remove,True
+očisti urnik za soboto,calendar_remove,True
+zničaj termin pri frizerju čez dva dni,calendar_remove,True
+lahko zbrišem konferenco prihodnji četrtek?,calendar_remove,True
+očisti mi koledar od ponedeljka naprej,calendar_remove,True
+poberi mojo rezervacijo za masažo v torek,calendar_remove,False
+odstrani rojstnodnevsko zabavo bratove žene prihodnje sobote,calendar_remove,True
+prekliči termin pri zdravniku v torek,calendar_remove,True
+očisti mi urnik za soboto,calendar_remove,True
+odstrani fitnes ob desetih,calendar_remove,True
+odstrani rojstnodnevsko praznovanje Janeza,calendar_remove,True
+sprosti termin za petek popoldne,calendar_remove,True
+zničaj mojo udeležbo na konferenci o umetnosti,calendar_remove,True
+poberi mojo vadbo joge ob petkih,calendar_remove,False
+lahko zbrišem delavnico o fotografiji?,calendar_remove,True
+lahko zbrišeš potovanje v hrvaško?,calendar_remove,True
+"zniči dogodek ""rojstni dan Janeza"" iz koledarja",calendar_remove,True
+ponišči mojo rezervacijo vadbe joge,calendar_remove,True
+prekliči fitnes trening v torek popoldne,calendar_remove,True
+poberi vse termine tega meseca,calendar_remove,True
+prekliči termin frizerja v petek popoldne,calendar_remove,True
+očisti mi urnik do konca meseca,calendar_remove,True
+zbriši vadbo joge ob petkih,calendar_remove,True
+bris pogovor z odvetnikom četrtek,calendar_remove,False
+preberi mojo agendo in pobriši nepotrebna opravila,calendar_remove,True
+brišem rojstnodnevsko zabavo petek popoldne,calendar_remove,True
+odstrani fitnes trening pri petku,calendar_remove,True
+odstrani opomin o plačilu računa,calendar_remove,True
+prekliči rezervacijo frizerja v torek,calendar_remove,True
+očisti mi urnik za četrtek popoldne,calendar_remove,True
+poništi rojstnodnevno slavje bratovega sina,calendar_remove,True
+ponišči rojstnodnevno zabavo petek popoldne,calendar_remove,True
+poberi mojo rezervacijo pri frizerju,calendar_remove,False
+zničaj termin pri zdravniku čez dva dni,calendar_remove,True
+lahko zbrišem soboto?,calendar_remove,True
+očistite mi koledar za oktober,calendar_remove,True
+prekliči fitnes trening pri petku,calendar_remove,True
+počiščena mi moraš koledar do konca meseca,calendar_remove,True
+lahko zbrišem delavnico fotografije prihodnjo soboto?,calendar_remove,True
+zakleni termin fitnesa na četrtku,calendar_remove,True
+odstrani fitnes trening v torek,calendar_remove,True
+"zniči delovni posvet o marketingu, ki je napovedan za četrtek",calendar_remove,True
+prekliči fitnes ob devetih,calendar_remove,True
+zakaj ne morem izbrisati tega dogodka? prosim pomagajte mi ga odstraniti.,calendar_remove,True
+lahko zbrišem večerjo pri babici?,calendar_remove,True
+potrebujem pomoč pri brisanju dogodkov; briši vse za konec tedna,calendar_remove,True
+zakončaj termin s pravnikom v petek popoldne,calendar_remove,True
+odstrani rojstnodnevno praznovanje bratovega otroka,calendar_remove,True
+prekliči rezervacijo frizerja čez dva dni,calendar_remove,True
+zakleni in zbriši vse napovedane termine,calendar_remove,True
+odstrani fitnes trening pri petek popoldne,calendar_remove,True
+odstrani obisk pri zdravniku čez dva dni,calendar_remove,True
+poberi mojo rezervacijo fitnesa čez dva dni,calendar_remove,False
+prekliči konferenčni klic o marketing strategiji,calendar_remove,True
+preveri in zbriši vse neobvezne termine za to nedeljo,calendar_remove,True
+zakleni se mi koledar in pobrisi vse termine,calendar_remove,True
+poništi mojo rezervacijo masaže v petek,calendar_remove,True
+ponišči rezervacijo frizerja čez dva dni,calendar_remove,True
+očisti mi urnik za petek popoldne,calendar_remove,True
+"zanima me brisanje dveh dogodkov, enega ob desetih in drugega ob štirih popoldne.",calendar_remove,True
+potrebujem pomoč pri brisanju dveh dogodkov – fitnes ob devetih in kino ob sedmih,calendar_remove,True
+zničaj termin pri frizerju v sredo,calendar_remove,True
+odstrani vse termine glede popravila avtomobila,calendar_remove,True
+prekliči vadbo joge za to soboto prosim,calendar_remove,True
+lahko zbrišem obisk pri starših čez dva dni?,calendar_remove,True
+očisti mi koledar do konca meseca,calendar_remove,True
+prekliči fitnes trening v petek popoldne,calendar_remove,True
+lahko zbrišem napovedan obisk pri starših?,calendar_remove,True

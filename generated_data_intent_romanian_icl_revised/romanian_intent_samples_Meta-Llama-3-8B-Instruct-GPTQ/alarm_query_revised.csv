@@ -1,0 +1,101 @@
+text,label,passed_revision
+Care este ora exactă la care este programată alarma?,alarm_query,True
+Este alarma mea de noapte setată pentru azi?,alarm_query,True
+Este posibil să vă potrivim o nouă alarmă conform cerințelor speciale ale meu.,alarm_query,False
+"Trebuie să primesc informațiile despre alarmele setate astăzi, vreau sa știu ce și unde este programată.",alarm_query,True
+Ar trebui să primesc o confirmare dacă toate alarmele ale mele sunt active.,alarm_query,True
+Pot să vă furnizez mai multe detalii despre alarmele setate dacă sunteți dispus să faceți un alarm query.,alarm_query,True
+Arată-mi toate alarmele setate pe ziua de azi.,alarm_query,True
+"Doriți ca această alarmă să fie setată și active? Dacă da, atunci OK!",alarm_query,True
+Pot vrei să îmi arăți toate alarmele setate pe ziua asta?,alarm_query,True
+Ce ore este programată alarma ta astăzi?,alarm_query,True
+Sunt îngrijorat că nu primesc nicio informație despre alarmele pe care le-am setat.,alarm_query,True
+Ce fel de alarme pot seta pe contul meu?,alarm_query,True
+Sunt înnebunit să găsesc alarmele pe care le-am setat.,alarm_query,True
+Măniosul meu are necesitatea unei alarme zilnice.,alarm_query,True
+Am primit un mesaj de la server care solicită un alarm query.,alarm_query,True
+Câte alarme are setat azi?,alarm_query,True
+Sunt un client și vreau să primesc alertarea atunci cand este necesar.,alarm_query,True
+Ce alarme au fost setate special pentru mine și ce rol joacă ele în viața mea?,alarm_query,True
+Am necesitate o alarmă care a fost setată înapoi.,alarm_query,True
+Este necesar să verificăm alarmele setate în ziua de azi.,alarm_query,True
+Aveți o metodologie specială pentru stabilirea alarmelor în aplicații?,alarm_query,False
+Trebuie sa stiu exact momentul în care este programată una dintre alarmele mele.,alarm_query,True
+Este posibil ca alarma pe care o aveți setată să fie și activă acum?,alarm_query,True
+Trebuie să verificăm daca are loc o eroare cu una dintre alarmele pe care le-am setat.,alarm_query,True
+Ce ore este programată alarma pentru astăzi?,alarm_query,True
+Aveți un sistem de alarmare care funcționează?,alarm_query,True
+Care este ora exactă a alarmei pe care am setat-o azi-dimineață?,alarm_query,True
+Am nevoie de o soluție care să-mi permită setarea alarmelor pe baza anumitor condiții?,alarm_query,False
+Câte alarme areți setate?,alarm_query,True
+Sunt dispus să verific alarmele pe care le-am setat.,alarm_query,True
+Am setat alarma în seara asta.,alarm_query,True
+"Alarmele noastre sunt setate pentru protejarea casei și sfârâmșurilor, dar nu știm exact ce și unde este programat, ai putea să ne dai aceste detalii?",alarm_query,True
+Ne aflăm pe drumul spre serviciu și ar fi foarte important să primești confirmarea că toate alarmele sunt activate și funcționale.,alarm_query,True
+Ar fi posibil să nu se întâmplat nimănui dacă ar fi setată una alta?,alarm_query,True
+Pot sa privesc lista de alarme pe care le-am setat eu însumi?,alarm_query,True
+Pot să vreau un raport cu toate alarmele pe care le-am setat și starea lor actuală?,alarm_query,True
+Ce ore este programată alarma și cum poate fi resetată?,alarm_query,True
+Ce ore este programată alarmea asta? Vrei să îți spun ora exactă.,alarm_query,True
+Trebuie sa transmit mesajul printr-alarmă. Trebuia să primim un răspuns urgent.,alarm_query,False
+Care e ora în care am setat ultima alarmă?,alarm_query,True
+Ați setar alarmele astfel încât să vă informăm în cazul unui eveniment.,alarm_query,False
+Pot să primesc un mesaj atunci când alarma e setată?,alarm_query,True
+Cat este ora la care s-a setat alarma?,alarm_query,True
+"Dacă nu există nicio alarmă setată vineri seara, unde e problema?",alarm_query,True
+Am săptămânal un sistem de alertare care cere aceste informațiile.,alarm_query,False
+Cât timp este programată alarmele mea?,alarm_query,True
+Am un proiect care necesită alarmele să fie resetate înainte de plecarea la servici.,alarm_query,True
+Am uitat ce alarme am setat. Pot ajuta vreunul să mă ghideze?,alarm_query,True
+Acest sistem are nevoie de un alarm query pentru a primi informațiile necesare.,alarm_query,True
+"Poți să folosesti comanda ""alarm query"" pentru a accesa lista tuturor alarmelior setate pe contul dvs., inclusiv cele active și inactive. Apoi poți să selectezi ce anume ai nevoie cu ajutorul comenzilor specifice.",alarm_query,True
+"Pot avea două alarme diferite, una pentru noapte și alta pentru ziua următoare. Cum pot stabili diferențialul între ele?",alarm_query,True
+Pot să setez propriile alarme și să primeascu update-uri atunci când este necesar?,alarm_query,True
+Am necesitatea unei alarmă care este setată pe anumite ore ale zilei.,alarm_query,True
+Este posibil să primească alerte atunci cand este necesar? Ar fi bine să primesc aceste mesaje.,alarm_query,True
+Pot să vreau sa primesc alertarea înainte de a sosit momentul respectiv.,alarm_query,True
+Vreau să primesc un mesaj atunci când se activează una dintre alarmele pe care le-am setat.,alarm_query,True
+Ce ore sunt setate pentru alarma?,alarm_query,True
+Sunt într-o situație urgentă și necesit un ajutor cu alarmele pe care le-am setat.,alarm_query,True
+Sunt îngrijorat că nu pot găsi unde este setată alarma.,alarm_query,True
+"Este posibil ca eu să nu mai pot găsi alarmele setate datorită unei erori tehnice, ai ajutat-ne, vrei să rezolvi problema?",alarm_query,True
+Este alarma mea de serviciu setată să funcționeze în seara asta.,alarm_query,True
+Sunt sigur că ai primit această alarmă. De unde vine ea?,alarm_query,False
+Câte alarme ai setat?,alarm_query,True
+Trebuie să verificăm dacă alarma de securitate e setată și activează.,alarm_query,True
+Arată-mi toate alarmele pe care le-am setat în ultimele săptămâni.,alarm_query,True
+Carele alarme sunt setate pentru sfârșitul săptămânii?,alarm_query,True
+Cât timp are durata unei alarme pe care l-am setat? Vrei să primesc o confirmare după terminarea ei.,alarm_query,True
+Am nevoie de o aplicație care să transmită mesaje prin intermediul unei alarme în caz de urgență.,alarm_query,False
+Este posibil ca alarma sa fie resetată accidental? Cum pot verifica acest lucru?,alarm_query,True
+Ați vrea să vezi ce alarme s-au setat azi noaptea?,alarm_query,True
+Trebuie să primesc un semnal atunci cumva? Nu e setată.,alarm_query,True
+Este posibil ca alarmele setate pe noaptea trecută sa nu funcționeze corect azi?,alarm_query,True
+Cât de mult timp mai durează până la următoarea alarmă?,alarm_query,True
+"Ar trebui să primim alerte atunci când alarmele sunt active sau anulate, astfel încât să putem lua decizii rapide și bune.",alarm_query,True
+Trebuie să stiu ce alarme sunt programate pentru astăzi.,alarm_query,True
+Ar fi posibil să primesc un mesaj atunci cand este necesar?,alarm_query,True
+Am necesitat un sistem care să verifice dacă alarmele sunt setate înainte de plecarea spre serviciu.,alarm_query,True
+Trebuie sa efectuăm un alarm query pentru a verifica starea actuală a alarmelor setate. Dacă aveți întrebări sau solicitanți ajutorul nostru.,alarm_query,True
+Sunt dispus să primesc orice tip de alertă sau alarmă în funcție de cerințele tale. Poți să faci un alarm query pentru a obține aceste informații.,alarm_query,True
+Este posibil să primesc alertarea atunci cand este necesar?,alarm_query,True
+Pot să vă spun ce alarmele s-au setat astăzi.,alarm_query,True
+Aveți un sistem de alarmare care are propriile sale alarme? Ar trebui să le verific și să vreau informațiile despre ele.,alarm_query,True
+Spui-mi ce alarme areu fost setate azi?,alarm_query,True
+Este alarma setată și funcțională pe computerul meu?,alarm_query,True
+Pot seta o alarmă care să mă avertizeze despre ceva important?,alarm_query,False
+Am uitat ce alarme sunt setate vineri. Pot ajuta-mă cu asta?,alarm_query,True
+Vreau să văd ce alarme s-au setatieri astăzi.,alarm_query,True
+Sunt dependent de sistemul de alarmă instalat acasă.,alarm_query,True
+Am nevoie să văd ce alarmele sunt setate azi.,alarm_query,True
+Câte alarame are locul unde sunt puse?,alarm_query,True
+Pot să vreau sa aud un alarm în funcțiile mele?,alarm_query,True
+"Dacă nu este setată, atunci nu pot fi sigur că totul e bine.",alarm_query,True
+Cât mai mult timp are rămas până la următoarea alarmă?,alarm_query,True
+Pot să primesc un raport detaliat despre toate alarmele setate? Ar fi foarte util să știu totul despre ele.,alarm_query,True
+Pot să văd ce ore este programată alarma astăzi?,alarm_query,True
+Pot sa vedem ce alarme sunt setate în această zi?,alarm_query,True
+Cum pot seta o alarmă la ora respectivă?,alarm_query,True
+Am nevoie de o alarmand ce-am setat ea să nu se oprească niciodată.,alarm_query,True
+Am uitat ce alarme sunt setate. Poți sa mă ajute?,alarm_query,True
+Vrei să afli dacă există o alarma setată pentru mine? Ar trebui să primești confirmare.,alarm_query,True

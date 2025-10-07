@@ -1,0 +1,101 @@
+text,label,passed_revision
+Pwy sy'n gallu helpu mi i brynu tocynau teithio i'r Alban?,transport_ticket,True
+Pwy sy'n gallu helpu fi i brynu tocyn lein i Baris?,transport_ticket,True
+Sylwiwch fod tocynnau ar werth am y daith i Athen yn brin iawn!,transport_ticket,True
+Sawl siaradwr Cymraeg sy'n gallu helpu mi i lyfu tocyn lein i Rhydychen?,transport_ticket,True
+Gallaf i archebu tocynau tren i Llundain yn awr?,transport_ticket,True
+Rwy'n chwilio am docyn i Sbaen; a wnaethoch chi ddod o hyd iddo?,transport_ticket,True
+Prawf oedd hi'n mynd i rydu tocyn i Tokyo cyn dydd Gwener!,transport_ticket,True
+"Alla i brynu tocyn teithio ar-lein, neu oes angen imi siarad â rhywbeth?",transport_ticket,True
+Sylwiwch y byddai'n well gen i gadw tocyn iddi hi i siarad â'r swyddfa resept.,transport_ticket,True
+Dwi ishe gaiff tocyn rheilffordd i Llundain cyn diwedd y wythnos.,transport_ticket,True
+A wnaethoch chi ddim penderfynu pryd ydw i'n mynd i Barcelona? Gallwn i gael tocyn yn gynt?,transport_ticket,True
+"S'mae, hoffwn i gadw lle ar y bylchdaur o Gymru i Ffrainc dydd Gwener.",transport_ticket,True
+"S'mae, rwy'n chwilio am tocynau tren i Barcelona. Gallwch chi fy nghwyno?",transport_ticket,True
+"Pob lwc, galla i gael tocyn awyren i Athen yfory?",transport_ticket,True
+Ga i ddim prynu tocynau i Sbaen ar-lein?,transport_ticket,True
+"Shwmae, ga i brynu tocyn bus i Aberystwyth yn fuan?",transport_ticket,True
+Sylwch ein bod eisiau prynu tocynnau rheilffordd i Abertawe cyn hir.,transport_ticket,True
+"S'mae, galla i archebu dwy docyn deithio i Athen yfory?",transport_ticket,True
+Ga i brynu tocyn lein air i'r Alban yn fuan?,transport_ticket,True
+A wnaethoch chi ddim yn barod i mi brynu tocyn i Baris?,transport_ticket,True
+A allai i gael cynnig ar tocynau awyr i yr Alban?,transport_ticket,True
+A wnaethoch chi ddarparu tocynnau bws i Benarth dydd Gwener nesaf?,transport_ticket,True
+S'mae? Gallwch chi ddim rhoi'r siwrne o deithio i Ffrainc yma?,transport_ticket,True
+Gofynnaf am docyn i deithio i Ffrainc; faint fydd y cost?,transport_ticket,True
+"Prawf am docynnau rheilffordd i Gymru o Lundain, os gwelwch yn dda.",transport_ticket,True
+Pwy sy'n gallu helpu mi i ddod o hyd i docyn rheilffordd i Glasgow?,transport_ticket,True
+Pwy sy'n gallu helpu mi i brynu tocyn awyr i Baris wythnos nesaf?,transport_ticket,True
+A wnaethoch chi ddim yn gwerthfawrogi prisiau tocynnau teithio i Paris?,transport_ticket,True
+Rhai o fi angen prynu tocynau tren i Gymru'r wythnos nesaf.,transport_ticket,True
+Prawf am docynnau i fynd i Barcelona trwy eu harchebion.,transport_ticket,True
+A wnaethoch chi mi weld pa faint y mae tocynnau i Rome yn costio?,transport_ticket,True
+"Dwi ishe gaiff tocyn awyren i Rydeil o Gaernarfon, os gwelwch yn dda.",transport_ticket,True
+"Shwmae, a fedr i brynu tocyn i deithio i'r Eidal yn hanner tymor?",transport_ticket,True
+"Ga i ddim digon o arian i brynu tocyn, oni allafiafi am ddim?",transport_ticket,True
+Rydw i eisiau prynu tocyn i deithio i Rome ar gyfer wythnos nesaf. A fyddai modd gwneud hynny yma?,transport_ticket,True
+A oes modd i mi brynu tocyn unigryw i Baris?,transport_ticket,True
+Prawf oedd eisiau prynu tocyn awyren i Baris heddiw.,transport_ticket,True
+Gallwch chi mi helpu i archebu tocyn lein i Baris?,transport_ticket,True
+A wnaethoch chi ddod o hyd i'r siop ticets Rheilffordd Cymru agosaf ataf?,transport_ticket,True
+A fedrwch chi mi helpu i archebu tocyn bus i Ffrainc?,transport_ticket,True
+"Gallaf i gael tocyn ar y trên i Abertawe, os gwelwch yn dda?",transport_ticket,True
+Ga i brynu tocyn awyren i Baris yn fuan?,transport_ticket,True
+Alla i mi ddysgu sut mae archebu tocyn teithio ar-lein?,transport_ticket,True
+"Gallwch chi fy ngweithredu tocyn i Baris, os gwelwch yn dda?",transport_ticket,True
+A wnaethpawd eich tocynnau teithio i'r Eidal yn barod?,transport_ticket,True
+Ga i ddim prynu tocyn trên i Llundain trwy'r we fan hyn?,transport_ticket,True
+A wnaethoch chi ddim penderfynu pryd yn union mae gen i angen tocyn teithio?,transport_ticket,True
+Hoffwn i archebu tocyn tren i Llundain am yfory.,transport_ticket,True
+"Ga i ddim yn siwr o ble rydyn ni'n mynd, ond a wnelo chi tiocynnau tren i Gymru?",transport_ticket,True
+Pwy sy'n gallu helpu mi i brynu tocyn trên i Birmingham yfory?,transport_ticket,True
+Pwy sy'n gallu helpu fi i archebu tocynau tren i Llundain?,transport_ticket,True
+Gallwch chi mi helpu i archebu tocynau tren i Birmingham?,transport_ticket,True
+Gallaf i gael gweld y tocynnau rheilffordd ar gyfer y daith nesaf?,transport_ticket,True
+Pwy sy'n gallu helpu mi i archebu tocyn awyren i Baris?,transport_ticket,True
+A wnaethoch chi gadw tocyn yn ôl i mi ar y trên i Fanceinion?,transport_ticket,True
+"Praehaeth yn fawr, gallwn i dderbyn tocyn i yr Alban yn awst?",transport_ticket,True
+"Ga i fawr o wybodaeth am deithiau i'r Alban, ac fel dwi isheuyu prynu tocyn, os gwelwch yn dda?",transport_ticket,True
+Ydw i eisiau prynu tocyn lein air i'r Alban; faint fydd y cost?,transport_ticket,True
+"Ga i brynu tocyn autobws i Abertawe yfory, os gwelwch yn dda?",transport_ticket,True
+"Pawb yn barod i fynd i Benygroes, a gallwn ni ddim penderfynu pryd iawn!",transport_ticket,False
+A oes modd i mi brynu tocyn ffordd i Rwsia trwy e-bost?,transport_ticket,True
+"Pob lwc, ga i dalu am docyn deithio i Rhufain yn awr?",transport_ticket,True
+Alla i gael tocyn lleiafrwydd i Aberystwyth eleni?,transport_ticket,True
+Gallaf i gael tocyn ar gyfer y trên o Lundain i Fanceis?,transport_ticket,True
+Hoffwn i archebu tocynau teithio i Barcelona fel rhodd pen-blwydd.,transport_ticket,True
+Gallaf i archebu tocyn lleiafswm i Baris yn fuan?,transport_ticket,True
+Dwi ishe gaiff tocyn i'r fflyd i Paris ar gyfer mis Awst?,transport_ticket,True
+A wnaethoch chi ddim yn ymuno â fi ar y trên i Abertawe yfory?,transport_ticket,True
+"Shwmae, pam na allwn i ddim dod o hyd i'r manylion am y tocyn bus i Gaerdydd?",transport_ticket,True
+"S'mae, rydw i eisiau bwcio tocyn i deithio i Barcelona fel siwrnai Nadolig. Gallafiaf yn helpu fi?",transport_ticket,True
+Rwy'n chwilio am docyn lein i Gymru ac rwy'n moyn gael rhestr o brisiau os gwelwch yn dda.,transport_ticket,True
+A wnaethoch chi archebu tocyn i'r tren i Abertawe eto?,transport_ticket,True
+Hoffiwn i archebu tocyn teithio i Barcelona cyn iawn.,transport_ticket,True
+Gallaf i gael tocynau i Baris ar gyfer y penwythnos?,transport_ticket,True
+Gallaf i gael tocyn i deithio i Ffrainc ar gyfer y penwythnos?,transport_ticket,True
+"Gallai i gael tocyn un ffordd i Baris, os gwelwch yn dda?",transport_ticket,True
+Gallaf i gael tocynau i'r tren i Llundain ar gyfer yfory?,transport_ticket,True
+"Ga i brynu tocyn teithio un ffordd i Lundain, os gwelwch yn dda.",transport_ticket,True
+Alla i fynd at y stansiwn reilffordd i brynu tocynau teithio i Birmingham?,transport_ticket,True
+Gallafiaf I archebu tocyn lleiaf ar y trên i Llundain?,transport_ticket,True
+Gallafiaf siopau tocynnau tren yn y stesion reilffordd newydd.,transport_ticket,True
+"Alla'i i gael tocyn i Athen, rhydw i eisiau mynd yno yn nechraich.",transport_ticket,True
+"Shwmae, dwi eisiau prynu tocyn i deithio i Abertawe bore ma.",transport_ticket,True
+"S'mae, ga i prynu tocyn awyren i Athen ar gyfer dydd Gwener nesaf?",transport_ticket,True
+Ga i ddim yn siwr os oes tocynau ar gael ar y trên i Ffrainc.,transport_ticket,True
+"Gallaf i gael cynigion am docynnau tren i Llundain, os gwelwch yn dda?",transport_ticket,True
+"Sylfaenol, hoffwn i archebu tocynau i Ffrainc am y Nadolig.",transport_ticket,True
+"S'mae, ga i brynu tocynau i'r Eidal, ac os gwelwch yn dda paham?",transport_ticket,True
+Ga i brynu tocyn bus i Aberystwyth heddiw?,transport_ticket,True
+Gallafiaf yn prynu tocyn i deithio i Baris yfory?,transport_ticket,True
+Pwy sy'n gallu helpu fi i brynu tocyn lleiaf posibl i Baris?,transport_ticket,True
+A wnaethoch chi ddim penderfynu ar y tocynau eto? Hoffwn i brynu un i Athen.,transport_ticket,True
+Gallaf i gael tocyn i deithio i Baris yfory?,transport_ticket,True
+"S'mae, hoffwn i archebu tocyn teithio i Ffrainc am wythnos nesaf.",transport_ticket,True
+Sdim yn siwr os galla i gael tocyn trên i Wrecsam cyn hir.,transport_ticket,True
+Rwy'n chwilio am docynnau rheilffordd o Lundain i Fanceinion. A wnaethoch chi mi helpu?,transport_ticket,True
+Pawb yn gwneud cais am docynnau i Baris yfory!,transport_ticket,True
+"Siaradwch â fi am docynnau teithio i Sbaen, os gwelwch yn dda.",transport_ticket,True
+"Sylwch, a wnaethoch chi ddim penderfynu prynu tocyn i'r Uned Sanctaidd eto?",transport_ticket,True
+"Croeso, a fedrwch chi mi helpu i ddod o hyd i docyn lein i Sbaen?",transport_ticket,True

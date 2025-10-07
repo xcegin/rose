@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Qoyun ki, bütün günü əzmələrə qulanaq. Bu axşam da audiobook dinlənək. Hangi mövzu seçmirsiniz?",play_audiobook,False
+Uğurla işdən sonra evimə gedib rahatlaşmaq fikrimdə oldum. Audiobook dinləmək əbaddır. Bəlkə də sizə bu barədə tövsiyələr verəsiniz?,play_audiobook,False
+Dünən eşitdiyin kitabın audio versiyasını tapmaq mümkün müdür? Məndə qeyd olunmuşdur.,play_audiobook,True
+"Dünən eşitdiyim o əsəri (adını yazın) yeniden dinləməli söhbətim var. Əgər mövcuddirsə, onun çıxmasına nail olunacaqmı?",play_audiobook,True
+"Audiobooklar çox maraqlıdır. Yaratıcı olun və mənim üçün hər gün yeni bir audiobook seçin, sızılmağa təşvik edirik!",play_audiobook,False
+"Salam! Audio kitablarda maraqlıyam və yeniləri eşitmək üçün hədəf kimi olanlarınız var mı? Məsələn, Azərbaycan ədəbiyyatından ya da dünya klassikalarından?",play_audiobook,False
+"Audiobook oxumağı maraqlıdırım. Bu gün hansı kitab seçmək olar? İstərdim ki, həm dramlı, həm də ağıllılıq dolu olsun.",play_audiobook,True
+"Xanım/Qadın, cavabdeh, hörmətli, pulsuz audio buklar var mı? Mən səyahətdəyam və ya sadələrə işləmək xoşbəxtliyimi artıracaq.",play_audiobook,False
+"Audio buk istifadə edilərək dinlənəndən sonra sizə xidmət göstərə bilərdim. Hamil olmaq olarizmi ki, hazırda bir audio buk oynatmağa başlayım?",play_audiobook,False
+"Bunu oxuyarkən, özümə uyğun olan bir şey tapa bilmirəm. Əgər var idisə, maraqlanan biri kimi bütün cavabları eşitmiş olsam, heç vaxt tapanmaya bilərdim. İnanılmaz deyilmi? İstərinsə, üzvlərinizi mənim üçün dinlənənlərlə paylaşırsanız minnaddarlıq edərsiniz.",play_audiobook,False
+"Deyin, xidmətlərinizdə audio kitablar var həyatımmı? Əgər varsa, necə tapa və oynatmağa başlamaq olarıb?",play_audiobook,False
+"Yaradıcı tərəfdən yüklenilmiş audiobook üzrə, bu kitabı daha sakitləşdirici formada dinləmə imkanı verirsizmi? Ya da birbaşa dinləməyə başlayırsız?",play_audiobook,True
+"Üzən müştəri kimi, ətrafımda olan insanlara hər zaman oxuduğum kitabların izahlarını veririk. Bu səbəbdən mən də audio bukları dinləməkdən xoşuadır. Eyni zamanda, yadda saxlanılması çətin olduğundan, bu kitabı qulaq asmamızın mümkününü yoxlayırıq. Bəzi kölgələr varsa, sizi bilgiləndirmək niyyətindəyəm.",play_audiobook,False
+"(Qolunda əlyazma ilə) Bu audio buku sınanır, keçmişdir, möhtəşəmdir! Yığışa-yıxşa olmuşdur, yenidən çalmanı xahis edirəm, hansı versiya var?",play_audiobook,True
+"Sizin obyektiviniz mənim üçün audio kitabların faydalıdırliyi deməkdir. Bu səhteri oyndurun, xüsusi ilə də Azərbaycan dilindəki ədəbiyatı.",play_audiobook,False
+"Bu gün axşam sessiyasında ətrafımızda audio book sesindən keyfiyyətli vaxt keçirmək niyyətindəmişik, bu barədə fikriniz nədir?",play_audiobook,False
+"Deyin, hansı audio buki oynamaq sizin üçün mümkündür? Mən də seçiminizi bilmək arzulayıram və ehtiyacım var ki onu dinlayın. -- (Tell me which audiobook you are able to play. I would like to know your choice and need to hear it.)",play_audiobook,True
+"Deyin, cavabdeh kimdir? Mən səhərətrafı yol gedib audiobook dinləmək üçün vaxt tapmaq çətinləşdiyimdə, ona kömək etməli olacam.",play_audiobook,False
+"zcə, hansı audiobook daha yaxşıdır: ""Küçük Prens"" yoxsa ""Simsar""? Yüklenməsi asan olan biri seçməyimi məsləhət verərdiniz?--",play_audiobook,True
+"Yaradıcıları hörmətləşdirsinlər, ətrafdakılar sakitləşdirici audio buk oxumalarını təmin edin. Yenidən başlamağa razıdırsam, sizə müştəri kimi göstərənlərdən biri olacam. -- (Let the creators be respected, ensure that those around them have a soothing audiobook being played. If I agree to resume, I will show myself as a customer.)",play_audiobook,False
+"Qeyd edin ki, biz gələcəyi daha yaxından görmək üçün ona ehtiyacımız olduğunu düşünürük. Audio buklar yeni dünyanı yenilə açır. Buna görə, sınızdan mənim audio bukları eşitməyim üçün bir göstəriçli almağı arzuladım. Sizə nə tapmaq olar?",play_audiobook,False
+"Məsələn, ""Uğur"" adlı kitabınızın audio versiyasının oynanmasını xahiş edirik. Bütün mövzusunu qoruyub saxlanmaq vacibdir. -- (We kindly request that you play the audio version of the book “Success”. It is important to preserve all its themes.)",play_audiobook,True
+"Audio kitabi başlatmağın necə olduğunu bilmirəm. Əgər oynamaq üçün kömələriniz varsa, çox şükürlüyüm.",play_audiobook,True
+"Sizdə möhtəşəm audio buk kolleksiyası olduğunu eşidib xörüklü oldum. Məsələ budur ki, yalnız qeyri-rəsmi vaxtlarda dinlƏy biliram – bu səhər üçün bir şey tapa bilsiniz?",play_audiobook,False
+"Dünən gecə çox yorğun olduğam, belə ki, əksinə tualetimdən çıxmama necə nail ola bilərik? Kitab oxuyurusam və bu məni rahatlandırmağa kömäk edir.",play_audiobook,False
+"Audio buk tapın, bəs maraqlı və ürəyi qıcıq olan biri olsun, məni sakitləşdirsin.",play_audiobook,False
+"Xahiş edirəm, sadalanan audio buku başlatmağı unutmayın – ""Ustad va Sifariş"". Vaxt göstərin!",play_audiobook,True
+"Xahiş edərsiniz ki, mənim üçün bir audio buk oynatın? Bu gecələr sakitliyin əlavəsi olacaqdır.",play_audiobook,True
+"Audiobook oxumağa maraqlıyıq, xahiş edirik başlayın. Hangi kitabdan isdəyirsiz bilmirəm, siz seçin.",play_audiobook,True
+"Bunu eşitmək qəlbi sakitləşdirir, ya da daha çox enerjisi var? Audio book seçmək lazım olurdu.",play_audiobook,True
+"Audio kitabi başlatmaq üçün necə başlayacağımı bilmirəm. İstifadəçi arxivindən kitab tapdıqda, onu oynatmağa necə nail olağam? Bağlamanıza dərc olunacaqm.",play_audiobook,True
+"Uğurlar xatırlamaqla, audio book çalarını yüksəltdik. Xüsusi olaraq, daxili parlaqlığı olan klassik əsliyləri izləyin. Bütünlüklü şeirlərdən ""Nusxi Kitab""ı dinlənə bilsiniz mi?",play_audiobook,True
+"Yaradıcı ol, baxın, bir audio buk tapmaq mümkün müdür? İstərdim sənizlə birlikdə oxusunuq. Əgər varsa, başqa necə etməliyik?",play_audiobook,True
+"Sizin studiyada yaxşı audio book-lar var. Beləliklə, mən sizinlə anlaşmağa çox üstün hövqələndim. Hədəsini arzulayıram - “Şah Şirli”ni sənaşın.",play_audiobook,False
+"Sizinlə audio kitap paylaşmağa razıdırsınızsa, “Uluğ Şah İsmayılovun” şeirlərini oxuyurdunuz? Bu kitab haqqında heç nə düşünmürsünüz mü?",play_audiobook,False
+"Dostum, sən məndən başqa heç kimin audio book-u tapan yeri yoxdur. Sən mənim üçün qulağa alıb “Leyli və Məcnun” kitabını oxuyur musalar?",play_audiobook,True
+"Dünən axşam keçirdiyim vaxtı qeyri-adi formada keçirmək istəyim vardı. Bir audiobook dinləmək haqqında düşünürəm. Sən maraqlansaydı, bəzi variantları göstərəcəyin.",play_audiobook,True
+"Dünən səhər keçirdiyim zamanın mövzusunda bir audio kitab tapa bilərdim. Səyahət, tarix, ya da biografiya – mənim üçün vacibdir. Tərəfdar olursanız, düzgün seçimimi siz tizamlayırsınız.",play_audiobook,False
+"Sizin səsləri ilə kitablarınızı eşitmək həmişə xoşagəlməsi olub. Bütün kitablarınızdan seçilmiş olanları dinləmək imkanı varsa, mənim üçün də çox vacib olardı. Qeyri-rəsmlə əlaqə saxlayırıq, ona görə də hər hansı formada deyerləşdirmək olar.",play_audiobook,False
+"Uğurlu iş günündən sonra həm də müraciət etməyin, marağımda olan bir аудиоkitabı dinlənə baxa bilərdim. Nə var?",play_audiobook,True
+"Audiobook oxumağı necə başlayacağımı öyrəndim, hansı audiobooks mənim üçün uyğun olacağını maraqlanmaq istərdiniz?",play_audiobook,False
+"Sizə açıq şəkildə soruşuram: Bu gün axşam özünüzü rahat edərkən bir аудио buk oxuyun. Əgər bələd olunursa, mən də iştirak edim.-- (I’m asking openly: While you relax this evening, read one audiobook. If possible, let me join too.)",play_audiobook,False
+"Necə olur, biz audio bukların apardığını bilirikmi? Eyni zamanda, hansı janrlarda daha çox mövcüdür?",play_audiobook,False
+"Sizin studio üzvü olacam, amma öncə audiobook olan materialınız varsa, onu dinləmək hörmətimdir.",play_audiobook,False
+"Sizə cavab verin, axırıncı audio buk necəsiydi? Məndə dinlənmaq vacibdir.",play_audiobook,False
+"Bu gün səhər saatlarında sadəcə süküntüləndiyi halda, kitabın adını dəqiqliklə qeyd edib audiobook-u başlatmaq üçün kömək edin.",play_audiobook,True
+Bunu yazanda keçən ilki kitabınıza baxış gedilib. Yeniden dinləmək kimi çarlaşdırılacaqmı? Ən azından sonuncu versiyasını paylaşırdızsa müştərinə layiq olunardınız.,play_audiobook,False
+Səni mənə bu audio bukunu oxutmağı xahiş edirəm. Bütün gecikmələrə qulaq asmaq istəyirdim.,play_audiobook,True
+"hiş edirsiniz ki, müziklərə ehtiyatlı surətdə audiobook çalın. Bu gecə rahatlaşmağa çalışırvam, ona görə də səsin az yüksək saxlayın. --",play_audiobook,False
+"Bu gün axşam audiobook ilə vaxt keçirmək fikri varım. Sizi bu fürsata dərc edirsinizsə, çox şükürlüyümüz olacaq!",play_audiobook,True
+"Uğurlarınız olsun! Kitabınız haqqında heç vaxt tökmürmüsünüz. Mənə yalnız bu kitabın faylını göndərə bilərsizmi? Yada, necə yükləmək olar?",play_audiobook,False
+"Bu audio bukla bağlı olan mövqedən danışırıq: Ən yaxşı çıxarışı necə tapa bilərəm? Sonda, oxuyub dinləmək imkanı verirsə, müştəri kimi min nəfərdən biri olaraq sizdən xahiş edirik.",play_audiobook,False
+"Mən səni eşitməyə maraqlandım və bu kitabın oxumağını çox istərdim. Əgər mümkündirsə, sənətini başqa bir yolla bölüşmək üçün kitabı çıxartmağı xahiş edirəm?",play_audiobook,False
+"Məsələ budur: Bəribahda audio buk quraşdırırıqlarmış, yaxşılaşırmı? Yaxud belə bir variant var mı?",play_audiobook,False
+Audiobook oxumağı necə başlayacam? Yaxşı olardı eyni zamanda mənim üçün oynamaq üçün sizə təklif etməsiniz.,play_audiobook,True
+"Audio buk ilə maraqlıyıram, hansı kitabları tapdınız və ya önündən keçən var mı? Əgər varsa, onları eşitmək arzulayırdım.",play_audiobook,False
+"Mən bir audio kitaba qulaq asmaq istəyirəm. Əgər mümkündirsə, mənə kömək edərdiniz? Hangi kitabları təklif edirsiz?",play_audiobook,True
+Qruplarımız üçün səhəri axşam görüşümüzdə bir audiobook çaşdırıqlamağınızı xahiç edirik. Məlumatları göndərəndə hörmətli mövzusunu unutmayın.,play_audiobook,False
+"Bu audiobook'un bir növünün ən yaxşı hissələrə uyğun olan sürətini dəyişim imkanları varsa, bəyənərdim.",play_audiobook,False
+"Audio buk ilə maraqlanır və onu eşitmək fürsətini necə əldə etməyim barədə fikirlərinizi hörmətlidirsinizsə, çox şükür olacam.",play_audiobook,False
+"Sizinlə bağlı audio bukları çox sevirəm. Əgər varsa, bütün mövzusunu paylaşa bilərsinizsə şanslı olağam.",play_audiobook,False
+"Əgər mümkündirsə, mənə bu audio bukun başqa bir nəsəsi (variantı) oxuta bilər misin? Mən hələ də gümanam ki bütün variantlarımı oxumuşam.",play_audiobook,True
+"Yaradıcı olanların yaratdıqları romanlara baxılmayıbsa ağılsızlığına yenidirik. Audio buk formatında oxu bacarır samimi olsanız, bunu çox dəyərərləyərdim.",play_audiobook,False
+Sizdə nəfəsli bir əsər var və ya hədəf mövqedədir? Bir audiobook seçmək vacibdir.,play_audiobook,False
+Baxışım açılıb. Sizin arxivinizdən bir audiobook başqa heç nə görmüram. Audiobookları necada yükləmək olar və ya sizə yardımçı ola bilər misiniz?,play_audiobook,False
+"Xahiş edərdim, yüngül lövhədə (tablet) audio kitablara nail ola bilsəm. Hangi variantları tövsiyə eləsiz? İstər-istəmirsiz mənə bir neçə seçimi göstərmək?",play_audiobook,False
+"Siz də audio kitabların sevimlisinizsə, bu ilki ""Kitab Sevgisi"" festivalında yenilənmiş bir kolleksiya hazırlayırdınız. Bizi bilgiləndirin!",play_audiobook,False
+"Yaradıcıya mesaj göndərdim: ""Necə olur audiobook oynatmaq üçün?"" Çevrimici ədavət cavabını gözləyirəm.",play_audiobook,True
+"Sizdə pulsuz audiobook var mı? Əgər varsa, necə yükləmək olar? Veya sadəcə, müzik kimi oynatmaq üçün mümkün müştəri mövcuddur?",play_audiobook,False
+"Sizdə olan audio bukları arasında hansı biri varsa, onu yenidən başlatmağım mümkün müdür? Mən artıq bir az oxunub getmişdim.",play_audiobook,True
+"Uğurluq olaraq, kölgələrdən uzaqlaşdıqdan sonra süzülən bir audiobook hövzəsi ilə uğursuzluqlardan keçirmək artıq mümkündür?",play_audiobook,False
+"Qeyd edirik ki, bu ilin fevral ayında müəssəsində audio book proğramının başlaması planlaşdırılır. Əgər sizdə minatiliyizsə, ərizənizi göndərə bilərsiniz: [email protected]",play_audiobook,False
+"Mən bir audio buk oxumağı istəyirəm. Yaxşıdırsa, müraciət etməyim? Sizinlə birlikdə eşidirmək üçün maraqlıyam. -- (I want to listen to an audiobook. If it's okay, can I make a request? I am interested in hearing it together.)",play_audiobook,True
+"yin ki, hara gedib audio bukları ala bilərəm və ya necada pulsuz şəkildə yükləyim? Mən uzun həftələrdir oxumaq üçün gözlərimdə sakitləşdirici bir şey var.--",play_audiobook,False
+"Baxır, bu audiobook-u yenidən çaşdırıram, sadalanan bütün bölümləri təkrar çalmağa nail ola bilərdimmi?",play_audiobook,True
+"Bir neçə saat uduzmağı planlaşdırırıyam, bu gün axşam bir audio buk başlaymaq olar? Hangi kitabı seçməliyik?",play_audiobook,True
+"Mən bir audio kitaba qulaq asmaq istəyirəm. Yaxşı olardısınız mənə ""Ümid"" kitabını oxumağı təklif etmək?",play_audiobook,True
+"urlarınız olsun! Audio buklar hazırlayanlara minnət edirik. Xüsusi olaraq, ""Gün Zümrüdü"" romanı ilə maraqlıyıram. --",play_audiobook,False
+Bunu dinləməkdən ədalətindən keçin. Bu audio bukda söhbət nədir? Qısacası açıqlayın.,play_audiobook,False
+"Buna baxılırsa, bəribərindəki audio bukdan köklü fərqli olduğunu görürəm. Mümkün olduğunca tez özüylə müzakirə edin və sığınmadan sonra çətinliklərə maneəsiz cavab verməyin.",play_audiobook,False
+"Əgər mümkündirsə, hələlik audio book'dan başlamaq üçün başqa variantları var? Yenidən başlanmağı izavırım ki, tərzi mövcuddur.",play_audiobook,True
+Bu audio buku dinlənəndən sonra fikrinizi mənimlə paylaşmağı unutmayın. Qoyduğunuza görə minnacımdır-- (Don't forget to share your opinion after listening to this audiobook with me. Thank you for that.),play_audiobook,False
+"Sizdə yaxşı bir audiobook kolleksiyası var demisiniz. “Leydi Makbett” kitabı haqqında baxa bilärmisin? Əgər varsa, müraciət edin.",play_audiobook,False
+"Bir neçə gündۇر audiobook dinləmirəm, amma maraqlanırığımdır. Sizi xahiş edirəm, hələ ki, yüklədiyin son kitaba geri dönüb dinləməyə başlamasınız.",play_audiobook,True
+"Heyatımda böyük bir uğuru tapmaq üçün çalışıram. Bu kitab mənim mövqeyimə daha güclü gələcək. Başqa insanlara da tərif edilə bilsin, deməsində mənə kömäk edin. Kitabı paylaşa bilersizmi?",play_audiobook,False
+"Qeyd edin ki, bu gün axşam saatlarında audio kitaba qulaq asmağa vaxtım var. Yaxşı bir hiss etməli olduğuma inanğımla, hansı kitabı seçməliyəm?",play_audiobook,True
+"Deyin ki, necə audio buk faylı yükləməyim mümkün olduğundan, ya da sizin qoyduğunuz playlistdən seçib dinləyim.",play_audiobook,False
+"Niyəsən bir audio buk apardığını düşünürsün? Sənə göndərə bilərdim, amma daha yaxşıdır ki, sən özünün olanını çaldırıq. Qoy bir neçə saat audio buk dinlənək.",play_audiobook,False
+"Bir neçə saat boyunca audiobook ilə bağlıdır, siz də bu uğrumu bəyan etsəniz yaxşı olar. Məhz bunu müştəri kimi görmək istəyim var.",play_audiobook,False
+"Ürəyimdə sakitləşdirici bir şey dinləmək fikrimdə oldum. Əgər mümkündirsə, kitab oxumağı təklif edirsiniz. Hangi kitabı seçməliyik?",play_audiobook,True
+"Qoyun ki, hələ başqa audiobooklar var. Sadalananlara görünən, sizinlə bağlı olan bütün audioları çağırsanız yaxşı olardı. Sizi dinləməyim çünsə nələrə ehtiyacım var?",play_audiobook,False
+"Bir azərbaycanlı alıcıya uyğun yaxşı bir audiobook tapa bilərmi? İstərdi ki, narahat olmayaraq dinlayın, belə ki, hər şey sırasından başa getsin.",play_audiobook,True
+diobooklarınızı paylaşmaq üçün bir platforma tövsiyə edin. Çünki bu gün çox çalışmışam və səsli bir kitaba qulaq vermək xoşum gəlir.--,play_audiobook,False
+"Audio buk dinləmək üçün bu cihazı seçdiyimdə, sizin tərəfindən də tövbe olmasını arzulayıram. İstifadə edin.",play_audiobook,False
+Sizdə möhtəşəm bir audio buk var deməsini hövüm edirəm. Mən onunla maraqlanır və onu eşitmək fikrindəyəm. Oynatmağı necə başlamağımı öyrədib mənim üçün bir hissəsi yaratıramısınızsa çox şükür edərdim.,play_audiobook,True
+"Necə eliyərik, bu audio buku başqa platformada tapa bilərdimmi? Veya siz özünüzdə yüklüdirsəniz mənə göndərin.",play_audiobook,False
+"Necədir, sən kitablar dinlər misin? Məndə çox vaxt boş zamanım var və bir audiobook ilə məhşərd olurdu. Yaxşı olanı tapmağına nail ola bilərdimmi?",play_audiobook,True
+"Salam! Sizi hövdləndirirəm ki, sizinlə birlikdə söhbət etsəniz. Bu dəfə o qədər yaxşı bir audio kitaba baxmayaraq, yenidən dinləmək fürsəti verərdinizsə sevinərdim.",play_audiobook,True
+"Deyin, bu gün hansı audio kitabı oynamağa hazırısınız? Mən maraqlanır və sızı daşınacaqam.",play_audiobook,True
+"Sən kitab oxuyanda mən də qulaq asıram, nə oxuya bilərsinizsə hörmətli dostum. Audio buk dinləmək istərdim.",play_audiobook,True

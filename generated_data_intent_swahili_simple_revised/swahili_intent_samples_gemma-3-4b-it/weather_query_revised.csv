@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Sina haja ya kuenda nje kidogo, lakini ninataka kujua kama kuna harufu mbaya kutokana na hali ya hewa. Asante!",weather_query,True
+Ninaenda nje lakini si najui kama kuosha dawa zangu. Halijeli hali ya hewa imekuwa ndefu?,weather_query,True
+"Samahani, una taarifa kuhusu hali ya hewa leo? Ninahitaji kujua ikiwa kuna haraka.",weather_query,True
+Nimeenda kuchukua mapenzi lakini bado si najui kama ni sahihi kuondoka au la kuvutia. Tafadhali nione hali ya mbili kwa saa ijayo.,weather_query,True
+Ninatarajia kusafiri kwenye pwili yetu. Inaweza kuvuma upepo au mvua? Nisaidie kutufuatilia hali ya hewa.,weather_query,True
+Nataka kujua ikiwa kuna uwezekano wa mawimbi ya am tiba kwa ajili ya mambo mengine.  Je unajua hali ya angani?,weather_query,True
+"Sijui lini nitakutana na wewe, ila tafadhali onyesha hali halisi ya hewa leo ili tuweze kufanya maombi yetu pamoja. Asante!",weather_query,True
+Leo hali gani? Ni ya jua au mvua?,weather_query,True
+"Habari! Ninaenda kuchoma nyama, lakini najiuliza ikiwa itakunywaga mchana. Tafadhali onyesha hali ya hewa.",weather_query,True
+"Samahani, unaweza kuniambia hali ya hewa leo ni vipi?",weather_query,True
+"Habari za asubuhi/mchana/jioni! Ninafurahi kuuliza… Je, upepo unacheza vipi leo? Na pia, baridi siyo nyingi kuliko kawaida?",weather_query,True
+Habari za asubuhi? Japo hali ya hewa leo ni gani?,weather_query,True
+Ninajifunza Kiswahili na ninataka kujua jinsi wa kuelezea hali ya hewa katika lugha hii. Unaweza kunieleza mambo muhimu?,weather_query,False
+Ni muhimu kujua hali ya hewa ili kuandaa safari yangu. Niangalie hali ya hewa katika eneo lako na niny сообщите мне.,weather_query,True
+Nahitaji kujua ikiwa kesho itakurupuka au la? Tafadhali niambare hali ya hewa.,weather_query,True
+"Samahani, unaambiwa hali ya hewa jana ilikuwa ipi?",weather_query,True
+Nina wasiwa kuhusu safari yangu kesho. Unaweza kuniambia upepo unavyoendelea na ikiwe kuna mkia?,weather_query,True
+Ninaenda nje lakini nina wasiwasi kuhusu jambo moja; kuna upepo wa polepole mtaa?,weather_query,True
+"Samahani, je klima yetu leo ni vipi? Nina tafuta habari za hali ya hewa.",weather_query,True
+Leo hali gani? Ni siku ya mvua ama kavu?,weather_query,True
+Natuhumi kama huoni joto sana. Ungezipata majeraha au kuvaa vito vya baridi?,weather_query,True
+"Nimefurahi sana siku hii, je, halikuwa nzuri kwa wengine pia?  Hali ya hewa vipi upande wa pwinge?",weather_query,True
+Nimeamua kwenda nje lakini si nafahamu hali ya hewa. Tafadhali nionifie ikiwa kuna upepo au amani.,weather_query,True
+Ninaenda nje kidogo. Tafadhali nione hali ya anga ili niseme kingine.,weather_query,True
+"Samahani, je klima yetu ni ipi leo? Nina tafuta safari.",weather_query,True
+Sina nia ya kuishi nyumbani leo. Nafikiria kutumia wakati nje. Je hali ya hewa itakuwa nzuri sana?,weather_query,True
+"Samahani, je unasema hali ya mvua au joto siku hii? Nakitafuta habari za hali ya hewa.",weather_query,True
+"Samahani, je kuna mvua leo? Nataka kujua ikiwa ni sahihi kuenda nje.",weather_query,True
+Ninafurahi sana sasa hii saa. Unaweza kunielezea hali ya hewa yako halisi hivi sanii?,weather_query,True
+Ni muhimu sana kujua hali ya hewa ili tuweze kupanga shughuli zetu.  Hali ya hewa imekuwa ipi hivi sasa?,weather_query,True
+"Mpenzi wangu, unazungumza jinsi hali ya hewa ilivyokuwa jana? Nimefurahi kukutana nayo.",weather_query,True
+Nahitaji kujua hali ya hewa kwa kesho. Tafadhali nifikishie taarifa.,weather_query,True
+Ninachota mbuni kwa ajili wa mazoezi yangu ya kuendeshea simba. Je kuna upepo au nyuzi zilizo juu sana?,weather_query,True
+"Samahani, je kuna harufu za aina gani leo? Angali dawa za kupiga mchomo zitasikia?",weather_query,True
+"Nimeamua kupanda miti kesho, nashauri kuelezea hali ya hewa ili nijue kubeba kilichobaki kidogo. Unaweza kuninunulia habari?",weather_query,True
+"Je, kuna tetema au upepo mkubwa angani? Ninaridhika na habari za hali ya hewa.",weather_query,True
+Nina tafuta habari za hali ya hewa kwa mkoa wa Mombasa. Unaweza kunisaidia?,weather_query,True
+Nimeenda nje lakini haelewi ni kuosha au la. Tafadhali onyesha hali ya hewa kwa maombi.,weather_query,True
+"Mimi na familia yangu tunatuma barabara kwenda Mombasa. Je kuna uwezekano wa kupata mawio? Na ikiwa ndivyo, ni ngapi?",weather_query,True
+"Nakipiga simu kutoka [Location], ninataka kujua hali ya anga. Ni angavu ama yaang’aa?  Ni muhimu kwangu kabla hujaanza kazi.",weather_query,True
+Ninajifunza Kiswahili na ninaota kuhusu hali ya ankara. Je unaweza kuanzisha mwangaza wa jua?,weather_query,True
+Nataka kupanda moto wa chakula cha usiku. Je hali ya hewa imekuwa nzuri siku yetu?  Tafurushaje?,weather_query,True
+Ninachojaribu kufanya huonekana vibaya kwa sababu ya hali ya hewa. Unaweza kuniambia hali ya angani sasa hivi?,weather_query,True
+"Je, hali ya hewa katika eneo letu imebadilika kote mwaka? Tunaweza kupata habari za sasa?",weather_query,True
+Unaelewa hali ya hewa nzuri sana leo! Unaweza kuniambia zaidi kuhusu harufu ya unyevu?,weather_query,True
+Leo hali gani? Ni siku ya mvua ama joto?,weather_query,True
+"Mimi na watoto wetu tunataka kutumbuizana kwenye bustani, lakini lazima twijue hali ya hewa kabla hatupelekele.",weather_query,True
+Je hali ya hewa imekuwa nzuri hapa karibuni? Nimefurahi kusikia kutoka kwenu.,weather_query,True
+Nahitajibu safari kwenda kijiji. Tafadhali nionifie hali ya hewa huko kwa maelezo zaidi.,weather_query,True
+Nimeenda nje lakini haelewi kama naitokea au la. Tafadhali onyesha hali ya hewa.,weather_query,True
+Mimi nataka kujua hali ya hewa katika mwezi huu. Kuna ongezeko la joto?,weather_query,True
+"Samahani, je kuna mawaka leo? Naelekea kwenda mbali na ungependa nijue hali halali.",weather_query,True
+Leo hali gani? Jambo bongo! Naitwa [Your Name]. Nakwenda nje na ninaelekea kuchukua vitu lakini najiuliza kama kuna mvua au joto sana. Asante sana.,weather_query,True
+Naomba taarifa kuhusu hali ya hewa kesho – itakuwa mvua nini?,weather_query,True
+Ninaenda kukula chakula cha mbizi. Je hali ya hewa imefaa kwa kukuwka nje?,weather_query,True
+"Samahani, je kuna harufu ya chumvi hewani? Inafikiria kuwa pwili?",weather_query,True
+"Nina waswa na mpendwa wangu, lakini haelewi kama nisaidiwe kuhusu hali halali ya hewa.",weather_query,True
+Nitatelephoni sana na ninataka kujua hali ya hewa katika eneo ambalo wewe uko. Asante!,weather_query,True
+"Ninajifunza lugha ya Kiswahili, na ninataka kujua jinsi wa kuuliza kuhusu hali ya hewa kwa kweli. Unaweza kuninunulia mifano?",weather_query,False
+"Nimeanza safari mapema sana, na najiuliza ikiwa kuna upepo au siyo. Tafadhali nijaribu.",weather_query,True
+Ninachojihusisha na biashara yangu huathiri sana hali ya hewa. Unaweza kuanzishiambia kuhusu hali yetu sasa?,weather_query,True
+Nahitaji kujua ikiwa kesho itakuwa joto au baridi sana ili kupanga safari yangu. Tafadhali ni habari ya hali ya hewa?,weather_query,True
+"Nimeamua kuchukua pikipiki, lakini najisita kuliko hali ya anga. Unaweza kuninena?",weather_query,True
+"Je, ni baridi sana nje? Tafadhali nionifie joto la sasa.",weather_query,True
+Nina safari mapema kesho. Je wewe una taarifa kuhusu hali ya hewa zijazo? Naitikia kuandaa vitu vyangu.,weather_query,True
+Samahani dada/dada mkuu. Tafadhali niseme hali ya hewa leo hapa karibu? Ninahitaji kujua ikiwa ni nzuri kwa safari yangu.,weather_query,True
+Nimeenda nje na ninaanza kupoteza nguvu. Hali halisi ya hewa imekuwa kama ipi?,weather_query,True
+Ninataka kujua ni jinsi gani hali ya hewa nchini humo kwa wale wanaoishi pale. Tafadhali onyesha hali halali.,weather_query,True
+Ninatafuta habari za hali ya hewa kwa safari yangu kesho. Je una taarifa yoyote kuhusu saa moja baadaye?,weather_query,True
+Nataka kujua ikiwa mchana huu utakuwa wa baridi au moto. Tafadhali onyesha habari.,weather_query,True
+"Samahani, je kuna harufu za mawingu? Unaweza kuniambia hali ya hewa leo?",weather_query,True
+"Ninataka kuandaa piknik, na unastipia iwapo ndoto nzuri kwa kufanya hivyo leo? Anzaeni na hali ya hewa.",weather_query,True
+"Samahani, je klima inaongea kuhusu hali ya hewa leo? Nitataka taarifa za hapa Nairobi.",weather_query,True
+"Samahani, je kuna mawaka leo? Naweza kujua ni jamani kiasi guti?",weather_query,True
+"Samahani, je kuna harufu ya mawingu? Na hali halali ni vipi leo?",weather_query,True
+Unajisikia vizuri? Jambo na hali yako ya asubuhi?,weather_query,False
+Leo hali gani? Jambo! Nahitaji kujua hali ya hewa leo ili nijue ni nakuosha nguo.,weather_query,True
+"Nimeamua kwenda nje, lakini si nafahamu hali halali ya hewa. Unaweza kuniambia jinsi ilivyo leo?",weather_query,True
+Nahitaji taarifa kuhusu hali ya hewa huko Dar es Salaam. Je una habari za sasa?,weather_query,True
+"Samahani, je kuna harufu za aina gani leo? Angali dawa cha jua ni nzuri au la kutisha?",weather_query,True
+"Nimefurahi kusikia kuwa hali ya hewa ni nzuri katika eneo lako. Tafadhali niseme, ni digrii ngapi zinazoshuhudia ukweli wa baridi/joto?",weather_query,True
+"Nimeamua kupitia mitungi, lakini siamini habari zilizotangazwa. Je una taarifa za hali halali sasa hivi?",weather_query,True
+"Samahani, je kuna mvua au joto sana? Nataka kupata habari za hali ya hewa kwa safari yangu kesho.",weather_query,True
+"Ninaenda nje, naomba nijue hali ya anga - ikiwa tayari ama si tayari.",weather_query,True
+"Ninachonga, na nakumbuka kwamba hali ya hewa ilikuwa nzuri jana. Je, bado itabaki hivyo?",weather_query,True
+Leo hali ya hewa vipi? Nina wasee kuhusu safari yangu kesho.,weather_query,True
+"Mimi napo fikiria kuchukua mchana wa kucheza mpira wa kikapu. Halikati hiyo, unaofya hali ya hewa nyumbani yetu?",weather_query,True
+Nina wasiwasi kidogo juu ya baridi. Tafadhali niangalie hali ya hewa na nione ikiwa itakuwa tele kama hivi sasa.,weather_query,True
+"Ninaenda kupitia mto, je, halikuwa na maji mengi au laini? Hali ya hewa ilivyotangulia imekuwa wasiwasi.",weather_query,True
+Naomba angalia hali ya hewa kwa wiki ijayo.  Je utaweza kunipa watazamia?,weather_query,True
+"Nataka kupanda mbuyu kesho, lini itakuwa wema? Unaitikia habari njema kabla ya safari yangu?",weather_query,True
+"Nahesabu kipimo cha baridi ili kuandaa mavazi yangu, unaweza kuanzisha hali ya hewa sasa hivi?",weather_query,True
+"Je, kuna mawingu mengi leo? Tafadhali niambare habari za hali ya hewa.",weather_query,True
+Mimi ninakwenda kukula chakula cha mbizi. Je hali ya hewa itakuwa nzuri huko? Nakumbuka kwamba...,weather_query,True
+Nina wasafiri kutoka mjini Nairobi na ninataka taarifa kuhusu hali halisi ya baridi hapa jijini.,weather_query,True
+Ninatafuta habari za hali ya hewa kwa safari yangu kesho. Unaweza kuninunulia taarifa?,weather_query,True
+"Samahani, je kuna harufu za aina gani leo? Angalia hali ya hewa na nifahamie.",weather_query,True
+Ninajifunza lugha ya Kiswahili. Unaweza kuniuliza kuhusu hali ya hewa kwa njia tofauti?,weather_query,False
+"Ninaenda nje, nafikirie jambo la kwanza - hali ya anga imekuwa ipi hivi sasa?",weather_query,True
+Unajiona siku itakwisha vipi? Ninahitaji kupanga harakati zangu.,weather_query,True

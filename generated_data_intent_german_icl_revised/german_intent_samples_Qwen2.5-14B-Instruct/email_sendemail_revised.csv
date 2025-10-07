@@ -1,0 +1,101 @@
+text,label,passed_revision
+verfasse eine kurze informationsemail an alle beteiligten teilnehmer zur kommenden konferenz,email_sendemail,True
+stelle sicher dass ich eine kurze mail über unser nächstes meeting verschicke,email_sendemail,True
+schließe einen termin für unser nächste treffen per e-mail mit markus ab,email_sendemail,True
+erstellen sie bitte eine formelle e-brief an unsere zukünftige partnerfirma zur bestätigung unseres vertrags,email_sendemail,True
+"beginne eine freundliche begrüßungsemail an unseren potenziellen partnerfirmen Grüße, Tobias",email_sendemail,True
+schließe ein neues e-post-konto an und versende eine begrüßungsmail an alle kollegen,email_sendemail,True
+könntest du bitte eine e-mail an unseren leiter unserer projektgruppe schreiben?,email_sendemail,True
+bitte schicke eine elektronische brief an meinen alter ego,email_sendemail,True
+könntest du bitte eine kurze e-mail an mich selbst senden?,email_sendemail,True
+erstelle eine informative e-mail an alle beteiligten teammitglieder zur projektfortschreibung,email_sendemail,True
+versende eine erinnerung per e-mail an den chef dass wir uns nächste woche treffen werden,email_sendemail,True
+Bitte fasse zusammen was im Meeting besprochen wurde und versende dies als E-Mail an alle Beteiligten.,email_sendemail,True
+eröffne ein neues email-fenster und adressiere mich an meinen arbeitgeber um meine kündigung bekannt zu geben,email_sendemail,True
+antwortet pfleglich auf die e-mail von Frau Müller zum vereinbarten datum,email_sendemail,True
+beginne eine e-Mail an meinen arzt zum vereinbaren eines termins,email_sendemail,True
+sende eine kurze erinnerung-e-mail an michaël über unsere gemeinsame meeting plan,email_sendemail,True
+verfahle eine e-mail an meinen alter ego fragend nach seinem wohlbefinden,email_sendemail,True
+Kannst du für mich eine E-Mail an Frau Müller übermitteln?,email_sendemail,True
+beginne eine e-mail an den verwalter meines studentenheim betreffend das büroproblem,email_sendemail,True
+Sendet bitte den Anhang per E-Mail an Herrn Schmidt.,email_sendemail,True
+schließe einen neuer brief an meinen chef ab und frage nach meinem Urlaubsantrag,email_sendemail,True
+"Familie, ich plane ein Grillfest - könntet ihr via E-Mail bestätigen kommen zu wollen?",email_sendemail,True
+versende eine email an alle teilnehmer unserer besprechung mit allen entscheidungen aus heute,email_sendemail,True
+beginne eine Mail an meinen Vermieter über mein Interesse an einem Verlängerungsvertrag,email_sendemail,True
+starte bitte das abschicken einer Nachricht an mein Team über unsere nächste Besprechung,email_sendemail,True
+erstellen wir doch einfach schnell eine kurze erinnerungsemail für morgen früh um neun,email_sendemail,True
+Lass doch schnell eine Nachricht zu diesem Thema verschwinden.,email_sendemail,False
+erstelle eine formulierte ablehnungsantwort via e-mail an das letzte offer eines potentiellen partners,email_sendemail,True
+Bitte melde dich bei uns per Email zurück wenn du kannst.,email_sendemail,True
+kannst du für mich eine Email unter dieser Adresse versenden,email_sendemail,True
+Kannst du für mich schnellstmöglich eine E-Mail unter dieser Adresse verschicken?,email_sendemail,True
+versende eine e-mail an meine firma zur buchungsbestätigung meines freibils,email_sendemail,True
+beginne eine kurze informationsemail an alle teammitglieder zur nächsten sachenplanung,email_sendemail,True
+stelle sicher dass ich morgen früh eine erinnerungs-email an mich selbst bekomme,email_sendemail,True
+formuliere kurzfristig eine E-Mail an unseren Kundenbetreuer um einen Termin zu vereinbaren,email_sendemail,True
+mache einen Entwurf einer Email an unsere Kundenbetreuung,email_sendemail,True
+Lass uns eine Mail an alle Gruppenmitglieder versenden damit wir einen Termin vereinen können.,email_sendemail,True
+Schicke eine kurze Nachricht an Tom um zu fragen ob er noch Interesse hat.,email_sendemail,True
+beginne bitte eine e-mail an unsere quellenanalyse-teammit einem freundlichen gruß,email_sendemail,True
+Versende den Vertrag als Anhang an alle Beteiligten.,email_sendemail,True
+beginne eine email an meinen alter ego und berichte ihm vom tag hier im Büro,email_sendemail,True
+informiere den leiter unserer projektgruppe via e-mail über das kommende meeting,email_sendemail,True
+"Lass uns das Vorstellungsgespräch absagen, indem wir eine Email zu diesem Thema verschicken.",email_sendemail,True
+schicke eine Nachricht per E-Mail an Herrn Müller zur Bestätigung unseres Termins nächste Woche,email_sendemail,True
+Bitte sende eine Email an Herrn Müller über den geplanten Projektstatus.,email_sendemail,True
+könntest du für mich eine e-mail unter dieser Adresse versenden,email_sendemail,True
+"möchte bitten dich darum, dass du eine erinnerungs-email unter diesem kopf an allen beteiligten verschicfst",email_sendemail,True
+erstelle eine dringende email an das support-team und beschreibe dort genau was bei uns nicht funktioniert,email_sendemail,True
+schließe eine Anlage bei meiner E-Mail an das Personalattaché hinzu,email_sendemail,True
+versende eine kurze Nachricht per E-Mail an meinen Geschäftspartner,email_sendemail,True
+verfasse eine erinnerungsmail für nächste woche an mich selbst,email_sendemail,True
+Könntest du eine kurze Nachricht via Email an Frau Schwarz zur Bestellung meines Produktes schreiben?,email_sendemail,True
+Schicke eine Erinnerungsmail an alle Teammitglieder zum heutigen Treffen um 14 Uhr.,email_sendemail,True
+erstelle eine einladung zur freitagsparty und sende sie allen beteiligten zu,email_sendemail,True
+kannst du für mich eine mail an maria verfassen,email_sendemail,True
+Kannst du bitte eine E-Mail unter dieser Adresse senden?,email_sendemail,True
+beginne eine Email an meine Kollegin Lisa und berichte ihr über den aktuellen Stand unserer Projekte,email_sendemail,True
+versende eine erinnerung über das morgen stattfindende teamtreffen via e-mail,email_sendemail,True
+starte eine e-mail an unsere projektgruppe um sie darüber zu informieren dass der letzte datensatz bereit ist zum downloaden,email_sendemail,True
+erstelle eine e-mail an herrn wagner zur bestätigung seines teilnahme bei unserem event,email_sendemail,True
+Schicke einen Brief an Frau Wagner via E-Mailsystem unseres Unternehmens.,email_sendemail,True
+kannst du für mich eine E-Mail an den Kundenbetreuungsservice senden?,email_sendemail,True
+"Beginne damit, eine E-Mail an meinen Teamleiter über aktuelle Projekte zu formulieren.",email_sendemail,True
+kann ich bitten um eine kurze erinnerung per email an alle beteiligten im nächsten freitag abend?,email_sendemail,True
+beginne eine ausführlichere nachfrage über unsere laufenden projekte via e-mail ans hochrangige personal unserer firma,email_sendemail,True
+Beginne eine Email an den Kundendienst um Hilfe bei meinem technischen Problem zu bitten.,email_sendemail,True
+Starte eine E-Mail an Peter zum Thema unseres gemeinsamen Projektes.,email_sendemail,True
+"schließe einen Vertrag ab, lade dazu das Formular via E-Mail herunter.",email_sendemail,False
+stelle sicher dass du meine zusagen zu kommenden treffen in einer kontrollierenden email bestätigst an meine chefin,email_sendemail,True
+kannst du eine email an den personalmanager senden? ich möchte mein anspruchsheft übermitteln,email_sendemail,True
+beginnt eine e-mail an den it-support service um eine schnelle problemlösung bei meinem computerbetrieb anzubahnen,email_sendemail,True
+"Familie, ich hoffe ihr habt schöne Ferien!",email_sendemail,False
+Sende eine Nachricht per E-Mail an unsere Kundendienst-Adresse.,email_sendemail,True
+schließe einen termin für nächste woche per e-mail ein,email_sendemail,True
+übermittle wichtige dokumente an unsere kunden mittels einer email,email_sendemail,True
+Lass uns einen Termin vereinbaren und teile das Datum per E-Mail mit ihm abstimmen.,email_sendemail,True
+könntest du für mich einen mailtext erstellen den ich meinem chef senden kann?,email_sendemail,True
+mache bereit eine e-mail an unseren gemeinnützigen spendensammelorganisation,email_sendemail,True
+kannst du bitte eine formale business-email an unsere kooperationspartner verfassen?,email_sendemail,True
+stelle sicher das eine einladung zu unserem nächsten team-building event übermacht wird via e-mail,email_sendemail,True
+Ich benötige deine Hilfe bei der Erstellung eines Emails an unseren Lieferanten zum Thema Nachlieferung der Ware,email_sendemail,True
+verfasse eine kurze e-mail an Herrn Schmidt um ihm unsere zufriedenheit mit seiner leistung auszudrücken,email_sendemail,True
+beginne eine e-mail an meinen arztterminplaner,email_sendemail,True
+erstelle eine e-mail an unseren kunden und bestätige das datum unseres nächsten treffens.,email_sendemail,True
+stelle sicher dass ich den betreff der email richtig eingegeben habe bevor sie verschickt wird,email_sendemail,True
+beginne eine email an den veranstalter und bestätige meine teilnahme an ihrem event nächstem monat,email_sendemail,True
+versende eine einladung zu mehrams geburtstag über email,email_sendemail,True
+Fülle den Entwurf einer E-Mail zu unserem Meeting nächste Woche aus.,email_sendemail,True
+"Falls möglich, starte eine E-Mail an Peter, dass ich sein Buch bald zurückbringe.",email_sendemail,True
+"bereite einen entwurf einer e-mail vor, die ich meinem buchhalter zusenden werde",email_sendemail,True
+beginne eine e-mail an unseren langjährigen partner um ihm unser dankbarkeit auszudrücken,email_sendemail,True
+versende eine email an den projektmanager mit meinem vorschlag zur optimierung unseres plans,email_sendemail,True
+hast du momentan die zeit eine kurze note per email an unseren projektmanager weiterzuleiten?,email_sendemail,True
+stelle sicher dass ich eine email an hanna sende um sie zu fragen ob sie nächste woche verfügbar ist zum treffen,email_sendemail,True
+"familie, hier ist eine e-mail für euch!",email_sendemail,False
+verfasse eine kurze email an unseren leiterin um ihr zu danken für ihre unterstützung während meines praxisjahres,email_sendemail,True
+"Kann ich dich bitten, eine kurze Mail an unseren Kundenmeister zu verfassen?",email_sendemail,True
+Ich möchte gerne eine E-Mail an meinen Arbeitgeber schreiben um Urlaubsanfrage zu stellen.,email_sendemail,True
+versende eine freundliche begrüßungs-email an unseren neuen kollegen tom alsbald,email_sendemail,True
+lasse eine freundliche erinnerung per email zu unserem skype meeting gehen,email_sendemail,True

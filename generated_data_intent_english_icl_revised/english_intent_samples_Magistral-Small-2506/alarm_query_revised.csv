@@ -1,0 +1,101 @@
+text,label,passed_revision
+What’s the status of the alarm I requested earlier today?,alarm_query,True
+could you list out all the pending alarms on my device?,alarm_query,True
+what's the status of the alarms I've created this week?,alarm_query,True
+Just checking—are there new alarms since last night?,alarm_query,True
+what’s the status of my evening alarms?,alarm_query,True
+which security alarms are currently armed on the property?,alarm_query,True
+Show all my scheduled alarms at once.,alarm_query,True
+Could you check if my nighttime alarm is properly configured?,alarm_query,True
+how many alarms did I schedule today?,alarm_query,True
+how many active alarms do I currently have?,alarm_query,True
+what alarms did I schedule today?,alarm_query,True
+What is the status of my existing alarms right now?,alarm_query,True
+tell me which alarms are currently armed or on,alarm_query,True
+check if my wake-up alarm is properly configured for Monday,alarm_query,True
+which alarms are currently set on my device?,alarm_query,True
+Could you display all my upcoming reminder alarms?,alarm_query,True
+what's the status of my evening alarm? is it enabled or disabled?,alarm_query,True
+I want to check if there's any existing alarm before setting another one.,alarm_query,True
+Are there any alarms planned for this evening? Let me see.,alarm_query,True
+Can you list all the alarms I've scheduled today?,alarm_query,True
+is there any alarm set between midnight and sunrise?,alarm_query,True
+Could you list out the details of my existing alarms?,alarm_query,True
+is there any alarm set for next Monday at 8 AM?,alarm_query,True
+which alarms did I configure earlier today?,alarm_query,True
+Can you list all of my scheduled alarms right now?,alarm_query,True
+Are there any alarms configured for today or tomorrow?,alarm_query,True
+show me all my scheduled alarms,alarm_query,True
+Let me see if I have any pending alarms.,alarm_query,True
+Are there any alarms I’ve previously configured?,alarm_query,True
+What are the details of any existing alarms on this device?,alarm_query,True
+Just confirming: is there an existing alarm at midnight?,alarm_query,True
+Can you list all active alarms right now?,alarm_query,True
+What is the status of my existing security alarms?,alarm_query,True
+What is the status of the alarms I've configured?,alarm_query,True
+can you show all active alarms right now?,alarm_query,True
+which alarms have I configured for today or tomorrow?,alarm_query,True
+Did I set any reminders before noon?,alarm_query,True
+is there any alarm notification pending?,alarm_query,True
+can you list all the alarms I've scheduled today?,alarm_query,True
+show all my scheduled alarms please,alarm_query,True
+Is my wake-up alarm properly enabled for seven AM?,alarm_query,True
+Are there any pending alarms on my device right now?,alarm_query,True
+is there an alarm waiting to ring today or tomorrow?,alarm_query,True
+what's the status of my home alarm system at this moment?,alarm_query,True
+Are there any alarms planned for this evening?,alarm_query,True
+Could you confirm if my morning wake-up alarm is properly set?,alarm_query,True
+Are there any recurring alarms on my calendar?,alarm_query,True
+Show me if the wake-up alarm has been properly activated.,alarm_query,True
+What's the status of my evening alarms?,alarm_query,True
+Let me check if the wake-up alarm is enabled,alarm_query,True
+Please verify if the nighttime security alert is enabled.,alarm_query,True
+what is the status of all my active alarms?,alarm_query,True
+Have I set up any recurring alarms recently?,alarm_query,True
+Is there anything set as an alert or alarm at this moment?,alarm_query,True
+could you tell me if there’s any alarm set at this moment?,alarm_query,True
+let me see if I’ve got any reminders or alarms coming up soon.,alarm_query,True
+what times did I arrange for alerts earlier?,alarm_query,True
+What is the next alarm set to trigger this week?,alarm_query,True
+Can you display all of my active alarms?,alarm_query,True
+let me check if I've already set an alarm for the gym session,alarm_query,True
+show me the list of alarms I’ve configured before,alarm_query,True
+how can I check what alarms I currently have active?,alarm_query,True
+let me check if there's an alarm set for this evening at nine PM.,alarm_query,True
+tell me if there's any alarm set for this evening,alarm_query,True
+show me the details of any recurring alarms on my calendar.,alarm_query,True
+What is the status of my security alarm system right now?,alarm_query,True
+Can you list all of my scheduled alarms?,alarm_query,True
+Are there any alarms set for tonight? Let me check.,alarm_query,True
+can you list out my current alarms please?,alarm_query,True
+can you list all of my scheduled alarms?,alarm_query,True
+can you show me all active alarms right now?,alarm_query,True
+let me review the alarms configured under 'Home Security'.,alarm_query,True
+can I see if there's any alarm scheduled today at 7 AM?,alarm_query,True
+show me the details of any existing alarms on my device.,alarm_query,True
+are there any pending alarms on my device right now?,alarm_query,True
+tell me if there's any alarm configured right now,alarm_query,True
+I want to check if any alarms are configured—could you show them to me?,alarm_query,True
+Are there any alarms configured for tonight?,alarm_query,True
+Did we successfully enable the security alarm last night?,alarm_query,True
+show me all active alarms right now,alarm_query,True
+is there a reminder or alert scheduled for nine pm tonight?,alarm_query,True
+let me check if my alarms are properly set up,alarm_query,True
+Can you tell me which alarms I've configured today?,alarm_query,True
+let me review all upcoming alarms before setting another one,alarm_query,True
+How many alarms do I currently have scheduled?,alarm_query,True
+can you show me all of my active alarms right now?,alarm_query,True
+let me check if my wake-up alarm was properly configured,alarm_query,True
+Can you display all of my scheduled alarms?,alarm_query,True
+what alarms do I currently have active?,alarm_query,True
+can you list out my current security alarms?,alarm_query,True
+How many alarms did I schedule today?,alarm_query,True
+did I forget to turn off yesterday's nighttime alarm?,alarm_query,True
+which alarms will wake me up at seven o'clock?,alarm_query,True
+How many active alarms do I currently have?,alarm_query,True
+is there any alarm set for this afternoon?,alarm_query,True
+Let me review what time the next wake-up alarm is supposed to ring.,alarm_query,True
+please remind me whether I've set up any recurring alarms.,alarm_query,True
+tell me which alarms are currently on.,alarm_query,True
+what’s the status of the evening alarm I just created?,alarm_query,True
+let me see all of my scheduled alarms right now,alarm_query,True

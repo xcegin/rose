@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Hočete preveriti, ali ima alarm na soboto ob 7:00 uri?",alarm_query,True
+"Hočete preveriti, če je za jutro ob 7:30 uri aktivno kdajkoli?",alarm_query,True
+Je kdaj postavljen alarm za sredo? Cez dan ali ponoce?,alarm_query,True
+Obstaja li kakršna koli alarma za 25. decembra?,alarm_query,True
+Je kdajkoli nastavljen alarm za petek?,alarm_query,True
+"Preveri, če je alarm za 23. junij.",alarm_query,True
+Ali je postavljena budilnica za soboto?,alarm_query,True
+Ali imamo aktiviran alarm za torek ob 9.30uri?,alarm_query,True
+Ali je postavljena alarmna ureditev za soboto?,alarm_query,True
+Ali imate nastaviti alarm za petek ob 8:00 uri?,alarm_query,True
+Ali ima kakršnokoli alarma nastavljeno na petek ob 14:00 uri?,alarm_query,True
+"Preverite, ali je na dan 12. decembra postavljen kakšen alarm.",alarm_query,True
+Ali si ste nastavili spominik za 15. maj?,alarm_query,True
+Je alarm nastavljen na petek ob 8:00 uri?,alarm_query,True
+"Preveri, če si zapomnil nastaviti alarm za ponedeljek zjutraj.",alarm_query,True
+Ali je danes nastavljena kakršna koli alarma?,alarm_query,True
+Ali je kdajkoli v tečajoči tednu nastavljen alarm?,alarm_query,True
+"Če bi preverili, ali je za 5. januar že nastavljen alarm?",alarm_query,True
+Ali je za jutro ob 8.30 uri nastavljen alarm?,alarm_query,True
+"Ali se spomniš, da si nastavila alarm za soboto?",alarm_query,True
+Je alarm za soboto še vedno aktivnen?,alarm_query,True
+"Imamo dogodek v sredo, ali ne spomnim se, če smo nastavili budilnico.",alarm_query,True
+"Preveri, ali je nastavljen alarm za soboto ob 8.00uri.",alarm_query,True
+Je postavljen kakšen alarm na 15. maj ob 9:00 uri?,alarm_query,True
+"Preveri, če je kdajkoli v tečaju tedna postavljena budilnica za 8:30 uri.",alarm_query,True
+"Preveri, ali je danes nastavljen kakšen alarm.",alarm_query,True
+"Obvesti me, če obstaja kakršnokoli budilnica za 23. maj.",alarm_query,True
+Je kakšen alarm nastavljen na dan 5. maja oko 7:00 uri?,alarm_query,True
+"Hočeš preveriti, ali je alarm postal za soboto ob 7:30?",alarm_query,True
+Je kdajkoli postal alarm za točno 20. maja okrog 9. ure?,alarm_query,True
+Si nastavil alarm za danes ob 7:30?,alarm_query,True
+Ima kateri koli alarm za sredo popoldan?,alarm_query,True
+"Preveri, če je alarm za 23. decembra ob 14:00?",alarm_query,True
+Imaš Kakšen alarm nastavljen za polnoč?,alarm_query,True
+Ima kakšen alarm za točno 9:45 uri?,alarm_query,True
+"Je mogoče preveriti, če je postavljena budilnica za danes ob pol noči?",alarm_query,True
+Hočeš preveriti ali imaš nastavljeno budilnik za jutro ob 7:30?,alarm_query,True
+Imamo li katero alarmino postavljeno za soboto?,alarm_query,True
+Preverite ali nimate pozne budilnice za 23:59?,alarm_query,True
+Ali bo zvenela budilnica za 9:30 uri?,alarm_query,True
+Je morda postavljen kakšen alarm za danes ob polnoči?,alarm_query,True
+Ali je kdajkoli v tem tednu postavljena alarma?,alarm_query,True
+"Preveri, če je nastavljen alarm za soboto?",alarm_query,True
+"Preverite, če je alarm za jutro ob 7:00 uri.",alarm_query,True
+Ali bo zvenela alarma ob 9 uri jutri?,alarm_query,True
+Ali ste postavili alarm za sredo ob 8:15?,alarm_query,True
+Je ali kdajkolikodaj obstaja nastavljena alarma za petek ob 14 uri?,alarm_query,True
+"Obvestite me, če obstaja alarm za četrtek ob pol noči.",alarm_query,True
+Ali je postavljena alarm za petek?,alarm_query,True
+Ali ima kakršna koli budilnica nastavljena na 15. junij ob 8:00 uri?,alarm_query,True
+Ali se bo aktiviral alarm ob 7 uri zjutraj?,alarm_query,True
+"Hočete preveriti, ali je nastavlen alarm za 20:30?",alarm_query,True
+"Hočemo vedeti, ali imamo nastavlen alarm za 20. januarja ob 7:30 uri.",alarm_query,True
+Ali je postavljena alarma za soboto ob 9:00?,alarm_query,True
+Imate li kakršno koli bujenje za polnočno uro?,alarm_query,True
+Je danes postavljena alarma?,alarm_query,True
+Je ali bo prižara v četrtek ob 8.00 uri?,alarm_query,True
+Ali si nastavil alarm za sredo? Preveri!,alarm_query,True
+Ima li kakšnega alarma za soboto popoldan?,alarm_query,True
+Ali obstaja kakšen alarm za 3. junij?,alarm_query,True
+Ali ste določili alarm za sredo ob 8:30?,alarm_query,True
+Si prepričal ali je alarm za petek popoldan?,alarm_query,True
+Je postavljen kakšen alarm za 15. oktober?,alarm_query,True
+Ali imate nastavleno buđenje na 7:00 uri?,alarm_query,True
+Je vključen kakšen alarm za ponedeljek?,alarm_query,True
+Hočeš preveriti ali je nastavljen alarm za sredo?,alarm_query,True
+"Je mogoče da je zaspal? Preverimo, če je postavljena alarma za danes?",alarm_query,True
+Ob kolikeri uri bo zvenel alarm?,alarm_query,True
+Ali je postavljena alarma za sredo?,alarm_query,True
+Ali je kdo postavil alarm za jutro?,alarm_query,True
+Ali je postavljen alarm za petek ob 14 uri?,alarm_query,True
+"Preverite, če je aktivna alarmna urokobina za danes ob polnoči.",alarm_query,True
+Ali je nastavljen alarm na petek ob 8.00 uri?,alarm_query,True
+Ali si postavil budilnico za 7:00 uri jutri?,alarm_query,True
+Ali je postavljena alarma za petek ob 10:00?,alarm_query,True
+"Čas je že 8:30, ali ste postavili budilnik?",alarm_query,True
+Hočeš preveriti ali imaš nastavlen alarm za soboto popoldan?,alarm_query,True
+Ali imate nastavleno budilnik na 7:00?,alarm_query,True
+Ali ste nastavili alarm za danes ob polnoči?,alarm_query,True
+"Preveri, ali je kdajkoli v prihodnosti nastavljena budilnica.",alarm_query,True
+Hočete preveriti ali je postavljen alarm za soboto?,alarm_query,True
+Ali obstaja kakšen alarm za pozojni obrok danes?,alarm_query,True
+Je postavljen kakšen alarm za danes ob 9:15?,alarm_query,True
+"Hočeš li preveriti, ali je za danes postavljena kakršna koli budilnica?",alarm_query,True
+Ali ste nastevili budilnico za sredo?,alarm_query,True
+Ali je postavljena alarma za soboto?,alarm_query,True
+Ali je postavljena alarm za soboto?,alarm_query,True
+Je kakšen alarm nastavljen za jutro ob 9:00 uri?,alarm_query,True
+"Ali je mogoče, da je kdo postavil alarm za torak?",alarm_query,True
+Ali je kdo izmed vas nastavil alarm za 15. decembra ob 8:00 uri?,alarm_query,True
+Je li kdajkoli vam bila postavljena budilnica za soboto?,alarm_query,True
+Ali je postavljen alarm za sredo?,alarm_query,True
+Je postavljen kakšen alarm za 14. urino?,alarm_query,True
+Ali je postavljena alarm za sredo?,alarm_query,True
+Ali si postavila/lastavla alarm za jutri ob polnoči?,alarm_query,True
+"Obvestite me, če obstaja alarm za točno ta čas?",alarm_query,True
+Ali je v petek ob 14.00 uri postavljena budilnica?,alarm_query,True
+Je postavljen alarm za 20:30?,alarm_query,True
+Ali je v petek nastavljen budilnik?,alarm_query,True
+Ima li kdajkoli postavljen alarm za petek ob 8.00 uri?,alarm_query,True

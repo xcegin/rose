@@ -1,0 +1,101 @@
+text,label,passed_revision
+"Sut mae? Ydy modd chwareu llyfr audio ar ôl hynny? Dw i eisiau ‘Tân o Dan y Mynydd’, plis. Os yw e’n bosibl, gobeithio.",play_audiobook,True
+Pob bendigedig! Beth am roi cynnig ar 'Y Mabinogion'? Rwyf wedi ei glywed yn wych iawn ac rydw i eisiau cregyn o hanes Cymru drwy gwrando.,play_audiobook,True
+"Rydw i eisiau chwarae lyfr audio, efallai un rhywiog?  Os nad ydych chi’n gwerthuso’r penderfynu honno, gallech chi argymgeirio rhywbeth tebyg? Bydda i’n hapus gyda sylwadau.",play_audiobook,True
+"Beth yw'r gorchymyn i chwarae llyfr audio ""Neb yn Ôl""?  Dw i eisiau gweld sut mae Gwyneth Lewis yn darllen hi. Rwy'n gobeithio bod modd ei wneud drwy lais.",play_audiobook,True
+Rwy'n galonogi eich adolygiad o lyfrau sain cyn eu dewis - beth ydych chi wedi darganu diweddar oedd yn werth ei glywed? Beth rwyt ti’n credu y gallech chi argymhel idom ni?,play_audiobook,False
+"Mae hoffter mawr gan fi am glywed 'Alys yn ei Hely', felly pa mor hawbus yw diwrnod heddwch lle gallwch chi sicrhau mai rydych chi'n rhoi hwnna i mi? Rydym wedi bod yn disgwyl hyn ers amser hir.",play_audiobook,True
+Sut mae? Fydden nhw'n gallu chwarae 'Stori Amelia Earhart' fel llyfr audio ar unwaith? Mae gen i ddiddor mawr mewn gweld sut yw hi.,play_audiobook,True
+"Sut alla i ofyn am lyfr audio penodig? Dwi eisiau cwrdd â 'Y Brodyr'? A allwch weld os oes gan eich system hynny? Mae fy nhymorlen yn llawn hefo gwaith, felly rydw i'n gobeithio meddwl mewn straen wrth wneud hynny.",play_audiobook,True
+Pwy allai roi cyswllt at lyfr audio da? Rwy'n teimlo fel gwylio rhywbeth ac mae fy nghlustogi yn poeni am newyddion... Hoffais ryw draethodiad hwyliog iawn.,play_audiobook,False
+"Beth wna i i ofyn am chwarae ""Hen Ben Arthur""? Ydych wedi carregio’r enw llawn ac mae gwirioneddol ar gael? Gallaf adnabod rhai manylion eraill hefyd, fel awdur y llyfr.",play_audiobook,True
+Sut alla i geisio lleu yr Audiobook 'Llysieuant Hud'? Rwy'n barod i ddechrau pan fyddwn ni'n meddwl bod hynny'n addas. Beth sydd ei angen o mi er mwyn sicrhau mai dim ond fi sy'n cael mynediad at y recordiad hwnnw?,play_audiobook,True
+"Beth yw'r goruchafdeb o ran rheoli cynhwysedd llwyr yr audiolyfr? Sut alla i stopio/cychwyn a symud trwyddi mewn hawliau digidol? Anfonwch gamgydrol, plîs.",play_audiobook,False
+Sut mae? Faint o amser yna i dderbyn geisiadau am lyfrau audio? Hoffwn ddewis un pan fyddwch chi’n medru – efallai ‘Tân’?,play_audiobook,False
+"Rydym wedi cwblhau'r benodau cyntaf o ""Llwyncelyn"". Alla i ffeinddu lle da i atal a pharu pan fydda i’n barod? Ydy’na opsiwn 'Bookmark' fel hynny?",play_audiobook,True
+Prynhawn da! Fydda hi’n werthus iawn iddi fi glywed llyfr audio. A allwch chi chwarae ‘Y Gobaith’? Rydw i wedi ei gweld wedi cael adolygiadau ardderchog.,play_audiobook,True
+Rwy'n teimlo’n flinedig hefo straen. Gallwch chi goddef echgynnu llyfr audio fel mesur perffaith i liniaru?  ‘Cadarn’? Byddais mor hapus.,play_audiobook,False
+Beth yw prosesau i godi cais am lyfr audio gyda chi? Ydych chi’n defnyddio ap neu wefan arbennig? Dw i’n ceisio darganfod sut mae bob dim yn gweithiwr.,play_audiobook,False
+Rwy’n poeni am derbyn llyfr audio newydd - 'Llyn Branwen'. Sut alle i geisio ei lawrlwytho/streamio ar unwaith pan fo ef yn paratoi? Hoffais sicrhau fod y signal Wi-Fi yn gryf cyn iddo dechrau. Un waelod o hyd nes dw i’n cael ateb!,play_audiobook,True
+"Croeso! Gallaf geisio chwarae llyfr audio, dim ond os na thrwgodd eich casgliad nhw. Gofynnwyd imi echau 'Rhaglen Fferm' gan Gareth Edwards - ydw i’n medru rhoi gorchymyn nawr? Bydda’ i’n talu pob parch.",play_audiobook,True
+"Sut alla i ofyn am ddechrau llyfr audio penodig? Rydw i’n gobeithio bod ‘Tân o’r Afon’ gan T James Jones ar gael. Os nad yw, beth sydd tebyg iddo?",play_audiobook,True
+"Pob achos ydw i newydd darganfod podcastau ac awdio-llyfrau! Fyddech chi'n barhaus â rhywun sydd wirion yn hoff o straen neu gomedi? Os felly, allaf eich codi nhw i mi?",play_audiobook,False
+"Helaeth, dw i wirioneddol eisio glywed llyfr audio cyn mynd i’r gwely. Ydy modd chwarae ‘Rhiannon’? Bydda’n falchus iawn iddo gael ei lansio nawr.",play_audiobook,True
+"Faint amser sydd gan lyfr audio “Y Ddraig Ocsi” arnoch chi? A allaf glicio ‘Play’ nawr, neu rhaid imi ofyn amdano gynt? Hoffais iawn wrthddeall cyn dechrau.",play_audiobook,True
+Sut alla i ofyn am lyfr audio penodig? Mae gen i ddiddorwch mewn ‘Yr Hufen Arthur’ gan T.H. White. A gaf i gofyn i chi ei ddarllen wrthyf?,play_audiobook,True
+"Pob bendywyd, dw i’n ceisio dod o hyd i ffyrdd o adneuo trwy gydsynnabo lleferdygion nad ydw i’n eu cwrdd bob dydd. Gallaf chi bachu i “Hunangofiant Saunders Lewis”? Bydda’n hapus iawn.",play_audiobook,True
+"Beth fydda i'n rhoi fel archeb lleferydd (voice command) i sicrhau mai mae'r llyfr audio 'Alys yn Ei Harwyddglan' yn dechrau? Dweud efo manylion clir, plîs.",play_audiobook,True
+"Faint o data/amser fydd angen i lawrlwytho 'Mabinogi', a sut allaf cadarnhau eu bod yn rhedeg trwy'r offer hwyr newydd (headphones)? Rydw i'n disgwyl ansawdd uchel.",play_audiobook,True
+"Mae fy nghlustogledd wedi dod yn wael iawn drwy gydag yr wythnos hon. Beth wyt ti'n meddwl bod llyfr audio yn helpu? Gallwch chi geisio un ar gyfer fi, efallai rhywbeth hwylus a diddorol?",play_audiobook,False
+"Sut alla i gael eich help gyda dewis llyfr audio? Dwi eisiau rhywbeth o genre ffantasi neu drysorau cudd. Gallwch gynghori rhai teitlau sydd ar gael i’w chwaraeau?  Os ydych chi’n meddwl am un penodol, dywedwch wrthyf!",play_audiobook,False
+"Sut mae? Hoffwn ofyn a allwch chi ddewis ac ail-adrodd llyfr sŵn, os yw’n bosibl. Rydw i wedi ei hoffi ‘Branwen’, gan Gwenan Owen ers talwm. Faint o amser byddai'n cymryd i sicrhau bod hynny ar gael?",play_audiobook,True
+"Beth wna i er mwyn cael llwyr hyder mewn llefel o synhwyro llyfr audio trwy dy alwad di? Ymgais cyntaf - 'Llawenydda'. Os nad yw’n bosibl, rhowch wybod.",play_audiobook,True
+Mae’n brys iawn i glywed “Y Ddraig Goch”! A hoffech chi roi cyfle imi dewis penodwaith neu dod â hi’n gyfan o’r dechrau? Croeso unrhyw help gan dy ochr di.,play_audiobook,True
+Beth sy’n digwydd gyda’r opsiwn chwarae llyfr audio? Dw i wedi ceisio ei defnyddio dro ar ôl tro ac nid yw’n gweithredu. Gallaf ddewis un ond dim sŵn.  A gaf help neu adnewiddu? Rydw i wir eisiau dynnu sylfaenol oddi ar yr ail-ddefnyddiad.,play_audiobook,True
+Shŵmae! Rydw i wir eisiau einioes mewn stori da. Allech chi weld a gaf i gofyn i chware lyfr audio? Rwy’n medru rhoi enw un pan fo ti’n barod – dyma ble wyt ti’n dewis rhagorol: “Y Cardi” gan Gareth Llewelyn.,play_audiobook,True
+Pryderwch chi? Beth ydy eich barn ar ddarllen ‘Branwen ferch Llŷr’? Gallaf roi’r ffeil i chi trwy WhatsApp neu email - pa ffyrdd ydych chi’n eu ffafu?,play_audiobook,False
+"Sori am y trobwl, ond allem eich ofyn pam nad wyt ti’n llunio opsiwn ‘Chwarae Llyfr Audio’? Dwi bob amser yn cael problem gyda hynny. Fydda’n well iawn pe bai modd i mi argymu llyfr audio fel “Tân” gan T James Jones heb ormod o drafferth.",play_audiobook,True
+Sut alla i chwarae'r llyfr audio 'Adar Nadw'? Rydyn ni'n teithio mewn car ac hoffwn ddiddanu'r plant gyda straen o Gareth Glyn. Diolch.,play_audiobook,True
+"Mae hen gyfaill wedi argymhoeddi fi i wrando ar 'Branwen', gan Shelia Rowbotham. Allaeth chi geisio dod o hyd iddo a dechreuo’i chwaraenu pan fyddwch chi’n meddwl bod hynny’n bosibl? Go diogel!",play_audiobook,True
+"Mae cariad imio am sŵn llyfrau ac mae angen rhywbeth newydd. Alla i gofyn ichi chwarae llyfr audio, plîs? Dweud beth sydd ar offer – efallai 'Rhiannon'?",play_audiobook,True
+Croeso! Anghofia di ofyn – fyddech chi’n barod i roi gwaed i lyfr audio imi?  Dw i bob tro’n hoffi “Oes Bodlon”? Fe allech fod yn wych.,play_audiobook,True
+Mae hen dyn nhw wedi gofyn amdano bob tro - a wnes i geisio gosod podcast neu lyfr audio iddynt?! Gallwch chi helpu gyda 'Tylluan'? Maent eisiau stori fer.,play_audiobook,True
+"Sut alla i gael eich help gyda chwarae llyfr sŵn? Dw i eisiau ‘Tân o’r Nant’ gan T Rowland Hughes, os yw e gwbl bosibl. Rwyf wedi ei argymu gan gyfaill ac rydw i am weld beth sydd mewnndyno.",play_audiobook,True
+Beth yw’r proses i ofyn am lyfr sŵn penodig? Dwi’n flinedig am glywed ‘Y Brodyr’ gan Kate Roberts pan fo’n hawbus i mi.  Rhowch imi hysbysiad pa mor hir y caiff ei gymryd.,play_audiobook,True
+"Mae gen i broblem technegyddol bach. Pan ceisiaf i chwarae llyfr audio (mae 'Gobaith' gan Gareth Edwards ar fy nghof), dim byd yn digwydd. Allech chi gefnu atgenhedlu i'm helpu i’w selio? Rydwan nhadychion am eich cymorth.",play_audiobook,True
+Sut alla i ofyn am gael llyfr audio yn bwrpasol? Dw i wedi curo fy nghlustogau o sychu ac rwyf eisiau rhywun i geisio helpio fi gyda hynny drwy ddarganfod rhai newyddion neu rywbeth tebyg.,play_audiobook,False
+"Sut alla i ofyn am lyfr audio penodig? Rwy’n hoffi ‘Yr Helfa Fach’, a dweud y gwir, rwy’n flinedig iawn i weld peth newydd. A fyddai hynny’n bosibl?",play_audiobook,True
+Rwy'n ceisio dargyfyngu sut i godi cyflymder llapio’r llyfr audio hwn. Ydy modd i newidiwch gyflymder tra bo ef yn rhedeg neu rhaid imi stopio a gwneud hynna?  Ydw i’n hoffi mwynhau at yr iaith Cymraeg.,play_audiobook,False
+"Pob manwl bach, a fydwch chi’n barod i roi cynnig ar ddarganfod sut i chwarae llyfr audio drwyddi ni heddiw? Mae gen i un penodedig: ‘Y Gobaith’, gan Gareth Edwards. Go iawn?",play_audiobook,True
+"Shŵmae! Sut wyt ti? Anghofia pawb amdanom ni – dyma fi eto gyda cheisiad arall!  Dw i dal heb glywed 'Cadno' gan Rhiannon Dafydd, ac efallai bod heddiw yn diwrnod perffaith iddo. Goed ffantastig!",play_audiobook,False
+Prydferthwaith! Sut alla i geisio chwarae llyfr audio drwy’r system honno? Rwyf eisiau gweld pa lyfrau sydd ar offer ac wedyn dewis un – efallai rhywbeth o Saunders Lewis? Croeso unrhyw gyfarwyddiadau clir.,play_audiobook,True
+"Osgoeg, pam na chaiff i glywed llyfrau audio drwy’r offer hwn? Beth sy’n mynd wrong? Allwch chi roi rhestr o’r llyfrau sydd eisoes ar gael, er mwyn bod gen i benderfynu sut i symud ymlaen? Ydyndy'n bosib mai problem gydag iCloud?",play_audiobook,False
+Mae problem gyda phlwyf/player llyfrau audio – nid yw'n adrodi'r llyfr nesaf awtomatig. Sut alla i wneuthur hynny na thrŷd ymdrech manual bob tro? Rhaid i mi ddewis pob pennawd ar ôl yr ail.,play_audiobook,True
+"Sul dawns! Os nad yw neb yn ofni, allaech chi sicrhau bod 'Hen Ben Arthur' yn rhedeg tra roeddwn ni’n coginio cinio? Bydda i’n falchu iawn!",play_audiobook,True
+"Sut mae? Fydda gen i ddim yn ofyn am ormod, ond a allaf gael eich help lenwi fy nghlustiau gyda stori aruthrol drwy lyfr sŵn? Dychwelwn y ffefryn: 'Tânau Bach'. Diolch yn fawr!",play_audiobook,True
+Faint o amser sydd ar ganiatáu i’m cynhwysiad llyfrau audio? Beth allaf wneuthur pe bai rhiant yn galu ysgrifennu rhywbeth i ni os dwyna nhw yn medru helpu?,play_audiobook,False
+Mae gen i gofi bod dy sonio 'Yr Hedd Wyn'. A allwch chi sicrhau mai hwnna yw'r llibr audio sydd mewn gwirionedd yn cael ei chwarae nawr? Diogelwch ynddi hefyd os mae modd.,play_audiobook,True
+Rhaid i mi sicrhau bod y dyfeisiadau sy’n ateb i alwad llafar (neu wrth sgrin) yn gallu deall “Chwarae Lyfr Audio” – pa fath lleferydd / synhwyrydd ydw i eu trin er mwyn cael hynny i weithredu?,play_audiobook,True
+"Prydferth os byddai modd curo ‘Llyfrau Glas Nebo’ fel llyfr sŵn, pan wyt ti’n meddwl bod dyma’r cyfle gorau. Mae’n digwyddiad pwysig iawn imi.",play_audiobook,True
+Rwy'n ceisio ymgeirio at adeg dawel ac anghyffredin. Ydy hi'n bosibl i chi lanseio ‘Cadarnhau’? Gallai fod yn berffaith ar gyfer cwpan coffi bore. Goed luck!,play_audiobook,True
+Mae gen i bryder bach gyda’r sŵl. Alla i gofyn i chi roi stop ar yr Audiobook os rhaid?  Dw i ddim yn siwr faint o amser ydw i wedi ei chlsu nhw.,play_audiobook,True
+"Rwy’n ceisio chwarae llyfr audio, ond nid dw i’n gallu dod o hyd i botyn ail-chwaraewyr. Allwch chi ategu rhestr o ganlluniau lleoliadol sydd yng nghyflwyniad i sicrhau mai dim ond sŵp yw’r problem? Rydwan wir eisiau digwydd hefo hyny.",play_audiobook,True
+Mae'n brys iawn imi chwarae llyfr audio cyn mynd i mi gwely. Sut allem i wneud hynny drwy'r system honno? Beth oedd yr enw defnyddiwr/pasword diogel (safon) i fentro i mewn ac addasu’r gosodiadau?,play_audiobook,True
+"Sut alla i ofyn am lyfr audio penodig? Hoffwn ddewis un fy hunan – mae 'Neb yn Gwybod' gan Kate Roberts ar gael yma? Os na, beth sydd ar offer?",play_audiobook,True
+"Beth yw statws archeb lyfr audio ""Adgofion""? Ydy hi bellach ar gael i'w chwarae, neu oes raid i mi aros hyd at ryw bryd maes o law? Hoffais glywed nhw pan nad wyf yn cais ymgeisio am adnewyddu.",play_audiobook,True
+Rwy’n teimlo’n sâl heddiw… a wnes i galon eich gofyn - allwch chi chwaraeu rhywbeth tawel megis 'Alys yn Nhir na Nheulu’? Hoffais weld beth sydd yno.,play_audiobook,True
+Bore da! Alla i ofyn pawb faint ydym ni’n gallu dysgu hyd at nawr?! Hoffais glywed ‘Gwyr Harlech’ gyda phob maneg. Ydych chi’n credu y gallech chi wneuthur hynny?,play_audiobook,True
+Beth sydd ei hangen i godi cais i chwarae llyfr audio penodol? Ydw i’n medru rhoi enw teitl yr ail-argraff newydd o ‘Rhiannon’ gan Charles Wilkins Williams neu mae rhaid im weld rhestr o’r rhai sydd ar gael? Hoffais glywed adroddiad proffesiynol.,play_audiobook,True
+Pwy allaf ofyn i chwarae llyfr audio? Rwyf wedi curo ein system ac does dim modd i mi weld sut i wneud hynny bellach. Mae gen i gobeithion uchel am ‘Llawenydd!’,play_audiobook,True
+"Prynhawn da! Hoffais godi ceisiad bach. Ydy’ch system yn gallu rhedeg llyfrau audio Cymraeg? Os ydych chi’n sicr, dw i’n awyddus i gleifio 'Dewiniaid’, gan Manon Wyn Williams. Rydym ni wedi siarad amdano bob tro.",play_audiobook,True
+"Sut mae? Beth yw'r posibilrwydd o glywed llyfr audio ar hyn o bryd? Dwi’n hoffi rhywbeth sy’n llawn hwyl fel ""Tân ar y Bryn"" gan T Llewelyn Jones. Os nad yw hwnna ar gael, cewch ddweud wrthyf beth allai fod.",play_audiobook,True
+Shŵmae! Beth am ddewis llyfr audio bach? Rwyf newidiwyd at ‘Alys yn Nhir na Nheulu’. Gallwch weld beth ydych yn meddwl? Mae fy nhymorlen yn rhy hollbwysau heb rywbeth i’m sylweddoli.,play_audiobook,True
+"Faint amser fydda i’n dod o hyd i lyfr audio pan wnaf i alw? Dw i wedi mynd ati i ymgeirio am ‘Alys Medi’ gan Emyr Humphreys, ond dw i’n poeni na fydd hi’n parhau’n hirach nag awr. Beth allwch chi addasu i sicrhau bod fi’n derbyn digon o amser?",play_audiobook,True
+"Dyma’m galwad: Chwarea ‘Gwaed Uch Ben Rhos’ erbyn heno, os bydde modd. Mae’n dealltwriaeth arbennig iddi fi, ond mae’n digwyddbod ni allaf darllen bellach. Go diogelwch!",play_audiobook,True
+"Mae hen gysgod amdani! Os oedd gennychau dipyn o amser hefochi, alla ichi ddweud wrthoch chi sut i chwarae ‘Tân’ gan T James Jones? Dw i newydd ei lawnsio ac rydw i eisiau gweld beth alla ichi feddwl!",play_audiobook,True
+Rwy'n newidiwch eich geirfa fel hynny. Gallaf goddefau ail-ddealliad o’r llyfr audio pan nad wyfi mewn hawlgylcho mawr? Rydych yn dod i adnabod bob peth!,play_audiobook,False
+Sut mae? Hoffwn glywed llyfr audio os nad yw'n rhy drwg gennych.  ‘Hapus i Fod Ddall’ gan Iwan Rhys Misselbrook sydd wedi bod yn disgwyl am chwiliedydd. Go iaith!,play_audiobook,True
+"Beth sy’n digwydd? Dw i wir yn flinedig ac rwan dw i ddim fel hen ffôn. Pwyllgor lleihau straen gydag llyfr audio, pam nad wyfn ni’n dewis 'Lliw Tywyll'?",play_audiobook,True
+"Os nad wyt ti'n siŵr sut i wneud hynny, efallai y gallwch weld safle web penodol neu app lle gallaf lawrlwytho/stremio llyfrau audio fel ‘Audible’? Rwy'n ceisio dod o hyd i rai opsiynau eraill.",play_audiobook,False
+"Beth yw eich catalog o lyfrynnau audio Cymraeg? Dwi newydd ymuno â’r gwasanaeth ac hoffais glywed rhain. Os gallwch argymbell rhywbeth fel ‘Alys’, bydda mor hapus!",play_audiobook,False
+"Dw i'n teimlo'n wan heddiw a dw i'n disgwyl mynd i gwely cyn hir. Ydy modd i chi roi imi rywfaint o sylwadau ar sut i lawrlwytho llyfr audio i'm ffôn symudol?  Os ydych chi'n gallu chwarae un hefyd, bydda hynny'n wych!",play_audiobook,False
+"Dw i’n poeni pa lyfrau audio maent bellach ar gael. Gallaf weld rhestr o deitlau ar-lein? Os nad oes detholiad Cymreag mawr, efallai byddech yn gallu cyfarwyddo mi at sianel YouTube neu podcast da?",play_audiobook,False
+Faint o data ydw i’n dod i’w defnyddio bob awr tra bo’n streamio llyfr audio? Efallai dyma reswm pam mae’nghysgodi cymharol uchaidd? Gallwch chi addasu ansawdd i leihau cost cludo data? Nid wyf yn flinedig!,play_audiobook,False
+"Pob achos, mae fy nhŷ wedi bod mor dawel hefo’r glaw allan. Fydden ni weld faint o hwyl gallwn fod â llyfr audio newydd? Rwy'n falch iawn am unrhyw beth, ond efallai rhywbeth fel ‘Y Gwasanaeth Secret’?",play_audiobook,True
+"Mae hi’n brys iawn, ond sut alle i ffeindio rhestr o’ch holl lyfrau sŵn Cymraeg? Rhaid im weld beth sydd newydd neu boblogaidd cyn iddo dod i ben.  Diolch.",play_audiobook,False
+"Beth sydd newydd? Hoffais weld sut ydych chi’n trin ‘Branwen’. Efallai rhywbeth cryf i godi’m hwyrleiddedd, neu efallai dim… Beth bynnag, gobeithio ichi ddewis yr un honno.",play_audiobook,True
+"Rwyf eisiau argymhelliad ar lyfr audio Cymraeg! Mae'r teulu drws lan yn sŵn fel y môr...dw i wir eisiau dianc i fewn i rywle eraill trwy straen ysgrifenedigion. Un dibynnwch neu ffuglen yn braf, gobeithio.",play_audiobook,False
+Rwy’n ceisio dysgu Cymraeg trwy glynu at sioeau radio a podcstys. Allwch chi argymeddio unrhyw adroddiadau cymreig nad yw’r cynnwys yn drysu ond yn ogystal yn parhau i addasu i’r iaith? Rhaid iddo fod yn llawn o siwtables (audiobooks).,play_audiobook,False
+"Sut alla i ofyn am ddeisydd o lyfr audio? Mae gennyf ddewis o sawl un, ond hoffwn ‘Yr Hwrdo’ gan Kate Roberts beth y gallech ei ddarpariaethau?",play_audiobook,True
+Sut alla i ofyn am lyfr audio? Beth yw’r goruchafiad i gael fy nhreialu gyda stori dros ein systemau sain? Hoffwn glywed 'Alys Medi' os modd.,play_audiobook,True
+Mae gen i ddiddor mawr yng nghlusionio rhywbeth newydd wrth fy nhras. A hoffech chi roi cyfle i ‘Alys ar Ymyl y Mynydd’? Rydw i’n gobeithio bod hynny’n addas.,play_audiobook,True
+Faint amser yw’r podcast/llyfr audio hwn? Dw i’n ceisio gwneud rhywbeth allan o dan awr er mwyn bod yn barhaus â’m gwaith cartref.,play_audiobook,False
+Wel dyma ni! Fyddwch chi'n parchu peidio ag astudio'r audiobook rhwydi canlynant ar ôl pedwar deg munud? Mae’n mynd i dynnu sylw at bopeth elus!,play_audiobook,True
+Mae gen i ddiddorwch mewn clywed stori fer ar ôl cinio heno. Beth sydd ganddochi o dan eich cae? Rydw i wedi mwynhau pob un rhywbeth gan Kate Roberts cyn hynny.,play_audiobook,True
+Mae problem gyda’r app. Nid yw’n caniatáu imi dewis unrhyw lyfr audio. Allaethoch chi ei gweld beth sy’n digwydd a phosiblaeth chwarae ‘Nefydd’? Rydych chi bob amser yn helpus iawn.,play_audiobook,True
+Mae gen i flas am un stori arbennig heddiw: ‘Alys Medi’. A gaf i gofyn a fydd modd ei chwaraeu ar unwaith? Rwy’n teimlo’n falch o fewn pan rydw i’n gweld enw Emyr Humphreys.,play_audiobook,True
+"Pwy sydda’n gofalio am yr offer soniwyd? Os felly, alla i eich holi faint o lyfrau sôn nad oes gennych hyd ag awr hwn? Dw i eisiau rhywbeth gyda straeon mytholeg Gymreig, efallai?",play_audiobook,False
+Beth yw’r protocol ar gyfer codi cais am lyfr sŵn penodedig? A ydych chi'n gweld adroddiad o’m hanes trwyddedus er mwyn i mi gyrru atoch chi ar unwaith? Beth pawb?,play_audiobook,False
+"Mae’r sŵn isel iawn ar lyfr audio 'Cysgodau'. Allaf addasu lefel yr alaw leiaf bit, plîs? Dw i’n ceisio clywed pob geiriau.",play_audiobook,True
+"Rwyf eisiau glywed stori fer drwy gydol dy feirniau. Ydy modd i chi roi cynnig ar un o’ch detholiadau gorau, ceisiwch ragor o ryndod heb golledwyd diogelwch? Dwi’n ymgynghori â nhw bellach.",play_audiobook,True
+"Diolch eto am eich cymorth. Os na bai dim ond cyflwyniad bach o unrhyw fath o lyfr lyd-sain pan fydda i'n barhau i fentro ymhellach, bydde hynny'n arbennig o dderbyniol.",play_audiobook,False

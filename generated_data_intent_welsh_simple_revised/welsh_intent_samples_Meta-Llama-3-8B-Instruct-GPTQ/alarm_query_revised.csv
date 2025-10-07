@@ -1,0 +1,130 @@
+text,label,passed_revision
+"Dydych chi'n gallu chwilio am yr alarm os ydych eisiau?
+Pawb sy'n meddwl bod hi'n wir.",alarm_query,True
+Mae'r glöwr wedi'i setu ar y diweddaf yn yr awr hynny?,alarm_query,True
+"Fel y boi, wnaeth hi i'w cwrdd yn yr amser ________. A oedd hi'n cael eglur bod mewn awn?",alarm_query,True
+A phafflodd mae'r alarm set ar dydd Llun?,alarm_query,True
+"Dwi'n chwilio am yr ansawdr i'ch cwestiwn, oni bws... Maen ni'n meddwl nad yw'n wir. Byddem yn pobiol i ateb eich cwestiwn fel maen ni'n ymuno â'r modiad!",alarm_query,False
+Oedd hi'n wir boed ar gynt?,alarm_query,True
+"A allw ni helpu ti ddygwyd ynghyd ag ein system awyrennau. Felly, rydw i'n gofyn: Oes alarm wedi'i gosod ar y [dydd] [amser]?",alarm_query,True
+Pam na fu alwmas wedi'i setu ar y noswaeth?,alarm_query,True
+"Aethoch chi'n gweld bwlch hynaf yn ein system, ac mae'n posib iawn nad yw'r alarm wedi'i gosod am [date] am [hour:minute]? (Did you see earlier gaps in our system, and might this mean the alarm hasn't been set up for [date] at [hour:minute]?)",alarm_query,True
+"Oes na gymorth?
+Wyd dwi alarm wedi'i setu ar y dydd _______________________ am ________________?",alarm_query,True
+A gwyli ai mae'n bosib i'ch cwrdd yn yr amser ________ ?,alarm_query,True
+"Mae'n bosib bod iechyd ar y dyfroedd yn [date] am [hour:minute], os oes? (Is it possible to have health on those days at that hour?)",alarm_query,True
+Dydych fi â sylfaen modiwrol ar y dydd _______________________________________ (date). Gwnaethoch yn gwneud popeth wrth dro i'r diwrnod honno.,alarm_query,True
+A alli di feddwl am yr alarm sydd wedi'i sefyldu ar y pryd hwnnw?,alarm_query,True
+Oeddech chi'n gweld unrhyw alarm wedi'i gosod am y diwrnod hwn?,alarm_query,True
+Mae'n bosib i dychmygu os mae alwmas wedi'i setu ar y diwrnod hynaf?,alarm_query,True
+Peta'ma'n dod o hyd i'n alarm sydd wedi'i sefyldo ar y dydd hynaf?,alarm_query,True
+Oes gennych unrhywyol alarm sefyllt ar y dydd hynaf?,alarm_query,True
+"Os na allaf gymryd ein trefniadau er mwra, cewyd bod hi'n wirionus iddo fo.",alarm_query,True
+"Fel mae alarm iawn yn cael ei godiwchodd ddydd Gwener.
+Galu wych!",alarm_query,True
+Fydd hi'n bosib cwrdd â alarm ar [dilywedd] am [amser]? A wela dychmygion eraill os na chawsom bellach?,alarm_query,True
+Wyt ti'n meddwl i os wnaeth hi stop?,alarm_query,True
+"Mae'n bosib bod yna? Yn awr fawr?
+Mae alarm wedi'i set ar [dilywedd] am [amser]. A gaf i weld benthyciad?",alarm_query,True
+"Os ydy llygrybon heddwldol yn cael ei newid, galla'r alarm wedi'i gosod am [date] am [hour:minute]? (If the peaceful alarm clock gets changed, could the alarm still be set for [date] at [hour:minute]?",alarm_query,True
+"Mae genedl o'rgrym yn y dydd hynod? Rhyngfyngais pellterfynol i'r dydd hwnnw. 
+
+Mae'n rhaid gweled ysgogwr mewn gwahaniaeth ar gyntedd yr dydd hwnnw. 
+
+Peta ti'n mynedig i weld bwlch y sgôrgrif amserol ar y dydd hwnnw? Os na, rhowch fawr yn glanhau ac rydych ni'n helpu chi.
+
+A wna ddim alarm wedi'i sefyldu ar y cyfnod hwnnw? Ongwaetho, fel un o'n gallu cwsilio'n llafur!
+
+Os caiff tystiolaeth gymunedol o alwrs oddiwrth, dwrhwylio'n llafur ar hyd y dydd hwnnw?
+
+Felly, os nad oes tir yn sicrhau bod hi'n wirion wedi'u sefyldu amseronodd y dydd hwnnw, gallwch droesi atgofiad newydd i sefyldu allal ydydwel?!
+
+Yn lle hynny, gallwch chwiliad amgen wrth i drafodus y pwnc a gawsom.",alarm_query,True
+Y galla fi helpu ti adolygu eich calendr ac i'ch rhoi gwerth newid i'm bosbl fawr. Rydw i'n mynd i edrych traethaweb diweddarach.,alarm_query,False
+Aledwyd yn gallu gweld yr allalwyr wedi'u set ar y dydd [date]. Fyddaich chi eisiau gwybod os oedd hi set neu ddim? (Can I see which alarms are already set on that date. Would you like me to know whether they're set or not?)?,alarm_query,True
+Mae'n bosib bod iawn os gwelwch chi yn chweil y bore? Mae'n hynod fel maen ni wedi cadarnhau alarm am y dydd hwn.,alarm_query,True
+Dwi'n gostyb i gymmell allalwr ar y dydd [date] amser [time]. Cawn ni ddwel ei wirnodau a chyfrinioldeb? (I'd like to remind you of an alarm scheduled for that date at that time. Do we have its details and specifications?),alarm_query,True
+"Fel mae'n golygus tawr, dw i ddim yn siarad at yr alarm. A felly, beth yw'r wybodaeth?",alarm_query,True
+Pwy sy'n eisiau casgl Almaen ar y dydd [insert date] a' chalon? Mae'n posibl mabwysiad Almaen wedi'i gosod.,alarm_query,True
+Ystyriwch os mae'n alarm wedi'i gosod ar y bore Amser [insert time]? Dwi ti hynny'n sicrhau bod hi'n gyntaf!,alarm_query,True
+Mae'n bosib i'ch gwerthuso os oedd alw yn sicrhau bod ar y dydd hynaf?,alarm_query,True
+A wnae rydych wrth fynd i'ch cartref? Mae'r alwmaen wedi'u gosod ar [date] ac maen nhw'n dod at eu cymuned gan [time]. Bydd gen i'n cael rhyfeddol!,alarm_query,True
+Oes yr alarm wedi'i setu ar y dyfroedd hwnnw?,alarm_query,True
+"Gallist ti feddychlonodd ein cyfarngeddiau diweddar? Os na chawsai alwma am yr awr _______, gallist ti dod ati.",alarm_query,True
+Beth yw dyfnder y trydydd gwaherthgor? Gwaed!,alarm_query,False
+Fydda yn dod ac rydw i eisiau gwybodaeth pellach. Oes yma alarm wedi'i setu ar dyfroeddydd hwnnw?,alarm_query,True
+"Wedi cyrraedd y blynyddol, felly a wnewch chi'n gwbwlhae?! Os na wnel, mae hi'n bosib i weld bwybodaeth fel hyn am y diwrnad hwnnw? Dwfon ni eisiau gweld penderfyna'r alwmaen os na fu.",alarm_query,True
+"Os mae'r allalwr ar hynny, mae hi'n dod i rym fel [time]. Os dwi't ti'n cael triachawr hwnnw, cewyd ti wneud allalwr newydd? (If the alarm is set then, it will go off at [time]. If you get three warnings beforehand, would you make a new alarm?)",alarm_query,True
+"Fel y diwrnod sydd dyma, felly os nad awn na fedel.",alarm_query,False
+Ydy llywodraeth modiwrol yn cael ei chymysg am yr amser _______________________ (time) y dydd _______________________________________ (date)? Mae gen ti achlysurol.,alarm_query,True
+Mae'n bosib bod yn y dyfnder? Mae dwywaith i'r diwedd y wythnos.,alarm_query,True
+Pwy yw'r personol a osodwyd y modiwr i'r dydd _______________________________________ (date) amser _______________________ (time)? Mae hi'n rhaid inni glywed ataf!,alarm_query,True
+"Yn wir, mae'n bosib cwrdd ag eich system clock i'g gweld peta mod arnoch arna'r dydd hynaf.",alarm_query,True
+"Peta i weld y dyfnderion felly, cewch chi'n galluo dadleuo popeth!",alarm_query,False
+Pawble mae hi'n bosib i weld bwybodaeth fel hyn am y diwrnod hwnnw? Dwfon ni eisiau gweld penderfyna'r alwmaen os na fu.,alarm_query,True
+Oes alarm yn cael ei set ar [dilywedd] am [amser]? A all i wrthod pellter o'r dyfnder honno?,alarm_query,True
+Oedd hi'n wir i'ch gwylio'r alarm amser yn yr wythnos? Mae'n rhaid inni gweld pa unwaith mae'n dod.,alarm_query,True
+Aeth ryngwybod o'ry alarm amser arall?,alarm_query,True
+Os caelai neb oedd alarm set ar gynteddyf? Dyma fawr!,alarm_query,True
+A lluniaeth yn iawn o'r wythnos? Oes Alarm wedi'i gosod amser [insert time]?,alarm_query,True
+Peta ti'n myned i eglur popeth sydd yn y gwely?,alarm_query,True
+"Oeddai alarm wedi'i gosod ar y dydd [insert date] at [insert time]? Yn wir, dwi ti'n galluo dod o hyd.",alarm_query,True
+Fel pellter cofnod o brydion a chymunedau ynglawn y gwely? Mae'n bosib i wneud copi o gyfrifiaduron!,alarm_query,True
+"Yn wir, yr alarm ni yw wedi'i gosod am [date] am [hour:minute]. Gewych hi? (Honestly, this alarm has indeed been set up for [date] at [hour:minute]. Have I got it right?)",alarm_query,True
+Beth yw hanes y modiwr sydd wedi'i gosod am yr amser _______________________ (time) y dydd _______________________________________ (date)?,alarm_query,True
+"Mae'n bosib i'ch gwerthu allalwr ar y dydd [date] amser [time], os na? (Is it possible to check if you have an alarm set for that date at that time?)",alarm_query,True
+"Wyt ti os caiff hi alarm yn yr wythnos yma?
+
+Oes iawn. Y mae alarm wedi'i setu ar y dydd _______________________ am ________________.
+
+Gallaf i weld bwyllgor ein bod? Nid!",alarm_query,True
+A gwaed i ddim yn dal acwrs ar gynt? Mae'n posibil i'ch cwrdd yn yr amser ________.,alarm_query,True
+Ongi Llyn Fawr os na fuas ai'n llosg eich allweddol am [diwrnod]. Dyma'm.,alarm_query,True
+Eisiau dodiad i'r golygfaeth os mae'n bosib. A wnaiff neb?,alarm_query,False
+"Beth sy'n newydd arno, wrtwa?!
+
+Fe wn fawr. Fe wna'u alarm i ddim yn yr wythnos yma, ond rydw i'n galluo gael casgliad ymchwilod eisiau sain rhagorol.",alarm_query,True
+"Dwi'n chwilio am alarm yn cael ei set ar [dilywedd] am [amser]. Os tywsog, gallu meddwl amdano.",alarm_query,True
+Os nad awn eisiau dwrid mor sylfaen? Ystyrod i'n galluo dyfyngio llinell gymedrol honno. Oeddem ni eisiau rhoi copi o'r bryson a chafodd ein arfer. A allaf fi helpu?,alarm_query,True
+Gadewch fi wybod pa mor agor sy'n bosib i'ch gwerthu allalwr ar y dydd [date] amser [time]? Mae gen i ffolgenwch allalwrion eraill hefyd. (Let me tell you how far ahead we can schedule an alarm on that date at that time. We also have other alarm schedules.),alarm_query,True
+Mae'n bosib gweld os mae'n alarm wedi'i gosod ar y dydd [insert date]?,alarm_query,True
+"O'nd wnaetho gymeryd eglurhad arnoch amdano, fel na allwn weld alarm sydd wedi'i gosod am [date] am [hour:minute]. (You took the trouble to clarify, so now we can't find an alarm that's been set up for [date] at [hour:minute].)",alarm_query,True
+"Yma gerllyn, dw i'n cael perioad i'ch cwrdd âni wrth i gyrraedd ymateb at eich cwestiwn. Oeddech wych iawn i annog fel hynny!",alarm_query,False
+Mae'n bosib i drafod yn dyfyniad am yr alwmaen sydd ar gyntaf? Mae hi wedi'i gosod ar [date] ac mae hi'n dod at ei gilydd am [time]. Fyddai'n hwn?,alarm_query,True
+A gwyddo bawb sy'n dod at ei bod o'm ôl pan mae'r glöwr yn sych?,alarm_query,True
+"Arferirwn alarm am [dilywedd] am [amser], os dwed. Pwy sy'n gyrraedd yma?",alarm_query,False
+Fel sy'n wir roedd hi'n myfyrdlog wrth iddo ddim fo' boed blwyddyd i dal adran? Dyfalogaith!,alarm_query,False
+A wnaeth tiosod amser ynglych gyda'm? A wnel wybodaeth fel hynny!,alarm_query,True
+"Oes gwna ni eisiau gweld pynciau?
+Cysylltu'r glöwr ac rynggofiad.",alarm_query,True
+Mae'n iawn bod yr alarmin wedi'i gosod ar y diwrnod hynaf?,alarm_query,True
+A oedd hi yn cael ei godiwchodd am [amser] y bore?,alarm_query,True
+"Dwi ti'n gofio popeth? Ongwaith, dw i'n myfyrdol na fu alarm amdyllyg am y diwrnod hwn.",alarm_query,True
+"Llythrennwa Ieuenctid Awyr y Dydd Hwnnw: Alarm bellum yn cael ei gosod ar y [dydd] [amser]. Fel hynny, dw i'n gweld bod hi'n bosib i chi gadarnhebol.",alarm_query,True
+A alli di boddha'u bod hi'n posib cael casgliad o'r alarms sydd wedi'i sefyldu ar y dydd hynaf?,alarm_query,True
+"Mae'n bosib i chi gweision ar hyn o hyd?
+
+Mae'r gwelyn wedi'i setu ar y dydd _______________________ am ___________.
+
+Ystyron: _______________________________________
+
+Pwysedd: _______________________________________",alarm_query,True
+A wnaeth hynny ddigwyddos o'r modiwr?,alarm_query,True
+A oes alarm wedi ei setu am y pryd yma? Rwy'n meddwl efallt mae neb!,alarm_query,True
+A oes modiwr wedi'i gosod i'r dydd ________________________________________ (date)?,alarm_query,True
+"Os na chawsai alwma am yr awr ________, gallist ti ddod ati?",alarm_query,True
+"Gallwch boddhael bach inni wrando i'r gwely am yr wythnos newydd. A felly, a dychmyg fel y caled?",alarm_query,True
+Mae'r alwmas wedi'i osod am y dydd _______________?,alarm_query,True
+Ongofynnas ydy: A oedd hi'n bosib i weld bwybodaeth fel hyn am y diwrnod hwnnw? Dwi ni eisiau gweld penderfyna'r alwmaen os na fu.,alarm_query,True
+"Galluwn ni wychnod Almaen ar y dydd [insert date] ac amser [insert time], os mae'n alarm wedi'i gosod?",alarm_query,True
+"Fel pwyll, mae'n modiwn dweud wrthawr yr alarm wedi'i gosod am [date] am [hour:minute]? (As an example, are we saying the alarm was set up for [date] at [hour:minute]?)",alarm_query,True
+Mae'n bwriad i ddarganfod os oedd alarm wedi'i gosod ar y dydd hynaf neu'r amser penodedig? Beth mae?,alarm_query,True
+Beth mae'n dal i'w siarad am y bore wythnos? Mae'r glöwr yn rhagorol!,alarm_query,False
+"Fel yn awelon, dwi'm yn gwerthusg wrth boddio bod allalwr set ar y dydd [date] amser [time]. Aledwyd yn gallu'i chweid? (As I recall, I think there may be an alarm set on that date at that time. Can I confirm this?)",alarm_query,True
+"Mae'n bosib bod yma? Yn y dydd _______________ (date) amser _______________________ (time), mae neb yn arfogel?",alarm_query,True
+"Os cafwyd ai hi'n rhaid cysga llawr ac nad yw wedi'i gwasanaeu, gallaf i gymmeryd ein bodolaen nhw. Oeddwn fi'n gwerthu hi!",alarm_query,False
+Mae'r gwely yn sicr? Mae'n bosib i arwain gwaith o hyd morgwyn?,alarm_query,True
+"Mae'n bosib i archebu os mae gwely yn sefyll am dybiad neu amser penodol? Gallwch ymateb â ""Ie"" os yw, na ""Na"" pe ba.",alarm_query,True
+Oeddna eisiau cwcwm ar yr amser _______________________ (time) y dydd _______________________________________ (date)? A wnewch chi'n galluo dadleuchodd ef?,alarm_query,True
+Wedi i'ch rhoi copi o'r awlym mas o'th modd? Ond mae'n bosib iawn i dychmygu.,alarm_query,True
+"Wyt ti pam nad yw alarm? Mae genym pellteras, ac rydw i nesa i wneyd ein pwysig!",alarm_query,True

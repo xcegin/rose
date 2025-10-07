@@ -1,0 +1,101 @@
+text,label,passed_revision
+"""RRR"" సినిమా ఎలా ఉంది? ఇది చూడటానికి విలువైనదేనా?",recommendation_movies,True
+రేపు కొత్తగా వచ్చిన films అందుబాటులో ఉన్నాయా?,recommendation_movies,True
+"నాకు యాక్షన్ సినిమాలు అంటే చాలా ఇష్టం, ప్రస్తుతం ఏవి అందుబాటులో ఉన్నాయి?",recommendation_movies,True
+హీరమ్ సినిమా చూశారా? అది సరిగాలేదా? నేను దాని గురించి తెలుసుకోవాలని అనుకుంటున్నాను.,recommendation_movies,True
+"రేపు ఒక మంచి ప్రేమ కథ సినిమా వస్తుంది అని విన్నాను, ఏంటి ఆ సినిమా పేరు?",recommendation_movies,True
+ఈ వారం హైదరాబాద్‌లో ప్రదర్శించబడుతున్న టాప్ ఫిల్మ్‌ల గురించి చెప్పండి.,recommendation_movies,True
+విజయ్ నటించిన ఉత్తమమైన తెలుగు సినిమా ఏమిటి?,recommendation_movies,True
+"నాకు కామెడీతో కూడిన సినిమా కావాలి, ఏదైనా సిఫార్సు చేయండి.",recommendation_movies,True
+విజయ్ నటించిన తాజా చిత్రం ఎప్పుడెప్పుడు విడుదల అవుతుంది?,recommendation_movies,True
+ఇప్పుడు రిలీజ్ అయిన కొత్త సినిమాల్లో ఏది బాగుంటుంది?,recommendation_movies,True
+"""విజయ"" సినిమా ఎలా ఉంది? దాని గురించి చెప్పండి.",recommendation_movies,True
+విజయ్ నటించిన ఉత్తమమైన చిత్రం ఏమిటి?,recommendation_movies,True
+"నేను కామెడీ జోనర్ సినిమాలు ఇష్టపడతాను, ఏదైనా సిఫార్సు చెయ్యండి.",recommendation_movies,True
+ఈ వారం విడుదలైన ఉత్తమ చిత్రాల జాబితా ఇదిగోండి.,recommendation_movies,True
+సెలబ్రిటీస్ ఎక్కువగా కనిపించే సినిమా ఏదైనా ఉంటే చెప్పండి.,recommendation_movies,True
+"నాకు యాక్షన్ సినిమా కావాలి, అది కొత్తగా వచ్చి ఉండాలి.",recommendation_movies,True
+రేపు మా కుటుంబంతో కలిసి వెళ్ళడానికి అనువుగా ఉండే సినిమా ఉందా?,recommendation_movies,True
+ఇప్పుడు ఏ మ్యూజిక్ సినిమాలకి షోలు ఉన్నాయి?,recommendation_movies,True
+"నాకు యాక్షన్ సినిమాలు అంటే చాలా ఇష్టం, కొన్ని సిఫార్సు చేయండి.",recommendation_movies,True
+"""RRR"" సినిమా ఎలా ఉంది? దాని గురించి కొంచెం వివరంగా చెప్తారా?",recommendation_movies,True
+విజయ్ నటించిన ఉత్తమమైన films ఏమిటో చెప్పగలరా?,recommendation_movies,True
+నాకు ప్రేమ కథల మీద మంచి సినిమాలు కావాలి.,recommendation_movies,True
+ఈ వారం విడుదలైన ఉత్తమ తెలుగు చిత్రాల జాబితా కావాలి.,recommendation_movies,True
+ఈ వారాంతంలో కుటుంబంతో కలిసి చూసేందుకు సరైన సినిమా కోసం నేను వెతుకుతున్నాను. మీకు ఏమైనా సలహాలు ఉన్నాయా?,recommendation_movies,True
+ప్రస్తుతం అందుబాటులో ఉన్న ఉత్తమ తెలుగు చిత్రాలను సూచించండి.,recommendation_movies,True
+"నేను ప్రస్తుతం ""RRR"" సినిమా చూడాలనుకుంటున్నాను, అది ఇంకా ఆడుతుందా?",recommendation_movies,True
+"నేను కామెడీ చిత్రాలను ఇష్టపడతాను, మీరు ఏదైనా మంచి చిత్రం చెప్పగలరా?",recommendation_movies,True
+రేపు విడుదలయ్యే ఉత్తమ తెలుగు చిత్రం ఏమిటి?,recommendation_movies,True
+రేపు కుటుంబంతో కలిసి చూడటానికి సరైన చిత్రం ఏదైనా ఉందా? పిల్లలకు కూడా నచ్చుతుంది.,recommendation_movies,True
+రేపు కొత్తగా వచ్చిన సినిమాల్లో ఏది బాగుంటుంది?,recommendation_movies,True
+"నాకు యాక్షన్ సినిమా అంటే చాలా ఇష్టం, కొత్త వాటిలో ఏది అందుబాటులో ఉంది?",recommendation_movies,True
+"నా ప్రాంతంలోని థియేటర్‌లలో ప్రస్తుతం వన్ రిలీజ్ సినిమాలెన్నో ఉన్నాయి కదా, వాటిలో ఏది బాగుంటుంది?",recommendation_movies,True
+ఈరోజు రాత్రికి కుటుంబంతో చూసేందుకు సరసమైన సినిమా ఏదైనా ఉందా?,recommendation_movies,True
+"""RRR"" సినిమా గురించి చెప్పండి, అది ఎలా ఉంటుంది?",recommendation_movies,True
+ఈరోజు ప్రదర్శన కోసం ఉత్తమమైన డ్రామా సినిమా ఏమిటి?,recommendation_movies,True
+"రేపు కొత్త సినిమా వస్తోంది వినండి, అది ఎలా ఉందో తెలుసుకోవాలని ఉంది.",recommendation_movies,True
+"నాకు పాతకాలపు ప్రేమ కథలు అంటే ఇష్టం, అలాంటి సినిమా ఏదైనా ఉన్నదా?",recommendation_movies,True
+మా అమ్మగారి పుట్టినరోజు కోసం ఒక మంచి కుటుంబం చూసే సినిమా కావాలి. ఏ సినిమా ఉందో చెప్పండి.,recommendation_movies,True
+విజయ్ నటించిన ఉత్తమమైన ఫ్రాంచైజ్ సినిమాలు ఏమిటి?,recommendation_movies,True
+నేను మీకు కొన్ని కొత్త సినిమాల గురించి సిఫార్సు చేస్తున్నాను. మీరు వాటిలో ఏదైనా చూడాలనుకుంటున్నారా?,recommendation_movies,True
+శుక్రవారం కొత్తగా వచ్చిన సినిమాల్లో మీకు ఏది ఇష్టం?,recommendation_movies,True
+"నేను హైదరాబాద్‌లో ఉన్నాను, ఇక్కడ ఏమి చూపిస్తున్నారు?",recommendation_movies,True
+"నేను కుటుంబంతో కలిసి చూడటానికి ఒక చక్కటి చిత్రం కోసం వెతుకుతున్నాను, మీరు ఏదైనా సూచించగలరా?",recommendation_movies,True
+చిన్న పిల్లల కోసం సరదాగా ఉండే సినిమా ఏదైనా చెప్పండి.,recommendation_movies,True
+"నాకు యాక్షన్ సినిమాలంటే చాలా ఇష్టం, కొన్ని సిఫార్సు చేయండి.",recommendation_movies,True
+హైదరాబాద్‌లో ప్రస్తుతం ప్రదర్శన కనబడుతున్న ఉత్తమ తెలుగు చిత్రాల జాబితాను ఇవ్వండి.,recommendation_movies,True
+"సరే, మీకు ఎలాంటి సినిమా కావాలో చెప్పండి. కామెడీ కావాలా లేక యాక్షన్?",recommendation_movies,True
+నేను హైదరాబాద్‌లో చూసేందుకు మంచి తెలుగు సినిమా కోసం వెతుకుతున్నాను.,recommendation_movies,True
+ఈ వారం విడుదలయ్యే విజువల్ ఎఫెక్ట్స్ బాగున్న సినిమా ఏదైనా ఉందా?,recommendation_movies,True
+నేను వినడానికి ఒక మంచి డ్రామా మూవీ కావాలి.,recommendation_movies,True
+"నేను కామెడీ టైమ్‌మెటెర్ (Comedy Time Matter) చూడాలనుకుంటున్నాను, అది ఎక్కడ ఆడుతుందో చెప్పండి.",recommendation_movies,True
+ఈ వారం రిలీజ్ అయిన తెలుగుల్లో నేను చూడటానికి వీలైన ఉత్తమమైన చిత్రం ఏమిటి?,recommendation_movies,True
+"నేను ఒక కామెడీ చిత్రం చూడాలనుకుంటున్నాను, ఏదైనా సలహా ఇవ్వగలరా?",recommendation_movies,True
+ఈ వారం ప్రదర్శన కోసం అత్యంత ప్రజాదరణ పొందిన హిందీ సినిమా ఏదైనా ఉందా?,recommendation_movies,True
+"నేను 'RRR' సినిమా చూడాలని అనుకుంటున్నాను, అది ఎక్కడ షోలు అందుబాటులో ఉన్నాయి?",recommendation_movies,True
+"నాకు యాక్షన్ సినిమా కావాలి, వేగంగా ఉండేది అయితే బాగుంటుంది.",recommendation_movies,True
+"నేను కామెడీ సినిమాలు ఇష్టపడతాను, ఏదైనా మంచి సినిమా ఉందా?",recommendation_movies,True
+రేపు కుటుంబంతో వెళ్ళడానికి ఒక మంచి సినిమా ఏదైనా ఉందా?,recommendation_movies,True
+"నేను కుటుంబంతో కలిసి చూడడానికి ఒక చక్కటి సినిమా కోసం వెతుకుతున్నాను, మీకు ఏమైనా సూచనలు ఉన్నాయా?",recommendation_movies,True
+నా ప్రాంతంలో ప్రస్తుతం ఆడే విజువలర్ సినిమా వివరాలు తెలపండి.,recommendation_movies,True
+"""RRR"" సినిమా ఎలా ఉంది? ఇది చూసినట్టు ఉన్నారా?",recommendation_movies,True
+నాకు ఒక మంచి డ్రామా సినిమా పేరు చెప్పండి.,recommendation_movies,True
+నేను సైన్స్ ఫిక్షన్ సినిమాలు ఇష్టపడతాను. కొత్తగా వచ్చిన వాటిల్లో ఏమి ఉన్నాయి?,recommendation_movies,True
+సింహా చిత్రం చూశారుగా.. దాని గురించి కొంచెం చెప్తారా?,recommendation_movies,True
+రేపు వస్తోన్న కొత్త తెలుగు సినిమా ఎలా ఉంటుంది?,recommendation_movies,True
+"నాకు యాక్షన్ సినిమాలు అంటే చాలా ఇష్టం, అలాంటివి చూపిస్తారా?",recommendation_movies,True
+"రేపు ఒక కామెడీ సినిమా చూడాలని ఉంది, సిఫార్సు చేయండి.",recommendation_movies,True
+"నేను కామెడీ చిత్రాలను చూడటానికి ఇష్టపడతాను, ఏదైనా సిఫార్సు చేయండి.",recommendation_movies,True
+నాకు యాక్షన్ మరియు థ్రిల్లర్ సినిమాలు అంటే చాలా ఇష్టం. ప్రస్తుతం ఏవి అందుబాటులో ఉన్నాయి?,recommendation_movies,True
+"నాకు యాక్షన్ సినిమాలు అంటే చాలా ఇష్టం, కొన్ని సిఫార్సు చేయగలరా?",recommendation_movies,True
+విజయ్ నటించిన చివరి సినిమా ఏది? దాని గురించి కొంచెం వివరంగా చెప్పండి.,recommendation_movies,True
+రేపు విడుదలవుతున్న ఒక మంచి చిత్రం గురించి తెలుసుకోవాలనుకుంటున్నాను.,recommendation_movies,True
+రేపు కొత్తగా వచ్చిన సినిమా ఏంటి? దాని గురించి చెప్పండి.,recommendation_movies,True
+సరోగసీ అనే అంశంపై మంచి చిత్రం ఏదైనా ఉందా? దయచేసి సూచించండి.,recommendation_movies,True
+"నాకు ప్రేమ కథలు కావాలి, హైదరాబాద్‌లో ప్రస్తుతం ఏ థియేటర్‌లో ఆడుతున్నారు?",recommendation_movies,True
+"నాకు ప్రేమ కథల్లో వచ్చే సినిమాలు ఇష్టం, కొన్నింటిని సూచించండి.",recommendation_movies,True
+ఏమిటి మాట్లాడుతున్నారు? ఇప్పుడు ఏ సినిమాలు ఆడుతున్నాయో తెలుసుకోవాలని ఉందా?,recommendation_movies,False
+హోమ్ థియేటర్‌లో చూసేందుకు మంచి హిట్‌ మూవీ ఏదైనా సలహా ఇవ్వగలరా?,recommendation_movies,True
+నా ప్రాంతంలో ప్రస్తుతం ప్రదర్శన కనబడుతున్న ఉత్తమ హిందీ చిత్రాన్ని సూచించండి.,recommendation_movies,True
+నేను కొత్తగా వచ్చిన తెలుగు సినిమాల్లో ఏవి బాగున్నాయో తెలుసుకోవాలనుకుంటున్నాను.,recommendation_movies,True
+ఈ వారం విడుదలైన ఉత్తమమైన విదేశీ చిత్రాలలో ఏది చూడవచ్చు?,recommendation_movies,True
+"నాకు యాక్షన్ సినిమాలు అంటే చాలా ఇష్టం, మీరు కొన్ని సూచనలు ఇవ్వగలరా?",recommendation_movies,True
+"""RRR"" సినిమా చూశానంతర్వాత, అలాంటిదే మరికొన్ని సినిమాలు కావాలి. ఇలాంటివి ఏమైనా ఉన్నాయా?",recommendation_movies,True
+తెలుగులో ఇటీవల వచ్చిన ఉత్తమ చిత్రం ఏమిటి?,recommendation_movies,True
+"""RRR"" సినిమా గురించి చెప్పండి, దానిలోని హైలైట్స్ ఏమిటి?",recommendation_movies,True
+నేను హైదరాబాద్‌లో ఆడుతున్న ఉత్తమ తెలుగు చిత్రాల కోసం చూస్తున్నాను.,recommendation_movies,True
+ఇప్పుడు theatres లో వన్ ఆఫ్ ది బెస్ట్ movies ఏమిటి?,recommendation_movies,True
+రేపు సాయంత్రం కుటుంబంతో కలిసి చూడడానికి మంచి సినిమా ఉందా?,recommendation_movies,True
+కొత్తగా వచ్చిన కామెడీ టైమ్‌మెటింగ్‌ల movies ఏదైనా చెప్పండి.,recommendation_movies,True
+"నాకు కామెడీ డ్రామా అంటే ఇష్టం, అందులో మంచి కథ ఉండేలా ఉండాలి.",recommendation_movies,True
+"మామూలుగా నేను యాక్షన్ సినిమాలను ఎక్కువగా చూస్తుంటాను, ఇప్పుడు వేరే ఏదైనా సిఫార్సు చేయండి.",recommendation_movies,True
+ఈ వారం విడుదలైన ఉత్తమమైన తెలుగు చిత్రాల జాబితాను ఇవ్వగలరా?,recommendation_movies,True
+"నాకు యాక్షన్ చిత్రం కావాలి, అది ఇటీవల విడుదలైంది.",recommendation_movies,True
+నాకు కామెడీ జోనర్ సినిమాల సిఫార్సు చెయ్యండి.,recommendation_movies,True
+సినిమా టికెట్లు బుక్ చేయడానికి సహాయం చేయగలరా?,recommendation_movies,False
+రేపు విడుదలవుతున్న కొత్త తెలుగు చిత్రాల గురించి చెప్పండి.,recommendation_movies,True
+"నాకు కామెడీ సినిమాలు అంటే చాలా ఇష్టం, ఏదైనా సిఫార్సు చెయ్యండి.",recommendation_movies,True
+సినిమా టికెట్లు బుక్ చేయడానికి సహాయం చెయ్యగలరా?,recommendation_movies,True
+రేపు వస్తోన్న కొత్త సినిమా గురించి చెప్పండి.,recommendation_movies,True
+"నాకు family friendly movie కావాలి, suggestion ఇవ్వండి.",recommendation_movies,True

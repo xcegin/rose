@@ -1,0 +1,106 @@
+text,label,passed_revision
+Spremeni časovni pas iz lokalnega na Greenwich Mean Time (GMT).,datetime_convert,True
+Če je ura tukaj ena trideset večer? Koliko je ura v Tokiu?,datetime_convert,True
+Spremeni časovni pas na Riem na Berlinski.,datetime_convert,True
+"Ko je tukaj tri ure dopoledna, koliko je ura v Parizu?",datetime_convert,True
+Trenutno je trije denneve. Spremeni časovni pas iz angleškega na italijanski.,datetime_convert,True
+"V katerem časovnem pasu sem? Prosím, prenesi me v času GMT+2.",datetime_convert,True
+"Če je bilo ure Četrtek poprsko, kje bi bile ure v New York Cityju?",datetime_convert,True
+Spremeni časovni pas na Berlin.,datetime_convert,True
+"Spremem časovni pas iz ameriškega na francoski.
+V kolikši času bi se moralo zapustiti hotel da pride sestokrožna avtobusna postaja?",datetime_convert,True
+Koliko je danes ure v Parizu?,datetime_convert,True
+Spremeni časovni pas iz ameriškega na italijanski.,datetime_convert,True
+Trenutno je čez deveter jutra v Sloveniji; kaj pa čas v New Yorku?,datetime_convert,True
+Kolika je razlika med trenutnim časom v Sloveniji in Tokiu? Spustimo si takratnik za dve uri naprej. Kako se znajemo tedanj?,datetime_convert,True
+Ko je tukaj sedem trideset zvečer? Koliko je ura v Parizu?,datetime_convert,True
+Trenutno je trije večeri. Koliko je torej ure v Sydneyju?,datetime_convert,True
+Koliko je sedanjosti ura v Parizu?,datetime_convert,True
+Če je v Ljubljani enako večer kot je v New Yorku? Koliko je ura tam?,datetime_convert,True
+Če je v Ljubljani dve uri naveč kot je ura v Tokiu?,datetime_convert,True
+V katerem času so naslednji dan? Pretvorit večeri iz ameriškega letalskega časa (GMT-5) v lokalni čas Slovenije.,datetime_convert,True
+"Če je sedanjost sedmurenje noči v Sloveniji, kolikokrat je bilo na Californii?",datetime_convert,True
+Trenutno je četrtur sest odpolednya v Sloveniji. Kako se razlikuje čas v New Yorku?,datetime_convert,True
+Trenutno je čez danje tri ure. Kaj pa čas v Berlinu?,datetime_convert,True
+"Spremeni časovni pas za en dan nazaj. Če bi bilo danes nekdanja sobota, kako bo torej danes?",datetime_convert,True
+Če je v Ljubljani tri ure zjutraj? Koliko je ura v Sydneyju?,datetime_convert,True
+Spremeni časovni pas na Sydney.,datetime_convert,True
+"Če je v Ljubljani sedem popraskom, koliko je ura v New York Cityju?",datetime_convert,True
+Spremenite trenutni časovni pas iz Pariza na Tokija.,datetime_convert,True
+Spremeni časovni pas iz ameriškega na svetski.,datetime_convert,True
+Trenutno je čez noči tri ure. Kako lepo je v Londonu?,datetime_convert,True
+Ko je danes nekaj ure v Parizu?,datetime_convert,True
+Pretvori trenuten čas iz karibskega v evropski standardni čas. Kako se imenuje sedanjši čas?,datetime_convert,True
+Spremeni časovni pas iz ameriškega na nemški. Trenutna ura?,datetime_convert,True
+Ko je tukaj danes polnoč? Koliko je ura v Parizu?,datetime_convert,True
+"Če je v Ljubljani enako kot sedem popoldne, koliko je urá v Berlinu?",datetime_convert,True
+Trenutno je četrtek osem popoldne v Sloveniji. Kaj pa čas v New Yorku?,datetime_convert,True
+Spremeni časovni pas iz ameriškega na ruskega.,datetime_convert,True
+Ko je sedan dan danes v Berlinu? Kolikokrat je nujno premakniti časi za dostop do New York Cityja?,datetime_convert,True
+"Prosimo spremenite naš časovni pas na istraževalnik.
+Kako je sedan ura v Ljubljani?",datetime_convert,True
+V kakršnim času so si? Časovna pass si lahko spremenil iz italijanskega na madridsko.,datetime_convert,True
+Spremeni časovni pas iz italijanskega na madridsko.,datetime_convert,True
+"Če je v Ljubljani enako kot tednjega popoldne, koliko je ura v Berlinu?",datetime_convert,True
+"V katerem časovnem pasu smo, prosim, spremenimo na aktualni?",datetime_convert,True
+"V katerem časovnem pasu smo? Prosimo spremenite ga v Moskvi.
+Kdor ima 14:00 v Berlinu, ko je 10:30 v Istanbulu?",datetime_convert,True
+"Trenutna temperatura letalo je leto 2023, lahko si pomembno kdor bo urečeno za njeno pristnost.",datetime_convert,False
+"Povej mi, kdaj se bomo združili s prijateljem, ki živi v New York Cityju?",datetime_convert,True
+Pomozmi mi pretvoriti danesnjo uro v Indiji v Danilovo.,datetime_convert,True
+"Trenutno je ponedeljk tamkaj že sedem ure zvečeri, ali si jim tole uro sama v Parizu?",datetime_convert,True
+"Ko je tukaj sedem zvezda noči, kakšuren čas je nato v Ljubljani?",datetime_convert,True
+Prosimo pretvorite čas iz ameriškega letalnega časa (PST) v britanski Greenwichsko merilo časa (GMT).,datetime_convert,True
+"V katerem časovnem pasu smo? Prosimo, spremenite ga na aktualen.",datetime_convert,True
+Pretvorite trenuten čas iz madridškega v centralno evropsko časo.,datetime_convert,True
+Pretvori sedan čas iz moskovskega na kalifornskočas. Kako je ura danes v Los Angelesu?,datetime_convert,True
+Če je v Ljubljani štiri popoldne? Koliko je ura v Londonu?,datetime_convert,True
+Spremeni časovni pas iz newyorskega na parizsko.,datetime_convert,True
+Ko je tukaj polno noči? Koliko je ura v Moskvi?,datetime_convert,True
+Spremeni časovni pas na Washington.,datetime_convert,True
+Koliko je čas v Londonu če je danes tri ure popoldne?,datetime_convert,True
+"V katerem časovnem pasu smo? Prosím, spremenite ga v izraelskem času.",datetime_convert,True
+Če je ura tukaj ena po polnoč? Koliko je ura v Parizu?,datetime_convert,True
+Pomožite mi pretvorit češčen datum in ure v času Grahamskega merila (GMT) v čas Washington DC.,datetime_convert,True
+"Ko je tukaj danes nekdanje, kakšnih let za dve uri?
+Trenutno je polno jutra v Sloveniji, ali če je takrat isto v New Yorku?",datetime_convert,True
+Ko je tukaj sedem ure zjutraj? Kolikor je ura tedanj v Parizu?,datetime_convert,True
+Ko je tukaj danes osem ure? Koliko je ura v Parizu?,datetime_convert,True
+"Če je sedanjost tri ure zore v Ljubljani, kdor jo vidimo v Parizu?
+Pomozmi mi pretvorit datum iz slovenskega v britanskega format.",datetime_convert,True
+Pretvorit tvoj trenuteni čas v Indijoški standardni čas.,datetime_convert,True
+"Trenutno je triinddevrtletna popoldan v Sloveniji, kakšen čas je tedrat v Angliji?",datetime_convert,True
+Spremeni časovni pas iz ameriškega pacifiškega v standardni centralni čas.,datetime_convert,True
+Trenutno je osm popoldne; kakor je čas v Angliji?,datetime_convert,True
+Sprehodi časovnega pasa s sedanja časa Slovenije v Washington.,datetime_convert,True
+"Če je v Ljubljani enako danja, kako je časi v Parizu?",datetime_convert,True
+Ko je tukaj sedem ure zvečer? Koliko je bila ura v Londonu?,datetime_convert,True
+"Ko je sedem čez noč, kako je kasneje ura v Ljubljani?",datetime_convert,True
+Koliko je ura tukaj čez deveter stolica letnice? V Moskvi?,datetime_convert,True
+Ko je tukaj sedem ure popoteka? Koliko je ura v Parizu?,datetime_convert,True
+"Spremeni časovni pas za en dan naprej, da bi videli kolikor je sedančas v Londonu.",datetime_convert,True
+Ko je tukaj danes čez noč koliko je potem ura v Parizu?,datetime_convert,True
+Trenutno je pet trideset popoldne v Sloveniji. Kaj pa čas v Angliji?,datetime_convert,True
+Spremeni časovni pas iz irskega na moskovski.,datetime_convert,True
+"Koliko je torej časa v Berlinu, če je danes tri ure popoldne v Ljubljani?",datetime_convert,True
+Ko je tukaj deset zvečer? Koliko je potem ura v Ljubljani?,datetime_convert,True
+"Povejni mi, kako je nastala sodobna raziskava o času in prostoru?",datetime_convert,False
+Pretvori trenutni čas iz svetskog v istinska.,datetime_convert,True
+V kolikš časovnem pasu smemo prenesti datum za en dan nazaj?,datetime_convert,True
+Prosimo pretvorit vezak čas iz lokalnega v istraževalnik.,datetime_convert,True
+"Trenutno je tri ure tridesete popoldne v Sloveniji, kaj pačas v New Yorku?",datetime_convert,True
+"Naredite si, da vas prinesejo časi v Berlinu. Kako je sedanj čas?",datetime_convert,True
+Spremeni časovni pas iz francoskega na berlinškega.,datetime_convert,True
+V katerem časovnem pasu smo? Prosimo spremeni na trenuten.,datetime_convert,True
+Če je v Ljubljani polnoč? Koli je ura tam tedanj v New Yorku?,datetime_convert,True
+Spremeni časovni pas iz karibskega na newyorksko.,datetime_convert,True
+V katerem časovnem pasu smo? Prosimo spremeni ga na trenuten.,datetime_convert,True
+V katerem časovnem pasu smo prostis spremeniti na trenuten?,datetime_convert,True
+Prosimo pretvorite trenutnega časa iz newyorškega časa na moskovsko.,datetime_convert,True
+Sprehodi časovni pas iz new yorkškega na stockholmski.,datetime_convert,True
+"Če je sedanjega dne osem zjutraj, kakšen je čas v Sydneyju?",datetime_convert,True
+Trenutno je čez tri uro dopolednja v Sloveniji. Kaj pa čas v Berlinu?,datetime_convert,True
+Če je tukaj tri ure z jutra koliko je ura v New Yorku?,datetime_convert,True
+"Povedat mi, kako se dogaja čas sicer, če sem že prejel koordinati: UTC+5.",datetime_convert,True
+Kje je sodobnost letos? Trenutno je četrtek.,datetime_convert,False
+"Če je polnoono v Ljubljani, kako je ura v Parizu?",datetime_convert,True
